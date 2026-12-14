@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2021/1765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708738500)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
 …
@@ -57,6 +59,8 @@ Davalı ... ... Başkanlığı vekilinin istinaf başvurusunun 6100 Sayılı HMK
 
 ## İstanbul BAM 9. HD 2021/1733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699482200)
+
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -87,6 +91,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. ma
 
 ## Adana BAM 9. HD 2021/1642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718075800)
+
 Yerel mahkemece verilen karar ile; " sigorta şirketinin meydana gelen kazaları Sigorta Bilgi ve Gözetim Merkezine bildirmekle yükümlü olduğu, görevlendirilen eksperin kesin ekspertiz raporunu oluşturup elektronik imza ile dosya kapanıncaya kadar araçtaki hasarın görünemeyeceği, davacının satın aldığı tarih ve saat itibariyle eksper raporunun kesinleşmediği dolayısıyla sigorta şirketinin Sigorta Gözetim Merkezine bildirim konusunda kusurunun olmadığı, her ne kadar davacının dava konusu aracı yetkili olamayan servislerde yaptırarak kullanır hale getirdiğini, bu masrafı da davalı yandan talep etse de, davacı tarafın davalı taraftan herhangi bir ücret talep hakkının teknik yönden olamayacağını bildirmiş olup bilirkişiden alınan 26/06/2019 tarihli rapor hüküm kurmaya elverişli bulunduğundan yeniden rapor alınmasına gerek duyulmayarak davanın reddine" şeklinde karar verilmiştir.
 
 DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
@@ -113,6 +119,8 @@ Dava, trafik kazasından kaynaklanan maddi ve manevi tazminatın tahsili istemin
 
 ## Sakarya BAM 7. HD 2021/1538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711299000)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalı adına kayıtlı aracın ...'in sevk ve idaresinde iken 12/09/2015 tarihinde maddi hasarlı trafik kazasına karıştığını, davacı tarafından başlatılan Kocaeli 8.
 
 …
@@ -134,6 +142,8 @@ Somut uyuşmazlıkta; davacı \*\*\*\*\*\*\*\*\*\*, zorunlu mali sorumluluk sigo
 
 ## İstanbul BAM 45. HD 2021/1399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715624700)
+
 Dava, “3S Sağlık Sigorta Sistemi Ferdi Sağlık Sigorta Poliçesi " kapsamında ödenen tedavi giderinin rücuen tahsili istemine ilişkindir.
 
 …
@@ -143,6 +153,8 @@ Ancak; somut davada davalı zorunlu mali sorumluluk sigortacısıdır ve davalı
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun sair istinaf sebepler incelenmeksizin KABULÜ ile İstanbul Anadolu 13. Asliye Ticaret Mahkemesi'nin, 2020/871 Esas, 2021/771 Karar ve 21/10/2021 tarihli kararının 6100 sayılı HMK'nun 353/1.a.3 bendi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2021/1391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698361300)
 
 ATM'de açılan davada ...'na husumet yöneltilmediğini bu nedenle davanın kesin hüküm nedeniyle reddine ilişkin yerel mahkeme kararının kaldırılması gerektiğini, kabule göre de dava şartının yokluğu halinde takdir edilecek vekalet ücretinin AAÜT 7/2'nci maddesi gereğince, tarifenin ikinci kısmının ikinci bölümünde yazılı maktu ücreti geçmemek koşuluyla üçüncü kısımda yazılı nisbi tarife uyarınca karar verilmesi gerektiğini belirterek ilk derece mahkemesi kararının kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanununun 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
 HMK’nın kesin hükmü düzenleyen 303. maddesinde “Bir davaya ait şekli anlamda kesinleşmiş olan hükmün, diğer bir davada maddi anlamda kesin hüküm oluşturabilmesi için, her iki davanın taraflarının, dava sebeplerinin ve ilk davanın hüküm fıkrası ile ikinci davaya ait talep sonucunun aynı olması gerekir" denilmek suretiyle, genel olarak kesin hükmün şartları belirlenmiş; aynı maddenin 5. fıkrasında ise "müteselsil borçlulardan biri veya birkaçı ile alacaklı arasında yahut müteselsil alacaklılardan biri veya birkaçı ile borçlu arasında oluşan kesin hüküm, diğerleri hakkında geçerli değildir" denilmek suretiyle, müteselsil sorumluluğun geçerli olduğu hallere ilişkin olarak kesin hükmün şartları belirlenmiştir. HMK'nın 114/1-i maddesinde dava şartı olarak düzenlenen kesin hüküm nedeniyle davanın reddi için, iki davanın taraflarının, konusunun ve dava sebeplerinin aynı olması gerekmektedir. Somut olayda; davacı tarafından işbu davanın açılmasından önce, aynı kazaya ilişkin olarak İstanbul 16. Asliye Ticaret Mahkemesi'nin 2014/727 Esas 2017/294 K. sayılı dosyasında ... plakalı araç sürücüsü ..., ... Sigorta AŞ ve ...
@@ -155,6 +167,8 @@ Sigorta tarafından zorunlu trafik sigorta poliçesi ile sigortalanmamış olmas
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun kabulü ile, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nin 353/1-a/6. maddesi gereğince kaldırılmasına …
 
 ## İzmir BAM 11. HD 2021/1339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698926600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, Hukuk Muhakemeleri Kanunun 6.maddesindeki düzenlemeye göre genel yetkili mahkemenin, davanın açıldığı tarihte davalı gerçek veya tüzel kişinin yerleşim yeri mahkemesi olduğu, somut olayda davalının yerleşim yeri adresinin Karşıyaka mahkemelerinin yetki alanında olduğu, davaya konu trafik kazasının Karşıyaka mahkemelerinin yetki alanı içinde meydana geldiği, mahkemenin davaya bakma yetkisinin bulunmadığı, davaya bakma yetkisinin Karşıyaka Asliye Ticaret Mahkemesine ait olduğu gerekçesiyle yetkisizlik nedeniyle davanın usulden reddine karar verilmiştir.
 
@@ -170,6 +184,8 @@ Hukuk Dairesince( 26.04.2018 tarih 2017/1317 E, 2018/4550 K) Hukuk Genel Kurulu 
 İzmir 7.Asliye Ticaret Mahkemesinin 22.06.2021 tarih 2021/44 Esas 2021/474 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2021/1337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709694300)
 
 Davalı vekili cevap dilekçesinde özetle; hasar gören ... plakalı aracın satılarak mülkiyet değişikliği yapıldığını, 01.06.2015 tarihinde yürürlüğe giren sigorta genel şartları Ek.1 madde 4 hükmüne göre hasar tarihi ile ihbar tarihi arasında mülkiyet değişikliği olan araçlarla ilgili taleplerin teminat dışında kaldığını, esasa girmeden davanın reddi gerektiğini, aksi durumda kusur oranı ve poliçe limiti tutarında sorumluluklarının bulunduğunu, davacının zararını ispatlaması ve değer kaybı zararının genel şartlara göre belirlenmesi gerektiğini, kaza tarihinde 3 yaşını tamamlayan araçların değer kaybı olamayacağını bildirerek, davanın reddine karar verilmesini istemiştir.
 
@@ -191,6 +207,8 @@ Davaya konu trafik kazası, 09/09/2015 tarihinde davalı sigorta şirketine zoru
 
 ## İzmir BAM 20. HD 2021/1281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714733000)
+
 Davacı vekili dava dilekçesinde özetle;
 19.01.2015 tarihinde .... adına kayıtlı .... plakalı araç sürücüsü davalı .... idaresindeki aracın, müvekkillerinin murisi ....'a çarparak ölümüne sebebiyet verdiğini, bu aracın ZMMS' nin davalı .... tarafından yapıldığını, şoförün sigortalı olarak davalı .... 'de çalıştığını, müvekkillerinin murisi ....'ın ölümünden önce eşi ....'a baktığını, ölümü ile müvekkili ....'ın bakıma muhtaç kaldığını, bakıcı tutmak zorunda kaldıklarını, kazanın tamamıyla davalı sürücünün kusurlu ve asli hareketleri neticesinde meydana geldiğini, kaza nedeniyle murisin ölümüyle müvekkillerinin maddi destekten yoksun kaldıklarını, ayrıca manevi yönden de zarar gördüklerini ileri sürerek, müteveffanın ölümü ile birlikte müvekkillerinin uğradığı manevi zararların tazmini ve manevi zararlarının bir parça olsun giderilebilmesi amacıyla müteveffanın eşi ve çocukları olan her bir davacı için 70.000,00' er TL' den toplam 210.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, müteveffa ....'ın ölümü nedeniyle müvekkili .... için 4.500,00 TL destekten yoksun kalma tazminatının olay tarihinden itibaren işleyecek yasal faizi ile
 birlikte davalı sigorta şirketinden tahsiline karar verilmesini talep ve dava etmiştir.
@@ -209,6 +227,8 @@ Davaya konu trafik kazası, davacıların murisi ....'ın yaya halde yürüdüğ
 
 ## İzmir BAM 20. HD 2021/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706536500)
+
 Mahkemece; Korkuteli 1.
 
 …
@@ -220,6 +240,8 @@ Dava; trafik kazası sonucu desteklerini yitiren davacıların destekten yoksun 
 Somut olay yönünden yapılan değerlendirmede; meydana gelen trafik kazası sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli, tarafların kusur oranları, davacıların desteğinin davalı tarafça zorunlu trafik sigorta poliçesi ile teminat altına alınan araçta yolcu konumunda bulunması nedeniyle davalının sorumluluğunun niteliği, olay tarihindeki paranın alım gücü dikkate alındığında hak ve nesafet kuralları çerçevesinde davacılar yararına hükmedilen manevi tazminatlar bir miktar az görülmüştür.
 
 ## Sakarya BAM 3. HD 2021/1149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704624400)
 
 Davalı vekili cevap dilekçesinde; davacının Sakarya 3.
 
@@ -257,6 +279,8 @@ kapsamı ile sabit olması, hükme esas alınan kusura dair raporda önceki tüm
 Yukarıda 2 nolu bentte açıklanan nedenlerle davalı ... ... A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2021/935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715814000)
 
 Davalı vekili cevap dilekçesinde özetle; usule ilişkin itirazlarında zamanaşımı itirazında bulunduğunu, davadan önce müvekkil şirkete başvuru yapılmadığını, kazanın meydana gelmesinde müteveffanın %100 kusurlu olduğunu, müteveffanın davacılara destek olduğunun ispatlanması gerektiğini, kusur durumunun tespiti için rapor aldırılmasını, aktüer bilirkişisinden zarar tespiti yaptırılması gerektiğini beyan ederek davanın reddini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/1782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117071700)
+
 Davacı vekili dava dilekçesinde özetle; davalının ZMM ile Sigortacısı olduğu ... plakalı aracın, alacağını müvekkiline devreden ...'ya ait ... plakalı araca çarpması ile meydana gelen kazada, kazanın meydana gelmesinde arkadan çarpma fiilini işleyen davalı tarafın sigortalısı olduğu araç sürücüsünün asli kusurlu olduğunu, kaza sonrası müvekkiline ait araçtaki hasarın tespiti için yapılan eksper incelemesinde araçta 40.230,00 TL hasar olduğunun tespit edildiğini, alınan rapor üzerine e posta yolu ile davalıya müracaat edildiğini, davalının yanıt vermediğini, bu nedenlerle kusur, hasar durumu yapılacak yargılama ile belirleneceğinden fazlaya ilişkin hakları saklı kalmak kaydı ile araçta oluşan hasar bedeline mahsuben 10.000,00 TL maddi ve 10,00 TL değer kaybı olmak üzere toplam 10.010,00 TL maddi tazminatın 22/07/2020 başvuru tarihinden itibaren işleyecek avans faizi ile birlikte ayrı ayrı tahsiline, 712,80 TL ekspertiz ücretinin yargılama gideri olarak davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -47,6 +49,8 @@ Davalı vekilinin İzmir 2. Asliye Ticaret Mahkemesi'nin 29/03/2022 tarihli 2020
 
 ## İzmir BAM 20. HD 2024/1768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101729200)
+
 Davalı ...
 
 …
@@ -64,6 +68,8 @@ Hasar bedeli bakımından ise; mahkemece alınan bilirkişi raporundaki ayrınt�
 Davalı sigorta şirketi vekilinin ve davalılar ... ve ... vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 1. Asliye Ticaret Mahkemesi'nin 2019/440 Esas - 2021/944 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2024/1742 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083104600)
 
 17/02/2020 teslim tarihli raporda davalı şirkete ZMS sigortalı aracın sürücüsü ... hatalı geçme manevrasından ve arkadan çarpmaktan dolayı % 50 oranında; davacı sürücü ise yönetimindeki ... plakalı aracıyla çift yönlü birer şeritli yolda sol kenara yanaşmaya çalıştığı sırada arkasından aşırı süratle gelen aracı dikkate alarak bu aracın geçmesini beklemesi gerekirken ani ve dikkatsiz şekilde sola yanaşmaya çalıştığından olayda % 50 oranında kusurlu olduğu; davacıya ait ... plakalı ... marka ... tipi, 2012 model ve 197.462 Km’deki araçtaki hasara ilişkin olarak dosyaya Almancadan Türkçeye tercümesi sunulan 03.09.2018 tarihli ekspertiz raporunun incelenmesinde, araçta arka tamponun ve sol arka çamurluğun darbeli olduğu, araçta arka tampon ve tampon kaplamasının değiştirildiği, sol arka çamurluk ve bagaj kapağının düzeltilip boyandığı, toplam hasar miktarının % 19 KDV dahil 3.996,27 Euro olduğu, aracın ikinci el değerinin 7.350,00 Euro olduğu, araçta 200,00 Euro değer kaybı oluştuğu, ekspertiz ücretinin KDV dahil 714,60 Euro olduğu, aracın hasarlı halini gösteren fotoğrafların incelenmesinden, ekspertiz raporunda belirtilen hasarlı parçaların fotoğraflarla ve kazanın oluşuyla uyumlu
 olduğu, aracın kazadan önceki ikinci el rayiç satış değeri yönünden yapılan araştırmada, menşe ülke Almanya ikinci el araç piyasasında aynı marka ve model ve aynı Km seviyesindeki bir aracın ikinci el rayiç satış değerinin ortalama 5.750,00 Euro olduğu, araçtaki hasar miktarı ile aracın ikinci el değeri karşılaştırıldığında, aracın tamirinin ekonomik olmadığı ve pert total sayılması gerektiği, araçtaki hasarın düşük seviyeli olduğu, aracın 2012 model olup Almanya piyasasına göre eski bir araç olduğu dikkate alındığında, kazadan sonra hasarlı haliyle satış değerinin 4.000,00 Euro’olduğu, dolayısıyla araçtaki gerçek hasar miktarının 5.750,00 – 4.000,00 = 1.750,00 Euro’olduğu, araç pert total işlemi gördüğünden, araçta bir değer kaybı oluşmasının söz konusu olmadığı, ekspertiz raporunda belirtilen hasar miktarı dikkate alındığında, 714,60 TL’lik ekspertiz ücretinin aşırı yüksek olduğu, Almanya ekspertiz piyasasında genel uygulama hasar miktarının % 10’u mertebesinde ekspertiz ücreti ödenmesi olduğundan, piyasa rayiçlerine göre davacının talep edebileceği ekspertiz ücretinin 396,62 Euroolduğu, davacının toplam maddi zararının 1.750,00 + 396,62 = 2.146,62 Euro olduğu, davalı şirkete
@@ -96,6 +102,8 @@ Ancak davacı vekilinin dava dilekçesi ile araç muayene masrafı olarak 464,45
 
 ## İstanbul BAM 43. HD 2024/1732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098623100)
+
 Ltd.Şti.'nin yapacağı taşımalara ilişkin Yurtiçi Taşıyıcı Mali Mesuliyet Sigorta abonman sözleşmesi (Blok) düzenlediği, sigortalının üstlendiği taşıma işinin alt taşıyıcı olan ve aynı zamanda yükün taşındığı aracın maliki ve işleteni olan davalılardan ...'ya ait, diğer davalı ...'nın sevk ve idaresindeki ... plakalı araç ile taşınması esnasında, sürücünün direksiyon hakimiyetini kaybetmesi ile tek taraflı trafik kazası meydana geldiği, aracın ve dorsenin devrildiği ve yükün hasarlandığı, hasar bedelinin sigortalıya 12/07/2018 tarihinde 58.230 TL ve 08/08/2018 tarihinde KDV olarak da 10.481,40 TL olarak ödendiği anlaşılmaktadır. Davacı ... dava dışı sigortalısına hasar bedelini ödemiş olması nedeni ile sigortalısının haklarına TTK 1472 maddesine göre halef olmuştur. Aynı zamanda davacı taraf ile dava dışı sigortalısı arasında düzenlenen 05/07/2018 tarihli ibranamede " bu hasara sebebiyet verenler hakkındaki her türlü dava, talep ve hakkımı ... sigorta A.Ş.'ne devir ve temlik ettiğimi kabul ve bayan ederim." beyanıyla alacağın TBK 183 ve devamı hükümlerince davacıya temlik edildiği görülmektedir.
 Bu duruda davacının aktif husumetinin bulunduğu, fiili taşıyıcı ve aynı zamanda işleten ve sürücü olan davlıların hasardan sorumlu oldukları anlaşılmakla bu yönlere ilişen istinaf istemleri yerinde değildir. İtirazın iptali davalarında usulüne uygun olarak başlatılmış bir icra takibi bulunması dava şartı olup, icra takibinin yetkili icra dairesinde başlatılmış olmasının da takibin usulüne uygun olabilmesi için gerekli şatlardan bir tanesi olduğu açıktır. İİK'nın 62/1. Maddesine göre ise, itiraz etmek istiyen borçlu, itirazını, ödeme emrinin tebliği tarihinden itibaren yedi gün içinde dilekçe ile veya sözlü olarak icra dairesine bildirmeye mecburdur. İcra dairesinin yetkisine yapılan itirazda, itiraz eden borçlunun yetkili icra dairesini bildirmesi gereklidir. Davalı takip borçlusu itirazında, yetkili icra dairesinin bildirilmediği takdirde ortada usulüne uygun yetki itirazı bulunmadığından taraflar yönünden takip yapılan icra dairesinin yetkisi kesinleşecektir.
 
@@ -104,6 +112,8 @@ Bu duruda davacının aktif husumetinin bulunduğu, fiili taşıyıcı ve aynı 
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/1713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111037900)
 
 Davacı vekili, 16.10.2020 tarihinde davalı ...'ın işleteni olduğu, davalı ...
 
@@ -128,6 +138,8 @@ Davalı ... vekili ve davalı sigorta şirketi vekilinin istinaf başvurusunun H
 
 ## İstanbul BAM 40. HD 2024/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112723600)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan hasar tazminatı ve değer kaybı tazminatı istemine ilişkindir. Dosyanın incelenmesinde; bilirkişi tarafından düzenlenen kusur, araç hasar tazminatı ve değer kaybı tazminatı hesaplamasına ilişkin 05/01/2021 tarihli raporda; 12/03/2019 tarihinde meydana gelen kazada, davalı tarafa sigortalı dava dışı sürücünün otomobili ile yerleşim yerinde gündüz vakti yağmurlu havada Köprü Caddesini takiben Bölge İdare Mahkemesi istikametinden ...
 
 AVM-Başakşehir istikametine seyir halinde iken gereken dikkatini yola vermediği, mahal şartlarını, yol özelliklerini ve görüş alanını da dikkate alarak hızını tedbir alabilecek düzeye düşürüp şeridini takiben seyrine özen göstermediği, olay yeri viraj mahallinde sevk ve idare hatası sonucu direksiyon hakimiyetini kaybederek sola yönelip orta refüjü geçerek karşı istikamet şeridine geçtiği, önce dava dışı ... plaka sayılı araca çarparak savrulup devamında davacının aracına çarparak meydana gelen kazada %100 oranında kusurlu olduğu, davacıya ait araç sürücüsünün ise kusursuz olduğu bildirilmiş, ilk derece mahkemesince hükme esas alınan 05/01/2021 tarihli bilirkişi raporunda, dosya kapsamında bulunan mevcut bilgi ve belgeler, davacıya ait araç ile ilgili olay yeri-hasar fotoğraflarındaki hasarın şekli ve niteliği, ekspertiz raporundaki iş kalemleri ve işçilik kalemlerinin niteliği, aracın hasar geçmişi, raporlar, tutanaklar ve diğer tüm bilgi ve belgeler hasar yönünden birlikte değerlendirilerek aracın onarım faturası ile ekspertiz raporundandaki tespitlerin ve hasar fotoğraflarının uyumlu olduğu, ava konusu araçta kaporta, boya, elektrik, şase işçiliklerinin yapılması gerektiği, KDV
@@ -139,6 +151,8 @@ Ancak; davalı sigorta şirketinin sorumluluğunun kapsamını belirleyen poliç
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin istinaf başvurusunun kabulü ile, Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2024/1672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076728000)
 
 Dava, trafik kazasından kaynaklanan araç hasarı nedeniyle tazminat istemine ilişkindir.
 
@@ -154,6 +168,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davacı vekili tarafından yapıla
 
 ## İstanbul BAM 40. HD 2024/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140167100)
+
 Dava, trafik kazasından kaynaklanan hasar tazminatı ve ekspertiz ücreti istemine ilişkindir.
 
 …
@@ -166,6 +182,8 @@ Bilirkişi raporunda ekspertiz ücreti ödendiğinin ispata muhtaç olduğu, fat
 B-Davacı vekilinin istinaf başvurusunun kabulü ile, Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İzmir BAM 20. HD 2024/1620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106460200)
 
 Davalı vekili cevap dilekçesinde özetle; dava konusu kaza ile ilgili hasar dosyası açtıklarının ve zararı ödediklerini, fazlaya ilişkin taleplerinin piyasa gerçeklerinden uzak, fahiş olarak belirlenmesinden kaynaklı olup müvekkili şirketinin sorumluluğunda olmadığı, kabulünün mümkün olamadığını, trafik sigortası genel şartları’nın a.6.b maddesinde de belirtildiği üzere hak sahibinin kendi kusuruna denk gelen tazminatlar teminat dışında kaldığından kusur oranlarının tespiti için dosyanın Adli Tıp Trafik İhtisas Kurumuna sevk edilmesi gerektiğini, davacının gerçek zararının tespiti için bilirkişi incelemesi yapılmasını, dava tarihinden önce temerrüde düşürülmediklerinden dava tarihinden itibaren yasal faize hükmedilmesi gerektiğini, açıklanan nedenlerle davanın usulden ve esastan reddine, yargılama masrafları ve vekâlet ücretinin davacı tarafa yüklenmesine karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Trabzon BAM 4. HD 2021/1625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716681800)
+
 Davalı vekilinin cevap dilekçesi uzatım dilekçesi verdiği, yetkisizlik ve zamanaşımı itirazında bulunduğu görülmüş, ayrıca, bilirkişi raporlarına itiraz dilekçeleri sunduğu görülmüştür.
 
 …
@@ -105,6 +107,8 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 8. HD 2021/1577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695162700)
+
 6111 sayılı yasa ile müvekkili kurumun trafik kazalarından kaynaklanan zararlarda sorumluluğunun açıkça sınırlandırıldığını, müvekkili kurum tarafından davacının tedavisi için gerekli ödemeler( sağlık hizmet sunucuları tarafından fatura edilen tedavi giderleri) ödendiğinden müvekkili kurum yönünden davanın reddi gerektiğini, aksi düşüncede ise yerel mahkemece benimsenen aktüer raporunun hükme esas alınmasının mümkün olmadığını, SUT kapsamında uzaman bilirkişiden rapor alınması gerektiğini, tedavi giderlerinin belirsiz alacak davasına konu olamayacağını, davacının müvekkili kuruma davadan önce bir başvurusu bulunmadığından faiz başlangıç tarihinin ancak birleşen dava tarihi olan 07/03/2017 olabileceğini belirterek kararın kaldırılması istemiyle istinaf kanun yoluna başvurulmuştur.6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince, İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat isteğine ilişkindir.1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle, kazaya karışan ... plakalı otomobil uzun süreli olarak (36 ay süre ile) 17/06/2011 tarihli sözleşme ile davalı ... şirketi tarafından davalı ... AŞ'ye kiralanmış olup, davalı malik ... şirketinin kazada işleten sıfatı ile sorumluluğunun bulunmamasına, olay tarihini kapsayan geçerli bir trafik sigorta poliçesi mevcut olup işletenin işletenlik sıfatının kalkması sigorta poliçesinin geçerliliğini ortadan kaldırmayacağından; sigorta poliçesi ve poliçe nedeni ile davalı sigortanın sorumluluğunun (K.T.K.
 
@@ -119,6 +123,8 @@ A.Ş yönünden faiz başlangıç tarihi olarak kaza tarihine hükmedilmesi gere
 HÜKÜM: Yukarıda açıklanan gerekçelerle;1-İstanbul 5. Asliye Ticaret Mahkemesi'nin 03/04/2019 tarih ve 2013/243 Esas, 2019/330 Karar sayılı kararına karşı davalı ... AŞ vekili, davalı ... vekili ve davalı ... San. Tic. A.Ş. vekilinin tüm; davacı vekilinin sair istinaf itirazlarının yukarıda (1) nolu bentte açıklanan nedenlerle REDDİNE; davacı vekilinin istinaf itirazlarının (2),(3), (4 )ve (5 ) nolu bentlerde belirtilen nedenlerle KABULÜNE,2-İstinaf yasa yoluna başvuru sırasında davalı ... AŞ, davalı ... ve davalı ... San. Tic. A.Ş. tarafından peşin olarak yatırılan nıspi karar harçlarının talepleri halinde iş bu davalılara ayrı ayrı İADESİNE,3-İstinaf aşamasında davalı ... AŞ, davalı ... ve davalı ... San. Tic. A.Ş. tarafından yapılan diğer giderlerin ise takdiren üzerlerinde bırakılmasına,4-İncelemenin duruşmasız olarak yapılması nedeniyle vekalet ücreti takdirine YER OLMADIĞINA,5-İstanbul İstanbul 5. Asliye Ticaret Mahkemesi'nin 03/04/2019 tarih ve 2013/243 Esas, 2019/330 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686872500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -146,6 +152,8 @@ Davaya konu kazada davalı sürücünün %100 oranında kusurlu bulunması, dava
 davacılar ... ve ... ... yönünden hükmedilen manevi tazminat miktarının, kazanın oluş şekli, kaza tarihi, davacı ...’nın yaralanma derecesi, sürekli ve geçici iş göremezlik durumu, bakıcı ihtiyacı süresi, davacıların maruz kaldığı acı, elem, üzüntü, manevi tazminatın amacı, zenginleştirme ve fakirleştirme amacı taşımaması, ceza ve mamelek hukukuna ilişkin tazmin amacının güdülmemesi, 22.06.1966 tarih,... sayılı YİBK kararındaki kriterler, manevi tazminatın amacı ve ölçütleri gözetilerek tayin ve takdir edilmiş olması ve mahkemenin gerekçesine göre adı geçen davacılar lehine yerel mahkemece hükmedilen manevi tazminat miktarı makul bulunduğundan, davacılar vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair istinaf taleplerinin reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 9. HD 2021/1488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684959600)
 
 Dava, trafik kazasından kaynaklanan manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2008/4988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871360900)
+
 Davacı vekili, müvekkiline trafik sigortalı, davalılardan ...’ın maliki, ...’nın sürücüsü olduğu .... plakalı aracın,.... plakalı araçlara çarparak hasar verdiğini, hasar bedellerinin hak sahiplerine ödendiğini, sigortalı aracın alkollü ve ehliyetsiz sürücü tarafından kullanılması sonucu kazanın meydana gelmesi nedeniyle, 3. kişilere ödenen 10.000,00 YTL. tazminatın muhtelif tarihlerden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalı ... vekili, müvekkiline ait aracın, rızası ve bilgisi dışında ... tarafından alınarak kullanıldığı sırada kazanın meydana gelmiş olması nedeniyle, KTK’nun 107. maddesi uyarınca sorumluluklarının bulunmadığını belirterek davanın reddini savunmuştur.
@@ -37,6 +39,8 @@ Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlar�
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte yazılan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2008/4793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871112000)
 
 Davacılar vekili, davalıların ilgilisi bulunduğu aracın karıştığı kaza sonucunda müvekkillerinin murisi ... ...’nin vefat ettiğini ve müvekkillerinin destekten yoksun kaldıklarını açıklayarak, davacı eş ... için 1.000,00.YTL., çocuklar için 500,00.er YTL.olmak üzere toplam 2.000,00.YTL. maddi tazminatın, ayrıca davacı eş ... için 5.000,00.YTL. ve çocuklar için 3.000,00.er YTL.olmak üzere toplam 11.000,00.YTL. manevi tazminatın fazlaya ilişkin hakları saklı tutularak olay tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 

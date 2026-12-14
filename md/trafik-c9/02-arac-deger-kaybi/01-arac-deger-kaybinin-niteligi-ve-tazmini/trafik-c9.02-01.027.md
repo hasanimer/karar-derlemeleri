@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 31. HD 2023/461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882773100)
+
 Davalı vekili, dava dilekçesinde ileri sürülen hususları kabul etmediklerini, davacı tarafın talep ve istekleri sözleşmede belirtilen 5 yıllık süreden sonra yapıldığını ve zamanaşımına uğramış olduğunu, kesin teslim tarihinin 23.02.2014 tarihi olduğunu, bildirim tarihinin ise 05.04.2019 olduğunu, 2019 yılında kış döneminde yüksek binadan düşük kottaki depo ve idari ofis kısmın çatısına kar kütleleri düşmesi sonucunda 2 adet aşık kirişinin hasar gördüğünü, başka bölümden düşen kar kütlesinden firmalarının sorumlu olmadığını, diğer aşık kirişlerinde herhangi bir deformasyonun olmadığını belirterek davanın reddini istemiştir.
 
 …
@@ -42,6 +44,8 @@ Ankara 13. Asliye Ticaret Mahkemesi'nin 23/06/2021 gün ve 2019/265 Esas 2021/38
 
 ## İstanbul BAM 8. HD 2023/457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874030300)
+
 K A R A R Görülmekte olan dava; 01/07/2021 tarihinde davalıya ait ... plakalı araçla, davacıya ait ... plakalı aracın karıştığı trafik kazası neticesinde, hasarlanan davacıya ait araçta oluşan değer kaybı bedelinin tahsili istemiyle başlatılan icra takibine itirazın iptali istemine ilişkin olup, davacı vekili tarafından dava açan dilekçede; icra takibine itirazın iptali (-30.033,00 TL asıl alacak için başlatılan-) ile birlikte, müvekkilinin muhtemel zararlarının önlenmesi için davalının mal varlıklarına, müvekkil lehine 30.033,00-TL tutarında ihtiyati haciz işlenmesine karar verilmesi, isteminde bulunulmuştur.
 Davacı vekilinin ihtiyati haciz isteminin değerlendirilmesi neticesinde alınan 23/05/2022 tarihli ara kararla; yaklaşık ispat koşulunun sağlanmadığı gerekçesiyle, ihtiyati haciz isteminin reddine karar verilmiş, müteakip davacı vekilinin icra olunan 06/02/2023 tarihli duruşmada yeniden ihtiyati haciz isteminde bulunması üzerine mahkemece istemin daha sonra alınacak ara kararla değerlendirilmesine karar verilerek 07/02/2023 tarihinde alınan ara kararla; ihtiyati haciz talebine konu alacağın mevcudiyetinin yargılamayı gerektirdiği, yargılamanın devam ettiği, yaklaşık ispat koşulunun sağlanmadığı gerekçesiyle ihtiyati haciz isteminin reddine karar verilmiş, verilen ara karara karşı davacı vekili tarafından; görülmekte olan davada müvekkili yararına ihtiyati hacze hükmedilmesine ilişkin koşulların gerçekleştiği, bu nedenle ihtiyati haciz istemlerinin reddine karar verilmesinin usul ve yasaya aykırı olduğu belirtilerek, yasal süresi içerisinde istinaf yasa yoluna başvurulmuştur. Dava; trafik kazasında hasarlanan aracın değer kaybı bedelinin tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 İİK'nın 257.maddesinde "Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarının ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir" denmektedir. Dava konusu zarar haksız eylemden kaynaklandığından, tazminat haksız eylemin gerçekleştiği tarihte muaccel hale gelmektedir. (6098 sayılı TBK. m.117). Buradaki "muacceliyet" kavramı, alacaklı tarafından talep ve dava edilebilir hale gelmiş olma anlamındadır. Davacı vekili tarafından ihtiyati haciz isteminde bulunulmuş olup; bu aşamada, kusur oranının ve zarar miktarının tam olarak belirlenmesini beklemek hakkaniyet ile bağdaşmaz.
@@ -50,6 +54,8 @@ Diğer yandan, ileri sürülen alacak rehin ile temin edilmemiş olduğundan, pa
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin 07/02/2023 tarihli ara kararına karşı davacı vekilinin istinaf başvurusunun; yukarıda açıklanan nedenlerle kabulü ile ara kararın HMK'nın 353/1-a/6.maddesi hükmü gereğince kaldırılmasına …
 
 ## İzmir BAM 11. HD 2023/446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876305900)
 
 Davalı ... Sigorta A.Ş vekili, İstanbul Mahkemelerinin yetkili olduğunu, dosyada kusur incelemesi yapılmasının gerektiğini savunarak davanın reddini istemiştir.
 
@@ -71,6 +77,8 @@ Dava dilekçesinin birinci sayfasında, fazlaya ilişkin talep ve dava hakları 
 
 ## İstanbul BAM 9. HD 2023/441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881282200)
+
 Dava maddi hasarlı trafik kazası nedeniyle rehin alacaklısının karşı aracın sigorta şirketinden değer kaybı bedelini istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -84,6 +92,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A- Davacı vekilinin istin
 
 ## İzmir BAM 11. HD 2023/394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872216600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı sigortalı araç sürücüsü kazanın meydana gelmesinde tam ve asli kusurlu olduğu, davacının kusurunun bulunmadığı, araçta kaza nedeniyle 8.509,14-Euro hasar, 1.000,00-Euro değer kaybı zararının meydana geldiği, belirtilerek; davanın kabulüne karar verilmiştir.
 
 …
@@ -95,6 +105,8 @@ Davacı vekili istinafa cevap dilekçesi ile davalının istinaf başvurusunun r
 Davacının davasının KABULÜ ile hasar bedeli 8.509,14-Euro ile 1.000,00-Euro değer kaybı bedeli olmak üzere toplam 9.509,14 Euro tazminatın davalılar ... ve ...'dan kaza tarihi olan 29/12/2018, davalı ... Sigorta A.Ş.'den temerrüt tarihi olan 12/02/2019 tarihinden itibaren 3095 sayılı yasanın 4/a maddesi gereği işleyecek faizi ile birlikte fiili ödeme tarihindeki TCMB efektif satış kurunun TL karşılığının davalı ... Sigorta A.Ş. yönünden poliçe limiti olan 36.000,00-TL yi aşmamak kaydı ile davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine, …
 
 ## İstanbul BAM 12. HD 2023/392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892037500)
 
 Dava, ticari nitelikteki taşınmaz satışı kapsamında geç teslim nedeniyle (gecikme) kira tazminatı ve taşınmazda meydana gelen değer kaybının tahsili istemine ilişkindir.
 
@@ -111,6 +123,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacılar vekilinin istinaf başvurus
 
 ## İstanbul BAM 16. HD 2023/143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861307300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, toplanan delillere ve bilirkişi raporuna göre; dava konusu aracın 22/03/2013 tarihli fatura ile 81.723,74 TL karşılığında satışının yapıldığı, araçta meydana gelen şanzıman arızası nedeniyle 6502 Sayılı Kanunun 11.maddesine göre garanti kapsamında ücretsiz onarım yapılarak problemin çözülmeye çalışıldığı, aracın 7 kez yetkili servise götürüldüğü, 4 kez kavramasının, bir kez mekatronik, bir kez de kompe şanzımanın değiştirildiği, fakat arızanın halen devam ettiği, 6502 Sayılı Kanunun 56/3 maddesi ve 11.maddesinde yer alan seçimlik haklar gözetildiğinde, davacının aracın değiştirilmesini veya bedelinin iadesini isteme hakkı bulunduğu gerekçeleriyle davanın kabulüne, davaya konu aracın ayıpsız yenisiyle değiştirilmesine, bu mümkün olmadığı takdirde 81.800,00 TL'nin davalıya teslim tarihinden itibaren işleyecek avans faiziyle birlikte davacıya iadesi ile aracın davalıya iadesine karar verilmiş, kararı taraf vekilleri istinaf etmiştir.
 
 …
@@ -123,6 +137,8 @@ Ne var ki davacı aracı ikinci el olarak satın aldığından ve Yargıtay'ın 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin REDDİNE, 2-Davalı vekilinin istinaf talebinin KISMEN KABUL, KISMEN REDDİNE, 3-İstanbul 7. Asliye Ticaret Mahkemesinin 11/04/2017 gün, 2015/303E.-2017/274K. Sayılı kararın 6100 sayılı HMK 353/1-b-2-3 maddeleri gereğince KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2023/137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853379400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkiline ait .... plakalı ... tipli .... model araç ile ... tarihinde aracın motor yağının motor yerine turbo kısmına çekilmesi sebebinden kaynaklı üretim hatasının meydana geldiğini, müvekkilinin ise araçtaki üretim hatasının meydana geldiğini arıza sebebiyle aracı ... tarihinde davalı ...
 
@@ -148,6 +164,8 @@ Mahkemece davanın kabulü ile harçlandırılmış dava değeri olan 3.478,76 T
 
 ## İzmir BAM 11. HD 2023/35 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848716600)
+
 Davacı vekili 26.11.2019 tarihli bedel arttırım dilekçesi ile dava konusu hasar tazminatı miktarını 4.791,60 TL'ye, değer kaybı miktarını 117,78 TL'ye çıkartarak davalıdan dava tarihinden itibaren yasal faizi ile tahsilini istemiştir.
 
 …
@@ -166,6 +184,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 13. HD 2022/1936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843550900)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 24/10/2018 tarih ve 2015/1073 Esas - 2018/925 Karar sayılı kararı ile; "...Söz konusu motor anzasının, motorun arızalı parçalanmn değiştirilmesi ile giderilmesi yoluna gidilmemiş motor komple yeni motor montajı yapılarak arıza giderilmiş olduğundan kısmi değer kaybı söz konusudur.
 
 …
@@ -178,6 +198,8 @@ Davalı vekilince, davacı yanın aracın değiştirilmesi talebinden vazgeçere
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... ile davalı ...'nin değer kaybına yönelik istinaf başvurularının HMK'nın 352. maddesi gereğince USULDEN REDDİNE, 2-Davalı ...'nin sair istinaf sebeplerinin 6100 sayılı HMK'nın 353/1-b1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2022/1888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839044700)
 
 Davalı ... AŞ vekili cevap dilekçesinde özetle; ZMMS sigortacısının sorumluluğunun işletenin sorumluluğu esasına dayandığını, şirketin sorumluluğunun diğer davalının kusuru oranında olduğunu, meydana gelen kazada kusurun tamamının sigortalı aracın sürücüsüne ait olduğunun doğru olmadığını, trafik kazası tespit tutanağının tanzim edilmediğini, davacının kaza tarihinden itibaren faiz talebinin yerinde olmadığını, davacının ticari kazanç kaybı talebinin yasal dayanağı olmadığını, bu nedenlerle davanını reddini, yargılama giderleri ile vekalet ücretinin davacıya yükletilmesini talep etmiştir.
 

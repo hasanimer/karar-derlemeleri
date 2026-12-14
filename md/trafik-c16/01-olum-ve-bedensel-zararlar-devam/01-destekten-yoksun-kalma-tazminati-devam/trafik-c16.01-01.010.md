@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/1091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044170000)
+
 K A R A R Görülmekte olan trafik kazasına bağlı ölüm sebebiyle destekten yoksun kalma maddi tazminatı istemli davada, ilk derece mahkemesinin kararına karşı istinaf yasa yoluna başvurulması üzerine en son İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi tarafından istinaf incelemesi yapılarak; ilk derece mahkemesinin kararına karşı istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine karar verildiği, karara karşı temyiz yasa yoluna başvurulması üzerine ise Yargıtay 4. Hukuk Dairesi’nin 16/12/2021 gün 2021/24388-2021/10574 karar sayılı kararı ile ilk derece mahkemesinin kararının bozulmasına karar verildiği, müteakip ilk derece mahkemesince bozma kararı üzerine yapılan yargılama neticesinde verilen karara karşı yasa yoluna başvurulması üzerine dosyanın dairemize gönderildiği anlaşılmıştır.Ne var ki; Yargıtay 4.Hukuk Dairesi tarafından esastan temyiz incelemesi yapılması nedeniyle, müteakip ilk derece mahkemesinin kararına karşı başvurulacak yasa yolu temyiz yasa yolu olduğundan, dosyanın Yargıtay 4.Hukuk Dairesi'ne gönderilmek üzere ilk derece mahkemesine geri çevrilmesine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 9. HD 2024/916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041317500)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -52,6 +56,8 @@ Davalı . ..... A.Ş. vekilinin istinaf başvurusunun kabulü ile ......... Kara
 
 ## İstanbul BAM 9. HD 2024/798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040602700)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -62,6 +68,8 @@ Dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uz
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075254800)
 
 Sigorta AŞ tarafından ...’ya yapılan 80.000 TL destek tazminatı ödemesinin eş ...'nun vefatına istinaden mi yoksa ...'nun vefatına istinaden mi yapıldığının tespit edilemeden toplam teminatın 160.000 TL olacağından bahisle hesaplama yapılarak hüküm kurulduğunu belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava; trafik kazasından kaynaklanan yaralanma nedeniyle tazminat, destekten yoksun kalma tazminatı ve manevi tazminat istemlerine ilişkindir. 2918 sayılı Karayolları Trafik Kanunu (KTK) hükümlerine göre, trafik kaydı "işleteni" kesin olarak gösteren bir karine değilse de, onun kim olduğunu belirleyen güçlü bir kanıt niteliğindedir. Ancak, trafik kaydına rağmen işletenliğin üçüncü kişi üzerinde bulunmasını engelleyen bir yasa hükmü yoktur. Aynı Yasanın 3. maddesinde, "İşleten: Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehin gibi hallerde kiracı, ariyet veya rehin alan kişidir.
 Ancak, ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiği ve araç üzerinde fiili tasarrufu bulunduğu ispat edilirse, bu kimse işleten sayılır." şeklinde tanımlanmıştır. Aynı Kanun'un 85. maddesinde ise, "Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün ünvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen bilet ile işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar." hükmüne yer verilmiştir.
@@ -75,6 +83,8 @@ KTK'nin 109/2. maddesine göre "Motorlu araç kazalarından doğan maddi zararla
 
 ## İstanbul BAM 8. HD 2024/638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024533700)
+
 Sigorta A.Ş'nin müteveffa destek ...'nın kullandığı ... plakalı aracın zorunlu trafik sigortacısı olduğu, davacının babasının vefatı nedeniyle doğan 68.786,95-TL, annesinin vefatı nedeniyle doğan 68.700,75-TL zararı bulunduğu, müteveffa sürücüsü ...'nın kaza nedeniyle %65 kusurlu bulunduğu da göz önüne alındığında kusur indirimi nedeniyle de davalı ... Sigorta'nın sorumluluğunun baba desteği için 50.528,91-TL, anne desteği için 50.528,91-TL olduğu, davalılar ... ve ...şirketinin davacının gerçek maddi zararı olan 137.487,20-TL'den sorumlu oldukları, ... Sigorta tarafından her ne kadar limitin tükendiği savunulmuş ise de, maksimum kasko sigorta poliçesi nedeniyle -tahsilde tekerrür olmamak kaydı ile- müşterek ve müteselsil sorumlu sayıldığı, her ne kadar manevi tazminat talebinden de sorumlu tutulması talep edilmiş ise de, ...
 Sigorta şirketinin kasko poliçesi nedeniyle manevi tazminat davasından sorumluluğu bulunmadığı, kazanın oluş şekli, tarafların kusur oranları, davacının yaşı, anne ve babasının kaybından kaynaklanacak elem, keder, kaza sonrası süreç, her iki tarafın da ekonomik durumları sosyal statüleri de değerlendirildiğinde manevi tazminat talebinin kısmen kabulü gerektiği kanaati ile; "1-Davanın maddi tazminat davası yönünden KABULÜNE, a)Davalılar ... San. Tic. Limited Şirketi ve ... 137.487,20TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile Davalı ... Sigorta A.ş. Yönünden ise TAHSİLDE TEKERRÜRE SEBEBİYET VERİLMEMEK KAYDI İLE 137.487,20TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsil tahsili ile davacıya ödenmesine, b)Maddi tazminat davasının; - Müteveffa baba ...'dan kaynaklanan destek tazminatı yönünden davalı ... Sigorta A.ş. Yönünden kısmen kabulü ile 18.258,04TL'sının 27/05/2011 tarihinden itibaren, -... Sigorta A.ş.
 Yönünden ise 50.528,91TL'sının 29/09/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte, -Müteveffa annesi ...'dan kaynaklı destek tazminatı yönünden 18.171,84TL maddi tazminatın 13/05/2011 tarihinden itibaren yasal faizi ile birlikte ... Sigorta A.ş.
@@ -84,6 +94,8 @@ Yönünden ise 50.528,91TL'sının 29/09/2017 tarihinden itibaren işleyecek yas
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Bakırköy 5. Asliye Ticaret Mahkemesi'nin 02/03/2020 tarih ve 2017/872 Esas - 2020/160 Karar sayılı kararına karşı davalı ... Sigorta A.Ş vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032659600)
 
 Davalı sigorta şirketi vekili, davalı sigorta şirketinin sorumluluğunun sigortalının kusuru ve poliçe limiti ile sınırlı olduğunu, kusur konusunda Adli Tıp Kurumundan rapor alınması gerektiğini, destekten yoksun kalma iddiasının ispatlanmasını, Sosyal Güvenlik Kurumu tarafından davacılara gelir bağlanıp bağlanmadığının araştırılmasını, hatır taşıması nedeniyle tazminatta indirim yapılmasını, müteveffanın emniyet kemeri takıp takmadığının ve müterafik kusuru bulunup bulunmadığının tespitini, dava konusu olayda uygulanması gereken faizin yasal faiz olduğunu belirterek davanın reddini savunmuştur.
 
@@ -129,6 +141,8 @@ YHGK., 22.2.2012 gün 2011/17-787 esas, 2012/92 karar; YHGK., 16.01.2013 gün, 2
 Davacılar vekilinin istinaf başvurusunun açıklanan sebeplerle KABULÜ ile Yerel Mahkeme kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2024/512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017268100)
 
 Bilirkişiler tarafından düzenlenen raporda, yönetimindeki ... plakalı otomobille seyir halinde iken aracın hızını yol, hava ve trafik koşullarına göre ayarlamayan, yorgun, dalgın araç kullanan, yoldan, havadan, trafikten ve araçtan kaynaklanan herhangi bir neden bulunmamasına karşın direksiyon hakimiyetini kaybederek aracı şeridinde tutamayan davacı sürücü ... %100 oranında tam kusurlu olduğu belirtilmiş, böylece davacı sürücü Mukadder Karalar'ın yönetimindeki otomobil ile davacının desteği ölen ... kaza sırasındaki konumları ve adı geçen davacı sürücünün davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranının yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgulara dayanan, yeterli gerekçeyi de taşıyan bilirkişilerin raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı kabul edilmiştir.
 Somut olayda tartışılması gereken hukuki sorun; davacının tam kusuruyla neden olduğu trafik kazasında ölen kişinin, desteğinden yoksun kalması nedeniyle, ...nın destekten yoksun kalma tazminatından sorumlu olup olmadığına ilişkindir. 2918 sayılı Karayolları Trafik Kanununun (KTK) 91'inci maddesinin, 1'inci fıkrası uyarınca, işletenlerin, bu Kanunun 85'inci maddesinin 1'inci fıkrasına göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur.

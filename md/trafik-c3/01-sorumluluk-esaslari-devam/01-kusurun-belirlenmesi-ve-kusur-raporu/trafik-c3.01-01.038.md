@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882330800)
+
 Davacı vekili dava dilekçesinde; 30/04/2016 tarihinde müteveffa ... sevk ve idaresindeki... plakalı araç ile dava dışı ... sevk ve idaresindeki ... plakalı aracın yapmış oldukları kaza neticesinde, müvekkilinin desteği ...'un vefat ettiğini, kazaya ilişkin Fethiye Cumhuriyet Başsavcılığının 2016/4775 sayılı dosyası ile soruşturma açıldığını, kazaya sebebiyet veren ... plakalı aracın ZMMS poliçesinin davalı sigorta şirketi tarafından yapıldığını, müvekkili adına ilgili evrak ve belgelerle destekten yoksun kalma tazminatının alınabilmesi için sigortaya başvurulduğunu, ... numaralı hasar dosyası oluşturulduğunu, ancak eksik bir ödeme yapıldığını ve davanın açılmasına sebebiyet verildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik müteveffanın eşi ... için 3.500 TL destekten yoksun kalma tazminatının davalıdan tahsiline, davalıya başvuru tarihini takip eden 8 iş günü sonrası temerrüt tarihi olduğundan, bu tarihlerden itibaren ticari temerrüt faizine hükmedilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; müvekkil şirketin ancak gerçek zararı ödemekle yükümlü olup, işbu dava açılmadan evvel müvekkil şirket tarafından aktüer hesabı yapıldığını ve ...'a 50.000,00 TL maddi tazminatın 18/08/2016 tarihinde ödendiğini, aktüer hesabının doğru veriler çerçevesinde hesaplandığını, müvekkil şirketin üzerine düşen tüm sorumluluğu yerine getirdiğini, bakiye zararın bulunmadığını, dilekçe ekinde sunulan ibraname, mutabakatname, feragatname ve makbuz başlıklı belgeden anlaşılacağı üzere yapılan aktüer hesabının davacı tarafından hasar aşamasında şirkete ibraz edilen belgeler ışığında yapıldığını ve ibra alındığını belirterek davanın reddini istemiştir.
@@ -45,6 +47,8 @@ Hükme esas alınan kusur raporunda, ... plakalı motosiklet sürücüsü davac�
 Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Gaziantep BAM 17. HD 2023/526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900797800)
 
 Davalı Sigorta vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, başvuranın talep etmiş olduğu zararın Güvence Hesabının sorumluluğuna girip girmediğinin tespiti ve ilgili yerlerden gerekli raporların alınması gerektiğini belirterek davanın reddini talep etmiştir.
 
@@ -86,6 +90,8 @@ Davalı vekilinin istinaf talebinin KABULÜ ile ... .... Asliye Ticaret Mahkemes
 
 ## Ankara BAM 26. HD 2023/491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939597900)
+
 Davacı vekili dava dilekçesinde özetle; 15.02.2018 tarihinde, davacının sevk ve idaresindeki ... plakalı araca davalıya Zorunlu Mali Mesuliyet Sigortası ile sigortalı ... plakalı aracın çarpması sonucu meydana gelen trafik kazasında davacının ağır şekilde yaralandığını ve malul kaldığını, davalıya 25.04.2018 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek, fazlaya ilişkin hakları saklı kalmak üzere 100,00 TL geçici, 3.650,00 TL sürekli iş göremezlik tazminatı olmak üzere toplam 3.750,00 TL maddi tazminatın 25.04.2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 26.11.2020 tarihli dilekçesi ile geçici iş göremezlik tazminatını 8.705.46 TL’ye, sürekli iş göremezlik tazminatını 36.184,00 TL’ye yükseltmiştir.
 
 Davalı sigorta şirketi vekili cevap dilekçesinde özetle; dava açılmadan önce sigorta şirketine usulüne uygun başvuru yapılmadığından davanın dava şartı yokluğundan reddi gerektiğini, kazaya karışan ... plakalı aracın 28.07.2017-28.07.2018 tarihleri arasında Zorunlu Mali Mesuliyet Sigortasının davalı sigorta şirketi tarafından yapıldığını, kaza nedeni ile doğan zarardan davalı şirketin poliçe limiti ile sınırlı olarak ve sigortalısının kusuru oranında sorumlu olduğunu, kusur durumunun ve davacı tarafın yaralanmasına ilişkin maluliyet durumunun yürürlükteki mevzuata uygun olarak ATK’dan alınacak rapor ile belirlenmesi gerektiğini, zarar hesabının TRH 2010 yaşam tablosu ve 1.8 teknik faize göre yapılmasını, geçici iş göremezlik isteminin teminat dışı olup bu zarardan SGK’nın sorumlu olduğunu, usulüne uygun temerrüt oluşmadığından davalı şirketin yalnızca dava tarihinden itibaren yasal faizden sorumlu olabileceğini belirterek davanın reddini savunmuştur.
@@ -110,6 +116,8 @@ dışında şerit değiştirmeleri veya iki şeridi birden kullanmaları yasakt�
 Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2023/490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939605500)
 
 Davacı vekili dava dilekçesinde özetle; 25.05.2011 tarihinde, davacının sevk ve idaresindeki ... plakalı motosiklete davalıya Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı ... plakalı aracın çarpması sonucu meydana gelen trafik kazasında davacının ağır şekilde yaralandığını ve malul kaldığını, davalıya 02.05.2017 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek, HMK’nın 107 maddesi gereğince fazlaya ilişkin hakları saklı kalmak üzere 200,00 TL geçici, 3.000,00 TL sürekli iş göremezlik tazminatı olmak üzere toplam 3.200,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 01.06.2020 tarihli dilekçesi ile geçici iş göremezlik tazminatını 7.325,83 TL’ye, sürekli iş göremezlik tazminatını 13.901,55 TL’ye yükseltmiştir.
 
@@ -136,6 +144,8 @@ Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kan
 
 ## İstanbul BAM 8. HD 2023/475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879628600)
+
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -145,6 +155,8 @@ Zira ödeme yapılıp yapılmayacağı, ödeme yapılacaksa miktarı tespit edil
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Bursa BAM 13. HD 2023/468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879517600)
 
 Davalılar ... ve Lima Lojistik vekili cevap dilekçesinde, dava konusu kazanın meydana gelmesinde, müvekkilinin herhangi bir ihmali, kural ihlali ve en nihayetinde kusuru bulunmadığını, kazanın gerçekleşmesinde asli ve tek kusurlu olan tarafın davacı taraf olduğunu, davacı yana ait aracı kullanmakta olan Nagihan Dikgöz kazanın gerçekleştiği kavşağa yaklaşırken hızını düşürmediğini, tedbirli bir şekilde geçiş yapmadığını, davacı tarafından dosyaya sunulan Bursa ve 5. Sulh Hukuk Mahkemesi 2018/91 D.İş sayılı dosyasından alınmış olan bilirkişi raporunun huzurdaki dava bakımından delil niteliği bulunmadığını beyanla açılan davanın reddine karar verilmesini talep etmiştir.
 
@@ -166,6 +178,8 @@ Davalılar ... ve Lima Lojistik vekili ile davalı Anadolu Anonim Türk Sigorta 
 
 ## Ankara BAM 26. HD 2023/460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915219700)
+
 Davacı vekili ,03.03.2017 tarihinde davalılardan ... Sigorta AŞ’ne Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı ... Oto.San.Tic.
 
 …
@@ -186,6 +200,8 @@ aracın aniden önüne çıktığını, frene basamadan aracın sol ön kısmın
 Trafik yoğun olduğu için ortadaki sarı çizgi üzerinden yavaş ilerliyordum, bu suretle duran araçların arasından ... plakalı araç aniden önüme çıktı, frene basamadım yer ıslak ve kaygandı aracın sol ön tarafına çarptım, çarpmanın etkisiyle seyir halindeki karşı şeride geçtim sağ ayağım ... plakalı araçla motorsiklet arasında kaldı, 112 ile hastaneye gittim sağ ayağımın kırılmış, kasıt yoktur, şikayetçi değilim uzlaşmak isterim “şeklinde beyanda bulunduğundan ve hükme esas bilirkişi raporuna davalı işleten ve sürücü vekili tarafından itiraz edildiğinden davacının hazırlık ifadesi, hava ve yol durumu davacı ve davalının bulunduğu şeritler, hızları, çarpışma noktası, davacının yaralanması durumu gibi hususlar ile davalıların itirazlarının da değerlendirilmesi amacıyla Ankara Cumhuriyet Başsavcılığının ilgili hazırlık dosyası da istenip dosyaya eklenerek İTÜ veya Karayolları Fen Heyeti gibi kurumlardan sürücülerin kusur oranları konusunda ayrıntılı ve denetime elverişli rapor alınarak sonucuna göre karar verilmesi gerekirken eksik incelemeye dayalı hüküm tesisi doğru görülmemiştir.
 
 ## İstanbul BAM 8. HD 2023/457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874030300)
 
 K A R A R Görülmekte olan dava; 01/07/2021 tarihinde davalıya ait ... plakalı araçla, davacıya ait ... plakalı aracın karıştığı trafik kazası neticesinde, hasarlanan davacıya ait araçta oluşan değer kaybı bedelinin tahsili istemiyle başlatılan icra takibine itirazın iptali istemine ilişkin olup, davacı vekili tarafından dava açan dilekçede; icra takibine itirazın iptali (-30.033,00 TL asıl alacak için başlatılan-) ile birlikte, müvekkilinin muhtemel zararlarının önlenmesi için davalının mal varlıklarına, müvekkil lehine 30.033,00-TL tutarında ihtiyati haciz işlenmesine karar verilmesi, isteminde bulunulmuştur.
 Davacı vekilinin ihtiyati haciz isteminin değerlendirilmesi neticesinde alınan 23/05/2022 tarihli ara kararla; yaklaşık ispat koşulunun sağlanmadığı gerekçesiyle, ihtiyati haciz isteminin reddine karar verilmiş, müteakip davacı vekilinin icra olunan 06/02/2023 tarihli duruşmada yeniden ihtiyati haciz isteminde bulunması üzerine mahkemece istemin daha sonra alınacak ara kararla değerlendirilmesine karar verilerek 07/02/2023 tarihinde alınan ara kararla; ihtiyati haciz talebine konu alacağın mevcudiyetinin yargılamayı gerektirdiği, yargılamanın devam ettiği, yaklaşık ispat koşulunun sağlanmadığı gerekçesiyle ihtiyati haciz isteminin reddine karar verilmiş, verilen ara karara karşı davacı vekili tarafından; görülmekte olan davada müvekkili yararına ihtiyati hacze hükmedilmesine ilişkin koşulların gerçekleştiği, bu nedenle ihtiyati haciz istemlerinin reddine karar verilmesinin usul ve yasaya aykırı olduğu belirtilerek, yasal süresi içerisinde istinaf yasa yoluna başvurulmuştur. Dava; trafik kazasında hasarlanan aracın değer kaybı bedelinin tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.

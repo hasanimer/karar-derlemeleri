@@ -64,6 +64,8 @@ Davacı vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca
 
 ## İstanbul BAM 9. HD 2026/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202977600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin sevk ve idaresinde bulunan ...plakalı araçla davalı ...tarafından sevk ve idare edilen ... plakalı aracın karıştığı trafik kazası sonucunda müvekkiline ait aracın ciddi bir hasar aldığını, bu kaza nedeniyle aracın bir ay kadar serviste kaldığını, bu süre boyunca kullanılamadığı ve başka bir araç kiralanmak durumunda kalındığını, tacir olan müvekkilinin işlerinde kullandığı bu aracı uzun süre kullanamadığı için ayrıca mağdur olduğunu ve kira parası ödeyerek zarara uğradığını, ayrıca müvekkiline ait araçta kaza sonrası ciddi bir değer kaybı bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkiline ait araçta meydana gelen değer kaybı ile aracın tamir süresince kullanılamaması nedeni ile yapılan masraflar için şimdilik toplam 32.869 TL’nin davalılardan alınmasına karar verilmesini talep ve dava etmiştir. Davalı ...
 
 …
@@ -100,6 +102,8 @@ ZMMS Genel Şartları C-8 maddesine göre ve 2918 sayılı KTK'nın 109/4. madde
 
 ## Ankara BAM 35. HD 2026/789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209143500)
+
 Davalı vekili cevap dilekçesinde, kazanın gerçekleştiği tarihte müvekkilinin aracını, araç üzerinde ekonomik, hukuki ve fiili hiçbir hakimiyeti kalmayacak şekilde uzun süreli olarak ... Reklam Oto Kiralama Otomotiv Tur.
 
 …
@@ -119,6 +123,8 @@ Davalı ... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-
 
 ## İstanbul BAM 3. HD 2026/773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202946100)
+
 Davalı vekili cevap dilekçesinde; Hasar bedeli hesaplamasında hesap tarihi değil kaza tarihindeki işçilik ve yedek parça değerlerinin esas alınmasının gerektiğini, 1 Haziran 2015 tarihinde uygulamaya giren trafik sigortası genel şartları, hasarlı araçların onarımında orijinal yedek parça yerine eşdeğer parça kullanımına izin verdiğini, son yasal değişiklikle de Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sorumluluk Sigortası Genel şartları,m. B.2/ 2.1’de eşdeğer parça ile onarım yapılabileceğinin düzenlendiğini, …
 
 Müvekkili şirketin sorumluluğunun, kaza tarihini itibari ile benzer hasarlardaki onarım uygulamasına göre, eşdeğer veya ömrünü tamamlamış araçlar mevzuatı kapsamındaki parça bedelleri ile sınırlı olduğunu, Trafik Sigortası Genel Şartları b.2. Tazminat Ve Giderlerin Ödenmesi başlığı altında;“hasar halinde, hasar gören parça, onarımı mümkün değilse veya eşdeğer parça veya ömrünü tamam- lamış araçlar mevzuatı kapsamındaki araçlardan elde edilen orijinal parça ile değişimine imkân yok ise orijinali ile değiştirilir.” açıklamasının bulunduğunu, …
@@ -130,6 +136,8 @@ ZMMS Genel Şartları b.2 3 fıkra gereğince orijinal parça yerine “Ömrün�
 Açıklanan nedenlerle, davacının vekilinin istinaf başvurusunun HMK'nın 353/1-a-6 maddesi uyarınca kabulü ile kararın kaldırılmasına …
 
 ## Ankara BAM 26. HD 2026/754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208830800)
 
 Davalı ... Sigorta AŞ vekili, cevap dilekçesinde; Dava konusu trafik kazasına karışan aracın davalı şirkete Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet (Trafik) Poliçesi ile sigortalı olduğunu ve sorumluluklarının da sigortalı araç sürücüsünün kusuru oranında 100.000,00 TL poliçe limiti ile sınırlı olduğu, ... no'lu dosya kapsamında alınan ekspertiz raporu neticesinde davacı ...'e 09.11.2022 tarihinde 100.000,00 TL hasar tazminatının ödendiğini ve sorumluluklarının kalmadığını savunarak davanın reddini istemiştir.
 
@@ -167,6 +175,8 @@ Taraf vekillerinin istinaf başvurusunun kabulü ile .. Asliye Ticaret Mahkemesi
 
 ## Adana BAM 9. HD 2026/733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203606700)
+
 Davacı vekili dava dilekçesinde özetle; davacı davalıya ait ... plakalı aracın ... dönemi ZMM sigortacısı olduğunu, ... tarihinde 2,35 promil alkollü sürücü ... idaresindeki sigortalı aracın karıştığı kaza sonucu birden fazla kişinin yaralandığını, kazada sigortalı araç sürücüsü tam kusurlu ve Adli Tıp Kurumu ... Grup Başkanlığı Kimya İhtisas Dairesi tarafından düzenlenen ... tarihli rapora göre kaza sırasında 235 mg/dl alkollü olduğunu, davacı sigortacının kaza nedeniyle maluliyete uğrayan ... isimli kişiye 19.527,00.TL ödeme yaptığını, bu kişinin ... Asliye Hukuk Mahkemesine açtığı ... esas sayılı dava sonucunda hükme konu tutar ...
 
 …
@@ -201,6 +211,8 @@ Benimsenen bilirkişi raporunda Yargıtay içtihatlarına uygun şekilde yapıla
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Diyarbakır BAM 6. HD 2026/682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207244500)
 
 İlk Derece Mahkemesince yapılan yargılama sonucunda; davalı tarafın davaya cevap dilekçesi ile süresi içinde zamanaşımı def'inde bulunduğu, davacının üçüncü kişiye ödeme yaptığı tarihten itibaren 2 yıl içinde sigortalısına rücu etmesi gerektiği, iki yıllık rücu zamanaşımı süresi ödemenin yapıldığı ..... tarihinden başlamakta olup, söz konusu tarih üzerinden 2 yıl içinde, ..... tarihinde icra takibinin açıldığı, icra takip tarihi olan ..... tarihinde zamanaşımı süresinin kesildiği, icra takibi borçlunun itirazı ile durduğundan, davacının en geç takip tarihinden itibaren 2 yıl içinde alacak veya itirazın iptali davası açması gerektiği, buna göre davacının dava açmak için son gününün ..... olduğu, davacının arabulucuya başvurduğu, sürecin ..... tarihinde başladığı, son tutanağın ..... tarihinde düzenlendiği, yani ara buluculuk sürecinin 52 gün sürdüğü, buna göre davacının işbu davayı açmak için son gününün ..... + 52 gün = ..... tarihi olduğu, oysa işbu davanın ..... tarihinde açıldığı, her ne kadar icra dosyasında borçlunun itiraz evrakı, davacıya tebliğ edilmemiş ise de itirazın iptali davası açmak için hak düşürücü sürenin başlamamasının, özel kanunda düzenlenen zamanaşımı
 süresinin işlemesine engel olmadığı gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiştir.

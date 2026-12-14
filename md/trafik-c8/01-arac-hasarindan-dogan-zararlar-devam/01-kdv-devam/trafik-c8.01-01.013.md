@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2022/228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724498900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, bilirkişi raporu, hasar dosyası, sigorta poliçesi, TRAMER kayıtları, ekspertiz raporu dikkate alındığında, davacıya ait ... plakalı aracın meydana gelen trafik kazasında kusursuz olduğu, sürücüsü ...'nin yönetiminde ... plakalı otomobilin 2918 sayılı 56/1-c mad %100 oranında kusurlu olduğu gerekçesiyle davanın kabulü ile, 9.000,00 TL hasar bedeli ve 10,00 TL değer kaybı alacağı olmak üzere toplam 9.010,00 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınıp davacıya verilmesine karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Ne var ki, mahkemece hükme esas alınan bilirkişi raporunda hasar bedeli KDV d
 Davalı vekilinin istinaf başvurusunun KABULÜ ile İzmir 4. Asliye Ticaret Mahkemesi'nin 27.06.2017 tarih 2017/332 Esas 2018/787 Karar sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2022/217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746435300)
 
 Dava, sigortacı davacının ZMSS poliçesi nedeniyle 3'üncü kişiye yaptığı ödemenin, sigortalıdan rücuen tahsiline yönelik itirazın iptali istemine ilişkindir.
 
@@ -51,6 +55,8 @@ Olayın sigortalının ihbar ettiği şekilde değil de sigortacının iddia ett
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davacı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Kayseri BAM 3. HD 2022/143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720746000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesince yapılan yargılama sonucunda; açılan davanın kısmen kabulü ile; 24.709,20 TL araç hasar bedeline ilişkin maddi tazminatının temerrüt tarihi olan 09/05/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Sigorta A.Ş.'den alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine dair karar verildiği görülmüştür.
 
@@ -101,6 +107,8 @@ Davalı ... ... A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf başvur
 
 ## İstanbul BAM 9. HD 2021/2000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711111400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -118,6 +126,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davacı ve davalı vekil
 
 ## İzmir BAM 11. HD 2021/1368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699974000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, alınan iki rapordaki kusura ilişkin tespitler çelişkili olduğundan, Karayolları Fen Heyetinden alınan bilirkişi raporu alındığı, bu raporda çelişki giderilerek araç sürücüsünün % 100 kusurlu olduğu, davacı aracında 12.350,00.TL hasar ile 4.000,00.TL değer kaybı tespit edildiği, bilirkişi raporunda KDV 'siz olarak toplam zararın 16.350,00.TL hesaplandığı, KDV hesaplanmamış ise de, davacı tarafça raporu itiraz edilmediğinden hükme esas alındığı gerekçesi ile davanın kısmen kabulüne, 16.350,00.TL tazminatın davalıdan tahsiline, bu tutarın 8.000,00.TL 'lik kısmına 09.06.2016 tarihinden itibaren, geriye kalan kısmına 01.03.2017 tarihinden itibaren yasal faiz uygulanmasına, fazlaya ilişkin istemin reddine karar verilmiştir.
 
 …
@@ -131,11 +141,15 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 40. HD 2021/1192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687135200)
+
 Sigorta AŞ'nin ZMS sigortacısı, davalı ...'nın maliki ve davalı ...'in sürücüsü olduğu ... plakalı araç ile davacının maliki olduğu ... plakalı aracın kaza yapması neticesinde, davacıya ait aracın kaza sonucu hasarlanması nedeniyle toplam hasar miktarının KDV dahil 7.049,44 TL olduğunun tespit edildiği; kazanın meydana gelmesinde davalı sürücü ...'in %100 oranında tam kusurlu olduğu; 06/01/2014 kaza tarihi itibariyle davacıya ait 2013 model ... marka aracın, hasarsız 2. el piyasa değerinin 36.000,00 TL olduğu, aracın kaza nedeniyle onarım görmesinden sonraki 2. el piyasa rayiç değerinin ise 30.000,00 TL bu durumda, araçtaki değer kaybının 6.000,00 TL olduğu; aracın toplam onarım süresinin 15 gün olduğu ve kaza tarihi itibarıyla günlük 75.000,00 TL kiralama bedeli nedeniyle toplam 1.125,00 TL kazanç kaybının oluştuğu mütalaa edilmiştir. Bilirkişi raporunun yapılan incelemesinde, raporun, HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, dosyadaki bilgi ve belgelerle uyumlu, denetim ve hüküm kurmaya elverişli olduğu kanısına varılmıştır. Bu nedenle de, davacı vekili ile davalı ...'nın istinaf başvurularındaki iddia ve itirazlar yerinde görülmemiştir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile davalı ...'nın istinaf başvurularının HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İzmir BAM 11. HD 2021/1003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677637800)
 
 Davalı vekili, meydana gelen kaza neticesinde tespit edilen hasar bedeli olan 8.794,00 TL'nin hasar miktarı olarak davacının 12.08.2015 tarihli vekaletname ile yetkilendirdiği kişiye 13.10.2015 tarihinde ödendiğini, müvekkili şirketin sorumluluğunun kalmadığını, Dairemizin kaldırma kararından sonra alınan bilirkişi raporunda Almanya'da yapılan onarım ile ilgili herhangi bir gerekçe sunulmadığı, bilirkişi raporları arasındaki çelişkilerin giderilmesi için yeniden inceleme yapılmamasının hatalı olduğunu, Almanya'da yapılan onarıma ilişkin olarak dosyaya sunulan 16.11.2015 tarihli belgede değiştirildiği beyan edilen parçaların referans numaralarının bildirilmediğini, bu parçalara ait fotoğrafların da bulunmadığını, aracın davacıya Türkiye'deki yetkili servisten tüm kontroller yapıldıktan sonra teslim edildiğini, davacının aracını servisten alırken herhangi bir ihtirazi kaydının bulunmadığını, davacıya ait aracın eski hasar kayıtlarının irdelenmediğini, reddedilen kısım açısından müvekkili şirket yararına vekalet ücretine hükmedilmemesinin ve yargılama giderlerinin kabul/red oranına göre dağıtılmamasının hatalı olduğunu, zira hasar dosyası içerisinde ödeme dekontunun mevcut olduğunu
 savunarak kararın kaldırılmasını talep etmiştir.
@@ -150,6 +164,8 @@ Mahkemece Makina Mühendisi ve Trafik Uzmanı bilirkişiden alınan 02.01.2020 t
 ön tamponu kapsayan, çekme silindiri, kapatma parçası, dirsek parçası, T parçası, hortum, ön tampon, kılavuz profil ve havalandırma menfezi ile tampon sökme, takma ve boyama işleri ile yedek parçaların davacıya ait otomobilde dava konusu kaza nedeniyle oluşan hasarlarla ilintili olduğunun belirtildiği anlaşılmakla; taraf vekillerinin kusur oranına ve davalı vekilinin Almanya'da yapılan onarım bedelinden müvekkilinin sorumlu olmadığına ilişkin istinaf sebepleri yerinde görülmemiştir.
 
 ## İstanbul BAM 40. HD 2021/196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633219700)
 
 Dava maddi hasarlı trafik kazasından kaynaklanan değer kaybı istemine ilişkindir.
 
@@ -166,6 +182,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-... ... vekilinin istinaf
 
 ## İstanbul BAM 9. HD 2020/3883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612853300)
+
 Dava, trafik kazası nedeniyle davacıya ait araçta meydana gelen hasar, değer kaybı ve kazanç kaybının kazaya sebebiyet verdiği iddia edilen araçların işletenleri ve bu araçların sorumluluk sigortacılarından tahsili istemine istemine ilişkindir.
 
 Kaza tespit tutanağına göre 19/08/2012 günü saat 01:00 sularında D-100 kuzey yolu istikametinde Merter Zeytinburnu otobüs durağı mevki önlerinde ... - ... - ... - ... - ... plaka sayılı beş aracın karışmış oldukları çoklu araç çarpışmasında maddi hasarlı trafik kazası meydana gelmiştir. Olayda sürücüsü tespit edilememiş olan ... plaka sayılı araç sürücüsün sağ şeritten sola doğru makas atarak sol şeritte seyir halinde olan davacıya ait ... plakalı araç ile orta şeritte seyir halindeki ... plakalı aracın arasına girerek geçmek istemiş önce sol şeritteki davacıya ait ... plakalı aracın sağ ön yan tarafına çarpmış ve sonra da orta şeritte seyir halindeki ... plaka sayılı aracın sol arka ve sol arka çamurluk yan tarafına çarpmış olduğu, bu esnada davacıya ait ... plakalı aracın sol şeritten çarpılmanın etkisi ile orta şeride tecavüz ettiği bu sefer orta şeritte aynı istikamette seyir halindeki ... plakalı aracın sol ön çamurluk kısmı ile davacının aracına sağ arka ve sağ arka yan tarafına çarptığı, davacının ... plakalı aracın ön tampon kısmından orta bariyerlere çarparak durduğu ve hasar gördüğü;
@@ -179,10 +197,14 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 3. HD 2020/2039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619910900)
+
 Mahkeme tarafından dosya içine 03.06.2017 Tarihli rapor itiraz üzerine 09.04.2018 tarihli ek rapor alınmıştır.Alınan teknik rapor uyarınca faturanın sözleşmenin 5. Maddesine dayanılarak hazırlandığı ancak davaya konu edilen faturada gösterilen KDV dahil 20.093,32 TL bedelin oluşumuna ait ayrıntılı hesaplamanın hazırlanacağının asıl raporda bildirilmesi üzerine davalı kurum tarafından ilgili belgeler dosyaya sunulmuş bu defa ek raporda sunulan belgelerin davacı şirkete fatura edilen 20.093,32 TL bedele açıklık getirmediği belirtilmiştir. Davalı şirket tarafından faturanın dayanağı açıklanamamıştır. Davalı tedarikçi firma sözleşmede olmayan bir açıklama ile fatura düzenlemiş olmakla dayanağını açıklamak yani neye istinaden fatura düzenlendiği belirtmek zorunda olduğundan ispat külfeti de kendi üzerindedir. Davacı şirketin TTK 21/2 maddesi uyarınca yerleşik Yargıtay İçtihatlarına göre 8 günlük itiraz süresi kanuni karine olup bu süre geçse dahi karşı tarafın faturanın içeriğine karşı dava hakları saklı olduğundan, faturanın içeriğini ispat külfeti halen düzenleyen tarafa ait olmaktadır.
 Davacı şirket tarafından sözleşmenin ihtarname ile uzatılmayacağının bildirilmesi üzerine, dayanağı açıklanamayan faturanın güvence hesabından tahsil edilmesi, dayanığının ispatlanamaması nedeniyle mahkeme tarafından verilen karar usulüne uygun olduğundan davalı vekilinin istinaf talebinin HMK 353/1-b-1 maddesi uyarınca reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 3. HD 2020/1818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615784100)
 
 Dava, ayıplı ifa nedeniyle tazminat talebine ilişkindir.
 

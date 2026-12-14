@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 4. HD 2023/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882796500)
+
 Davacı vekili dava dilekçesinde özetle;
 19/06/2013 günü saat 15:15 sularında müteveffa ...'nın davalı ...'un kullandığını ve diğer davalı ...'un maliki bulunduğu, davalı ... tarafından sigortalı bulunan ... plakalı araçtan inerek şakalaşmak amacıyla aracın kaputunun üzerine oturduğunu ancak davalının tüm tehlikesine karşın aracı hareket ettirerek direksiyonu sağa kırmasının ardından ...'nın düşerek kafasını yere çarpması sonucu beyinsel travma nedeniyle hayatını kaybettiğini, bunun üzerine davalı ... hakkında "bilinçli taksirle ölüme neden olma" suçundan Kula Asliye Ceza Mahkemesi'nin 2013/124 Esas sayılı dosyasından dava açıldığını ve davada karar aşamasına gelindiğini, fazlaya ilişkin hakları saklı kalmak üzere 6100 sayılı Kanun'un 107. maddesi uyarınca ölümlü trafik kazası nedeniyle belirlenecek destekten yoksun kalma tazminatının sürücü ve araç maliki yönünden olay tarihinden, davalı sigorta yönünden ise temerrüt tarihinden itibaren işletilecek faiz ile birlikte davalılardan müştereken ve müteselsilen tahsiline ayrıca her bir davacı için 75.000,00'er TL manevi tazminatın olay tarihinden itibaren işleyecek faiziyle birlikte davalılar ... ve ...'dan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -44,6 +46,8 @@ Davacı vekilinin tüm istinaf nedenleri yerinde görülmediğinden istinaf iste
 
 ## İstanbul BAM 40. HD 2023/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912744500)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat davasına ilişkindir.
 
 …
@@ -56,6 +60,8 @@ ATK İstanbul Trafik İhtisas Dairesi tarafından düzenlenen 15/4/2019 tarihli 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ... ve ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1 inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2023/795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897615800)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -73,6 +79,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-1-Davalılar vekilinin 
 
 ## İstanbul BAM 40. HD 2023/789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909370500)
+
 Dava, trafik sigortası bulunmayan aracın sebebiyet verdiği trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik tazminatıyla birlikte bakıcı gideri istemine ilişkindir.
 
 …
@@ -86,6 +94,8 @@ KARAR: Yukarıda açıklanan gerekçe ile; 1-Hukuk Muhakemeleri Kanununun 353/1-
 
 ## İstanbul BAM 40. HD 2023/775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905995800)
+
 Dava, trafik sigortası bulunmayan aracın sebebiyet verdiği trafik kazasından kaynaklanan sürekli iş göremezlik tazminatı istemine ilişkindir.
 
 Davanın belirsiz alacak davası olarak açıldığı, belirsiz alacak davası açma şartlarının bulunduğu, belirsiz alacak davalarında zamanaşımı süresinin alacağın tamamı bakımından dava açılmakla kesileceği ve dava, KTK 109/2. maddesi uyarınca uzamış ceza zamanaşımı süresi olan 8 yıl içerisinde açıldığına (kaza tarihi 17/12/2010; dava açılış tarihi 06/05/2015) göre zamanaşımı ve ıslah edilen kısmın zamanaşımına uğradığına ilişkin istinaf itirazlarında isabet bulunmamaktadır. İlk derece mahkemesince dosyaya kazandırılan Çukurova Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığında görevli adli tıp uzmanları tarafından düzenlenen raporda, kaza tarihinde geçerli olan 11/10/2008 tarih, 2701 sayılı Resmi Gazetede yayınlanan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik hükümlerine göre değerlendirme yapılarak maluliyet oranının hesaplandığı, raporda maluliyetle kaza arasında illiyet bağının kurulduğu ve alanında uzman ehil bilirkişiler tarafından düzenlenen raporun bu haliyle hüküm vermek bakımından yeterli olduğu, bu yöne ilişkin istinaf itirazının yerinde olmadığı görülmektedir.
@@ -96,6 +106,8 @@ Davanın belirsiz alacak davası olarak açıldığı, belirsiz alacak davası a
 HÜKÜM: Yukarıda açıklanan gerekçe ile; A-Davalı vekilinin istinaf başvurusunun kabulü ile,1-Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Ankara BAM 35. HD 2023/767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897227000)
 
 Davacılar vekili dava dilekçesinde; 11.02.2018 tarihinde davalı ...’un ... plakalı aracı ile alkollü olarak, aşırı hızla, seyir halinde iken, müvekkillerinden ...’in babası, ...’nin eşi olan ...’e çarpması sonucu, ...’in vefat ettiğini, ... plakalı aracın malikinin davalı ... olduğunu, bu aracın ZMMS poliçesinin davalı ...
 
@@ -120,6 +132,8 @@ Davacıların ve davalıların istinaf başvurusunun 6100 Sayılı HMK'nın 353/
 
 ## Gaziantep BAM 17. HD 2023/750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911274800)
+
 Davalı Sigorta vekili cevap dilekçesinde özetle; Açılan davayı kabul etmediklerini, başvuranın talep etmiş olduğu zararın ........... sorumluluğuna girip girmediğinin tespiti gerektiğini, ilgili yerlerden gerekli raporların alınması gerektiğini belirterek davanın reddini savunmuştur.
 
 Mahkemece yapılan yargılama sonucunda; Davanın kısmen kabul kısmen reddi ile, ............ TL kalıcı maluliyet tazminatına yapılan %20 kask indiriminden sonra kalan ............
@@ -137,6 +151,8 @@ Dosya içerisindeki bilgi ve belgelere göre, usuli işlemlerin kanuna uygun şe
 Taraf vekillerinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2023/737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961606400)
 
 Davacı vekili, 10.12.2014 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ... plakalı aracın karşıdan karşıya geçmeye çalışan davacıya çarptığını ve yaralanmasına sebep olduğunu, kaza sebebiyle davacının uğramış olduğu maddi ve manevi zararın tazmini için açılan Ankara 8.
 
@@ -163,6 +179,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b-1. maddes
 
 ## Ankara BAM 35. HD 2023/733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902190200)
+
 Davacı vekili dava dilekçesinde, 27/06/2016 tarihinde sürücü ...'nun sevk ve idaresindeki kamyonetin yaya geçidinden geçmekte olan davacıya çarpması sonucu davacının yaralandığını, Ankara 7.
 
 …
@@ -184,6 +202,8 @@ Sigorta Şirketine dava konusu kazayı kapsayan 20/03/2016 - 20/03/2017 tarihler
 Davacı vekilinin ve davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891711500)
 
 Ticaret AŞ'nin, KTK'nin 3 ve 85 inci maddesinin 1 inci fıkrası uyarınca trafik kazasından dolayı meydana gelen zarardan işleten sıfatıyla sorumlu tutulamasında isabetsizlik bulunmadığı gibi, 6098 sayılı Türk Borçlar Kanununun (TBK) 61 inci maddesi ile KTK'nin 85 inci maddesinin 1 inci fıkrası uyarınca aracın işletilmesinden doğan maddi ve manevi zararın tamamından müştereken ve müteselsilen sorumlu olduğundan, davalı ...
 Ticaret AŞ'nin vekilinin bu konulara yönelen istinaf nedenleri isabetli kabul edilmemiştir.ATK 3 üncü Adli Tıp İhtisas Kurulunun 16/4/2017 gün ve 11302 sayılı raporunda, davacılar ... ve ...'ın 8/1/2013 günü geçirdikleri trafik kazasına bağlı yaralanmalarının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği kapsamında maluliyetine neden olacak düzeyde olmadığından sürekli maluliyet tayinine yer olmadığı, davacı ...'ın iyileşme süresinin trafik kazası tarihinden itibaren 1,5 ay, davacı ...'ın iyileşme süresinin trafik kazası tarihinden itibaren 15 gün olduğu; davacı ...'ın 8/1/2013 tarihinde geçirdiği trafik kazasına bağlı yaralanmasının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğinden yararlanılarak ve mesleği bildirilmemekle "Grup 1" kabul edilerek "E" cetveline göre %5 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme süresinin kaza tarihinden itibaren dokuz ay olduğu belirtilmiştir.

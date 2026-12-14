@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2023/945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973435200)
+
 Davacı vekili, 06.12.2019 tarihinde dava dışı ...'nun idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ... plakalı aracın, davacının idaresindeki ... plakalı motosiklete çarpması sonucunda davacının malul kaldığını, trafik kazası tespit tutanağında ... plakalı araç sürücüsünün tali kusurlu olduğunun tespit edildiğini, davacıya izafe edilen kusuru kabul etmediklerini, davacının kusurunun bulunmadığını, tüm kusurun ... plakalı araç sürücüsünde olduğunu, kazayla ilgili ceza soruşturması yapıldığını, davalı sigorta şirketine başvuruda bulunulduğunu ancak ödeme yapılmadığını, arabuluculuk aşamasında anlaşma sağlanamadığını ileri sürerek 6100 sayılı HMK’nin 107/1-2. maddeleri uyarınca fazlaya ilişkin hakları saklı kalmak kaydıyla, 100,00 TL geçici iş göremezlik, 100,00 TL bakıcı gideri ve 9.800,00 TL daimi iş göremezlik tazminatı olmak üzere toplam 10.000,00 TL maddi tazinatın 11.02.2020 tarihinden itibaren avans faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı sigorta şirketi vekili, davalı sigorta şirketinin sorumluluğunun sigortalının kusuru ve poliçede belirtilen teminatlar limiti ile sınırlı olduğunu, davayı kabul anlamına gelmemek kaydıyla tazminat hesabı yapılırken yeni Genel Şartlar'ın dikkate alınması gerektiğini, sigortalı araç sürücüsünün kusursuz olduğunu, kusur durumunun Adli Tıp Kurumu Trafik İhtisas Dairesi marifetiyle tespiti gerektiğini, geçici iş göremezlik, tedavi ve bakıcı giderinin poliçe kapsamında olmadığını, usulüne uygun başvuru yapılmadığını, ticari temerrüt faizi ödeme yükümlülüğü bulunmadığını, davacının alacaklarının zamanaşımına uğradığını belirterek davanın reddini savunmuştur.
@@ -44,6 +46,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b-1. maddes
 
 ## Ankara BAM 26. HD 2023/905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970388200)
+
 Davacılar vekili istinaf başvuru dilekçesinde özetle; mahkemece alınan rapor ile davalının %100 tam kusurlu olduğu, davacıların kazada herhangi bir kusur ve ihmalinin bulunmadığının belirlendiğini, davacının vücut genel çalışma gücünden %3,3 oranında kaybettiği ve erişkin olması halinde 4 ay süre ile iş göremezlik halinde kalacağını, olay sonucu ...'in ayağında kırık meydana geldiğini, kırığın kaynaması sırasında sıkıntılar oluştuğu için ayağı 6 kere yeniden kırılıp herhangi bir kayıp olmadan kaynaması için uğraşıldığını, araçları olmayan davacılar hastaneye gidiş gelişin bir yerden sonra çok zorlaşması neticesinde araç kiraladıklarını ve toplam 1600 TL araç kiralama ücreti ödediklerini, ...'in okula gidemediği süreçte geride kalmaması için evde özel ders aldırıldığını ve öğretmenlere bu sebepten 2000 TL ödeme yapıldığını, kazaya neden olan aracın şase numarası ile yapılan sorgulamada davalı sigorta şirketi nezdinde sigortalı olduğunu öğrendiklerini, bu nedenle davalı şirket yönünden davanın kabul edilmesi gerektiğini, davacılar lehine hükmedilen manevi tazminatın az olduğunu ileri sürerek ilk derece mahkemesi kararının kaldırılmasına karar verilmesini talep etmiştir.
 
 …
@@ -56,6 +60,8 @@ Sigorta AŞ tarafından mahkemeye verilen 29.08.2018 tarihli yazı cevabında, .
 Davacılar vekilinin ve davalı ... vekilinin istinaf başvurusunun HMK.nın 353/1.a-6 maddesi gereğince kabulü ile ilk derece mahkemesi kararının KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968801600)
 
 Davacı vekili, 10.12.2015 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç sürücüsünün davacı yayaya çarptığını, kazada davacının yaralandığını, sol bacağının kırıldığını, kalıcı sakatlığa maruz kaldığını, maddi tazminatın ödenmesi için davalıya başvuru yapıldığını davalının maddi tazminata mahsuben 22.046,50TL ödeme yaptığını, davalı tarafça gerçek dışı %6'lık maluliyet oranının ödemeye esas alındığını, hatalı hesaplama tablosu kullanıldığı için maddi tazminatın çok düşük çıktığını, davalının, davacının uğradığı zararları tam olarak gidermek zorunda olduğunu, Eskişehir 2.Asliye Hukuk Mahkemesinin 2016/444 esas 2020/11 karar sayılı dosyasında araç sürücüsü ve araç maliki aleyhine açılan maddi ve manevi tazminat davasında Adli Tıp Kurumundan alınan raporlarda davalı araç sürücüsünün %75 oranında kusurlu olduğunun, davacının %16 maluliyetinin, 9 ay iyileşme süresinin olduğunun belirlendiğini, alınan aktüer raporunda 70.638,33TL maddi tazminat hesaplandığını, mahkemece 09.02.2020 tarihinde davalının yaptığı kısmi ödeme tutarı mahsup edilerek 48.561,83TL maddi tazminatın tahsiline karar verildiğini belirterek, tahsilde tekerrür olmamak
 ve fazlaya ilişkin hakları saklı kalmak kaydıyla, 48.561,83TL maddi tazminatın olay tarihi olan 10.12.2015 tarihinden itibaren işleyen yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -79,6 +85,8 @@ Bu davada ise davacı tarafından kazaya neden olduğu iddia edilen aracın zoru
 Davalı vekilinin istinaf başvurusunun KABULÜ İLE; HMK.nın 353/1.a.6 maddesi gereğince ilk derece mahkemesi kararının KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961830200)
 
 Davacı vekili, 29.01.2019 tarihinde davalıların işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu aracın yaya olan davacıya çarpması sonucu davacının yaralandığını belirterek fazlaya ilişkin haklar saklı kalmak üzere 100 TL geçici iş göremezlik zararı, 100 TL beden gücü kaybı zararı, 100 TL tedavi ve bakım gideri olmak üzere toplam 300 TL tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -104,6 +112,8 @@ Davalı sigorta şirketi vekilinin istinaf başvurusunun KABULÜ İLE; HMK.nın 
 
 ## İstanbul BAM 40. HD 2023/782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908440500)
+
 Kaldı ki ceza dosyasında mübrez kira sözleşmesi ile eldeki davada ibraz edilen kira sözleşmesi arasında farklılık mevcut olup, ceza dosyasındaki kira sözleşmesinden aracın dönüş tarihi dolayısıyla kira süresi yazılı değildir. Bunlara göre bu yöne ilişkin istinaf itirazlarında isabet bulunmamaktadır. 2918 sayılı KTK'nın 107. maddesinde, bir motorlu aracı çalan veya gasbeden kimsenin işleten gibi sorumlu tutulacağı ve işletenin, kendisinin veya eylemlerinden sorumlu olduğu kişilerden birinin, aracın çalınmasında veya gasbedilmesinde kusurlu olmadığını ispat ederse, sorumlu tutulmayacağı düzenlenmiştir.
 Somut olayda, sigortalı aracın kiraya verildiği, kesinleşen ceza dosyası kapsamında kiracının hırsızlık suçundan değil, güveni kötüye kullanma suçundan ceza aldığı, aracı alıkoyduğu iddia edilen dava dışı tanık ...'nin anlatımına göre de aracın gasp yoluyla ele geçirilmediği, harici satın alma yoluyla zilyetliğinin edinildiği nazara alındığında, aracın hırsızlanma veyahut gasp edilme nedeniyle işleten sıfatının yitirildiği iddiası ispatlanamadığı gibi davacının ceza dosyasına konu olaylar silsilesi nedeniyle bir an için araç üzerindeki fiili hakimiyetini kaybettiğinin kabulü durumunda dahi bu durumun gerçekleşmesinde herhangi bir kusurunun bulunmadığına dair bir ispat ortaya konulamadığı, kaldı ki davalı şirketin basiretli bir tacir gibi davranarak kiracısını seçerken özenli davranması gerektiği, ne var ki bu yönde hareket etmediği ve kusurlu olduğu anlaşılmaktadır.Diğer yandan davalının işleteni ve maliki olduğu aracın trafik sigortası (ZMMS) olmasının, müteselsil sorumluluk hükümleri gereğince davalıyı sorumluluktan kurtarmadığı, ancak bu durumun zararın karşılanmasından sonra şartlarının varlığı halinde trafik sigortacısına rücu etme imkanı bahşedeceği görülmektedir.Bu durumda,
 yapılan yargılamaya, toplanan delillere, dosya içeriğine, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve yazılı şekilde karar verilmiş olması doğru olduğuna göre; yerinde olmayan istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
@@ -112,11 +122,15 @@ KARAR: Yukarıda açıklanan gerekçe ile; 1-6100 sayılı Hukuk Muhakemeleri Ka
 
 ## İzmir BAM 23. HD 2023/739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887560200)
+
 İzmir 8. Tüketici Mahkemesince, taraflar arasındaki düzenlenen ... numaralı Zorunlu Mali Sorumluluk Sigortası poliçesine konu ... plakalı aracın kamyonet vasfında olduğu, kamyonet vasfındaki aracın ticari amaçla kullanıldığı, ticari vasıftaki araç sahibinin 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun'un 3/k. maddesinde düzenlenen tüketici sıfatını haiz olmadığı, belirtilen gerekçeler dahilinde dava konusu uyuşmazlığın 6502 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında kalmadığı ve bu suretle mahkememizin bu uyuşmazlığın çözümünde görevli olmadığı, kamyonet vasfındaki araca ait olarak tanzim olunan Zorunlu Mali Sorumluluk Sigortası poliçesi kapsamında sigortalı tarafından sigortacıya yöneltilen taleplere ilişkin olarak ikame edilen iş bu davada görevli mahkemenin, Sigorta Sözleşmesinin 6102 sayılı Türk Ticaret Kanununda düzenlendiği, sigortalı aracın da ticari mahiyette bulunduğu dikkate alındığında görevli mahkemenin İzmir Nöbetçi Asliye Ticaret Mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 İzmir 5. Asliye Ticaret Mahkemesince, ... plakalı aracın davacı ... adına kayıtlı olduğu, aracın kullanım amacının hususi olduğu, bu araca ait ZMMS poliçesinin 25/07/2013-25/07/2014 tarihleri arasında davalı ... Sigorta A.Ş. tarafından düzenlendiği, Mahkememizce yapılan araştırmaya göre davacı ...'nın tacir olmadığı, davacı tarafça 08.02.2014 tarihinde meydana gelen trafik kazası nedeniyle vefat eden ... mirasçılarına ödenen bedelin kendi ZMMS sigortacısında rücuen tahsili istemiyle iş bu davanın açıldığı, davacı sigortalı ...'ın tüketici konumunda olduğu ve davalı sigorta şirketi ile aralarında akdedilen sigorta sözleşmesinin bir tüketici işlemi olduğu, bu tür davaların Tüketici Mahkemelerinde görülecek olması nedeniyle eldeki davanın ticari dava olarak kabulünün mümkün olmadığı, tüketici işleminden kaynaklanan bu uyuşmazlığın görevsizlik kararı veren İzmir 8.Tüketici Mahkemesi tarafından görülmesi gerektiği gerekçesiyle karşı görevsizlik kararı verilmiştir.
 
 ## Gaziantep BAM 17. HD 2023/715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911260600)
 
 Davalı vekili cevap dilekçesinde özetle; davanın sigorta ettirene ve sürücüsüne ihbar edilmesini, davacının sigorta şirketine başvuru dava şartını yerine getirmediğini, açılan davanın reddine karar verilmesini talep etmiştir.
 
@@ -146,6 +160,8 @@ Davaya konu trafik kazasının 31.01.2016 günü saat 20.10 sıralarında daval�
 
 ## İstanbul BAM 8. HD 2023/629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883270400)
+
 3 kişilik bilirkişi heyeti tarafından düzenlenen 09/02/2021 tarihli rapora göre, olayın cereyan ettiği Cendere caddesindeki lokal yağlanmanın, anlık bir olumsuz değişiklik olup kilometrelerce uzunluktaki yol ağından sorumlu olan İstanbul Büyükşehir Belediyesinin, yol ağının her noktasını, her an kontrol etmesinin, dolayısıyla yoldaki yağlanmayı saptayıp tedbir almasının mümkün olmadığı, böyle bir hizmetin davalı idareden beklenemeyeceği, sonuç olarak, davalı ... Belediyesi'nin, dava konusu trafik kazasından dolayı sorumlu sayılmasının, kendisine kusur izafe edilmesinin mümkün olmadığı davacı motosiklet sürücüsü ...'in etkili kural ihlalinin bulunmadığı, davacı motosiklet yolcusu ...'in etkili kural ihlali mevcut olmadığı, davalı ...'ye Trafik Sigortalı otomobil sürücüsü davalı ...'ün hatalı sevk ve idaresinin Birinci (ASLİ) derecede ve takdiren %50 (yüzde elli) oranında etkili olduğu, olayın cereyan ettiği yoldaki lokal yağlanmanın birinci (asli) derecede ve davalı sürücü ...'ün hatalı sevk ve idaresi ile eşdeğer derecede eşit oranda %50 (yüzde elli) oranında etkili bulunduğunun açıklandığı;
 
 …
@@ -153,6 +169,8 @@ Davaya konu trafik kazasının 31.01.2016 günü saat 20.10 sıralarında daval�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf itirazlarının yukarıda açıklanan nedenlerle tümden, davalı ... vekilinin istinaf itirazlarının kısmen KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2023/597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882154200)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, maddi tazminat talebi yönünden davanın kısmen kabulüne, 28.456,00 TL kalıcı iş göremezlikten kaynaklanan maddi tazminatın davalı ... yönünden kaza tarihi olan 06/07/2015, davalı Sigorta şirketinden dava tarihi olan 18/09/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesine, Manevi tazminat talebi yönünden davanın kısmen kabulüyle; 5.000,00 TL tazminatın davalı ...'den kaza tarihi olan 06/07/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte alınarak davacıya ödenmesine karar verilmiştir.
 
@@ -166,12 +184,16 @@ Dava, 6098 sayılı Türk Borçlar Kanunun 54/1-2-3-55-56 maddeleri kapsamında 
 
 ## İstanbul BAM 37. HD 2023/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869348500)
+
 Asliye Hukuk Mahkemesinin görevsizlik kararı sebebiyle dosya mahkememize tevzi edilmiş olduğundan olumsuz görev uyuşmazlığı çıkacağından görevli mahkemenin tespiti ve merci tayini için dosyanın İstanbul BAM ilgili daire başkanlığına resen gönderilmesine ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. Dava tarihi itibariyle yürürlükte bulunan, 6102 sayılı Türk Ticaret Kanununun 1483/1. maddesinde, sigortacıların diğer kanunlardaki hükümler saklı kalmak üzere faaliyet gösterdikleri dalların kapsamında bulunan zorunlu sigortaları yapmaktan kaçınamayacakları belirtilmiş; aynı Kanunun 4/1-a maddesinde, tarafların tacir olup olmadıklarına bakılmaksızın, TTK'da öngörülen hususlardan doğan hukuk davalarının ticari dava sayılacağı düzenlenmiştir. TTK'nın 5. maddesi ise aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemelerinin, tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevli olduğu hükmüne yer verilmiştir. 7155 Sayılı Kanunun 20. Maddesi ile 6102 Sayılı Türk Ticaret Kanunu'na eklenen 5/A maddesi ile "Bu Kanunun 4.
 Maddesince ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." düzenlemesi getirilmiştir. Somut olayda; davacı tarafından, haksız fiil teşkil eden trafik kazasından kaynaklı maddi tazminat ve tespit taleplerine ilişkin olarak, araç sürücüsü, araç işleteni ile birleşen davalarda ZMMS sigortacısı olan sigorta şirketlerine karşı dava birlikte açılmıştır. Haksız fiilden kaynaklanan tazminat davalarında görevli mahkeme, genel hukuk mahkemesi olan asliye hukuk mahkemesi ise de; dava, diğer davalılar ile birlikte karşı tarafın ZMMS yaptırdığı sigorta şirketine karşı açılmıştır. Davalı sigorta şirketi, sigorta poliçesi nedeniyle sorumlu tutulmuş olup, zorunlu sigortalar, TTK'nın 1483 vd. maddelerinde düzenlenmiştir. TTK'nın 4/1-(a) ve 5. maddeleri gereğince mutlak ticari nitelikteki bu davada asliye ticaret mahkemesi görevli bulunmaktadır.
 
 Ancak Asliye Ticaret Mahkemesince 08/02/2022 tarihli oturumda, ara karar ile davalıaraç maliki ve sürücüye yönelik davanın dosyadan tefrik edildiği ve 2022/122 Esasa kaydının yapıldığı diğer dosyalar bakımından esastan karar verildiği, bu dosya bakımından davanın usulden reddine karar verildiği anlaşılmıştır. Zorunlu mali sorumluluk sigortacısı olan davalılar hakkındaki dosyalardan iş bu dosya tefrik edildikten sonra, dosyada kalan davalı ile davacı gerçek kişi ile araç maliki şirkettir. Davacının ve gerçek kişi davalının dosyada tacir olduğuna dair bir delil bulunmadığından, açılan dava TTK'nın 4/1. maddesinde açıklandığı şekilde ticari dava niteliğinde değildir. Başka bir ifadeyle davacı ile davalı gerçek kişiler arasındaki uyuşmazlık, haksız fiil niteliğinde olup, uyuşmazlığın genel hükümler uyarınca Gaziosmanpaşa 2. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Ankara BAM 35. HD 2023/566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893603100)
 
 Davacılar vekili dava dilekçesinde; 21/01/2019 tarihinde davalı ...'ın sevk ve idaresinde bulunan, davalı ... Sigorta A.Ş. tarafından ZMMS ile sigortalı, davalı ... Sigorta A.Ş. tarafından Kasko Sigortası ile sigortalı aracın, seyir halinde iken, müvekkilinin eşinin kullandığı ve müvekkilinin de yolcu olduğu, davalı...
 
@@ -194,6 +216,8 @@ Kural uyarınca sigortalının sorumluluk riski kapsamında değerlendirilemeyec
 Sigorta şirketinin sorumluluğunun zorunlu mali sorumluluk sigortası ile teminat altına aldığı riskler ile sınırlandırılması suretiyle ilgililerin, işletenin dahi sorumlu olmadığı tazminat taleplerini sigorta şirketine yöneltmelerinin önüne geçilmesinin ve sigorta şirketinin mülkiyet hakkının korunmasının amaçlandığı anlaşılmaktadır. Bu bağlamda esasen sigortalıdan talepte bulunması mümkün olmayan ilgililerin, sigorta şirketinden de talepte bulunamamasının Anayasa’nın 17. ve 35. maddelerinde düzenlenen hakları ihlal ettiği söylenemez. Kuralın ilgililerin menfaatleri ile sigorta şirketinin menfaatleri arasında makul bir denge kurulmasını engelleyen bir yönünün bulunmadığı görülmektedir.)
 
 ## Ankara BAM 21. HD 2023/545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890011800)
 
 Davacı vekili dava dilekçesinde özetle; ... plakalı aracı 07/10/2019 tarihinde ...'den satın aldığını, aracın TRAMER kayıt sorgusunun telefon üzerinden sms ile yapıldığını, sorguya göre TRAMER kaydında 4.250,00 TL işçilik, 46.053,53 TL ise parça ücreti kayıtlı olarak gözüktüğünü, ayrıca 24-25 tane değişen parça bilgisi çıktığını, bu bilgilerin yanlış olduğundan ve aracın TRAMER kaydına hatalı olarak işlendiğinden bahisle bu yanlışlığın çözülmesi için hem Sigorta Bilgi ve Gözetim Merkezine hem de davalı ... firmasına başvurulduğunu, Sigorta Bilgi ve Gözetim Merkezi bu kayıtları kendisinin tutmadığını beyan ettiğini, davalı ... şirketinin ise bu kayıtların doğru olduğunu beyan ettiğini, ilgili kayıt hatalı olarak girildiğinden ve başvuruya rağmen bu yanlışlığın davalı ... tarafından düzeltilmediğinden araç satışında zorlanıldığını, davacının zararına sebebiyet verildiğini, dava konusu aracın 17/06/2018 tarihinde karıştığı kaza nedeniyle sigorta şirketinin 45217 hasar numaralı hasar dosyası açarak eksper raporunda 51.000,00 TL tespit edilmesi üzerine önceki sahibinin hasar talebinden feragat ederek aracı kendisinin yaptırdığını, herhangi bir sigorta yada kasko üzeriden onarım
 yapılmadığı halde sigorta şirketinin ekspertiz raporuna göre onarım yapmış gibi gösterdiğini ileri sürüp... plakalı aracın TRAMER kaydının silinmesine karar verilmesini dava ve talep etmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160512600)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 29/04/2022 tarih ve 2019/524 Esas - 2022/353 Karar sayılı kararında; "Mahkememizce İstanbul ...İcra Dairesi'nin ... sayılı takip dosyası celp edilmiş, dosyanın incelenmesi sonucunda, davacının davalı aleyhine takip başlattığı, davalının yasal süresi içerisinde ödeme emrine itiraz ederek takibin durduğu görülmüştür. Mahkememizce davacı şirkete müzekkere yazılarak oluşturulan hasar dosyası ve Nakliye Abonman Sigorta Poliçesi celp edilmiş, gönderilen iki klasör hasar dosyası incelenerek dosyaya konulmuştur.
 
 …
@@ -34,6 +36,8 @@ tespit edildiği anlaşılmıştır.Dava konusu taşımalar uluslararası karayo
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Tarafların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2025/1019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144334200)
 
 Davalı Allianz Sigorta vekili cevap dilekçesinde; kusur durumunun, zarar talebine konu edilen aracın davaya konu kazadan …
 
@@ -53,6 +57,8 @@ Mahkemece yapılan yargılamada eksiklik bulunmamakla beraber, hüküm altına a
 
 ## İstanbul BAM 8. HD 2025/1004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152903800)
+
 A.Ş sigorta şirketleri nezdinde zorunlu mali mesuliyet sigortası ve zorunlu yolcu taşıma sigortası ile sigortalı bulunduğunu ileri sürerek fazlaya ilişen haklar saklı kalmak kaydıyla, davacılar ...ve ...'ein her biri için 20.000,00-TL, davacı... için 10.000,00-TL olmak üzere toplam 50.000,00-TL maddi tazminatın tüm davalılardan; yine her bir davacı için ayrı ayrı 40.000,00-TL olmak üzere toplam 120.000,00-TL manevi tazminatın da sigorta şirketleri dışında kalan diğer davalılardan kaza tarihinden itibaren işletilecek yasal faiziyle müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.Davalılar ayrı ayrı davanın reddine karar verilmesini istemişlerdir.Mahkemece yapılan yargılama sonucunda; toplanan deliller ve bilirkişi raporlarına dayanılarak ...'in ölümü ile sonuçlanan 10/04/2012 günlü trafik kazasının oluşumunda ... plaka sayılı araç sürücüsünün %35, ... plaka sayılı araç sürücüsünün %35 ve ... plaka sayılı otobüs sürücüsünün de %30 oranında kusurlu olduğu, davacı ...'in müteveffanın boşandığı eşi olması ve vefattan önce bu davacı ile müteveffanın birlikte yaşadığı ve destek ilişkisi içinde bulundukları yönünde kanaat oluşmadığı, ayrıca davacı ... 'in kaza
 tarihinde 24 yaşında, diğer davacı...'in de 21 yaşında olduğu ve ... kayıtlarına göre her ikisinin de çalışan durumunda bulunması nedeniyle destek tazminat talep etme hakları olmadığı görüşünden hareketle;1 Davacıların maddi tazminat davasının reddine,2-a)Davacılardan ... 'in manevi tazminat davasının reddine,b)Davacılardan ... ve ... 'in manevi tazminat davasının kısmen kabulüne, davacı ... için 10.000,00 TL, davacı ... için 10.000,00 TL manevi tazminatın kaza tarihi olan 10/04/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketi dışındaki davalılardan müştereken ve müteselsilen alınarak bu davacılara verilmesine, fazlaya ilişkin talebin reddine " karar verilmiştir.Karara karşı davacılar vekili tarafından istinaf yasa yoluna başvurulması üzerine Dairece yapılan istinaf incelemesi neticesinde verilen 16/04/2021 gün 2019/1121 esas - 2021/666 karar sayılı ilamla; destekten yoksun kalma tazminatının hukuki niteliği ile destekten yoksun kalma tazminatına hükmedilebilmesi için hangi hususların dikkate alınması ve iddianın nasıl kanıtlanabileceği işaret edildikten sonra;Davacı ...'in müteveffanın desteğinden yoksun kaldığını kanıtlayacak nitelikte varsa
 diğer tüm delillerini usulüne uygun şekilde sunması için mehil verilmesi, ondan sonra sunulacak ve sunulmuş olan tüm deliller ile bildirilen tanıklar da dinlenmek suretiyle bu davacının destekten yoksun kalıp kalmadığının ve ayrıca oluşacak duruma göre BK'nun 47.maddesi gereğince davacı... yararına manevi tazminat şartlarının oluşup oluşmadığının açıkça belirlenmesi gerekirken, eksik ve yetersiz inceleme sonucunda adı geçen bu davacının maddi ve manevi tazminat taleplerinin reddine karar verilmiş olmasının isabetsiz olduğu;Ayrıca yerleşmiş yargısal uygulamalara göre, çocuklar için destekten yoksun kalacakları sürenin belirlenmesinde, hangi kriterlerin esas alınması gerektiğine açıklık getirilerek, davacı ... ile davacı ...'in dosyaya yansıyan somut durumları açıklandıktan sonra;
@@ -62,6 +68,8 @@ diğer tüm delillerini usulüne uygun şekilde sunması için mehil verilmesi, 
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Davalı ... Şti. vekili, davalı ... A.Ş (eski ünvanı ... Sigorta A.Ş) vekili ve davalı ... A.Ş (eski ünvanı ...Sigorta A.Ş) vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 4. Asliye Ticaret Mahkemesi'nin 19/09/2023 tarih ve 2021/355 Esas - 2023/669 Karar sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2025/342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142736200)
 
 KOMBİ, ticari adı ise ... olarak araç tescil edildiğini, bu mahiyette bir aracın ticari faaliyet amacıyla servis-yük taşımacılığı gibi bir faaliyet için kullanılacağının sabit olduğunu, aracın sahibi kayıtlarda ... görünüyor olup bahsi geçen araç sahibinin Diyarbakır Bismil ilçesinde kum ocağı işlettiğini, işlettiği bu işletmeye işçi transferini bu minibüsle sağladığını, aracın trafik sicil kaydı ve ruhsatında "hususi" ifadesine yer verilmiş olmasının bu aracın ticari faaliyet dışı kullanıldığını kanıtlar nitelikte olmadığını, müvekkilinin, tedavi sürecinde diğer ulaşımlar haricinde Bismil İlçesinden Diyarbakır iline(60 km) birçok defa gidip gelmek zorunda kaldığını, tetkik ve tedaviler için birçok harcama yaptığını, bu zararların müvekkillin içinde bulunduğu özel durumdan kaynaklı olarak belgelendirilmesi mümkün değilse de İlk derece Mahkemesince Adli Tıp Uzmanından aldırılan 29/07/2024 tarihli bilirkişi raporunda 3.000 TL olarak hesaplandığını, bedensel zararı içerir haksız fiillerden doğan yol ve (SGK tarafından karşılanmayan) tedavi masraflarının var olduğunun herkesçe bilineceğini, Yargıtay'ın istikrar kazandığı tüm kararlarında bu zararların belgelendirilmesi koşulu
 aranmadığını belirterek istinaf kanun yoluna başvurmuştur. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan iş görmezlik, tedavi yol bakıcı giderleri tazminatı talebine ilişkindir.
@@ -97,6 +105,8 @@ KTK'nın 98/1, 99/1. maddeleri ile ....... maddesi uyarınca rizikonun, bilgi ve
 
 ## Ankara BAM 26. HD 2025/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124812000)
+
 Davacı vekili, 28.05.2018 tarihinde davalıların işleteni ve sürücüsü olduğu ... plakalı aracın davacı şirkete ait ... plakalı araç ile çarpışması sonucunda maddi hasarlı trafik kazası meydana geldiğini, kazanın meydana gelmesinde davalı araç sürücüsünün % 100 oranında kusurlu olduğunun tespit edildiğini, davacıya ait aracın serviste 124.405,58 TL bedelle yaptırıldığını ve hasar bedelinin 36.000,00 TL’lik kısmının karşı aracın zorunlu mali sorumluluk sigorta poliçesinden, 100.000,00 TL’lik kısmının ihtiyari mali sorumluluk sigorta poliçesinden karşılandığını, ayrıca araçta değer kaybı meydana geldiğini, ekspertiz raporunda ve Sigorta Tahkim Komisyonu başvurusu nedeniyle alınan bilirkişi raporunda 53.200,00 TL değer kaybı meydana geldiğinin belirlendiğini, Sigorta Tahkim Komisyonu kararı ile teminat limiti olan 12.035,50 TL’lik kısım tahsil edildiğini, davacının araçtan mahrum kalması nedeniyle zarara uğradığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL bakiye değer kaybı ve 50,00 TL kazanç kaybı olmak üzere toplam 1.050,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek kanuni faizi ile davalılardan tahsiline karar verilmesini istemiş, yargılama
 sırasında değer kaybı talebini 25.205,00 TL, araç mahrumiyet bedeli talebini 2.000,00 TL olarak ıslah etmiştir.
 
@@ -112,6 +122,8 @@ bulunulmuştur.
 Kabule göre de taleple bağlılık ilkesinin düzenlendiği 6100 sayılı HMK’nın 26. maddesinde, “Hakim, tarafların talep sonuçlarıyla bağlıdır. Ondan fazlasına veya başka bir şeye karar veremez.” hükmüne yer verilmiştir. Dava dilekçesinde ve 06.06.2020 tarihli ıslah dilekçesinde talep edilen tazminata kanuni faiz uygulanması talep edilmiş olmasına rağmen taleple bağlılık ilkesine aykırı olarak hüküm altına alınan değer kaybı tazminatına ticari faiz uygulanmış olması da isabetsizdir.
 
 ## Ankara BAM 21. HD 2025/193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131167700)
 
 Davacı istinaf dilekçesinde özetle; davalı şirket tarafından söz konusu vincin uzun süreli kiraya verildiğinin ispatlanması gerektiğini, böyle bir kiralama sözleşmesi varsa bile üçüncü kişileri bağlamayacağını, kiralamaya ilişkin sunulan faturaların söz konusu vince ait olup olmadığının belli olmadığını, uzun süreli kiralamada tek fatura kesilmesi gerektiğini, davalı şirket yönünden davanın kabulü gerekirken reddine karar verilmesinin hatalı olduğunu, dava dışı sigortalı şirket yönünden de belirlenen % 70 kusur oranının hatalı olduğunu, davanın tam kabulü gerektiğini ileri sürmüştür.
 
@@ -135,6 +147,8 @@ Yazılı bir sözleşme olmamasına rağmen, 34-09-3068 tescil plaka nolu ... 70
 Ankara 1. Asliye Ticaret Mahkemesi'nin 28/06/2022 tarih ve 2021/408 Esas 2022/483 Karar sayılı kararının HMK'nın 353/(1)-b.2. maddesi gereğince Davalı ... hakkındaki dava yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116145900)
 
 Bu durumda Mahkemece alınan kusur raporu ile ceza yargılaması sırasında alınan kusur raporlarının birbiriyle örtüştüğü ve olayın oluşuna uygun düştüğü nazara alındığında kusura yönelik istinaf itirazı yerinde görülmemiştir. Dava dilekçesinde avans faizi talep edilmiştir. ... plakalı kazaya sebebiyet veren araç ticari nitelikte minibüs olmasına ve dava dilekçesinde avans faizi talep edilmesine rağmen yasal faize hükmedilmesi doğru olmamıştır.Karayolları Trafik Kanunu'nda manevi tazminat konusunda özel bir düzenleme yapılmadığından trafik kazası nedeniyle oluşan cismani zarar nedeniyle manevi tazminat talep edilmesi halinde TBK'da manevi tazminata ilişkin hükümler uygulanacaktır. TBK'nın "manevi tazminat" başlıklı 56/1.maddesine göre, "Hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir." Bu yasal hüküm gereğince, hükmedilecek para, zarara uğrayanda manevi huzur duygusunu doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır.
 Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir. 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
@@ -165,6 +179,8 @@ Diğer taraftan aynı kabul üzerinden yapılan değerlendirmede davalının tem
 …
 
 ## İstanbul BAM 3. HD 2024/3618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101829300)
 
 Liman İşletmesi içinde Boş Konteynır Sahası alanı içinde meydana gelen sabit cisim düşürülmesi sonucu meydana gelen iki araçlı maddi hasarlı trafik kazasında, sürücü ...' ın sevk ve idaresindeki ... plaka sayılı Tır Çekicisi aracı ile... Liman İşletmesi girişinde iznini alıp saha içine girdikten sonra önünde seyreden Konteynır Taşıma Tır Çekicilerini takip ettiği esnada, iki sıra dizilmiş Konteynırların arasında geçişini yaptığı esnada ,Tır çekicisi aracının sağ yan ön cam altı kısımlarına dizili konteynırların arka tarafında boş konteynırları dizen, alıp başka alana götüren seyyar vinç aracının konteynır alırken veya dizerken karşı tarafındaki konteynırları devirmesi ve devrilen konteynırların çarpması sonucu iki araçlı maddi hasarlı trafik kazası meydana gelmiştir Dava dosyası ve dosya içinde bulunan evraklar ve keşif günü yapılan anlatımlar doğrultusunda ve keşif günü kaza mahalli ve yapısı üzerinde yapılan incelemeler neticesinde bu kazada;... AŞ İşletmesi Sahası içinde çalışan Vinç aracının sürücüsünün 2918 sayılı Karayolları Trafik Kanununun 84. maddesinde yer alan sürücülere ait kusurlardan ;
 4711-d” Trafik güvenliği ve düzeni ile ilgili olan ve yönetmelikte gösterilen diğer kural,yasak, zorunluluk veya yükümlülüklere uymak zorundadırlar" kuralını ihlal ettiği için bu kazada %100 oranında kusurlu olduğu kanaatine varılmıştır.... LİMAN AŞ İşletmesi Sahası içinde çalışan Vinç aracının sürücüsünün yapmış olduğu iş sahasında sahayı kullanan diğer araçların trafik akışına gereken dikkat ve özeni göstermediği ve almaya veya istiflemeye çalıştığı Konteynır aracı ile diğer Konteynırları devirdiği için bu kazanın oluşumunda tam kusurlu olduğu görüş ve kanaatine varılmıştır. kazanın meydana geldiği saha içerisinde sorumlularında çalışmalar sırasında trafiği durdurma başka güzergâha yönlendirme gibi tedbirleri almayarak sahaya ve saha içinde akan trafiğe gereken dikkat ve özeni tam olarak göstermediği için bu saha sorumlularının da kusurunun olduğu görüş ve kanaatine varılmıştır.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743608500)
+
 Karayolu Taşıma Kanunu md.16 ve ilgili genel şart hükümleri gereği, yolcu taşımacılığı sırasında meydana gelen zarar, öncelikle aracın Karayolu Yolcu Taşımacılığı Zorunlu Mali Sorumluluk sigortasından karşılanacağı, yalnızca limitin tükenmesi ve zararın bahsi geçen poliçe limitlerini aşması halinde ZMM (Trafik) sigortacısına limiti aşan kısım için başvurulabileceği, somut olayda davacının yolcu otobüsünde yolcu olduğu sabit olup bu yönüyle Taşımacılık Sigortacısının öncelikli poliçe olarak sorumlu olduğu, müvekkili şirketin ise trafik sigortacısı olduğu, bu yönüyle husumet itirazlarının kabulü gerektiği, davacının özellikle ayak parmağının kesilmesine yol açan süreçte, hastanedeki tedavisini bırakarak Tokat'tan İstanbul'a gitmesi; bu sırada ayağında enfeksiyon gelişmesi ve bunun üzerine parmağının kesilmesinin söz konusu olduğu, ayak parmağının kesilmesiyle sonuçlanan bu süreçte kaza ile illiyet bağının da kesildiğinin kabulü gerekirken bu hususun değerlendirilmediği, kazanın meydana geldiği sırada aracın hareket halinde olmadığı, davacının araca binmeye çalıştığı sırada bir başka yolcunun eteğine basması sonucu araçtan düştüğünü, bu durum karşısında sigortalı aracın "hareket
 etmesi nedeniyle" kazanın meydana geldiğinin kabulü ve sigortalı araca %100 kusur izafe edilmesinin hatalı olduğu, hükme esas alınan hesaplamada her ne kadar TRH 2010 tablosu kullanılmışsa da, teknik faizin uygulanmamış olması, aktüeryal yöntem yerine progresif rant yönteminin kullanılmış olmasının yürürlükte bulunan açık yasa hükmüne aykırı olduğu, davacının müterafik kusurunun ve hatır taşımasının dikkate alınarak hesaplanan zarardan ilgili indirimlerin yapılması gerekirken yapılmamasının hatalı olduğu, Ceza Soruşturma dosyası incelenerek CMK'nın 253/19 madde kapsamında UZLAŞMA bulunup bulunmadığının incelenmediği hususlarına ilişkindir. Davalı ... vekilinin istinaf sebepleri;
 
@@ -81,6 +83,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 10. Asliye Ticaret Ma
 
 ## İstanbul BAM 9. HD 2021/1616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694048700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -96,6 +100,8 @@ Bu bakımdan zorunlu mali sorumluluk sigorta poliçesi ile işletenin poliçe li
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649148200)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -125,6 +131,8 @@ Davacı vekili sunduğu istinaf başvuru dilekçesinde özetle; Yerel Mahkemece 
 Trafik kazası nedeniyle zarara uğradığını iddia eden hak sahipleri tarafından açılan tazminat davalarında ispat yükü 6098 sayılı TBK'nın 50. Maddesi uyarınca zarar gören üzerinde olup, zarar gören, zararını ve zarar verenin kusurunu ispat etmek zorundadır. Haksız eylem nedeniyle oluşan zararın tazminine karar verebilmek için, hukuka aykırı kusurlu eylem sonucu oluşan zarar ve hukuka aykırı kusurlu eylem ile zarar arasında uygun illiyet bağının mevcut olması gerekir.
 
 ## İstanbul BAM 9. HD 2021/122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631342800)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

@@ -26,6 +26,8 @@ Başvurucunun içinde bulunduğu aracın ihbar edilen olayla ilgili olarak bilgi
 
 ## Danıştay 8. D. 2025/3338 E., 2025/5905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183152100)
+
 Davacılar tarafından, Mahkemece bilirkişi incelemesi yapılmaksızın karar verildiği, çok düşük bir şekilde manevi tazminata hükmedilmesinin hakkaniyete aykırı olduğu, hükmedilen vekalet ücretinin ve faiz hesabının usul ve hukuka aykırı olduğundan bahisle kararın aleyhlerine olan hususlarının bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -41,6 +43,8 @@ Davalı idare tarafından, haksız ve mesnetsiz olduğu belirtilerek davacının
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2025/2051 E., 2025/4264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166490100)
 
 Davacı tarafından, Manisa 8. Piyade Alayı 10.
 
@@ -59,6 +63,8 @@ Trafik zabıtası ve genel zabıtanın, Karayolları Genel Müdürlüğünün, M
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2034 E., 2025/767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164315100)
+
 İdarenin kamu hizmetinin yürütülmesinden doğan zarardan sorumlu tutulmasını gerektiren kuramlardan birisi hizmet kusurudur. İdarenin yürütmekle yükümlü olduğu bir hizmetin kuruluşunda, düzenlenişinde veya işleyişindeki nesnel nitelikli bozukluk, aksaklık veya boşluk olarak tanımlanabilen hizmet kusuru; hizmetin kötü işlemesi, geç işlemesi veya hiç işlememesi hallerinde gerçekleşmekte ve idarenin tazmin yükümlülüğünün doğmasına yol açmaktadır.
 
 …
@@ -66,6 +72,8 @@ Trafik zabıtası ve genel zabıtanın, Karayolları Genel Müdürlüğünün, M
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesinin temyize konu ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2018/1795 E., 2019/1098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504088400)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:… kararda; mahkemelerinin … tarih ve E:… sayılı ısrar kararının Danıştay İdari Dava Daireleri Kurulu'nun 26/02/2015 tarih ve E:2015/310, K:2015/55 sayılı kararı ile bozulması üzerine bozma kararına uyularak, bahse konu trafik kazasında kusur oranlarının tespiti amacıyla alınan Adli Tıp Kurumu Raporunda özetle: yol sathında gevşek malzeme olduğu, bu malzeye ait trafik uyarı işaret levhalarının olmadığı, sürücünün %25, davalı idarenin %75 oranında kusurlu olduğu kanaatine varıldığının bildirildiği, Türkiye Sigorta ve Reasürans Şirketleri Birliği'nden alınan yazıya görearacın 2.
 
@@ -78,6 +86,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesin
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu …. İdare Mahkemesinin … tarih ve E:….. sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2016/825 E., 2016/6401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/343708700)
 
 Davacı sigorta şirketi ve davalı idarece, hukuka aykırı olduğu ileri sürülerek; anılan İdare Mahkemesi kararının temyizen incelenerek bozulması istenilmektedir. 6001 sayılı Teşkilat ve Görevleri Hakkında Kanun'a göre, kamu tüzel kişiliğine sahip özel bütçeli bir kamu kuruluşu olan , karayollarını yapmak, yaptırmak, emniyetle kullanılmasını sağlamak, karayollarını onarmak, işletmek, işlettirmekle görevli ve yetkili bulunmaktadır. ... nce karayolu yapım, bakım ve işletilmesi şeklindeki kamu hizmetinin, idare hukuku ilke ve kurallarına göre yürütüleceği; anılan Genel Müdürlüğün idari işlem ve eylemlerinden doğan uyuşmazlıkların da Anayasanın 125. maddesi ve 2577 sayılı Yasanın 2. maddesine göre idari yargı yerinde çözümlenmesi gerektiği konusunda duraksama bulunmamaktadır.
 
@@ -92,11 +102,15 @@ Açıklanan nedenlerle, … 1. İdare Mahkemesi'nin … tarih ve E:…. sayılı
 
 ## Danıştay 15. D. 2013/13975 E., 2016/3486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227560500)
+
 Bu nedenle davalı idarenin sorumluluğunda bulunan yağmur veya atık sularının toplanması ile ilgili yapıların yol ile bağlantısını sağlayan logar kapaklarının bakım,onarım ve gözetim sorumluluğu davalı idareye ait olduğu; buna göre ise kazaya neden olan logar kapağının pimlerinin trafik güvenliğini tehlikeye düşürecek şekilde sıkıştırılmaması karşısında kapakların bakım ve onarımını yapmayan idarenin kamu hizmetini eksik yapması nedeniyle hizmet kusuru işlediği açık olduğundan Davacının maddi tazminat isteminin davalı idarenin adli yargı yerinde tespit edilen kusuru oranında tazmin edilmesi gerekirken, davacının tamir masraflarına ilişkin fatura ve harcama belgelerinin onaylı birer örneğinin Mahkemeye ibraz etmediğinden bahisle verilen aksi yöndeki Mahkeme kararında hukuki isabet görülmemiştir.
 
 Açıklanan nedenlerle, ... İdare Mahkemesi'nin .... tarih ve E:....; K:.... sayılı kararının maddi tazminat miktarına ilişkin bölümünün BOZULMASINA …
 
 ## Yargıtay HGK 2022/1247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834046100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait 2. Bölge Yol Bakım Onarım Bölge Müdürlüğünde hemzemin bariyer geçit bekçisi olarak alt işveren nezdinde çalıştığını, aynı bölümde davalının kadrolu işçilerinin bulunduğunu, işin tüm yönetiminin davalı tarafından yapıldığı gibi talimatların da davalı yetkililerince verildiğini, asıl işveren-alt işveren ilişkisinin muvazaalı olduğunu ileri sürerek davalı işçisi olduğunun tespitine, fark ücret ve toplu iş sözleşmesinden kaynaklanan alacakları ile ilave tediye alacağının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -114,6 +128,8 @@ Trafik güvenliğinin sağlanması için gerekenlerin yapılması görevi orman 
 
 ## Yargıtay HGK 2021/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724734200)
+
 Davacı vekili nöbetçi asliye ticaret mahkemesine sunduğu dava dilekçesinde; müvekkiline kasko sigortalı aracın davalının yol bakım çalışması yaparken yola mucur dökmesi ve işaretleme yapmaması nedeniyle kaza yaparak hasarlandığını, kazanın meydana gelmesinde davalının kusurlu olduğunu, aynı kazadan ötürü Ankara 17. İdare Mahkemesinin 20.12.2012 tarihli ve 2012/173 E, 2012/2167 K. sayılı kararı ile idare mahkemesinin görevsizliğine karar verildiğini ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla sigortalısına ödenen 2.780TL'nin ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -125,6 +141,8 @@ Davalı vekili cevap dilekçesinde; davanın tam yargı davası olarak idari yar
 Bir kamu hizmeti görmekle yükümlü davalı idareye 2918 sayılı KTK'nun 7/a maddesinde; karayollarında mal ve can güvenliği yönünden gerekli işaretlemeleri yaparak önlemleri almak ve aldırma görevleri verilmiş bulunmaktadır. Bu görevin 2918 sayılı yasada verilmiş olması bunun ihlali nedeniyle oluşacak zarardan dolayı idarenin Özel Hukuk hükümlerine tabi olacağı sonucunu doğurmaz. Hizmet kusurundan kaynaklanan zararlar yönünden idare aleyhine tam yargı davasının idari yargı yerinde açılması gereklidir. Esasen 2918 Sayılı Yasanın hukuki sorumluluğa ilişkin 85. v.d. maddelerinde araç işletenin sorumluluğu bu yasa kapsamı dışında tutulmuştur.
 
 ## Yargıtay HGK 2015/2366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329231100)
 
 Davalı vekili, kazaya neden olduğu ileri sürülen çukur ve toprak yığınına hangi kurum veya kişinin neden olduğunun belirsiz olduğunu, müvekkiline husumet yöneltilemeyeceğini ileri sürerek davanın reddini savunmuştur.
 
@@ -144,6 +162,8 @@ Mahkemelerin görevi ancak kanunla belirlenir. Ve kamu düzenini ilgilendiren ku
 
 ## Yargıtay 4. HD 2025/11681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196783800)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinden ... ile ...'ın müşterek çocukları diğer davacı ...'nun kardeşi olan ...'ın 09.05.2012 tarihinde motosikleti ile seyir halinde iken yolda bulunan çukur nedeniyle aracın çukura düşmesi sonucu yaralandığını bunun neticesinde kaldırıldığı hastanede yaşam mücadelesini kaybederek vefat ettiğini, ... Belediyesinde fen işleri müdürü olarak çalışan davalı ... hakkında açılan ... 2.
 
 …
@@ -161,6 +181,8 @@ Aynı Kanun’un 6099 sayılı Kanun ile değişik 110. maddesi uyarınca: "İş
 Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/6327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171103200)
 
 Davacı vekili dava dilekçesinde; davalı tarafından Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile sigortalanan aracın, davacının sevk ve idaresindeki motosiklete çarpması sonucunda 28.06.2019 tarihinde yaralamalı iki taraflı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının malul kaldığını, davalı tarafa başvuru yapılsa da davalı tarafça ödeme yapılmadığını beyanla belirsiz alacak davası olarak fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 1.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek reeskont avans faizi ile birlikte tahsilini talep etmiş ve bedel arttırım dilekçesiyle talebini 323.195,87 TL'ye yükseltmiştir.
 
@@ -180,6 +202,8 @@ Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 10. HD 2024/10017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097725200)
+
 Davalı vekili cevap dilekçesinde özetle; davacının 17.04.2011-13.11.2012 tarihleri arasında çalıştığını, 03.07.2011 tarihinde hız limitlerinin üstüne çıkarak kaza yaptığını, davacının bu kusurlu hareketi nedeniyle davalının zarar gördüğünü, Karayolları Genel Müdürlüğüne gerçekleşen zarar bedelini ödediğini, aracın tahribi sonucu 50.000,00 TL'lik hasar gördüğünü, değer kaybından mahrum kaldığını, davalının kaza sonrası olay yerine intikal ettiklerini, davacı ve ailesine geçmiş olsun dileklerinde bulunup maddi ve manevi destek verdiklerini, davalının kendi bünyesinde istihdam edemeyeceği bir işçiyi çalıştırmak istemediğini, davacının sözleşmesini 1 yıl 3 ay sonra feshettiğini, mahkeme aksi kanaatte ise tazminattan sosyal güvenlik ödemelerinin indirilmesini bildirip davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -192,6 +216,8 @@ Dosya kapsamında tek iş güvenliği uzmanı makine mühendisinden alınan 24.0
 Davacı vekilinin bozmaya uyularak yapılan yargılama neticesinde verilen İlk Derece Mahkemesi kararına karşı temyiz itirazlarının reddiyle kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/6094 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107130000)
 
 Mahkemece bozmaya direnilmiş; direnme kararı davalı vekili tarafından temyiz edilmekle Hukuk Genel Kurulu tarafından kararın bozulmasına, davanın idari yargıda görülmesi gerektiğine karar verilmiştir.
 
@@ -213,6 +239,8 @@ Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan mahkeme ka
 
 ## Yargıtay 4. HD 2024/5514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068913500)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın usulden reddine karar verilmiştir.
 
 …
@@ -232,6 +260,8 @@ Davacı tarafından sigortalanan aracın rögar kapağının açık kalması net
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2024/3470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063659200)
 
 Davacı vekili dava dilekçesinde; davalı ... Belediyesi denetiminde toplu taşımacılık hizmeti veren davalı...
 
@@ -257,6 +287,8 @@ dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2024/497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105380500)
 
 Davalı Türkiye Cumhuriyeti ... vekili cevap dilekçesinde; demiryolu çevresini ihata hattı içine almak, alt üst geçit yapmak veya gerekli güvenlik önlemlerini almanın kuruma ait bir görev olmadığını, 2918 sayılı Kanunun 7 nci ve devamı maddelerinde bu görevin Belediyelere verildiğini, bu nedenle bütün sorumluluğun Belediyeye ait olduğunu beyanla davanın reddini savunmuştur.
 

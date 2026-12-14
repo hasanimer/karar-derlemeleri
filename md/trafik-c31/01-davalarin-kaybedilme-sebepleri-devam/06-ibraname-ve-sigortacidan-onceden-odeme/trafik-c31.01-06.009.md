@@ -40,6 +40,8 @@ Davanın açılması tarihinden önce, sigorta şirketi tarafından ibraname kar
 
 ## Ankara BAM 26. HD 2026/602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206506000)
+
 Davacı vekili dava dilekçesinde özetle; 09.05.2007 tarihinde, davalı şirkete zorunlu mali sorumluluk sigorta poliçesi ile sigortalı olan dava dışı ...’nın sevk ve idaresindeki ... plakalı aracı ile davacının sevk ve idaresindeki ... plakalı araca çarpması sonucu davacının yaralandığını, malul kaldığını, davalı ... şirketince davadan önce 26.05.2015 tarihinde 15.794,61 TL ödenmesine rağmen ödemenin yetersiz olduğunu belirterek HMK’nın 107. maddesi gereğince şimdilik 100,00 TL geçici işgöremezlik tazminatı ile 1.900,00 TL sürekli işgöremezlik tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 03.02.2020 tarihli bedel artırım dilekçesi ile sürekli işgöremezlik talebini 16.603,31 TL’ye, geçici işgöremezlik talebini 989,52 TL’ye yükseltmiştir.
 
 Davalı ... şirketi vekili cevap dilekçesinde özetle; davanın zamanaşımı nedeniyle reddi gerektiğini, kabul anlamına gelmemek üzere ... plakalı aracın 20.12.2006- 20.12.2007 tarihleri arasında ZMMS poliçesi ile davalıya sigortalı olup sorumluluklarının gerçek zarar, sigortalının kusuru ve poliçe limitiyle sınırlı olduğunu, davacının başvurusu üzerine 26.05.2015 tarihinde kendisine 15.794,61TL ödendiğinden sorumluluklarının kalmadığını savunmuştur.
@@ -62,6 +64,8 @@ Maddesi gereğince borçlunun borcunu ikrar etmesinin zamanaşımını kesen seb
 
 ## Ankara BAM 26. HD 2026/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205354900)
+
 Davalı ... vekili, kazanın meydana gelmesinde davalının kusurunun bulunmadığını, davalının kullandığı aracın işçi servisi olduğunu ve kaza anında otobüste 30-40 kişinin bulunduğunu, tanık olarak ifadelerine başvurulmadığını, kazanın meydana gelmesindeki kusur durumunu kabul etmediklerini, davalının yeşil ışıkta geçtiğini, diğer aracın ise ters yönden kavşağa girerek kazaya sebebiyet verdiğini, davacılar ... ve ...’nın tazminat taleplerinin yerinde olmadığını, talep edilen maddi ve manevi tazminat tutarlarının fahiş olduğunu belirterek davanın reddini savunmuştur.
 
 …
@@ -81,6 +85,8 @@ Somut olay yukarıda açıklanan Kanun hükümleri ve ilkeler doğrultusunda de�
 Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202918000)
 
 14/12/2015 tarihinde dava dışı sürücü ...'nin sevk ve idaresindeki ...plakalı otobüs ile ... caddesini takiben seyir halinde iken olay mahalline geldiğinde sağa dönüş yaptığı esnada aracının sağ ön tekerlek kısımları ile otobüs durağı önünde bulunan davacı yaya ...'nın ayağının üzerinden geçtiği kazanın meydana gelmesinde, dava dışı otobüs sürücüsünün %75 oranında, davacının ise %25 oranında kusurlu olduğu, kusura ilişkin ATK Trafik İhtisas Dairesi tarafından düzenlenen raporun objektif, gerekçeli, yeterli, denetime açık ve hüküm kurmaya elverişli olduğu, kaza tarihi itibariyle yürürlükte bulunan Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerin uygulanarak düzenlenen 23/03/2022 tarihli ATK raporuna itibar edildiği, buna göre davacının %4 oranında sürekli maluliyetinin bulunduğu, iyileşme süresinin 3 ay olduğu ve bakıcı ihtiyacı bulunmadığı, 30/05/2022 tarihli nitelikli hesaplama/aktüerya uzmanı bilirkişinin raporunda, davacının geçici ve sürekli iş göremezlik zararının ödeme tarihi itibariyle 42.827,66-TL olarak belirlendiği, dava öncesi davacı tarafça yapılan 42.393,00 TL ödeme ile davacının 42.827,66-TL zararı
 arasında KTK m.111/2 maddesi uyarınca fahiş fark bulunmadığı gerekçesi ile; "Davanın REDDİNE" karar verilmiş, karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
@@ -109,6 +115,8 @@ Antalya 2. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 27/05/2025
 
 ## Ankara BAM 26. HD 2026/567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205051600)
+
 Davalı vekili cevap dilekçesinde, davacının avukat ile temsil edildiği bir arabuluculuk süreci sonunda imzalanan anlaşma tutanağının iptali için dava açmakta hukuki yararının bulunmadığını ve davanın bu nedenle dava şartı yokluğundan usulden reddi gerektiğini, İstanbul Bölge Adliye Mahkemesi'nin 2022/1021 E. sayılı kararına göre avukat yardımından yararlanan bir kişinin gabin iddiasında bulunamayacağını, ayrıca gabin ve hatanın aynı davada ileri sürülemeyeceğini, esasa ilişkin olarak ise davacının avukatının imzasını taşıyan usulüne uygun bir anlaşma belgesinin gabin veya hataya konu olmasının mümkün olmadığını, Yargıtay 4.
 
 …
@@ -116,6 +124,8 @@ Davalı vekili cevap dilekçesinde, davacının avukat ile temsil edildiği bir 
 Yukarındaki açıklamalar, taraflarca imzalanan sözleşmeler açısından geçerli olup, 6325 Sayılı Yasa Kapsamında yapılan arabuluculuk görüşmesi sonucunda varılan anlaşma kapsamında uygulanıp uygulanmayacağı ayrıca değerlendirilmesi gerekir. İlk derece mahkemesi kararında da, açıklandığı üzere bu kapsamda tanzim edilen anlaşmaların da TBK'nın sözleşme hükümlerine tabi olduğu Yargısal içtihatlar ile kabul edilmiş ise de, 6325 Sayılı Yasanın 18/5 maddesinde "Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz" denildiğinden, söz konusu düzenleme 2918 Sayılı Yasanın 111. maddesinden sonra, arabuluculuk alternatif çözüm yolu için özel olarak yasa ile kabul edildiğinden, diğer kanunlarda yapılan düzenlemeler açısından istinai hallere yer verilmediğinden, KTK'nın 111. maddesinin, arabuluculuk yolu ile yapılan anlaşmalarda uygulanma imkanı bulunmamaktadır.
 
 ## Kayseri BAM 3. HD 2026/559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201633300)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından başvuru şartı yerine tam olarak getirilmediğini, müvekkili kurum tarafından davacıya yapılan ödeme doğrultusunda müvekkili kurumun kaza nedeniyle sorumluluğu kalmadığını, davacı tarafından taleplerinin somutlaştırılması gerektiğini, kazanın oluşumunda kusur oranı tespit edilmesi gerektiğini, kaza nedeniyle davacı ...'in maluliyeti oluşup oluşmadığı ve oluşmuşsa bunun kaza nedeniyle olup olmadığının tespit edilmesi gerektiğini, sosyal güvenlik kurumu tarafından kaza nedeniyle davacıya maddi tazminata mahsuben ödeme yapılıp yapılmadığı hususunun sorulması gerektiğini, müvekkili kurumun sorumluluğu teminat limitleri dahilinde olduğunu, sorumluluğu aşar nitelikte karar verilmemesi gerektiğini, müvekkili kurumun temerrüdü dava tarihi itibariyle oluşmuş olup müvekkil kurum ticari şirket olmadığından yasal faize hükmedilmesi gerektiğini talep ve dava etmiştir.
 
@@ -145,6 +155,8 @@ gereği maluliyetin tespitinin yapılması gerektiğini, mevzuat değişikliği 
 Kaldırma kararına uygun olarak Anayasa mahkemesi kararları nedeniyle kaldırma kararında belirtilen, uygun yönetmeliğe göre düzenlenmiş maluliyet oranının ve buna göre güncel veriler de gözetilerek KTK 111. Madde kapsamında sigorta tarafından yapılan ödemenin ödeme tarihine göre yapılan hesabında yetersiz olduğunun görülerek güncel verilere göre yeniden yapılan hesapta ise PMF yaşam tablosu ve Progressif Rant sistemi baz alınarak tazminat miktarının belirlenmiş olmasına; sair itirazlara yönelik, Dairemizin önceki kaldırma kararında değerlendirilerek reddedilmiş olup yeniden incelenmesinin mümkün olmaması ile yeni itirazlar ileri sürülmesinin karşı taraf lehine oluşan usuli kazanılmış hakka aykırılık teşkil etmesine göre davalı sigortanın yerinde bulunmayan istinaf kanun yolu başvurusunun reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 9. HD 2026/447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202178900)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

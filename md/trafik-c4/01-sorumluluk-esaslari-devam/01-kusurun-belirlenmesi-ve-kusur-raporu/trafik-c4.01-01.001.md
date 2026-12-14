@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/1487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827747300)
+
 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince, istinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava; trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemlerine ilişkindir.Davalı sürücü ...'un davaya konu kaza nedeniyle yargılandığı Bursa 10. Asliye Ceza Mahkemesi'nin 2016/872 esas sayılı dosyasında, mahallinde yapılan keşif neticesinde alınan bilirkişi raporunda; yayanın, yolun karşı yönüne dikkatsiz ve tedbirsiz geçiş yapmak istediği esnada yolun orta kısımlarına yakın bir noktada gidiş yönünün sağından gelen kamyonetin sol ön köşe kısmından teması ile kazanın vuku bulduğu, yayanın ihlalinin kazanın ana etkeni olduğu, yayanın KTK m. 68/1-b/3 maddesini ihlal ettiği ve asli kusurlu olduğu, araç sürücüsünün ise sürücülere ait diğer kusurlardan 52/1-b maddesini ihlal ettiği ve tali kusurlu olduğunun bildirildiği, mahkemece, kaza tespit tutanağına göre, sürücünün aracın hızını araçların yük ve teknik özelliğini, görüş, yol, hava ve trafik durumunun gösterdiği şartlara uymamak (KTK m. 52/1.b) kuralını, davacılarının desteğinin ise KTK m.
 68/1-b-3 ve Kanun Yönetmeliğinin 138/1.b-3 maddesindeki kuralı ihlal ettiği, kaza tespit tutanağına göre kazaya karışan aracın durduğu yere kadar 21 metre fren izi bulunduğu, 21 m fren izi yapacak şekilde durduğu dikkate alındığında sanığın şehir içi hız limitlerine uymayarak hızlı bir şekilde seyrettiği gerekçesi ile sanığın cezalandırılmasına karar verildiği, mahkeme ilamının istinaf incelemesinden geçerek kesinleştiği, İlk derece mahkemesince alınan ATK raporunda; davalı sürücünün, yola gereken dikkatini vermediği, hızını trafik ve yol durumuna göre ayarlamadığı, karşıya geçmek için yola giren yayayı geç farketmesi nedeniyle başvurduğu fren tedbirinin etkisiz kaldığı gerekçesi ile tali ve % 20 oranında, davacıların desteğinin ise, sağ taraftan yaklaşan ve geçiş hakkına sahip davalı sürücü yönetimindeki kamyonete rağmen yola kontrolsüzce girerek bu tavrı ile can güvenliğini tehlikeye attığı gerekçesi ile asli ve %80 oranında kusurlu olduğunun bildirildiği görülmüştür.
 
@@ -29,6 +31,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 HÜKÜM/ Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacılar vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811774200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, İstanbul Adli Tıp Kurumu Trafik İhtisas Dairesinin 22.06.2017 tarihli raporunda sigortalı araç sürücüsü ...'nun kusursuz olduğu, davacı sürücü ...'in %100 kusurlu olduğunun tespit edildiği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -46,6 +50,8 @@ kusurlu olduğu tespit edilmiştir. Davalı ... şirketinin karayolları zorunlu
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/1428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784147800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -83,6 +89,8 @@ Davacılar ..., ..., ..., ... ve ... vekilinin istinaf talebinin 6100 Sayılı H
 
 ## Adana BAM 3. HD 2022/1414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778516300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, 26.11.2021 tarihli davacı vekilinin ihtiyati tedbir talebinin; dava konusu uyuşmazlık hakkında ihtiyati tedbir kararı verilebileceğinden uyuşmazlık konusu olmayan tedbir talebinin HMK'nun 389 md.si gereğince reddine, davacı vekilinin ihtiyati haciz talebinin dava değeri göz önüne alınarak takdiren 10.000,00 TL teminat yatırıldığında kabulü ile davalı ... ... adına kayıtlı ... ve ... plakalı araçların kayıtlarına uyap sistemi üzerinden ihtiyati haciz konulmasına, 25.03.2022 tarihli ara karar ile davalılar vekilinin ihtiyati haciz kararına itiraz talebinin reddine karar verilmiştir.
 
 …
@@ -118,6 +126,8 @@ Davacının maluliyetine ilişkin raporun yetkili kurum olan ... Üniversitesi T
 
 ## Ankara BAM 26. HD 2022/1400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778440300)
+
 Davacı vekili dava dilekçesinde; 18/04/2017 tarihinde yaya olarak karşıdan karşıya geçmeye çalışan müteveffa ... ...'a ilk önce ... plakalı aracın çarparak kaçtığı, sonrasında davalı ...'in kullandığı ve ZMMS sigortalısı olan davalı ... Sigorta A.Ş. olan ... plakalı aracın çarpması sonucu vefat ettiğini, ... plakalı aracın plakasının sahte olduğunu, aracın sürücüsünün belirlenemediğini, ... ...’ın müvekkilinin desteği olduğunu ve müvekkilinin ölenin desteğinden mahrum kaldığını, davalıların müvekkilinin zararlarından sorumlu olduğunu ileri sürerek ve fazlaya ilişkin haklarını saklı tutarak 100,00-TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, 50.000,00-TL manevi tazminatın davalı ...'ten kaza tarihinden itibaren işleyecek avans faizi ile tahsiline karar verilmesini istemiştir.
 
 …
@@ -134,6 +144,8 @@ Vefat edene çarptığı iddia edilen ikinci aracın ZMMS sigorta şirketi olan 
 
 ## Gaziantep BAM 17. HD 2022/1392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786881200)
+
 Mahkemece 18/04/2022 tarihli ara karar ile davacı vekilinin ihtiyati tedbir ve ihtiyati haciz taleplerinin reddine karar verilmiştir.
 
 …
@@ -145,6 +157,8 @@ Davacılar tarafından 17/05/2021 tarihinde meydana gelen trafik kazasında mü�
 Somut olayda; ihtiyati haciz istemi haksız eylem niteliğindeki trafik kazasından kaynaklanmaktadır. Bu itibarla tarafların sıfatına bakıldığında haksız fiil sorumluluğu söz konusu olup kazanın meydana geldiği tarihte borcun muaccel olduğu dikkate alındığında, evrak kapsamı, kazaya ilişkin .... Asliye Ceza Mahkemesinin .... Esas sayılı dosyası, dosya içerisindeki kaza tespit tutanağı ve bilirkişi raporu nazara alındığında bu aşamada yaklaşık ispat koşullarının gerçekleştiği, yerleşik yargıtay içtihatları nazara alındığında ihtiyati hacze karar verilebilmesi için tam ispatın gerekmediği yaklaşık ispatın yeterli olduğu belirtildiğinden somut uyuşmazlıkta mevcut deliller nazara alınarak mahkemece İİK'nın 257/1. maddesi kapsamında ihtiyati haciz kararı verilmesi gerekirken yaklaşık ispat şartlarının sağlanamadığı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmesi yerinde görülmemiştir.
 
 ## İstanbul BAM 9. HD 2022/1371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784861100)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -175,6 +189,8 @@ Mahkemece, davacının maddi tazminat talebinin feragat nedeniyle reddine, davac
 
 ## İstanbul BAM 9. HD 2022/1316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783723900)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -187,6 +203,8 @@ Mahkemece cenazenin defnedilmesi için yapılması zorunlu masraflardan davalı 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2022/1306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782880200)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 

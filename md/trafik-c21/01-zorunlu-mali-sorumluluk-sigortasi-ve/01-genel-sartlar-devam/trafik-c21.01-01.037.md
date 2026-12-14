@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2020/3565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601663900)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminatı istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355.
 
 …
@@ -36,6 +38,8 @@ TBK'nın "manevi tazminat" başlıklı 56/1.maddesine göre," Hâkim, bir kimsen
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekili ile davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/3533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592313500)
 
 Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
@@ -53,6 +57,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2020/3474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596678100)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ile cenaze ve defin giderlerinin tazmini isteğine ilişkindir.
 
 …
@@ -66,6 +72,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Yukarıdaki başlıkta yazılı bulunan ilk derec
 
 ## İstanbul BAM 8. HD 2020/3354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592923400)
+
 30/10/20016 bulunan ZMM sigorta poliçesi ile sigortalı olan ... plaka sayılı aracın sürücüsü bulunan ...'ın kusuru neticesinde 17/04/2016 tarihinde meydana gelen tek taraflı trafik kazasında hayatını kaybettiği ve sürücü ...'ın aynı zamanda aracın işleteni olduğu konusunda bir uyuşmazlık bulunmamaktadır. Uyuşmazlık bu durumda destekten yoksun kalan davacı eş ve çocuklar ile davacı anne ve babanın üçüncü kişi konumunda olup olmadığı ve desteğin kusurunun kendilerine yansıtılıp yansıtılamayacağı, sonucu itibariyle de davacıların desteğin sürücüsü-işleteni olduğu aracın ZMM Sigortacısı olan davalı şirketten destekten yoksun kalma tazminatı talep etme hakları bulunup bulunmadığına ilişkindir.01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları; yürürlüğe girmesinden sonra düzenlenen poliçelerde geçerli olacağından, poliçenin düzenlendiği tarih itibariyle Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasının kapsamı tüm taraflarca bilinmektedir.
 Genel şartlarda içeriği belirlenmiş tazminatlara ilişkin talepler bakımından sigortacının sorumluluğu, kaza tarihinde geçerli olan poliçe kapsamında ve sigorta limitleri dahilinde üçüncü kişilerin uğradıkları zararları tazmin etmekte sınırlıdır. 2918 sayılı Karayolları Trafik Kanununun 92.maddesinin (a) ve (c) bentleri, Trafik Sigortası Genel Şartları A.1 ve A.3 maddesi, A.5 maddesinin (ç) bendi ve yine A.6 maddesinin (c) ve (d) bentleri birlikte değerlendirildiğinde; bir motorlu aracın işletilmesi sırasında meydana gelen ölüm olayına bağlı olarak destekten yoksun kalma halinde , destekten yoksun kalınan zararın ZMM sorumluluk kapsamında olması için ölenin üçüncü kişi olması ve desteğin kusursuz bulunması gerekmektedir.Somut olayda; davacıların desteği sürücü ...'ın kendisine ait, sevk ve idaresindeki ... plaka sayılı araç ile 17/04/2016 tarihinde yapmış olduğu tek taraflı trafik kazasında öldüğü ve tam kusurlu bulunduğu anlaşılmaktadır.
 
@@ -75,6 +83,8 @@ Kaza tarihinde yürürlükte bulunan Karayolları Trafik Kanununda da sigortalı
 HÜKÜM: Gerekçe uyarınca; 1-Yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacılar vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586177300)
 
 Dava, tek taraflı trafik kazasından kaynaklanan destekten yoksun kalma tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 
@@ -104,6 +114,8 @@ Bu halde Mahkemece 01.06.2015 tarihinde yürürlüğe giren Karayolları Motorlu
 
 ## İstanbul BAM 8. HD 2020/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582766600)
+
 Asliye Ticaret Mahkemesinin 2014/1303 Esas sayılı dosyasına sunulan 01/09/2015 tarihli bilirkişi raporu dikkate alınarak hazırlandığı, kaza tespit tutanağında kazanın meydana gelmesinde sigortalı araç sürücüsü ... motosikleti ön tekerleğini havaya kaldırıp tek tekerlek ile seyir ettiği gerekçesiyle tam kusurlu olduğu belirlenmesine rağmen bilirkişi tarafından herhangi bir somut gerekçeye dayanmadan olayın oluş şeklinin farklı olduğu şeklinde değerlendirme yapıldığı, kusur durumunun belirlenmesi için yeniden bilirkişi incelemesinin yapılması gerektiği, kaza tespit tutanağını düzenleyen trafik polisi olan zabıt mümzilerinin beyanlarının alınması yönündeki taleplerinin gerekçesiz olarak reddedildiği hususlarına ilişkin bulunmaktadır.Dava, trafik kazası nedeniyle 3.kişiye hasar tazminatı ödemesi yapan sigorta şirketinin ödemiş olduğu tazminatın sigortalısından tahsiline ilişkin olarak başlatılan icra takibine karşı yapılan itirazın iptali talebine ilişkin bulunmaktadır.İstinaf edenin sıfatına, istinafın kapsam ve nedenine, dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, davacı
 sigorta şirketinin, davalı ... maliki ve sigortalısı olduğu ve dava dışı ... sevk ve idaresindeki ... plakalı motosikletin ZMMS poliçesini düzenleyen sigorta şirketi olmasına, kaza tarihi olan 16/05/2011 tarihi itibariyle yürürlükte bulunan ve 15/08/2003 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.4.a) maddesi gereğince, tazminatı gerektiren olayın, işletenin veya eylemlerinden sorumlu olduğu kişilerin kasti bir hareketi veya ağır kusuru sonucunda meydana gelmiş olması halinde sigorta şirketince sigortalıya müracaat edilebileceğinin düzenlenmiş olmasına, dosyada temin edilen bilirkişi raporu ile sigortalı araç (motosiklet) sürücüsü ... kazanın meydana gelmesinde (tali) %25 oranında kusurlu olduğunun tespit edilmesine, kaldı ki sigortalı araç sürücüsü kazanın meydana gelmesinde asli veya tam kusurlu olsa bile bu durumun araç sürücüsünün kasti veya ağır kusuru ile kazaya neden olduğunu kabul etmenin mümkün bulunmamasına, motosikletin kaza tespit tutanağında yazılı olduğu üzere tek tekerlek üzerinde sürüldüğü düşünülse bile, bu durumun da sürücünün kasti veya ağır kusurlu olarak kazaya neden olduğunun söylenememesine, davacı
 sigorta şirketi tarafından belirtilen durumlar dışında sigortalı araç sürücüsünün kasti veya ağır kusuru ile söz konusu kazanın meydana gelmesine neden olduğuna yönelik başka herhangi bir delil sunamamasına, buna göre ZMMS Genel Şartlarında öngörülen sigortalıya rücu şartlarının gerçekleşmemiş olmasına göre, davacı vekilinin istinaf talebinin HMK 353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
@@ -111,6 +123,8 @@ sigorta şirketi tarafından belirtilen durumlar dışında sigortalı araç sü
 HÜKÜM: Gerekçe uyarınca;1-Usûl ve yasaya uygun İstanbul 15. Asliye Ticaret Mahkemesi'nin 16/01/2018 tarih ve 2015/727 E., 2018/27 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin HMK 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2020/542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585985700)
 
 Dava, karayolu yolcu taşımacılığı zorunlu ferdi kaza koltuk poliçesi kapsamında yaralamalı trafik kazasından kaynaklanan sakatlık tazminatı istemine ilişkindir.
 
@@ -126,6 +140,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 8. HD 2020/385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577195000)
+
 2.10 promil alkollü olduğu ve sürücü belgesinin bulunmadığının sabit bulunmasına, kazaya karışan aracın davalı şirketin çalışanı ... rızası ile sürücü... verildiğinin açık oluşuna, araç işleteninin hukuki sorumluluğunun sınırları ile bu sorumluluğun kalkmasının şartlarını düzenleyen 2918 sayılı Karayolları Trafik Kanunu'nun 85 vd. maddelerine göre, araç işleteninin sorumluluğunun temelinde kusursuz sorumluluğun bir türü olan tehlike sorumluluğu bulunmasına, tehlike sorumluluğunun cari olduğu işletenin sorumluluğunun son bulması için de, anılan kanunun 86/1. maddesinde açıkça ifade edildiği üzere, illiyet bağını ortadan kaldıracak mahiyette 3. kişi kusuru- zarar görenin ağır kusuru- mücbir sebep hallerinden birinin bulunmasının gerekmesine, bu üç halden birinin bulunduğu durumda dahi işletenin sorumluluğunun son bulması için, araçtaki bozukluğun ya da işleten ile eylemlerinden sorumlu olduğu kişilerin kusurunun kazaya etki etmemiş olmasının gerekmesine, bu itibarla, işletenin kusurlu eyleminin katıldığı ya da araçtaki teknik arızanın olaya etki ettiği durumlarda, işleteninin sorumluluktan kurtulmasının mümkün olamayacağına, somut olayda davalı şirketin çalışanı olan bu nedenle
 davalı şirketin işleten sıfatıyla eylemlerinden sorumlu olduğu ... tarafından aracın aşırı alkollü ve ehliyetsiz olduğu bilinen sürücü ... kullanım amacıyla verilmiş olması nedeniyle davalı şirket çalışanı ... kusurlu bulunmasına, davalı şirketin adam çalıştıran sıfatıyla çalışanı olan ... eylemlerinden ve kusurundan sorumlu olmasına, bu anlamda KTK.86/1.maddesinde belirtilen şartların olayda gerçekleşmemesi nedeniyle davalı şirketin işleten sıfatıyla meydana gelen zararda sorumluluğunun bulunmasına, davacı ... şirketince murisin mirasçıları tarafından destekten yoksun kalma tazminatı talebiyle Ankara 5. Asliye Ticaret Mahkemesinin 2013/692 Esas sayılı dosyası ile açılan dava sonucu verilen karar üzerine başlatılan icra takibi nedeniyle hak sahiplerine tazminat ödemesi yapılmış olması nedeniyle ZMMS Genel Şartları ve İMMS Genel Şartları gereğince rücuen tazminat talebinde bulunma hakkının mevcut bulunmasına, Ankara 5.
 
@@ -134,6 +150,8 @@ davalı şirketin işleten sıfatıyla eylemlerinden sorumlu olduğu ... tarafı
 HÜKÜM: Gerekçe uyarınca;1- Bakırköy 4. Asliye Ticaret Mahkemesi'nin 31/01/2018 tarih ve 2016/606 E., 2018/97 K. sayılı kararına karşı davalı ... Sanayi ve Tic. A. Ş. vekili tarafından yapılan istinaf talebinin HMK 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577252900)
 
 Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatına istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355.
 
@@ -149,6 +167,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 40. HD 2020/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581544300)
+
 Yukarıda isimleri belirtilen davacılar yönünden, İtiraz Hakem Heyetince kabul edilen uyuşmazlık konusu miktarlar her bir davacı için ayrı ayrı dikkate alındığında, verilen karar, 5684 sayılı Sigortacılık Kanunu'nun 30/12. maddesi gereğince kesin nitelikte olduğundan, her iki tarafın bu davacılar yönünden istinaf kanun yoluna başvurma hakları bulunmamaktadır. B-)Davacı ... yönünden yapılan istinaf başvurularının değerlendirilmesi: İtiraz Hakem Heyetince karara dayanak yapılan 25/05/2018 tarihli ek raporun yapılan incelemesinde, raporun HMK'nın 279.maddesinde aranılan koşullara uygun olarak düzenlendiği ve davacı vekilinin itirazlarının değerlendirildiği, raporun, denetime elverişli olduğu ve raporda herhangi bir hata bulunmadığı kanısına varıldığından, davacı vekilinin bilirkişi raporuna yönelik istinaf iddia ve itirazı yerinde değildir. Somut uyuşmazlıkta, ZMSS poliçesinin tanzim tarihi 29/07/2009, trafik kazasının gerçekleştiği tarih ise 22/09/2009'dur.
 Poliçe ve kaza tarihi dikkate alındığında 01/06/2015 yürürlük tarihli ZMSS Genel Şartları 6704 Sayılı Kanun ile 26/04/2016 tarihinde yürürlüğe girdiğinden, desteğin kusuruna denk gelen destekten yoksun kalma tazminat taleplerini teminat dışı bırakan yeni ZMSS Genel Şartları'nın işbu davada uygulanma olanağı bulunmamaktadır. Başka bir deyişle, eski ZMSS Genel Şartları gereğince davacının destekten yoksun kalma tazminatı, ZMSS teminatı içerisinde bulunduğundan, davalı vekilinin bu yöndeki istinaf iddia ve itirazı yerinde değildir. KTK'nın 109/2 maddesinde, eylemin bir suç teşkil etmesi halinde tazminat talebinin ceza dava zamanaşımına tâbi olacağı öngörülmüştür. Somut uyuşmazlıkta, davaya konu haksız fiil, TCK'nın 85/1. maddesi kapsamına giren bir suç oluşturduğundan, TCK'nın 66/1-d maddesi gereğince 15 yıllık zamanaşımına tâbidir. Olay 22/09/2009 tarihinde gerçekleşmiş, işbu başvuru ise 22/03/2017 tarihinde yapılmıştır. Buna göre KTK'nın 109/2.maddesinde öngörülen ceza dava zamanaşımı süresi dolmadığından, davalı vekilinin bu yöne ilişkin istinaf iddia ve itirazı yerinde değildir.
 
@@ -157,6 +177,8 @@ Poliçe ve kaza tarihi dikkate alındığında 01/06/2015 yürürlük tarihli ZM
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1- Taraf vekillerinin davacılar ..., ... ve ... hakkındaki yapılan istinaf başvurularının HMK'nın 352/1-b maddesi gereğince ayrı ayrı reddine; 2- Davacı ... hakkındaki istinaf başvurularının HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2020/301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576982400)
 
 14/05/2015 tarihli 29355 sayılı Resmi Gazetede yayınlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları 01/06/2015 tarihi itibarıyla yürürlüğe girmiş bulunmaktadır. Sürekli sakatlık teminatı ilgili genel şartların A.5/c maddesinde düzenlenmiştir. Genel şartlar A:5/c maddesinde, sürekli sakatlık tazminatına ilişkin sakatlık oranının belirlenmesinde, Sakatlık Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporlarına İlişkin Mevzuat doğrultusunda hazırlanacak sağlık kurulu raporu dikkate alınacağı belirtilmiştir. Kaza ve poliçe tarihinin 01/06/2015 tarihinden sonra olması dikkate alındığında, açılan davada 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca değerlendirme yapılıp, sürekli maluliyet tazminatının buna göre belirlenmesi gerekmektedir.
 Dosya kapsamında davacının maluliyetine ilişkin olarak esas alınan Muğla Sıtkı Koçman Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen 27/06/2016 tarihli raporunun kaza tarihinde yürürlükte olmayan Çalışma Gücü ve Meslekte Kazama Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre hazırlanmış olduğu anlaşılmaktadır. Bu itibarla söz konusu raporun esas alınarak karar verilmesi isabetsiz olmuştur.

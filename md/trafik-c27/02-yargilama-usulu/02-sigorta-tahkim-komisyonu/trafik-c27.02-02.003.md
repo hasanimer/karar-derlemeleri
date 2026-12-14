@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/13069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186418300)
+
 Davacı vekili dava dilekçesinde; 16.12.2021 tarihinde meydana gelen çift taraflı trafik kazasında sürücü müvekkilinin malul kaldığını belirterek sürekli iş göremezlik tazminatı olarak şimdilik 15.001,00 TL talep etmiş, yargılama sırasında talebini 377.500,00 TL'ye yükseltmiştir.
 
 …
@@ -41,6 +43,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 4. HD 2025/12991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189650600)
+
 Davacı vekili dava dilekçesinde; 03.10.2022 tarihinde meydana gelen ve davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigorta Poliçesi ile sigortalı aracın karıştığı çift taraflı trafik kazası neticesinde karşı araçta sürücü konumunda bulunan davacının yaralanarak malul kaldığını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydı ile 15.001,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini talep etmiş, ıslah ile talebini 297.287,76 TL olarak belirlemiştir.
 
 …
@@ -57,6 +61,8 @@ Uyuşmazlık Hakem Heyeti tarafından alınan 14.12.2023 tarihli kusur bilirkiş
 Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/12501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179726300)
 
 Davacı vekili dava dilekçesinde; 05.06.2016 tarihinde müvekkilinin arıza sebebiyle çekilmekte olan aracıyla, davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın karıştığı trafik kazası sonucu müvekkilinin yaralandığını, davalı tarafından ödeme yapılmadığını belirterek şimdilik sürekli iş göremezlik tazminatı için 50,00 TL'nin temerrüt tarihinden işleyecek faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -76,6 +82,8 @@ Açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temy
 
 ## Yargıtay 4. HD 2025/11967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190750400)
+
 Davacı vekili dava dilekçesinde; 16.01.2021 tarihinde sürücü ...sevk ve idaresindeki araç ile seyir halinde iken sürücüsü olmayan park halindeki davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın yol görüşünü kapatması ve davacı yayanın yoldan gelen aracı görmeyerek yola atlaması neticesinde meydana gelen kazada davacının yaralandığını ve malul kaldığını, sigorta şirketine yapılan başvuruya cevap verilmediğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren temerrüt faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -94,9 +102,13 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 4. HD 2025/11639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175267400)
+
 Karayolları Zorunlu Mali Sorumluluk Sigorta Poliçesinin ve Sigorta Tahkim Komisyonunun 21.09.2021 2021 / KİT – 201 sayılı (2 kez bozma geçiren) dosyasının, özellikle Süleyman Demirel Üniversitesi Tıp Fakültesi Adli Tıp Ana Bilim Dalı tarafından düzenlenen 28.08.2019 tarihli maluliyet raporunu da içerir (tüm ekleri ile) eksiksiz tamamının dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda bulunmadığı belirlenmiştir.
 
 ## Yargıtay 4. HD 2025/10803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183993500)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın 26.12.2021 tarihinde karıştığı trafik kazası sonucu başvuranın yaralanması nedeniyle belirsiz alacak olarak şimdilik 14.950,00 TL sürekli iş görmezlik ve 50,00 TL geçici iş görmezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiş; bedel artırım dilekçesiyle taleplerini 328.961,38 TL sürekli iş görmezlik ve 6.165,98 TL geçici iş görmezlik olarak yükseltmiştir.
 
@@ -115,6 +127,8 @@ Gerekçe bölümünün (2) numaralı bendinde açıklanan sebeple davalı vekili
 
 ## Yargıtay 4. HD 2025/10780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176827400)
+
 Davacı vekili dava dilekçesinde; motosiklet sürücüsü davacı ile davalıya sigortalı araç sürücüsü arasında gerçekleşen 18.07.2020 tarihli kazada müvekkilinin malul kaldığını, davalının 18.07.2022 tarihinde 79.030,52 TL ödeme yaptığını belirterek belirsiz alacak davası olarak ikame edilen davada şimdilik 9.900,00 TL bakiye sürekli iş göremezlik tazminatı, 100,00 TL geçici bakıcı gideri tazminatı olmak üzere toplam 10.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte, 405,00 TL rapor ücretinin de davalıdan tahsilini talep etmiş, 23.08.2023 tarihli dilekçe ile sürekli iş göremezlik tazminatını 330.969,48 TL, geçici bakıcı gideri tazminatını 2.943,00 TL olmak üzere toplam 333.912,48 TL olarak artırmıştır.
 
 …
@@ -130,6 +144,8 @@ Dosyanın incelenmesinde; dosya içerisinde bulunun kaza tespit tutanağında da
 Yukarıda (2) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/10769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188477800)
 
 Davacılar vekili dava dilekçesinde; 29.07.2021 tarihinde davalı nezdinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile teminat altına alınan aracın seyir halindeyken davacıların desteği olan yaya konumundaki ... 'e çarpması sonucu desteğin vefat ettiğini, kazanın oluşumunda davalıya sigortalı araç sürücüsünün kusurlu olduğunun tespit edildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla davacı ... için 2.500,00 TL, davacı ... için 2.500,00 TL olmak üzere toplam 5.000,00 TL maddi tazminatın temerrüt tarihinden itibaren temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 18.08.2022 tarihli ıslah dilekçesiyle talebini davacı ... yönünden 55.764,05 TL, davacı ... yönünden 67.780,47 TL olmak üzere toplam 123.544,52 TL'ye yükseltmiştir.
 
@@ -151,6 +167,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/10264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193511000)
+
 Davacı vekili dava dilekçesinde; 03.12.2021 tarihinde davalıya zorunlu trafik sigorta poliçesi ile sigortalı aracın, müvekkili yayaya çarpması sonucunda davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 7.700,00 TL sürekli iş göremezlik ve 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL bakıcı gideri ve 100,00 TL tedavi giderinin faizi ile davalıdan tahsilini talep etmiştir. Yargılama sırasında dava değerini 430.000,00 TL sürekli iş göremezlik tazminatı, 8.570,90 TL geçici iş göremezlik tazminatı, 2.119,43 TL geçici bakıcı gideri, 3.000,00 TL belgesiz tedavi gideri olarak yükseltmiştir.
 
 …
@@ -167,11 +185,15 @@ Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 4. HD 2025/9957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167429200)
+
 Dairenin geri çevirme ilâmıyla ilgili dosya ve dava konusu kazaya karışan aracın kaza tarihini kapsayan zorunlu mali sorumluluk sigorta poliçe örneğinin dosya kapsamına alınmasına karar verilmiş, ilgili dosya dosya arasına alınmış ise de, Sigorta Tahkim Komisyonunca poliçenin dosya kapsamında bulunmadığına ilişkin yazı eklenerek dosya Daire'ye gönderilmiş, geri çevirme ilamı tam olarak yerine getirilmemiştir.
 
 Bu itibarla; dava konusu kazaya karışan aracın kaza tarihini kapsayan zorunlu mali sorumluluk sigorta poliçe örneğinin (davalı ... şirketinden sorularak) dosya arasına alınması ve sonra temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
 
 ## Yargıtay 4. HD 2025/9068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184905100)
 
 Davacı vekili dava dilekçesinde; davalı şirket nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın karıştığı kazada yaya konumunda olan davacının eşi ...'ın vefat ettiğini ve davacının eşinin desteğinden yoksun kaldığını belirterek 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 107. maddesi uyarınca 5.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; yargılama sırasında sunduğu bedel arttırım dilekçesi ile talebini 124.465,55 TL'ye yükseltmiştir.
 
@@ -189,6 +211,8 @@ Yukarıda (1) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/8683 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177593200)
+
 Davacı vekili dava dilekçesinde; davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın 05.08.2018 tarihinde karıştığı trafik kazası sonucu yaya olan davacının yaralanarak malul kaldığını belirterek ve belirsiz alacak olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 6.000,00 TL sürekli iş göremezlik tazminatı, 1.000,00 TL geçici iş göremezlik tazminatı, 500,00 TL geçici bakıcı gideri ve 500,00 TL sürekli bakıcı giderinin temerrüt tarihinden temerrüt faizi ile tahsiline karar verilmesini talep etmiş; bedel artırım dilekçesiyle taleplerini 360.000,00 TL'ye yükseltmiştir.
 
 …
@@ -204,6 +228,8 @@ Dosyanın incelenmesinde; kaza tespit tutanağı düzenlenmediği, soruşturma d
 Yukarıda (2) numaralı bentte açıklanan sebeple davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/8579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177496500)
 
 Davacı vekili dava dilekçesinde; 13.01.2021 tarihinde davacının aracı ile davalıya Motorlu Kara Taşıtları İhtiyari Mali Sorumluluk Sigortası (İMSS) Poliçesi ile sigortalı aracın karıştığı çift taraflı trafik kazasında davacının aracının hasar gördüğünü, davacının aldığı eksper raporuna göre davacının aracındaki hasar miktarının 115.308,22 TL olarak tespit edildiğini, kaza tarihinde maddi hasarlar için Zorunlu Mali Sorumluluk Sigortası (ZMSS) teminat limitinin 43.000,00 TL olduğunu, davacının aracındaki ZMSS teminat limitini aşan kısmın 72.308,22 TL olup, eldeki davada İMSS teminatı kapsamında araçtaki bakiye zararı talep ettiklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.100,00 TL hasar bedeli tazminatı ve 1.586,49 TL ekspertiz ücreti olmak üzere toplam 6.686,49 TL tazminatın yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle talebini toplam 73.699,30 TL’ye yükseltmiştir.
 
@@ -221,6 +247,8 @@ gerekçesiyle başvurunun reddine karar verildiği, karara karşı itiraz yoluna
 Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/8262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202973100)
 
 Davacı vekili dava dilekçesinde; davalı şirket nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın karıştığı çift taraflı trafik kazası neticesinde karşı araçta yolcu olan davacının yaralandığını ve malul kaldığını belirterek 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 107. maddesi uyarınca 50,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -241,9 +269,13 @@ Yukarıda açıklanan sebeplerle davacı vekilinin temyiz itirazının kabulü i
 
 ## Yargıtay 4. HD 2025/7181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149809600)
+
 Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti'nin 2023/İHK-43296 sayılı dosyası Daireye temyiz incelemesine gönderilmiş olup, davalıya zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ... plakalı aracın kaza tarihini kapsayan poliçesinin dosya içerisinde ve UYAP ortamında yer almadığı anlaşılmakla, İVEDİLİKLE Dairemize UYAP üzerinden gönderilmesi gerekmektedir.
 
 ## Yargıtay 4. HD 2025/6961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166128200)
 
 Davacı vekili dava dilekçesinde; davacının yolcu olarak bulunduğu davalıya Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile sigortalı aracın 15.12.2019 tarihinde yaptığı kaza neticesinde müvekkilinin malul kaldığını belirterek belirsiz alacak davası olarak ikame edilen davada şimdilik 8.000,00 TL tazminatın temerrüt tarihi olan 08.11.2022 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş, 25.05.2023 tarihinde 5.800,00 TL sürekli iş göremezlik tazminatını 291.636,00 TL, 100,00 TL geçici iş göremezlik tazminatını 12.368,00 TL, 100,00 TL bakıcı giderini 2.062,67 TL ve 2.000,00 TL tedavi gideri olmak üzere toplam talebini 308.266,69 TL olarak artırmıştır.
 

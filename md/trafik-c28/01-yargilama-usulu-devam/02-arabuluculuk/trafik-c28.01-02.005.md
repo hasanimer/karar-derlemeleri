@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/2219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185558900)
+
 Davacı vekili dava dilekçesinde özetle;
 Müvekkili ... ...'ün eşi ... ...'ün 28/03/2006 tarihinde geçirdiği tek taraflı trafik kazası neticesinde vefat ettiğini, kazanın gerçekleştiği tarihte ... plakalı aracın davalı sigorta şirketi tarafından sigortalı bulunduğunu, olayla ilgili Darende CBS 2006/86 soruşturma nolu dosyasından başlatılan soruşturma neticesinde kovuşturmaya yer olmadığına karar verildiğini, müvekkili ... ...'ün ev hanımı olduğunu ve destekten yoksun kalma tazminatı talep etme hakkı olan yegane kişi olduğunu, davalı şirkete 09/10/2020 tarihinde başvuru yapılmış olsa da müvekkiline herhangi bir ödeme yapılmadığını, yapılan arabuluculuk görüşmesinden de herhangi bir sonuca ulaşılamadığını, davacı ... ...'ün destekten yoksun kalması nedeniyle uğradığı maddi zarardan, kazaya karışan karışan aracın ZMMS yaptırıldığı davalı sigorta şirketinin sorumlu olduğu açık olduğunu, müvekkilin uğradığı maddi zararın giderilmesi amacıyla belirsiz alacak davası açılması zorunlu hale geldiğini belirterek HMK'nın 107.maddesi uyararınca müvekkilinin uğradığı 1.000,00TL maddi tazminatın (destekten yoksun kalma tazminatının) temerrüt tarihinden itibaren işleyecek faiziyle davalıdan tahsiline karar verilmesini talep
 etmiştir.Davalı vekili cevap dilekçesinde özetle; Davacının talebinin zamanaşımına uğradığından reddine karar verilmesi gerektiğini, sürücü yakınlarının destek sağlayan kişinin sahip olduğu haktan fazlasına sahip olmaları mümkün olmadığını, kimse kendi kusurundan yararlanamaz ilkesi gereği davacının talep hakkının bulunmadığını, bu nedenle müvekkil şirket aleyhine açılan davanın haksız olduğunu, müteveffanın ölmeden önceki sürekli ve düzenli desteğini maddi olgularla ispat etmelerinin gerektiğini, kabul anlamına gelmemekle birlikte müvekkilinin sigorta bedelini ödeme yükümlülüğünün dava tarihinde muaccel hale geldiğini, faize hükmedilmesi durumunda hükmedilecek faizin dava tarihinden itibaren işletilecek yasal faiz olması gerektiğini belirterek davanın reddini talep etmiştir.
@@ -40,6 +42,8 @@ Eylemli ve düzenli olarak bir kimsenin geçimini kısmen veya tamamen sağlayac
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/2217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185561600)
 
 Davacı ve kili dava dilekçesinde özetle; 02/02/2020 tarihinde ruhsat sahibi ... ... Ltd. Şti. olan ve Taşsan ...
 
@@ -60,6 +64,8 @@ Buna göre:1-Davalı ... Temizlik Peyzaj Turizm İlaçlama ... Güvenlik Sisteml
 
 ## Kayseri BAM 3. HD 2025/2136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185194700)
+
 Davalı ...
 
 …
@@ -74,6 +80,8 @@ Az yukarıdaki başlık altında da açıklandığı üzere davalı sigorta şir
 
 ## Kayseri BAM 3. HD 2025/2088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185126400)
+
 Davalılar ... ve ... vekili dosyaya sunduğu cevap dilekçesinde; hukuki dayanaktan yoksun davanın reddinin gerektiğini, davacının ikamet adresinin...olarak görünmesi nedeniyle HMK'nın 84/1-a maddesi uyarınca davasında teminat göstermesi gerektiğini, araç değer kaybı yönünden sorumluluğun müvekkillerinde değil sigorta şirketinde olduğunu, müvekkiline ait aracın hem zorunlu mali sigortası hem de kaskosu bulunduğunu, davaya konu araç hakkında trafik tescil şubesi'nden ya da Türkiye'de yerleşik distribütörlerden inceleme yapılmasının mümkün olmadığını, aracın ağır hasar gördüğü iddiasının kabul edilemez olduğunu, araçtan yoksun kalma taleplerinin hukuki dayanaktan yoksun olduğunu zira sigorta şirketi tarafından ikame araç sağlandığını, fazlaya dair hakları saklı kalmak suretiyle haksız ve hukuki dayanaktan yoksun davanın reddine, davacıdan teminat alınmasına, yargılama giderlerinin davacı üzerinde bırakılmasına karar verilmesini talep ettiği görülmüştür.
 
 …
@@ -86,6 +94,8 @@ tarihinde oluştuğunun kabulünde isabetsizlik bulunmadığı, davalı ... Anon
 1-)Davalı ... A.Ş.'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/2064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183453400)
 
 Dava, maddi hasarlı trafik kazası nedeniyle hasar bedelinin tahsili talepli maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -100,6 +110,8 @@ A- Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar n
 
 ## Sakarya BAM 3. HD 2025/1988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177452400)
+
 Davalı vekili cevap dilekçesinde, davanın zamanaşamına uğradığını, davacı tarafın dava konusu tamamen ve açık şekilde belirli olduğunu iddia etmesine rağmen davanın belirsiz alacak davası olarak açılmasının hukuka aykırı olduğunu, kazaya karışan aracın davalı şirket nezdinde Karayolları Motorlu araçlar ZMMS ile sigortalı olduğunu, maddi zararlara ilişkin teminat limitinin ise kaza tarihi itibariyle araç başına 120.000,00 TL olduğunu, dosya üzerinde yapılan tüm ödemelerin poliçe teminat limitinden mahsup edilmesi gerektiğini, davacıya ait aracın davaya konu kazadan daha öncesinde bir kazaya karışıp karışmadığının ve aynı bölgeye hasar almış olup olmadığını tespitini talep ettiklerini, davaya konu edilen aracın aynı yerde birden fazla hasarının olması, araç geçmişinde 3 ve daha fazla hasar olması hallerinde değer kaybı oluşmayacağı için belirtilen hususların tespitini ve netice olarak davanın reddini talep ettiklerini, sigortalı aracın kazanın oluşumunda kusuru bulunmadığını, kabul anlamına gelmemek kaydıyla müvekkil şirket aleyhine tazminata hükmedilmesi halinde dava tarihinden itibaren yasal faize hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -107,6 +119,8 @@ Davalı vekili cevap dilekçesinde, davanın zamanaşamına uğradığını, dav
 Mahkemece hükme esas alınan zarar hesabına yönelik hasar ve değer kaybına ilişkin raporların usul ve yasaya uygun şekilde düzenlendiği, davacının gerçek zararının Yargıtay güncel içtihatlarına göre belirlendiği ve belirlenen bakiye hasar ile değer kaybı bedelinin piyasa rayiçlerine uygun olduğu, 6325 Sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinin 13 ve 14. Fıkraları gereğince arabuluculuk giderinin tamamının davalı sigorta şirketinden tahsil edilerek Hazine’ye gelir kaydına karar verilmesi doğru olduğu, poliçe limiti dikkate alındığında davanın kabulüne karar verilmesi yerinde görüldüğünden davalı vekilinin bu hususlardaki istinaf isteminin reddi gerekmiştir.
 
 ## İstanbul BAM 40. HD 2025/1972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187620600)
 
 Dava, davacı sigorta şirketinin, ödediği trafik kazasından kaynaklanan maddi tazminatın, zarar sorumlusunun kusuruna isabet eden bölümünü, işletenin Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesini düzenleyen sigorta şirketinden rücuen tahsili için başlattığı icra takibine itirazın iptali istemine ilişkindir.
 
@@ -122,6 +136,8 @@ Davacı ... AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece 
 
 ## İzmir BAM 4. HD 2025/1941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176784400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilin 30/11/2018 günü adına kayıtlı ... plakalı ticari kamyonla eski Kemalpaşa yolunu takiben Bağyurdu istikametine doğru seyir halinde iken davalılardan ...
 
 …
@@ -134,6 +150,8 @@ Karşıyaka Arabuluculuk Bürosunun 2019/225 Dosya 2019/48385 Arabuluculuk numar
 Asliye Ceza Mahkemesinin 2019/198 Esas sayılı dosyası, Trafik alanında uzman bilirkişinin 20/02/2020 havale tarihli raporu, Otomotiv alanında uzman bilirkişinin 09/04/2021 havale tarihli raporu, Otomotiv alanında uzman bilirkişinin 02/08/2021 havale tarihli ek raporu, Davacı vekilinin 15/10/2021 tarihli ıslah dilekçesi, İzmir Valiliği İl Sağlık Müdürlüğü Bakırçay Üniversitesi Çiğli Eğitim ve Araştırma Hastanesi tarafından davacının 08/12/2021 tarihli başvurusu üzerine davacı adına düzenlenen Durum Bildirir Raporu, tüm dosya kapsamı.
 
 ## İstanbul BAM 40. HD 2025/1832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185109300)
 
 Davacı vekili dava dilekçesinde özetle, dava dışı sürücü ...'nun yönetimindeki davacıya Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı ... plakalı aracın 25/09/2009 tarihinde adı geçen sürücüsünün kusuruyla meydana gelen kazada araçta yolcu olarak bulunan davacının ağır biçimde yaralandığını belirterek, belirsiz alacak davası niteliğinde bedensel yaralanmasından kaynaklanan maddi zararlarına karşı 100 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir. Davalı ...
 
@@ -151,6 +169,8 @@ Davacı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahk
 
 ## İstanbul BAM 8. HD 2025/1608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174690300)
+
 İhtisas Kurulu'nun 06.02.2015 tarihi raporu ile vücut çalışma gücünün 05.10.2013 tarihinden itibaren belirlenebilir duruma geldiğinin, dava konusu olaya bağlı yeni gelişen bir durumun bulunmadığının, maluliyet oranında artış veya herhangi bir azalmanın olmadığının tespit edilmiş olması karşısında, davacının yaralanmasında gelişen ve değişen bir durumun söz konusu olmadığının belirgin olmasına, davacının maluliyeti ile sonuçlanan trafik kazasının aynı zamanda 5237 sayılı TCK'nın 89/1.maddesinde düzenlenen ve taksirle yaralama olarak tanımlanan cezayı gerektiren eylem niteliğinde bulunması, bu eylemle ilgili ceza davasının TCK'nın 66/1-e maddesi uyarınca sekiz yıllık zamanaşımı süresine tabi olması;
 2918 sayılı KTK'nın 109/2.maddesi uyarınca bu süre ve Covid 19 pandemi nedeniyle uzayan süreler ve arabuluculuk da geçen süreler de dahil edilerek hesaplandığında, kaza tarihine göre zamanaşımı süresi geçtikten sonra, 15.02.2023 tarihinde davanın açılmış olmasına ve davalı tarafça yasal süresi içerisinde zamanaşımı def'inde bulunulmuş olmasına, mahkemece davanın zamanaşımı nedeniyle reddine karar verilmesinde isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen istinaf isteminin HMK'nın 353/1-b/1 madde hükmü gereğince esastan reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
@@ -159,6 +179,8 @@ Davacı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahk
 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine …
 
 ## Kayseri BAM 3. HD 2025/1595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171700500)
 
 Davalı ...vekilinin cevap dilekçesinden özetle; davanın usulden reddinin gerektiğini, işbu kazada kusurun tamamının müvekkilinde olduğu iddiasının gerçeği yansıtmadığını, kaza tespit tutanağının mahkeme tarafından karar verilmesi için yeterli delil niteliğini arz etmediğini, değerlendirme yapıldığında müvekkilinin meydana gelen kazada davacıların iddia ettiği üzere tam kusurlu olamayacağının görüleceğini, geçici iş göremezlik tazminatı açısından tazminat hakkının doğabilmesi için kişinin iş sahibi yahut gelir elde etme durumunun olması gerektiğini, somut olayda davacı ...'ın kaza tarihi itibariyle çalışmadığını, herhangi bir gelir elde etmediğini, geçici iş göremezlik kaybına uğraması gibi bir durum söz konusu olmadığını, kazanç kaybının söz konusu olmadığını, çalışma gücünün azalmasından doğan maddi zarar açısından, davacı ...'ın yaralanması ayak kırılması, ...'ın yaralanması ise iyileşebilir kemik kırılması olduğunu, her iki yaralanmada sürekli iş göremezlik zararını doğuracak nitelikte olmadığını, iddiaların geçerli olmadığını, davacıların manevi tazminat talepleri hakkında, davacılar ... ve ...lehine manevi tazminata hükmedilmesine karar verilebilmesi için öncelikle davacılarda
 ağır bedensel zararın mevcut olup olmadığının tespiti gerektiğini, davacıların bütünen iyileştiğini, bu nedenle davacıların manevi tazminat taleplerinin reddi gerektiğini; ayrıca diğer davacılar olan ...ve ... da manevi tazminat talebinde bulunduğunu, ... ve ...işbu kaza nedeniyle ağır yaralanmamış olduklarından kardeşler lehine de manevi tazminata hükmedilmesi için gerekli olan şartların somut olayda doğmadığını, iş bu davacıların da manevi tazminat taleplerinin reddinin gerektiğini belirterek usule ve göreve ilişkin itirazları neticesi usul yönüyle davanın reddini talep ettikleri görülmüştür.
@@ -174,6 +196,8 @@ Yerleşik yargı uygulamalarına göre, dava öncesinde arabulucuya başvuruldu�
 
 ## Adana BAM 9. HD 2025/1582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159590300)
+
 Davalı ... Sigorta vekili cevap dilekçesinde özetle, meydana gelen kaza nedeni ile davacının aracının onarıldığını, müvekkili şirket nezdinde hasar dosyasının açıldığını, müvekkili şirketin yalnızca ZMMS'nin üzerinde kalan ihtiyari mali sorumluluk miktarı ile sorumlu tutulabileceğini, haksız davanın reddini, yargılama gideri ve vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
 
 …
@@ -187,6 +211,8 @@ Davacı vekilinin dilekçesinde özetle, müvekkiline ait yükün davadışı ta
 2918 sayılı KTK'nın 99/1.maddesine göre, sigortacılar, hak sahibinin zorunlu mali sorumluluk sigortası genel şartlarıyla belirlenen belgeleri, sigortacının merkez veya kuruluşlarından birine ilettiği tarihten itibaren sekiz iş günü içinde ZMSS sınırları içinde kalan miktarlarını ödemek zorundadır, aksi halde sigortacı mütemerrit olur. Dosyadaki iadeli taahhütlü posta kartından davacının davalı ... ... ... Sigorta'ya 28.05.2019 tarihinde başvurduğu, buna 8 iş günü olan ödeme süresinin geçmesiyle sigortacının 07.06.2019 tarihinde temerrüde düşmüş ise de, mahkemece davacının talebi doğrultusunda arabuluculuk başvurusunun yapıldığı 13.06.2019 tarihinden itibaren faize hükmedilmiştir Tacir olan tarafların ticari işletmeleriyle ilgili olan trafik kazası sebebiyle hükmedilen tazminata avans faizi uygulanması da isabetlidir. Bu sebeple davalı ... ... ... Sigorta'nın faize ilişkin istinaf sebebi reddedilmiştir.
 
 ## İstanbul BAM 40. HD 2025/1548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179114100)
 
 Davacı vekili dava dilekçesinde özetle, davalı ...Sigorta Şirketine Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı davalı ... ... Pazarlama Ticaret Limited Şirketine ait, sürücüsü davalı ... ...'ın yönetimindeki ... plakalı aracın 14/6/2018 günü seyir halinde iken, sürücüsünün tam kusuruyla müvekkili davacı ... ...'a çarparak yaralanmasına neden olduğunu belirterek, bedensel yaralanmadan kaynaklanan 17.740 TL maddi tazminatın davalılardan müştereken ve müteselsilen tahsiline; 10.000 TL manevi tazminatın sigorta şirketi dışındaki davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir. Davalılar Sosyal Güvenlik Kurumu (SGK), ...Sigorta Şirketi ile ... ...
 

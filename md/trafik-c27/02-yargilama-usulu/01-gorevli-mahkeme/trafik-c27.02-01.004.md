@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2016/72 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225902900)
+
 Davacı vekili, davalıların işleteni,sürücüsü ve zorunlu trafik sigortacısı olduğu aracın davacı şirkete ait beton köşke (trafoya) çarparak zarar verdiğini, ... Mahallesi'nde kurulmuş bulunan ... nolu beton köşkün davacı şirket tarafından ...'ye yapılmakta olup, beton köşkün kabulü yapılmadığından binanın sorumluluğunun kaza tarihinde davacı şirkete ait olduğunu, hasarın tamamının davacı tarafından karşılandığını, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL. maddi tazminatın (sigorta şirketi poliçe limiti ile sınırlı ve işleyecek faizden dava tarihi itibariyle sorumlu tutulmak üzere) kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalılar ... ve ... vekili, yetkili mahkemenin ... Mahkemeleri olduğundan yetki itirazında bulunduklarını, talep edilen miktarın fahiş olduğunu, söz konusu trafonun henüz faaliyete başlamamış, dört tarafı kapalı içi boş beton bir blok olduğunu belirterek davanın reddini savunmuştur.
@@ -44,6 +46,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar ... ve ... vekilinin temyiz 
 
 ## Yargıtay 20. HD 2015/9257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135357500)
+
 Dava, trafik kazası nedeniyle ödenen hastane masraflarının rücuan tazmini ve manevi tazminat istemine ilişkindir.
 
 Asliye hukuk mahkemesince; zorunlu mali mesuliyet sigortası ile sigortalı bulunan araç nedeniyle geçirilen trafik kazası sonucu, zarar gören davacının davalı sürücü ve aracın sigorta ettiren şirketi aleyhine açtığı davada ZMMS'nın 6102 sayılı TTK'da düzenlemesine ve aynı Kanunun 4. maddesi uyarınca bu kanunda düzenlenen işlerden kaynaklanan hukuk davalarının ticari dava niteliğinde olduğunun kabul edilmesine göre ticari dava niteliğindeki uyuşmazlığın ticaret mahkemesinde görülüp sonuçlandırılması gerektiği gerekçesiyle, görevli mahkemenin ticaret mahkemesi olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
@@ -54,6 +58,8 @@ Asliye Ticaret Mahkemesince; usûl ekonomisi yönünden tefrik kararı verilmeye
 
 ## Yargıtay 20. HD 2015/8668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/133788400)
+
 Dava, zorunlu mali sorumluluk sigorta ilişkisinden kaynaklanan rücu davasıdır.
 
 …
@@ -63,6 +69,8 @@ Bir hukukî işlemin, sadece 6502 sayılı Kanun kapsamında "tüketici işlemi"
 Somut uyuşmazlıkta davacı sigorta şirketi tarafından, kendi sigortalısı olan davalı şirkete karşı, zorunlu mali sorumluluk sigortası sözleşmesi ve Türk Ticaret Kanunu hükümlerine dayanılarak rücuen tazminat davası açılmıştır. Sigorta şirketi ile sigortalısı arasındaki sözleşme, 6502 sayılı Kanunun 3/l maddesinde "tüketici işlemleri" arasında yer almakla birlikte, ticari amaçlarla hareket eden ve tacir olan davalı şirket, aynı Kanunun 3/1-k maddesi karşısında tüketici olarak kabul edilemez. Bu haliyle dava, her iki tarafın ticari işletmesiyle ilgili hususlardan kaynaklanıyor olmakla, uyuşmazlığın, 6102 sayılı Yasanın 4 ve 5. maddeleri uyarınca Asliye Ticaret Mahkemesinde çözümlenmesi gerekir.
 
 ## Yargıtay 17. HD 2015/6921 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190485200)
 
 Davacılar vekili; müvekkillerinin ... vatandaşı olduklarını, ...'deki iç savaş nedeni ile ülkelerinden kaçarak ... sahasında bulunan konteyner kente yerleştiklerini, davacıların müşterek çocuğunun davalı ...'nın kullandığı ve davalı kuruma ait olan aracın altında kalarak hayatını kaybettiğini açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 100,00 er TL maddi, 50.000,00 er TL manevi tazminata karar verilmesini talep etmiştir.
 
@@ -80,6 +88,8 @@ SONUÇ;Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazların
 
 ## Yargıtay 17. HD 2015/4106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/186175200)
+
 Davacı, dava dışı ... yönetimindeki kendisinin işleteni olduğu aracın, dava dışı ...'nun sevk ve idaresindeki araç ile çarpışması neticesinde hasara uğradığını, kazanın oluşumunda yolda çalışma olduğuna dair herhangi bir uyarı levhası koymayan ve gerekli önlemleri almayan davalı yol yapım şirketinin tamamen kusurlu olduğunu, aracının kaza sonucunda kullanılamayacak hale gelmiş olup değer ve kira geliri kaybına uğradığını ileri sürerek değer kaybı bedeli olarak 30.000,00 TL ile kira kaybı bedeli olarak 10.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, husumet itirazında bulunmuş; müvekkili şirkete izafe edilen kusur oranını kabul etmediklerini, kazanın oluşumunda araç sürücülerinin kusurlu olduğunu, davacı tarafça talep edilen tazminat miktarının fahiş olduğunu belirterek davanın reddini savunmuştur.
@@ -95,6 +105,8 @@ Kaza sonrasında düzenlenen kaza tespit tutanağında, kazanın oluşumunda yol
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/33800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103166300)
 
 Davalılar; davanın reddini dilemişlerdir.
 
@@ -112,19 +124,27 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/17895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372754400)
+
 Dava, trafik kazası nedeniyle destek ve manevi tazminat istemine ilişkindir.
 
 Asliye Hukuk Mahkemesince, davalı ...'in olay tarihinde 18 yaşından küçük olan ve kullandığı araç ile trafik kazası yapan ...'in annesi olup davanın 4721 sayılı Türk Medeni Kanunu'nun 369.maddesi kapsamında ev başkanının sorumluluğuna dayandığı gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 17. HD 2014/16417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543979100)
+
 Bir hukuki işlemin veya fiilin TTK'nın kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen bu kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bir hukuki işlemin veya fiilin olması gerekir. Somut olayda,trafik kazasında araçların çarpışmasında davacının yaralanmasına sebebiyet vermesi nedeniyle destek tazminatı ve manevi tazminatın davalılardan tahsili istemine ilişkin olduğu, Asliye Hukuk Mahkemesince verilen görevsizlik kararından sonra Asliye Ticaret Mahkemesince davalı ... AŞ aleyhine açılan dava yönünden dosyanın tefrik edildiği, eldeki davanın kazaya sebebiyet verdiği iddia edilen aracın maliki aleyhine devam ettiği anlaşılmaktadır. Her ne kadar dosya sigorta şirketi yönünden tefrik edilmiş ise de, davalı ... ve araç sürücüne karşı birlikte açılan ancak sonrasında tefrik edilen davalar arasında bağlantı olduğu, biri hakkında verilecek kararın diğerini etkileyeceği kuşkusuzdur. Hal böyle olunca, usul ekonomisi ve daha isabetli bir karar verilmesi açısından, davanın Asliye Ticaret mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Yargıtay 17. HD 2014/13501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366030700)
+
 Somut olayda, trafik kazası nedeniyle ... tarafından zarar görene ödenen tazminatın zarar sorumlusundan rücuen tahsili amacıyla zarar sorumlusu olan borçluların menkul ve gayrimenkul malları ile üçüncü şahıslardaki hak ve alacaklarının haczine ilişkin olduğu, davanın Türk Ticaret Kanunun 1483 vd. maddelerinde sayılan hususlardan olduğu anlaşılmaktadır. Herne kadar dava, haksız fiilden kaynaklanıyor ise de zorunlu mali mesuliyet sigortası bulunmayan davalının sorumluluğuna ilişkin olup, zorunlu mali mesuliyet sigortasının 6102 Sayılı TTK.nda düzenlenmesine ve aynı yasanın 4. maddesi uyarınca bu kanunda düzenlenen işlerden kaynaklanan hukuk davalarının ticari dava niteliğinde olduğunun kabul edilmesine göre, ticari dava niteliğindeki uyuşmazlığın Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 17. HD 2014/11846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106649800)
 
 Davacı vekili, davalıların işleteni,sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu aracın davacıya ait araca çarpması nedeniyle aracın hasar gördüğünü belirterek 13.277,85 TL. tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -146,6 +166,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı sigorta şirketi vekilinin temy
 
 ## Yargıtay 17. HD 2014/2715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695972200)
+
 Dava, cismani zarar sebebiyle tazminat istemine ilişkindir.
 
 Asliye Ticaret Mahkemesince, uyuşmazlığın Borçlar Kanunu'nda düzenlenen haksız eylem hükümlerinden kaynaklandığı ve 2918 sayılı Karayolları Trafik Kanunu ve Sigortacılık Kanunu 14. maddesindeki düzenlemeler uyarınca uyuşmazlığın ticari nitelikte olmadığı belirtilerek görevsizlik yönünde hüküm kurulmuştur.
@@ -153,6 +175,8 @@ Asliye Ticaret Mahkemesince, uyuşmazlığın Borçlar Kanunu'nda düzenlenen ha
 Asliye Hukuk Mahkemesi ise, uyuşmazlığın TTK'nin 1401 ve devamı maddeleri uyarınca sigorta hukukundan doğduğu ,ticari bir dava olduğu ve TTK'nin 5/3 maddesi uyarınca ticaret mahkemeleri ile genel mahkemeler arasındaki ilişkinin görev uyuşmazlığı olduğu gerekçesi ile görevsizlik kararı vermiştir.
 
 ## Yargıtay 17. HD 2014/1267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106129100)
 
 Davacı vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın neden olduğu kazada müvekkilinin desteğinin hayatını kaybettiğini ileri sürerek toplam 62.000,00 TL destekten yoksun kalma tazminatı ve manevi tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -168,13 +192,19 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2013/14012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785493800)
+
 İzmir 11. Asliye Ticaret Mahkemesi,tarafların ticari işletmesi ile ilgili bir durum olmadığı,tarafların tacir olmadığı ,oluş şekli itibarıyla olayın trafik kazası olup haksız fiil nevinden bulunduğu, Türk Ticaret Kanununun 5.maddesi dikkate alındığında ticari dava niteliğinde bulunmadığı davaya bakma görevinin Asliye Hukuk Mahkemesinin görevine girdiği gerekçesiyle görevsizlik kararı vermiştir.
 
 ## Yargıtay 17. HD 2013/11136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784460100)
+
 Kayseri 1. Asliye Ticaret Mahkemesi ise,trafik kazasından kaynaklanan tazminat davalarının dayanağının Türk Borçlar Kanunu olduğu,dava konusu tazminatın haksız fiilden kaynaklandığı,davacı ve davalıların gerçek kişi olduğu,davacının poliçenin tarafı olmadığı,itilafın sigorta poliçesinden kaynaklanmadığı, Türk Ticaret Kanununun 5.maddesi dikkate alındığında ticari dava niteliğinde bulunmadığı,uyuşmazlığın Asliye Hukuk Mahkemesinin görevine girdiği gerekçesiyle görevsizlik kararı vermiştir.
 
 ## Yargıtay 17. HD 2013/10600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617842600)
 
 İzmir 11. Asliye Ticaret Mahkemesi ise, TTK'nın 4. Maddesi anlamında tarafların ticari işletmeleri ile ilgili bir durumun söz konusu olmadığı gibi her iki tarafın tacir olmadığı, ayrıca davanın ön görülmüş olduğu, Karayolları Trafik Kanununa bir atfın da bulunmadığından ortada ticari davanın ve TTK 5.madde anlamında Ticaret Mahkemelerinin görevli olmadığından bahisle görevsizlik yönünde hüküm kurmuştur.
 
@@ -184,11 +214,15 @@ Somut olayda, davacı vekili,davalıya ait aracın müvekkili tarafından ZMMS s
 
 ## Yargıtay 17. HD 2013/10339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617346800)
+
 Dava, rücuan tazminat istemine ilişkindir.
 
 Samsun Asliye Ticaret Mahkemesince; davanın esasının haksız fiil niteliğindeki trafik kazasından kaynaklandığı, işleten ve sürücünün eylemlerinin ve sorumluluğunun öncelikle 2918 Sayılı Yasa ile 6098 Sayılı TBK kapsamında değerlendirilmesi gerektiği davanın ticari dava niteliğinde bulunmadığı gerekçesiyle görevsizlik kararı verilmiştir …
 
 ## Yargıtay 17. HD 2013/8147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602455100)
 
 Dava, sigorta şirketi tarafından ödenen tazminatın davalıdan rücuan tahsili istemine ilişkindir.
 
@@ -197,6 +231,8 @@ Dava, sigorta şirketi tarafından ödenen tazminatın davalıdan rücuan tahsil
 Asliye Ticaret Mahkemesi ise; taraflar arasında sigorta sözleşmesi bulunmadığı, ZMMS'nin dayanağının Karayolları Trafik Kanunu (KTK) olduğu, TTK'nın genel hükümler içerdiğinden özel yasa olan KTK'nın uygulanması gerektiği, halefiyet ilkesi gereğince sigorta ettiren hangi mahkemeye başvuracaksa onun yerine geçen sigorta şirketinin de o mahkemeye başvurabileceği, davanın ticari dava olmadığından bahisle görevsizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 17. HD 2013/6873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610760600)
 
 Davacı vekili müvekkiline kasko sigortalı aracın ...’ne ait trenin sebebiyet verdiği kaza sonucu hasarlandığını belirtip sigortalıya ödenen hasar bedelinden 6.311,00 TL sovtaj bedeli düşüldükten sonra kusur oranına göre bakiye 5.869,00 TL hasar tazminatının 17.10.2010 ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -216,6 +252,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı ...Ş. vekilinin temyiz itiraz
 
 ## Yargıtay 17. HD 2013/2405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550674200)
+
 Dava, iş göremezlik tazminatının tahsili istemine ilişkindir.
 
 Antalya 8. Asliye Hukuk Mahkemesince, uyuşmazlığın TTK'nin 1401 ve devamı maddeleri uyarınca sigorta hukukundan doğduğu ve TTK'nin 5/3 maddesi uyarınca ticaret mahkemeleri ile genel mahkemeler arasındaki ilişkinin görev uyuşmazlığı olduğu gerekçesi ile görevsizlik kararı verilmiştir.
@@ -224,6 +262,8 @@ Antalya 5. Asliye Ticaret Mahkemesi ise, uyuşmazlığın TBK'nin 49. maddesi uy
 
 ## Yargıtay 17. HD 2012/13327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789666600)
+
 Ticaret Mahkemesince, Asliye Hukuk Mahkemesi ile Ticaret Mahkemesi arasındaki ilişki iş bölümü ise de, zorunlu malı sorumluluk sigorta alacağına ilişkin davalarda görevli mahkemenin, 6100 sayılı H.M.K.'nun 3. Maddesi gereğince, Asliye Hukuk Mahkemesi olduğu gerekçesiyle, görevsizlik kararı verilmiştir.
 
 …
@@ -231,6 +271,8 @@ Ticaret Mahkemesince, Asliye Hukuk Mahkemesi ile Ticaret Mahkemesi arasındaki i
 Birinci cümlesinin iptali nedeniyle uygulanma olanağı kalmayan ikinci ve üçüncü cümlelerinin de, 6216 sayılı Anayasa Mahkemesinin Kuruluşu ve Yargılama Usulleri Hakkında Kanun’un 43. maddesinin (4) numaralı fıkrası gereğince İPTALİNE …
 
 ## Yargıtay 4. HD 2011/12761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011251800)
 
 Dava, hemzemin geçitte meydana gelen trafik kazası nedeniyle desteğin ölümünden dolayı uğranılan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -241,6 +283,8 @@ Yerel mahkemece hükme dayanak yapılan yasal düzenlemede; araç işletenliği 
 SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte açıklanan nedenle davalı ... yönünden BOZULMASINA …
 
 ## Yargıtay 10. HD 2010/17714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487156300)
 
 Dava, Kurum sigortalısının oğlunun, trafik kazası sonucu yaralanması nedeniyle yapılan tedavi harcamalarının tahsiline yönelik takibe vaki itirazın iptali istemine ilişkindir.
 
@@ -256,6 +300,8 @@ SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869092200)
+
 Davacılar vekili, müvekkillerinden ...’nın eşi ve ...’nin babası olan ...’ın davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu kamyonda yardımcı şoför olarak bulunduğu sırada meydana gelen tek taraflı kaza sonucunda hayatını kaybettiğini ileri sürerek, ıslah ile toplam 31.623,29 destekten yoksun kalma tazminatının davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı ... vekili, müvekkilinin temerrüde düşürülmediğini, kanıtlanan gerçek zarardan poliçe limiti ile sorumlu olduğunu, davanın reddini savunmuştur.
@@ -269,6 +315,8 @@ Davacıların desteği ...’ın, işverene ait araçla işinden dönerken meyda
 SONUÇ:Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ...Sigorta A.Ş vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/1219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838380600)
 
 Davacı, davalıdan 7.4.2004 tarihinde 14.700.000.000 TL bedelle Reno 19 Europa marka araç satın aldığını, ancak yaptırmış olduğu tesbitte aracın tavanının ve bagaj kapısının değiştirildiğinin ve sağ ön kapısının hasar gördüğünün belirlendiğini ileri sürerek, ayıplı malın iadesi ile ödediği bedelin yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
 

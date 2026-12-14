@@ -70,6 +70,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İzmir BAM 20. HD 2021/793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687508100)
+
 Davalı ... Sigorta A.Ş vekili cevap dilekçesinde özetle; davanın zamanaşımına uğradığını, kazaya karıştığı iddia olunan ... plakalı aracın 08/05/2015-08/05/2016 tarihleri arasında, ...
 
 …
@@ -92,6 +94,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 
 ## İstanbul BAM 8. HD 2021/778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652991200)
+
 HMK.nun 346/1 madde hükmü uyarınca, miktar itibariyle ret kararının mahkemesince verilmesi gerekli ise de; temyiz merciine de aynı yetkinin tanındığı 01/06/1990 gün ve 1989/03-1990/04 sayılı İçtihadı Birleştirme Kararı da gözetilmek suretiyle davalı ... vekilinin hükmolunan bu miktar üzerinden kusur indirimi yapılmamasına ilişkin isninaf isteminin ve davalı sigorta şirketi vekilinin araç değer kaybı tazminatına yönelik istinaf itirazlarının HMK.nun 346/1 ve 352. maddeleri gereğince araç değer kaybına ilişkin kararın miktar itibariyle kesin olması nedeniyle reddine karar verilmesi gerekmiştir.3-Mahkemece hükme esas alınan bilirkişi raporunda davaya konu aracın marka ve modeli, hasarlanan yerleri de değerlendirilmek suretiyle aracın onarımını yapan davacı şirketin araç onarımı için kestiği faturanın rayiç değerlere uygun ve kadri maruf bulunduğu bildirildiğine ve bu belirlemenin dosyadaki bilgi ve belgeler ile oluşa uygun ve denetlenebilir nitelikte bulunmasına, davalı tarafından alınan ekspertiz raporunda daha düşük değer tespit edilmesinin tek başına çelişki olarak kabul edilmesini gerektirmemesine göre, anılan netelikteki bilirkişi raporunun hükme esas alınmasında herhangi bir
 isabetsizlik bulunmadığından, davalı vekilinin bu yöne ilişen istinaf itirazının da reddi gerekmiştir.4-Davalı vekili cevap dilekçesinde dava konusu zarardan dolayı 02.06.2017 tarihinde dava dışı temlik edene 387,00TL değer kaybı ve 4.045,37TL hasar bedeli ödendiğini savunarak ilgili dekontları da cevap dilekçesine ekli olarak sunmuştur.Mahkemece hükme esas alınan bilirkişi raporunda araçtaki hasar bedeli 11.060,01 TL olarak belirlendikten sonra, davalı tarafından yapılan toplam 4.432,37 TL ödeme tenzil edilerek bakiye hasar bedeli 6.627,64 TL olarak hesaplanmıştır.
 
@@ -100,6 +104,8 @@ isabetsizlik bulunmadığından, davalı vekilinin bu yöne ilişen istinaf itir
 HÜKÜM: Gerekçe uyarınca;1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı ...Şirketi vekili tarafından yapılan istinaf başvurusunun yukarıda 2 nolu bentte açıklanan nedenle HMK m. 346/1 ve m. 352 uyarınca kısmen usulden REDDİNE, yukarıda 1,3 ve 4 nolu bentlerde açıklanan nedenlerle ise HMK.m.353/1-b/1 hükmü gereğince KISMEN ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655068500)
 
 Dava, trafik kazası nedeniyle davacı sigorta şirketi tarafından teminat dışı ödemenin davalıdan rücuen tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -116,6 +122,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 3. HD 2021/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636307300)
+
 Somut davada ,tamir için bırakıldığı yerden çalınan davacının aracının hasarlı bir şekilde bulunduğu ve tamir edilmeden 40.000,00 TLya satıldığı açıktır.Dolayısıyla davacı araç tamir giderini davalıdan isteyemez.Ayrıca araç değer kaybının hesabında da mahkemece hükme esas kök raporda aracın kaza tarihindeki ortalama değerinin 100.000 TL olarak belirlendiği,araçta çalıntı sonrası oluşan zararın onarım bedelinin ise 95.149,30 TL olduğu,bu durumda aracın onarım bedelinin 2.el piyasa değeri olan 100.000 TL ya yaklaştığı,onarımın ekonomik olmayacağı,pert total sayılması gerektiği,aracın hazarlı haliyle noterden 40.000 TLya satıldığı,2.el hasarsız rayiç bedelinin olay tarihindeki eğeri olan 100.000 TL dan satış bedeli olan 40.000 TL çıkartıldığında davacı zararının 60.000 TL olduğu anlaşılmıştır. Bilirkişi raporuna karşı davalının itirazları değerlendirilmeden, bu hususta ek rapor alınmadan karar verilmiştir.
 Ancak emsal yargıtay kararlarında belirtildiği üzere otomobilin yaşı,kaza nedeniyle otomobilde tamirciye bırakılmadan önceki bakım ve onarım eksikliği dışında meydana gelen hasarlar dikkate alınarak,,dava konusu aracın hasarsız değeri ile kazadan sonraki (tamire bırakılmadan önceki hali ile ) tamir edilmiş değerinin belirlenip meydana gelen araçtaki değer kaybının belirlenmesi gerekir.
 Benzer davalara ilişkin Yargıtay 17.Hukuk Dairesinin 2019/5555 E.2019/7040 K.sayılı kararında Açıklanan vakıalar karşısında mahkemece; araç değer kaybı konusunda hesap yapmaya ehil makine mühendisi bilirkişiden, tüm dosya kapsamına göre; kaza nedeniyle oluşan hasarın nitelik ve niceliği, aracın modeli, markası, kaza tarihindeki yaşı, kilometresi gibi hususlar gözönünde bulundurularak, kaza tarihi itibariyle serbest piyasadaki 2. el piyasa rayiç değeri (hasarsız haliyle) ile aracın hasarı onarıldıktan sonraki haline göre serbest piyasadaki 2. el piyasa değeri arasındaki fark (aradaki farkın değer kaybı olarak kabul edilmesi) hususlarında, ayrıntılı, gerekçeli, denetime elverişli bir rapor alınması gerektiği " vurgulandığından,alınan bilirkişi raporunun taraf mahkeme ve Yargıtay denetimine uygun olmadığı anlaşılmıştır.
@@ -123,6 +131,8 @@ Benzer davalara ilişkin Yargıtay 17.Hukuk Dairesinin 2019/5555 E.2019/7040 K.s
 Bu nedenle belirtilen hususlarda davacının aracındaki değer kaybının hesaplanması yönünden ek rapor yada yeni bilirkişi heyetinden yeniden bilirkişi raporu alınmak ve davalının itirazlarının da değerlendirilmesi yönünden ,ceza dosyasının aşamaları da araştırılarak ,sigorta eksper raporu ve sigorta şirketi tarafından ödeme yapılıp yapılmadığı da irdelenerek bir karar verilmesi gerektiğinden karar HMK 353/1a-6.madde gereği kaldırılarak dosyanın mahkemesine geri gönderilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 9. HD 2021/554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646635900)
 
 Dava, maddi hasarlı ve yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat ile araç hasar bedeli istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -138,6 +148,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı ... A.Ş. vekili 
 
 ## İstanbul BAM 40. HD 2021/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643956300)
+
 Dava, kasko sigorta sözleşmesinden kaynaklanan maddi tazminat istemine ilişkin olup 6100 sayılı Kanunun yürürlük tarihinden sonra açılmıştır.
 
 6100 sayılı HMK'nın belirsiz alacak davasını düzenleyen 107. maddesinde "(1) Davanın açıldığı tarihte alacağın miktarını yahut değerini tam ve kesin olarak belirleyebilmesinin kendisinden beklenemeyeceği veya bunun imkânsız olduğu hâllerde, alacaklı, hukuki ilişkiyi ve asgari bir miktar ya da değeri belirtmek suretiyle belirsiz alacak davası açabilir. (2) Karşı tarafın verdiği bilgi veya tahkikat sonucu alacağın miktarı veya değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğu anda davacı, iddianın genişletilmesi yasağına tabi olmaksızın davanın başında belirtmiş olduğu talebini artırabilir.” hükmüne yer verilmiştir. Birçok Yargıtay kararında da açıklandığı üzere, davanın açıldığı tarihte alacak miktarının belirlenmesi imkansız ise belirsiz alacak davası açılabilir. Öte yandan alacaklı taraftan, alacağın miktar veya değerinin tam olarak belirlenmesi beklenemez ise yine belirsiz alacak davası açılabilir. Diger bir deyişle, alacağın miktarının belirlenebilmesinin, tahkikat aşamasında yapılacak delillerin incelenmesi, bilirkişi incelemesi veya keşif gibi sair işlemlerin yapılmasına bağlı olduğu durumlarda belirsiz alacak davası açılabileceği kabul edilmektedir.
@@ -148,6 +160,8 @@ Belirsiz alacak davasının zamanaşımına etkisi, alacağın tamamı bakımın
 HÜKÜM: Yukarıda açıklanan gerekçe ile; A)1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/2 maddesi hükmü uyarınca davacı vekilinin istinaf başvurusunun esastan kabulüne, 2-İlk Derece Mahkemesi kararının kaldırılmasına …
 
 ## İstanbul BAM 37. HD 2021/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639800800)
 
 Asliye Ticaret Mahkemesi tarafından ise, "...dosyaya celp edilen İstanbul Ticaret Sicil Müdürlüğünden gelen yazı cevabına göre huzurdaki davanın taraflarının gerçek kişi, ticari işletme kaydının bulunmadığının belirtildiği, ayrıca Beylikdüzü Vergi Dairesinden gelen yazı cevabına göre davacı ...'in taksiyle yolcu taşımacılığı faaliyetinde uğraşan basit usul vergi mükellefi olduğunun belirtildiği, keza dosyada dinlenen tanık beyanlarına göre; davalı ...'ın da tacir olmadığının açık bir şekilde doğrulandığı, zira tanığın beyanında, bahse konu araçta iki kişi çalıştığını, aracın bakım ve onarım masraflarıyla trafik cezalarının kiraya verilen kişi tarafından karşılandığını beyan ettiği, böylelikle davalı ...'ın da esnaf olduğunun kabulü gerektiği, salt değer kaybı istemine konu edilen aracın ticari vasfı olmasının davanın nispi yada mutlak ticari dava olarak vasıflandırılmasına yeterli olmadığı, zira davanın tarafları tacir olmadığı gibi davanın da mutlak ticari davalardan olmadığı, aradaki işin de ticari nitelikte sayılamayacağı..." gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 6102 sayılı Türk Ticaret Kanunu'nun 4.maddesinde hangi işlerin ticari dava olarak nitelendirilecekleri belirlendikten sonra anılan kanunun 5.maddesinde Ticaret Mahkemeleri'nin kuruluşu ve hangi mahkemelerin Ticaret Mahkemesi sıfatıyla bakacağı belirlendikten sonra Asliye Ticaret Mahkemesi ile Asliye ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu belirtilmiştir. Ticari davalar, mutlak ticari davalar, nisbi ticari davalar, yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç grubta toplamak mümkündür. Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, 6102 sayılı TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır.
@@ -160,9 +174,13 @@ Yargılama sırasında mahkemece alınan ve hükme esas kabul edilen 29.06.2018 
 
 ## İstanbul BAM 13. HD 2021/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633311000)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; trafik kazası nedeniyle oluşan hasar bedelinin tahsili talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nce 1 Eylül 2020 tarihi itibari ile uygulanmasına karar verilen Bölge Adliye Mahkemeleri iş bölümü kararlarından İstanbul Bölge Adliye Mahkemesi için düzenlenen iş bölümünün 8., 9. ve 40. Hukuk Daireleri iş bölümü 1. bendine göre; trafik kazasından kaynaklanan tazminat davaları (bedensel zarar ile ölümden kaynaklanan tazminatlar dâhil) sonucu verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 8., 9. ve 40. Hukuk Daireleri' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 8., 9. ve 40. Hukuk Dairesi'ne gönderilmesi gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 8. HD 2021/239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629167300)
 
 Huzurda görülen davanın müvekkili adına kabulünün mümkün olmadığını, dava konusu araçlardan müvekkiline ait ... plakalı aracın 05/02/2016 tarihinde sabah saat 10:20 sıralarında davalının ikamet ettiği Eyüp ilçesinde çalındığını, aracın 06/02/2016 tarihinde 01:00 sıralarında ağır hasarlı olarak terk edilmiş bir şekilde bulunduğunu bu sebeple müvekkili ....'ın tazminat yükü altında bırakılmasının haksız ve hukuka aykırı olacağını, davacı tarafın her ne kadar kalıp taşımak için arabasını kullandığını belirtse de aracın binek araç olduğunu ve bu sebeple iddiaların ispatı destekten yoksun olduğunu beyan ederek yargılama gideri ve vekalet ücretinin karşı tarafa yükletilerek davanın reddine karar verilmesini talep etmiştir. Davalı ... Sigorta Vekili;
 Dava konusu kazada belirtilen 06/02/2016 tarihli maddi hasarlı trafik kazasına karışan ... plakalı aracın 25/11/2015-2016 yılları arasında ZMMS ile sigortalandığını ve araç başına kaza tarihi itibariyle 29.000,00 TL azami limiti ile sorumluluklarının bulunduğunu, sorumluluklarının kusur oranında ve poliçe limiti ile sınırlı olduğunu, müvekkili şirketinin davayı kabul etmemek kaydıyla davacıya ait araçta meydana gelen hasar ve değer kayıplarının hesaplanmasında 01/06/2015 tarihinde yürürlüğe giren yeni trafik poliçesi genel şartları ekinde yer alan hasar ve değer kaybı hesaplama tablosunun kullanılması gerektiğini, davacının aracını kullanamamasından doğan zararı ZMMS poliçesi teminatına girmemekte olduğunu ve müvekkili sigorta şirketinin bu zararını ödeme sorumluluğunun bulunmadığını beyan ederek yargılama gideri ve vekalet ücretinin karşı tarafa yükletilerek davanın reddine karar verilmesini talep etmiştir. Mahkemece yapılan yargılama sonunda "Dava, trafik kazası sebebiyle hasar bedeli, değer kaybı bedeli ve hasar gören aracı kullanamamaktan kaynaklı ikame araç bedeli istemine ilişkin olduğu anlaşılmıştır.
@@ -175,6 +193,8 @@ davalı tarafının aracın çalındığını 06/02/2016 tarihinde öğrenmiş o
 HÜKÜM: Gerekçe uyarınca; 1-Davalı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile İSTANBUL 7. ASLİYE TİCARET MAHKEMESİNİN 02/10/2018 gün ve 2016/683 E. - 2018/939 K. sayılı kararının HMK m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641268700)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

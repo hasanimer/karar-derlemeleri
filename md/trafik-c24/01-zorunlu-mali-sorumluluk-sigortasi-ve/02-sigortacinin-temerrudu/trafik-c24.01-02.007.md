@@ -124,6 +124,8 @@ Haksız fiilden doğan tazminat alacaklarında kural olarak faiz başlangıcı o
 
 ## Ankara BAM 26. HD 2026/621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206012600)
+
 Davacılar vekili dava dilekçesinde; 01.05.2023 tarihinde davacıların oğlu ...’in, okul gezisi nedeniyle yolcu olarak bulunduğu, dava dışı ...
 
 …
@@ -195,6 +197,8 @@ KTK'nın 98/1, 99/1. maddeleri ile Zorunlu.. maddesi uyarınca rizikonun, bilgi 
 
 ## Adana BAM 3. HD 2026/469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193048000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile; 24.500,00 TL değer kaybı alacağı ile 75.500,00 TL hasar bedeli olmak üzere toplam 100.000,00 TL alacağın 30.03.2023 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 
 …
@@ -235,6 +239,8 @@ Davalı vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayıl�
 
 ## Kayseri BAM 3. HD 2026/445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197862300)
+
 Davalı ... cevap dilekçesinde özetle; davacı yanın Tramer'de kendilerinin kusursuz olduğundan bahisle tazminat talep ettiğini, aracın sürücüsü olarak meydana gelen kazada herhangi bir kusurunun olmadığını, davada delil olarak sunulan kaza tespit tutanağı tutulurken iradesinin fesada uğradığını ve davacı yana ait aracın sürücüsü tarafından söz konusu tutanak tek taraflı olarak tanzim edilerek kendisine imzalattırıldığını, dava konusu kaza incelendiğinde kazanın kontrollü kavşakta olduğunu, davacı tarafa ait aracın ön tarafının sürücüsü olduğu aracın yan tarafına çarpması suretiyle ... kavşak içerisinde meydana geldiğini, sağ ön kapı ve sağ ön çamurlukta ciddi hasara sebep olduğu dikkate alındığında KTK'nın 52/a maddesi kapsamında kusurlu olduğunu, KTK'nın 57/b-6 maddesinde "... kavşağa gelen sürücüler ... kavşak içindeki araçlara geçiş hakkını vermek zorundadırlar" hükmü gereği geçiş üstünlüğü ve yol hakkının sürücüsü olduğu araçta olduğunu, kendisine verilen %100 kusuru kabul etmediklerini, kaza sonrasında olayın etkisi altında yaşamış olduğu şok neticesinde kaza tespit tutanağının tek taraflı olarak davacı yan araç sürücüsü tarafından, kendi lehine olacak şekilde tanzim edildiğini
 ve kendisine imzalatıldığını, söz konusu kazaya ilişkin sunulan fotoğraflardan da gördürüleceği üzere talebe konu aracın ön taraflından hafif şekilde hasar söz konu olduğunu, araçta değer kaybına yol açmayan ön tamponda hasar ve sol ön far hasar gördüğünü, söz konusu değer kaybı taleplerinin davalı olarak gösterilen ...
 
@@ -253,6 +259,8 @@ Yukarıda yapılan açıklamalar ışığında somut uyuşmazlıkta dosya kapsam
 Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca dava dosyasının tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra istinaf incelemesine gönderilmesine veya mahkememiz arşivine kaldırılmasına …
 
 ## Kayseri BAM 3. HD 2026/232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192973100)
 
 Davalı ... vekili cevap dilekçesinde özetle; Sarıoğlan Mahkemelerinin yetkili olması nedeni ile yetki itirazları ve zamanaşımı defilerinin olduğunu, davacı ..., ... tarihinde, saat 15.00 sıralarında, sevk ve idaresindeki ... plakalı araç ile kendisinden beklenen dikkat ve özen yükümlülüğüne riayet etmeyerek davalıya ait ... plakalı araca çarparak kazaya sebebiyet vermiş olduğunu, öncelikle davacı tarafın söz konusu haksız davasına dayanak olarak kaza tespit tutanağında ve Kayseri 1.Ağır Ceza Mahkemesi 2019/397 E. 2020/21 K.
 

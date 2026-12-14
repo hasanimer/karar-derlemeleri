@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/1198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808659200)
+
 Dava, trafik kazası nedeniyle araçtaki değer kaybı ile aracın tamir süresince kullanılamaması (araç mahrumiyeti) nedeniyle oluşan zararın tahsili istemine ilişkindir.
 
 …
@@ -51,6 +53,8 @@ Yeni genel şartlara uygun olarak yapılan hesap doğrultusunda taleple bağlı 
 
 ## İzmir BAM 11. HD 2022/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795495100)
+
 Davalı ..., davaya cevap vermemiştir.
 
 …
@@ -75,6 +79,8 @@ Davacı vekilinin istinaf başvurusunun kısmen KABULÜ ile Karşıyaka Asliye T
 
 ## İstanbul BAM 8. HD 2022/1143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805339100)
+
 Arasında düzenlenen uzun süreli taşıt kiralama sözleşmesinin de dosyada mübrez bulunduğu, bu sözleşmenin 36 ay süre ile yapılacak taşıt kiralama konusuna ilişkin olduğu, davaya konu aracın hasarlanmasına ilişin ... tarafından düzenlenmiş faturaların kusur bilirkişisince incelendiği, bu haliyle hasarlanan araca yönelik değer kaybı yönünden hesaplamanın yapıldığı ve dosya kapsamına uygun denetime elverişli hükme esas alınan bilirkişi raporunda da belirtildiği üzere davacıya ait araç sürücüsünün 01/05/2015 tarihinde meydana gelen trafik kazasında tamamen kusursuz olduğu, her ne kadar husumet itirazında bulunulmuş ise de ... plakalı aracın ... no.lu KTK ZMS Trafik sigortası poliçesi ile davalı ... şirketine kaza tarihini de kapsar şekilde sigortalı olduğu anlaşılmakla davacı vekilince 16/04/2018 tarihli sunulan ve harçlandırılan ıslah dilekçesi doğrultusunda davanın kabulüne karar vermek gerekmiş, davalı ... şirketine davadan önce başvuru yapıldığına dair bilgi ve belge sunulmadığı anlaşılmakla faizin dava tarihinden itibaren başlamasına karar verildiği', gerekçesiyle, DAVANIN KABULÜNE, 10.100,00- TL.
 Değer kaybı tazminat bedelinin dava tarihinden (28/12/2015) işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine, karar verilmiştir.Karara karşı, davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.İstinaf nedenleri: davalı vekili; davacının kendi aracının ZMMS sigortacısı olan müvekkili şirketten tazminat talep edemeyeceğini, kusurlu karşı araç kaza tarihinde müvekkili şirkete sigortalı olmadığını belirterek kararın kaldırılmasını istemiştir. 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince, İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava; trafik kazasından kaynaklanan araç değer kaybı istemine ilişkindir.
 
@@ -86,6 +92,8 @@ Yukarıda açıklanan madde hükümlerinden, Zorunlu Mali Sorumluluk Sigortası;
 HÜKÜM: Gerekçe uyarınca; 1-Davalı vekilinin istinaf başvurusunun kabulü ile İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 28/05/2019 tarih ve 2015/ 1250 Esas, 2019/659 Karar sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## Bursa BAM 13. HD 2022/968 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809978400)
 
 Davacı vekili 15/12/2020 tarihli ıslah dilekçesi ile, 16/11/2020 tarihli bilirkişi raporunun 2. Formül bendinde tespit edilen miktar esas alınmak suretiyle 10.000,00 TL değer kaybı tazminatının temerrüt tarihinden itibaren işleyecek reeskont avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -112,6 +120,8 @@ Bursa 2. Asliye Ticaret Mahkemesi' nin 08/03/2021 tarih ve 2019/707 - 2021/192 s
 
 ## İstanbul BAM 9. HD 2022/940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773806200)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -121,6 +131,8 @@ Kök raporda tüm bu hususlar dikkate alınarak hesaplama yapılmış ve davacı
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770833500)
 
 Davalılar ... ve ...
 
@@ -165,6 +177,8 @@ Davacılar vekilinin istinaf nedenleri yerinde görülmediğinden 6100 Sayılı 
 
 ## İstanbul BAM 40. HD 2022/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745594700)
+
 Dava, trafik kazasından kaynaklanan araç hasar ve değer kaybı tazminatı istemine ilişkindir.
 
 …
@@ -175,6 +189,8 @@ Davalı vekili her ne kadar kamera kayıtlarında kazanın kasıtlı gerçekleş
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesi kararına karşı yapılan istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İzmir BAM 11. HD 2022/420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737720300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; sigortalı araç sürücüsünün %100 oranında kazanın oluşumunda kusurlu, gerçek hasar miktarının 7.000,00 TL, değer kaybının 4.830,00 TL olduğu gerekçesiyle, davanın kabulü ile 7.000,00 TL hasar, 4.830,00 TL değer kaybı tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 

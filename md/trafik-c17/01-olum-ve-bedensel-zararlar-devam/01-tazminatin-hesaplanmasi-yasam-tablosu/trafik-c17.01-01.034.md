@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Trabzon BAM 4. HD 2022/35 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737352600)
+
 Davalı ..... A.Ş. vekili cevap dilekçesinde özetle; trafik sigorta poliçesi gereği daimi sakatlık ve ölüm teminatının 310.000 TL ile sınırlandırıldığını, davacı ......'a 96.390,11 TL destekten yoksun kalma tazminatı hesaplanarak ödeme yapıldığını, müvekkili şirketin poliçe limiti ile sınırlı sorumlu olduğunu ve herhangi bir sorumluluğu olmadığını belirterek davanın reddini talep etmiştir.
 
 …
@@ -43,6 +45,8 @@ Davacı vekili 30/12/2019 tarihli itiraz dilekçesinde bilirkişinin 2019 verile
 
 ## İstanbul BAM 40. HD 2022/23 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721621600)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
 Mahkemenin hükmüne esas aldığı İstanbul Teknik Üniversitesi öğretim üyeliri iile aktüerya uzmanı bilirkişilerden oluşturulan bilirkişiler kurulu tarafından düzenlenen 5/4/2019 tarihli raporda, davacı ile açık kimliği saptanamayan dava dışı sürücünün yönetimindeki motosikletin kaza sırasındaki konumları ile davacı ve motosiklet sürücüsünün davranışları irdelenerek, davacının ve motosiklet sürücüsünün olayın meydana gelmesindeki kusur oranlarının, eylemler ile sonuç arasındaki nedensellik bağını ortaya koyacak biçimde, yasal dayanaklarıyla birlikte, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığı, davacının yaralanmasından kaynaklanan bedensel zararının, olay tarihinde yürürlükte bulunan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarına (KMAZMSSGŞ) uygun biçimde TRH 2010 Yaşam Tablosu Esas alınarak ve kazancı asgari ücret üzerinden hesaplanarak Kanuna ve Yargıtay'ın süreklilik gösterilen kararlarına uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişiler kurulunun
@@ -53,6 +57,8 @@ raporunun hükme esas alınmasında hukuka aykırılık bulunmamaktadır. Diğer
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi hükmünün, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Kayseri BAM 3. HD 2022/12 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715269600)
 
 …
 
@@ -148,6 +154,8 @@ Davalı tarafından mahkemece yapılan hesaplama yöntemine de itiraz edilmiş, 
 
 ## İstanbul BAM 9. HD 2021/2254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718529100)
+
 6 ile tazminat ödemelerinde istenilecek belgelere göre; maluliyet halinde “30/3/2013 tarihli ve ... sayılı Resmi Gazete'de yayımlanan Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik çerçevesinde düzenlenmiş sağlık kurulu raporu” gerekli evraklar içerisinde belirtildiğini, İlgili madde uyarınca başvuranın gerekli evraklarla başvuru yapması gerekirken maluliyet oranını gösterir rapor alınmadan ve ibraz edilmeden yapılan başvurunun geçerli bir başvuru olmadığından dava şartı yokluğu nedeniyle davanın usulden reddine karar verilmesi gerekirken kabulüne karar verilmesi usul ve yasaya aykırı olduğunu, sigortalı için tanzim edilen poliçe 06.04.2016 tarihli olmakla raporun Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik çerçevesinde düzenlenmiş olması gerektiğini, TRH-2010 yaşam tablosu verilerinin esas alınması ve iskonto oranı (teknik faiz) 1,8 olarak dikkate alınması suretiyle tazminat hesaplanması gerekirken genel şart değişikliğinden önceki yargısal uygulamalar doğrultusunda yani PMF 1931 Yaşam tablosunun hesaplama da kullanılması da usul ve yasaya aykırı olduğunu, Müvekkili
 şirketin geçici iş göremezlik tutarı ile ilgili sorumluluğu da 01.06.2015 yürürlük ve 04.05.2015 tarihli Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları kapsamında; geçici iş göremezlik tazminatının poliçe teminatı kapsamında olmadığını belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Davalı sigorta şirketi başvuru koşuluna ilişkin istinaf itirazı incelemesinde;
 
@@ -186,6 +194,8 @@ Karar sayılı ilamında da belirtildiği üzere, karara esas alınan rapordaki 
 Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/2184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716162100)
 
 Davacı vekili vekili dava dilekçesini özetle; 18/03/2007 günü dava dışı ...'ın sürücüsü olduğu, davalı şirkete ZMMS poliçesi ile sigortalı olan ... plakalı minibüs ile müvekkili ... idaresindeki ... plakalı aracın çarpışması sonucu meydana gelen kazada müvekkilinin ağır şekilde yaralandığını, kazanın meydana gelmesinde karşı sürücünün asli kusurlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.000,00-TL maddi tazminatın davalı şirkete başvurulduğu tarihin 8. iş gününden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

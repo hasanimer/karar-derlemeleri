@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2026/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204408800)
+
 Davalı ... vekili cevap dilekçesinden özetle; davanın haksız ve mesnetsiz olduğunu, davalının yol üzerinde yanında tarla sahibi şahıs ile kendisine ait olmayan ancak kallanımında olan tır ile hareket halinde olduğunu, dönüş yapmak üzere sinyal verdiğini, kazaya karışan aracın hızını artırarak davalının şerit değiştirmesine engel olmaya çalıştığını ve kazaya sebebiyet verdiğini, yapılan ceza yargılamasında verilen kararın üst mahkemeye itiraz nedeniyle taşındığını, davalının kazanın oluşumunda kusurunun bulunmadığını, davacıların mululiyetlerinin gerçeği yansıtmadığını, ceza yargılamasında davacı ...'in kaza sebebiyle kendisinde bir yaralanma olmadığını beyan ettiğini, davacının aracında meydana gelen zararın karşılandığını, talep edilen tazminat taleplerinin fahiş olduğunu, davacıların iddia ettikleri zararların gerçeği yansıtmadığını belirterek bu nedenlerle davanın reddini talep ettiği görülmüştür.
 
 …
@@ -37,6 +39,8 @@ yer almamasına göre geçici iş göremezlik zararı, SGK tarafından karşıla
 1-)Davacılar ve davalılar vekillerinin istinaf başvurusunun KABULÜ ile, 6100 sayılı HMK'nın 353/1-a/6 maddesi gereğince Kayseri 2. Asliye Ticaret Mahkemesinin 2021/826 Esas, 2024/931 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2026/631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206846400)
 
 Davacılar vekili dava dilekçesinde; dava dışı ... sevk ve idaresindeki ... plaka sayılı aracın 16.08.2022 tarihinde, davacıların oğlu müteveffa ...'nın kullanmakta olduğu ... plaka sayılı motosiklete çarparak ağır şekilde yaralanmasına ve sonrasında ölümüne sebebiyet verdiğini, dava dışı sürücünün kazanın tam kusuruyla meydana gelmesine sebebiyet verdiğini, trafik kazasına karışan ... plaka sayılı aracın kaza tarihi itibariyle davalı sigorta şirketinin teminatı kapsamında olduğunu, müteveffa ...'nın kazadan hemen sonra Ankara Bilkent Şehir Hastanesine kaldırıldığını, aylarca yoğun bakımda, yatağa bağımlı şekilde tedavi gördüğünü, ölümünden kısa bir süre önce Gölbaşı Şehit Ahmet Özsoy Devlet Hastanesine sevk edildiğini, yatağa bağımlı halde tedavisi sürerken 16.03.2023 tarihinde vefat ettiğini, müteveffa ...
 
@@ -55,6 +59,8 @@ Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve ge
 KTK 90/1-c maddesinde belirtilen "...Sürekli sakatlık tazminatı, ulusal doğum ve ölüm istatistikleri kullanılarak hazırlanan hayat tablosu, zorunlu mali sorumluluk sigortası genel şartlarında yüzde 2’yi geçmemek üzere belirlenen iskonto oranı ve sürekli sakatlık oranı esas alınarak hayat anüiteleri ile genel kabul görmüş aktüerya kurallarına uygun olarak hesaplanır..." şeklindeki maddenin 09.06.2021 tarihinde kanuna eklendiği, ancak 14/02/2023 tarih, 32104 Sayılı Resmi Gazetede yayınlanan Anayasa Mahkemesi’nin 29/12/2022 tarih 2021/82 Esas - 2022/167 Karar sayılı iptal kararı ile iptaline karar verildiği anlaşılmakla, TRH 2010 tablosu ve progressif rant yöntemi kullanılarak hesaplama yapılması gereğinin gözetilmesi yerindedir.
 
 ## Ankara BAM 26. HD 2026/625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206013800)
 
 Davacı vekili dava dilekçesinde; davalı şirkete ait aracın davacı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı olduğunu, 15.09.2019 tarihinde davalı sigortalıya ait aracın yayaya çarpması neticesinde üçüncü kişiye ödenen tazminatların davalı sigortalıya rücu etmek amacıyla Ankara 2.
 
@@ -95,6 +101,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 9. HD 2026/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202164000)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili sigorta şirketine ... numaralı zorunlu mali mesuliyet sigortası poliçesi ile sigortalı olan ... plaka sayılı sürücüsünün kaza yapması sonucu ... plakalı araçta hasar meydana geldiğini, sigortalı araç sürücüsünün kaza esnasında alkollü olması sebebiyle müvekkili sigorta şirketi tarafından ödenen hasar tazminatının Trafik Sigortası Genel Şartları uyarınca rücuen tahsili amacıyla davalı aleyhine İstanbul ....
 
 …
@@ -113,6 +121,8 @@ Diğer bir anlatımla, sürücünün alkollü olması tek başına hasarın temi
 Hükme esas alınan bilirkişi raporunda kusur yönünden yapılan incelemede alkollü sürücü dışında diğer araç sürücüsünün de kazanın gerçekleşmesinde kusurlu olduğunun tespit edilmiş olmasına göre kazanın münhasıran alkolün etkili ile meydana gelmediği anlaşıldığından ZMMS poliçesi kapsamında ödeme yapan davacı sigorta şirketinin sigorta genel şartları ve Karayolları Trafik Kanunu'nun 95/2.maddesi uyarınca ödediği tazminatı sigortalılarından rücu etme hakkı doğmadığı halde davanın reddi yerine kabulüne karar verilmesi doğru olmamıştır.
 
 ## İstanbul BAM 8. HD 2026/576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202901500)
 
 Dava, trafik kazasına bağlı cismani zarar nedeniyle tazminat istemine ilişkindir.
 
@@ -145,6 +155,8 @@ Tazminat hesabı yönünden yargı kurumları ile .. gibi diğer kurumlar arası
 
 ## İstanbul BAM 8. HD 2026/563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205841300)
+
 Davacılar vekili dava dilekçesinde özetle; davalı......... nezdinde ZMMS Poliçesiyle sigortalı ........ plakalı aracın 19/10/2015 tarihinde müteveffa sürücü ...'un sevk ve idaresinde iken direksiyon hakimiyetini kaybetmesi sonucunda meydana gelen trafik kaza sonucu ..........'un vefat ettiğini, müvekkillerinin 3. kişi konumunda olduklarını, Yargıtay'ın istikrar kazanmış kararlarına göre, davacıların salt mirasçı değil 3. kişi konumunda olduklarından tazminat talebinde bulunabileceklerini tespit edildiğini beyanla, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla (HMK.m.107) davacı eş ...... için 2.000,00-TL, çocuk ...... için 1.000,00-TL, çocuk ......için 1.000,00-TL ve çocuk ......için 1.000,00-Tl olmak üzere toplam 5.000,00-TL nin (davalı sigorta şirketinin azami poliçe limitiyle sorumlu olmak kaydıyla) olay tarihinden işleyecek avans faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -157,6 +169,8 @@ Diğer bir ifade ile Hazine Müsteşarlığı tarafın dan düzenlenen Karayolla
 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2026/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202197700)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilleri...'in eşi ve ...'ın babası ...nın 08/01/2009 tarihinde ... plakalı motosikletine ... plakalı kamyonun çarpması sonucu vefat ettiğini, müvekkiller adına tüm maddi ve manevi alacakları hususunda davalıya ihtarname keşide edildiğini, davalı sigorta şirketinin murisin kazada % 100 kusurlu olması nedeniyle talebi reddettiğini, müvekkili...'in kendisi ve çocuklarının masrafını karşılayacak maddi imkanı bulunmadığını, yaşanan bu kazadan sonra müvekkillerinin mağdur olduğunu beyanla fazlaya ilişkin hakların saklı kalmak kaydıyla şimdilik toplam 30.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihi olan 24/03/2016 tarihinden itibaren yasal faiziyle beraber davalıdan tahsilini talep ve dava etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017083800)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -52,6 +54,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Adana BAM 3. HD 2023/2300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964851600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, asıl dosya yönünden; davanın kabulü ile, geçici işgöremezlikten kaynaklanan 10.706,61 TL ve sürekli işgöremezlikten kaynaklanan 24.605,26 TL olmak üzere toplam 35.311,87 TL maddi tazminatın 13/12/2018 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ... Sigorta A.Ş (eski unvanı ...
 
 …
@@ -66,6 +70,8 @@ Bu madde hükümüne göre davacının trafik kazası nedeni ile tazminat davas�
 
 ## İstanbul BAM 9. HD 2023/2028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966058600)
+
 Dava maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -79,6 +85,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin yuk
 
 ## İstanbul BAM 8. HD 2023/1735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955036100)
+
 Mahkemece yapılan yargılama sonucunda; ''... olayın meydana gelmesinde davalıya sigortalı araç sürücüsünün tam kusurlu olduğu, davalının zararı karşılamak zorunda olduğu, hasar bedelinin ek raporda hesaplandığı, yapılan hesaplamanın denetlenebilir ve hüküm kurmaya elverişli olduğu, davacının, davalı sigorta şirketinden talep edebileceği hasar tazminatının 14.700,00 TL olduğu, aracın raporda tespit edildiği üzere daha önce defalarca kaza yaptığı ve bu kazalar sonucu aracın değer kaybına uğramayacağı anlaşılığından değer kaybına yönelik talebin reddine karar vermek gerektiği,davacının ıslah ile hasar bedeline ilişkin talebini artırdığı, bu bedelinde ıslah ile artırılan miktar üzerinden kabulünün gerektiği, davacı taraf hasar bedeli ve değer kaybı yanı sıra ekspertiz ücreti de talep etmiş olup, ekspertiz ücreti yargılama gideri olarak talep edilebileceğinden 250,00-TL ekpertiz ücretinin yargılama giderleri kısmında değerlendirmeye alındığı ''gerekçesiyle, Davanın KISMEN KABULÜNE, 14.700,00 TL hasar bedelinin temerrüt tarihi olan 18/11/2017 tarihinden itibaren yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, Değer kaybı talebinin reddine, karar verilmiştir.
 Karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri: davalı vekili, müvekkili şirket tarafından atanan ekspere araç fiziken gösterilmediğinden hasar dosyasının sonuçlandırılamadığını, bu nedenle davanın reddi gerektiğini, davacının taleplerinin fahiş olduğunu, davacının sunduğu ekspertiz raporunu kabul etmediklerini, müvekkili şirketin ekspertiz ücretinden sorumlu olmadığını, müvekkili şirketin sadece anlaşmalı servislerde yapılan onarım, tedarik ve işçilik bedellerinden sorumlu olabileceğini, araç geçmişte de kazalı olduğundan orjinal parçalarla onarılamayacağını, orjinal parçaların hasar bedeli tespitinde esas alınmasının hatalı olduğunu, hesabın trafik sigortası genel şartlarına göre yapılması gerektiğini, başvuru tarihinden itibaren faiz işletilmesinin de hatalı olduğunu belirterek kararın kaldırılmasını istemiştir.
 
@@ -87,6 +95,8 @@ Karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/1288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948056400)
 
 Bu nedenle eldeki davada, davalı sigorta şirketi yönünden, ispat yükünün yer değiştirdiğinden söz edildiğine olanak bulunmamaktadır.Hükme esas alınan bilirkişiler tarafından 5684 sayılı Sigortacılık Kanunu'nun 22'nci maddesinin 17'nci fıkrası uyarınca maddî hasarla sonuçlanan trafik kazaları için kanıt niteliğini taşıyan ve sigorta tazminatının ödenmesinde Karayolları Trafik Kanununun (KTK) 99'uncu maddesindeki kaza ve zarara ilişkin kaza ve zarara ilişkin tespit tutanağı hükmünde olan yetkili sigorta ekspertiz raporu da değerlendirilerek düzenlenen ve hükme esas alınan raporda, aşırı süratli araç kullanan önündeki araçlarla arasında güvenli ve yeterli izleme mesafesi bırakmayan davalı ...
 
@@ -98,6 +108,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalılar ... Sigorta A�
 …
 
 ## İzmir BAM 11. HD 2023/1172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933229300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı tarafından sigortalı araç sürücüsünün % 100 oranında asli kusurulu, davacı araç sürücüsünün ise kusursuz olduğu, davacının 4550,00 Euro zararı oluştuğu,910,59-Euro ekspertiz ücretinin uygun olduğu, belirtilerek; davanın kabulüne, karar verilmiştir.
 
@@ -112,6 +124,8 @@ Davalı nezdinde düzenlenen zorunlu mali mesuliyet sigorta poliçesinde araç b
 bulunmamaktadır. Bu itibarla, belirtilen hususlar yönünden tarafların istinaf başvurusu yerindedir.
 
 ## Ankara BAM 26. HD 2023/1143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984831500)
 
 Davalı ... vekili, açılan davanın usul ve yasaya, yargı kararlarına aykırı olduğunu, dava açılmadan önce başvuru yapılmadığından dava şartı yokluğundan reddine karar verilmesi gerektiğini, davacının hayatın olağan akışına uygun olarak malullüğü bulunmayan herhangi bir şahsa nazaran motosiklet kullanırken kask, dizlik ve koruyucu giysi kullanmadığını, bu sebeple zararlandırıcı olaya sebebiyet verdiği gibi, zararlandırıcı neticenin de artmasına neden olduğunu, davacı yanın faiz başlangıç tarihi yönünden taleplerinin de usul ve yasaya uygun olmadığını belirterek davanın reddini savunmuştur.
 
@@ -131,6 +145,8 @@ Davalı ... vekili ve davalı ... AŞ vekilinin istinaf başvurusunun KABULÜ İ
 
 ## İstanbul BAM 12. HD 2023/1069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918396900)
+
 Dava, davacı sigorta şirketi tarafından sigorta poliçesi kapsamında sigortalı dava dışı firmaya yapılan ödemenin davalı taşıyıcıdan rücuen tazmini için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -145,6 +161,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 45. HD 2023/1023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916502100)
+
 Ekspertiz raporunda; kazanın tutanakla ifade edildiği şekilde meydana geldiği, davalının % 100 oranında kusurlu olduğu, Hasara konu olan HGS sistemi ve bağlantı ekipmanlarının sabit elektronik cihaz niteliğinde olduğu ve sigortalı kayıtlarında "Plaka Tanıma Sistemi" başlığı altında muhasebeleştirildiği-kayıt alına alındığı, bu nedenle hasarın ... nolu Kapsamlı İşyeri Sigorla Poliçesi kapsamında değil, sigortalıya ait sabit ve taşınabilir elektronik cihazların teminat altına alındığı ... nolu Elektranik Cihaz Sigorta Poliçesi kapsamında değerlendirilmesi gerektiği, Onarım bedeli olarak onarımı üstlenen ... A.Ş. firması tarafından düzenlenmiş olan faturadaki KDV hariç 112.510,08 TL bedelin esas alındığı, Poliçede Özel Şartlar başlığı altında belirtilen "İş bu poliçe, ... sigorta bedellerinin %50'si olarak tanzim edilmiştir" hükmü doğrultusunda, hasar bedelinin % 50'si olan 56.255,04 TL hesap edildiği, Poliçedeki Muafiyetler/Müşterek Sigorta başlığı altında yer alan "x-ray cihazları ve otomatik kapı gibi hasarlarda, muafiyet uygulaması zarar gören malın %2'si oranında uygulanacaktır. Yani muafiyet zarar gören hasarlı malın sigorta bedeli üzerinden uygulanacaktır.
 Bina bedelleri muafiyet uygulamasında dikkate alınmayacaktır" özel şart hükmü gereğince, hasara konu olan ve kayıtlarda "Plaka Tanıma Sistemi" olarak yer alan Sirkeci Terminali HGS sisteminin 178.661,84 TL tutarındaki sigorta bedeli-değerinin %2'si esas alınmak suretiyle 3.571,24 TL tutarında muafiyet hesaplandığı, Ancak poliçede sigortalıya ait stabil ve taşınabilir elektronik cihazların %50'si teminat altına alındığı için muafiyet oranının da % 50'si olan 1.785,62 TL'nin esas alındığı Bu durumda hasar onarım bedelinin % 50'si olarak hesap edilen 56.255,04 TL'den, muafiyet oranının % 50'si olarak hesap edilen 1.785,62 TL'nin düşümü neticesinde hasar bedelinin 54.469,42 TL olarak hesap edildiği, poliçe teminatı kapsamında olan bu bedelin sigortalıya ödenerek, davalıya rücu edilebileceği belirtilmiştir. Bilirkişi raporu;
 
@@ -157,6 +175,8 @@ A.Ş.'nin Sirkeci terminalinde HGS sisteminden geçiş yapmak istediği sırada,
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı asilin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2023/986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974991300)
 
 Davacı vekili, 10.05.2019 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı dava dışı ... idaresindeki ... plakalı araç ile davacının idaresindeki ... plakalı aracın çarpışması sonucunda meydana gelen kazada davacıya ait aracın hasar gördüğünü, düzenlenen kaza tespit tutanağının olayın oluş şekline uygun düşmediğini, davacının %100 kusurlu olarak belirlendiğini, trafik uzmanı mütalaasına dayanılarak kusur oranına itiraz ettiğini ve zararının karşılanmasını istediğini ancak ödeme yapılmadığını, kaza sonucunda davacının aracında hasar ve değer kaybı oluştuğunu, ayrıca eksper raporu için ödeme yaptığını ileri sürerek, kazada tarafların kusur durumunun bilirkişi marifetiyle tespitine, fazlaya ilişkin hakları saklı kalmak kaydıyla 8.427,58 TL hasar bedelinin başvuru tarihi olan 01.07.2019 tarihinden itibaren işleyecek yasal faizi ile, değer kaybının nedeniyle 4.500,00 TL’nin ve eksper ücreti 800,00 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında değer kaybı talebini 4.794,75 TL, olarak ıslah etmiştir.
 

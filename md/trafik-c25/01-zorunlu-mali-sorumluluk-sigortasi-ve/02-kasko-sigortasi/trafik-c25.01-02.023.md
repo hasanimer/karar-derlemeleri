@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021669100)
+
 14/06/2022 tarihli kaza sonrası müvekkili tarafından sigortalı araç için alınan eksper raporuna göre araç değerinin 575.000,00-TL olduğu, Kasko Genel Şartları ve taraflarca imza altına alınmış Sigorta Poliçesi kapsamında davacı ile; belirlenen araç değerinden 408.300,00-TL sovtaj bedeli düşülerek davacıya 166.300,00-TL ödenmesi hususunda mutabakata varıldığı, davacının; bu tutarın ödenmesi şartıyla müvekkili şirketi dava konusu kazadan doğacak tüm talepler yönünden mutlak surette gayri kabili rücu olmak üzere ibra ettiği, somut olayda KTK'nın 111.maddesinin uygulanma yeri bulunmadığı, ödenen maddi hasar tazminatı ile ödenmesi gereken maddi hasar tazminatı arasında fahiş nispette fark yok ise, ödemeye dair anlaşmanın geçerli olduğu, yerel mahkeme tarafından hükme esas alınan bilirkişi raporunda hesaplanan araç rayiç değerinin fahiş hesaplandığı, sundukları emsallerin gözetilmediği, internet üzerinden yapılan rayiç değer tespitinin hukuka aykırı olduğu ve delil niteliğinin bulunmadığı, davacının faiz taleplerinin haksız ve hukuka aykırı olduğu, hususlarına ilişkindir. Dava: kasko sigorta poliçesi kapsamında tazminat istemine ilişkindir. Dosyada yapılan incelemede;
 14/06/2022 günü ... plakalı araç ile, davalı nezdinde sigortalı ... plakalı aracın karıştığı trafik kazası neticesinde; sigortalı aracın pert olduğu, davacı tarafından sigorta şirketine yapılan başvuru üzerine açılan hasar dosyası kapsamında, sigortalı aracın rayiç değeri 575.000,00-TL kabul edilip, pert halde 408.300,00-TL satılması (24/06/2022 tarihli ve ... yevmiye no lu araç satış sözleşmesi) nedeniyle sovtaj bedeli de 408.300,00-TL kabul edilerek aradaki fark olan 166.300,00-TL nin ödenmesine karar verildiği ve davacıya ödemenin yapıldığı (06/07/2022 tarihli dekont), davacının; kesin mutabakatname, ibraname, feragatname, makbuz başlıklı belge ile davalı sigorta şirketini ibra ettiği, davacının müteakip araç bedelinin ve dolayısıyla ödemenin eksik olduğunu belirterek, görülmekte olan davayı açtığı anlaşılmıştır. Toplanan delillerin ilk derece mahkemesinin kararı ve gerekçesi ile birlikte, istinaf başvuru nedenleri de göz önüne alınarak incelenmesi ve değerlendirilmesi neticesinde;
 
@@ -31,6 +33,8 @@ Bu durumda davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkem
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun kabulüne, (HMK.m.353/1-b/2) a/İstinaf karar ve ilam harcının talebi halinde davalıya iadesine, b/İstinaf yasa yoluna başvuran davalı tarafından, istinaf aşamasında yapılan diğer giderlerin ise takdiren üzerinde bırakılmasına, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, 2/İstanbul Anadolu 9.Asliye Ticaret Mahkemesi'nin 2022/873 esas, 2024/164 karar sayılı ve 15/02/2024 günlü kararının HMK'nın 353/1-b/2 madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2024/638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024533700)
 
 Dava, trafik kazasından kaynaklanan ölüm nedeniyle tazminat istemine ilişkindir.
 
@@ -43,6 +47,8 @@ Sigorta A.Ş. lehine hükmedilmesi gereken maktu vekalet ücretinin, ilk derece 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Bakırköy 5. Asliye Ticaret Mahkemesi'nin 02/03/2020 tarih ve 2017/872 Esas - 2020/160 Karar sayılı kararına karşı davalı ... Sigorta A.Ş vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034291400)
 
 Davacı vekili dava dilekçesinde; 15/08/2020 tarihinde davacı şirkete ait damperli kamyon ile dava dışı ... A.Ş.'ye ait trans mikser arasında maddi hasarlı kaza meydana geldiğini, kaza nedeniyle ... A.Ş.'ye ait araçta oluşan hasar bedelinin davacı şirket tarafından ...
 
@@ -66,6 +72,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1.
 
 ## Ankara BAM 21. HD 2024/625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037032700)
+
 Davalılar ... ve ... tarafından sunulan cevap ve karşı dava dilekçesinde özetle; taraflara ait araçlar arasında trafik kazasının olduğunun doğru olduğunu ancak davacı tarafın olay da % 100 kusurlu tarafın müvekkilleri olduğu yönündeki iddianın doğru olmadığını, sürücü ...'ın olaydan sonra araç sürücüleri tarafından düzenlenen 09/02/2018 tarihli kaza tespit tutanağında ''1441 Caddeden aşağı inerken sollama yaptığım sırada 1446.
 
 …
@@ -75,6 +83,8 @@ Birleşen dava dosyası yönünden yapılan incelemede, 09/02/2018 tarihinde dav
 yanın ZMMS'si tarafından yapılan 30.600,00 TL'lik ödemenin düşülmesi ve davacı yana sigortalı araç sürücüsünün %25 kusur oranı düşüldükten sonra davacı sigorta şirketinin davalı yandan 12.600,98 TL'yi rücuen talep ve dava hakkı bulunduğu anlaşıldığından açılan davanın kısmen kabul kısmen reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırıdır.
 
 ## Sakarya BAM 3. HD 2024/551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008245700)
 
 Davalı Anadolu Anonim Türk Sigorta şirketi vekili cevap dilekçesinde; KTK 109 md uyarınca motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağını, dava konusu olay 17.09.2017 tarihinde gerçekleştiğinden, davacıların talep hakkı zamanaşımına uğradığını, dolayısıyla, zamanaşımı nedeniyle davanın reddi gerektiğini, dava konusu kazaya karıştığı ifade edilen ... plakalı araç davalı şirket tarafından 18.7.2017-2018 tarihlerini kapsayan ... numaralı Trafik Poliçesiyle sigortalandığını, davayı kabul anlamına gelmemekle birlikte, davalı şirketin sorumluluğu trafik poliçesindeki limitler ve sigortalıların kusuru ile sınırlı olduğunu, sigortalı araca atfedilen kusurun kabulünün mümkün olmadığını, müvekkili şirket tarafından sigortalanan aracın, iddia edilen zararın meydana gelmesinde herhangi bir kusuru bulunmaması nedeniyle davanın reddine karar verilmesini talep etmiştir.
 
@@ -102,11 +112,15 @@ Antalya 2. Asliye Ticaret Mahkemesinin ... Esas - ....Karar sayılı, 22/02/2021
 
 ## İstanbul BAM 8. HD 2024/457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015049300)
+
 K A R A R Görülmekte olan dava; sigortalı araçta trafik kazasına bağlı oluşan hasar bedelinin kasko sigorta poliçesi kapsamında ödenmesini müteakip, ödenen bedelin kusurlu aracın ZMM sigortacısından rücuen tahsili için başlatılan icra takibine itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yapılan yargılama neticesinde; -davacının davasının kısmen kabulü ile, davalının İstanbul ... İcra Müdürlüğü'nün ... esas sayılı takip dosyasına yaptığı itirazın 12.084,42-TL asıl alacak üzerinden iptaline, takibin 12.084,42-TL asıl alacak üzerinden takip talebindeki takip gibi devamına,-alacak üzerinden %20 icra inkar tazminatı 2.416,88-TL' nin davalıdan tahsili ile davacıya verilmesine karar verilmiş, davalı vekili tarafından; kararın usul ve yasaya aykırı olduğu belirtilerek yasal süresi içerisinde istinaf yasa yoluna başvurulmuştur.Dosyada yapılan incelemede; davacı tarafından davalı aleyhine İstanbul ... İcra Dairesi'nin ... esas sayılı takip dosyası kapsamında 12.084,42-TL asıl alacak, 745,58-TL işlemiş faiz olmak üzere, toplam;
 12.830,00-TL alacağın tahsili hususunda icra takibine geçildiği, itiraz üzerine duran takibin devamını temin için ise eldeki itirazın iptali istemli davanın açıldığı, ilk derece mahkemesince davanın 12.084,42-TL alacak yönünden kabulüne karar verilerek 2.416,88-TL miktarında davalı aleyhine icra inkar tazminatına hükmedildiği anlaşılmıştır.29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2.madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalarda ilk derece mahkemesince verilen karar kesin olup, hüküm tarihi olan 2023 yılı itibariyle kesinlik sınırı 17.830,00-TL'ye çıkartılmıştır.HMK'nın 346/1.maddesi hükmü uyarınca, ilk derece mahkemesi kararının miktarı itibariyle kesin olduğu durumlarda usulden red kararının yerel mahkemesince verilmesi gerekli ise de, temyiz merciine de aynı yetkinin tanındığı 01/06/1990 gün ve 1989/03-1990/04 sayılı İçtihadı Birleştirme Kararı da gözetilmek suretiyle, davalı vekilinin istinaf dilekçesinin ve isteminin;
 HMK'nın 346/1 ve 352. maddeleri gereğince ilk derece mahkemesinin kararının kesin ve bu nedenle istinafı kabil kararlardan olmaması nedeniyle usulden reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
 ## İstanbul BAM 9. HD 2024/416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023207300)
 
 Dava, kasko poliçesinden kaynaklanan ikame araç bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -121,6 +135,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin isti
 
 ## İstanbul BAM 8. HD 2024/415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013844200)
+
 Hukuk Dairesi'nin emsal içtihatları da gözetilerek yapılan değerlendirme ile davacının aynı model ve yaşta aynı özellikleri taşıyan yeni bir aracı alması için geçecek makul sürenin 20 gün olacağı, taraflarca itiraz edilmeyen bilirkişi raporuna göre günlük araç kira bedelinin ortalama 200,00-TL olduğu, buna göre araç mahrumiyet zararının 4.000,00-TL olduğu, davacı şirketin, davalı sigortacıya başvuru tarihi olan 02/01/2018 tarihine TTK'nın 1427. maddesi gereğince 45 gün eklendiğinde davalı sigorta şirketinin 20/03/2018 tarihinde temerrüde düştüğü gerekçesi ile; "Davanın KISMEN KABULÜ ile, davaya konu ... plakalı, ...marka, 2015 model araç davalıya bırakılmak kaydıyla, 140.000,00 TL araç rayiç bedeli, 4.000,00 TL kazanç kaybı olmak üzere toplam 144.000,00 TL'nin 20/03/2018 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınıp davacıya verilmesine, Fazlaya ilişkin talebin reddine" karar verilmiş, karara karşı davalı vekilince istinaf kanun yoluna başvurulmuştur.
 Davalı vekilinin istinaf nedenleri; müvekkili tarafından yapılan araştırma neticesinde kaza tespit tutanağındaki tarihin kaza tarihi olmadığı, kazaya karışan taraflarca haksız kazanç sağlamak amacıyla düzenlenen kaza tespit tutanağında kaza tarihinin farklı gösterildiği, bu suretle Kasko Poliçesi Genel Şartlarının B.1.4 maddesinde yer alan zorunlu haller dışında, rizikonun gerçekleştiği yer veya şeylerde bir değişiklik yapmamak, maddesini ihlal etmek suretiyle yine Genel Şartların A.5.maddesinde yer alan hususların tespitini imkansız hale getirildiği, kaza tespit tutanağında değişiklik yapılmış olması nedeniyle zararın teminat kapsamında olmadığı, kazanç kaybına ilişkin talebin teminat kapsamında olmadığı hususlarına ilişkindir.Dava, kasko poliçesinden kaynaklanan tazminat istemine ilişkindir. Dosya kapsamında yer alan taraflar arasında imzalanan Ticari Genişletilmiş Kasko Sigorta Poliçesinin "Kiralık Araç Hizmeti" başlıklı maddesinde kiralık araç hizmeti verilecek durumlar belirlendikten sonra "Cam kırılması, radyo-teyp, yanma, çalınma ve pert hasarları teminat dışındadır." düzenlemesine yer verilmek suretiyle pert hasarlarının teminat kapması dışında tutulduğu anlaşılmıştır.
 
@@ -130,6 +146,8 @@ Bu nedenle, davalı vekilinin yerinde görülen istinaf isteminin kısmen kabul�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 13/11/2020 tarih ve 2018/787 Esas-2020/726 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/2 maddesi gereğince KISMEN KABULÜNE, a-)İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davacıya iadesine, b-)İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c-)İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2-)İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin13/11/2020 tarih ve 2018/787 Esas- 2020/726 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2024/348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011161400)
 
 Davacı vekili ıslah dilekçesi ile 20.000,00 TL olan taleplerini 6.616,93 TL artırarak 26.616,93 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -151,6 +169,8 @@ Düzenleme ile birlikte somut olaya değerlendirildiğinde, davacıya ait ... pl
 Dosya kapsamına uygun, gerekçeli ve denetime elverişli makine mühendisi bilirkişinin raporunda da belirtildiği üzere davalı sigorta şirketi nezdinde kasko poliçesi bulunan ... plaka aracın tali yoldan bölünmüş yola çıkarken düz seyreden diğer araca geçiş hakkı vermemesi nedeniyle kazanın gerçekleştiği ve sigortalı aracın %100 kusurlu olduğu, kaza sonucu hasarlanan araçta değiştirilmesi, onarılması gereken parça ve işçilik bedeli olmak üzere toplam 25.438,08 TL hasar meydana geldiği, %18 KDV eklendiğinde 4.578,85 TL olmak üzere toplam 30.016,93 TL olduğu, davacı yanca poliçe kapsamında aracın davalı sigortalı şirketinin anlaşmalı servislerinde tamir edildiğine ilişkin herhangi bir bilgi belge dosyaya sunulmadığından %25 servis muafiyetinin ve kaza başına 3.400,00 TL muafiyetin bu bedelden düşülmesi ile (30.016,93 TL -3400.00 TL=26.616,93 TL x %25 servis muafiyeti olan - 6.654,23 TL=) 19.962,70 TL hasar meydana geldiğinden açılan davanın bu bedel üzerinden kabul edilmesi gerekirken yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırıdır.
 
 ## Ankara BAM 21. HD 2024/333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007844900)
 
 Davacı vekili 10/01/2020 tarihli dilekçesi ile 1.000,00 TL olarak açtıkları davalarını fazlaya ilişkin haklar saklı kalarak 88.500,00 TL artırarak, 89.500,00 TL'nin kazanın meydana geldiği 28.08.2018 tarihinden itibaren işleyecek en yüksek ticari faizi ile davalı sigorta şirketinden tahsiline karar verilmesini talep etmiştir.
 

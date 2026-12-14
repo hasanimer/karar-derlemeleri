@@ -44,6 +44,8 @@ Başkanlığı tarafından düzenlenen ... tarihli ... raporda, davacının ... 
 
 ## Sakarya BAM 3. HD 2025/637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128986500)
+
 Davalı ... ve ... vekili cevap dilekçesinde; davacının otoyolda kendi rızası ile araçtan indiğini, davacının otobüsten indirilmesiyle kaza arasında illiyet bağı kurulamayacağını, zira davacının davacının araçtan indiği yerin gişe çıkışı yol ayrımı olduğunu, buradan yürüyerek otoyola girmeden istediği yere gidebilecekken kontrolsüz bir şekilde otoyola çıktığını ve kazanın meydana geldiğini, davacıya otoyolda müvekkilinin değil, başka iki aracın çarptığını ve olay yerinden uzaklaştıklarını, davacının emekli olduğunu ve sağlık güvencesi bulunduğunu, buna rağmen devlet hastanesi yerine özel bir hastanede tedavi olmayı seçtiğini, davacının yaşı itibariyle zaten bakıma ihtiyaç duyabileceğini, bu nedenle bakım masrafı talep etmesinin hukuka aykırı olduğunu iddia ederek davanın reddini talep etmiştir.
 
 …
@@ -94,6 +96,8 @@ Davalılar ... ve ... vekili, davanın görevsiz mahkeme açıldığını, Asliy
 
 ## İstanbul BAM 9. HD 2025/467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131553600)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -109,6 +113,8 @@ Hukuk Dairesinin 2021/13975 E. - 2022/7544 K. ve 2021/15255 E. - 2022/7709 K. sa
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Asıl davada davacı ... vekili, birleşen davada davacılar vekili, asıl ve birleşen davada davalı ... vekili, asıl davada davalı ... Sigorta vekili ve asıl ve birleşen davada davalı ... sigorta vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140568200)
 
 Davacı vekili dava dilekçesinde; 28.03.2018 tarihinde davalı ...’un maliki ve sürücüsü olduğu, davalı sigorta şirketi tarafından ZMMS ile sigortalı aracın, otobüs durağına yürümekte olan davacı yayaya çarpması sonucu meydana gelen trafik kazasında davacının yaralandığını, geçici ve sürekli iş göremezliğinin doğduğunu, davalı araç sürücüsü hakkında Ankara 31.
 
@@ -137,6 +143,8 @@ Davalılar tarafından hesap raporuna itiraz edilmiş ise de, mahkemece hükme e
 Davacı vekilinin, davalı ... vekilinin ve davalı ... Sigorta A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128115300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/1796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190653200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin araç kiralama işiyle uğraştığını ve ... plakalı aracın Rent A Car Kasko Poliçesiyle S.S. ... Sigorta Kooperatifi tarafından sigortalandığını, aracın kira sözleşmesi kapsamında kullanıldığı esnada meydana gelen trafik kazasında hasarlandığını, zararın kasko poliçesi kapsamında S.S. ... Sigorta Kooperatifi tarafından karşılanması gerektiğini, kazanın sigorta şirketine ihbar edildiğini, hasar dosyası açıldığını, incelemeler yapan sigorta şirketinin somut ve kabul edilebilir gerekçe göstermeksizin zararı gidermekten imtina ettiğini ve ödeme yapılmayacağının belirtildiğini iddia ederek şimdilik 57.856,93 TL hasar bedeli tazminatı ve 472,00 TL ekspertiz ücreti olmak üzere toplam 58.328,93 TL'nin avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -46,6 +48,8 @@ oluşabileceği, kazanın oluş şekli ile hasar arasında illiyet bağı bulund
 Taraf vekillerinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 4. HD 2025/1344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156986600)
 
 Davacı vekili dava dilekçesinde özetle; davacı ...’in ...’da ikamet ettiğini, 27/09/2017 tarihinde ...’in babasına ait ... plakalı ... marka araç ile bölünmüş yolun ... ...
 
@@ -113,6 +117,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Ankara BAM 26. HD 2025/760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152546400)
+
 Davacı vekili, 27.12.2021 tarihinde, davalı ...’in işleteni, davalı ... şirketinin zorunlu mali sorumluluk sigortacısı olduğu, davalı ... idaresindeki ... plakalı aracın, davacı ... idaresindeki, davacı ...’ye ait ... plakalı araçla çarpışması sonucu meydana gelen trafik kazasında davacıya ait araçta hasar oluştuğunu, davacı sürücü ...'nin yaralandığını, karşı aracın kazadan sonra olay yerinden uzaklaştığını, kazaya ilişkin Ankara Batı Cumhuriyet Başsavcılığı tarafından yapılan soruşturmada karşı aracın tespit edilebildiğini, kazanın oluşumunda davalı araç sürücüsünün asli kusurlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00TL hasar bedeli, 1.000,00-TL mahrumiyet bedeli, 10.000,00TL değer kaybının tüm davalılardan, kazada yaralanan davacıların uğradığı manevi acıların tazmini için 50.000,00-TL manevi tazminatın davalı araç sürücüsü ve işleteninden kaza tarihinden itibaren işleyecek ticari faizi ile birlikte tahsiline karar verilmesini talep etmiş, yargılama sırasında hasar bedeli talebini 37.385,87 TL'ye, araç mahrumiyet bedeli talebini 2.264,00 TL'ye arttırmıştır.
 
 …
@@ -133,6 +139,8 @@ Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkind
 Haksız fiil neticesinde maddi zarar meydana gelmiş ise, zarar gören haksız fiil neticesinde meydana gelen gerçek zararını talep edebilir. Oluşan hasarın onarılarak giderilmesi halinde, davacının talep edebileceği miktar, kaza tarihi itibariyle piyasa koşullarında onarım bedeli ile sınırlı olup, bu şekilde tespit edilen bedelden ayrıca iskonto uygulanamaz. Trafik kazasından kaynaklanan araç hasarında da; kaza tarihindeki piyasa koşullarına göre belirlenecek onarım bedelinden çıkma parça kullanılması vs. nedenlerle onarım bedelinden ayrıca iskonto uygulanmaz, ancak onarım bedelinin belirlenmesinde araçta kıymet kazanımı meydana gelmiş ise bu miktar nazara alınabilir, ayrıca amortisman ve hurda indirimi söz konusu ise değerlendirilerek, tazminat miktarı belirlenir.
 
 ## Diyarbakır BAM 4. HD 2025/728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141232800)
 
 Davacı vekili dava dilekçesinde özetle;
 "Müvekkiline ait .... plakalı araç ile davalı sigorta şirketine .... poliçe numarası ile trafik sigortalı..... plakalı kamyon arasında ..... tarihinde ..... yolu arasında yaralanmalı ve maddi hasarlı trafik kazası gerçekleştiğini, taraflar arasında düzenlenen maddi hasarlı kaza sonrası tutulan kaza tespit tutanağından anlaşılacağı üzere davalı şirket tarafından trafik sigortalı ..... plakalı araç sürücüsünün tamamen kusurlu olduğunu, kaza sonrası onarıma giren araçta birçok parçanın değişimi gerektiğini, parça değişimi ve onarım giderleri sigorta şirketince karşılanmışsa da orijinal parça yerine eşdeğer veya ikinci el değişen parçalar takılmış olduğunu, bu sebeple müvekkiline ait aracın onarımı ile değişen parçalar hasar fark bedeli oluşturduğunu,kaza sonrası müvekkiline ait araçta ağır hasar meydana geldiğini, kaza sonrası müvekkiline ait aracın değer kaybına uğradığını,davalı sigorta şirketinin taleplerine karşılık 5.000 TL ödeme yaptığını ancak ödenen bu tutarın yetersiz olduğunu, bakiye alacak için davalı sigorta şirketine tekrar başvuru yapılmışsa da taleplerine ilişkin herhangi bir cevap verilmediğini,davanın belirsiz alacak davası olarak kabulüyle, fazlaya ilişkin talep ve
@@ -180,6 +188,8 @@ Davalı taraf, davaya konu trafik kazası sonucu, davacının aracında meydana 
 
 ## İstanbul BAM 40. HD 2025/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128724000)
+
 Hükme esas alınan bilirkişiler tarafından, Bakırköy 5'inci Sulh Hukuk Mahkemesinin 2018/41 Değişik İş sayılı dosyasında bulunan 27/2/2018 tarihli bilirkişi raporu ile Maddi Hasarlı Trafik Kazası Tespit Tutanağı içeriği ile 5684 sayılı Sigortacılık Kanunu'nun 22'nci maddesinin 17'nci fıkrası uyarınca maddi hasarla sonuçlanan trafik kazaları için kanıt niteliğini taşıyan sigorta ekspertiz raporu da incelenerek düzenlenen 20/8/2020 tarihli raporda, KDV dahil parça ve işçilik bedelinden, orijinal parça değişiminden dolayı kıymet kazanma tenzili ve hasarlı parçaların hurda değerinin mahsubundan sonra, zarar miktarı göre, davaya konu trafik kazası nedeniyle 15.800 TL tutarında zarara uğradığı saptanan davaya konu otomobilde oluşan değer kaybının ise 1.324 TL olduğu bildirilmiş; böylece, davacıya ait otomobilde oluşan hasarın onarım bedelinin, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişiler kurulu raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı sonucuna
 varılmıştır. Ancak, HMK'nin 107'nci maddesi kapsamında belirsiz alacak davası niteliğinde açılan eldeki davada, 25/11/2020 günü sunulan bedel belirleme dilekçesinde yer verilen talep sonucunun zamanaşımına uğramadığının anlaşılması karşısında, davanın kabulüne hükmolunması gerekirken, kısmen kabulüne karar verilmesinde isabet görülmemiştir. Öte yandan, davacı vekili dava dilekçesinde hükmolunacak tazminata olay tarihinden itibaren faiz uygulanmasını talep etmiş ise de, dosyaya eklenen hasar dosyası içeriğinde yer alan davacı vekilinin zararın giderilmesine ilişkin 30/3/2018 tarihli dilekçesinin davalı ...
 
@@ -188,6 +198,8 @@ AŞ'ye hangi tarihte ulaştığı belli olmadığından, KTK'nin 99'uncu maddesi
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:I-Davacı ... vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2025/451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140295100)
 
 Otomotiv'den alman 24/10/2016 tarihli ... seri nolu 180,00 TL tutarlı antifriz faturasının toplamı 8.960,00 TL tazminat taleplerinin uygun olduğu, şanzıman onarımında kullanılan parçalar orijinal olmasa da kullanılan yan sanayi parçalar uluslararası yeterliliği olan bir firmanın parçaları olup yüksek km yapmış bir aracın çalışan mekanik aksamını yenilemede kullanıldığı, parçaların sıfırlandığı ve ithalatçı tarafından 13/06/2014 tarihli Resmi Gazete yayımlanan Garanti Yönetmeliği Ek-1 10 numaralı madde içeriğine göre garanti kapsamında olduğu, 6 yaşında, yüksek km'li davacı aracının şanzıman aksamı yenilenmiş olup mekanik iyileştirme gördüğü, değer kaybı olmadığı, 2.714,00 TL tutarlı debriyaj seti faturası, davacının kendi isteğiyle değişmiş olup hasarla alakası olmadığı, bu nedenlerle davacının 8.960,00 TL tutarlı zararının davalı tarafından tazmininin gerektiği hususlarında kanaat bildirilmiştir.Taraflarca kök rapora itiraz edilmesi üzerine itirazlarının giderilmesi amacıyla alınan ek raporda; kusurun tamamen yağ değişimi yapan davalı firmaya ait olduğu, şanzıman sökme, takma ve dağıtma toplama işlemleri için ihtiyaç olan sürenin 3 gün olduğu, davalının ilk müdahalede bilabedel
 koyduğu şanzıman yağı ile alakalı alacağı olmadığı, davacının aracındaki tapa gevşemesi kaynaklı hasar ile debriyaj baskı balata grubunun alakasının olmadığı, bu nedenlerle kök rapordaki tespit ve değerlendirmelerin, hasar miktarına yönelik hesaplamaların aynen geçerli olduğu hususlarında kanaat bildirilmiştir.Yargıtay 23. Hukuk Dairesi'nin 05/11/2018 tarih 2016/991 E. 2018/5119 K. sayılı kararında; "...6102 Sayılı TTK'nın 23/1-c maddesi tacirler arasındaki hizmetin ayıplı olması halinde yapılması gereken işlemleri düzenlemektedir. Anılan maddeye göre hizmet alan tacir, malın ayıplı olduğu açıkça belli değilse, malı teslim aldıktan sonra malı incelemek veya incelettirmek, malın ayıplı olması halinde 8 gün içinde bu durumu hizmet verene iletmek durumundadır.
@@ -213,6 +225,8 @@ Davacı vekili istinaf dilekçesi ile; müvekkilinin satıştan dönme gibi bir 
 Somut olayda, dava konusu aracın bırakıldığı serviste garanti kapsamında orijinal parça değişimi ile ücretsiz tamirinin yapılması, söz konusu tamir sonrası aracın mevcut halinin sorunsuz kullanımı ve beklenen faydayı sağlaması bu durumun aksine dair delilin gelinen aşamada bulunmaması, dava konusu araç bedeli ile ayıp nedeniyle doğan değer kaybı dikkate alındığında, davacının seçimlik haklarından ayıpsız misli ile değişim ya da bedel iadesini içeren sözleşmeden dönme hakkını kullanmasının TMK’nin 2 ve TBK’nin 227/4 maddeleri gözetilerek hakkaniyete ve taraflar arasındaki hak ve menfaatler dengesine aykırı olduğu dolayısıyla mahkemece nispi metoda göre yöntemince hesaplanan değer kaybı üzerinden karar verilmesinin doğru olduğu, aksine yönelik istinaf sebeplerinin yerinde olmadığı değerlendirilmiştir.
 
 ## İstanbul BAM 43. HD 2024/1393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078630900)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Dosya kapsamında, belirtilen ayıp iddiasının üretimden kaynaklı ve gizli ayıp niteliğinde olduğu hükme esas alınan hukuka uygun bilirkişi raporundan anlaşılmış ve mahkememizce de kabul edilmiştir. Buna göre, ayıp ihbarı öğrenilmesinden hemen sonra derhal yapılmalıdır.
 

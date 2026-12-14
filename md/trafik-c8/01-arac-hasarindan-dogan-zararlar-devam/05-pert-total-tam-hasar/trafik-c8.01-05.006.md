@@ -80,6 +80,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## Sakarya BAM 3. HD 2026/629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202160600)
+
 Davacı vekili dava dilekçesinde; davalı Anadolu Anonim Türk Sigorta Şirketi'ne Genişletilmiş Kasko Sigortası ile sigortalı davalı Tuncaylar Madencilik Nak.İnş.Zahire Turizm San.ve Tic.Ltd.Şti.'nin malik ve işleteni olduğu 14 ... plakalı aracın, 23.02.2022 tarihinde davalı ... idaresinde seyir halindeyken müvekkiline ait 34 ... plakalı araca çarparak maddi hasarlı trafik kazasına sebep olduğunu, kazanın meydana gelmesinde 14 ... plakalı araç sürücüsü davalı ...'nın %100 asli kusurlu olduğunu, müvekkiline ait 34 ... plakalı araç, BMW 420d GRAN COUPE marka M1 sınıf 2015 model olup ikinci el piyasası güçlü olan bir araç olduğunu, ancak kaza nedeniyle emsallerine göre önemli oranda değer kaybettiğini, 14 ... plakalı aracın kaza tarihinde trafik sigortacısı olan dava dışı Zurich Sigorta A.Ş. nezdinde kaza nedeniyle hasar dosyası açıldığını ve sigorta şirketinin atadığı eksper tarafından aracın tamir onarım hasar bedelinin KDV dahil 112.100,00-TL olduğunun tespit edildiğini, Zurıch Sigorta A.Ş. tarafından trafik sigortası poliçe teminat limitleri kapsamında müvekkiline 50.000,00-TL hasar ödemesi yapıldığını, ne var ki düzenlenen eksper raporunda orijinal parça yerine eşdeğer ya da yan
 sanayi parça fiyatları kullanılarak hasar onarım bedelinin düşük hesaplandığını, parça fiyatları üzerinden haksız ve hukuka aykırı iskonto yapıldığını, müvekkilinin orijinal parça ile değişim yapılmasını talep etme hakkı bulunduğunu belirterek HMK'nın 107 maddesi gereğince bilirkişi incelemesi sonucunda talep arttırım hakları saklı kalmak kaydıyla araçta oluşan değer kaybı olarak 100,00 TL ve hasar bedeli olarak 45.000,00 TL olmak üzere toplam 45.100,00 TL'nin işleten ve sürücü bakımından kaza tarihinden itibaren davalı sigorta şirketi bakımından temerrüt tarihinden itibaren işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen (sigorta şirketi poliçe limiti ile sınırlı olmak üzere) tahsiline, karar verilmesini talep etmiştir.
 
@@ -153,6 +155,8 @@ Davalı ... Paz. A.Ş.nin istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 
 
 ## İstanbul BAM 8. HD 2026/423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202965200)
+
 Davacı vekili dava dilekçesinde özetle; 01/08/2025 tarihinde, ...'ın maliki olduğu, davalı sigorta şirketine Zorunlu Mali Mesuliyet Sigortası ile sigortalı, davalı ...'nin sevk ve yönetimindeki ... plakalı araç ile davacı müvekkilinin yönetimindeki ... plakalı aracın çarpışması sonucunda meydana gelen trafik kazasında müvekkilinin aracının hasara uğradığını, kaza sonrasında tanzim olunan kaza tespit tutanağı ile davalı sürücünün asli kusurlu olduğunun tespit edildiğini, davalı sigorta şirketine başvuru yapıldığını ancak ödeme yapılmadığını beyanla, şimdilik (HMK md.
 
 …
@@ -174,10 +178,14 @@ Ne var ki Dairemizce tespit edilen hukuka aykırılık yeniden yargılama yapıl
 
 ## İstanbul BAM 46. HD 2026/412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197360900)
+
 550 TLmahrumiyet, 6.193,95 TL araç onarım bedeli ve 9.546,19-TL takip öncesi işlemiş faiz olmak üzere toplam 16.290,14-TL alacağın tahsili talebinin yerinde sonucuna varılmış, davanın kabulüne karar verilmiş, karara karşı davalı taraf istinaf yasa yoluna başvurmuştur. İstinaf incelemesi, HMK'nın 355.maddesi uyarınca, ileri sürülen istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır.Davalı son istinaf başvurusunda yine; aracın km tespiti için gerekli teknik ekipmana sahip olmadığını, davacı şirketin ekspertiz hizmeti yapan şirket olduğu, şirketçe işbu aracın ekspertizi yapılırken aracın kilometresi düşürüldüğü halde orjinalmiş gibi gösterildiğininden bahisle kusur verildiği halde, araç kilometresinin dava dışı....ŞTİ. tarafından düşürülmüş olduğu, davalı şirketin kusurunun bulunmadığını iddia etmiştir. Ancak benzer taleplerle açılan İstanbul 8 Asliye Ticaret Mahkemesinin 2014/308 E. Ve 2015/650 sayılı kararı, Yargıtay 13. Hukuk Dairesinin 26.06.2018 tarih 2015/38962 E ve 2018/7292 K sayılı ilamı ile onanmıştır.
 Bu dosyanın kararı incelendiğinde; davacının aracı satın almadan önce diğer davalı ..A.Ş. nezdinde inceleme yaptırtıp, 22/09/2006 tarihli ekspertiz raporu aldığı, ekspertiz raporunda aracın 115.522 km olduğu ve ayrıca sol çamurluk ve arka tamponun boyalı, sağ amortisörün patlak ve fren balatalarının değişmesi gerektiğinin belirtildiği, sonrasında yine davalı ekspertiz şirketine tamir ödeme yapıldığı sonucuna varılarak tüm onarımlar dikkate alınmış ve 10.693,95 TL onarım bedeli +1.050,00 TL araç mahrumiyet bedeli +1.500,00 TL değer kaybı) olmak üzere toplam 13.243,95 TL olması gerektiği sonucuna varılmış, ayrıca davacının ihtarına karşı tanzim olunan 13/02/2007 tarihli cevabi ihtar davalı ... yönünden temerrüt kabul edilerek karar verilmiştir. Hüküm altına alınmayan bakiye zarar yönünden kesinleşmiş dosyada alınan bilirkişi raporuna göre karar verilmiş olmasında usul ve yasaya aykırı bir yön bulunmadığından davalının tüm istinaf isteminin reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 9. HD 2026/340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195802100)
 
 Dairemiz kararı doğrultusunda İTÜ bilirkişi heyetinden aldırılan bilirkişi heyet raporunda; üç trafik şeritli taşıt yolunda, sağ şeridi takiben seyretmekte olan, plaka numarası bilinmeyen kamyondan yola malzeme dökülmesinin, yükün, düşecek ve dökülecek şekilde, araçların yüklenmesi koşullarına aykırı olarak yüklenmesinin, olayda, ikinci (tali) derecede ve takdiren % 25 oranında, ... plaka numaralı kamyonetin kimliği bilinmeyen sürücüsü, sol şeride girip yavaşlayarak, sol şeritte seyretmekte olan, ... plaka numaralı otomobilin yolunu kesmiş ve ilk geçiş hakkını ihlal etmesi, sürücünün, tedbirsiz, dikkatsiz, trafik düzeni ve güvenliği ile ilgili dikkat ve özen yükümlülüklerine, karayollarında trafiğin akışı, şerit izleme ve şerit değiştirme kurallarına aykırı şekilde hareket ettiği, ... plaka numaralı otomobilin şeridine tecavüz ettiği, bu hatalı sevk ve idaresinin, olayda, birinci (asli) derecede ve takdiren % 50 oranında, ... plaka numaralı otomobilin dava dışı sürücüsünün, tedbirsiz, dikkatsiz, trafik düzeni ve güvenliği ile ilgili dikkat ve özen yükümlülüklerine, aracın hızını, yük ve teknik özelliğine, görüş, yol, hava ve trafik durumunun gerektirdiği şartla uydurma
 zorunluluğuna aykırı şekilde hareket ettiği, bu hatalı sevk ve idaresinini, olayda, ikinci (tali) derecede ve takdiren % 25 oranında kusurlu olduğu belirtilmiştir.Mahkemece hükme alınan İTÜ bilirkişi heyet raporun kusur raporu ile kaza tespit tutanağının birbiriyle örtüştüğü ve olayın oluşuna uygun düştüğü nazara alındığında kusura yönelik istinaf itirazı yerinde görülmemiştir. Eldeki dava davacıya kasko ... poliçesi ile sigortalı aracın meydana gelen trafik kazasında hasara uğraması nedeniyle dava dışı sigortalısının zararını ödeyen davacı ... şirketinin 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesi uyarınca ödediği tazminatın davalıların kusurlu olduğu iddiası ile rücuen tahsili istemine dayanmaktadır. Bu doğrultuda davacı kusur oranına göre rücu edebileceğinden mahkemece hükme esas alınan bilirkişi raporunda davacıya trafik sigortalı aracın kusuru oranında karar verilmesinde isabetsizlik bulunmamaktadır.
@@ -189,6 +197,8 @@ Hasar bedelinin belirlenmesi için alınan bilirkişi raporunun sigortalı arac�
 Davacı vekili ile davalı ... A.Ş vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2026/313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195629600)
 
 Davalı ... vekili cevap dilekçesinde özetle; davaya konu trafik kazası tespit tutanağında kazanın oluşumunda sürücü ...'ın kendisine hitap eden "DUR" levhasına uymayıp ilk geçiş hakkı olan araçlara ilk geçiş hakkını vermediğinden 2918 sayılı KTK'nın 57/1-a maddesini ihlal ettiği, müvekkilinin ise kendisine hitap eden kavşak yaklaşım ve 40 kilometre hız sınırlaması levhalarına uymadığından 2918 sayılı KTK'nın 52/1-a maddesini ihlal ettiği kanaatine varıldığını, kaza anında müvekkilinin hızının 40 kilometrenin altında olduğunu, bu yolda geçiş önceliğinin şüpheye yer vermeyecek şekilde müvekkiline ait olduğunu, müvekkilinin hızının kazanın oluşuna herhangi bir etkisi olmadığını, tespit tutanağında belirtilen ve müvekkiline yüklenen kusura itiraz ettiklerini, davacının davacının kaza sebebiyle acı ve ızdırap duyduğundan bahisle fahiş miktarda manevi tazminat talep ettiğini, müvekkili adına kayıtlı ... plaka sayılı ...
 
@@ -205,6 +215,8 @@ Davalı ... vekili cevap dilekçesinde özetle; davaya konu trafik kazası tespi
 1-)Davalı ...'in istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195608600)
 
 Davacı vekili, 28.07.2021 tarihinde, davalı ... şirketine zorunlu mali mesuliyet ve ihtiyari mali mesuliyet sigorta poliçeleri ile sigortalı, davalı ... adına kayıtlı ... plakalı aracın, davacı adına kayıtlı ... plakalı araca çarpması sonucu meydana gelen trafik kazası neticesinde 28.08.2021 tarihli faturada da belirtildiği üzere 84.960,00TL hasar meydana geldiğini, önemli parçaların değişmesi ve aracın orijinalliğinin bozulması nedeniyle aracın değerinde büyük kayıp oluştuğunu, kazanın meydana gelmesinde davalı araç sürücüsünün kusurlu olduğunu, davacıya atfedilecek herhangi bir kusurun bulunmadığını, davacının aracının kaza tarihinde 5 yaşında ve 89.590km'de olduğunu, kaza nedeniyle aracın değerinde yaklaşık 400.000,00-500.000,00 TL kayıp meydana gelmesine rağmen davalı ... şirketi tarafından davacıya sadece 10.481,00TL ödeme yapıldığını, davalı sigortalı araç sürücüsünün kusuru nedeniyle meydana gelen kaza neticesinde davacının aracında meydana gelen değer kaybından davalı ...
 

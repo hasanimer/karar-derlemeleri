@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/55 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112451100)
+
 06.04.2020 tarihli Adli Tıp Kurumu raporunda Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre davacı müvekkilin %3,3 maluliyeti olduğu, geçici iş göremezlik süresinin ise 9 ay olduğu kanaatine varıldığını, Anayasa Mahkemesi'nin 17/07/2020 tarihli, 2019/40 Esas ve 2020/40 Karar sayılı iptal kararı uyarınca da, iptal kararı sonrası düzenlenecek maluliyet raporlarında, 01.06.2015 tarihinden itibaren uygulanan genel şartlar ile bu genel şartlara göre belirlenen Özürlülük Ölçütü Yönetmeliği ve Engelliler Yönetmeliğinin uygulanma imkânı kalmadığını, 09.2013 tarihinden sonra Maluliyet Tespiti İşlemleri Yönetmeliği hükümleri dikkate alınarak rapor düzenlenmesi gerektiğini, Mahkemece eksik inceleme yapıldığını, dosya kapsamındaki çelişkiler giderilmeden hüküm kurulduğunu, Mahkeme tarafından kurulan hükmün kabulünün mümkün olmadığını, dosya kapsamındaki çelişkiler giderilemeden hüküm kurulduğunu ve vekalet ücreti belirlendiğini belirterek istinaf yasa yoluna başvurmuştur.
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından, 25/04/2017 günü saat 20:30 sıralarında sürücü ... sevk ve idaresindeki ... plakalı otomobil ile seyir halinde iken olay mahalli olan dört yönlü kontrolsüz kavşağa gelip geçiş yapmak istediği sırada aracının sağ yan ön kısımlarıyla, istikamet yönüne göre sağındaki ...Sokak'ı takiben gelip geçiş yapmak isteyen sürücü ... sevk ve idaresindeki ... plakalı motosikletin ön kısımlarının çarpışmaları neticesinde motosiklette yolcu konumunda bulunan davacı ...'nın yaralanmasına konu trafik kazasının meydana geldiği anlaşılmıştır. Trafik kazası nedeniyle açılan tazminat davalarında maluliyete ilişkin alınacak raporların nasıl düzenleneceğine ilişkin ne Karayolları Trafik Kanun’un da ne de Türk Borçlar Kanun’unda düzenleme yapılmamış, Yargıtay 4. Hukuk Dairesinin içtihatları ile kaza tarihine göre dönemsel olarak uygulanması gereken Yönetmelikler açıklanmıştır.
 
@@ -33,6 +35,8 @@ Buna göre maluliyete ilişkin alınacak raporların, 11/10/2008 tarihinden önc
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/34 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115991000)
 
 Davacı vekili, 30.12.2018 tarihinde, davacının karşıdan karşıya geçerken plakası ve sürücüsü tespit edilemeyen aracın karşı yönden gelen araçların yol bölümüne girerek geçişini tamamlamak üzere olan davacıya çarparak yaralanmasına neden olduğunu belirterek, belirsiz alacak olarak, şimdilik 9.800,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL bakıcı gideri olmak üzere toplam 10.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 06.10.2022 tarihli dilekçe ile bakıcı gideri talebini 15.334,53 TL, geçici iş göremezlik talebini 38.177,53 TL, sürekli iş göremezlik talebini 255.441,00 TL’ye arttırmıştır.
 
@@ -51,6 +55,8 @@ Davacı vekili ve davalı vekilinin istinaf başvurusunun kabulü ile; ilk derec
 
 ## İzmir BAM 11. HD 2024/2137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101606500)
+
 Mahkemece 20.11.2019 tarihli ek karar ile, miktar itibariyle kesin olarak karar verildiği ve bu kararın davacı tarafça istinaf edildiği, istinafa konu edilen hükmün miktar itibariyle 2019 yılı için belirlenen istinaf parasal sınırının altında kaldığı gerekçesiyle, davacı vekilinin istinaf dilekçesinin kesin hüküm nedeniyle reddine karar verilmiştir.
 
 …
@@ -68,6 +74,8 @@ Dava, trafik kazası nedeniyle yaralanan yolcunun, kazaya sebebiyet veren karş�
 
 ## İstanbul BAM 9. HD 2024/2030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098838400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -81,6 +89,8 @@ tanzim edilmesi mümkün değil ise Çalışma Gücü ve Meslekte Kazanma Gücü
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekilinin A.Ş. yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/2000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099232300)
 
 Dava; trafik kazası neticesinde meydana gelen bedensel zarara dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkin olup; istinaf eden taraf vekillerinin istinaf yasa yoluna başvuru dilekçelerinde açıkça ileri sürülen sebeplerle sınırlı olarak yapılan inceleme sonucunda; 1-Bilindiği üzere, haksız bir fiil sonucu zarar oluştuğu iddiasıyla bir talepte bulunulması halinde, kazanın oluşumunda taraf kusurlarının ne olduğunun belirlenmesi esaslı unsur olup, sorumluluk belirlenecek duruma göre tespit edilmelidir.
 
@@ -96,6 +106,8 @@ Nitekim, 2918 sayılı Karayolları Trafik Kanunu'nun 88/1 maddesinde trafik ola
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul 11. Asliye Ticaret Mahkemesi'nin 29/04/2021 tarih ve 2016/935 Esas - 2021/327 Karar sayılı kararına karşı davalılar ... ve ... vekili tarafından yapılan istinaf başvurusunun yukarıda (1) ve (2) nolu bentlerde gösterilen nedenlerle HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/1963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088721900)
 
 Davalı ... A.Ş. vekili, müvekkili şirketin sorumluluğunun trafik poliçesindeki limitler ve sigortalıların kusuru ile sınırlı olduğunu, destek tazminatı talebinde bulunan davacıların destekten yoksun kaldıklarını ispatlanması gerektiğini; zarar görenin müterafik kusurunun bulunması durumunda tazminattan uygun bir oranda indirim yapılması gerektiğini, müvekkili şirketin tebliğ tarihinden itibaren 8 iş günü geçmesi ile temerrüde düştüğünü, ancak ödemeye esas alınabilecek tüm belgelerin toplanmasından önce sigorta şirketinin temerrüdünün gerçekleşmeyeceğini, davacı vekilinin avans faizine yönelik taleplerinin reddi gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -116,6 +128,8 @@ Dava, destekten yoksun kalma nedeniyle maddi tazminat ve manevi tazminat istemin
 
 ## İstanbul BAM 40. HD 2024/1946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108314200)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 İİK'nin 257. maddesi uyarınca rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir.Aynı Kanunun 258. maddesi gereğince alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeye mecburdur.Buradaki ispat tam ispat değildir. Mahkemede ihtiyati haciz isteyenin hakkının bulunduğuna dair kanı oluşması, diğer bir anlatımla hakkın bulunduğunun kuvvetle muhtemel görülmesi gerekmektedir.Somut uyuşmazlıkta, zarar haksız eylemden kaynaklandığından davacının tazminat talepleri haksız eylemin gerçekleştiği tarihte muaccel hale gelmiştir. Buradaki "muacceliyet" kavramı, alacaklı tarafından talep ve dava edilebilir hale gelmiş olma anlamındadır. Dosyada bulunan bilgi ve belgeler nazara alındığında haksız fiil tarihi itibarıyla davacının manevi tazminat alacağı muaccel hale gelmiştir.Dosyada bulunan ölümlü/yaralanmalı trafik kazası tespit tutanağı, İstanbul Anadolu 1.
@@ -124,6 +138,8 @@ Ağır Ceza Mahkemesinin 2024/311 Esas sayılı dosya içeriği, davalı sürüc
 KARAR:Gerekçesi yukarıda açıklandığı üzere;A-Davalı ... vekilinin istinaf başvurusunun kabulü ile,İlk derece mahkemesinin ihtiyati haciz kararına itirazın reddine ilişkin 10/10/2024 tarihli ara kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2024/1940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097292000)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -138,6 +154,8 @@ alınması; davacının tedavi giderleri talebi bakımından ise resen seçilece
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/1889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091630200)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -155,6 +173,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile daval�
 
 ## İstanbul BAM 40. HD 2024/1877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140311200)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -167,6 +187,8 @@ Dosyada mevcut hükme esas alınan 30/10/2022 tarihli Adli Tıp Kurumu (ATK) rap
 KARAR: Gerekçesi yukarıda açıklandığı üzere; A-Davalı ... vekili ile davalı ... Sigorta Şirketi ve davalı ...'ın yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 8. HD 2024/1869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091828100)
 
 HD'nin 2021/13167 Esas, 2022/7612 Karar) Hal böyle olunca; dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle; hükme esas alınan ve Hacettepe Üniversitesi Tıp Fakültesi Adli Tıp Ana Bilim Dalı Başkanlığınca düzenlenen 06/08/2018 günlü raporun, kaza tarihinde (05/12/2016) yürürlükte bulunan Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre hazırlanmış bulunmasına; ayrıca yine Dairemizce de benimsenen Yargıtay güncel içtihatlarına göre trafik kazalarından kaynaklanan bedensel zarara ve / veya ölüme dayalı tazminat davalarında aktüerya hesabının TRH 2010 bakiye yaşam tablosu ve progresif rant yöntemine göre yapılması gerekmekte olup, her ne kadar hükme esas alındığı anlaşılan 13/11/2020 günlü raporda hem TRH 2010 Yaşam Tablosu ve 1.8 teknik faiz uygulaması, hem de ... Yaşam Tablosu ve prograsif rant uygulaması ile seçenekli olarak hesaplama yapılmış ise de, söz konusu bu rapordan anlaşılacağı üzere davacının bakiye yaşam süresinin TRH 2010 Yaşam Tablosuna göre 43 yıl olduğu, ...
 Yaşam Tablosuna göre de 36 yıl olduğu, yani TRH Yaşam Tablosunun daha uzun yaşam süresi öngördüğü gözetildiğinde,...Yaşam Tablosu ve prograsif rant uygulamasıyla yapılan hesaplama neticesinde bulunan tazminat (346.316,33-TL) miktarı esas alınarak yapılan bedel arttırım doğrultusunda karar verilmiş olmasının istinaf eden davalı aleyhine bir durum teşkil etmemesine;Bundan ayrı; yargılama sırasında Adli Tıp Kurumu Trafik İhtisas Dairesi'nden temin edilen 22/07/2019 günlü kusur raporundaki kazanın oluş şekli ile taraf kusur durum ve oranları ne olduğuna ilişkin belirleme ve değerlendirmelerin dosyaya uygun denetlenebilir gerekçeler içermesi ve bu belirlemelerin kaza tespit tutanağındaki tespitler yanında olayla ilgili olarak Şanlıurfa 8.

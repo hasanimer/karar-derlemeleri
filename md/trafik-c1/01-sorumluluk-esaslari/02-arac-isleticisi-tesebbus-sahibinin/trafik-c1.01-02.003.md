@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2012/19170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065694300)
+
 Davacı vekili, dava dışı Ardahan Nakliyat Ticaret Ltd.
 
 …
@@ -39,6 +41,8 @@ Mahkemece, iddia, savunma ve benimsenen bilirkişi raporu uyarınca, ... plakal�
 SONUÇ: Yukarıda açıklanan (1) nolu bentte yazılı nedenlerle davacı vekilinin tüm temyiz itirazlarının reddine, kararın (2) nolu bentlerde yazılı nedenlerle davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/14967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797171000)
 
 Davacılar vekili asıl ve birleşen dava ile davalıların işleteni sürücüsü ve trafik sigortacısı olduğu aracın neden olduğu kazadadavacının yaralandığını ve kızının öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak kendi yaralanması nedeni ile 150.000 TL manevi, 130.156,80 TL iş göremezlik, kızının ölümü nedeni ile 20.000 TL manevi, 8.229,50 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen karar verilmesini talep etmiştir.
 
@@ -60,6 +64,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme istem
 
 ## Yargıtay 10. HD 2010/15471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486854900)
+
 Dava, trafik kazası sonucu ölen sigortalının hak sahiplerine bağlanan aylıklar ile yapılan ödemeden oluşan Kurum zararının rücuan tahsili istemine ilişkindir.
 
 Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
@@ -77,6 +83,8 @@ Davacı Kurum, 20.05.1999 tarihinde meydana gelen trafik kazasında ölen sigort
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/7531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023930100)
 
 Davacı vekili, müvekkilinin 14/12/2006 tarihinde Manisa’dan aldığı 3.825 kg menengiçin Gaziantep’e taşıması için davalının sahibi ve işleteni olduğu kamyona yüklediğini, kamyonun başka bir araca çarpmasıyla meydana gelen kazada ürünün etrafa saçılarak ziyan olduğunu, yapılan tespitte zararın 13.387,50 YTL olarak belirlendiğini ileri sürerek,araç maliki işleten sıfatıyla davalı hakkında alacağın tahsili için başlatılan takibe yapılan itirazın iptalini talep ve dava etmiştir.
 
@@ -168,6 +176,8 @@ Somut dosyada, davalı .... ile davalı ... Taah. Tic. ve San. Ltd. Şti. arası
 
 ## İstanbul BAM 12. HD 2026/412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198121400)
+
 Şti'nin ticari defter ve belgeleri üzerinde bilirkişi incelemesi yaptırılarak kaza nedeniyle zarar gören yük sahiplerine ne kadar ödeme yapıldığının, yine yük sahipleri tarafından düzenlenen yansıtma faturalarının sigortalı firmanın defterlerinde cari hesaba mahsuben işlenip işlenmediğinin tespit edilerek sigortalının bu şekilde kaza nedeniyle nakden veya yansıtma faturalarını cari hesaptan düşerek karşıladığı tutarın, dolayısıyla davacı sigorta şirketin halef olduğu tutarın belirlenerek sonucuna göre karar verilmesi gerekirken, bu husus üzerinde durulmadan karar verilmesi doğru olmamıştır.Yine davalılardan .... Şti'nin araç maliki işleten sıfatıyla hasardan sorumlu olduğu ileri sürülmüştür. 2918 S.lı Kanun'un 87/2. maddesi uyarınca; zarar görenin beraberinde bulunan bagaj ve benzeri eşya dışında araçta taşınan eşyanın uğradığı zarardan dolayı işletenin veya araç işleticisinin bağlı olduğu teşebbüs sahibinin sorumluluğunun genel hükümlere tabi olduğu düzenlenmiştir. Bu bakımdan KTK'nın 85. maddesinde yer alan işletenin hukuki sorumluluğuna dayalı olarak davalı .... Şti'nin sorumluluğuna gidilip gidilemeyeceğinin değerlendirilmemesi de doğru değildir.
 
 …
@@ -175,6 +185,8 @@ Somut dosyada, davalı .... ile davalı ... Taah. Tic. ve San. Ltd. Şti. arası
 Davacı ve davalı ..... Şti vekillerinin istinaf başvurularının kabulüne; İstanbul Anadolu ... Asliye Ticaret Mahkemesi'nin ../10/2022 Tarih 2021/.. Esas - 2022/.. Karar sayılı kararın HMK'nun 353(1)a-6 gereği KALDIRILMASINA;
 
 ## İstanbul BAM 8. HD 2025/2039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187295500)
 
 Davacı vekili dava dilekçesinde özetle; 15/08/2008 tarihinde davacının sevk ve idaresindeki motosikletin, davalı nezdinde ZMM sigortalı bulunan dava dışı sürücünün sevk ve idaresindeki araç ile çarpışması sonucu meydana gelen trafik kazası neticesinde, davacının sol bacağının diz altından ampute edilmesini gerektirecek şekilde yaralandığını ve davacının bu nedenle protez kullandığını, müvekkilinin kullandığı protezin ömrünün dolmuş olması, eskimesi ve işlevini göremez hale gelmiş olması nedeniyle 25.000,00-TL bedelle yenilediğini, bu bedelin 10.170,00-TL miktarının SUT kapsamında olduğunu, geriye kalan bedelin ödenmesi için davalı sigorta şirketine yapılan başvuruya rağmen ödeme yapılmadığı belirtilerek, 14.830,00-TL'nin 31/07/2020 tarihi olan temerrüt tarihinden işleyecek faiziyle birlikte davalı ... Sigorta AŞ’den tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -193,6 +205,8 @@ Burada tedavi giderinin oluşan yaralanma ile illiyet bağının bulunması gere
 
 ## İstanbul BAM 8. HD 2025/1902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187291000)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkili ...'in, 20.07.2018 tarihinde davalılardan ...'nin sürücüsü olduğu, ... Sigorta A.Ş nezdinde manevi tazminat klozunu da içerir Kasko Sigorta Poliçesi kapsamında sigortalı, diğer davalı ... Genel Müdürlüğü bünyesinde İstanbul ... ... ve Araç Kiralama Sanayi ve Ticaret Anonim Şirketi aracılığıyla işletilen, ... ...
 
 …
@@ -205,6 +219,8 @@ Maddenin son fıkrasına göre ise "işleten ve araç işleticisi teşebbüsün 
 1/İstanbul ... 8.Asliye Ticaret Mahkemesi'nin 2020/342 esas, 2021/814 karar sayılı ve 04/11/2021 tarihli kararına karşı davalı ... İşletmeleri Genel müdürlüğü vekilinin istinaf başvurusunun kabulüne, (HMK.m.353/1-b/2)2/İstinaf karar ve ilam harcının talebi halinde istinaf eden davalıya iadesine,3/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,4/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin üzerinde bırakılmasına,5/İstanbul ... 8.Asliye Ticaret Mahkemesi'nin 2020/342 esas, 2021/814 karar sayılı ve 04/11/2021 tarihli kararının HMK'nın 353/1-b/2.maddesi hükmü gereğince kaldırılmasına …
 
 ## Erzurum BAM 3. HD 2025/667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154752800) ⚠ Bedesten künyesindeki karar tarihi (02.05.2025) metindeki hüküm tarihiyle (28.03.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ... Turizm Seyahat Org. ve Tic.
 
@@ -224,6 +240,8 @@ Ancak; davacı ... 'in dava konusu trafik kazasında yaralandığı sabit olup T
 Davacı vekilinin ve davalı ... Turizm Seyahat Org. ve Tic. Anonim Şirketi vekilinin istinaf isteminin KISMEN KABULÜ ile, yerel mahkeme kararının, HMK’nın 353/(1)-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143900200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 27/04/2022 tarih 2020/471 Esas- 2022/390 Karar sayılı kararında;"Dava, taşıma sözleşme ilişkisinden kaynaklı zayi olan emtialara ilişkin sigortalıya yapılan ödemenin davalılardan rücusu istemine ilişkin başlatılan icra takibine itirazın iptali istemine ilişkindir. ....Dosyanın yapılan incelemesinde, davacı tarafın ödeme belgesini, eksper raporunu, nakliyat abone sözleşmesini, soruşturma dosyası, mail yazışmalarını sunduğu, arabuluculuk dava şartının gerçekleştiği, ticaret sicil kaydının celp edildiği, araç plakalarına ilişkin trafik tescil sorgusunun yapıldığını, savcılık soruşturma dosyasının, emtia nakliyat sözleşmesinin, ... şirketine ilişkin çalışan kayıtlarının Ağır Ceza Mahkemesi dosyasının, icra dosyasının celp edildiği, dosyada delillerin toplandığı, bilirkişi ..., ... ve ...'den oluşan heyetten rapor alındığı raporun denetime ve hükme elverişli olduğu, davacının sigortalısının yurtdışına yapılacak emtiasının sevki için davalı ... şirketi ile taşıma hususunda anlaştığı, buna ilişkin mail yazışmalarının olduğu, sigortalının ürünlerinin davalı ...şirketinin taşıma için gönderdiği araca yüklendiği, daha sonra
 araç şoförüne ulaşılamadığı, bunun üzerine suç duyurusunda bulunulduğu, yargılamanın Kayseri 3.

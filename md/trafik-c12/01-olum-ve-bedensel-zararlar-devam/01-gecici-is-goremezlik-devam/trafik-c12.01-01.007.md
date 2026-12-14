@@ -57,6 +57,8 @@ Davalı taraf cevap dilekçesi sunmamıştır.
 
 ## İstanbul BAM 9. HD 2025/1194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158891000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -114,6 +116,8 @@ Yargıtay tarafından bakıcı giderinin, tedavi ve sağlık giderleri teminatı
 
 ## İstanbul BAM 8. HD 2025/1109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157619200)
+
 Hukuk Dairesi hem de Yargıtay 17.
 Hukuk Dairesi tarafından verilen kararlara uygun olarak 03.12.2020 tarihli Maluliyet Tespit İşlemleri Yönetmeliği’ne göre tanzim edilen raporun hükme esas alınması gerektiği, dosyada mübrez Selçuk Üniversitesi Tıp Fakültesi Hastanesi Adli Tıp Anabilim Dalı doktorları tarafından hazırlanan raporun hükme esas alınması gereken nitelikte olduğu bu nedenle Selçuk Üniversitesi Tıp Fakültesi Hastanesi Adli Tıp Anabilim Dalı Başkanlığı doktorları tarafından hazırlanan 09.01.2019 tarihli maluliyet raporu uyarınca belirlenen %8.2 sürekli iş göremezlik oranı üzerinden davanın kabulüne karar verilmesi gerektiği hususlarına ilişkindir.Dava, trafik kazasına bağlı cismani zarar nedeniyle tazminat istemine ilişkindir.Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından geçici iş göremezlik süresi ile sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi zorunludur.Söz konusu belirlemenin, bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman
 doktor heyetince kaza tarihinde yürürlükte bulunan mevzuata göre yapılması gerekir.11/10/2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik, 01/09/2013 tarihinden sonra Maluliyet Tespiti İşlemleri Yönetmelik, 01/06/2015 tarihi ile 20/02/2019 tarihleri arasında Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik, 20/02/2019 tarihinden sonra da Erişkinler İçin Engellilik Değerlendirilmesi Hakkındaki Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir.Dosya kapsamında alınan ve ATK 2.
@@ -124,6 +128,8 @@ Eksik inceleme ile karar verilemez.Bu halde; yerel mahkemece yapılacak iş, dav
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1-Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 13/07/2021 tarih ve 2017/980 Esas 2021/787 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/1068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167773100)
 
 Davacı vekili asıl davada dava dilekçesinde; 29/06/2015 tarihinde davalı ...'ın sevk ve idaresindeki aracın davacıya çarpması sonucu davacının yaralandığını, davalı sigorta şirketinin aracın sigortacısı olarak maddi taleplerden sorumlu olduğunu, davacının kaza nedeniyle hayati tehlike geçirecek şekilde yaralanarak bedensel bütünlüğünün bozulması sebebiyle aylarca yatakta kalarak hiçbir iş yapamadığını, lise eğitiminin bir yıl uzadığını, yüzünde sabit izler ve ensesinde kalıcı hasar kaldığını, kazadan sonra davacının hayata küstüğünü, psikolojik destek almaya başladığını, hayatının artık eskisi gibi olamayacağını, asosyal bir kişiliğe büründüğünü, kaza sonucu yüzünün tüm estetiğinin bozulduğunu belirterek, şimdilik 100-TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, davacının yaşadığı elem ve ızdırap nedeniyle 100.000-TL manevi tazminatın kaza tarihinden itibaren işleyecek kanuni faizi ile birlikte, davalı ...'dan tahsiline karar verilmesini talep etmiştir.
 
@@ -141,6 +147,8 @@ yüzünde sabit iz niteliğinde olan lezyonların yapılacak cerrahi girişimler
 Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu raporları hakkında yönetmeliğine göre; yüz bölgesindeki lezyonların yüzde sabit iz niteliğinde olduğu ancak engellilik oluşturacak düzeyde bulunmadığından,tüm vücut engellilik oranının %0 oranında olduğu, iyileşme süresinin kaza tarihinden itibaren 9 aya kadar uzayabileceğinin belirlendiği, ESOGÜ’den alınan 03/01/2023 tarihli raporda; "hastanın fizik muayenesi sonucu alnın orta hattından başlayarak, sağ tarafı kaplayan geçirilmiş kazaya bağlı deride düzensizlik ve skar hatları mevcuttur. Sağ kaş üst kontüründe 3 mm genişliğinde ve yaklaşık 1 cm uzunluğunda kılsız ve kontür hattında kesilme yaratan skar mevcut, hastanın her iki kaşı aktif olarak harekete katılıyor, sol zigomatikofrontal bileşke üzerinde deride 2 cm uzunluğunda 2 ile 3 mm eninde yer yer tatuaj olan kesi hattı mevcuttur, hastanen ameliyat olması halinde yara izleri içinde elde edeceği kozmetik sonuç sınırlı olup yara izlerinde kısmen düzeltme yapılabilir. Söz konusu girişimler bugünkü sut fiyatlarına göre yaklaşık 3000-4000 TL civarında fiyatlandırılmaktadır.
 
 ## Ankara BAM 26. HD 2025/1003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170856200)
 
 Mahkemece, 11.06.2019 tarihli ve 2016/896 Esas, 2019/528 Karar sayılı kararla davanın kabulü ile 22.370,02 TL maddi tazminatın temerrüt tarihi olan 14.06.2016 tarihinden itibaren yasal faizi ile davalıdan tahsiline ilişkin olarak verilen karara karşı davalı ... vekili tarafından istinaf başvurusunda bulunulması üzerine Dairenin 24.02.2022 tarihli ve 2019/2653 Esas, 2022/459 Karar sayılı kararı ile hükmün kaldırılmasına karar verilmiş, kaldırma kararından sonra yapılan yargılamada dava ve birleşen davanın trafik kazasından kaynaklanan yaralanma nedeniyle maddi tazminat istemine ilişkin olduğu, 17.12.2018 tarihli bilirkişi raporunda kazanın meydana gelmesinde plakası tespit edilemeyen araç sürücüsünün % 25 oranında kusurlu olduğu, davacı ...'nin % 75 oranında kusurlu olduğunun belirtildiği, Adli Tıp Kurumu 3.
 
@@ -162,6 +170,8 @@ Davacı vekili ve davalı vekilinin istinaf başvurularının kabulü ile; ilk d
 
 ## İstanbul BAM 8. HD 2025/974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154849800)
+
 Yönetmeliği " kapsamında düzenlenen raporda " davacı asilin %42 oranında maluliyetinin bulunduğu " iyileşme süresinin ise 12 aya kadar uzayabileceğinin belirtildiği, mahkememizce aktüerya bilirkişisinden alınan ve TRH 2010 yaşam tablosu ve güncel yasa ve içtihat hükümleri dikkate alınarak yapılan hesaplamada davacının kusur oranı dikkate alındığında talep edebileceği geçici iş göremezlik tazminatının 4.970,11- TL sürekli iş göremezlik tazminatının;116.175,10- TL bakıcı gideri tazminatının 2.241,75-TL ( toplam 123.386,98- TL ) olarak hesap edildiği, davalının 19/01/2018 tarihinde temerrüde düştüğü" gerekçesi ile; -Davanın kısmen kabulü ile, -1.378,51-TL geçici maluliyet, taleple bağlı kalınarak 116.175,10-TL sürekli maluliyet ve 2.241,75 TL geçici bakıcı gideri olmak üzere 119.795,36 TL tazminatın temerrüt tarihi olan 19/01/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, karar verilmiştir.Karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; davacı tarafından eldeki dava açılmadan önce müvekkil kuruma eksik belgeler ile başvuru yapıldığı, istenilen eksik
 belgeleri gidermediği, bu nedenle öncelikle davanın dava şartı yokluğundan reddine karar verilmesi gerektiği, müvekkil kurum tarafından başvurana ödeme yapıldığı ve başvuranın başkaca hak ve alacağının kalmadığı, mahkemece yapılan ödemenin yetersiz olduğu kanaatine varılır ise ödemenin yapıldığı tarihteki asgari ücrete göre hesaplama yapılması gerektiği ve kurumumuz tarafından yapılan ödemenin düşürülmesi gerektiği, ...'nın geçici iş göremezlik ve geçici bakıcı gideri zararlarından sorumlu olmadığı, dosyaya sunulan sağlık kurulu raporunun, rapora esas alınan yönetmeliğe aykırı olduğu, başvuru şartını sağlamaya elverişli olmadığı, bu nedenle davanın reddinin gerektiği, kazanın; anne ve babanın sorumluluğunu yerine getirmemesinden kaynaklandığı, dosyada belirlenen kusur oranlarının hatalı olduğu, kusura ilişkin çelişkilerin giderilmeden karar verilmesinin usul ve yasaya aykırı olduğu, bu nedenlerle mahkemece verilen kararın kaldırılması gerektiğine yöneliktir.Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
 (1)2918 sayılı KTK'nın 111.maddesi uyarınca, tazminat miktarlarına ilişkin olup da yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten itibaren 2 yıl içinde iptal edilebilirler.
@@ -171,6 +181,8 @@ belgeleri gidermediği, bu nedenle öncelikle davanın dava şartı yokluğundan
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152466900)
 
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir.
 

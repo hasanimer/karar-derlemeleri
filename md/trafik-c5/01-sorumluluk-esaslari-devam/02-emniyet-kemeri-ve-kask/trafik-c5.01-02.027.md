@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2023/3482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968091700)
+
 Dosyadaki bilgi ve belgelere göre ; dava konusu araç ile ilgili olarak ,58.420 km'de-motor silindir kapağı değişimi, 22.06.2011 - 96.244 km’de - 19.06.2011'de geçirdiği kaza nedeniyle araç ön ve alt kısmında hasar meydana geldiğinden ... AŞ'de diğer parça değişim ve onarımları yanında yapılan motor su radyatörü ve klima radyatörü onarımı -10 gün- (onarım bedelini davalı kasko sigorta şirketi tamamen ödemiştir, 30.07.2011 - 96.687 km'de - yağ eksiltme nedeniyle ... AŞ'de onarım gördüğü, 15.08.2011 - 99.982 km'de - hararet ikazı, su eksiltme, tavandan su alma nedeniyle ... onarım (2 gün) -150,00 TL, 22.08.2011 - 102.113 km'de - yüksek hızda su eksiltme-titreme nedeniyle ... onarım (2 gün)- 350,00 TL, 03.09.2011 - 104.011 km'de - hararet ikazı nedeniyle ...'da motor elemanları ve silindir kapağı tamiri - 12.645,99 TL ,19.11.2011 - 105.756 km'de - sürekli stop etme ve su eksiltme nedeniyle ... onarım (6 gün) -1.941,02 TL ,2.03.2012 - 117.704 km'de - dava dışı ....Ltd.Şti'de öncekilerle ilgisi olmayan bazı parça değişimleri ve periyodik bakımlar (2 gün) - 6.320,00 TL onarımları gördüğü anlaşılmaktadır.Mahkemece yargılamada bilirkişi heyetleri raporları alınmıştır.
 Hükme esas alınan 08.10.2020 tarihli dördüncü kök bilirkişi kurulu raporunda : aracın tekrarlayan ve motor revizesine kadar giden soğutma sistemi arızalarının araçtaki imalat hatasından değil, aracın geçirdiği kaza sonrası onarımın ... ve ... servislerinde gerektiği gibi yapılmamasından kaynaklandığı, araçtaki imalat hatasından kaynaklanmadığı ve aracı ayıplı hale getirmesinin sözkonusu olmadığı, ancak değer kaybı oluştuğu, aracı bu şekilde kullanmaya devam eden davacının %25 kusurlu olduğu, davalılardan ..., ... ve ... da %25'er sorumlu olduğu, ... ise motoru revize ederek sorunu giderdiği, bu nedenle kusursuz olduğu, her ne kadar ... tamirinden sonra (7 gün-1.641 km sonra) yine su kaçağı oluşmuş ve ... tamir edilmişse de bunların aracın aksamındaki doğal yıpranma kaynaklı olabileceği görüşü belirtilmiştir.
 
@@ -43,6 +45,8 @@ Karar Sayılı ilamı), davacı ile davalı sigorta şirketi arasında düzenlen
 
 ## İstanbul BAM 9. HD 2023/2501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986775600)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -59,6 +63,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin isti
 
 ## İstanbul BAM 9. HD 2023/2374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984118200)
+
 Bağımsız eksper tarafından tanzim edilen ekspertiz raporunda, hasar bedeli miktarının 167.500,44 TL olarak belirlenmiş olup, müvekkilin hasar bedelinden kaynaklı zararının kasko poliçesi teminat limiti olan 36.000,00 TL ile karşılanmadığının açık olduğunu, müvekkilinin karşılanmayan hasar bedeli alacağı her ne kadar 131.000,00 TL ise de huzurdaki dava fazlaya dair hakları saklı kalmak kaydıyla ve şimdilik 2.750,00 TL olarak ikame edildiğini ancak davalı tarafın, işbu davanın ikame tarihinden sonra 09.09.2019 tarihinde 2.783,25 TL'yi Genişletilmiş Kasko Poliçesinin İhtiyari Mali Mesuliyet Sigortası teminatından ödemiş olduğunu, mahkemenin, işbu ödemenin davanın ikame edilmesinden sonra yapıldığını ve davanın konusuz kaldığını gözden kaçırarak davanın reddine karar vererek davalı yararına vekalet ücretine hükmetmiş, yargılama giderleri ile harç giderlerini kendilerine yüklediğini, oysa davanın ikame tarihinde sonra yapıldığından dava konusuz kaldığından karar verilmesine yer olmadığına ve davalı taraf davanın ikamesinden önce ödeme yapmayarak davanın açılmasına sebebiyet verdiğinden yargılama giderleri ile vekalet ücretinin davalı tarafa yükletilmesine karar verilmesi gerektiğini,
 davalı lehine avukatlık ücretine, davacı müvekkil aleyhinde harç ve yargılama giderlerine hükmedilmesinin haksız, usul ve yasaya aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 
@@ -70,6 +76,8 @@ Dava şartları, mahkemenin esası hakkında inceleme yapabilmesi için gerekli 
 A- Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/2306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984486500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -87,6 +95,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin istin
 
 ## İstanbul BAM 8. HD 2023/2253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982436300)
+
 A.Ş nezdinde ZMMS poliçesi ile sigortalı ... plakalı araç ile seyir halinde iken davacının eşi ... kullandığı davacının yolcu olarak bulunduğu ... plakalı motosikletle çarpışması sonucu meydana gelen trafik kazasında davacının ATK 2.İhtisas Kurulunun 08/07/2019 tarihli raporunda tespit edildiği üzere %100 oranında malul kalacak şekilde yaralandığı, sigortalı araç sürücüsünün kusurlu olduğu iddiasıyla sigortacısı aleyhine sürekli iş göremezlik tazminatı ile bakıcı gideri istemiyle eldeki davanın açıldığı anlaşılmaktadır. Bilindiği üzere; zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde diğer bir ifadeyle zarara uğrayan, zarar doğuran eyleme razı olmuş veya kendisinin sebep olduğu hal ve şartlar zararın meydana gelmesine etki yapmış veya zarar sorumlusunun durumunu ağırlaştırmış ise kaza tarihinde yürürlükte bulunan 6098 sayılı TBK'nın 52.maddesi (benzer düzenleme 818 sayılı Borçlar Kanunu'nun 44.maddesinde de mevcuttur) uyarınca hakim tazminat miktarını hafifletebilir.Sadece istinaf başvuru sebepleriyle sınırlı olarak;
 Bu açıklamalardan sonra somut olaya dönüldüğünde, dosyada mevcut davacının tedavisine ilişkin kayıt ve belgeler ile rapor içeriklerine göre davacının; baş bölgesinden de yaralandığı, ayrıca trafik kazası tespit tutanağında kask takmadığının belirlendiği anlaşılmaktadır. Bu durumda mahkemece, davacının kaza anında kask takmadığı, dolayısıyla da müterafik kusurlu olduğu kabul edilerek, belirlenen maddi tazminat miktarından yerleşik yargısal içtihatla gereğince %20 oranında müterafik kusur indirimi yapılması gerekirken, bunun yapılmamış olması doğru olmamıştır. Hal böyle olunca da, davalı vekilinin bu hususa temas eden istinaf başvurusu yerinde bulunmuştur.
 
@@ -95,6 +105,8 @@ Bu açıklamalardan sonra somut olaya dönüldüğünde, dosyada mevcut davacın
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davalı vekilinin İstanbul 7.Asliye Ticaret Mahkemesinin 16/11/2020 tarih ve 2016/175 esas 2020/779 karar sayılı kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/2 maddesi gereğince KABULÜNE,a/İstinaf eden davalıdan alınması gereken 11.270,20-TL harçtan peşin yatırılan 2.817,55-TL harcın düşümü ile bakiye 8.452,65-TL istinaf ilam harcının istinaf eden davalıdan tahsili ile Hazineye gelir kaydına, b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerin üzerinde bırakılmasına, 2/ İstanbul 7.Asliye Ticaret Mahkemesinin 16/11/2020 tarih ve 2016/175 esas 2020/779 karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2023/2245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974563400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ...'in ...tarihinde meydana gelen maddi hasarlı ve yaralamalı trafik kazası neticesinde ağır yaralandığını, hayati tehlikesi bulunduğundan çocuk cerrahisi bölümüne yatırıldığını ve ameliyat olduğunu, ameliyatın ardından konuşma güçlüğü çektiğini, müvekkilinin meydana gelen trafik kazası neticesinde geçici ve kalıcı olarak iş göremezliğe uğradığını, ilgili hesaplamaların yapılarak gerekli ödemelerin kendilerine yapılması için davalı ...A.Ş.'ne 16/10/2019 tarihli dilekçe ile başvurulduğunu, zararın karşılanması hakkında bir dönüş alamadıklarını, 09/01/2020 tarihinde arabuluculuk başvurusu yapılıp görüşmeler üzerine sonuç alınamayınca dava açma zorunluluğunun hâsıl olduğunu, müteselsilen sorumlu olan davalı ... A.Ş.'ne yönelik dava ve talepleri olduğunu, dava dışı sürücü ... sevk ve idaresindeki ... plakalı ticari otobüs ile ...
 
@@ -117,6 +129,8 @@ Söz konusu belirlemenin ise Adli Tıp Kurumu veya Üniversite Hastanelerinin Ad
 1-) Davalının istinaf başvurusunun KABULÜ İLE; 6100 sayılı HMK'nın 353/1-a/6 maddesi gereğince Kayseri 1. Asliye Ticaret Mahkemesi'nin 05/12/2022 tarih, 2020/709 Esas 2022/961 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2023/2205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972924000)
 
 Buna göre zarara uğrayan, zarar doğuran eyleme razı olmuş veya kendisinin sebep olduğu hal ve şartlar zararın meydana gelmesine etki yapmış veya tazminat ödevlisinin durumunu diğer bir surette ağırlaştırmış ise, hakim tazminat miktarını hafifletebilir.2918 sayılı Karayolları Trafik Kanunu ve trafik mevzuatı uyarınca sürücü ve yolcuların araçların kullanılması sırasında koruyucu tertibatları kullanması zorunludur. Araçlarla gerek sürücü gerekse de yolcu olarak seyir halinde iken zorunlu olan koruyucu ekipmanların kullanılmaması zararın doğmasına veya artmasına sebebiyet veren etkenlerdendir. Özellikle de motorsiklet gibi bir araçla seyir halinde iken mevzuata göre sürücülerin ve yolcuların takmak zorunda olduğu koruma başlığı (kask) hayati öneme sahiptir.
 

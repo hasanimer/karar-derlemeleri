@@ -29,6 +29,8 @@ Motorlu araçların sebep oldukları kazalarda yaralanan kimselerin ilk yardım,
 
 ## Yargıtay HGK 2021/1708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737142900)
+
 Davacı ... (SGK/Kurum) vekili asıl dava dilekçesinde; dava dışı sigortalı ...’in davalı ...'a ait inşaat işyerinde çalışırken 04.05.2010 tarihinde geçirdiği iş kazası neticesinde vefat ettiğini, kaza sebebi ile hak sahiplerine 176.155,61TL ilk peşin değerli gelir bağlandığını ve 308,00TL cenaze yardımı yapıldığını, kazanın meydana gelmesinde davalı işverenin kusurlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile ilk peşin değerli gelirin şimdilik %10'u olan 17.615,56TL ile cenaze yardımı 308TL’nin faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -44,6 +46,8 @@ Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar ver
 28.08.2008 tarihli ve 26981 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Sosyal Sigorta İşlemleri Yönetmeliğinin (Yönetmelik) "Peşin sermaye değeri tabloları" başlıklı 50. maddesinde, "Kurumca, Kanun'un ilgili maddelerinde belirtilen giderlerin, yaş, kesilme veya yeniden bağlanma ya da hak sahipliği nedeniyle sonradan gelir veya aylık bağlanma ihtimalleri ve yüzde beş iskonto oranı dikkate alınarak hesaplanacak tutarı tespit etmek amacıyla peşin sermaye değeri tabloları hazırlanır. Hazırlanan tablolar demografik ve ekonomik değişiklikler nedeniyle Kurumca gerekli görülen hâllerde güncellenir. İlk peşin sermaye değeri, gelir veya aylığın başlangıç tarihinde yürürlükte olan peşin sermaye değeri tablolarına göre belirlenir. Peşin sermaye değeri hesaplamalarıyla ilgili usul ve esaslar Kurumca çıkarılacak tebliğ ile duyurulur" yönünde düzenleme yapılmıştır. Bu Yönetmeliği yürürlükten kaldıran 12.05.2010 tarihli ve 27579 sayılı Resmî Gazete'de yayımlanan Sosyal Sigorta İşlemleri Yönetmeliğinin 46. maddesinde de aynı yönde düzenlemeye yer verilmiştir.
 
 ## Yargıtay HGK 2021/1221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717255900)
 
 Davacı vekili dava dilekçesinde; davalı şirkete ... Mali Sorumluluk Sigortası ile sigortalanan, diğer davalının işleteni olduğu araç içinde yolcu olarak bulunmakta iken meydana gelen kazada yaralanan dava dışı ...'ın müvekkiline sigortalı olduğunu, müvekkili tarafından sigortalısına yaralanma nedeniyle tedavi, bakım ve geçici işgöremezlik tazminatı için 20.646,17Euro ödeme yapıldığını, ödenen bedelin rücu amacıyla davalı ...Ş.’ye başvurulmasına rağmen davalı şirket tarafından 4.670Euro ödeme yapıldığını ileri sürerek kalan 15.976,17Euro’nun kaza tarihinden itibaren işleyecek ticari faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -65,6 +69,8 @@ Davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2019/524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520386400)
+
 Mahkemece; yukarıda açıklanan maddi ve hukuki olgular uyarınca, davalı ... yönünden; motorlu aracın işletilmesi sonucu meydana gelen kazada yaralanan sigortalıya yapılan geçici iş göremezlik ödeneğinden poliçe limitleri dahilinde tazmin ile sorumlu olduğu, tedavi giderlerinden ise, 6111 sayılı Yasanın 59 ve Geçici 1. maddelerinde belirtilen tutarların ... tarafından aktarılıp aktarılmadığı araştırılarak, aktarım yapılması halinde sorumluluğun ortadan kalkacağı, aktarım yapılmaması halinde ise sorumluluğun devam edeceği gözetilmeyerek, hakkındaki davanın reddine karar verilmesi; davalı ... yönünden ise; Karayolları Trafik Kanunundaki mali mesuliyet sigortası yaptırmaya ilişkin zorunluluğa rağmen sigorta yapılmaması nedeniyle ... tarafından yasada öngörüldüğü şekilde aktarım olması halinde dahi sorumluluğun ortadan kalkmayacağı gözetilmeksizin, yine tedavi giderleri bakımından da 6111 sayılı Yasanın Geçici 1. maddesi gerekçe gösterilerek konusuz kalan dava hakkında karar verilmesine yer olmadığına, karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
 
 …
@@ -85,6 +91,8 @@ Uyuşmazlığın III. beninde belirtilen hususlar yönünden davacı ... vekilin
 
 ## Yargıtay HGK 2018/1554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470189500)
+
 Davacı vekili 17.07.2011 tarihinde davalı ...’in sevk ve idaresindeki aracın Kurum sigortalısı ...’ın kullanmakta olduğu araca arkadan çarparak sigortalının ölümüne neden olduğunu, Kurum sigortalısının ölümü nedeniyle hak sahiplerine 157.540,27TL peşin sermaye değerli gelir bağlandığını, kazanın meydana gelmesinde ...’in tam ve asli kusurlu olduğu ileri sürülerek peşin sermaye değerli gelirin şimdilik 10.000,00TL’sinin davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı asil ... hak sahiplerine maddi ve manevi tazminat olarak 451.000,00TL ödeme yapıldığını, karşılığında hak sahiplerinden başka bir hak talep etmeyeceklerine dair yazı alındığını belirterek davanın reddinin gerektiğini savunmuştur.
@@ -98,6 +106,8 @@ Mahkemece 5510 sayılı Kanun’un 39. maddesi uyarınca taksirle meydana gelen 
 Üçüncü bir kişinin kastı nedeniyle malûl veya vazife malûlü olan sigortalıya veya ölümü hâlinde hak sahiplerine, bu Kanun uyarınca bağlanacak aylığın başladığı tarihteki ilk peşin sermaye değerinin yarısı için Kurumca zarara sebep olan üçüncü kişilere rücû edilir.
 
 ## Yargıtay HGK 2016/434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233441800)
 
 Davalı ... şirketi vekili, davanın reddini savunmuştur.
 
@@ -122,6 +132,8 @@ Bu anlamda 6111 sayılı Kanun’un yürürlüğe girdiği 25.02.2011 tarihi iti
 S O N U Ç : Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda gösterilen nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2013/245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52033300)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -152,6 +164,8 @@ Sosyal Güvenlik Kurumu tarafından vefat edenin yakınlarına bağlanan aylığ
 
 ## Yargıtay 4. HD 2025/16388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189592800)
+
 Davacı vekili dava dilekçesinde; 22.06.2020 tarihinde davacının yolcu olarak bulunduğu davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (...) Poliçesi ile sigortalı kamyonetin karıştığı tek taraflı trafik kazasında davacının kolundan yaralandığını, söz konusu yaralanma sonucu davacının sağ kolunun dirsek üstünden ampute olduğunu, bu nedenle davacının protez kullanmak zorunda olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 45.000,00 TL protez gideri tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini 398.000,00 TL’ye yükseltmiştir.
 
 …
@@ -167,6 +181,8 @@ Davalı vekili cevap dilekçesinde; davacının zararının karşılandığını
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı vekili ve davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/15481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204684100)
 
 Davacılar vekili dava dilekçesinde; 13.07.2010 tarihinde meydana gelen trafik kazası sonucunda ... sevk ve idaresindeki araç ile ... sevk ve idaresindeki .. plakalı araçların çarpıştığını, olayda araç içerisinde yolcu olarak bulunan ..'in ağır şekilde yaralandığını, kazaya karışan .. plakalı aracın ... adına kayıtlı olduğunu, .. plakalı aracın .. Sigorta A.Ş. tarafından düzenlenmiş Zorunlu Mali Sorumluluk Sigortası poliçesi ve .. Sigorta A.Ş. tarafından düzenlenmiş 2 Kasko Poliçesi bulunduğunu, .. plakalı aracın ise ..
 
@@ -184,6 +200,8 @@ Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98. mad
 
 ## Yargıtay 4. HD 2025/15072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203737800)
+
 Davacılar vekili dava dilekçesinde; davalı şahısların işleteni ve sürücüsü, davalı ...Ş'nin trafik sigortacısı olduğu araç ile davacıların yolcu olarak bulundukları davalı ...'ya trafik sigortalı aracın kusurlu olarak sebebiyet verdikleri trafik kazası sonucunda davacıların yaralandığını ve hastane (tedavi) masrafı yaptıklarını ileri sürerek, davacı ... için 37.672,00 TL maddi, 10.000,00 TL manevi, davacı ... için 3.698,15 TL maddi ve 5.000,00 TL manevi tazminatın (sigorta şirketleri maddi tazminattan poliçe limitleri dahilinde sorumlu olmak üzere) olay tarihinden itibaren işleyecek yasal faiziyle davalılardan tahsiline karar verilmesini talep etmiş, bilahare, davalılar ... ve ... hakkındaki davayı takip etmeyeceklerini bildirmiştir.
 
 …
@@ -200,6 +218,8 @@ Yukarıda (2) ve (3) numaralı bentlerde açıklanan sebeplerle davacılar vekil
 
 ## Yargıtay 4. HD 2025/10231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177957000)
+
 Davacı vekili dava dilekçesinde; 29.11.2015 tarihinde davacının yolcu olarak bulunduğu davalı nezdinde Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası bulunan otobüsün karıştığı tek taraflı trafik kazasında davacının yaralanarak malul kaldığını ve tedavi harcamaları yaptığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 86.258,69 TL tedavi ve hastane masraflarının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -215,6 +235,8 @@ Sosyal Güvenlik Kurumu (SGK), 6111 sayılı Kanun ile değiştirilen 2918 sayı
 Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2025/7610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151802900)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -237,6 +259,8 @@ Davacı Kurum vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 4. HD 2025/4728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175248900)
+
 Davacı vekili dava dilekçesinde; davacı şirket nezdinde özel sağlık sigortalı dava dışı ...'ın davalı ... şirketi nezdinde trafik ve ihtiyari mali sorumluluk sigortalı aracın karıştığı kazada yaralandığını, tedavi giderlerinin davacı tarafından sigortalısına ödendiğini belirtmiş, sigortalının haklarına halef olarak 66.394,23 TL’nin rücuen davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -252,6 +276,8 @@ Davalı vekili cevap dilekçesinde, davanın reddine karar verilmesi gerektiğin
 Yukarıda (2) numaralı bentte açıklanan sebeplerle davalı Sosyal Güvenlik Kurumu vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/12498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125921300)
 
 Davacılar vekili dava dilekçesinde; 18.01.2021 tarihinde davacıların desteği babalarına, davalı sigortacı tarafından zorunlu mali sorumluluk sigortası yapılan aracın çarpması sonucu desteğin vefat ettiğini, zararın giderilmesi için sigorta şirketine başvuru yapıldığını ancak başvuruya olumlu yanıt verilmediğini iddia ederek, açtıkları belirsiz alacak davası ile fazlaya ilişkin hakları saklı kalmak kaydı ile her bir davacı için ayrı ayrı destekten yoksun kalma tazminatı, cenaze gideri ve tedavi gideri olmak üzere 3.000,00 TL, toplam 18.000,00 TL' nin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 

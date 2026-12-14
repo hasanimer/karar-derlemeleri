@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2024/770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034296300)
+
 Davacı vekili Şereflikoçhisar Asliye Hukuk Mahkemesine (Ticaret Mahkemesi Sıfatıyla) verdiği dava dilekçesinde; davalının maliki ve sürücüsü olduğu ... plakalı aracın 18.11.2013 tarihinde sebebiyet verdiği kaza neticesinde ...'in yaralandığını, aracın kaza tarihinde ... Sigorta A.Ş. nezdinde geçerli bir Zorunlu Mali Mesuliyet Trafik Sigorta Poliçesinin bulunduğunu, 5684 sayılı Sigortacılık Kanununun 14. maddesi ve ... Yönetmeliği'nin 9. maddesi gereği kazada malul kalan ... tarafından yapılan başvuru neticesinde ...
 
 …
@@ -44,6 +46,8 @@ Bu hale göre mahkemece davacı ... tarafından davalıya ait aracın zorunu mal
 
 ## İstanbul BAM 40. HD 2024/730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039594800)
+
 Sigorta AŞ'ye Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı ... plakalı araçta yolcu olarak bulunan davacı ... kusuru olmaksızın 23/11/2016 günü meydana gelen kazada Mersin Toros Devlet Hastanesinden alınan rapora göre %8 oranın da malul kalacak biçimde yaralandığını, bu nedenle davalı sigorta şirketine karşı başvurdukları Sigorta Tahkim Komisyonunda yargılama devam ederken sulh teklifinde bulunan sigorta şirketi tarafından kendilerine 25.868,06 TL para ödemesi nedeniyle sulh olunarak tahkim yargılamasından feragat edildiği, Sigorta Tahkim Komisyonunun 2017/10276 sayılı kararıyla verilen ve taraflara tebliğ edilen sulh üzerine feragat nedeniyle hüküm ihdasına yer olmadığına ilişkin kararın itiraz olunmaksızın kesinleştiğini; davalı tarafından 3/1/2017 günü ödenen 19.638 TL'nin tahkim yargılaması sonucunda yapılan ödemeye ilişkin olmadığını; basiretli bir tacir gibi davranmayan sigorta şirketinin 25.868,06 TL'yi sehven ödemediğini, anılan paranın tahkim yargılaması devam ederken elektronik posta yoluyla sulh önerisinden bulunmasının ardından 9/3/2017 günü imzalanan sulh protokolü üzerine ödendiğini, feragat ile sona eren tahkim yargılaması sonucunda başlatılan
 tahkimin haksız ve kötü niyetli olduğunu; ortada mükerrer ödemenin varlığından söz edilse dahi sebepsiz zenginleşme hükümleri uyarınca sigorta şirketi tarafından başlatılan icra takibinin hatalı olduğunu, yargılamaya konu olayda paranın sigorta şirketinin önerisinin ardından yapılan sulh üzerine ödendiğini, davalının iyiniyetli olduğunu belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir.6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: Dava, 2004 sayılı İcra ve İflas Kanunu'nun (İİK) 72'nci maddesi uyarınca açılan menfi tespit istemine ilişkindir. Dosyaya eklenen İstanbul Anadolu ...'nci İcra Dairesinin ... (E) sayılı takibinin incelenmesinde; davacı takip alacaklısı ...
 
@@ -56,6 +60,8 @@ Dr. M.
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:I-Davacı ... vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Ankara BAM 35. HD 2024/722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037483900)
 
 Davacı vekili dava dilekçesinde; 20.04.2013 tarihinde davacının eşi olan ...'ın orman kesim işinde çalıştığı esnada, sahibi olduğu traktör ile geçirdiği tek taraflı trafik kazası sonucu vefat ettiğini, davacının, kaza neticesi murisin desteğinden yoksun kaldığını belirterek, fazlaya ilişkin tüm hakları saklı kalmak kaydı ile şimdilik 2.000 TL destekten yoksun kalma tazminatının temerrüdün oluştuğu 08/10/2018 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -81,12 +87,16 @@ Davalı ... Sigorta A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf ba�
 
 ## İstanbul BAM 8. HD 2024/705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023709300)
+
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle, her ne kadar ATK tarafından düzenlenen her iki raporda kazanın meydana geliş biçimine göre iki seçenekli olarak kusur raporu düzenlenmiş ise de, iş bu kusur raporları, kaza tespit tutanağı, olay yeri görgü ve tespit tutanağı, savcılık aşamasındaki ifadeler, koğuşturmaya yer olmadığına dair karar ve tüm dosya kapsamından; davacının davalıya trafik sigortalı araçta yolcu olarak bulunduğu ve kazanın meydana gelmesinde kusursuz olduğu belirgin olup, sigortalı araç sürücüsünün kazanın oluşumunda az yada çok kusurlu olmasının, kimin ne kadar kusurlu olduğunun kusursuz davacı açısından önemi olmaması karşısında yerel mahkemece davacının kusursuz olduğu kabul edilerek yapılan hesaplama doğrultusunda ve taleple bağlı olarak karar verilmesinde bir isabetsizlik bulunmamasına;
 Dairemizce de benimsenen Yargıtay içtihatları gereğince davalı sigorta şirketi, davacının iş göremezlik zararından poliçedeki kaza tarihindeki bedensel zarar (sakatlık) tazminatı teminat limiti olarak 310.000,00-TL ve bakıcı gideri zararından kaza tarihindeki sağlık giderleri tazminatı teminat limiti olarak yine (ayrı olarak) 310.000,00-TL ile sınırlı olarak sorumlu olup, yerel mahkemece bu yöndeki kabul ile verilen kararda bir isabetsizlik tespit edilememesine göre; davalı vekilinin istinaf başvurusunun HMK 353/1.b.1 maddesi gereğince esastan reddi gerektiği sonuç ve kanaatine varılmıştır.
 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012085700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, sigortalı aracın karışmış olduğu trafik kazasında ağır derecede hasara uğrayarak pert-total kabul edilmesi, piyasa rayiç değeri 195.000,00-TL, sovtaj değerinin 103.000,00-TL bakiye bedelin 92.000,00-TL olarak kabul edilip, çekici hurdasının da araç malikinde bırakılmak sureti ile hasar dosyasının kapatılarak ödemeye dair İbraname - mutabakatname ve tazminat makbuzu başlıklı belge alındığı, sigortalı aracın maliki ve sigortalı ... olmasına rağmen mutabakatnameyi ...'in imzaladığı, vekalette ibra yetkisi bulunmadığı, çekicinin kaza tarihi itibariyle 2.el piyasa rayiç değerinin 290.000,00-TL sovtaj Bedelinin 103.000,00-TL çekicinin Pert-total edilmesi sonucu meydana gelen toplam hasar miktarının 187.000,00-TL olduğu, 92.000,00-TL ödeme mahsup edildiğinde Bakiye Hasar Bedelinin 95.000,00-TL olduğu, davalının bakiye miktardan sorumlu olduğu, ilk ödeme tarihi olan 12.10.2016 tarihi itibariyle temerrüt koşullarının oluştuğu, belirtilerek asıl ve birleşen davanın kabulüne karar verilmiştir.
 
@@ -100,6 +110,8 @@ Asıl ve birleşen davada davalının istinaf başvurusunun Hukuk Muhakemeleri K
 
 ## İstanbul BAM 37. HD 2024/667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002545200)
+
 K A R A R Dava, itirazın iptaline ilişkindir. İstanbul Anadolu 13. Asliye Hukuk Mahkemesince, "... Dava davalıya ait zorunlu mali mesuliyet sigortası bulunmayan aracın neden olduğu kaza sonucu yaralanan şahsa Güvence Hesabı tarafından ödenen tazminatın davalıdan tahsiline ilişkindir. ...nın zorunlu mali mesuliyet sigortasının yerine geçmiş olmasına, zorunlu sigortanın 6102 sayılı TTK'nun 1483/1 maddesinde düzenlenmesine ve aynı yasanın 4. maddesi uyarınca bu kanunda düzenlenen işlerden kaynaklanan hukuk davalarının ticari dava niteliğinde olduğunun kabul edilmesine göre, ticari dava niteliğindeki uyuşmazlığın Asliye Ticaret Mahkemesinde görülmesi gerektiği, mahkememizin görevsiz olduğu kanaatine varılmakla, mahkememizin görevsizliğine ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 7. Asliye Ticaret Mahkemesi ise, "...Davacı ... zorunlu mali sorumluluk sigortası bulunmayan davalının sürücü olduğu aracın neden olduğu kazada yaralanan dava dışı kişiye ödediği tazminatı, haksız fiilden sorumlu olan davalıdan rücuan talep etmektedir.
 Davacının güvence hesabı olduğu, ödeme yaptığı üçüncü kişinin halefi olduğu ve üçüncü kişinin tacir olmadığı gibi uyuşmazlığın da haksız fiilden kaynaklandığından (İstanbul Bölge Adliye Mahkemesi 37. Hukuk dairesinin 2022/2501 esas, 2023/1054 karar sayılı ilamı) davanın genel görevli asliye hukuk mahkemesi tarafından bakması gerektiğinden karşı görevsizlik kararı vermek gerekerek ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. Yargıtay 4. Hukuk Dairesi 2021/17896 esas- 2021/4942 karar sayılı kararında ''... Dava tarihi itibariyle yürürlükte bulunan 6102 sayılı Türk Ticaret Kanunu'nun 4/1-a maddesi gereği her iki tarafın ticari işletmesi ile ilgili olup olmadığına bakılmaksızın Türk Ticaret Kanunu'nda düzenlenen hususlar ticari davalardır. TTK 5/1 maddesi gereği ticari davalara bakmakla görevli mahkeme Asliye ticaret mahkemeleridir. 6102 sayılı Türk Ticaret Kanunu'nun yürürlüğe girdiği 01.07.2012 tarihinden itibaren yasanın 5/3 maddesi gereği asliye hukuk mahkemeleri ile asliye ticaret mahkemeleri arasındaki ilişki işbölümü olmaktan çıkmış görev ilişkisi haline gelmiştir.
 
@@ -110,6 +122,8 @@ Hukuk Dairesi, Ankara Bölge Adliye Mahkemesi 26. Hukuk Dairesi'nin kesin kararl
 
 ## Ankara BAM 13. HD 2024/645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027976400)
+
 Dava, alacak istemine ilişkindir.
 
 …
@@ -117,6 +131,8 @@ Dava, alacak istemine ilişkindir.
 Dosya kapsamından, uyuşmazlığın Büyükşehir Belediyesi araçlarının 2021 Yılı Zorunlu Trafik Sigortası Yaptırılmasına ilişkin 31/12/2020 tarihli Sözleşmeden kaynaklandığı, davalının tacir olmaması nedeniyle davanın nispi ticari dava niteliğinde olmadığı, uyuşmazlığın mutlak ticari dava niteliğinde bulunmadığı anlaşılmaktadır. Bu nedenle eldeki davanın genel hükümlere göre Asliye Hukuk Mahkemesi tarafından görülüp sonuçlandırılması gerektiğinin kabulü ile aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 9. HD 2024/546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019280200)
 
 Sigorta A.Ş.'nin sorumluluğuna ilişkin herhangi bir değerlendirme yapılmadığını, tazminat hesabının PMF 1931 tablosuna göre yapılması gerekirken aksine hüküm kurulmasının hatalı olduğunu, dosya kapsamında bulunan 25/09/2021 ve 20/03/2023 tarihli bilirkişi raporlarında hem PMF 1931 tablosuna hem de TRH 2010 tablosuna göre hesaplama yapıldığını, PMF 1931 yaşam tablosuna göre 304.683,02 TL, TRH 2010 yaşam tablosuna göre ise 447.497,26 TL tutarında tazminat hesaplandığını, mahkeme tarafından herhangi bir gerekçelendirme yapılmaksızın TRH 2010 tablosuna göre yapılan hesaplamanın esas alındığını, ... A.Ş. tarafından yapılan ödemenin zarar ve yararın denkleştirilmesi ilkesi gereğince faizi ile birlikte mahsup edilmesi gerekirken, 2015 yılında yapılan ödemenin aynen mahsubunun hatalı olduğunu, zarar ve yararın denkleştirilmesi ilkesi gereğince, ihbar olunan ... A.Ş.'nin, 23/01/2015 tarihinde davacılar vekiline yapmış olduğu 12.500,00 TL'lik ödemenin tazminat hesabının yapıldığı güne kadar geçen süreye ilişkin yasal faizinin hesaplanıp güncelleştirilerek maddi tazminattan mahsup edilmesi gerekmekteyken aksine hüküm kurulmasının hatalı olduğunu belirterek istinaf yasa yoluna başvurmuştur.
 Dava trafik kazasından kaynaklanan maddi tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Mahkemece ilk verilen "davanın kabulüne" ilişkin hükmün davalı vekili tarafından istinaf edilmesi üzerine Dairemizin 02/06/2022 tarih, 2018/1432 Esas, 2020/569 Karar sayılı kararı ile "...Somut olayda trafik kazası, ... ilçesi ile ... ili arasında yapılan il içi taşıma esnasında meydana gelmiştir. Davalı, davacının yolcu olarak bulunduğu minibüsün zorunlu trafik sigortacısıdır.
@@ -163,6 +179,8 @@ Mahkemece, davanın kısmen kabul kısmen reddi ile, 151.375,34 TL maddi tazmina
 
 ## Sakarya BAM 7. HD 2024/297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007690600)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirketçe ... adına ... plakalı aracın KTK zorunlu mali sorumluluk poliçe'si 21.02.2014-21.02.2015 arası dönemi kapsayacak şekilde tanzim edildiğini, sigortalı aracın 28.02.2014 tarihinde karıştığı kaza sebebi ile Gebze 6. İş Mahkemesi 2016/141 E. Sayılı davanın açıldığı. davalı şirkete 425 oranında kusur izafe edildiği; sigorta şirketinin zarar gören şahsa bu ilam sebebi ile ödeme yaptığı, TTK ve halefiyet ilkesine göre Gebze 4.
 
 …
@@ -182,6 +200,8 @@ Dava; itirazın iptali istemine ilişkindir.
 Eldeki davada; tüm dosya kapsamı, toplanan deliller, icra dosyası, dosyada alınan bilirkişi raporları hep birlikte değerlendirildiğinde; davacı nezdinde ... adına kayıtlı olan ... plakalı aracın KTK zorunlu mali sorumluluk poliçesi ile 21.02.2014-21.02.2015 arası dönemini kapsayacak şekilde sigortalındığı, sigortalı aracın 28.02.2014 tarihinde karıştığı kaza sebebi ile davacı sigortacı ve sigortalının da bulunduğu kişiler aleyhine Gebze 6. İş Mahkemesinde 2016/141 E. Sayılı davanın açıldığı, görülen davada davalı şirkete %25 oranında kusur izafe edildiği; davacı sigorta şirketince zarar gören şahsa bu ilam sebebi ile tazminat ödemesi yapıldığı, yapılan ödemenin TTK ve halefiyet ilkesine göre davacı tarafından davalıdan tahsili için davalı aleyhine Gebze 4. İcra Dairesi 2019/41427 E. sayılı dosyası üzerinden icra takibi başlatıldığı, başlatılan takibe davalı yanca itiraz edildiği görülmüş ve davalı tarafından eldeki davaya konu icra takibine yapılan itirazın yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 9. HD 2024/239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010185600)
 
 Dava, sigorta sözleşmesinden doğan rücuan tazminata dayalı itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

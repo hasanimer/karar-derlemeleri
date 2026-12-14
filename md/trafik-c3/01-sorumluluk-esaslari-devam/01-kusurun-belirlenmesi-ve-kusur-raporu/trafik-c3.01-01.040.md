@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2023/360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883428000)
+
 2918 sayılı Karayolları Trafik Kanununun (KTK) 93 üncü maddesi ile halen yürürlükte olan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca müvekkili sigorta şirketinin sorumluluğunun genel şartlarla sınırlı olduğu, KTK'nin 90 ıncı maddesinin iptal edilmesinin hesaplama yönteminin değişmesi için gerekçe olamayacağını, yürürlükte olan mevzuata göre tazminatın TRH 2010 yaşam tablosu ile 1,8 teknik faiz kullanılarak hesaplanması gerektiğini, teknik faiz uygulanmadan yapılacak hesabın gerçek zararın belirlenmesinden uzaklaşılmasına ve sebepsiz zenginleşmeye neden olacağını, tedavi gideri taleplerinden ise Sosyal Güvenlik Kurumunun (SGK) sorumlu olduğunu; müvekkili şirket tarafından tedavi teminatı için prim tahsil edilmediğini; bilirkişinin davacının imzasız maaş bordroları uyarınca hesaplama yapmasının Yargıtay uygulamasına aykırı ve dayanaksız olduğu, zarar görenin birlikte, müterafik kusurunun bulunması durumunda tazminattan indirim yapılması gerektiğini, sigortalı araç sürücüsüne kusurun tamamının yüklenmesinin dayanağının bulunmadığını, davacının ancak rapor tarihinden itibaren faiz talep edebileceğini belirterek ilk derece mahkemesi kararının
 kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355 inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda:Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir. Olaydan sonra kolluk tarafından düzenlenen Ölümlü/Yaralanmalı Trafik Kazası Tespit Tutanağı içeriğinde, davacı ...'in yolcu olarak bulunduğu davalı ...
 
@@ -37,6 +39,8 @@ Bu nedenle; işgücü kaybı tazminatı hesabında, yeni ZMSS Genel Şartları e
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2 nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Gaziantep BAM 3. HD 2023/348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973666000)
 
 Davalı ...
 
@@ -56,6 +60,8 @@ Davalılar ... Sigorta A.Ş, ... A.Ş. ve ... Sey. Tic. Ltd. Şti. vekillerinin 
 
 ## İstanbul BAM 9. HD 2023/331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879009200)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -68,6 +74,8 @@ Caddesine çıkarak sola dönüş yapmak istediği, düz seyir halinde olan moto
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871707800)
 
 Davacı vekili dava dilekçesinde; 26/05/2015 tarihinde sürücü ... sevk ve idaresindeki ... plakalı aracın davacıya ait motosiklete çarpmasıyla sebep olduğu kaza neticesinde, motosikleti kullanmakta olan müvekkilin sakat kaldığını, kaza tespit tutanağında ve ifadelerden anlaşıldığı üzere müvekkilinin kusursuz olduğunu, kazaya ilişkin ceza soruşturmasının Çay Cumhuriyet Başsavcılığı'nın 2015/915 soruşturma numaralı dosyası üzerinden yürütüldüğünü, kazaya kusuru ile sebebiyle veren ... plakalı aracın kaza tarihi itibariyle Zorunlu Mali Mesuliyet sigortasının davalı şirket tarafından yapıldığını, davalının müvekkilinin kazadan kaynaklı maluliyetine ilişkin başvurusuna istinaden... numaralı hasar dosyasını açtığını, 16/02/2018 tarihli cevabı yazıda ise başvurusunun reddedildiğini bildirdiklerini, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 500,00 TL geçici iş göremezlik ve 3.000,00 TL daimi iş göremezlik olmak üzere toplam 3.500,00 TL malullük tazminatının davalıdan tahsili ile müvekkiline verilmesini, davalıya başvuru tarihini takip eden 8 iş günü sonrası temerrüt tarihi olduğundan bu tarihten itibaren ticari temerrüt faizine hükmedilmesini talep etmiştir.
 
@@ -85,6 +93,8 @@ Alınan son iki raporun birbirini teyit etmesi nedeniyle hükme esas alınmasın
 
 ## İzmir BAM 11. HD 2023/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867554900)
+
 Davalı ...
 
 …
@@ -100,6 +110,8 @@ Dava konusu trafik kazasına ilişkin düzenlenen trafik kazası tespit tutanağ
 Belirlenen kusur oranlarının kaza tespit tutanağı ile ve dosya kapsamı ile uyumlu olduğu, kusur durumunun tespit edilenden farklı olduğuna dair dosya kapsamında kanıt bulunmadığı, ceza dosyasında beraat kararı verilmesinin tazminat sorumluluğuna etkili olmadığı hususları birlikte değerlendirildiğinde, davalı sürücü ... vekilinin kusur durumuna ilişkin istinaf sebebi yerinde görülmemiştir.
 
 ## İzmir BAM 11. HD 2023/269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864297400)
 
 Davalı sigorta vekili, davacının dava açmadan önce gerekli belgelerle birlikte müracaat şartını yerine getirmediğinden, davanın usulden reddine karar verilmesi gerektiğini, müvekkilinin sorumluğunun azami poliçe limiti ile sınırlı olduğunu, Adli Tıp Kurumu Trafik İhtisas Dairesinden kusur yönünden, Adli Tıp Kurumu 3.
 
@@ -123,6 +135,8 @@ Davalı ... Sigorta A.Ş. (eski ünvanı ... Sigorta A.Ş.) ve davalı ... vekil
 
 ## Ankara BAM 26. HD 2023/256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887426900)
+
 Davacı vekili; 09.08.2019 tarihinde davalıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı aracın davacının sevk ve idaresindeki ... plakalı motorsiklete çarpması sonucu davacının yaralandığını ve malul kaldığını ,davalıya 23.09.2019 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek HMK'nun 107/1.maddesi gereğince fazlaya ilişkin hakları saklı tutularak şimdilik 4.500,00-TL sürekli iş göremezlik tazminatının 23.09.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 28.09.2020 tarihli bedel arttırım dilekçesi ile sürekli iş göremezlik tazminatını 73.320,18-TL'ye yükseltmiştir.
 
 Davalı vekili, davanın usulüne uygun başvuru bulunmaması nedeniyle usulden reddini; kazaya karışan ... plakalı aracın 29.05.2019 - 29.05.2020 tarihleri arasında davalı şirkete 360.000,00-TL limitle ZMMS poliçesi le sigortalı olup sorumluluklarının gerçek zarar, sigortalının kusuru ve poliçe limiti ile sınırlı olduğunu, davacının kazanın oluşumunda asli ve tam kusurlu olduğunu, kusur oranları ve davacının maluliyeti yönünden Adli Tıp Kurumundan rapor alınmasını, davacının kaza sırasında kaskı ve koruyucu kıyafeti bulunmadığından müterafik kusuru nedeniyle belirlenecek tazminattan indirim yapılmasını, dava tarihinden yasal faiz istenebileceğini belirterek davanın reddini savunmuştur.
@@ -140,6 +154,8 @@ mahalli kavşağa gelip, trafik nedeniyle duruşa geçerek, akabinde tekrar hare
 Davacı vekili ile davalı ... Sigorta AŞ. vekilinin istinaf başvurusunun ayrı ayrı KABULÜ ile; HMK.nın 353/1.a.6 maddesi gereğince ilk derece mahkemesi KARARININ KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884039500)
 
 Davacılar vekili, 22.09.2018 tarihinde davalı ... Sigorta A.Ş.'nin ihtiyari mali sorumluluk sigortacısı, davalı ... Sigorta Şirketinin zorunlu mali sorumluluk sigorta poliçesi kapsamında artan mali sorumluluk sigortacısı olduğu ... plakalı otobüs sürücüsünün neden olduğu kaza sonucu araçta yolcu olarak bulunan ...’ın vefat ettiğini, davacıların müteveffanın annesi babası ve kardeşi olduğunu, ölüm sebebi ile duydukları elem ve derin üzüntü sebebi ile davacılardan anne ... ve baba ... için ayrı ayrı 200.000'er TL, kardeş ... için 100.000 TL manevi tazminatın 250.000,00 TL’nin davalılardan, 250.000,00 TL’nın davalı ... sigorta A.Ş.'den tahsiline karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2022/761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746789600)
+
 Davalı vekili cevap dilekçesinde özetle; davalı şirketin Otokar markasının yetkili satış ve servis bayisi olduğunu, bu nedenle yaptığı işler neticesinde, sıfır araç sattığı birçok müşterisinden 2. el aracını takasa aldığını, davaya konu aracın da davalının müşterisinden takasa aldığı bir araç olduğunu, 07/05/2019 tarihli Kocaeli 7. Noterliği'nin 12184 yevmiye numaralı araç satış sözleşmesine istinaden Edebalı Tur.
 
 …
@@ -39,6 +41,8 @@ Buna göre 330,90 TL'lik noter ihtarnamesi ücretinin hüküm fıkrasında yarg�
 
 ## Trabzon BAM 4. HD 2022/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846608200)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkiline herhangi bir ayıp ihbarının yapılmadığını, davanın süresinde açılmadığını, aracın rutin bakımlarının müvekkil tarafından yapıldığını, bakım sırasında motor suyu kaçağı tespit edildiğini, gerekli işlemlerin yapılarak aracın teslim edildiğini, aracın teslim ediliş tarihinden yaklaşık 40 gün sonra motor aksamında hararet yükselmesinin meydana geldiğini, 45.000 TL bedel karşılığı motorun komple değişiminin yapılabileceğinin davacıya bildirildiğini, araç malikinin aracını servisten alarak ....Otomotiv firmasına götürmeyi tercih ettiğini, meydana gelen zararın, su sisteminin bozulmasından değil, motor yağı içerisindeki yakıttan kaynaklandığını, müvekkili tarafından dava konusu araca yapılan işlemlerden dolayı aracın zarar görmediğini beyan ederek davanın reddini dilemiştir.
 
 …
@@ -54,6 +58,8 @@ Dava, ayıplı onarımdan kaynaklı maddi tazminat istemine ilişkindir.
 Ancak ikame araç bedeli yönünden mahkemece 17/05/2019 - 12/07/2019 tarihleri esas alınarak hesap yapılması doğru görülmemiştir. Zira bu 17/05/2019 - 29/06/2019 tarihleri arasında davacı aracı fiilen kullanmaya devam etmiştir. Bu durumda mahkemece kök bilirkişi raporunda belirtildiği üzere aracın onarımı için makul olan 35 günlük süre üzerinden hesaplama yapılması gerekmektedir. Hatalı değerlendirme ile fazla araç ikame bedeline hükmedilmesi doğru görülmemiştir.
 
 ## İstanbul BAM 3. HD 2022/508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729324600)
 
 Ltd Şti'nin maliki olduğu ... plakalı aracın "fren balata uyarısı veriyor, araçtan duman çıkıyor" şikayeti ve 60.000 km bakımının yapılması talebiyle 28/07/2017 tarihinde ...'a ait servise getirildiği, ... nolu iş emrine istinaden düzenlenen müşteriye teslim formuna göre; aracın hortum pozitif, kartel havalandırması - sökme, boru havalandırma, fren balataları - ön arka - sökülmesi ve takılması (hepsi), motor ve vites kutusu - sökme ve takma- 2.2L ...
 (...) dizel - kademe 4 - MT82'li, silindir blok (Kısa blok) yenilenmesi, (motor sökülü), blok yenileme 2.seviye, silindir kafa yenileme 2.seviye, pompa enjektör temizliği, o ring, cıvata ..., ...-.... sıvı conta, kayış gergisi -alternatör, kapak-silindir ön, keçe komple-krak yağı- ön motor yağı, çok amaçlı temizleyici, conta karter, ana yatak, kol yatak, valf komple, tapa silindir bloğu, supap-emme, supap-egzoz, keçe -supap gövdesi, burç piston kolu, keçe - emme manifold, kızdırma bujisi, ..., saplama silindir kapağı, civata-altıgen, pompa komple, yağ, conta- blok su dağıtım manifoldu, ana yatak - krank, ana yatak, segman std (önden çeker), ana yatak, cıvata-yatak kepi, cıvata-özel, cıvata egzoz manifoldu, halka - sızdırmazlık, conta, conta:EGR soğu- tucusu, o ring, keçe komple - krak yağı, eleman - yakıt filtresi, kit - fren balatası, eleman-hava filtresi, tapa-karter yağı boşaltma, filtre - koku ve parçacık, filtre komple yağ, piston pim, conta- silindir kapağı, sensör -krank yağı, rektifiye yapımı parçalarının değiştirildiği ve aracın müşteriye 17/10/2017 tarihinde teslim edildiği anlaşılmaktadır. ... yetkili bayi olan ... tarafından ...
@@ -83,6 +89,8 @@ Bu yüzden mahkemece yapılması gereken iş; üniversitelerin otomotiv bölüm�
 
 ## Ankara BAM 35. HD 2022/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829172800)
+
 Davacı vekili dava dilekçesinde; 11/08/2015 tarihinde meydana gelen kazada davalı şirkete ZMSS ile sigortalı aracın davacı şirkete ait araca çarptığını, kaza sonrasında davacının aracında değer kaybı ve 9,000,00 TL’lik hasar meydana geldiğini, kazaya karışan aracın okul servisi olduğunu, kazadan sonra aracın serviste bulunduğu süre içerisinde ikame araç kiralandığını, toplamda 13.200,00 TL tutarından araç kira bedeli ödendiğini bu bedelin sigorta poliçesi kapsamı dışında kaldığından bunun davalı .... ve davalı ...’den talep edildiğini beyanla, davacıya ait araçta meydana gelen değer kaybı için şimdilik 300,00 TL'nin tüm davalılardan dava tarihinden işleyecek avans faizi ile tahsiline, davacının...'dan kiralamış olduğu araç için ödediği 13.200,00 TL'nin ise davalı ... ile araç sürücüsü ...'den dava tarihinden itibaren işleyecek yasal faizi ile müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı .... vekili davaya cevap dilekçesinde; kazaya karışan aracın ZMM sigorta poliçesinin davalı şirket tarafından düzenlendiğini, sorumluluklarının sigortalının kusurlu olması halinde söz konusu olduğunu, araçta değer kaybı oluşmasının mümkün olmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
@@ -100,6 +108,8 @@ Dava, trafik kazasından kaynaklanan araç değer kaybı ve araç mahrumiyet bed
 Bununla birlikte mahkemece kazanın meydana gelmesinde tarafların % 50 şer oranda kusurlu olduklarının kabulü karşısında, hükme esas alınan bilirkişi raporunda davacıya ait aracın onarım süresinin 50 gün ve günlük ikame araç kiralama bedelinin 120,00 TL olduğunun belirlenmesi ile mahkemece 6.000,00 TL olarak belirlenen araç mahrumiyetinden kaynaklanan zararın yarısına tekabül eden 3.000,00 TL araç mahrumiyet bedelinin davalılar .... ve ...’den tahsiline karar verilmesi gerekirken bu zararın tamamının davalılar .... ve ...’den tahsiline karar verilmesi doğru görülmemiştir.
 
 ## İzmir BAM 4. HD 2022/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717836200)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasındaki davanın ticari bir dava olduğunu, konusu alacak olan her türlü ticari davada TTK. nun değişik 5/A maddesi uyarınca dava açılmadan önce ara bulucuya zorunlu başvuru şartı getirildiğini, davacı tarafın her ne kadar davalılardan .... hakkında arabulucuya başvurmuş ise de; müvekkili şirket yönünden arabulucuya başvuru şartını yerine getirmediğini, müvekkili yönünden davanın HMK.nun 115/2 maddesi gereğince usulden reddi gerektiğini, davacı tarafın dava dilekçesinin 9.fıkrasında ikame araç bedelinin ve araçtaki değer kaybının belirlenemediği gerekçesiyle değer kaybı ve araç mahrumiyet zararı taleplerinin tam ve kesin olarak belirlendiği anda taleplerini HMK.nun 107.maddesi uyarınca artırmak üzere şimdilik 100,00 TL değer kaybı 100,00 TL araç mahrumiyet zararı talebinde bulunduğunu, davacı tarafın talep ettiği alacaklarını belirlemesi objektif olarak mümkün iken alacağının belirsiz olduğu iddiasında bulunamayacağını, davanın bu bakımdan da usulden reddi gerektiğini, ayrıca tek taraflı yaptırılan bilirkişi incelemesini kabul etmediklerini öncelikle davanın HMK. nun 115/2 maddesi uyarınca dava şartı yokluğundan davanın reddine,
 dava belirsiz alacak davası olarak açılmış olmakla davanın hukuki yarar yokluğundan reddine, davacı tarafın araçta değer kaybı oluştuğu ve belgeye dayanmayan ikame araç kiralandığı iddiaları yerinde olmadığından davanın esastan reddine karar verilmesini savunmuştur.
@@ -123,6 +133,8 @@ Davalı işleten bakımından 6102 Sayılı TTK un 4.maddesi içeriğinde belirt
 
 ## İzmir BAM 4. HD 2021/2656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711964500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 27/01/2016 tarihinde davalıdan yeni .... model bir araç satın aldığını, aracın Çeşme trafiğini .... plakasına kaydedildiğini, Çeşme de yetkili servisin bulunmaması nedeniyle periyodik bakımlarının Çeşme'de yaptırıldığını, aracın vites kutusunda 4.vitese geçerken ses yapmaya başladığını, bu arızanın giderilmesi ve 80.000 km periyodik bakımının yapılması için davalıdan istendiğini, aracın önceki periyodik bakımlarının yetkili serviste yapılmadığı gerekçesiyle arızanın garanti kapsamı dışında olduğu belirtilerek 02/06/2018 tarihli 106832 ve 106833 seri numaralı faturalar karşılığında müvekkilinden 5.700,01 TL tahsil edildiğini, müvekkilinin aracı 02/06/2018 tarihinde teslim alarak Çeşme'ye döndüğünü, ancak 1.vitese geçerken ses yaptığını, geri vitese takıldığında çok zor çıktığını, bunun üzerine telefonla servisle görüştüklerini, 05/06/2018 günü aracın servise gönderildiğini, vitese zor geçmesinin normal olduğu söylenerek bir işlem yapılmadığını, Çeşme'ye dönmek üzere yola çıkıldığında Karaburun gişeleri yanında aniden motor arızası yaparak yolda kaldığını, yeniden servise çekiciyle götürüldüğünü, serviste aracın yatak sardığının
 tespit edildiği, bu arızanın önceki periyodik bakımlarının yetkili serviste yapılmamasından kaynaklandığının iddia edildiğini, aracın servisten çıktıktan sonra tahminen 250 km yol yapıldığı dikkate alındığında motor arızasının yetkili servisten kaynaklandığının ortaya çıktığını, İzmir 5.ATM'nin 2018/427 D.iş dosyasından yapılan tespitte vites kutusunun garanti kapsamı içinde onarılması yolundaki tespit dışında diğer kısımlarına itiraz edildiğini, aracın garanti süresinin dolmadığını, 20.000, 40.000 ve 60.000 kmlik periyodik bakımlarının yetkili servis dışında yaptırılmış olsa dahi bu bakımlardan vites kutusuyla ilgili olarak yapılacak bir işlem olmadığını, servisin onarıma başlamadan evvel bedellerin ödeneceğine veya ibra edildiğine dair belge talep edildiğini, davalı firmaya göre yetkili serviste yapılmayan bakımlarda kullanılan yağın araca uygun olmaması nedeniyle arızanın meydana geldiğini, belge alınmakta ısrar edilmesi üzerine aracın .... ünvanlı yetkili servise çekilip onarımlarının burada tamamlandığını, aracın turbosu ve komple motor bloğunun değiştirildiğini, .... ve tespit bilirkişisinin raporuna göre araçtaki arızanın turbo kaynaklı yağsızlıktan kaynaklandığının tespit
 edildiğini, 20.000 km de bir yapılması gereken ilk üç periyodik bakımlarıyla ilgili yetkili servis kaydının bulunmadığını, bu sebeple arızanın meydana gelmesinde kullanılan malzeme ve yağ kalitesiyle ilgili olabileceğini, sürücünün ikazları dikkate almamasının söz konusu arızalar olabileceğinin belirtildiğini, ancak bu kaynakların doğru olmadığını, zira arızanın aniden motor durması ve gösterge lambalarının yanması şeklinde ortaya çıktığını, araçtaki arızanın turbo arızası ve turbonun yatak sarmasıyla meydana geldiği yönündeki tespiti kabul etmediklerini, ilk 3 periyodik bakımın yetkili serviste yapılmamış olmakla birlikte tam zamanında yaptırıldığını, bakım sırasında kullanılan motor yağının özelliklere uygun olduğunu, araçta 200 ile 250 km kullanımda yatak saracak derecede bir aşınma varsa ve yetkili servis tespit edememişse servisin kusurlu olduğunu, aşınma yoksa arızanın meydana gelmesinde de davalının kusurlu olması gerektiğini, serviste araca 5.9 lt yerine 5.2 lt yağ konulduğunun görüldüğünü, araç arızasının muhtemelen yağ filtresinin yerine oturmaması, gevşek bırakılması, veya kartel tapasının sıkılmamasından kaynaklandığını, bu nedenle 05/06/2018 tarihinde meydana gelen
@@ -141,6 +153,8 @@ olmadığını, bilirkişi raporuna göre araçta meydana gelen arızanın turbo
 
 ## İzmir BAM 4. HD 2021/2131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692910900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirkete ait ... plakalı aracın tevzi zinciri arızasının giderilmesi için ... 'nin servis birimine 08/07/2015 tarihinde teslim edildiğini ve davalı şirket tarafından aracın bakım ve onarımının yapıldığını, davalı şirketin aracı "yatak vuruntusu olduğu bilgisi ve notu" ile müvekkili şirkete 14/07/2015 tarihinde teslim ettiğini, müvekkili şirketin aracı teslim alır almaz bir diğer yetkili servis olan ...'e tetkik ve değerlendirme için 14/07/2015 tarihinde götürdüğünü, ilgili yetkili serviste yapılan kontrollerde aracın davalı şirkette yapılan ve 22/07/2015 tarihli faturada da belirtilen sıvı conta kullanımı nedeni ile arızalandığını, sıvı contanın kartere akarak yağ kanallannı tıkadığını ve araçta motor hasarına sebebiyet verdiğinin tespit edildiğini, bunun üzerine müvekkili şirket tarafından .... 2.
 
 …
@@ -157,6 +171,8 @@ Yukarıda açıklanan nedenler ve tüm dosya içeriğine göre; ilk derece mahke
 kaybına ilişkin maddi tazminat isteminin koşullar oluşmadığından reddine karar verilmesi gerektiği kanaatine varılmakla aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Kayseri BAM 6. HD 2021/1921 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697258200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:
 İlk Derece Mahkemesince verilen kararda "... davacı tarafın ... plakalı aracın 20/05/2019 tarihinde meydana gelen kazası nedeni ile poliçe kapsamında pert işleminin uygulanmasından kaynaklı bedeli ile araç içi aksesuar bedelinin ödemesi için açmış olduğu dava sonucunda delillerin toplanması ile bilirkişi heyetinden 05/04/2021 tarihli rapor alındığı, rapora göre aracın piyasa rayiç değerinin 60.000 TL olarak belirlendiği, bilirkişi raporunun bu miktar yönünden denetime elverişli ve hükme esas alınacak nitelikte olduğu, davacının sovtaj bedeli talebinin olmadığı, davalı ile davadan önce yapılan yazışmalarda davalının 50.000 TL araç aksesuar bedelini ödemeyi kabul ettiği, bu hali ile davacının aksesusar bedeli talebinin de yerinde olduğu, davalı yönünden temerrüdün 07/07/2019 tarihinde gerçekleştiği kabul edilerek bu tarihten itibaren faize hükmedilmesi gerektiği anlaşılmış ve böylece aracın piyasa rayiç değeri ile aksesuar bedeli olarak toplam 110.000 TL talebin yerinde olması nedeni ile, davanın kısmen kabulü kısmen reddi ile, 110.000,00 TL tazminat bedelinin temerrüt tarihi olan 07/07/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya

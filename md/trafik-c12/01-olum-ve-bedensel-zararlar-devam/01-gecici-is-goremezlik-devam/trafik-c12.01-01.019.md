@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2024/956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046764700)
+
 Davacı vekili dava dilekçesinde özetle; 04.09.2016 tarihinde, davalı ... idaresindeki, davalı şirkete ZMSS poliçesi ile sigortalı ... plakalı aracın, direksiyon hakimiyetinin kaybedilmesi sonucu yoldan çıkarak yol kenarında yaya olarak bulunan davacıya çarptığını, davacının yaralandığını, malul kaldığını belirterek belirsiz alacak davası niteliğinde olmak üzere şimdilik geçici ve sürekli iş göremezlik tazminatı olarak 35.000 TL, tedavi giderleri ve bakıcı giderleri olmak üzere 10.000 TL’nin davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesini, 50.000 TL manevi tazminatın davalı ...’dan tahsiline karar verilmesini talep etmiş, 20.10.2020 tarihli talep artırım dilekçesi ile sürekli iş göremezlik zararı ile geçici iş göremezlik zararı yönünden taleplerini 276.224,75 TL'ye yükseltmiştir.
 
 Davalı ... AŞ vekili cevap dilekçesinde özetle; mahkemenin yetkisiz olduğunu, SGK tarafından davacıya bağlanan gelirlerin tespiti gerektiğini, maluliyet oranını tespiti açısından Adli Tıp Kurumundan rapor aldırılmasını, faizin en erken dava tarihinden başlatılabileceğini belirterek davanın reddini savunmuştur.
@@ -42,6 +44,8 @@ Davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-a-6 maddesi gereğinc
 
 ## İstanbul BAM 9. HD 2024/926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044806000)
+
 Dava, davacının maliki olduğu davalı ... şirketine ZMMS ve İMMS poliçeleri ile sigortalı ... plakalı aracın kaza yapması sonucu araç içinde yolcu olarak bulunan ... ve ...'ün yaralanması nedeniyle müteselsilen sorumlu oldukları tazminatın ödenmesi nedeniyle davalı ... şirketinden her iki poliçe kapsamında rücuen tazmini için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.2918 sayılı Karayolları Trafik Kanununun 91. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları A-1. maddesinde, sigortacı poliçede belirtilen aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı 2918 sayılı Karayolları Trafik Kanununa göre işletene düşen hukuki sorumluluğu zorunlu sigorta limitlerine kadar temin edeceği düzenlenmiştir. Limitin kapsamı belirlenirken asıl alacak (tazminat) miktarı esas alınacak işlemiş faiz ve mahkeme harç, giderleri ile vekalet ücreti dahil edilmeyecektir. Bu nedenle davalı vekilinin limitin tükendiğine ilişkin istinaf talebi yerinde görülmemiştir.
 ZMMS Genel Şartları C-8 maddesine göre ve 2918 sayılı KTK'nın 109/4. maddesinde "Motorlu araç kazalarında tazminat yükümlülerinin birbirlerine karşı rücu hakları, kendi yükümlülüklerini tam olarak yerine getirdikleri ve rücu edilecek kimseyi öğrendikleri günden başlayarak iki yılda zamanaşımına uğrar" hükmü yer almaktadır. Yine 6102 sayılı TTK'nın 1420. maddesinde "Sigorta sözleşmesinden doğan bütün istemler, alacağın muaccel olduğu tarihten başlayarak iki yıl ve 1482. madde hükmü saklı kalmak üzere, sigorta tazminatına ve sigorta bedeline ilişkin istemler her hâlde rizikonun gerçekleştiği tarihten itibaren altı yıl geçmekle zamanaşımına uğrar" hükmü yer almaktadır.Davacı işleten, dava dışı ... için İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasına 14/10/2015 tarihinde, dava dışı ... için İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasına 08/12/2014 tarihinde ödeme yapmış, ödediği miktarların rücuan tazmini için İstanbul .... İcra Müdürlüğünün ... Esas sayılı dosyası ile davalı aleyhine 06/12/2016 tarihinde takip başlatmıştır.
 
@@ -57,6 +61,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekili ve davalı
 
 ## İstanbul BAM 8. HD 2024/912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038542500)
+
 A.Ş. nezdinde kaza tarihini de kapsayacak şekilde ZMMS poliçesi ile sigortalanmış olup sigorta şirketinin, davalı sürücünün ve araç malikinin meydana gelen zarardan kusur nispetinde 6098 Sayılı TBK 49, 54,56, 2918 Sayılı KTK 85,90,91, 6102 Sayılı TTK 1401 ve 1409. maddeleri uyarınca sorumlu oldukları; denetlenebilir ve hükme esas alınabilir nitelikteki aktüer bilirkişi tarafından hazırlanan rapora göre davacının geçici iş göremezlik zarar tutarı davalı sürücünün %100 kusuru oranında 20.922,30 -TL , sürekli iş göremezlik tazminatı ise 9.896,64- TL olarak hesaplandığı; bu doğrultuda davacının maddi tazminat isteminin kabulüne karar vermek gerektiği; davacının manevi tazminat talebi yönünden; manevi tazminatın hukuki niteliği, bu kapsamda zenginleşmeye meydan vermemesi ve fakat aynı zamanda davacıdaki manevi zararı giderecek nitelikte olması gözönüne alınarak, duyduğu elem'i gidermek bakımından davacı lehine kazanın tarihi, oluş şekli, tarafların kusur durumları, davacının yaşı, yaralanmasının niteliği, maluliyet oranı, paranın alım gücü, tarafların dosyaya yansıyan ekonomik ve sosyal durumları dikkate alınarak kısmen kabulü gerektiği'', gerekçesiyle,1-)Maddi tazminat yönünden;
 davanın KABULÜ ile, davacı ... için 20.922,30-TL geçici iş göremezlik tazminatı, 9.896,64-TL sürekli iş göremezlik tazminatı olmak üzere toplam 30.818,94-TL'lik tazminat alacağının, davalı sigorta yönünden temerrüt tarihi 05.06.2018 tarihinden itibaren (Sigortanın ZMMS Poliçe limiti ile sınırlı olmak üzere), diğer davalılar yönünden olay tarihi 01.10.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilde tekerrür olmamak kaydı ile davalılardan müteselsilen alınarak davacıya ödenmesine, 2-) Manevi tazminat yönünden; Davanın KISMEN KABULÜ ile, 20.000,00-TL manevi tazminatın kaza tarihi olan 01.10.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ...
 
@@ -67,6 +73,8 @@ GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bu
 …
 
 ## İstanbul BAM 8. HD 2024/911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040587200)
 
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici iş göremezlik tazminatı, tedavi ve geçici bakım gideri istemine ilişkindir.
 
@@ -79,6 +87,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bul
 
 ## İstanbul BAM 8. HD 2024/871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033328800)
+
 Karara esas olan sağlık raporunun hem değerlendirme yönünden hatalı hem de yetkisiz kurum tarafından verildiği, Üniversitelerin Adli Tıp Anabilim Dallarının tazminat talepli uyuşmazlıklarda HMK'ya göre resmi bilirkişi sıfatları bulunmadığı, bu nedenle hükme esas alınan rapor Üniversite Adli Tıp Anabilim Dalından alındığından hükme esas alınmasının hatalı olduğu, ATK'dan rapor alınması gerektiği, tedavi sürecindeki bakıcı giderlerinden ve geçici iş göremezlik tazminatından SGK'nın sorumlu olduğundan bu kısımla ilgili talebin reddi gerekirken kabulüne karar verilmesinin hatalı olduğu hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı ile bakıcı gideri istemine ilişkindir.
 22.02.2020 tarihinde dava dışı sürücü ...’nun sevk ve idaresindeki davalı sigorta şirketi nezdinde ZMMS poliçesi ile sigortalı olan ... plakalı araçla seyir halindeyken yaya geçidinde kızıyla birlikte karşıya geçmekte olan davacıya çarparak bedensel engel oranı %40 oranında (sürekli ve sekel halini almış), tedavi süresince 1 ay bakıcı ihtiyacı olacak ve iyileşme süresi 6 aya kadar uzayabilecek şekilde yaralandığı, davacının, sürücünün kusurlu olduğu iddiasıyla aracın sigortacısından maddi tazminat istemiyle eldeki davayı açtığı anlaşılmıştır.
 
@@ -87,6 +97,8 @@ Karara esas olan sağlık raporunun hem değerlendirme yönünden hatalı hem de
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## Ankara BAM 35. HD 2024/866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042645600)
 
 Davacı vekili dava dilekçesinde; 04/01/2018 tarihinde davalı ...'nın sevk ve idaresindeki ... plaka sayılı araçla seyir halinde iken aşırı hızla sollama yasağı bulunan yolda kural ihlali ile önündeki aracı hatalı sollama yaparak ve karşı şeride geçmek suretiyle seyir halinde olan, davacının sevk ve idaresindeki ... plakalı araca ön yandan çarparak ağır tehlike arz edecek şekilde trafik kazasına neden olduğunu, kaza sonucunda davacının 9 kaburga kemiğinin kırıldığını, 4 gün hastanede ve yaklaşık 3 ay evde tedavi gördüğünü, söz konusu kırıkların kişi üzerindeki etkisinin basit tıbbi müdahale ile giderilebilecek ölçüde hafif nitelikte olmadığını, vücuttaki kemik kırıklarının hayat fonksiyonlarını ağır şekilde etkileyecek nitelikte olduğunun hastane raporu ile de tespit edildiğini, geçirmiş olduğu kazadan dolayı 3 ay sosyal ve siyasal çevresinden uzakta kaldığını ileri sürerek ve fazlaya ilişkin hakları saklı kalmak kaydıyla, 1.000,00 TL maddi tazminatın tüm davalılardan, davalı sürücü ile davalı araç sahibi ......Ltd.
 
@@ -127,6 +139,8 @@ A.Ş vekilinin bu husustaki istinaf isteminin de reddi gerekmiştir. (Yargıtay 
 
 ## İstanbul BAM 8. HD 2024/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033355400)
+
 Asliye Ceza Mahkemesi'nde görülerek sonuçlandırılan ceza yargılamasına ilişkin 2012/1270 esas sayılı dava dosyası ve tüm dosya kapsamı değerlendirilerek; davacının yaralanmasıyla sonuçlanan trafik kazasının oluşumunda davalı araç sürücüsü ...'ün %90 oranında, davacının içinde yolculuk etmekte bulunduğu ... plaka sayılı araç sürücüsü dava dışı ...'un ise %10 oranında kusurlu olduğu, davacının geçirmiş olduğu kaza neticesinde %12 oranında meslekte kazanma gücünü kaybettiği, iyileşme süresinin de 6 ay olduğu ve davacının uğramış olduğu kalıcı iş göremezlik zararının da %90 kusura göre toplam 71.666,02-TL bulunduğunun dosya kapsamında temin edilen bilirkişi raporlarıyla belirlendiği, her ne kadar davalı sigorta şirketi vekili ve davalı araç sürücüsü tarafından eldeki dava bakımından uygulanması gereken uzamış ceza zaman aşımı süresi 8 yıl olduğu ve buna göre dava tarihi itibariyle zaman aşımı süresinin geçirilmiş bulunduğuna dayanılarak, zaman aşımı itirazında bulunulmuş ise de; kazanın 07/06/2009 tarihinde meydana geldiği, eldeki davanın da 21/08/2017 tarihinde açıldığı, gözetildiğinde, dava tarihi itibariyle görülmekte olan dava bakımından uygulanması gereken 8 yıllık zaman aşımı
 süresi dolmuş bulunmakla birlikte, 10 yıllık genel zaman aşım süresinin dolmadığı ve davacının uğradığı zararın kapsamını da 27/05/2019 tarihli ATK raporuyla öğrendiği dikkate alındığında, 2 yıllık kısa zaman aşımı süresinin dava ve ıslah tarihi itibariyle dolmadığı anlaşılmakla, davalıların zaman aşımına ilişkin itirazlarının yerinde bulunmadığı, reddi gerektiği şeklindeki özet gerekçeyle ve maddi tazminata ilişkin taleple bağlı kalınmak suretiyle; -Tüm davalılara yöneltilen maddi tazminat davasının kabulü ile, 50.000,00 TL sürekli iş göremezlik tazminatının ; davalılar ...Ltd. Şti. Ve ... yönünden 27.06.2009 tarihinden itibaren , davalı sigorta şirketi yönünden ise dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, -Davalılar ...Ltd. Şti.
 
@@ -138,6 +152,8 @@ Davacı vekilinin istinaf nedenleri ise; kazaya karışan davalı tarafa ait ara
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-İstanbul 2. Asliye Ticaret Mahkemesi'nin 13/04/2021 tarih ve 2017/741 Esas - 2021/257 Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun yukarıda (1) nolu bentte açıklanan nedenlerle HMK'nın 346/1 ve 352.madde hükmü gereğince USULDEN REDDİNE, 2-İstanbul 2. Asliye Ticaret Mahkemesi'nin 13/04/2021 tarih ve 2017/741 Esas - 2021/257 Karar sayılı kararına karşı davalı ... Sigorta A.Ş vekili tarafından yapılan istinaf başvurusunun ise HMK'nın 353/1-b/1 maddesi hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042375500)
 
 Dava, trafik kazasından kaynaklanan yaralanma nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 

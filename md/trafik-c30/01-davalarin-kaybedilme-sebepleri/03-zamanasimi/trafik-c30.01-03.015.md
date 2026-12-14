@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2023/1806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966558300)
+
 Davalı ... vekili cevap dilekçesinde özetle; dava şartı, yetki ve zamanaşımı itirazlarında bulunmuş; 2918 sayılı Karayolları Trafik Kanununun 98. maddesinde kazazedenin aldığı sağlık hizmet bedellerinin ... tarafından karşılanacağının düzenlendiğini; yine Geçici 1. maddede kanunun yayımı tarihinden önce meydana gelen kazalar nedeniyle oluşan sağlık hizmet bedellerinin de ...’ca karşılanacağı düzenlemesinin yapıldığını; Trafik Kazaları Nedeniyle İlgililere Sunulan Sağlık Hizmet Bedellerinin Tahsiline İlişkin Usul ve Esaslar Hakkında Yönetmelik’in 4 (1) maddesinde, bu sağlık bedellerinin Sağlık Uygulama Tebliği’ndde (SUT) hükümler doğrultusunda karşılanacağının;
 Geçici 1. maddesinde, kanun öncesi meydana gelen kazalardan kaynaklanan giderlerin Kurumca ödeneceğinin düzenlenmesinden sonra bu kazalar nedeniyle ilgili sigorta şirketlerinden tahsil edilen tutarlar bakımından sigorta şirketlerine iade yapılmayacağını, bu tutarların mahsup da edilemeyeceğinin düzenlendiğini; bu konuda 08.02.2012 tarihinde yayınlanan genelgede de SUT’a atıf yapıldığını; genelgenin 5. maddesinde yabancı uyruklu kişilerin tedavilerinin yurt dışında sürdürülmeleri halinde bedelin kurumca karşılanmayacağının, vatandaşların yurt dışı tedavilerinde ilgili mevzuatın uygulanacağının belirtildiğini; ...’ın Alman vatandaşı olduğunu, Türk vatandaşı olsa dahi sorumluluk doğmayacağını, zorunlu mali sorumluluk sigortasını aşan tedavi giderlerinden ...’nın sorumlu olmadığını; davacının tedavi giderlerini talebin halefiyete dayandığını, halefiyetin ön koşulunun devrin kanun hükmü ile yasaklanmamış olması olduğunu, oysaki sağlık hizmeti sunucusunun sağlık hizmet bedelini kurumdan alma hakkının devrinin 5510 sayılı kanunun 93. .maddesi ile yasaklandığını, bu hali ile husumet itirazında bulunduklarını belirterek davanın reddini talep etmiştir.
 
@@ -45,6 +47,8 @@ Davacı vekilinin istinaf itirazlarının ESASTAN KABULÜNE; İzmir 4. Asliye Ti
 
 ## İstanbul BAM 40. HD 2023/1609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979626000)
+
 Dava, trafik kazsından kaynaklı maddi tazminat istemine ilişkindir.
 
 …
@@ -60,6 +64,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 9. HD 2023/1573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946532000)
+
 Kaldı ki desteğin tek taraflı kusuru ile meydana gelen trafik kazalarında eylem için kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 85/1 ve 66/1-d maddelerinde öngörülen ceza zamanaşımı süresi 15 yıl olup, bu zamanaşımı süresi dikkate alınması gerektiğinden dava tarihinde zamanaşımı süresinin dolduğuna dair istinaf talebi yerinde görülmemiştir. (Yargıtay 4. Hukuk Dairesinin 2021/12459 E. - 2022/17058 K. sayılı kararı). Somut olayda kazaya karışan ... plakalı aracın, 13/10/2010-2011 başlangıç ve bitiş tarihli ZMMS poliçesi ile ... A.Ş.'ye ZMSS sigortalıdır. Davaya konu trafik kazası 27.06.2011 tarihinde gerçekleşmiştir. Karayolları Trafik Kanununun 92.maddesinde değişiklik yapan 6704 sayılı Kanun 26/04/2016 tarihinde, yeni Genel Şartlar ise 01/06/2015 tarihinde yürürlüğe girmiştir. Bu halde davalının sorumluluğunun kapsamı 01.06.2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları'na göre değil, 12.08.2003 tarihli ve 25197 sayılı Resmi Gazete'de yayımlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları'na göre belirlenecektir.
 01.06.2015 tarihli yeni ZMSS Genel Şartları'nın yürürlüğünden önce meydana gelen trafik kazalarındaki ölümler bakımından, HGK'nın 15.6.2011 gün ve 2011/17-142 Esas-411 Karar, HGK'nın 22.2.2012 gün 2011/17-787 Esas- 2012/92 Karar, HGK'nın 16.1.2013 gün ve 2012/17-1491 Esas- 2013/74 Karar sayılı ilamlarında vurgulandığı üzere davacılar, 3. kişi sıfatı ile yansıma yolu ile oluşan destekten yoksun kalma zararlarını talep edebilecektir. Davacılar talebi ve iddia ettiği zarar, ölenin mirasçısı sıfatına değil, destekten yoksun kalan üçüncü kişi sıfatına dayanmaktadır. Dolayısıyla, davacıların ölenin mirasçısı sıfatına dayanmayan, doğrudan davacı üzerinde doğan destekten yoksunluk zararının oluşumundaki desteğin kusuru davacılara yansıtılamayacak ve desteğin kusuru onun desteğinden yoksun kalan davacı anneyi etkilemeyecektir. Bu durum karşısında;
 
@@ -69,6 +75,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 8. HD 2023/1539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939210300)
+
 Bu bağlamda 6098 sayılı TBK'nın 72/1 ve 2918 sayılı Karayolları Trafik Kanununun 109.maddesine göre uygulanacak uzamış ceza zamanaşımı süresinin 10 yıl olacağı anlaşıldığından süresinde açılmayan davanın zamanaşımı nedeniyle reddine karar vermek gerekmiş aşağıdaki şekilde hüküm kurulmuştur." şeklindeki gerekçeyle; davacıların davasının zaman aşımı süresinin dolması nedeniyle reddine karar verilmiştir.Karara karşı davacılar vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; davalı ... şirketi nezdinde ZMM sigortalı araç sürücüsü hakkında görülen ve mahkumiyeti ile sonuçlanan ceza yargılamasına konu gerekçeli karar gözetildiğinde; sanığa 5237 sayılı TCK'nın 85/3 madde hükmü uyarınca ceza verildiği dikkate alındığında, eldeki davada uzamış zaman aşımı süresinin 15 yıl olduğu ve bu suretle eldeki dava bakımından zaman aşımı süresinin dolmadığı kabul edilerek ıslah dilekçesindeki talepleri doğrultusunda davanın kabulüne karar verilmesi gerekirken yazılı biçim ve şekilde davanın reddine karar verilmesinin usul ve yasaya aykırı olduğuna yöneliktir.Dava; trafik kazası neticesinde meydana gelen ölüm olaylarına dayanılarak açılmış, maddi tazminat isteğine
 ilişkindir.1-Bilindiği üzere; zaman aşımı borcu kendi kendiliğinden ve yalnız başına sona erdiren bir neden değildir. Bu itibarla hak düşürücü sürelerden farklı olarak, zaman aşımı süresinin dolmasıyla hak ve alacak ortadan kalkmaz eksik borç olarak varlığını sürdürür. Eğer davalı zaman aşımı savunmasında bulunur ise, alacaklı artık alacağını alamaz. Buna karşın borçlu zaman aşımı savunması yapmazsa zaman aşımı süresi dolmuş olsa bile hakim bu durumu kendiliğinden gözetemez.Zaman aşımı savunması 1086 sayılı HUMK'nın 187.maddesinde ve 6100 sayılı HMK'nın 116.maddesinde sayılan ilk itirazlardan olmadığı için davanın her aşamasında ileri sürülebilir. Ancak cevap süresi geçirildikten sonra ileri sürülen zaman aşımı savunmasının mahkemece dikkate alınması için davacının "savunmanın genişletilemeyeceğini" ileri sürüp karşı çıkması gerekir.
 
@@ -77,6 +85,8 @@ ilişkindir.1-Bilindiği üzere; zaman aşımı borcu kendi kendiliğinden ve ya
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacılar vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960684900)
 
 Davacı vekili dava dilekçesinde; 08.03.2013 tarihinde, davalı ...
 
@@ -98,6 +108,8 @@ Davacı sigorta şirketi tarafından dava dışı zarar görene yapılan ödemel
 
 ## İstanbul BAM 9. HD 2023/1220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916913100)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -110,6 +122,8 @@ O halde; dosya içeriğine göre zamanaşımını kesen veya durduran nedenlerin
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909050600)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -124,6 +138,8 @@ Dosyada mübrez 30/06/2018 tarihli bilirkişi raporunda ise davacı araç sürü
 KARAR: Yukarıda açıklanan gerekçe ile; 1-Davalı ... vekilinin maddi tazminat davasına ilişkin istinaf başvurusunun HMK'nın 352/1-b maddesi uyarınca kesinlik nedeniyle reddine, 2-Davacı vekilinin maddi ve manevi tazminat davasına ilişkin istinaf başvurusunun HMK 353/1-b/1. maddesi uyarınca esastan reddine …
 
 ## Ankara BAM 35. HD 2023/939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915551300)
 
 Davacı vekili dava dilekçesinde; 25/09/2016 tarihinde davalı ...’nin sevk ve idaresindeki aracın müvekkiline ait araca çarparak, davacıya ait araçta 65.000,00 TL zarar ve değer kaybının meydana gelmesine neden olduğu gibi davacının aracından yoksun kalmasına da neden olduğunu, zararlarından davalıların sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla hasar bedeli için 50,00 TL, değer kaybı için 50,00 TL olmak üzere toplamda 100,00 TL’nin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile araç yoksunluğu için ise 50,00 TL’nin davalılar ... ve ...’ndan tahsiline karar verilmesini, istemiştir.
 
@@ -145,6 +161,8 @@ Bu durumda, eldeki davada KTK'nın 109/2 maddesi gereğince ceza davasında öng
 
 ## Ankara BAM 26. HD 2023/876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968818400)
+
 Davacı vekili, 14.04.2009 tarihinde, davalıya Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı, dava dışı ...’ın sevk ve idaresindeki ... plakalı araçla karşıdan karşıya geçmeye çalışan davacı yayaya çarpması sonucu davacının ağır şekilde yaralandığını, davalı ... şirketine 14.12.2017 tarihinde başvurmalarını rağmen ödeme yapılmadığını belirterek fazlaya ilişkin haklarını saklı tutularak 100 TL sürekli, 100 TL geçici iş göremezlik tazminatı olmak üzere toplam 200 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 31.03.2020 tarihli bedel arttırım dilekçesi ile geçici işgöremezlik tazminatını 972,82 TL’ye, sürekli işgöremezlik tazminatını 10.809,67 TL’ye yükseltmiştir.
 
 Davalı ... şirketi vekili, davanın zamanaşımı nedeniyle reddi gerektiğini, kazaya karışan aracın 27.06.2008-27.06.2009 tarihleri arasında 100.000 TL limitle ZMMS ile sigortalı olup sorumluluklarının gerçek zarar, sigortalı araç sürücüsünün kusuru ve poliçe limitiyle sınırlı olup kusur ve maluliyet yönünden ATK’dan, sürekli işgöremezlik tazminatı yönünden aktüer bilirkişiden rapor alınmasını, geçici işgöremezlik zararının teminat dışı olduğunu faiz talebinin yerinde olmadığını belirterek davanın reddini savunmuştur.
@@ -160,6 +178,8 @@ Davalı vekili tarafından cevap dilekçesi ile zamanaşımı def'i ileri sürü
 
 ## İstanbul BAM 9. HD 2023/759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893137800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -169,6 +189,8 @@ Bu nedenlerle kaza tarihi 09.03.2007 tarihinden dava tarihi olan 21.02.2017 tari
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2023/587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886699100)
 
 TTK 882 maddeye göre taşıyıcının ödeyeceği tazminat tutarının nakliye sürecinde hasar gören/kaybolan/değerini kaybeden malın brüt ağırlığının her bir kg için 8,33 özel çekme hakkını karşılayan tutar ile sınırlı olduğu, somut olayda araç sürücüsü 2 nolu davalının asli kusurlu olduğu, trafik kazasına bağlı zararın 1 nolu davalının tazmin etmesi gerekmekte ise de dava dışı gönderici .... AŞ tarafından dava dışı sigortalısı konumundaki akdi taşıyıcı ...'e maddi hasarlı trafik kazasına bağlı olduğu öne sürülen zararla ilgili herhangi bir hasar tespiti yapılmadan keşide edilen yansıtma faturasından hareketle taşıyıcının sorumluluğunu ya da mesuliyet sınırının belirlemeye yönelik herhangi bir veriye dayanmadan dava dışı sigortalı konumundaki akdi taşıyıcıya yansıtma faturasına bağlanan miktarda tazminat ödemesi gerektiğini söyleyebilmek ya da araç sürücüsünün haksız fiili nedeniyle sebep olduğu zararın somut olaya bağlı zararının miktarının TTK öngörülen şekilde belirleyebilmenin mümkün görülmediği ifade edilmiştir. Ek bilirkişi raporunda da benzer ifadelere yer verilmiştir. Taşıma işlerinde zamanaşımı TTK'nın 855. maddesinde düzenlenmiştir.
 Maddenin birinci fıkrasında, bu kitap yükümlerine tabi taşımalarda yolcunun bir kaza sonucu ölmesi veya bedensel bütünlüğü zedeleyen bir zarara uğraması halinde istem haklarının on yılda, diğer zararlarda ise bir yılda zamanaşımına uğrayacağı; ikinci fıkrasında ise bu sürenin, eşya taşınmasında eşyanın gönderilene teslimi, yolcu taşımasında yolcunun varma yerine ulaşma tarihinden başlayacağı, eşyanın tamamen zayi olmuş veya yolcunun gideceği yere ulaşamamış olması halinde zamanaşımı süresinin eşyanın teslimi veya yolcunun ulaşması gereken tarihten itibaren işlemeye başlayacağı; üçüncü fıkrada ise rücu haklarına ilişkin zamanaşımının rücu alacaklısının zararı ve rücu borçlusunu öğrendiği tarihten itibaren üç ay içinde rücu borçlusuna bildirimde bulunmuş olması şartı ile rücu alacaklısına karşı mahkeme kararının kesinleştiği günden kesinleşmiş mahkeme kararının bulunmadığı hallerde ise rücu alacaklısının borcu ifa ettiği tarihten itibaren işlemeye başlayacağı hüküm altına alınmıştır.
@@ -181,6 +203,8 @@ Davacının aksine iddiaları ve davalı sürücü hakkında TTK'nın 855/5 hük
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 35. HD 2023/534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882331300)
 
 Davacı vekili dava dilekçesinde; müvekkilinin maliki olduğu, dava dışı ...'in sevk ve idaresindeki ... plaka sayılı araç ile dava dışı ...'nın sürücüsü ve ....
 

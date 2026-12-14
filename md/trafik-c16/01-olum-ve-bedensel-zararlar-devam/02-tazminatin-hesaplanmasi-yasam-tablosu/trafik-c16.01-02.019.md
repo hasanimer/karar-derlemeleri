@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/1592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180852000)
+
 Davalı Sigorta A.Ş vekili; davalı vekili cevap dilekçesi ile; kazaya karışan ... plakalı aracın müvekkili şirket nezdinde 10.10.2016 başlangıç ve 10.10.2017 bitiş tarihli ...-6 no’lu Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta Poliçesi ile sigortalı olduğunu, kazanın meydana geldiği 29.05.2018 tarihinde kaza tarihini kapsar bir poliçe olmadığından müvekkili şirketin herhangi bir sorumluluğunun bulunmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -36,6 +38,8 @@ belirlenmek suretiyle infaza elverişli bir karar verilmesi gerekirken, eksik ar
 Aydın Asliye Ticaret Mahkemesinin 09/11/2022 tarih 2021/1216 Esas 2022/646 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173902400)
 
 Davacılar vekili dava dilekçesinde özetle; davalı ... nezdinde ZMM sigortalı bulunan ... isimli şahsa ait, ...'in sevk ve idaresindeki ... plaka sayılı aracın, 21/07/2019 tarihinde saat 23:50 sularında evinin önünde beklemekte olan ve müvekkillerinin oğlu bulunan ...'e çarpması neticesinde meydana gelen trafik kazasında 04/06/2014 doğumlu olan küçük ...'un hayatını kaybettiğini, kazanın oluşumunda sigortalı araç sürücüsü ...'in tam kusurlu olduğunu, eldeki dava açılmadan önce davalı ... şirketine 26/09/2019 tarihinde başvuru yapılmış olmakla birlikte sigortacı tarafından teklif edilen tazminat miktarı üzerinde anlaşamadıkları için eldeki davanın açılmak zorunda kalındığını beyanla, fazlaya ilişkin haklar saklı kalma kaydıyla ...'in ölümüyle desteğinden yoksun kalan davacı anne ve babanın her biri için ayrı ayrı 1.000,00-TL maddi tazminatın olay tarihinden işletilecek yasal faiziyle birlikte davalı ... şirketinden tahsiline karar verilmesini istemiş, 02/02/2022 günlü ıslah dilekçesi ile de; maddi tazminata ilişkin istek miktarını davacı anne ... bakımından 192.174,28-TL'ye, davacı baba ... bakımından da 158.912,70-TL olmak üzere toplam 351.056,98-TL'ye çıkarttıklarını
 açıklamıştır.Davalı ... vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini savunmuştur.Mahkemece iddia, savunma, toplanan deliller, bilirkişi raporu ve tüm dosya kapsamı değerlendirilerek; davacıların oğlu ...'in hayatını kaybetmesiyle sonuçlanan talep konusu kazanın oluşumunda sigortalı araç sürücüsü dava dışı ...'in %85 oranında, müteveffa küçüğün ise %15 oranında kusurlu olduğu ve küçük ...'un ölümüyle desteğinden yoksun kalan anne ve babasının talep edebileceği maddi tazminat miktarlarının ne bulunduğu hususunun yargılama sırasında temin edilen bilirkişi raporlarıyla belirlendiği ve söz konusu raporların hüküm kurmaya elverişli olduğu şeklindeki özet gerekçeyle;-DAVANIN KABULÜNE, -158.912,70 TL'nin 04/10/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı baba ...'e ödenmesine, -192.174,28 TL'nin 04/10/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı anne ...'e ödenmesine karar verilmiştir.Karara karşı davalı ... vekili ve davacılar vekili tarafından ayrı ayrı istinaf yasa yoluna başvurulmuştur.Davalı ... vekilinin istinaf nedenleri; davacılar tarafından talep olunan zarar, poliçenin
@@ -53,6 +57,8 @@ Asliye Ticaret Mahkemesi'nin 15/03/2022 tarih ve 2021/244 Esas - 2022/226 Karar 
 
 ## İstanbul BAM 8. HD 2025/1586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173898600)
+
 Davacı vekili dava dilekçesinde özetle; davalı ... Sigorta A.Ş. (yeni ünvanı ...
 
 …
@@ -66,6 +72,8 @@ bir yön bulunmamasına;
 1/İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 29/12/2022 tarih 2016/951 Esas - 2022/1021 Karar sayılı kararına yönelik olarak davalı ... Şirketi vekili ile davalı ... Sigorta Şirketi vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/1584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187442400)
 
 Davacı vekili dava dilekçesinde; davalı şirketin ZMMS sigorta poliçesini düzenlediği ve diğer davalı ...'ın sürücüsü olduğu aracın, davacının yolcu olarak bulunduğu, diğer davalı ...'nin sevk ve idaresinde olan ... plakalı araca çarpması sonucu davacının yaralandığını belirterek, 125 TL tedavi gideri, 125 TL kazanç kaybı bedeli, 250 TL işgücü kaybı tazminatına ilişkin olmak üzere şimdilik toplam 500,00 TL maddi tazminatın davalı sigorta şirketinden kaza tarihinden itibaren reeskont faizi ile birlikte, diğer davalılardan kaza tarihinden itibaren yasal faizi ile birlikte, 75.000,00 TL manevi tazminatın davalı sigorta şirketinden kaza tarihinden itibaren reeskont faizi ile birlikte, diğer davalılardan kaza tarihinden itibaren yasal faizi ile birlikte tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile işgücü kaybı tazminatı talebini 47.013,72.-TL olarak artırmıştır.
 
@@ -81,6 +89,8 @@ Dosya kapsamına, toplanan delillere ve mahkeme kararının gerekçesine göre, 
 içeriğinden davacının sürekli iş göremezlik tazminatına ilişkin talebi bulunduğunun anlaşılmasına, davacının kaza esnasında davalı sürücü ...’in aracında yolcu olması, kaza neticesi araçtan fırlamamış olması ve yaralanmasının mahiyeti nazara alındığında davacının zararın meydana gelmesinde/artmasında müterafık kusuru bulunmadığının anlaşılmasına, dosya kapsamına göre mahkemece hükmedilen tazminata davalı sigorta şirketi yönünden dava tarihinden itibaren faize hükmedilmesinde bir isabetsizlik bulunmadığının anlaşılmasına, dosya kapsamı, olay tarihi, davacının yaralanma derecesi ve kusur durumlarına göre ilk derece mahkemesi tarafından TBK’nın 56 maddesi gereğince hakkaniyet kapsamında manevi tazminata karar verildiğinin anlaşılmasına göre istinaf eden taraf vekillerinin bu yönlere ilişkin istinaf taleplerinin yerinde olmadığı anlaşılmıştır.
 
 ## Kayseri BAM 3. HD 2025/1530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171226000)
 
 Davacı vekili dava dilekçesinde özetle; davacı vekili dava dilekçesinde özetle; Müvekkilinin ... tarihi saat 14:10 sıralarında Kayseri ili, ... mahallesi, ... bulvarı üzerindeki yolun kenarında ...Gaz için gerekli iş sağlığı ve güvenliği önlemlerini alarak sondaj çalışması yaparken davalı ...'in sevk ve idaresindeki diğer davalı ...
 
@@ -124,6 +134,8 @@ Davalı . .. vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınc
 
 ## İstanbul BAM 8. HD 2025/1433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169869500)
+
 Dava, trafik kazasına bağlı cismani zarar nedeniyle tazminat istemine ilişkindir.
 
 …
@@ -134,6 +146,8 @@ Hukuk Dairesi'nin içtihatları gereğince, tazminat hesabının TRH 2010 yaşam
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak tarafı vekilleri tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü gereğince AYRI AYRI ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2025/1431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171960400)
 
 Davacı vekili dava dilekçesinde özetle, davalı ...
 

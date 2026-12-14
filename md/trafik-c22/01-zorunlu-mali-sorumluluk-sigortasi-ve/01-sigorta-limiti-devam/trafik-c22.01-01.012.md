@@ -39,6 +39,8 @@ Dosyada mevcut poliçe bilgilerine göre davalı sigorta şirketinin ... sayıl�
 
 ## Adana BAM 3. HD 2026/1565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207374400)
+
 Davalı vekili cevap dilekçesinde özetle; KTK m.86 gereğince sigorta şirketinin sorumluluğunun, sigortalı araç sürücüsünün kusuru oranında ve zarar nispetinde olduğunu, dosya delilleri ile ortaya konulduğu üzere dava konusu olayın gerçekleşmesi bakımından sigortalı araç sürücüsünün hiçbir kusuru bulunmadığını, netice itibariyle ilgili madde gereğince araç işleteninin ve sürücünün kusursuz olduğu hallerde sigortacının da tazminat ödeme yükümlülüğü olmadığını, bu nedenle ilgili zararlar nedeniyle müvekkili şirketin hiçbir sorumluluğu bulunmadığından davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -146,6 +148,8 @@ Bundan ayrı, kazaya karışan aracın zorunlu mali mesuliyet sigortacısı olan
 Davalı vekilinin istinaf başvurusunun kabulü ile ... Asliye Ticaret Mahkemesi'nin... sayılı kararının HMK'nın 353/1-a,6 maddeleri gereğince KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2026/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206122700)
 
 Davalı ...
 

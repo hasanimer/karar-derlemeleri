@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119884700)
+
 Bir kişinin belli bir davada davacı ya da davalı sıfatını haiz olup olmadığı şeklinde nitelendirilen husumetin ileri sürülme zamanı yasa ile kabul edilen bir ilk itiraz olmadığı gibi, davalı tarafından ileri sürülmesi gerekli bir def’î de değildir. Davanın her aşamasında ileri sürülmesi mümkün veya mahkemece vakıf olunduğu takdirde re’sen nazara alınması gerekli hukukî bir durumdur (Kuru, B.: Hukuk Muhakemeleri Usulü, C.I., İstanbul 2001, s. 1157 vd.).(Bknz. Yargıtay 4. HD'nin 23.12.2021 günlü 2021/4964 E. - 2021/10954 K. Sayılı ilamı) Somut olayda; davaya konu kazaya, sürücüsünün kusuru ile sebep olan motosikletin trafik sigortasının bulunması gerektiği ve kaza tarihinde geçerli bir trafik sigortası bulunmadığı iddiası ile davalı ... aleyhine eldeki dava açılmıştır. Davalının anılan zarardan sorumlu tutulup tutulmayacağı, diğer bir ifade ile davada taraf sıfatı olup olmadığı, davaya konu zarardan yükümlü olup olmadığı, kazaya konu aracın trafik sigortası yaptırması zorunlu araçlardan olmasına bağlıdır.
 Davalının anılan kaza nedeni ile ortaya çıkan zarardan sorumlu olup olmayacağı, husumete ilişkin bir uyuşmazlık olup, husumet itirazı ilk itirazlardan olmayıp yargılamanın her aşamasında taraflarca ileri sürülebileceği gibi resen de ele alınabilecektir.
 
@@ -30,6 +32,8 @@ Davalının anılan kaza nedeni ile ortaya çıkan zarardan sorumlu olup olmayac
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı ... vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131099600)
 
 Davacı vekili, 04.08.2018 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç ile davacının idaresindeki ... plakalı aracın çarpışması sonucunda meydana gelen kazada davacının yaralandığını, kazanın meydana gelmesinde sigortalı araç sürücüsünün kusurlu olup davacının kusuru bulunmadığını, davacı hakkında Hacettepe Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı tarafından rapor düzenlendiğini, davalı sigorta şirketine başvuru ve arabuluculuk aşamasından sonuç alınamadığını, davanın 6100 sayılı HMK’nin 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla, 200,00 TL bakıcı gideri, 300,00 TL geçici iş göremezlik tazminatı, 9.500,00 TL sürekli iş göremezlik tazminatı olmak üzere toplam 10.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında sürekli iş göremezlik tazminatını 133.284,41 TL, geçici iş göremezlik tazminatını 29.463,88 TL ve bakıcı gideri talebini 5.175,23 TL olarak artırmıştır.
 
@@ -51,6 +55,8 @@ kaydının olmadığı şüphelinin savunmasının aksini gösteren delil ve ema
 
 ## Sakarya BAM 3. HD 2025/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113921800)
+
 Davalı vekili cevap dilekçesinde; davanın yetkisiz mahkemede açıldığını, davacılara 20.06.2018 tarihinde 42.387,00 TL ödeme yapıldığını, davacılar ... ve ...'in destekten yoksunluk tazminatı talep etme hakları bulunmadığını, bilirkişi raporları alınması gerektiğini belirterek haksız davanın reddini talep etmiştir.
 
 …
@@ -60,6 +66,8 @@ Dava; trafik kazasında ölüm nedeniyle destekten yoksun kalma tazminatı istem
 Davaya konu, 31.01.2017 tarihinde meydana gelen çift taraflı maddi hasarlı, yaralanmalı ve ölümlü trafik kazada, dava dışı ... sevk ve idaresindeki ve davalı ... tarafından zorunlu trafik sigortası ile sigortalanan ... plakalı kamyonet ile ... plakalı araçların çarpışmış oldukları, gelişen kaza nedeniyle davacılardan ...'in kızı, diğer davacılar ... ve ...'in kardeşleri olan ... ...'in hayatını kaybettiği, aynı kazada davacı ... ... ve dava dışı sigortalı eşi ...'in yaralanmış oldukları anlaşılmaktadır.
 
 ## Ankara BAM 26. HD 2025/236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126989900)
 
 Davacı vekili, 28.08.2019 tarihinde davacı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ve davalıya ait ... plakalı aracın ani manevra yapması, ... plakalı araç sürücüsünün de kaçarken ... plakalı araca çarpması sonucunda maddi hasarlı trafik kazası meydana geldiğini, olaya ilişkin tutanakta sigortalı araç sürücüsünün olay yerini terk ettiğinin belirlendiğini, kaza nedeniyle zarar gören ... plakalı araçta meydana gelen hasar için 17.09.2020 tarihinde 9.044,75 TL, değer kaybı için 7.120,38 TL'nin 20.03.2020 tarihinde davacı sigorta şirketi tarafından ödendiğini, sigortalı araç sürücüsünün olay yerini terk etmesi sebebiyle Zorunlu Mali Sorumluluk Sigorta Poliçesi Genel Şartları'nın B.4-f maddesi gereğince rücu şartlarının oluştuğunu, davalı hakkında Ankara 15.
 
@@ -106,6 +114,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile...... sayılı kararının H
 
 ## Ankara BAM 35. HD 2025/124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118539300)
+
 Davacılar vekili dava dilekçesinde; 30/01/2011 tarihinde meydana gelen trafik kazasında hayatını kaybeden müteveffa ...’in davacı hak sahiplerinin vekili tarafından davalı sigorta şirketine başvurulduğunu, davalı sigorta şirketi tarafından herhangi bir yanıt verilmediğini, Sigorta şirketi tarafından tazminat taleplerine cevap verilmemesi neticesinde arabuluculuğa başvurulduğunu, ancak davalı şirketin talebe olumsuz cevap verilmesi nedeniyle 11.10.2022 tarihli anlaşmamama tutanağı düzenlendiğini, davalı sigorta tarafından daha sonra 19.10.2022 tarihinde 7.185,00 TL ödeme yapıldığını, ancak yapılan ödemenin zararı karşılamadığını belirterek, belirsiz alacak olarak şimdilik her bir davacı için 100,00 TL olmak kaydıyla toplam 200,00 TL destekten yoksunluk tazminatının temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte sigorta poliçe limiti dahilinde davalı sigorta şirketinden alınarak davacılara ödenmesine karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; davacılara 19.10.2022 tarihinde 7.185,00TL ödeme yapılması ve tüm zararın karşılanması sebebiyle davanın reddinin gerektiğini, ödeme tarihindeki veriler dikkate alınarak hesaplama yapılması, hesaplanan tutarın yapılan ödeme ile karşılaştırılması ve bulunun iki tutar arasında fark yoksa davanın reddedilmesi gerektiğini, müvekkil şirketin sorumluluğunun sigortalının kusuru ve poliçe limiti ile sınırlı olduğunu, ZMSS genel şartlarının dikkate alınması gerektiğini, davacı tarafın söz konusu olaydan SGK'dan herhangi bir ödeme alıp almadığının tespiti gerektiğini, kaza tarihinden itibaren faiz talep edilemeyeceğini, dava tarihinden itibaren talep edilebileceğini, tahsili talep edilen faiz türünün hatalı olduğunu bildirerek, haksız ve mesnetsiz olarak açılan davanın reddine karar verilmesi talebinde bulunmuştur.
@@ -128,6 +138,8 @@ Davacılar vekilinin istinaf başvurusunun KABULÜ İLE; Ankara 13. Asliye Ticar
 
 ## Ankara BAM 26. HD 2025/98 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120182300)
+
 Davacılar vekili, 18.08.2016 tarihinde davalı ... şirketine zorunlu mali sorumluluk sigortası ile sigortalı, ... Seyahat Turizm’e ait ... plakalı otobüsünün tek taraflı olarak yaptığı kazada otobüste yolcu olarak bulunan davacıların oğulları ... ...’in vefat ettiğini, müteveffanın ... Üniversitesi Hukuk Fakültesi 2.
 
 …
@@ -147,6 +159,8 @@ Yapılan düzenleme ile Karayolları Taşıma Kanunu çerçevesinde yolcu taşı
 İlgili yönetmelik maddesinin yürürlükte olmasına, poliçe ve kaza tarihinin yönetmeliğin yürürlük tarihinden sonra olmasına göre şehirler arası taşımacılık yapan araç içerisinde biletli yolcu olan müteveffa yönünden, yönetmelik hükmü gereğince ölüm teminatının iki katı uygulanacağı anlaşılmıştır.
 
 ## Ankara BAM 26. HD 2025/66 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117682200)
 
 Davacı vekili, 29.07.2021 tarihinde davalı ...’a ait olup davalı ... idaresindeki ve davalı sigorta şirketine ihtiyari mali sorumluluk sigortası ile sigortalı ... plakalı aracın davacı şirkete ait park halindeki ... plakalı araca çarparak hasar görmesine neden olduğunu, davacıya ait araçta 55.948,55 TL tutarında hasar oluştuğunu, davalıya ait aracın zorunlu mali sorumluluk sigortası tarafından 8.206,42 TL ödeme yapıldığını ve limiti dolmuş olması nedeniyle husumet yöneltilmediğini, davalı sigorta şirketine başvurudan ve arabuluculuk aşamasından sonuç alınamadığını, ekspertiz raporu uyarınca araçta 35.000,00 TL değer kaybı oluştuğunun tespit edildiğini, ayrıca aracın hasar görmesi nedeniyle araçtan mahrum kaldığını, dava dışı kasko şirketi tarafından 14 gün için ikame araç sağlandığını, hasarın daha uzun sürede giderildiğini, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla aracın değer kaybı nedeniyle 1.000,00 TL, araç mahrumiyet bedeli olarak 500,00 TL'nin ve davacı tarafından yapılmış olan 320,00 TL ekspertiz bedeli yargılama giderinin kaza tarihinden itibaren yasal faizi ile
 davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiş, yargılama sırasında değer kaybı talebini 21.793,58 TL, araç mahrumiyet bedeli talebini 4.200,00 TL olarak belirlemiştir.
@@ -169,12 +183,16 @@ Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulü ile; ilk derece 
 
 ## İzmir BAM 11. HD 2025/53 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108035600)
+
 Rizikonun meydana geldiği tarihte geçerli olan teminat tutarları dahilinde sigortasını yaptırmamış olanların neden olduğu bedensel zararlar için zorunlu sigortalara ilişkin olarak koşulların oluşması halinde ortaya çıkan maddi zararların bu sigortalarla saptanan geçerli teminat miktarlarına kadar karşılanması amacıyla ... oluşturulmuştur. ...'nın sorumluluğu maddi tazminat ile sınırlıdır. ...'nın hangi hallerde sorumlu tutulduğu ve hesaba hangi şartların gerçekleşmesi halinde dava yöneltilebileceği 5684 sayılı Sigortacılık Kanunu'nun 14. maddesi ve ... Yönetmeliği'nin 9. maddesinde belirtilmiştir. Hak sahipleri karşısında, trafik kazası sonucunda meydana gelen zararlardan, ... ile diğer zarar sorumluları (işleten, teşebbüs sahibi, sürücü ve diğer yardımcı kimseler vs.) müştereken ve müteselsilen sorumludur (BK m.51). Yani ...nın sorumluluğunun doğmasıyla diğer zarar sorumlularının sorumlulukları ortadan kalkmaz. Hesapla birlikte devam eder.( Yargıtay 17.
 HD'nın 1909/2019 tarih ve 2016/17270 E. - 2019/8281 K.) Bu itibarla, ZMMS poliçesi bulunmayan karşı aracın neden olduğu maddi zarardan, davalı ... ile işleten sıfatına haiz araç maliki ve sürücünün, sigortalı araç sürücüsünün kusuru oranında sorumlu olduğu amirdir.
 
 2918 sayılı KTK’nın 91. maddesinde motorlu araçların trafik sigortası yaptırmalarının zorunlu olduğu, ... Yönetmeliğinin 9. maddesinde trafik sigortası bulunmayan araçların neden olduğu bedensel zararlar için ...na başvurulabileceği, KTK’nın 103. maddesinde de motorsuz taşıtlar ile motorlu bisiklet sürücülerinin hukuki sorumluluğunun genel hükümlere tabi bulunduğu öngörülmüştür. ...na başvurulabilecek hallere ilişkin olarak, 5684 sayılı Sigortacılık Kanunu'nun 14/2-b maddesinde "Rizikonun meydana geldiği tarihte geçerli olan teminat tutarları dâhilinde sigortasını yaptırmamış olanların neden olduğu bedensel zararlar" düzenlemesine yer verilmiş; aynı mahiyetteki düzenleme, ... Yönetmeliği'nin 9/1-b maddesinde de yer almıştır. Bu düzenlemelere göre; trafik kazası sonucu oluşan bedensel zarar nedeniyle ...na husumet yöneltilebilmektedir.
 
 ## Sakarya BAM 3. HD 2024/2231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098095100)
 
 Davalı ...Ş. vekili cevap dilekçesinde; davacıya 08.06.2020 tarihinde 23.682,73TL tazminat ödemesi yaptıklarını, başkaca sorumlulukları bulunmadığını, poliçe limit ile sorumlu olduklarını, kusur durumunun tespit edilmesi gerektiğini, yapılan ödemenin güncelleştirilmesi gerektiğini, hatır taşıması olup olmadığının araştırılması gerektiğini, geçici iş göremezlik ve bakıcı yardımı tedavi giderlerinden sorumlu olmadıklarını, faize dava tarihinden itibaren hükmedilmesi gerektiğini belirterek davanın reddini talep etmiştir.
 

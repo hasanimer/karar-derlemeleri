@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202101000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -34,6 +36,8 @@ Kazaya karışan araçlardan ... plakalı çekici, kaza tarihini kapsar şekilde
 A.Ş., ... yönünden ise poliçe limiti ile sınırlı olmak üzere dava tarihi olan 25.05.2016 tarihinden itibaren işleyen avans faizi ile birlikte müştereken ve müteselsilen alınarak davacıya verilmesine.." dair hükmün davalı ... tarafından istinaf edilmediği anlaşılmakla; bu durumda HMK'nın 357/1 maddesi çerçevesinde tespit edilen tazminat miktarları bakımından davacı ... lehine usuli kazanılmış hak oluştuğundan davalının aşağıdaki bendin dışında kalan istinaf itirazı değerlendirilmeye alınmamıştır.Davalı ... vekilinin sakatlık teminatında 268.000 TL, sağlık giderleri teminatında 268.000 TL olmak üzere iki teminattan sorumlu olup, harç, yargılama giderleri ve vekalet ücretinden sorumluluğunun toplam sorumluluk miktarı olan 536.000 TL üzerinden oranlanarak belirlenmemesi doğru görülmemiş, hükmün bu yönden düzeltilmesi gerekmiştir. Bu nedenle; davalı ... vekilinin istinaf başvurusunun kabulüne, HMK'nın 353/1-b/2. maddesi gereğince, İlk Derece Mahkemesi kararı düzeltilerek aşağıda yazılı olduğu şekilde esas hakkında yeniden hüküm kurulmasına karar verilmiştir.
 
 ## İzmir BAM 11. HD 2026/654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203735000)
 
 ZMSS Genel Şartları’nın anılan maddesiyle zarar görenin tedavisinin tamamlanmasından sonra tespit edilen sürekli maluliyetine bağlı sürekli (ömür boyu) bakıcı giderlerinden, sürekli sakatlık teminatı ve bu teminata ilişkin limit dâhilinde sigortacının sorumlu olacağı öngörülmüş idi. Ancak Anayasa Mahkemesinin 17.07.2020 tarihli ve 2019/40 Esas, 2020/40 Karar sayılı kararıyla KTK’nın 90 ıncı maddesinde bahse konu ZMSS Genel Şartlar’a yapılan atıf hükmü iptal edilmiştir. Dolayısıyla sigortanın sorumlu olduğu zarar miktarı ile bu zararın hangi teminat kapsamında kaldığı, 2918 sayılı Kanun’a, bu Kanun’da hüküm bulunmayan hâllerde ise TBK'ya ve Yargıtayın yerleşik uygulamalarına göre belirlenecektir. TBK'nın 54 üncü maddesinde bedensel zararlar örnekleme yoluyla sayılmış olup Dairemizin yerleşik uygulamaları gereğince geçici bakıcı gideri zararının da anılan madde kapsamında tazmini gereken bedensel zararlardan olduğu ve tedavi giderleri teminatı kapsamında yer aldığı açıktır. (Yargıtay 4. HD 13.03.2023 tarihli 2021/26358 E.
 2023/3411 K. sayılı ilamı) Somut olayda, talep konusu edilen tevdi gideri ve bakıcı gideri tazminatı sakatlanma ve ölüm teminatından (268.000,00 TL olduğu anlaşılmakla) ayrı olarak sağlık gideri teminatında (268.000,00 TL olduğu anlaşılmakla) kaldığından yani ayrı teminat limit ve kapsamında olduklarından mahkemece hükmedilen tedavi gideri ile bakıcı gideri tazminatından davalının sağlık teminatı kapsamında sorumlu olduğundan bu yönden ileri sürülen istinaf istemi yerinde görülmediği gibi sorumluluk limitini aşar şekilde bir değerlendirme yapılmamış olması karşısında da teminat limitinin aşıldığı yönündeki istinaf istemini yerinde oladığı kabul edilmiştir.
@@ -74,6 +78,8 @@ Bu durumda, davalı sigorta şirketinin sorumlu olduğu teminat limiti gözetild
 Davalı ... Şirketi vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkra (b-1) bendi gereğince istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204070100)
 
 Davacı vekili dava dilekçesinde özetle; davalıların maliki, sürücüsü ve ....sigortacısı bulunduğu ... plakalı aracın, vekil edeninin sevk ve idaresindeki motosiklete çarpması neticesinde meydana gelen 29/06/2012 günlü trafik kazasında ağır bir biçimde yaralandığını, kazanın oluşumunda davalı araç sürücüsü ...'in tam kusurlu bulunduğunu ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla (-belirsiz alacak) vekil edeninin kaza neticesinde uğradığı geçici ve kalıcı iş gücü kaybı zararına karşılık olmak üzere 10.000,00 TL maddi tazminatın tüm davalılardan; 50.000,00 TL manevi tazminatın da sigorta şirketi dışında kalan diğer davalılardan kaza tarihinden işletilecek yasal faiziyle birlikte müştereken ve müteselsilen tahsiline karar verilmesini istemiş; 25/06/2021 havale tarihli dilekçe ile;
 500,00 TL geçici iş göremezlik tazminatına ilişkin istek miktarını 800,64 TL'ye, 9.500,00 TL olan sürekli iş göremezlik tazminatına ilişkin istek miktarını da 153.571,09 TL'ye çıkarttıklarını açıklamış; müteakip sunduğu 01/06/2022 günlü dilekçe ile de; güncel verilere göre düzenlenen bilirkişi raporu doğrultusunda kalıcı iş göremezlik tazminatına ilişkin 153.571,09 TL'lik talebi ıslah yolu ile 222.937,26 TL'ye arttırdıklarını bildirmiştir.
@@ -117,6 +123,8 @@ Denizli 1. Asliye Ticaret Mahkemesi'nin ... Esas - ... Karar sayılı, 18/07/202
 
 ## Ankara BAM 26. HD 2026/607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205853600)
+
 Davacı vekili dava dilekçesinde özetle; 06.10.2024 tarihinde, davalı ... idaresindeki, davalı ... adına kayıtlı, davalı şirkete ZMSS poliçesi ile sigortalı aracın davacı adına kayıtlı araca çarparak hasarlanmasına neden olduğunu, davalı sigorta şirketinin hasar bedeli ödemesi ve ayrıca 44.000,00 TL değer kaybı ödemesi yaptığını, ödemenin yetersiz olduğunu belirterek HMK’nın 107.
 
 …
@@ -135,6 +143,8 @@ Dosyanın incelenmesinde, davalı ... Sigorta AŞ tarafından düzenlenen zorunl
 
 ## Ankara BAM 26. HD 2026/593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205178300)
+
 Davacı vekili dava dilekçesinde özetle; 02.08.2016 tarihinde davacının sevk ve idaresindeki ... plakalı motosiklete davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ...’un sevk ve idaresindeki ... plakalı araçla çarpması sonucu davacının yaralandığını ve malul kaldığını, davacının kusursuz olduğunu, davalıya 09.09.2016 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek, HMK'nın 107. maddesine göre şimdilik 20.000-TL sürekli ve geçici iş göremezlik tazminatının kaza tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 13.02.2020 tarihli bedel arttırım dilekçesi ile 1.000,00-TL geçici işgöremezlik tazminatının 9.093,21-TL’ye, 19.000,00-TL sürekli işgörmezlik tazminatını 215.307,39-TL olarak belirlemiş, ıslah dilekçesi ile geçici iş göremezlik tazminatı talebini 9.093,21TL, sürekli iş göremezlik tazminatı talebini 310.000,00TL olarak ıslah etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; ... plakalı aracın 30.05.2016 - 30.05.2017 tarihleri arasında davalı şirket nezdinde zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olup sorumluluklarının gerçek zarar, sigortalının kusuru oranında poliçe limiti ile sınırlı olduğunu, davacının dava öncesi başvuru üzerine % 18 maluliyet oranına göre ödeme teklifinde bulunmalarına rağmen davacı tarafından geri dönüş yapılmadığından ödeme yapılamadığını, bu nedenle davalının yargılama gideri ve vekalet ücretinden sorumlu tutulamayacağını, kabul anlamına gelmemek üzere kusur ve maluliyet yönünden ATK’dan, zarar yönünden aktüer bilirkişiden rapor alınması gerektiğin, dava tarihinden yasal faiz istenebileceğini belirterek, davanın reddine savunmuştur.
@@ -150,6 +160,8 @@ Açıklanan bu hukuki ve maddi vakıalar ile toplanan tüm deliller karşısınd
 Davalı sigorta şirketi trafik kazası sonucu yaralanan kişinin geçici iş göremezlik ve sürekli işgöremezlik tazminatından zorunlu mali sorumluluk sigortası poliçesi kapsamına olay tarihinde geçerli olan sakatlık ve ölüm halinde kişi başına teminat limiti ili sorumludur. Kaza tarihi itibariyle ZMSS sakatlık teminatı limiti kişi başına 310.000,00-TL'dir. Mahkemece yapılan yargılama sonucunda davacının yaralanması nedeniyle 310.000,00-TL sürekli iş göremezlik, 9.093,21-TL geçici iş göremezlik tazminatının kabulüne karar verilmiş olması gözetildiğinde geçici iş göremezlik tazminatı talebinin de kabul edilmesi, sakatlık teminatı yönünden poliçe limiti olan 310.000,00-TL'nin aşılması anlamına geleceğinden, mahkemece sürekli iş göremezlik ve geçici iş göremezlik tazminatı toplamının kaza tarihindeki sürekli sakatlık teminatını aşmayacak şekilde sorumlu tutulması ve bu doğrultuda karar verilmesi gerekirken yanılgılı değerlendirmeyle yazılı şekilde karar verilmesi doğru görülmemiştir.(Yargıtay 4. HD'nin 25.12.2025 tarih ve 2023/13219 E. 2025/17286 K., 07.10.2025 tarih ve 2023/12431 E. 2025/13675 K.)
 
 ## Ankara BAM 26. HD 2026/592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205354500)
 
 Davalı ...
 

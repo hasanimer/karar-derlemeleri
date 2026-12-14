@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/1995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837613100)
+
 Sözleşmede kiracı ...'nın adresi yurtdışı olarak, kira bedelinin Euro olarak gösterildiği ayrıca Türkiye'de Çerde köyünde ikamet eden ...'nın referans olarak gösterildiği görülmüştür. Yine delil olarak sunulan davalı ... (kiraya veren olarak) ile dava dışı ... (kiracı olarak) arasında düzenlenen ayrıca davalı ... imzasını da taşıyan 27/04/2010 tarihli taahhütnamede kiralama süresi açıklanırken "...'dan 22/04/2010 tarihinden 05/05/2010 tarihine kiraladığım ... plakalı ... marka araç ile 27/04/2010 tarihinde Bartın Ulus ilçesinde yapmış olduğum yaralamalı trafik kazası" ifadesine yer verilerek kazadan doğan zararın kiracı olan ...'nın ödeyeceği kararlaştırılmıştır. Kira bedeli için 22/04/2010 tarihli fatura düzenlenmiş olup buna göre araç kiralama bedeli 22/04/2010 - 05/05/2010 tarihleri arası 1 Euro, 1,980 TL açıklaması ile 516,82 TL kiralama bedeli ve 93,02 TL KDV olmak üzere toplam 609,804 TL ödeme yapılmıştır.
 Kaza ise kira sözleşme süresinin 5.gününde meydana gelmiştir.Dosya kapsamında bulunan taraflar arasında ihtilaflı olmayan kira sözleşmesi, taahhütname ve faturaya göre kazaya sebebiyet veren ... plakalı aracın 22/04/2010 - 05/05/2010 tarihlerini kapsar şekilde 13 gün süre ile kiralanmış olması, davalı ... vekilinin cevap dilekçesi ve sözlü beyanlarından kira dönemi olan 22/04/2010 - 05/05/2010 tarihleri öncesi ve sonrasında kira ilişkisinin devam ettiğine ilişkin savunma ve ispat bulunmaması karşısında kira sözleşmesinin süresi konusunda dosya kapsamına göre ihtilaf bulunmadığı, bu nedenle usul ekonomisi ilkesi de gözetilerek kira süresinin belirlenmesi için davalının ticari defterlerinin incelenmesine gerek bulunmadığı sonucuna varılmıştır. Somut uyuşmazlıkta;
 
@@ -33,6 +35,8 @@ tazminattan sorumlu olduğu ve pasif husumeti bulunduğu sonuç ve kanaatine var
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: Yargıtay 4. Hukuk Dairesinin 31/05/2021 tarih, 2022/1291 Esas ve 2022/7949 Karar sayılı bozma ilamına karşı DİRENİLMESİNE, A-Davalı ... vekilinin davacı ... aleyhine istinaf başvurusunun HMK'nın 352/1-b maddesi gereğince reddine; Davacı ... aleyhine istinaf başvurusunun kısmen kabul kısmen reddine, İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/1855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851672200)
 
 Davalı vekili cevap dilekçesinde özetle; ... plakalı aracın davalı bünyesinde düzenlenen ... nolu poliçe ile kaza tarihi olan 11/08/2018 tarihi itibari ile sigortalı olduğunu, kazaya ilişkin soruşturma dosyası var ise celbini istediklerini, ceza dosyasında şikayetçi olunmamış ise tazminat talep edilemeyeceğini, kusur oranlarının Adli Tıp Kurumu Trafik İhtisas Dairesi'nden tespitini istediklerini, gerçek zararın bilirkişi incelemesi yapılarak belirlenmesini ve tazminat miktarının TL olarak hesaplanmasını, faizin dava tarihinden yasal faiz olması gerektiğini bildirerek, davanın reddini talep etmiştir.
 
@@ -54,6 +58,8 @@ Davalı vekilinin İzmir 1. Asliye Ticaret Mahkemesinin 31/01/2020 tarihli 2019/
 
 ## İzmir BAM 11. HD 2022/1829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836933400)
+
 Dava konusu 05.08.2012 tarihinde meydana gelen maddi hasarlı ve yaralamalı trafik kazası nedeniyle davalı sigorta şirketi tarafından ZMMS Sigorta poliçesiyle sigortalanan ... plakalı araç sürücüsünün olay yeri olan kavşakta trafik ışıklarının kendi istikametine kırmızı yanmasına rağmen durmayarak, ışık ihlalinde bulunmak suretiyle dikkatsiz ve tedbirsiz şekilde kavşağa girerek kazanın meydana gelmesinde %100 oranında asli ve tam kusurlu olduğu, dava konusu trafik kazası nedeniyle davacıya ait araçta KDV dahil 22.197,33 TL hasar meydana geldiği, davalı sigorta şirketi tarafından kendilerine yapılan müracaat nedeniyle dava tarihinden önce 05.10.2018 tarihinde 15.229,56 TL tutarında hasar tazminatı ödemesinin yapıldığı, yapılan ödemenin düşümü ile bakiye hasar tutarının 6.967,77 TL olduğu, dava konusu ... plaka numaralı araçta meydana gelen hasar nedeniyle kaza tarihi dikkate alınarak Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Yeni Genel Şartlar Ek-1'deki kıstaslara göre yapılan hesaplama neticesinde davacıya ait araçta 2.386,80 TL değer kaybı meydana geldiği, davalı sigorta şirketince davadan önce 19.10.2018 tarihinde değer kaybına ilişkin olarak 1.612,00 TL
 ödemede bulunulduğu, bu miktarın düşümü ile bakiye 774,80 TL araçtaki değer kaybı nedeniyle tazminatın bulunduğu, yine davacıya ait araçtaki kaza ile ilgili olarak dosya içerisinde bulunan 236,00 TL tutarındaki "Ekspertiz Hizmet Bedeli" ve (işçilik faturasına ilave edilmiş olan) 236,00 TL çekici-kurtarıcı bedelinin kaza tarihi itibariyle piyasa rayiçlerine uygun bulunduğuna ilişkin alınan olayın oluşuna uygun ve yeterli bilirkişi heyeti rapor ve ek raporu ile mahkemenin kabulünde herhangi bir isabetsizlik görülmemiştir.
 
@@ -62,6 +68,8 @@ Dava konusu 05.08.2012 tarihinde meydana gelen maddi hasarlı ve yaralamalı tra
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836861800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, sigortalı araç sürücüsünün tam kusurlu olduğu, davacı sürücünün kusurunun bulunmadığı, davacının aracının hasar gördüğü, 18.298,00 TL hasar zararının, 1.710,00 TL değer kaybı zararı olmak üzere toplam 20.008,00 TL zararın oluştuğu gerekçesiyle davanın kabulü ile 18.298,00 TL hasar bedeli, 1.710,00 TL değer kaybı olmak üzere toplam 20.008,00 TL'nin 14.09.2018 temerrüt tarihinden itibaren yasal faizi ile tahsiline karar verilmiştir.
 
@@ -81,6 +89,8 @@ Davalı sigorta vekili hasar ile kazanın uyumlu olmadığı, sürücü değişi
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/1782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846142500)
 
 Davacı 21/10/2019 tarihli ıslah dilekçesinde özetle; toplam 18.218,92 TL'nin sigorta şirketinin eksik ödeme ile temerrüde düştüğü tarih olan 29/04/2019 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile taraflarına verilmesine, yargılama giderleri ve vekalet ücretinin davalıya yükletilmesine karar verilmesini talep etmiştir.
 
@@ -107,6 +117,8 @@ Davalı vekilinin İzmir 6. Asliye Ticaret Mahkemesinin 04/12/2019 tarihli 2019/
 
 ## Kayseri BAM 3. HD 2022/1709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823301000)
+
 İlk Derece Mahkemesi Kararının Özeti: İlk derece mahkemesince yapılan yargılama sonunda; Davanın kabulü ile, 7.720,00 TL hasar bedeli ile 800,00 TL değer kaybı bedeli olmak üzere toplam 8.520,00 TL tazminat bedelinin temerrüt tarihi olan 12/04/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine dair karar verildiği anlaşılmıştır.
 
 …
@@ -122,6 +134,8 @@ Ayrıca 3065 sayılı KDV Kanunu'nun 1. maddesine göre Türkiye'de yapılan sı
 1-) Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829446600)
 
 Davacı vekili Mahkemenin 19.06.2019 tarihli oturumunda dava etmiş oldukları bedelin 19.750,00 TL'sini hasar bedeli olarak, 250,00 TL'sini değer kaybı bedeli olarak, toplam 20.000,00 TL olarak talep ettiklerini imzalı beyanı ile söylemiştir.
 
@@ -139,6 +153,8 @@ karar verilmiştir.
 
 ## İstanbul BAM 8. HD 2022/1448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830048500)
+
 Maddesi gereğince işleten sıfatıyla ve BK 49 ve devam maddeleri gereğince haksız eylem niteliğindeki %90 oranındaki kusuru ile davacı yana ait araca zarar vermiş olması sebebiyle davalı ... şirketinin aynı yasanın 91/1 maddesi gereğince uyarınca işletenin sorumluluğunun, yasa gereği üstlenmiş olması ve zararın poliçe limitinden az olduğu dikkate alınarak, davalının sorumlu araçta oluşan zarar ve değer düşüklüğü yönünden , davalı araç maliki ve sürücüsü ile sigorta şirketinin KTK'nın 98/1 ve 99/1 maddeleri gereğince sigortanın ZMS nedeniyle ödeme yükünün, kazanın sigortacıya ihbarından itibaren 8 gün içerisinde ödeme yapması gerekmektedir.
 Anılan durum karşısında; ... plakalı aracın sürücüsü ...'nin %75, ... sürücüsü ...'nin %25 oranında kusurlu oldukları, yurt dışı yapılan tespit sonucu verilen raporda, sağ dış aynanın, ayna camının sağ çamurluk ve ön tampon giydirmesi ile birlikte toplam yeni alınması gereken parçalar tutarının 2.328,25 Euro olduğu, işçilik giderleri ile birlikte KDV hariç onaırm masrafının 4.011,02 Euro olup KDV ile birlikte bu tutatarın 4.773,11 Euro olduğu belirtilmiş, davacı tarafından bu tutar talebinde bulunulmuş ise de, bilirkişi raporunda belirtildiği üzere Sürtünmeye bağlı hasar oluşan sağ ön çamurluk, ön tampon ve sağ dış dikiz aynasının yurt içinde yapılan onarımında kesinlikle parça değişikliğine gidilmesine gerek olmayıp yapılacak boya işlemi ile giderilmesi mümkün olduğundan Olay tarihi olan 13.07.2016 de( 1 Euro= 3,2013 TL1.682,77 x 3,2103 = 5.387,05 TL ) davacının zararının 5.387,05 TL olduğu %75 kusur durumuna göre davalı ... şirketinin, sürücü ve işletenin 4.848,35-TL hasar bedelinden sorumlu oldukları,aracan hususi oto vasfında olup faizin davalı ... yönünden dava tarihi, diğer davalılar yönünden kaza tarihi olduğu anlaşılmakla; davanın 4.848,35-TL üzerinden kısmen kabulüne karar
 vermek gerekmiştir." gerekçesi ile;
@@ -148,6 +164,8 @@ vermek gerekmiştir." gerekçesi ile;
 HÜKÜM/ Gerekçe uyarınca;1/Davacı ve davalılar vekilleri tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/1446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812171500)
 
 Davalı ... vekili, hasara ilişkin taleplerin poliçe teminatı kapsamında davalı sigorta şirketi tarafından karşılanması gerektiğini, davalı sürücü ...’nun olayın meydana gelmesinde kusurunun bulunmadığını, davacının kusurlu olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -172,6 +190,8 @@ Davalı .... Sigorta A.Ş. (Eski Unvanı ... Sigorta A.Ş.) vekilinin istinaf ba
 
 ## Ankara BAM 21. HD 2022/1334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829509200)
+
 Davalı vekili cevap dilekçesinde özetle; şirketleri tarafından araçta meydana gelen hasar karşılık olarak 131.834,32 TL ödeme yapıldığını, ancak davacı tarafça kur farkı nedeniyle fazla bedel talep edilerek iş bu davanın açıldığını, bu nedenlerle davanın reddine karar verilmesini istemiştir.
 
 …
@@ -188,6 +208,8 @@ Bilindiği üzere, davalı sigortacı, davacı sigortalısının gerçek zararı
 
 ## İstanbul BAM 9. HD 2022/1333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785913300)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -201,6 +223,8 @@ Somut olayda dava tarihi itibari ile temlik yasağı bulunmadığından geçerli
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/1260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823033400)
 
 24.05.2018 tarihli bilirkişi heyet raporunda; dosyaya sunulan 11.05.2017 tarihli ve ... plakalı araç için düzenlenmiş olan servis kabul formu başlıklı belgede aracın çekici ile geldiği, çalışmadığı, 1.545 km'de olduğu, davalı şirket yetkilisi tarafından davacı şirkete gönderilen 10.05.2017 tarihli e-mail metninde talep edilen servis kabul formunun ekli olduğu bildirildiği, davacı şirket adına ... tarafından davalı şirket yetkilisi cevabı ile mail yazısında ... plakalı aracın 07.04.2017 tarihinde 0 km olarak satın alındığı, araçtaki arızaya ilişkin önerilen değişikliğin ve tamiratların aracın değerini doğrudan etkileyeceği kabul etmediklerini, yasal yollara gidileceğinden araç ile ilgili işlem yapılmadan aracın mevcut haliyle teslim edilmesini istediklerini belirttikleri, dosyaya sunulan dilekçe ve belgelerde dava konusu ... plakalı araçta kullanımını engelleyen motor arızasının olduğunun anlaşıldığı, bu arızanın satın alındıktan hemen sonra ortaya çıktığında ve satın alınması aşamasında aracın dışarıdan muayenesi ile anlaşılması mümkün olmadığından gizli ayıp niteliğinde olduğunun tespit edildiği, ayrıca arızanın kullanım kaynaklı olduğu yönünde de bir bulgu olmayıp imalat hatası
 olduğunun anlaşıldığı, yapılacak motor değişimi işleminin maliyetinin aracın marka ve modeline göre KDV dahil 20.000 TL civarında olduğu, aracın ikinci el rayiç satış bedelinin 60.000 TL civarında olduğu, motor değişiminin yaklaşık 10.000 TL civarında değer azalmasına neden olacağı, davacı şirketin dayandığı 05.04.2017 tarihli satış faturasının davalı ... şirketi tarafından tanzim edildiği, satıcı olarak TBK 219.maddesine göre uyuşmazlık konusu ayıptan sorumlu olduğu sonucuna varıldığı, sonuç olarak, yapılan açıklamalar çerçevesinde, dosyadaki mevcut bilgi ve belgeler ve açıklamalar neticesinde, satıma konu araçtaki arızanın, satın alındıktan hemen sonra ortaya çıktığından ve satın alınması aşamasında aracın dışarıdan muayenesi ile anlaşılması mümkün olmadığından gizli ayıp niteliğinde olduğu, ayrıca arızanın kullanım kaynaklı olduğu yönünde de bir bulgu mevcut olmayıp imalat hatası olduğu, davacının aracında motor değişimi nedeniyle 10.000,00 TL değer kaybı oluşacağı, onarım bedelinin ise 20.000,00.TL olduğu, araçtaki arızanın mali değeri dikkate alındığında, davacının TBK 227/son maddesine göre sözleşmeden dönme (ve bedelin iadesini isteme) seçimlik hakkını kullanmasının uygun

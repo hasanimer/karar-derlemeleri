@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2024/1893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140192000)
+
 Dava, trafik kazası nedeniyle değer kaybı tazminatı istemine ilişkindir.
 
 Mahkemece kusur ve değer kaybı tazminatı yönünden bilirkişiden 06/05/2019 tarihli rapor alınmış, davalı sürücü ...'ın meydana gelen kazada %100 oranında kusurlu olduğu belirtilmiş, davalının arkadan çarpması ile olan zincirleme kazada, ikinci kaza nedeniyle değer kaybının 10.000 TL olduğu, davalının sürücüsü olduğu aracın zorunlu trafik sigortacısına karşı değer kaybı yönünden davacının başvurusu sonucu 15.000 TL değer kaybı tazminatına hükmedildiğinden, bu davada davacının davalı sürücüden talep edebileceği ilave tazminat olmadığı belirtilmiş, Mahkemece Sigorta Hakem Heyeti dosyasında alınan rapor ile bu rapor arasında çelişki olduğundan dosyanın İTÜ öğretim üyelerinden oluşan üçlü bilirkişi heyetine gönderilmesine karar verilmiş ve İTÜ trafik kürsüsü bilirkişi heyetinin 16/10/2020 tarihli raporunda meydana gelen zincirleme trafik kazasında; davaya konu edilen değer kaybı ile ilgili olarak ikinci çarpışmada ... plakalı araç sürücüsü davalı ...'ın %100 oranında kusuru olduğu, ... plakalı araç sürücüsü dava dışı sürücünün kusurunun olmadığı, ... plakalı araçta kaza nedeniyle 21.950,78 TL değer kaybı olduğu belirtilmiş, ancak raporun içeriğinde; trafik kazasında hasar gören...
@@ -35,6 +37,8 @@ Bu durumda Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen kar
 B-Davalı ... vekilinin istinaf başvurusunun kabulü ile,Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Ankara BAM 35. HD 2024/1604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100651500)
 
 Davalı vekili cevap dilekçesinde, Sigorta Tahkim Komisyonunda 2022.E.43499 sayılı başvuru numarası ile tahkim basvurusu yapılmış ve karar verilmiş olduğunu, itiraz üzerine dosyanın itiraz hakem heyeti tarafından 2022.i.44829 numaralı itiraz dosyası üzerinden yeniden incelenerek ve taleple baglı kalınarak, 6.000 TL üzerinden karar verildiğini, davanın reddedilmesi gerektiğini, müvekkili şirketin faizden sorumluluğunun sınırlı olduğunu, ancak dava tarihinden itibaren faiz talep edilebileceğini, davanın usulden ve esastan reddine karar verilmesini talep etmiştir.
 
@@ -54,6 +58,8 @@ Dosya kapsamındaki bilgi ve belgelerden; davacının iş bu davaya da konu zara
 
 ## İstanbul BAM 40. HD 2024/1484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084839000)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı yapılan inceleme sonunda: Talep, trafik kazasından kaynaklanan maddi zararın giderilmesi için başlatılan icra takibine itirazın iptali davasında verilen ihtiyati haciz talebinin reddi ara kararının kaldırılması istemine ilişkindir.Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetinin 2023/526736 (E) sayılı başvuru dosyası kapsamında sigorta eksperi tarafından düzenlenen bilirkişi raporunda 25/8/2023 günü meydana gelen trafik kazası nedeniyle, davacıya ait ... plakalı araçta oluşan hasar bedelinin KDV dahil 84.472,80 TL, değer kaybının ise 130.000 TL olduğu; kazanın oluşumunda... plakalı araç sürücüsünün %100 oranında asli kusurlu olduğu bildirilmiş; Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetinin 16/4/2024 gün ve ... (E) - ... (K) sayılı kararında ise davalı işleten ... Sanayi Ticaret AŞ'ye ait ... plakalı çekici cinsinden aracın Zorunlu Mali Sorumluluk Sigortasını düzenleyen ve 120.000 TL limitle sorumlu olan ...
 AŞ'nin 68.879,96 TL onarım bedelini, 51.120,02 TL değer kaybı tazminatını karşıladığı belirtilerek poliçe teminat limitinden kalan 30 TL tazminatın başvuran ... Yatırımları AŞ'ye verilmesine hükmolunduğu; davacı tarafından bakiye 15.617,82 TL hasar bedeli, 78.854,98 TL değer kaybı bedelinin tahsili amacıyla Beykoz İcra Dairesinin ... (E) sayılı dosyasıyla 25/4/2024 günü haciz yoluyla icra takibine başlandığı anlaşılmıştır. 2004 sayılı İcra ve İflas Kanunu'nun (İİK) 257'nci maddesi uyarınca, alacaklı, alacağı muaccel olup da rehinle de temin edilmemişse, ihtiyati haciz talep edebilir. Aynı Kanun'un 258'inci maddesi gereğince de, alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeye mecburdur. Buradaki ispat tam ispat değildir. Mahkemede ihtiyati haciz isteyenin hakkının bulunduğuna dair kanı oluşması, diğer bir anlatımla hakkın bulunduğunun kuvvetle olası görülmesi gerekmektedir. Somut uyuşmazlıkta zarar, haksız eylemden kaynaklanmaktadır. Zarar haksız eylemden kaynaklandığından tazminat haksız eylemin gerçekleştiği tarihte muaccel hale gelmektedir.
 
@@ -63,6 +69,8 @@ KARAR: Yukarıda açıklanan nedenlerle; I-Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 40. HD 2024/1401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103093200)
+
 HMK'nin 303/1. maddesine göre, bir davaya ait şekli anlamda kesinleşmiş olan hükmün, diğer bir davada maddi anlamda kesin hüküm oluşturabilmesi için her iki davanın taraflarının, dava sebeplerinin ve ilk davanın hüküm fıkrası ile ikinci davaya ait talep sonucunun aynı olması gerekir. Somut olayda, davacı dilekçesinde davalının sigortalısı olduğu ... plakalı araç ve davacıya ait ... plakalı aracın çarpışması nedeni ile davacının aracında oluşan hasar, değer kaybının davalı sigorta şirketinden tahsili talep edildiği, yine davacı tarafından aynı kaza ile ilgili olarak davalı ZMMS sigortacısı aleyhine değer kaybının tahsili için Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetine müracaat edildiği, davacının, Sigorta Tahkim Komisyonu Uyuşmazlık Hakeminin 2021E.86477 sayılı başvurusu ile aynı olay nedeniyle davalı ZMMS sigortacısından değer kaybı tazminatı talep etmiş, hazırlanan bilirkişi raporuna göre başvuranın aracında 4.725 TL değer kaybı oluştuğuna, davalı şirket tarafından yapılan ödemenin düşülmesiyle 2.444 TL değer kaybı ödenmesine karar verilmiştir.
 İtiraz Hakem Heyeti tarafından da 2021E.101811E. sayılı dosya üzerinden yeniden bilirkişi raporu alınarak davacının haklarını saklı tutarak ıslah ettiği miktar olan 6.010 TL değer kaybı talebi yönünden karar verildiği anlaşılmıştır. Mahkemede görülen davada, davacı bedel artırım dilekçesinde İhtiyari Mali Sorumluluk Sigortası nedeniyle Zorunlu Mali Sorumluluk Sigortası poliçe limitinin dışında (üstünde) kalan miktarı talep ettiğini belirtmiş olup İHH'de görülen davanın konusunun aynı olmadığı, eldeki davada davalı nezdinde "Ekstra Karayolları Motorlu Taşıtlar Zorunlu Mali Sorumluluk Sigorta Poliçesi" kapsamında "Artan Mali Sorumluluk (Kombine Tek Limit)" olarak ifade edilen ve teminat limiti 250.000 TL olarak belirtilen ZMS sigorta limitinin (41.000 TL) üzerinde kalan bedel talep edildiğinden dava konusu aynı olmadığı açıktır. Bu nedenle ilk derece mahkemesince kesin hüküm nedeni ile davanın usulden reddine karar verilmesi usul ve yasaya aykırı olmuştur. Hal böyle olunca, dosya içeriği itibarıyla bu durum yeniden yargılamayı gerektirmediğinden;
 
@@ -71,6 +79,8 @@ HMK'nin 303/1. maddesine göre, bir davaya ait şekli anlamda kesinleşmiş olan
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davacı vekilinin istinaf başvurusunun kabulü ile, Yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2024/1372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066551900)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -88,6 +98,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## Ankara BAM 26. HD 2024/1359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086452300)
+
 Mahkemece, emsal nitelikteki Ankara Bölge Adliye Mahkemesi 26 Hukuk Dairesinin 2024/796E-2024/968K. sayılı kararı gereğince ihtiyati haciz talebinin reddine karar verilmiş, karara karşı ihtiyati haciz talep eden Güvence Hesabı vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -101,6 +113,8 @@ Somut olayda, dosya kapsamına göre, davacı G... tarafından davalıların iş
 …
 
 ## Ankara BAM 26. HD 2024/1245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083912100)
 
 Davacı vekili, 02.12.2020 tarihinde davalıların sürücüsü işleteni ve zorunlu mali mesuliyet sigortacı olduğu ... plakalı aracın, dava dışı ... plakalı araca çarpması sonucu sürüklenen ... ve ... plakalı araçların davacıya ait park halindeki ... plakalı araca çarpması sonucu davacıya ait aracın pert olduğunu, Eskişehir 3.
 
@@ -122,6 +136,8 @@ Kazaya karışan ... plakalı aracın davalı ... AŞ’ye 24.04.2020-24.04.2021
 
 ## İstanbul BAM 8. HD 2024/1112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048266400)
+
 İlk derece mahkemesince yapılan yargılama sonunda; "sigorta tahkim komisyonu ve itiraz hakem heyeti tarafından verilen ret kararları, usulen verilmiş ret kararı olmayıp, işin esasına girilerek verilmiş olduğundan hakem heyeti kararının bu dava yönünden maddi anlamda kesin hüküm teşkil etmekte olup kesin hükmün de dava şartı olduğu dikkate alındığında davanın, dava şartı yokluğu nedeni ile usulden reddine karar vermek gerekmiştir" gerekçesi ile; dava şartı yokluğu nedeniyle davanın USULDEN REDDİNE karar verilmiş, verilen ara karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. Davacı vekilinin istinaf başvuru nedenleri; dava dilekçesindeki iddialar tekrarlanarak davanın usulden reddinin yasaya, hukuka ve hakkaniyete aykırı olduğu, müvekkilinin maluliyet durumu tespit edilmeden ve bilirkişi incelemesi yapılmadan verilen kararın eksik inceleme sonucu verildiği, hususlarına ilişkindir. Dava; trafik kazası sonucunda meydana geldiği ileri sürülen, bedensel zarara dayanılarak açılmış maddi tazminat isteğine ilişkindir. Bilindiği üzere, kesin hüküm ilişkin olduğu konuda uyuşmazlığı ortadan kaldırır.
 Bu yüzdendir ki açılan bir davada kesin hüküm bulunmaması bir yargılama koşulu olup, mahkemece resen gözetilmesini gerektirir. Bir hükmün diğer bir davada maddi anlamda kesin hüküm oluşturabilmesi için, her iki davanın taraflarının, dava sebeplerinin ve ilk davanın hüküm fıkrası ile ikinci davaya ait talep sonucunun aynı olması gerekir. (HMK.m.303) Tarafları, dava konusu ve dava sebebi aynı olan kesinleşmiş bir karar, sonradan açılan dava için kesin hüküm teşkil eder. Gerek maddi gerek ise şekli anlamda kesin hüküm, dava şartlarından olmakla hakim tarafından kendiliğinden gözetilir ve varlığı saptandığı takdirde kesin hüküm nedeniyle sonradan açılan davanın reddi gerekir. Bu açıklamalardan sonra somut olaya dönüldüğünde; davacının eldeki davayı açmadan önce Sigortacılık Kanunu'nun kendisine tanığını seçimlik hakkını kullanarak, kendisi yönünden ihtiyari çözüm yolu olan Sigorta Tahkim Komisyonu nezdinde fazlaya ilişkin hakları saklı kalmak kaydıyla;
 
@@ -134,6 +150,8 @@ Mahkemece; davacıya maddi tazminatla ilgili taleplerinin neye ilişkin olduğu 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 maddesi uyarınca kaldırılmasına …
 
 ## Kayseri BAM 3. HD 2024/1047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042375600)
 
 11/10/2008 tarihinden önce ise Sosyal Sigorta Sağlık İşlemleri Tüzüğüne, 11/10/2008 ila 01/09/2013 tarihleri arasında ise Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği'ne, 01/09/2013'ten sonra Maluliyet Tespiti İşlemleri Yönetmeliği'ne, 01/06/2015 tarihinden sonra ise Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik, 20.02.2019 tarihinden sonra Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri, yaralananın çocuk olması halinde ise 20/02/2019 tarihinde yürürlüğe giren Çocuklar İçin Özel Gereksinim Değerlendirilmesi Hakkındaki Yönetmelik hükümlerine göre maluliyetin tespiti gerekmektedir.Somut olayda, ilk derece mahkemesince,davacının maluliyetine ilişkin usulüne uygun teşekkül ettirilmiş olan Erciyes Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı'nın 18/07/2022 tarihli rapor hükme esas alınmış olup, raporda maluliyet tespitinin, "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği" hükümlerine göre yapılmış olduğu, kazanın meydana geldiği 07/10/2015 tarihi itibariyle yürürlükte olan " Özürlülük Ölçütü Sınıflandırması ve Özürlülere
 Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik," hükümlerine göre maluliyet tespitinin yapılmamış olduğu anlaşılmış, yine davacının davalı sigortaya başvuru yaptığı tarihte alınmış olan maluliyet raporu ile Sigorta Tahkim Komisyonunun 07/11/2017 tarih ve 2017.E.53632 ve 2017/55363 K.sayılı dosyasında hükme esas alınan maluliyet raporunun tespit edilerek, dosya içerisine alındıktan sonra, davacının sigortaya başvuru yaptığı ve kendisine sigortaca ödeme yapıldığı 17/08/2016 tarihindeki maluliyetine esas alınan rapor ile, sigorta tahkim komisyonu kararına konu maluliyet raporundaki maluliyet oranının kaza ile illiyet bağı içerisinde artıp artmadığı ve artmış ise artma oranının belirleneceği şekilde maluliyet raporu alındıktan sonra dosyanın aktüerya bilirkişisine gönderilmesi ve oluşan sonuca göre karar verilmesi gerekirken, eksik inceleme ve itirazların değerlendirilmemesi neticesinde karar verilmiş olması doğru görülmemiş olup, davalı sigorta vekilinin bu yöndeki istinafının yerinde olduğu görülmüştür.Dava tarihinde yürürlükte bulunan 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 115. maddesi “(1) Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında

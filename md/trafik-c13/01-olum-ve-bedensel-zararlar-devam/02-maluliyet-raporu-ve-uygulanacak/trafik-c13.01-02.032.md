@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2024/1553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096198800)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede:
 Davaya konu trafik kazası nedeniyle Bursa 15'inci Asliye Ceza Mahkemesinde görülen 2017/403 (E) sayılı davada düzenlenen Adli Tıp Kurumu (ATK) Trafik İhtisas Dairesinin 27/4/2020 gün ve 16053 sayılı raporda yönetimindeki minibüs ile aydınlatmanın mevcut görüşün açık olduğu yolda seyir halinde iken yola gereken düzeyde dikkatini vermeyen, daha önce taşıt yoluna giren yaya karşı zamanında uyarıyla birlikte etkin fren ve direksiyon önlemine başvurması gerekirken, bu konulara uymayıp kaplama üzerinde bulunan yayaya çarpan davalı sürücü ...'ın asli derecede kusurlu; yaya üst geçidinin bulunduğu beton bariyerlerle bölünmüş taşıt yolu üzerinde kendi can güvenliğini tehlikeye düşürecek biçimde taşıt yolu içinde olay yerine yaklaşan araca karşı uygun korunma tedbirine başvurmayan ve sürücünün yönetimindeki aracın çarpmasına maruz kalan ölen yaya ...'in de asli derecede kusurlu olduğu belirtilmiş; hükme esas alınan öğretim üyesi bilirkişiler tarafından düzenlenen raporda ise bölünmüş üç şeritli yolda yürümemesi gerekirken, bu kurala uymayan, yolun içinde ve araçlara ayrılan bölümde tedbirsizce yürüyüp aynı yönde arkasında seyreden araçları göremeyecek durumda tehlikeli davranan ölen yaya
 ...'in %50 oranında asli, meskun mahalde aşırı hızlı ve dikkatsiz araç kullanan aydınlatmanın olduğu cadde niteliğindeki yolda duran yayaya karşı zamanında etkili fren ve direksiyon tedbiri almayan davalı sürücü ...'ın da %50 oranında asli kusurlu olduğu belirtilmiş; aktüerya hesap bilirkişisi raporunda ise ölen destek ... ile adı geçen ölenin babası davacı ...'in olası yaşam süresinin belirlenmesinde TRH 2010 Yaşam Tablosu dikkate alınarak, desteğinin gelirinin asgari ücret düzeyinde olacağı kabul edilip, gelirin her yıl için %10 artırım, %10 iskontoya tabi tutularak, bekar öldüğü anlaşılan desteğin %50 kusurlu olduğu, 28 yaşında evleneceği, ikişer yıl ara ile iki çocuğunun olacağı, evleninceye kadar kazancının %50'sini anne ve babasıyla paylaşacağı varsayımına dayanılarak, evleninceye kadar dönemde davacı babası için 1/4, evlendikten sonra davacı babası için 1/6, birinci çocuğu olduktan sonra davacı babası için 1/7, ikinci çocuğu olduktan sonra davacı babası için 1/8 oranında gelirinden pay ayıracağı kabul edilerek hesaplandığı anlaşılmıştır.
@@ -32,6 +34,8 @@ Mahkemenin hükmüne esas aldığı bilirkişi kurulu tarafından düzenlenen ku
 KARAR:Gerekçesi yukarıda açıklandığı üzere;1-Davalılar ... AŞ vekili ile ...'ın yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi uyarınca ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 40. HD 2024/1551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098636600)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -67,6 +71,8 @@ yasal faizi ile birlikte davalılar ... ve ...'den ve bam bozma ilamına uygun o
 
 ## İzmir BAM 20. HD 2024/1438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076068600)
+
 Mahkemece; "...Dava konusu olay haksız fiil olan trafik kazasından kaynaklandığından oluşan 1.200,00-TL maddi tazminat tutarı içinde haczi kabil mal varlığının bulunabileceği, tarafların menfaat dengesi, ihtiyati haciz müessesenin amacı, orantılılık ve ölçülülük durumu, kolaylıkla tahsili mümkün olan bir miktar için ihtiyati haciz verilemeyeceği, tarafların kusur durumlarının net şekilde belirlenmemiş olması,bu aşamada dosyaya sunulan bir kusur raporunun bulunmaması ,tarafların sosyal ve ekonomik durumu, olayın şartlarına göre manevi tazminatın taktirinin mahkemeye ait olması ve bu aşamada manevi tazminatın varlığını ve/veya tutarını belirlemenin mümkün olmaması karşısında manevi tazminat alacağı ile ilgili olarak ihtiyati haciz verilemeyeceğinden tüm hususlarının bir bütün olarak gözetildiğinde, İİK.257 vd.madde hükümünde öngörülen yasal şartların gerçekleşmediği anlaşıldığından talep edenin ihtiyati haciz talebinin reddine karar vermek gerektiği.." gerekçesiyle "...Davacılar vekilinin ihtiyati haciz talebinin reddine..." şeklinde hüküm kurulmuştur.
 
 …
@@ -78,6 +84,8 @@ Somut olayda, 27/09/2023 tarihli kaza tespit tutanağına göre, davalı sürüc
 İhtiyati haciz talep eden/ davacı vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 14/06/2024 tarihli ve 2024/262 Esas sayılı ara kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/1434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097185300)
 
 Davacı ... vekili dava dilekçesinde özetle; 01.08.2018 tarihinde, davalı şirkete zorunlu mali sorumluluk sigorta poliçesi ve zorunlu koltuk ferdi kaza sigortası poliçesi ile sigortalı ... plakalı otobüsün, sürücü ... idaresindeyken, yol üzerinde bulunan kasise dikkatsiz ve tedbirsiz bir şekilde hızla girerek ani fren yapması sonucu otobüs içerisinde yolcu olarak bulunan davacının düşerek yaralandığını ve sakat kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik ZMMS poliçe teminatı kapsamında 5.000,00 TL daimi maluliyet, 5.000,00 TL zorunlu koltuk ferdi kaza sigorta teminatının davalı ... şirketinin temerrüde düştüğü tarihten işleyecek yasal faiziyle birlikte tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile 69.987,49 TL sürekli iş göremezlik tazminatı ve 19.250,00 TL zorunlu koltuk ferdi sigorta tazminatı alacağı olarak talebini artırmıştır.
 
@@ -103,6 +111,8 @@ Bu durumda mahkemece, davalı şirketin, zorunlu koltuk ferdi kaza sigortası po
 
 ## Ankara BAM 35. HD 2024/1410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092982900)
+
 Davacı vekili dava dilekçesinde;
 17.11.2016 tarihinde davalılardan ...'a ait olup, davalı ...'ın sevk ve idaresinde olan, ZMMS poliçesi de davalı ... tarafından tanzim edilen araç ile,davacının kullandığı motosikletin, çarpışması sonucu meydana gelen kazada davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla, davacının geçici iş gücü kaybı zararından dolayı 100 TL, sürekli iş gücü kaybı zararından dolayı 100 TL, SGK tarafından karşılanmayan ve belgelendirilemeyen tedavi gideri ile bakıcı gideri zararından dolayı 100 TL. olmak üzere toplam 300 TL. maddi tazminatın, kaza tarihinden (sigorta şirketi yönünden temerrüt tarihinden) itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline, 50.000 TL. manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ... ve ...'dan müştereken ve müteselsilen alınarak davacıya verilmesine karar verilmesini talep etmiş, 21/08/2017 tarihli talep artırım dilekçesi ile bakıcı ve tedavi giderlerine ilişkin 11.276,62 TL'nin, geçici iş göremezlik tazminatına ilişkin 8.276,62 TL'nin, sürekli iş göremezlik tazminatına ilişkin 17.553,34TL'nin ki toplam 37.106,58-TL'nin davalılardan tahsilini
 istemiş, 13/11/2019 tarihinde Bölge Adliye Mahkemesinin ilk derece mahkemesi kararını kaldırmasından sonra 17/02/2021 tarihli dilekçesi ile talebini ıslah ederek bakıcı ve tedavi giderine ilişkin olarak 11.276,62-TL'nin, geçici iş göremezlik tazminatı olarak 8.276,62-TL'nin, sürekli iş göremezlik tazminatı olarak 76.108,47-TL olmak üzere toplam 95.661,71-TL'nin tahsiline karar verilmesini istemiş, 14/06/2023 tarihinde Bölge Adliye Mahkemesinin ilk derece mahkemesi kararını kaldırmasından sonra 23/05/2024 tarihli dilekçesi dava değerini 412.993,95 TL olarak artırmıştır.
@@ -123,6 +133,8 @@ Hukuk Dairesi’nin 2019/2118 Esas - 2019/1801 Karar Nolu 13.11.2019 tarihli kar
 
 ## Erzurum BAM 3. HD 2024/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069952200)
+
 Dava, trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -134,6 +146,8 @@ Atatürk Üniversitesi Adli Tıp Anabilim Dalı Başkanlığı'ndan alınan 24.0
 İlk derece mahkemesinin hükmü usul ve esas yönünden hukuka uygun bulunduğundan davalı ...'ın istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2024/1400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071563000)
 
 Davalı ...
 

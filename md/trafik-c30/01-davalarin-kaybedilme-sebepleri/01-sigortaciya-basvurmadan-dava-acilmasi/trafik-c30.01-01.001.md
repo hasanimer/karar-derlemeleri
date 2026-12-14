@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/3152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119886600)
+
 Davacı vekili dava dilekçesinde; plakası ve sürücüsü tespit edilemeyen araç ile davacının yolcu olarak bulunduğu aracın karıştığı kazada davacının yaralandığını, yapılan ödemenin gerçek zararı karşılamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 6.000,00 TL'nin davalıdan tahsilini talep etmiştir.
 
 …
@@ -36,6 +38,8 @@ Davalı vekili cevap dilekçesinde; plakası tespit edilemeyen aracın varlığ�
 İtiraz Hakem Heyeti Kararını davacı ve davalı vekili temyiz etmesi üzerine Daire, haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik talebin bulunması halinde zararın kapsamını belirleme açısından maluliyetin oranı doğru şekilde tespit edilmelidir, bu nedenle kaza tarihi itibari ile yürürlükte olan yönetmelik hükümlerine uygun şekilde denetime ve hüküm kurmaya elverişli olacak şekilde davacının maluliyet derecesi ve oranının belirlenmesi amacıyla, yeni bir rapor alınıp (usuli kazanılmış haklar gözetilmek suretiyle) sonucuna göre hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir gerekçesi hükmün bozulmasına karar vermiştir.
 
 ## Yargıtay 4. HD 2022/13790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974466600)
 
 Davacı vekili; tek taraflı kaza neticesinde sigortalı araçta yolcu olan davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL iş gücü kaybından kaynaklanan maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmesini talep etmiştir.
 
@@ -57,6 +61,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 4. HD 2022/1994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778451800)
+
 Davacı vekili; 27/12/2016 tarihinde müvekkilinin yolcu olarak bulunduğu araçla plakası belirlenemeyen aracın karıştığı kazada davacının yaralanarak malul kaldığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.100,00 TL tazminatın temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, dava değerini 222.971,00 TL'ye yükseltmiştir.
 
 …
@@ -70,6 +76,8 @@ Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat iste
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının kabulü ile İtiraz hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/7900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713142200)
 
 Davalı vekili başvurunun reddini savunmuştur.
 
@@ -216,6 +224,8 @@ kısmında "vs" olarak gösterilen alacak kalemleri bakımından hüküm kurulma
 
 ## Sakarya BAM 3. HD 2026/804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203469100)
+
 Davalı vekili cevap dilekçesinde; davanın zamanaşımı süresinde açılmadığını, davanın yetkisiz mahkemede açıldığını, KTK'nın 97 maddesi uyarınca şirkete hiçbir başvuru yapılmadığını, iş bu davanın belirsiz alacak davası olarak ikame edilemeyeceğini, HMK'nın 119 maddesi uyarınca dava dilekçesinde bulunması zorunlu unsurların eksik olduğunu, söz konusu poliçede teminat limitinin kişi başı 430.000,00 TL olduğunu, sigorta şirketinin sigortalı araç sürücüsünün kusuru oranında sorumlu olduğunu, davacının emniyet kemeri kullanıp kullanmadığının belirsiz olduğunu ve istiap haddinin aşılmış olduğunu, tazminat hesaplamasının aktüer sıfatına sahip bilirkişiler tarafından ZMMS genel şartlarına göre yapılması gerektiğini, hesaplamada 2918 sayılı Karayolları trafik kanunu uyarınca genel şartlar ile belirlenen TRH 2010 tablosunun dikkate alınması gerektiğini, davacının destekten yoksun kalma tazminatına hak kazanamayacağını, faizin hatalı talep edildiğini, müvekkili şirketin temerrüde düşmediğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -232,6 +242,8 @@ Heyetimizce de maddi vakalar bakımından hukuk hakimini bağlar nitelikte istin
 ancak hesaplamalarda progresif rant yönteminin kullanılması ile bilinmeyen devredeki gelirlerin her yıl için %10 artırılıp %10 iskonto edilmesi suretiyle tazminatın hesaplanması yönünde içtihat geliştirildiği, hükme esas alınan aktüer raporun TRH2010 yaşam tablosu ve progresif rant yöntemine göre usulüne uygun şekilde düzenlendiği, bakiye ömürlerin ve destek paylarının doğru alındığı, karar tarihine en yakın veriler ve asgari ücretteki artış da dikkate alınarak hesaplamanın asgari ücret üzerinden yapıldığından poliçe teminat limiti oranında davalının sorumluluğuna karar verildiğinden davalı vekilinin bu hususlara ilişkin istinaf talebi dairemizce yerinde görülmemiştir.
 
 ## İzmir BAM 11. HD 2026/645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203752700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davadan evvel zorunlu arabuluculuk yolu tüketilmediği için davanın usulden reddine karar verilmiştir.
 

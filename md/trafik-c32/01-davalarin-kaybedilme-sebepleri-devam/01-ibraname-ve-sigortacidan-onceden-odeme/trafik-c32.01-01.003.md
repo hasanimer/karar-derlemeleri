@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/1332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815747100)
+
 Dava; trafik kazası sonucunda meydana gelen cismani zarara dayanarak açılmış maddi tazminat istemine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ HÜKÜM/ Gerekçe uyarınca;1-Usul ve yasaya uygun olan ve yukarıdaki başlıkt
 
 ## İstanbul BAM 8. HD 2022/1198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808659200)
+
 Dava, trafik kazası nedeniyle araçtaki değer kaybı ile aracın tamir süresince kullanılamaması (araç mahrumiyeti) nedeniyle oluşan zararın tahsili istemine ilişkindir.
 
 …
@@ -51,6 +55,8 @@ Somut olaya dönüldüğünde mahkemece görüşüne başvurulan 03/10/2018 gün
 HÜKÜM; Gerekçe uyarınca;1-)Bakırköy 3. Asliye Ticaret Mahkemesi'nin 18/12/2018 tarih ve 2017/75 Esas 2018/1322 Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin HMK'nın 353/1-b/2 maddesi gereğince KABULÜNE,a-)İstinaf yasa yoluna başvuran davacı vekili tarafından yatırılan nispi istinaf karar ve ilam harcının talep halinde davacıya iadesine,b-)İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c-)İstinaf yasa yoluna başvuran davacı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2-)Bakırköy 3. Asliye Ticaret Mahkemesi'nin 18/12/2018 tarih ve 2017/75 Esas 2018/1322 Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2022/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767008400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacı tarafından davalıya karşı kalıcı yaralanmaya yönelik açılan maddi tazminat davasının reddine, geçici iş göremezlik süresine ilişkin maddi tazminat davasının kabulü ile, 2.013,14 TL'nin ödeme ve temerrüt tarihi olan 21/10/2010 gününden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, 29.03.2021 tarihli tamamlama kararı ile davacı tarafından talep edilen 50,00 TL değerli bakıcı giderine ilişkin tazminat talebinin reddine karar verildiği görüldü.
 
@@ -68,6 +74,8 @@ Somut olayda, mahkemece toplanan deliller, alınan ve tüm dosya kapsamına gör
 
 ## İstanbul BAM 9. HD 2022/1196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782867500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -79,6 +87,8 @@ Somut olayda, davaya konu kaza nedeniyle davalı tarafından davacıdan ibraname
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2022/1183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786781500)
 
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355'inci maddesi kapsamında ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı yapılan inceleme sonunda:Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir. Dava dosyasına getirtilen hasar dosyasının incelenmesinde hükme esas alınan bilirkişi raporunda davalı ... Sigorta AŞ tarafından 23/12/2015 günü açılan hasar dosyası ile davacı ...'a ödenen 8.247,39 TL'nin raporun düzenlendiği 22/10/2018 günü itibarıyla güncel değerinin 10.476,31 TL, davacı ...'a ödenen 8.109,30 TL'nin raporun düzenlendiği 22/10/2018 günü itibarıyla güncel değerinin 10.300,81 TL olduğu; davalı vekilinin kök rapora itiraz dilekçesi ekinde sunduğu ibraname içeriğinde yer alan ancak ödeme belgesi sunulmayan 49.070,29 TL'nin ödendiğinin kabulü durumunda 22/10/2018 tarihindeki güncel değerinin ise 61.569,10 TL olduğu, buna göre hesaplanan toplam 141.235,83 TL'den, 61.569,10 TL'nin tenzili ile bakiye destekten yoksun kalma zararının 79.666,73 TL olacağı belirtilmiştir.
 Bilirkişi raporu içeriği ve ibranameden anlaşılan ödeme tarihleri ile davanın açıldığı 08/11/2016 günü arasında geçen zaman dilimine göre dava açılmadan ödenen tutarların, destekten yoksun kalma zararlarını karşılayacağından söz edilmesine olanak bulunmadığı, diğer bir anlatımla davanın açıldığı tarihe göre dava açılmadan önce yapılan ödemelerin destekten yoksun kalma zararını karşılayabileceğine ilişkin veri bulunmadığı kabul edilmiştir. Diğer yandan davacıların destekten yoksun kalma tazminatı talebine dayanak olarak gösterdiği zarar; sürücünün ölümü sonucunda meydana gelmekle birlikte salt onun desteğinden yoksun kalınması olgusuna dayalı, mirasçılık sıfatıyla bağlı olmaksızın uğranılabilen bir zarardır. Sürücünün ölümü zararı doğuran olay olmakla birlikte, zarar doğrudan üçüncü kişi durumundaki destekten yoksun kalanlar üzerinde oluşmuştur. Bu zarardan doğan hak desteğe ait olmadığına göre, onun kusurunun bu hakka etkili olması da düşünülemez.
@@ -116,6 +126,8 @@ Bursa 1. Asliye Ticaret Mahkemesi'nin 25/03/2021 tarih ve 2018/1595- 2021/323 sa
 
 ## İstanbul BAM 9. HD 2022/1154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778934900)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -130,6 +142,8 @@ Ancak davacılar ile davalı ... arasında KTK'nın 111. maddesi kapsamında kal
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2022/1109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846976100)
 
 Mahkemece iddia, savunma ve dosya kapsamına göre; "Davacının davasının istinaf öncesi bedel artırım dilekçesi de dikkate alınarak kabulü ile, 5.826,01 TL geçici iş göremezlik tazminatı, 12.000 TL sürekli iş göremezlik tazminatı olmak üzere toplam 17.826,01 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden alınarak davacıya ödenmesine" dair karar verildiği anlaşılmıştır.
 
@@ -149,6 +163,8 @@ Davalı vekilinin Trabzon Asliye Ticaret Mahkemesinin 29/03/2022 tarih ve 2021/6
 
 ## İstanbul BAM 40. HD 2022/982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776793900)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -159,6 +175,8 @@ Sigorta AŞ'nin yazılmasının doğru olduğu kabul edilmiş; trafik kazası ne
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekili ile davalı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi gereğince ayrı ayrı esastan reddine …
 
 ## Adana BAM 3. HD 2022/953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750086500)
 
 Davalı ... Sigorta vekili cevap dilekçesinde özetle; ... plakalı aracın kaza tarihinde müvekkili nezdinde kasko poliçesi ile sigortalı olduğunu, poliçe nedeniyle sorumluluklarının ihtiyari mali sorumluluk 3’lü limit olmak üzere kişi başı 20.000,00 TL ile sınırlı olduğunu, manevi tazminat taleplerinin ancak ek sözleşme ile sigorta kapsamına alınabileceğini, kabul anlamında olmamak üzere manevi tazminat miktarının taktir hakkının Hakim tarafından belirlenebileceğini, belirsiz olan bir miktar için müvekkilinin temerrüdünün oluşmayacağını, savunmuştur.
 
@@ -173,6 +191,8 @@ Dava, trafik kazasından kaynaklı meydana gelen yaralanma nedeni ile maddi ve m
 KTK'nin 111. maddesi kapsamında yapılan değerlendirmeye göre davalı sigorta şirketi tarafından yapılan bu ödemenin davacının zararının %70'ini karşıladığı, bu kapsamda ibranamenin geçersiz olduğu davacının 2 yıllık hak düşürücü süre içerisinde eldeki davayı açtığı, ibranamenin iptalini talep etmekte haklı olduğu anlaşıldığından bilirkişi tarafından rapor tarihindeki veriler kullanılarak ikinci bir hesaplama yapılmıştır. Rapor tarihindeki verilere göre davalı sigorta şirketi tarafından yapılan ödemenin güncellenmek sureti ile mahsubu neticesinde davacının geçirmiş olduğu trafik kazasına bağlı olarak kalıcı iş göremezlik nedeni bakiye 184.986,87 TL zararının bulunduğu, davacının aynı kaza nedeni ile geçici iş görmezlik zararının ise 7.241,27 TL olduğu belirlenmiş olup davacının bu zararın davalı sigorta şirketinin kaza tarihindeki sigorta teminat limitleri kapsamında kaldığı, davacının davalı ... Sigorta A.Ş'den kalıcı iş göremezlik nedeni ile 184.986,87 TL , geçici iş görmezlik zararının nedeni ile 7.241,27 TL daha talep etmekte hukuki yararının bulunduğu anlaşılmaktadır. Bu nedenle ilk derece mahkemesi kararının kaldırılarak yeniden hüküm kurulması gerekmiştir.
 
 ## İzmir BAM 20. HD 2022/944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772620900)
 
 Davalı vekili cevap dilekçesinde özetle; ... plakalı aracın müvekkili sigorta şirketine ZMMS ile sigortalı olduğu, sorumluluğun poliçe limiti ile sınırlı olduğu, iki yıllık hak düşürücü sürenin gerçekleştiğini, bu sebeple davanın reddinin gerektiğini, hak sahibi 22.942,71-TL ödeme yapıldığını, yapılan ödeme ile müvekkilinin sorumluluğunun sona erdiğini, yapılan ödeme tarihi itibariyle tazminatın hesaplanmasında ödemenin tazminatı karşılaması halinde davanın reddinin gerektiğini, davacının başka sosyal kurumdan tazminat alıp almadığının araştırılması gerektiğini, aktüer hesabının aktüer uzmanı tarafından yapılması gerektiğini, kaza sebebiyle elde edilen gelir ve tazminatların mahsubunun gerektiğini, malüliyet oranın tespiti için Adli Tıp Kurumu İhtisas Dairesinden rapor alınması gerektiğini, kusur durumunun tespiti için Adli Tıp Kurumundan rapor alınması gerektiğini, müvekkilinin dava tarihinden itibaren yasal faizi ile birlikte sorumlu tutulabileceğini belirterek, davanın reddini savunmuştur.
 
@@ -199,6 +219,8 @@ Davacı vekilinin istinaf itirazlarının KABULÜ ile; İzmir 5. Asliye Ticaret 
 
 ## İzmir BAM 11. HD 2022/853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765723000)
+
 Dava, maddi ve manevi tazminat istemine ilişkin olup ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -215,6 +237,8 @@ A.Ş'nin kusur oranı kapsamında yaptığı ödemeye göre maddi tazminat istem
 İzmir 2.Asliye Ticaret Mahkemesinin 05.02.2019 tarih 2016/1332 Esas 2019/129 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762574400)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

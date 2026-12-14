@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059784100)
+
 Davacı vekili dava dilekçesinde; taraflar arasında, Ankara, Afyon ve Ankara'da Mektebim Okullarının öğrenci, öğretmen ve personel servislerinin 2018-2019 döneminde davacı tarafından alt taşeron sıfatıyla ve davalıya ödenecek komisyon karşılığı yapılması konusunda mutabakata varıldığını, sözleşme konusu hizmetlerin davacı tarafından eksiksiz yerine getirildiğini, davacı cari hesap alacağının maddi olarak katlanılabilir düzeyi geçtiğinden davalıya ihtarname keşide edildiğini, ihtarname keşidesini takiben taraflar arasında 13.05.2019 tarihli sulh protokolü imzalandığını, protokolün 4 üncü maddesi gereği 26.05.2019 tarihinde yapılması gereken 140.000,00 TL tutarındaki ödemeye karşılık olarak keşide edilen davalı tarafın aynı miktarlı çekinin bankadan 30.05.2019 tarihinde sorulduğunda karşılıksız çıktığını ancak 31.05.2019 tarihinde tahsil edilebildiğini, aynı protokolün 5 inci maddesi gereği 14.05.2019 ve 20.05.2019 tarihlerinde yapılması gereken 75.000,00'er TL tutarındaki iki ödemenin de gecikmeli olarak yapıldığını, bu durum üzerinde davacının noter aracılığıyla sulh protokolü ile muayyen vadeye bağlanan 10.06.2019 ve 25.06.2019 tarihli ödemelerin süresinde yapılacağının garanti
 edilmesi aksi takdirde hizmetlerin sonlandırılacağının ve alacağın takibi için yasal yollara başvurulacağı hususunda ihtarname keşide edildiğini, davacının protokol hükümlerine aynen riayet ettiğini, davalı yanın protokolden kaynaklanan ve muayyen vadeye bağlanan ödeme yükümlülüklerini yerine getirmediğini ileri sürerek fazlaya ilişkin her türlü dava ve talep hakları saklı kalmak kaydıyla 13.05.2019 tarihli protokol gereği ödenmesi taahhüt edilen 397.933,00 TL'sinin 31.05.2019 tarihinden işleyecek reeskont faizi ile davalı yandan tahsilini talep etmiştir.
 
@@ -43,6 +45,8 @@ Yukarıda yer verilen ihtarname içerikleri ve tarihleri de dikkate alınarak, o
 
 ## Yargıtay 4. HD 2022/11236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848571400)
+
 Davacı vekili, davacıya ait araca, davalıların maliki ve sürücüsü oldukları aracın çarpması sonucunda araçta hasar meydana geldiğini belirterek, araçta meydana gelen maddi hasar, araç değer kaybı ve araç mahrumiyet bedelinin tahsiline karar verilmesini talep etmiştir.
 
 Davalılar, davanın reddini savunmuşlardır.
@@ -54,6 +58,8 @@ Kural olarak haksız fiilden kaynaklanan tazminat davalarında gerçek zarar ilk
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü'nün kanun yararına temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğü'nün kanun yararına temyiz itirazlarının kabulüyle 6100 sayılı HMK’nin 363. maddesi uyarınca hükmün, hukuki sonuçlarına etkili olmamak kaydı ile KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/2384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492860400)
 
 Davacılar vekili, davalıların işleteni ve sürücüsü olduğu araçların karıştığı kaza sonucu savrulan davalı aracının davacı ...'e ait araca çarpmasıyla oluşan kazada davacıların yaralandığını, davacıların tedavi, yol, araç çekme bedeli ve yardımcı gideri ödemek zorunda kaldıklarını, yaralanmaları nedeniyle manevi açıdan da zarar gördüklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.318,00 TL. maddi ve 15.000,00 TL. manevi tazminatın kaza tarihinden işleyecek avans faiziyle birlikte davalılardan tahsilini talep etmiştir.
 
@@ -73,6 +79,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ... Motorlu A
 
 ## Yargıtay 17. HD 2017/3058 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329918200)
+
 Davacı vekili dava dilekçesinde; .../.../2014 tarihinde davalının sevk ve idaresinde bulunan ... plakalı .... marka aracı ile kusurlu olarak davacının maliki olduğu .... plaka sayılı ticari araca çarptığını ve maddi zarar verdiğini, davacı aracının ticari araç olduğunu ve kaza anında mahkeme heyetini taşıdığını, kaza sonrası davacı aracının servise götürüldüğü, davacı aracında ....552,... TL hasar meydana geldiği, bu miktarın ....670,00 TL sinin ... tarafından ödendiği, ....485,00 TL hasar bedelinin ödenmediğini, ayrıca davacı aracının ticari araç olduğu için kaza neticesi aracın yaklaşık ... gün serviste kaldığını, davacının ticari işlerinin devam etmesi için araç kiralamak zorunda kaldığını, kazanın meydana gelmesinde davalının kusurlu olduğunu, ....025,... TL nin davalıdan tahsiline karar verilmesi isteğinde bulunmuştur.
 
 Davalı .../.../2015 tarihli duruşmadaki beyanında; lastik patlaması nedeni ile kazanın meydana geldiğini, teknik arızadan dolayı tarafına sorumluluk yükletilemeyeceğini, beyan etmiştir.
@@ -87,11 +95,15 @@ SONUÇ:Yukarıda (...) nolu bentte açıklanan nedenlerle, davalı ... ın yerin
 
 ## Yargıtay 15. HD 2010/6338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779204300)
+
 Şu halde mahkemece uyuşmazlık konusu hakkında uzmanlığı bulunan bir bilirkişinin görüşüne başvurularak dava konusu aracın çalındığı 12.12.2005 tarihinden bulunarak davacıya teslim edildiği 03.01.2010 tarihine kadarki dönem için davacının isteyebileceği net araç mahrumiyeti bedelinin tespit ettirilmesi ve bulunacak bu bedel üzerinden hükme varılması gerekirken davacının dosyaya ibraz ettiği kira sözleşmesinin adi nitelikte olduğu ve sözleşmeye ilişkin kiralama bedellerinin tahsil edildiğine dair makbuz ibraz edilemediği gerekçe gösterilerek hukuki uyuşmazlığa ve dosya kapsamına uygun düşmeyen sebeplerle davanın reddine karar verilmesi usul ve yasaya aykırı olmuş, bozmayı gerektirmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## İzmir BAM 4. HD 2026/1159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208372300)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın müvekkili şirkete ait araç ile ilgili ZMMS düzenleyen.... şirketine dava açılmadan önce başvurması gerektiğini, bu itibarla dava şartı yokluğu nedeniyle davanın reddine aksi halde davanın sözü edilen sigorta şirketine ihbarını talep ettiğini, eldeki davanın belirsiz alacak davası olarak nitelendirilemeyeceği ve bu şekilde dava açmasında hukuki yararın bulunmadığını, kazanın meydana geliş şekline göre .... plakalı aracın müvekkili şirkete ait araca arkadan çarptığı ve dolayısıyla asıl kusurlu olanın davacıya ait araç sürücüsünün olduğunu bildirerek davanın reddini savunmuştur.
 
@@ -126,6 +138,8 @@ Dava; kambiyo senedine dayalı olarak başlatılan icra takibi nedeniyle davacı
 Öncelikle belirtmek gerekir ki; davanın temelinde araç kiralama sözleşmesi var ise de, davacının sözleşmenin tarafı olmaması ve de düzenlenen bononun araç kira sözleşmesine bağlı olarak başlangıçta değil de sonradan (trafik kazası sonrası) düzenlenmesi karşısında mahkemenin görevli olduğu değerlendirilmiştir.
 
 ## İstanbul BAM 9. HD 2026/825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202977600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin sevk ve idaresinde bulunan ...plakalı araçla davalı ...tarafından sevk ve idare edilen ... plakalı aracın karıştığı trafik kazası sonucunda müvekkiline ait aracın ciddi bir hasar aldığını, bu kaza nedeniyle aracın bir ay kadar serviste kaldığını, bu süre boyunca kullanılamadığı ve başka bir araç kiralanmak durumunda kalındığını, tacir olan müvekkilinin işlerinde kullandığı bu aracı uzun süre kullanamadığı için ayrıca mağdur olduğunu ve kira parası ödeyerek zarara uğradığını, ayrıca müvekkiline ait araçta kaza sonrası ciddi bir değer kaybı bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkiline ait araçta meydana gelen değer kaybı ile aracın tamir süresince kullanılamaması nedeni ile yapılan masraflar için şimdilik toplam 32.869 TL’nin davalılardan alınmasına karar verilmesini talep ve dava etmiştir. Davalı ...
 
@@ -165,6 +179,8 @@ Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## Sakarya BAM 7. HD 2025/2100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182097800)
+
 Davacı vekili cevap dilekçesinde özetle; mahkemenin, raporun yeterli ve tatmin edici olduğunu değerlendirdiği takdirde ek rapor almayı reddedebileceğini, bu nedenle davalının bu yöndeki beyanlarının hukuki gerekçelendirmeden uzak olduğunu, herhangi bir geçerliliğinin bulunmadığını; mahkemece usulden ret kararının verilmesi durumunda vekalet ücretinin mahkemenin takdiri doğrultusunda belirleneceğini, dolayısıyla davalı tarafın bu husustaki iddialarının da yersiz olduğunu belirterek; haksız istinaf başvurusunun reddine karar verilmesini talep etmiştir.
 
 …
@@ -179,6 +195,8 @@ Somut olayda; davacı şirketin de alt kiracı olarak ... San. ve Tic A.Ş'den k
 733 plakalı aracın sürücüsü, taraflarına yazılı olarak bildirilmeyen ... olduğunun tespit edildiği, ...'ün ise alkollü olduğu, davacının davalılara kiraladığı araçta ağır hasar meydana geldiği, davalıların kira sözleşmesindeki yükümlülüklerine aykırı davranmaları nedeniyle meydana gelen kaza sonucunda aracın onarım bedeli ve ticari kazanç kaybının istemi amacıyla başlatılan icra takibine itirazın iptali istemiyle eldeki dava açılmıştır. Borcun kaynağı ve temel ilişki kira sözleşmesinden kaynaklanmakta olduğundan 6100 sayılı HMK.nun 4/1-a maddesi gereğince Sulh Hukuk Mahkemeleri görevlidir. (Benzer yönde İzmir Bölge Adliye Mahkemesi 23. Hukuk Dairesinin 2023/2688 esas 2023/2386 karar sayılı ilamı, Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesinin 2022/3459 esas 2023/414 karar sayılı ilamı)Bu nedenle Mahkemece 6100 sayılı yasanın 114/1-c ve 115/2.maddeleri gereği mahkemenin görevsizliğine karar verilmesi gerekirken davanın esası hakkında karar verilmesi hatalıdır.
 
 ## İstanbul BAM 9. HD 2025/2089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184902100)
 
 Davalı ... İşletmeleri A.Ş. vekili cevap dilekçesinde özetle; ...
 
@@ -196,6 +214,8 @@ savunmaları üzerine yapılan araştırmalarda şirket müdürü ve şoförleri
 A- Davacı vekilinin istinaf başvurusunun HMK 353/1-b maddesi gereğince REDDİNE,Davalılar ... Sigorta A.Ş. (... Sigorta A.Ş) ve ... ... Ve Taş. A.Ş. (... İşletmeleri A.Ş.) vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158687800)
 
 Dava, trafik kazasından kaynaklanan araç hasarı, değer kaybı ve kazanç kaybı istemine ilişkindir.
 

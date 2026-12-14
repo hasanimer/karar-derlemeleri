@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2026/908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204709600)
+
 Davalı ... Araç Kiralama ...
 
 …
@@ -59,6 +61,8 @@ davacıya verilmesine karar verildiği, karara karşı davalı vekili tarafında
 Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/8872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177750400)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından Zorunlu Mali Sorumluluk Sigortası(ZMSS) ile teminat altına alınmış olup davalı ... tarafından sevk ve idare edilen aracın 29.08.2017 tarihinde müvekkilinin oğlu ...'a çarptığını ve ...'ın kazada vefat ettiğini, olay nedeniyle davalı ... şirketine başvuru yapıldığını ve kısmi bir ödeme yapıldığını, ancak ödemenin zararı karşılamadığını belirterek 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 107 nci maddesi gereğince 10.000,00 TL maddi tazminat ve 150.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 

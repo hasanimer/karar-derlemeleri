@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2009/2833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867745500)
+
 Davacı vekili dava dilekçesinde, müvekkili şirkete kasko sigortalı araçta meydana gelen 5.087.00.-YTL'sı hasar bedelinin sigortalıya ödendiğini belirterek, davalının kusur oranına isabet eden 4.451.12.-YTL'sı tazminatın ödeme tarihinden işleyecek faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalılar vekili, kusur oranını ve tazminat miktarını kabul etmediklerini davanın reddini savunmuştur.
@@ -36,6 +38,8 @@ SONUÇ; Yukarıda 1 nolu bentte açıklanan nedenlerle davalılar vekilinin sair
 
 ## Yargıtay 17. HD 2008/4872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871259000)
+
 Davacı vekili, müvekkiline ait davalıya trafik sigortalı olan araca ... plakalı aracın 30.9.2004 tarihinde tam kusurlu çarpması sonucu hasarlandığını, hasar ihbarına rağmen davalının ödemede bulunmadığını ileri sürerek, 4.500 YTL tazminatın kaza tarihinden işleyecek reeskont faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı ... vekili cevabında, davacıya ait aracın bu olaydan bir süre önce 21.9.2004 tarihinde kaza geçirdiğini, kazanın gerçek olmadığını ve hasar miktarının da fahiş olduğunu savunarak davanın reddini istemiştir.
@@ -49,6 +53,8 @@ Kabule göre de; davalı sigortanın, davacı aracı üzerinde yaptırdığı ex
 SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davalı ... Şirketine geri verilmesine 27.10.2008 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2007/2726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859974400)
 
 Davada 07 Yılmaz 573 plakalı aracın tamir edildiği iddia olunmaktadır. Bu aracın karıştığı trafik kazası sonucunda tespit tutanağı ve ... Sigorta Anonim Şirketince (Eski adı ... Sigorta A.Ş.) ekspertiz raporu düzenlendiği ve sigorta şirketince araç maliki olan davalıya ödeme yapıldığı ileri sürülüp dosyada bu konuda bir kısım belgelerin bulunduğu görülmektedir. Ancak sigorta bedelinin davalıya ödendiğine dair bir kayda da rastlanmamıştır. Bu nedenle mahkemece sigorta şirketinden bu kaza ile ilgili olarak davalıya ödeme yapılıp yapılmadığı araştırılıp, davalıya ödeme yapılmış ise gerektiğinde bilirkişiden de rapor almak sureti ile davacının talep edebileceği alacağın tutarı saptanıp takibe itirazın iptâline, ancak ortada likid bir alacak sözkonusu olmadığından icra inkâr tazminatı isteminin reddine karar verilmeli, davalıya ödeme yapılmadığı anlaşıldığı takdirde ise şimdiki gibi dava reddedilmelidir. Bu hususlar üzerinde durulmadan eksik inceleme ile davanın reddi doğru olmadığından temyiz itirazlarının kabulü ile kararın bozulması gerekmiştir.
 

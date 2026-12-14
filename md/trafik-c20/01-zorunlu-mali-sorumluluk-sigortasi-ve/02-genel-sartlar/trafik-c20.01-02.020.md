@@ -137,6 +137,8 @@ ZMSS Genel Şartları ekindeki cetvellere göre (devre başı ödemeli belirli r
 
 ## Adana BAM 3. HD 2026/1642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208315700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, açılan davanın kabulü ile, 53.350,00 TL değer kaybı tazminatının 18/09/2025 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verildiği görüldü.
 
 …
@@ -195,6 +197,8 @@ Mahkemece yapılan yargılama sonunda; "...davanın kabulü ile, .. TL sürekli 
 
 ## Adana BAM 3. HD 2026/1473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206128900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile, davacı ... için 233.245,96 TL, davacı ... için 126.754,04 TL olmak üzere toplam 360.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihi olan 14/08/2019 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verildiği görüldü.
 
 …
@@ -226,6 +230,8 @@ Somut olayda davaya konu trafik kazası 23/9/2007 tarihinde gerçekleşmiştir. 
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2026/1371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204700600)
 
 Davalı vekili 05/05/2021 tarihli cevap dilekçesinde özetle; Kazaya karışan ... plakalı aracın müvekkil şirket nezdinde Zorunlu Mali Mesuliyet …
 

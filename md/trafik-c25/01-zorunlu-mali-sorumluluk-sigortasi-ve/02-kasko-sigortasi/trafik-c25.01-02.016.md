@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/1654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186568400)
+
 Davalı vekili cevap dilekçesinde özetle; iddiaya konu hasar bedeli, araç mahrumiyet zararı ve değer kaybının kasko poliçesi teminatı kapsamında olmadığını, davanın zamanaşımına uğradığını, ancak dava tarihinden itibaren faiz işletilebileceğini, avans faizi talebinin yerinde olmadığını, davacının gerçek zararını ispatlaması gerektiğini bildirerek davanın reddini istemiştir.
 
 …
@@ -48,6 +50,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 8. HD 2025/1638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175496200)
+
 6102 Sayılı TTK 1420. maddesinde, sigorta sözleşmelerinden doğan bütün taleplerin iki yılda zamanaşımına uğrayacağının genel kural olarak düzenlendiği, davaya konu olayda, sigortalı aracın 11/12/2015 tarihinde çalındığının beyan edildiği, savcılık şikayetinin 20/12/2015 olduğu, 24/12/2015 tarihinde dosyanın daimi aramaya alındığı, davacının dava açmadan önce davalı sigorta şirketine 26/12/2015 tarihinde başvurduğu, bu davanın ise 20/02/2023 tarihinde açıldığı, olayda uygulanması gereken zamanaşımı süresinin 2 yıl olduğu, dava tarihi dikkate alındığında zamanaşımı süresinin dolduğu, davanın kasko sigorta poliçesine dayalı tazminat istemine ilişkin olması nedeniyle 2918 sayılı KTK'nın 109.
 
 …
@@ -60,6 +64,8 @@ HD'nin 06.07.2020 tarihli 2019/1089 E. - 2020/4351 K. sayılı ilamları)Açıkl
 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/1628 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176651200)
 
 Sigorta A.Ş.'nin kazaya karışan aracın zorunlu trafik sigortacısı, davalı ....sigorta şirketinin ise kasko sigortacısı olup İMM teminatı ve manevi tazminat teminatı nedeniyle müvekkillerinin zararından sorumlu olduklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile, davacı eş ... için 10.000,00-TL destekten yoksun kalma, 150.000,00-TL manevi, davacı çocuk ... için 1.000,00-TL destekten yoksun kalma, 150.000,00-TL manevi, davacı oğul ... için 1.000,00-TL destekten yoksun kalma ve 150.000,00-TL manevi tazminat ile 5.000,00-TL cenaze ve defin giderinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalı sigorta şirketleri yönünden maddi ve manevi tazminattan teminat oranlarınca sorumlu olmak üzere tüm davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiş, davacılar ... ve ... vekili tarafından sunulan 09.11.2021 tarihli bedel artırım dilekçesi ile; destekten yoksun kalma taleplerini davacı ... yönünden 304.869,86-TL'ye (davalı ... sigorta şirketi yönünden 277.208,58-TL ile 04.12.2019 tarihinden itibaren işleyen), davacı ... yönünden 91.052,77-TL'ye artırdıklarını (davalı ... sigorta şirketi yönünden 82.791,77-TL ile ve
 04.12.2019 tarihinden itibaren işleyen) belirterek tazminatın kaza tarihinden itibaren işleyecek avans faizi ile davalılar ... ile ... sigorta şirketinden müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.Davalı ... vekili cevap dilekçesi ile; kaza anında görüş mesafesinin az, havanın henüz aydınlanmamış ve sisli olması nedeniyle ve duran araçların herhangi bir güvenlik önlemi almamış olmasına rağmen, müvekkilinin duran araçları fark eder etmez sola manevra yapmış ise de davacıların desteği ...'un çevre yolu üzerinde yaya vaziyette bulunması ve orta şeride doğru koşması nedeniyle ölümlü trafik kazasının meydana geldiğini, ceza yargılaması neticesinde verilen hükmün henüz kesinleşmediğini, kazanın meydana gelmesinde müvekkilinin kusuru bulunmadığını, ölümün, davacıların desteğinin çevre yolunda yaya vaziyette olması neticesinde meydana geldiğini, müvekkilinin çevre yolunda karşısına yayanın çıkacağını öngörmesinin mümkün olmadığını, polis memuru ...'ın beyanı ile de araçtan inmelerinden sonra herhangi bir güvenlik tedbiri alınmadığının anlaşıldığını, trafik uzmanı ... tarafından düzenlenen raporun da savunmalarını doğruladığını, ceza mahkemesince hükme esas
@@ -88,6 +94,8 @@ Davacı .. .. Taş. Petrol ve Dış Tic.
 
 ## Kayseri BAM 3. HD 2025/1599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171265000)
+
 Davacı vekili dava dilekçesinde özetle;... perşembe günü saat 10:15 sıralarında maliki ... Ltd. Şti. olan ... sevk ve idaresindeki ... plakalı, ...
 
 …
@@ -111,6 +119,8 @@ Aş.) şirketi tarafından düzenlenen genişletilmiş kasko sigorta poliçesi v
 
 ## İzmir BAM 11. HD 2025/1596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180686700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, sigorta poliçesinde yer alan kiralık araç bildirme klozunda 1774 sayılı yasanın ilgili maddeleri gereğince, araç kiralama faaliyetlerinin kolluk kuvvetlerine bildirme zorunluluğunun bulunduğu, ancak aracı kiralayan kişinin kolluk kuvvetlerine bildirilmediği, bu haliyle kira süresince ilgili poliçe teminatının geçersiz olduğu, bu haliyle sigortanın kaza sebebiyle oluşan zarardan dolayı poliçeden kaynaklı olarak sorumluluğunun bulunmadığı, davalı tarafın ilgili kira sözleşmesinden meydana gelecek zarardan sorumluluğunun bulunmadığına ilişkin hüküm olduğunu, buna güvenerek aracı kiraladığını, kimlik bildirmemeden kaynaklı olarak sorumluluğun davacıda olduğunu, bu yönüyle kendisine bir sorumluluk yüklenemeyeceğini beyan ettiği, davacı taraftan kira sözleşmesinin istendiği ancak kesin süre içerisinde sunmadığı, bu yönüyle davacı tarafın davalının beyanlarının aksini ispat edemediği, kimlik bildirmemeden dolayı zararın poliçe kapsamı dışına çıkmasında davacı tarafın kusurlu ve sorumlu olduğu, davalının bu konuda bir ihmalinin bulunmadığı anlaşılmakla davanın reddine karar verilmiştir.
 
 …
@@ -129,6 +139,8 @@ Taraflar arasında düzenlenen Kasko poliçesindeki özel şart TTK’nın 1452.
 \- Davalı ... Kooperatifi yönünden davanın reddine …
 
 ## Ankara BAM 35. HD 2025/1595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183066600)
 
 Davalı vekili cevap dilekçesinde özetle; davaya konu talebin zamanaşımına uğradığını, 2918 sayılı KTK'nın 109. maddesinde iki yıllık zamanaşımı süresi düzenlendiğini, bu nedenle dava konusu talebin zamanaşımına uğradığından davanın reddi gerektiğini, HMK ve Yargıtay kararları uyarınca, dava kendisine ihbar edilen kişinin davada taraf sıfatını kazanmayacağından aleyhine veya lehine hüküm tesis edilemeyeceğini, davayı kabul anlamına gelmemekle birlikte müvekkili şirketin sorumluluğu sigorta poliçesindeki limitler ve sigortalıların kusuru ile sınırlı olduğunu, kanunda öngörülen sisteme göre, meydana gelen zararların öncelikle zorunlu mali mesuliyet sigorta poliçesinden karşılanması gerektiğini, 2918 sayılı KTK'ya göre yapılması zorunlu trafik sigortasına müracaat edilmesi gerektiğini, Zorunlu Mali Mesuliyet Sigorta Poliçesi'nin teminatının tükenmesi halinde Muhtelif Sorumluluk Sigorta Poliçesi'nin sorumluluğuna gidilebileceğini, maluliyet ve maluliyetin kaza ile illiyetinin olup olmadığına varsa ne oranda olduğuna dair Adli Tıp Kurumu'ndan rapor alınmasına karar verilmesini, manevi tazminata hükmedilirken, ülkenin ekonomik koşulları, tarafların sosyal ve ekonomik durumları, paranın
 satın alma gücü, tarafların kusur durumu, olayın ağırlığı, olay tarihi, eylemin niteliği, zarar görenin ve zarar verenin kişilikleri gibi özellikler göz önünde tutulması gerektiğini, her halükarda davacının müterafik kusurunun dikkate alınmasını, sigortalı araca atfedilen kusuru kabul etmemekle beraber, bir an için iddia edildiği üzere sigortalı aracın kusurlu olduğu kabul edilse dahi, davacının iddia olunan zararın meydana gelmesinde ve artmasında müterafik kusurunun dikkate alınmasını, hesaplanacak tazminattan uygun oranda indirim yapılmasını, nitekim birçok Yargıtay kararında müterafik kusur hususunun dikkate alındığını, bu durumda hesaplanacak tazminattan uygun oranda indirim yapılması gerekeceğinin açıkça ifade edildiğini, Yargıtay'ın yerleşmiş uygulamasında açıkça görüldüğü üzere, zarar görenin müterafik kusurunun bulması durumunda tazminattan uygun bir oranda indirim yapılması gerektiğini, bu oran belirlenirken zararın meydana geliş biçimi, zarar görenin müterafik kusurunun zararın meydana gelmesi ve artmasındaki etkisinin dikkatle değerlendirilmesi gerektiğini, dava konusu kazadan dolayı açılan soruşturma dosyasının ve varsa kovuşturma dosyasının celbi gerektiğini, diğer
@@ -156,6 +168,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi
 
 ## İstanbul BAM 9. HD 2025/1545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173921200)
+
 Dosya kapsamından, davacıya ait ... plakalı aracına davalı sigorta şirketine ZMMS poliçesi ile sigortalı ... plakalı aracın çarpması neticesinde meydana gelen kazada, aracın hasarlanması nedeniyle eksik ödenen değer kaybı tazminatı ve ekspertiz ücreti talep edildiği anlaşılmaktadır.İlk Derece Mahkemesince davalı sigorta şirketi tarafından dava açılmadan önce davacıya ait ... plakalı aracın kasko sigortacısı olan ... Sigorta A.Ş'ye toplamda 28.988,39 TL hasar ödemesi yapıldığını ve bakiye poliçe limitinin 10.811,61 TL olduğu itirazında bulunulmuşsa da davalı sigorta şirketi tarafından sunulan ödeme dekontlarında dava konusu trafik kazasına ilişkin davacıya ait araçta meydana gelen hasara ilişkin olduğunun anlaşılamadığı, mahkemece ... Sigorta A.Ş'ye ... plakalı araca ilişkin kasko sigorta poliçesi olup olmadığı, varsa bir örneğinin gönderilmesi ile davalı ... Sigorta A.Ş. tarafından ... plakalı araca ilişkin 22/09/2020 tarihinde meydana gelen kaza nedeniyle ödeme yapılıp yapılmadığı ile ödeme yapılmışsa ödeme dekontlarının gönderilmesi istenmiş olup müzekkere cevabında poliçe örneği, hasar dosyası ve ödeme dekontlarının gönderildiği, ...
 Sigorta A.Ş'nin ... plakalı aracın kasko sigortacısı olduğu, araçta meydana gelen hasarın giderildiği firmaların düzenlediği faturaların bulunduğu ve hasar ödemesinin firmalara yapıldığı ve ödenen tutarların davalı sigorta şirketi tarafından sunulan dekontlardaki miktarlarla uyuşmadığı anlaşıldığından, bilirkişi raporunda hesaplanan bedelden belgelenen ve davacı tarafın da kabulünde olan 1.200,00 TL ödeme düşülerek kalan poliçe limiti dikkate alınarak karar verilmesinde isabetsizlik bulunmamaktadır. Dosya kapsamından hükme esas alınan bilirkişi raporunun istinaf talep eden davalı vekiline HMK 281. maddesi gereğince ihtarat içeren tebligat ile tebliğ edildiği halde davalı vekilinin "yedek parça fiyatlarının fahiş belirlendiğine" ilişkin itirazı bulunmadığı anlaşılmaktadır.
 
@@ -168,6 +182,8 @@ Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalını
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175614000)
 
 Davacı vekili, dava dilekçesinde özetle; davalı sigorta şirketi ile imzalamış olduğu 13.09.2011 ve devamında 25.07.2016 tarihli acentelik sözleşmeleriyle, davalı sigorta şirketinin acenteliğini yaptığını. taraflar arasındaki acentelik sözleşmesinin davalı tarafça Beyoğlu 47. Noterliğinin 24.05.2018 tarih ve ... yevmiye nolu fesih bildirim ihbarnamesi ile 13.09.2018 tarihi itibariyle tek taraflı ve haksız olarak feshedildiğini, yine Beyoğlu 47.
 

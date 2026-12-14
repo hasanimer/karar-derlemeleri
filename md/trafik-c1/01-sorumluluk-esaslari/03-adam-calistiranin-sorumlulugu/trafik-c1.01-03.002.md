@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2013/2780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443348400)
+
 Dava, üçüncü bir kimsenin suç sayılır davranışı sonucu yaşamını yitiren sigortalının hak sahibi eşine bağlanan ölüm aylığının ilk peşin değeri nedeniyle uğranılan zararın, teselsül hükümleri gereğince davalılardan rücuan alınması istemine ilişkindir.
 
 …
@@ -35,6 +37,8 @@ Anılan yasal düzenlemelere göre, sigorta şirketleri, Kurumun rücu hakkına 
 S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 21. HD 2012/22446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768049200)
 
 Davacı, murisi ... kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -52,6 +56,8 @@ SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2012/18596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769610800)
+
 Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
 …
@@ -66,6 +72,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2011/5278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822629500)
+
 Mahkemece davalılardan SGK Başkanlığına yönelik davanın husumet yokluğu nedeniyle reddine, maddi ve manevi tazminat istemlerinin ise kısmen reddi ile davalı ... İnş.
 
 …
@@ -78,6 +86,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 7. HD 2010/516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16964900)
+
 Dava, haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
 
 …
@@ -89,6 +99,8 @@ Davalılar D... Organize Sanayi Bölgesi ile Necip arasındaki "elektrik şebeke
 Hal böyle olunca mahkemece az yukarıda açıklanan maddi ve hukuki olgular dikkate alınarak tüm davalıların sorumluluğuna hükmedilmesi ve belirlenen tazminat miktarına da haksız fiil tarihinden itibaren avans faizine hükmedilmesi gerekirken, yasa hükümleri gözardı edilip delillerin takdirinde yanılgıya düşülerek yazılı şekilde hüküm kurulması isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün (BOZULMASINA)
 
 ## Yargıtay 21. HD 2009/1127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83142900)
 
 Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -124,6 +136,8 @@ Kanunun 85.maddesinin - (Değişik fıkra: 17/10/1996 - 4199/28 md.)" Bir motorl
 
 ## İstanbul BAM 40. HD 2025/1806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187594200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket tarafından Cumhurbaşkanlığı Genel Sekreterliği hizmetlerinde kullanılmak üzere ihale yolu ile 190 adet şoförsüz kira sözleşmesine istinaden ... plakalı aracın tutanak ile Cumhurbaşkanlığı Genel Sekreterliğine teslim edildiğini, Cumhurbaşkanlığı Genel Sekreterliğinin söz konusu hizmet alımını davalı ... ... Yönetim Hizmetleri AŞ'den aldığını, davalı ... ...
 
 …
@@ -144,6 +158,8 @@ Davalı ... ... Yönetim Hizmetleri AŞ vekilinin yukarıda esas ve karar numara
 
 ## İstanbul BAM 8. HD 2025/1757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183423100)
+
 Davacılar vekili dava dilekçesinde özetle; 24/12/2014 tarihinde, ... plakalı tırın şöförü ... ...'nun olayın meydana geldiği yerdeki şantiyeye inşaat demirleri getirdiğini ve demirleri boşaltmak için hiçbir tedbir almadan ve yalnız olarak inşaat demirlerini boşaltmak istediğini, adı geçenin; inşaat demirlerini boşaltmak için aracın kolunu çektiğinde o sırada yoldan geçmekte olan müvekkillerinin murisi l ...'ın üzerine ... bloğun düşmesi sonucunda vefat ettiğini, ölümü ile birlikte eş ve çocuklarının destekten yoksun kaldığını ve tüm davacıların manevi zarara uğradıklarını ileri sürerek, 1.000,00.-TL maddi tazminatın (belirsiz alacak davası) ve her bir davacı için 60.000'er-TL den toplam 240.000,00-TL manevi tazminatın olay tarihinden itibaren işletilecek faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.Davacı vekili 22.12.2020 tarihli dilekçesi ile maddi tazminat talebini davacı ... ... için 234.3371,11- TL,r ... için 61.034,86- TL, ... ... için 77.615,86-TL ve davacı ... için 72.878,43-TL olarak artırmış ve kaza tarihinden itibaren avans faizi talep etmiş;
 22.12.2021 tarihli dilekçesi ile maddi tazminat talebini davacı ... ... için 381.429,87-TL, ... için 69.587,27 TL, ... ... için 106.960,84-TL ve ... ... için 123.778,95 TL olarak ıslah etmiştir.Davalı ...
 
@@ -158,12 +174,16 @@ geldiği tarih, kusur durumu, davacıların ölenle olan akrabalık derecesi, ta
 
 ## Sakarya BAM 3. HD 2025/805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137422300)
+
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; kusurun tayin ve tespiti için Ceza dosyası kapsamında alınan oluşa ve dosya kapsamına uygun olarak düzenlenmiş bulunan kusur raporları tartışılıp değerlendirildikten sonra olay anına ilişkin kamera kayıtları da incelenerek ve bilirkişi raporuna gerek duyulmaksızın; davalı araç sürücüsünün davaya konu kazanın meydana gelmesinde trafik akışının ters yönünde hareket ederek; kazadan kaçınma olanağı bulunmayan davacılar desteğine çarpmasında davalı araç sürücüsünün, bilinçli taksir düzeyinde tam ve tek kusurlu olduğunun benimsenmesinde bir isabetsizlik bulunmamasına, Mahkemece Yargıtay'ın güncel ve değişen içtihadı doğrultusunda Teknik Faiz Uygulanmadan TRH Yaşam Tablosu ve Prograsif Rant Yöntemine göre alınan aktüerya raporuna dayalı olarak karar verilmesinde, kazaya karışan aracın ruhsat kayıtlarına cinsinin kapalı kasa kamyonet ve kullanım amacının ise hususi olduğunun yazılı olmasına rağmen aracın ekmek dağıtım işinde ticari amaçla kullanıldığı gözetilerek ticari faize hükmedilmesinde, davalı ... yönünden 2918 Sayılı
 KTK 99.maddesine uygun olarak temerrüt tarihinin belirlenmesinde bir isabetsizlik olmamasına, davadan önce davacıların 2918 sayılı KTK 97.maddesine göre sigortacıya yazılı başvuru şartının gerçekleşmiş olduğunun anlaşılmasına ve davalı ... şirketinin de ibra edildiğine ilişkin bir iddia ve savunma ve belgeye rastlanılmadığından ötürü de 2918 sayılı KTK 111.maddenin uygulanmasından bahsedilemeyeceğinin anlaşılmasına göre davalı ... vekilinin anılan yönlere değinen istinaf sebeplerinin reddi gerekmiştir.
 
 Öte yandan, birleşen dava yönünden her ne kadar mahkemesince davalı ...'nin 2918 sayılı KTK 3. Ve 85.maddelerine "işleten" sıfatının bulunmadığı isabetli şekilde ele alınıp değerlendirilmiş ise de dosyaya yansıyan bilgi ve belgelere göre davaya konu trafik kazasının "... Ekmek Fırını" adlı işletmeye ait ... plakalı ekmek dağıtımı işi yapan kamyonet ile meydana geldiği, bahsi geçen aracın ve işletmenin dava dışı "A101" isimli market zincirine ekmek dağıtım işini üstlenmiş olduğu ve kazanın meydana geldiği yerinde bu marketin önü olduğu ve dosyaya kazandırılan kamera kayıtlarının da bu firmaya ait kamera kayıtları olduğu, Mahkemesince gerek ... ve gerekse de ... yönünden bir kısım SGK,Ticaret Odası ve Vergi Dairesi kayıtlarının dosyaya getirtilmiş olduğu, incelenen kayıtlara göre de davalı araç sürücüsünün, davalı ...'ye ait işletmede kaza öncesi ve sonrasında sigortalı hizmet kaydının bulunmasına göre, ceza dosyası içeriği de değerlendirilerek; davalı ...'nin TBK 66.maddesine göre "adam çalıştıran" olarak olayda kusursuz sorumluluğunun tartışılmadan ve değerlendirilmeden karar verilmesi doğru görülmemiştir.
 
 ## İstanbul BAM 8. HD 2025/47 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107018900)
 
 Maddeye göre adam çalıştıranın sorumluluğu gereğince diğer davalı şirketin, bu oluşan zarardan müştereken ve müteselsilen sorumlu oldukları anlaşıldığından, ikinci bilirkişi raporuyla belirlenen değer kaybının, davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine yönelik (faiz talebi olmadığından bu hususta hüküm kurulmamıştır) aşağıdaki şekilde hüküm kurulmuştur." şeklindeki gerekçeyle; a-7.500,00-TL'nin, davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine, karar verilmiştir.Karara karşı davacı vekili ve davalı ... Şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; Yerel Mahkemece dosyadan alınan bilirkişi raporlarında, araçta oluşan değer kaybının 2.871,73-TL, ek raporda 3.201,39TL, itirazları sonucu alınan 14.01.2021 tarihli raporda ise 7.500-TL olabileceğinin tespit edildiği, raporların çelişkili olduğu, hesaplamanın tarafsız ve bağımsız heyet tarafından yapılması gerektiği hususlarına ilişkindir.Davalı ... Şirketi vekilinin istinaf nedenleri:
 Aracın rayiç değerinin kaza tarihi esas alınarak hesaplanması gerektiği, rayiç değerin dava tarihi itibariyle hesap edilerek rapor aldırılmasının hukuka aykırı olduğu, bilirkişi raporlarında aracın emsal bedelleri tespit edilirken hiç bir somut veriye dayanılmadığı, değer kaybı oluşmayan parçalar bakımından değer kaybı hesaplaması yapıldığı, kazada müvekili şirkette çalışan valenin kusurlu olduğu, müvekkili şirketin sorumluluğu olmadığı hususlarına ilişkindir.Dava; trafik kazasından kaynaklanan araç değer kaybı istemine ilişkindir.Dosya kapsamında aldırılan bilirkişi raporlarında hesaplamanın genel şartlara göre yapıldığı, Yerel Mahkemece dosyada mevcut 14/01/2021 tarihli rapor esas alınarak hüküm kurulduğu anlaşılmakla,Yargıtay 17.
@@ -175,6 +195,8 @@ Hukuk Dairesinin yerleşmiş formülüne göre değer kaybının aracın modeli,
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Davacı vekili ve davalı ... Şirketi vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, karar başlığında bilgileri yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca kaldırılmasına …
 
 ## Sakarya BAM 3. HD 2024/211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994627600)
 
 Davacı vekili dava dilekçesinde; Davalı ...'ın sürücüsü olduğu ve davalı ...'ya ait Gebze-Harem hattında çalışan ... Plaka sayılı aracın müvekkili ... ve oğlu ...'a çarptığını, çarpma neticesinde müvekkilinin ameliyat neticesinde kendine gelebildiğini, araç yüzüne çarptığı için pek çok operasyon yapılmak zorunda kalındığını, Gebze 5. ACM'nin 2017/97 E.
 
@@ -226,6 +248,8 @@ Dava, trafik kazası nedeniyle araç hasarı, değer kaybı ve araç mahrumiyeti
 Türk Borçlar Kanunun 49.maddesinde, "Kusurlu ve hukuka aykırı bir fiille başkasına zarar veren, bu zararı gidermekle yükümlüdür" denilmekte olup, 2918 sayılı yasanın 88/1. Maddesinde " Bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulur." düzenlemesi yer almaktadır. Somut olayda davalı sürücü...'ın kusurlu eylemi nedeniyle davacı maddi zarara uğramış olup, yukarıda belirtilen yasal düzenlemeler uyarınca haksız eylemin faili olan davalının oluşan bu zarardan kusuru oranında diğer davalılar belediye ve sigorta şirketi ile birlikte sorumlu olduğu, davalı vekilinin istinaf nedeni olarak belirttiği TBK 66. Maddesindeki düzenlemelerin adam çalıştıranın sorumluluğuna ilişkin olduğu, davalının işvereni olan belediyenin ayrıca bu düzenleme uyarınca sorumlu olmasının davalı sürücü...'ı sorumluluktan kurtarmayacağından bu yöndeki istinaf talebi de yerinde değildir.
 
 ## Adana BAM 3. HD 2023/1948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947993000)
 
 Davalı ...
 

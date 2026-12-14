@@ -44,9 +44,13 @@ Açıkçası Hukuk Mahkemesinin hükmettiği maddi ve manevi tazminatın başvur
 
 ## Yargıtay HGK 2023/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920486900)
+
 Gerek 2918 sayılı Kanun'un 109 uncu maddesi gerekse BK'nın 60 ıncı maddesine göre haksız eylemden doğan zararlar için açılacak maddi ve manevi tazminat davalarında zamanaşımı, zarar görenin "zararı" ve "tazminat yükümlüsünü" öğrendiği günden itibaren işlemeye başlar.
 
 ## Yargıtay HGK 2022/1083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802744500)
 
 Davacı vekili dava dilekçesinde; davalıların sürücüsü, işleteni ve trafik sigorta şirketi olan aracın geri manevra yaptığı sırada durak içinde bekleyen müvekkiline çarparak yaralanmasına sebebiyet verdiğini, kazanın davalı tarafın kusurundan kaynaklandığını, müvekkilinin kaza nedeniyle %59 oranında malul kaldığını ileri sürerek 10.000TL maddi ve 30.000TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -63,6 +67,8 @@ Hâkim manevi tazminatın miktarını tayin ederken saldırı teşkil eden eylem
 Davalılar ... ve ... Emlak Otomotiv İnşaat Tekstil Mobilya Ev Eşyaları Hayvancılık Gıda San. ve Tic. Ltd. Şti. vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726561200)
 
 4\.
 
@@ -84,6 +90,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2021/928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685229600)
+
 Davacı vekili dava dilekçesinde; müvekkili ... ile müvekkillerinin murisi altı aylık ...'un yaya kaldırımı üzerinde bulunmakta iken, davalı ...'ın işleteni, davalı ...'in sürücüsü, davalı ...Ş.’ye zorunlu trafik sigortası ile sigortalanan aracın çarpması sonucu küçük ...'un vefat ettiğini, müvekkili ...’in de yaralandığını ileri sürerek asıl davada anne ve baba için toplam 2.000TL destekten yoksun kalma tazminatı ile 20.000'er TL manevi tazminatın dava tarihinden itibaren işleyecek temerrüt faiziyle davalı ... ve davalı sigortadan tahsiline; birleşen davada ise anne ve baba için 20.000'er TL manevi tazminatın dava tarihinden itibaren işleyecek faiziyle davalı sürücü ...'den tahsiline karar verilmesini talep etmiş; ıslah dilekçesi ile maddi tazminat talebini toplam 8.185,75TL’ye yükseltmiştir.
 
 …
@@ -99,6 +107,8 @@ Yukarıda yapılan bu kısa açıklamalar çerçevesinde somut olay incelendiği
 (2) numaralı bentte açıklanan nedenlerle davacılar vekilinin direnme kapsamında kalan manevi tazminata yönelik temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660428900)
 
 Davacılar vekili asıl dava dilekçesinde; davalıların sürücüsü olduğu araçların karıştığı kazada davalılardan ...'ın idaresindeki araçta yolcu olarak bulunan davacıların kızı/kardeşi...'nun öldüğünü, davacıların ölenin desteğinden yoksun kaldıklarını ve manevi zarara uğradıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla, her bir davacı için 250,00'şer TL destekten yoksun kalma tazminatı ile davacı anne ve baba için 100.000,00'er TL, davacı kardeşler için 50.000,00'er TL manevi tazminatın davalılardan kusurları oranında müteselsilen ve münferiden tahsilini talep etmiş; ıslah dilekçesiyle maddi tazminat taleplerini arttırmışlardır.
 
@@ -116,6 +126,8 @@ Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Öz
 
 ## Yargıtay HGK 2018/764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403435200)
+
 Manevi tazminatın tutarını belirleme görevi hakimin takdirine bırakılmış ise de hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların sosyal ve ekonomik durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı davacının sürekli iş göremezlik oranı, işçinin yaşı, olay tarihi gibi özellikleri göz önünde tutması, bunun yanında olayın işverenin sağlığı ve güvenliği önlemlerini yeterince alınmamasından kaynaklandığı da gözetilerek gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. ( HGK 23.6.2004, 13/291-370)
 
 …
@@ -123,6 +135,8 @@ Manevi tazminatın tutarını belirleme görevi hakimin takdirine bırakılmış
 S O N U Ç: Davalı... Pap Kağıt Tem. Ürü. San. Tic. A.Ş. vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda gösterilen değişik nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2016/326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232623400)
 
 Dava, trafik kazası nedeni ile yaralanmadan dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
 
@@ -142,6 +156,8 @@ S O N U Ç : Taraf vekillerinin temyiz itirazlarının kabulü ile, direnme kara
 
 ## Yargıtay HGK 2016/78 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210702800)
+
 Borçlar Yasası'nın 47. maddesi gereğince yargıcın, özel durumları göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Takdir edilecek bu tutar, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir işlevi (fonksiyonu) olan özgün bir nitelik taşır. Bir ceza olmadığı gibi malvarlığı hukukuna ilişkin bir zararın karşılanmasını da amaç edimemiştir. O halde bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek tutar, var olan durumda elde edilmek istenilen doyum (tatmin) duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22/06/1966 gün ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel durum ve koşullar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden yargıç, bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde nesnel (objektif) ölçülere göre uygun (isabetli) bir biçimde göstermelidir.
 
 …
@@ -149,6 +165,8 @@ Borçlar Yasası'nın 47. maddesi gereğince yargıcın, özel durumları göz �
 S O N U Ç : Davalılar vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2008/101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76595800)
 
 Davacılar desteklerinin ölümü nedeniyle destekten yoksun kalma ve manevi tazminat isteminde bulunmuşlardır. Dava dilekçesinde ve ıslah dilekçesinde tazminatların aracın işleteni ve sürücüsü olan davalılardan müştereken ve müteselsilen tahsilini talep etmişlerdir. Mahkemece maddi tazminatlar yönünden davalılar kusur oranlarına göre sorumlu tutulmuşlardır.
 
@@ -199,6 +217,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz 
 
 ## Yargıtay 4. HD 2025/3864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168931800)
+
 Davalılar vekilleri ile davaların reddini savunmuştur.
 
 …
@@ -217,9 +237,13 @@ Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı ... Sigo
 
 ## Yargıtay 3. HD 2025/2377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143764900)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; davanın, köy koruycusunun görevde iken meydana gelen trafik kazasında vefat etmesi nedeniyle mirasçıları tarafından Devlet aleyhine açılan maddi ve manevi tazminat davası olup, Trafik Kanununun 110. maddesi kapsamında kaldığı, davacıların dava dilekçesinden anlaşıldığı üzere kendilerine Nakdi Tazminat Kanununa göre ödeme yapıldığından buna ilişkin bir taleplerinin bulunmadığı, Yargıtay İş bölümü kararında “trafik kazası sonucu açılan cismani zarar ile ölüm nedeniyle destekten yoksun kalmadan kaynaklanan maddi ve manevi tazminat davaları sonucu verilen hüküm ve kararlar”ın temyiz incelemesini yapmakla görevli dairenin 4. Hukuk Dairesi olarak belirlendiği anlaşılmıştır.
 
 ## Yargıtay 4. HD 2024/13840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152168500)
 
 Davacı vekili dava dilekçesinde; kaza tarihinde geçerli zorunlu mali sorumluluk sigortası bulunmayan araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp toplam 1.000.000,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -237,6 +261,8 @@ Yukarıda (2), (3), (4) ve (5) numaralı bentlerde açıklanan nedenlerle daval�
 
 ## Yargıtay 4. HD 2024/10284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119100600)
+
 Davacılar vekili, 26.08.2015 tarihinde davalı ... Müdürlüğüne ait araç sürücüsünün neden olduğu kazada, araçta bulunan ve polis memuru olarak görev yapan ...'ın vefat ettiğini, davalı ... Müdürlüğünün aracın işleteni ve aracın şoförünü istihdam edeni sıfatı ile hem Karayolları Trafik Kanunu ve hem de Borçlar Kanunu'nda belirtilen sorumluluk ve teselsül ilkelerine göre sorumluluğunun bulunduğunu, davacıların müteveffanın eşi ve çocuğu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere davacı ... için 1.000,00 TL maddi, 30.000,00 TL manevi, davacı ... için 1.000,00 TL maddi, 30.000,00 TL manevi tazminatın olay tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, yargılama aşamasında maddi tazminat talebini davacı ... için 375.233,84 TL, davacı ... için 150.622,76 TL olarak ıslah etmiştir.
 
 …
@@ -248,6 +274,8 @@ Müdürlüğünün 2918 sayılı KTK'nın 85. maddesi gereğince işleten olarak
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2024/4269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052997500)
 
 Davacı vekili asıl dava dosyasında özetle; davalı işverenin işyerinde 05.11.2013 tarihinde meydana gelen trafik-iş kazasında kusurun tamamının davalı sürücü ... ve işverenlere ait olduğunu, davacı işçinin yapmış olduğu hizmetin davalı ve asıl işveren olan Belediyenin asli görevi olduğunu, iş kazasının işin görülmesi esnasında ve kanunen işyeri sayılan yerde meydana geldiğini, işverenlerin meydana gelen kazadan sorumlu olduklarını beyanla manevi tazminata yönelik talep hakkı saklı kalmak kaydıyla meslekte kazanma gücü kaybı nedeniyle 1.950,00 TL maddi tazminat ile 50,00 TL bakım parasının kaza tarihinden itibaren en yüksek banka faiziyle birlikte davalılardan tahsilini talep etmiş, yargılamanın devamında bu dava kapsamında maddi tazminat istemlerini mirasçılarından temin edilen vekaletlere istinaden geçici iş göremezlikten kaynaklı 1.528,65 TL'ye, bakıcı giderinden kaynaklı 32.645,30 TL'ye artırmıştır.
 
@@ -265,6 +293,8 @@ Davalılar ... Sigorta A.Ş., ... Belediye Başkanlığı ile ... Tem. Mad. San.
 
 ## Yargıtay 4. HD 2024/4245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107732900)
+
 Davacılar vekili dava dilekçesinde; 04.04.2006 tarihinde meydana gelen çift taraflı trafik kazasında davacıların desteği sürücü ...'un vefat ettiğini, kaza günü yapılan keşif ve alınan bilirkişi raporlarına göre davalı sürücü ...'un kusurlu olduğunu, davalı ... hakkında Alaşehir 1. Asliye Ceza Mahkemesi'nin 2006/319 Esas sayılı dosyası ile kamu davası açıldığını ve davalının cezalandırılmasına karar verildiğini, davalı sürücü ... tarafından sevk ve idare edilen minibüsün davalılardan Kelepir Gıda ve İhr. Mad.
 
 …
@@ -280,6 +310,8 @@ Yukarıda açıklanan mevzuat gereğince zorunlu mali sorumluluk sigortacısın�
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle davalı ... Anonim Türk Sigorta A.Ş. vekilinin karar düzeltme isteğinin KABULÜ ile mahkeme kararının bu nedenle de BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/1098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107871000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 

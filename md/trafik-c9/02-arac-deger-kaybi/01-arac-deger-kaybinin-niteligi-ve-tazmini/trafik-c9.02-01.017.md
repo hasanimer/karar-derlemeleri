@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2026/334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197687400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili firmanın ...'den 18 Adet ...marka Kamyonet (BA Kamyonet), Kamyonet (Kapalı kasa), Kamyonet .......Adet ... .......marka Kamyonet (..........) ve Kamyonet ..........modellerini satın aldığını, günlük kullanım sırasında yaşanan problemlerden ötürü garanti kapsamında kendi servisine götürüldüğünü, herhangi bir başka serviste araçlara işlem yapılmadığını, söz konusu araçlarda yaşanan üretim kaynaklı arızaların giderilmesi için davalılar tarafından davacıya, araçların üretimlerinin durduğunun bu sebeple yedek parça üretimlerinin de yapılmadığının, değişmesi gereken parçanın yerine muadil bir parça taktıklarının ve kendileri tarafından garanti kapsamında olduğunun bildirildiğini, teslim tarihinde malın ayıplı olduğu davacı müvekkili tarafından tespit edilemediğini ve tespit edebilmesinin beklenemeyeceğini, müvekkilinin tüm gizli ayıplı malları, faaliyette bulunduğu işinin aksamaması için ve üretimi duran aracın yedek parçasının da üretilmemesi sebebiyle meydana gelen muadil yedek parça değişimini onaylayarak tüm iyi niyetiyle araçların tamir edilmesini istediğini ve davalı yetkili servisi tarafından 1 ay süre ile tamir edildiğini, ancak
 kısa bir zaman sonra araçların yeniden arıza verdiğini ve tekrar davacı tarafından davalı yetkili servise gönderildiğini, garanti süresinde aracında ortaya çıkan üretim kaynaklı arıza nedeniyle aracın onarımını talep eden davacı müvekkilinin sözleşmenin devam etmesi yönünde iyi niyetli bir irade göstermiş olduğunu, ancak tamiri yetkili servis tarafından yapıldığı halde onarımın başarısız olduğunu, araçtaki gizli ayıbın giderilmesinin yetkili servis tarafından dahi mümkün olmaması ve yine davacı adına aynen ifa talebinin yerine getirilmemesi sonucunda davacı müvekkilinin başka bir çaresi kalmadığını ve sözleşmeden dönerek ödediği bedelin iadesini ve yaptığı masrafları talep etme zarureti doğduğunu iddia ederek, araçların gizli ayıbın giderilmesinin mümkün olmaması ve yine aynen ifa talebinin yerine getirilmemesi sonucunda sözleşmeden dönerek ödenen bedelin iadesine ve 1000,00-TL. maddi tazminatın dava tarihinden itibaren işleyecek faiziyle birlikte, yargılama giderleri ve vekalet ücretinin davalı şirketlerden müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.Davacı vekili tarafından 05/07/2021 tarihinde sunulan ıslah dilekçesinde özetle;
 Araçlardaki ayıptan dolayı oluşan zararın tazmini için 1000,00-TL olan bedel indirimi taleplerini 410.767,81 TL'ye çıkartılarak bu bedelin işletilecek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
@@ -39,6 +41,8 @@ defterlerindeki kaydi verilere göre araçların alış bedelleri ile onarım ma
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197258000)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait ... plakalı araç ile davalı ... adına kayıtlı ...plakalı aracın 09.10.2022 günü Ankara ili, Sincan İlçesi, Yenikent mahallesinde çarpışması ile maddi hasarlı trafik kazası meydana geldiğini, kazada ... plakalı araç sürücüsünün tam kusurlu olduğunu, kazadan sonra, daha öncesinde hiç kazası olmayan müvekkiline ait araçta değer kaybı meydana geldiğini, yapılan başvurunun neticesiz kaldığını belirterek öncelikle davalı ... adına kayıtlı olması halinde ... plakalı araç kaydı üzerine 3. kişilere devrinin engellenmesi amacıyla ihtiyati tedbir konulmasına, 850,00 TL ekspertiz ücreti ile fazlaya dair talep ve dava hakları saklı kalmak üzere 35.000,00 TL değer kaybı bedelinin 09.10.2022 tarihinden itibaren işleyecek yasal faizi ve davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -64,6 +68,8 @@ Davalı ... Sigorta AŞ. ve davalı ... vekilinin istinaf başvurusunun KABULÜ 
 
 ## Ankara BAM 35. HD 2026/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194127800)
+
 Davacı vekili dava dilekçesinde; 01.06.2023 tarihinde ... plakalı aracın kaza sırasında park halinde bulunan ... plakalı müvekkiline ait araca tam kusurla çarparak kazaya sebep olduğunu, davalının yönlendirdiği ... Otomotiv Servisinde aracın tamir edildiğini, müvekkilin aracının değer kaybına uğradığını ileri sürüp şimdilik 100TL araç değer kaybı bedelinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesinin talep ve dava etmiştir.
 
 …
@@ -88,6 +94,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi
 
 ## İstanbul BAM 3. HD 2026/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190456000)
+
 Aracın davalılara ait serviste çalınmasından davalıların hukuki sorumluluğu bulunduğundan dava tarihi itibari ile davacı araç bedeline ilişkin dava açmakta haklı olduğundan bilirkişi tarafından 20.500,00 TL olarak takdir edilen araç değeri üzerinden vekil marifeti ile temsil edilen davacı lehine davalılar aleyhine vekalet ücreti takdirine" karar vermiştir.Kararı (Eski ünvanı: ... A.Ş olan ) ... Şirketi vekili istinaf etmiştir.HMK.nun 345/1 maddesinde istinaf yoluna başvuru süresi iki hafta olduğu, HMK.nun 104/1 maddesinde ise adli tatile tabi olan dava ve işlerde, bu Kanunun tayin ettiği sürelerin bitmesi tatil zamanına rastlarsa, bu süreler ayrıca bir karara gerek olmaksızın adli tatilin bittiği günden itibaren bir hafta uzatılmış sayılacağı hususları düzenlenmiştir.Elektronik ortamda yapılacak tebligata ilişkin usul ve esasları düzenlemek amacıyla 06/12/2018 tarihinde Resmi Gazetede yayımlanarak 01/01/2019 tarihinde yürürlüğe giren Elektronik Tebligat Yönetmeliği’nin 9.maddenin 6. fıkrasına göre, elektronik yolla tebligat, muhatabın elektronik tebligat adresine ulaştığı tarihi izleyen beşinci günün sonunda yapılmış sayılır.Bu nedenle istinaf eden ...
 Şirketi vekilinin 08/09/2025 pzt tarihli istinaf dilekçesinin süresinde olduğu anlaşılmıştır.İstinaf dilekçesinde; çalınan aracın bulunarak davacıya teslim edildiğini,bununu üzerine davacı tarafça aracın değer kaybı ve araçta çalınan ekipman değerinin ıslahla talep edildiği,ancak ıslahın daha düşük değere ilişkin olduğu,talep edilmeyen araç değerine hükmedilmesinin yerinde olmadığını,alınan bilirkişi raporunda araçtaki değer kaybının 1.500,00 TL olduğunun belirlendiğini,bilirkişi raporunun hatalı ve eksik olduğunu,dava tarihinden itibaren faize hükmedilemeyeceğini, belirterek kararın kaldırılmasını talep etmiştir.6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre;Dava,içinde ekipmanlar olduğu iddia edilen aracın bakım ve onarım için davalı tarafa bırakıldığı sırada çalınması nedeniyle araç bedeli,ve ekipman bedelinin tahsili talebine ilişkindir.
 
@@ -96,6 +104,8 @@ Aracın davalılara ait serviste çalınmasından davalıların hukuki sorumlulu
 satıldığı belirtilerek,davacı taraf bu kez aradaki 4.000.00 TL değer kaybı ve araç bagajındaki 11.730,00 TL .yönünden ıslahla talebini değiştirmiştir.Bu doğrultuda araç bulunduğundan ve satıldığından, talep edilmeyen ve konusu kalmayan aracın hasarsız değerine hükmedilemeyeceği gözönüne alınarak,araç değer kaybı yönünden bilirkişi raporu alınmıştır.Son bilirkişi raporunda aracın değer kaybının 1.500 TL olduğunun belirlendiği,bu arada aracın değerinin de çalınma zamanında 20.500 TL olduğu,bu bedel yönünden davanın konusuz kalması nedeniyle davacı lehine bu tutar yönünden konusuz kalan talep açısından mahkemece vekalet ücreti verilmesi gerektiği gerekçeli kararda belirtilmiş,1.500 TL değer kaybının tahsilen,ayrıca ekipmanların araçta olduğunun ispatlanamadığından 11.730,00 TL'lık malzeme bedeli konusunda davanın reddine karar verilmiştir.Alınan bilirkişi raporu doğrultusunda 1.500 TL araç değer kaybı ve aracın bulunması nedeniyle araç bedeli yönünden dava konusuz kalmış ise de davalı tarafın davaya sebebiyet vermesi nedeniyle aracın çalınma tarihinde bilirkişi tarafından tespit edilen bedeli için davacı yararına vekalet ücretine hükmedilmesinde aykırılık bulunmamaktadır.Bu itibarla …
 
 ## Ankara BAM 35. HD 2026/74 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189652000)
 
 Davalı ...
 
@@ -113,6 +123,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1.
 
 ## Ankara BAM 35. HD 2026/52 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188798700)
+
 Davalı ...
 
 …
@@ -129,6 +141,8 @@ Tüm dosya kapsamından; olay tarihi olan 13/04/2021 günü saat 11:51 sıralar�
 kabulü ile 23.750,00TL hasar bedeli tazminatının davalıdan tahsili ile davacıya ödenmesine, fazlaya ilişkin taleplerin ise reddine karar verildiği ve söz konusu karara karşı davacı vekili tarafından yukarıda yazılı sebeplerle istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
 ## İstanbul BAM 3. HD 2025/3114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185030100)
 
 Davacı vekili dava dilekçesinde özetle; ... plaka no.lu ... X-3 marka aracın şirket adına kayıtlı olduğunu, aracı, şirket yetkilisi ...kullanmakta olup tatile çıkmadan önce aracın bakımı için davalı ile görüşüp 04.07.2022 tarihinde servise aracı bakım için bıraktığını ve yola çıkacağından aracın bakımının kusursuz olmasını talep ettiğini, davalı ...
 
@@ -153,6 +167,8 @@ Kaza sonrası araç fotoğrafları ve belgelerin de değerlendirildiği bilirki�
 
 ## Sakarya BAM 3. HD 2025/2325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186752400)
+
 Davalı vekili cevap dilekçesinde; müvekkilinin sorumluluk alanı içerisinde olan köprü ve otoyolların tamamında, trafik güvenliğinin sağlanması için yasaların kendisine yüklediği sorumlulukları eksiksiz bir biçimde yerine getirmekte olduğunu, müvekkilinin işlettiği köprü ve otoyolların hiçbir bölgesinde, trafik güvenliği için gerekli, aydınlatma, uyarıcı tabela vs gibi işaretlendirme eksiği bulunmadığını, ayrıca sorumluluk bölgelerinde rutin bir şekilde devriye kontrolü yapıldığını, Trafik Güvenliğini tehdit eden bir unsur tespit edilmesi halinde ise derhal müdahale edildiğini, kaza yerinin Bursa- Kuzey gişeleri olduğunu, gişe ve personel sayısının en yoğun olduğu bölge olduğunu, mevcut bölgede devriye görevi olmayan müvekkili şirket çalışanları ve güvenlik ekipleri ve otoyol trafik polisi her an hazır bulunmadığını, trafik güvenliğini tehlikeye düşürecek bir durum olması halinde derhal müdahale edilerek olumsuz durumun ortadan kaldırıldığını, kolluk kuvvetleri de bahsi geçen gişelerde her an hazır bulunmakta ve olaylara derhal müdahale ettiklerini, dolayısıyla müvekkilinin kusurundan bahsedilemeyeceğini, müvekkilinin işlettiği otoyolun tamamında herhangi bir drenaj sorunu
 bulunmayacağını, drenajın sağlıklı bir şekilde sağlanması için sürekli şekilde temizlik ve bakım işlemleri yapıldığını, özel sekans raporunun 4.sayfası incelendiğinde 14.03.2023 - 30.03.2023 tarihleri arasında ve kaza bölgesinde 16 defa temizlik ve bakım işlemi yapıldığını, ayrıca otoyolun çeşitli bölgelerinde bulunan elektronik tabelalar ile araç sürücülerinin sürekli şekilde uyarıldığını, müvekkili şirket, Uygulama Sözleşmesine uygun olarak her 4 (dört) saatte bir Otoyol'da devriye faaliyeti yürüttüğünü, devriye ekipleri, devriye turları sırasında tespit ettikleri ya da 161 Otoyol Çağrı Merkezi'ne bildirilen kazalara ve sair olaylara müdahale edildiğini, 07... plakalı araç sürücüsü, olay günü 10:32'de km12\*4'da bulunan Altınova gişelerinden otoyola giriş yaptığını, kazanın ise 11:17'de km78\*'da olduğunu, aracın 66 km yolu, 45 dakikada kat ettiğini, dolayısıyla aracın hızının ortalama 88 km/saat olduğunu, hava yağışlı olduğundan aracın hız sınırı üzerinde seyrettiğinin açık olduğunu, müvekkili şirketin sorumluluk alanı içerisindeki otoyolu kullanıma hazır halde bulundurmak için gerekli takip ve onarımları yaptığını, müvekkil şirketin fiili ve zarar arasında illiyet bağı
 bulunmadığı gibi haksız filin hukuka aykırılık ve kusur unsurları gerçekleşmediğini, dava dilekçesi ekinde sunulan belgelerde aracın onarım bedeli olarak 112.454,00.-TL tespit edildiğini, bu bedelin afaki ve fahiş derecede yüksek olup değer tespiti tahakkuk ettirilirken hangi kıstasların kullanılmış olduğu açık ve denetime elverişli şekilde açıklandığını, öncelikli olarak değişen parçaların ve işçilik ücretlerinin piyasadaki emsal fiyatları araştırılması gerektiğini, ayrıca araçtaki onarımın tüm sebebinin de dava konusu kaza olup/olmadığı belirli olmadığını, davacı tarafta olup, bu hususun da kesin bir şekilde ispatlanması gerektiğini, açılan davanın reddine karar verilmesini talep etmiştir.
@@ -170,6 +186,8 @@ fatura ve servis yazılarına istinaden makul onarım süresi belirlenerek hesap
 
 ## Sakarya BAM 7. HD 2025/2108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186753800)
+
 Davalı Öztorun Oto Servis ve Ticaret Ltd. Şti. vekili cevap dilekçesinde özetle; dava dilekçesinde, aracın park halinde iken sağ ön kapısına başka bir aracın çarptığı belirtilmekte olup, bu hususun …
 
 …
@@ -183,6 +201,8 @@ Bu durumda, alıcı seçimlik haklardan yalnız birini kullanabileceğine göre,
 
 ## İstanbul BAM 13. HD 2025/2067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187040500)
+
 Standart dışı olarak elektrik kablo tesisatının yapılması sonrası arıza uyarılarının devamlılık arz ettiğinin dosyaya sunulmuş olan iş emri kayıtları ile de sabit olduğunu, dolayısıyla, bilirkişi raporunda yer alan taşıtın römork sistemi bağlı değilken ikaz verdiği, bu durumun sistem elemanlarında uygun olmayan sinyal alındığına ve sinyal alınamadığına delalet ettiği, römork ile de aynı sorunun devam ettiği tespitlerinin söz konusu arızanın gizli ayıp niteliğinde olduğunu ispatlar nitelikte olmadığını, ancak Yerel mahkeme tarafından bilirkişi raporundaki araca sonradan çeki demiri takılmasının ESP sisteminde güncelleme gerektirdiği, ESP kontrol ünitesinin TSA fonksiyonu içerecek şekilde değişiminin yapılması gerektiği yani bu sistem güncellenmediği için sorunun ortaya çıktığı yönündeki tespitlerinin aksine araca çeki demiri ve römork takılmasının araçta arızaya sebep olmadığı yönünde hatalı bir sonuca ulaşıldığını;
 İstinaf Mahkemesi’nin kaldırma kararından sonra alınan bilirkişi raporu ve Yerel Mahkeme kararında davacı tarafından ilave edilen tesisatın (araca sonradan takılan çeki demirinin) sökülmesi ile hatanın giderilip giderilmeyeceği ve aracın davacı tarafından kullanıldığı sürenin araçta meydana getirdiği değer kaybı hususunda bir belirleme de yapılmadığını ve eksik hüküm kurulduğunu, TBK’nin 229. maddesinin “Satış sözleşmesinden dönen alıcı, satılanı, ondan elde ettiği yararları ile birlikte satıcıya geri vermekle yükümlüdür.” hükmünü amir olduğunu, davayı kabul etmemek kaydıyla; bu iade süresi zarfında davacı yanca kullanılmış araçta değer kaybı olduğunun kuşkusuz olduğunu, işbu sebeple aksi durumun davacı lehine sebepsiz zenginleşme teşkil edeceğinin nazara alınmak suretiyle davacı tarafın davaya konu aracı kullandığı süre içinde araçta meydana gelen değer kaybının tespit edilerek bu bedelin müvekkili şirkete iadesi gerektiğini, bu doğrultuda, eksik hüküm kuran Yerel Mahkeme kararının kaldırılmasına karar verilmesini talep ettiklerini; Ayrıca bilirkişi raporunda, davaya konu .. plaka numaralı, ...marka, ...
 
@@ -191,6 +211,8 @@ Standart dışı olarak elektrik kablo tesisatının yapılması sonrası arıza
 Davalıların istinaf başvurularının 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/2016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185031700)
 
 Davacı vekili Asliye Hukuk Mahkemesi'ne hitaben sunduğu dava dilekçesinde özetle; davalı şirketin maliki, diğer davalının da sürücüsü bulunduğu ... plaka sayılı kamyonet ile vekil edeni şirkete ait ... plaka sayılı ambulansın çarpışması neticesinde meydana gelen ve maddi hasarla sonuçlanan 14/06/2016 günlü trafik kazasının oluşumunda, davalı araç sürücüsü ... ...'nin tam kusurlu olduğunu, müvekkilinin söz konusu kazada hasarlanan aracı nedeniyle oluşan maddi zararlarının karşılanması amacıyla davalı tarafa ait aracın ZMM sigortacısı bulunan ...
 
@@ -204,6 +226,8 @@ müteselsilen tahsili ile davacı tarafa ödenmesine karar verilmiştir.Karara k
 1/... Anadolu 8. Asliye Ticaret Mahkemesi'nin 09/11/2021, 2020/200 Esas 2021/832 Karar sayılı kararına yönelik olarak davalılar vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2025/1978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168275200)
 
 İlk derece mahkemesince, davanın kabulüne karar verilmiştir.
 

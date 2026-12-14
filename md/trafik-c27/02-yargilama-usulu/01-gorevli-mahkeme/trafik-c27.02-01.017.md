@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/1781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695328000)
+
 Kaza sonrası müvekkil şirkete ait otel yetkililerinin konu ile bizzat ilgilendiğini, davacının uğradığı tüm zararı telafi etmek için gereken ne varsa yaptıklarını, toplamda 38.005,46 TL fatura düzenlendiğini ve fatura bedelinin ödendiğini, davacının kısa bir süre için kullanmış olduğu bu araç için talep etmiş olduğu kira bedelinin fahiş olduğunu, müvekkilin, araçtaki zararın tamamını gidererek üzerine düşen sorumluluğu yerine getirdiğini, davacı, kaza sonrası aracı vakit kaybetmeden servise vermek yerine 3 gün beklediğini, 2 kök ve 1 ek raporda da davacının kiraladığı aracın bedeline ilişkin incelemelerin eksik ve yetersiz yapılmış olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.HMK'nın 1.maddesine göre göreve ilişkin kurallar, kamu düzenindendir.
 HMK'nın 114/1-c bendi ile mahkemenin görevli olması dava şartı olarak kabul edilmiş olup 115/1. maddesine göre de mahkeme dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır.Davacı sigortacı, zmss kapsamında hasar gören araç Kasko sigortacısına sigorta bedelini ödedikten sonra davalı sürücü ...'un kazadan sonra olay yerini terk etmesi nedeniyle ağır kusurlu olduğunu ve hasarın poliçe kapsamında olmadığını iddia ederek kendi sigortacısına karşı eldeki davayı açmıştır.28.11.2013 tarihli Resmî Gazetede yayımlanan ve 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun (TKHK) 2. maddesinde Kanunun kapsamı “Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar” şeklinde açıklanmıştır.
 
@@ -64,6 +66,8 @@ Konya .... Asliye Ticaret Mahkemesince; taraflar arasındaki uyuşmazlığın TT
 
 ## İzmir BAM 20. HD 2021/1409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719594400)
+
 Davalı ... vekili cevap dilekçesinde özetle; açılan davanın müvekkili yönünden husumet nedeniyle dava şartı yokluğu sebebiyle reddedilmesi gerektiğini, davaya konu olayın 02/09/2018 tarihinde davacının maliki olduğu ... plakalı aracın park halindeyken müvekkili şirket tarafından ... ’ye kiralamış olduğunu ve bu şirketin de sevk ve idaresini ...’a vermiş olduğu ... plakalı aracın çarpması sonucu meydana geldiğini, müvekkilinin ... plakalı aracı 2017/08/17 sözleşme numaralı Operasyonel Filo Şoförsüz Araç Edindirme Hizmet Alımına Ait Sözleşme ile ... ’ye kiraladığını, eksiksiz olarak aracı teslim ettiğini, dava konusu olayda müvekkili şirketin herhangi bir sorumluluğu bulunmadığını, ayrıca söz konusu davada maddi hasardan kaynaklı bir tazminat istenebilmesi için kusur oranlarının belirlenmesi gerektiğini, bilirkişilerce yapılacak incelemede kusurlu tarafın davalı olduğunun tespiti halinde de müvekkili şirketin herhangi bir sorumluluğu bulunmadığını, yine maddi hasarın hesaplanabilmesi için de aracın mevcut hasarının tespiti ve kaza sebebiyle oluşan hasarın piyasa rayiç değerlerini etkileyecek unsurlarının bulunup bulunmadığının tespiti ve araçta oluşan değer kaybının da ispatlanması
 gerektiğini, davanın açıklanan nedenlerle reddine, yargılama gideri ve vekalet ücretinin davacıya yüklenmesine karar verilmesini dava ve talep ettiği görülmüştür.
 
@@ -85,6 +89,8 @@ Her ne kadar davalı ... tarafından kaza tarihinden önce ... plaka sayılı ar
 sıfatının devam edip etmediği hususlarının tespiti gerektiği; ancak davalı ... ile dava dışı ... 'nin ticari defter ve kayıtları üzerinde inceleme yapılarak rapor düzenlenmesi için Gaziantep 2. Asliye Ticaret Mahkemesine talimat yazıldığı, davalı ... tarafından ticari defter ve kayıtların incelenmesine imkanı sağlanmadığı gibi bu iddialarını kanıtlayacak başkaca bilgi ve belgenin de dosyaya sunulmadığı ve davalı ... tarafından dava konusu aracın uzun süreli olarak kiraya verildiği iddiası ispatlanamadığından mahkemece işleten sıfatının devam ettiği kabul edilerek husumet itirazının yerinde görülmemesinde hukuka aykırı bir yön bulunmadığı ve sigortalı araç sürücüsünün tam kusurlu olarak neden olduğu trafik kazasından kaynaklı hasar bedeli ve ikame araç bedelinden sorumlu olduğu anlaşılmaktadır.
 
 ## İstanbul BAM 40. HD 2021/1394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699312400)
 
 Dava, trafik kazasından kaynaklanan değer kaybı tazminatı istemine ilişkindir.
 
@@ -126,6 +132,8 @@ Davalı ... vekilinin istinaf talebinin kabulü ile Ankara 14. Asliye Ticaret Ma
 
 ## İstanbul BAM 9. HD 2021/897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656106700)
+
 HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonucunda:İlk Derece Mahkemesince "Mahkememizde görülmekte olan iş bu davanın daha önce İstanbul Anadolu 5. Asliye Ticaret mahkemesinde açılmış olduğu dosya taraflarının ve dava konusunun aynı olduğu, İstanbul Anadolu 5 Asliye Ticaret Mahkemesinin 2014/1069 Esas 2019/1245 karar sayılı dosyasının derdest olduğun sırada 05/11/2019 tarihinde mahkememiz dava dosyasının açıldığı anlaşıldığı" gerekçesiyle derdestlik dava şartı bulunmadığından davanın usulden reddine karar verilmiştir. 6100 sayılı HMK'nın 114/1-ı bendiyle "aynı davanın daha önceden açılmış ve halen görülmekte olmaması" dava şartı olarak kabul edilmiştir. Aynı Yasa'nın 115/1 ve 2. maddelerine göre "Mahkeme dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştırır. Taraflarda dava şartı noksanlığını her zaman ileri sürebilirler.
 Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir." Derdest davadan söz edilebilmesi için, o davanın daha önce aynı veya başka bir mahkemede açılmış ve görülmekte olması, görülmekte olan dava ile yeni davanın aynı dava olması, başka bir anlatımla her iki davanın taraflarının, konusunun ve dava sebeplerinin aynı olması zorunludur. Bu koşullardan herhangi biri mevcut değilse, derdest bir davanın varlığından söz edilemez. Somut olayda, eldeki davanın açılmasından önce İstanbul Anadolu 5. Asliye Ticaret Mahkemesinin 2014/1069 Esas sayılı dava, aynı kazaya ilişkin olarak aynı davacılar tarafından aynı davalıya karşı açılmışsa da davanın konusunun zorunlu trafik sigortası kapsamında destekten yoksun kalma tazminatına ilişkin olduğu, davada bir kez ıslah yapıldığından sonraki tarihli bilirkişi raporunda daha yüksek destekten yoksun kalma tazminatı belirlenmesi üzerine 2.kez ıslah yapılamayacağından oluşan fark için eldeki davanın destekten yoksun kalma tazminatı istemi ile ek dava olarak açıldığı ve davanın ilk dava dosyası ile birleştirilmesinin talep edildiği anlaşılmaktadır.
 
@@ -134,6 +142,8 @@ Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine ka
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2021/687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648803400)
 
 Davacı vekili; Müvekkilinin eşi ...'nın kendisinin sevk ve idaresindeki ...plakalı motorsikleti ile ... idaresindeki tescilsiz motosikletin çarpışması sonucunda ...A'nın yaşamının yitirdiğini, eşini kaybeden müvekkilinin desteğinden yoksun kaldığını, karşı sürücü ...'ın kullandığı tescilsiz plakasız motosikletin kusurundan dolayı ödenmesi gereken tazminat miktarının muhatabının ... olduğunu, dava öncesinde ...na müracaat edildiğini 20/06/2011 tarihinde 4,539 TL kısmi tazminat alındığını, bunun müvekkilinin zararının ve mağduriyetinin karşılamayacağını bu nedenle şimdilik 200 TL destekten yoksun kalma tazminatının davalıya müracaat tarihiden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini istemiştir.Davalı vekili; Davalının müvekkili ...na müracaat ettiğini, müracaat neticesinde davacı tarafa 20/06/2011 tarihinde 4,539 TL ödeme yapıldığını, tazminat ödemesine istinaden ilgili ibranamenin davacı tarafından imzalandığını, 2918 sayılı K.T.K'nun 109. maddesi uyarınca iki yıllık zamanlaşımı süresi içinde açılmayan davanın reddini istemiştir.
 
@@ -152,6 +162,8 @@ başvurusunun yukarıda açıklanan nedenlerle HMK m. 353/1-b/1 uyarınca esasta
 Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2021/304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654179400) ⚠ Bedesten künyesindeki karar tarihi (12.04.2021) metindeki hüküm tarihiyle (15.04.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ... ve ... vekili cevap dilekçesinde özetle; müvekkillerinin ve davacının ikametgahının Demirci ilçesinde bulunduğunu, kazanın Demirci ilçesinde meydana geldiğini, davanın Demirci Mahkemelerinde açılması gerektiğini, yetki itirazında bulunduklarını, davacının müvekkillerinin kusuru ile zararını ispatlaması gerektiğini, davacının maluliyeti ile kusur durumunun ATK tarafından tespiti gerektiğini, davaya konu kazanın dava dışı sürücünün kusuru ile meydana geldiğini, ayrıca davacının koruyucu ekipman kullanmaması nedeniyle meydana gelen zararın artışına sebebiyet verdiğini, müterafik kusurun değerlendirilmesi gerektiğini, talep edilen faizin ve başlangıç tarihinin yasaya aykırı olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -173,6 +185,8 @@ Hal böyle olunca; Merkez veya şubenin veya sigorta sözleşmesini yapan acente
 
 ## İstanbul BAM 40. HD 2021/118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640912600)
+
 Dava, trafik kazasından kaynaklanan manevi tazminat istemine ilişkindir.
 
 …
@@ -183,6 +197,8 @@ Dava konusu uyuşmazlık; İMSS sigortacısı davalı ... Sigorta AŞ yönünden
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/3'üncü maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/78 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631660200)
 
 Dava, yaralamalı trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 

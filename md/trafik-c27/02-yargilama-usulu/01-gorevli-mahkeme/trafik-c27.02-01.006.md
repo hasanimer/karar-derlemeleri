@@ -38,6 +38,8 @@ Antalya 2. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 27/05/2025
 
 ## İstanbul BAM 37. HD 2026/558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202636700)
+
 Dava, Tazminat (Haksız Fiilden Kaynaklanan) talebine ilişkindir.
 
 Bakırköy 19.Asliye Hukuk Mahkemesince,"... Yargıtay 19. Hukuk Dairesinin 2016/12336 - 2017/6650 E - K sayılı ilamında da işaret edildiği üzere (benzer mahiyette Ankara Bölge Adliye Mahkemesi 35. Hukuk Dairesinin 2025/87 - 209 E -K sayılı ilamı, İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 2022/2250 - 2023/633 E - K sayılı ilamı) dava konusu aracın ticari (taksi) nitelikte bulunması, davalılardan bir tanesinin şirket olması birlikte değerlendirildiğinde eldeki uyuşmazlığın nisbi ticari dava niteliğinde bulunduğu, nisbi ticari davalarda ise görevli mahkeme asliye ticaret mahkemesi olduğundan eldeki uyuşmazlıkta Mahkememiz nezdinde görev dava şartı gerçekleşmediğinden davanını usulden reddine ilişkin aşağıdaki şekilde karar verilmiştir..." gerekçesiyle görevsizlik kararı verilmiştir.
@@ -68,9 +70,13 @@ HMK’nin 353/1-b-1 maddesi gereğince istinaf başvurusunun esastan reddine …
 
 ## Adana BAM 4. HD 2026/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195750800) ⚠ Bedesten künyesindeki karar tarihi (26.02.2026) metindeki hüküm tarihiyle (02.03.2026) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Somut olayda, davalı ...'in maliki olduğu, dava dışı ...'in sürücüsü olduğu ... plakalı araç ile davacı sigortalısına ait ... plakalı araç arasında maddi hasarlı trafik kazası meydana geldiği, ... plakalı aracın ... numaralı sigorta poliçesi ile davacı ... Sigorta A.Ş.'ne sigortalı olduğu, ....Genel İcra Dairesinin 2024/44115 E. Sayılı dosyasında 3. kişiye yapılan ödemenin rücuen tazmini için icra takibi başlatıldığı, davalının borca itirazı üzerine takibin durdurulmasına karar verilmesi nedeniyle eldeki itirazın iptali davasının açıldığı, davaya konu ... plakalı aracın trafik tescil kayıtlarına göre "Hususi Kullanım" amacıyla kullanıldığının belirtildiği ve poliçenin ruhsat bilgileri doğrultusunda düzenlendiği, davacı ile davalı arasında tüketici ilişkisi bulunduğu anlaşılmakla uyuşmazlığın tüketici mahkemesince çözümlenmesi gerektiği kanaatine varılmıştır.
 
 ## Ankara BAM 26. HD 2026/497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203337900)
 
 Davacı vekili, 23.05.2024 tarihinde davalının sürücüsü ve işleteni olduğu ... plakalı araç ile davacıya ait ... plakalı araca çarpması sonucunda davacıya ait araçta hasar meydana geldiğini, kazanın meydana gelmesinde davalının tam kusurlu olduğunu, aracın hasar görmesi ve tamirde kaldığı süre boyunca kullanılamaması nedeniyle araç mahrumiyet zararı oluştuğunu, davanın belirsiz alacak davası olarak açıldığını belirterek 100,00 TL araç mahrumiyet zararının 23.05.2024 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsili ile davacıya ödenmesine karar verilmesini istemiştir.
 
@@ -90,6 +96,8 @@ Bu itibarla, görevli mahkeme olan ticaret mahkemesine dosya gönderilmeden önc
 Davacı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2026/474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199366600)
 
 Dava trafik kazası nedeniyle tazminat talebine ilişkindir.
 
@@ -111,6 +119,8 @@ HMK'nın genel yetkiyi düzenleyen 6. maddesininin birinci fıkrasına göre; "G
 
 ## İstanbul BAM 9. HD 2026/311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195562600)
+
 Aynı Yasa'nın 115/1. maddesine göre de mahkemenin dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştıracağı düzenlenmiştir. 6335 sayılı Kanun'un 2. maddesi ile değişik 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır. TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.TTK' nın 11/1. maddesine göre, Ticari işletme, esnaf işletmesi için öngörülen sınırı aşan düzeyde gelir sağlamayı hedef tutan faaliyetlerin devamlı ve bağımsız şekilde yürütüldüğü işletmedir. TTK' nın 12/1. maddesinde tacir tanımına yer verilerek "Bir ticari işletmeyi, kısmen de olsa, kendi adına işleten kişi "tacir olarak tanımlanmıştır. TTK'nın 15/1.maddesinde de esnaf tanımı yapılmıştır.
 Buna göre "İster gezici olsun ister bir dükkânda veya bir sokağın belirli yerlerinde sabit bulunsun, ekonomik faaliyeti sermayesinden fazla bedenî çalışmasına dayanan ve geliri 11 inci maddenin ikinci fıkrası uyarınca çıkarılacak kararnamede gösterilen sınırı aşmayan ve sanat veya ticaretle uğraşan kişi esnaftır.". 21/06/2005 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 5362 sayılı Esnaf ve Sanatkârlar Meslek Kuruluşları Kanunu’nun 3.maddesinde ise esnaf ve sanatkâr " ister gezici ister sabit bir mekânda bulunsun, Esnaf ve Sanatkâr ile Tacir ve Sanayiciyi Belirleme Koordinasyon Kurulunca belirlenen esnaf ve sanatkâr meslek kollarına dâhil olup, ekonomik faaliyetini sermayesi ile birlikte bedenî çalışmasına dayandıran ve kazancı tacir veya sanayici niteliğini kazandırmayacak miktarda olan, basit usulde vergilendirilenler ve işletme hesabı esasına göre deftere tabi olanlar ile vergiden muaf bulunan meslek ve sanat sahibi kimseler" olarak açıklanmıştır.Somut uyuşmazlıkta; davacı, kaza nedeniyle aracı hasar gördüğünden kazanç kaybı ve değer kaybı talebiyle eldeki davayı açmıştır.
 
@@ -123,6 +133,8 @@ Davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar 
 
 ## İstanbul BAM 9. HD 2026/231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191840200)
+
 Hastanesinde yaptığı 73.014,17 TL tedavi giderinden müvekkil Kurumun sorumlu olmadığı tespit edilmesine" rağmen Mahkemece verilen 04.02.2025 tarih, 2024/109 E.-2025/82K. sayılı kararla, bilirkişi raporuyla Kurumun sorumlu olmadığı tespit edilen 73.014,17 TL tedavi giderine yönelik olarak müvekkili Kurumun icra takibine yönelik itirazlarının kaldırılarak anılan tedavi giderlerinin yasal faiziyle birlikte Kurumdan tahsiline karar verilmesinin haksız,dosya kapsamına, 28.06.2024 tarihli bilirkişi raporuna ve yasaya aykırı olup İstanbul 11.Asliye Ticaret Mahkemesinin anılan kararının kaldırılmasına, davanın müvekkili Kurum yönünden reddine karar verilmesini talep ettiklerini, 28.06.2024 tarihli doktor bilirkişi raporunda, davaya konu 73.014,17 TL tedavi giderinden müvekkili Kurumun sorumlu olmadığı tespit edildiğinden, anılan rapora açıkca aykırı olan İstanbul 11.Asliye Ticaret Mahkemesinin 04.02.2025 tarih, 2024/109 E.-2025/82K. sayılı, 73.014,17 TL tedavi giderinin müvekkili Kurumdan tahsiline yönelik kararının kaldırılması gerektiğini belirterek istinaf yasa yoluna başvurmuştur.Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık
 konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Mahkemece ilk verilen hükmün istinaf edilmesi üzerine Dairemizin 18/01/2024 tarih, 2021/1810 Esas ve 2024/60 Karar sayılı kararı ile " ...Davanın, KTK'nın 98. maddesine dayalı olarak tedavi giderlerinin ödenmesi talebi ile davalı ... aleyhine açılmış olması nedeni ile 7036 sayılı Kanunun 4. maddesinde düzenlenen başvuru koşulu somut uyuşmazlıkta uygulanamayacağından kuruma başvuru yapılmadığına ilişkin istinaf talebi yerinde görülmemiştir...
 
@@ -131,6 +143,8 @@ konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sın�
 Davacı vekili ile davalı ... Başkanlığı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2026/123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190262100)
 
 Davacı vekili; müteveffa ... tarafından kullanılan müvekkilleri adına kayıtlı araçta yolcu olarak kaza yapmıştığını, kaza neticesinde müvekkilinin sağ kolunda kırık olduğunu, müvekkilinin devamlı kontrollere gittiğini, müvekkilin maluliyetinin devam ettiğini, sağ el ve kolunu tam olarak kullanamadığını, müvekkilinin bu süreçte bakıma muhtaç olduğunu, müvekkilinin uğramış olduğu maddi zararların karşılanması için sigorta şirketine başvuru yapıldığını ama herhangi bir ödeme yapılmadığını, davalılara karşı zorunlu arabuluculuk başvurusunda bulunulduğunu, davalılar ile anlaşma sağlanamaması üzerine eldeki davanın açıldığını, gerçekleşen kaza sebebi ile aracın ... şirketine ait olması ve uzun süreli kiralama ile ...'ın kaza tarihinde sigortalı olarak çalıştığı diğer davalı aracı işleten sıfatına haiz olabileceğinden ... şirketinin de maddi ve manevi zararın giderilmesinden sorumlu olduğunu, müvekkili lehine 100,00 TL geçici iş göremezlik, 100,00 TL kalıcı iş göremezlik tazminatı, 200 TL değer kaybı ve 200 TL ikame araç bedeli olmak üzere, fazlaya dair hakları saklı kalmak kaydıyla 600,00 TL maddi tazminatı olmak üzere fazlaya dair hakları saklı kalmak kaydıyla toplam 600,00 TL maddi
 tazminatın haksız eylemin gerçekleştiği ... tarihinden itibaren avans faizi işletilerek davalı sigorta şirketinden poliçe teminat limiti ile sınırlı olmak üzere davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -152,6 +166,8 @@ Dava tarihi itibariyle yürürlükte bulunan 6102 sayılı Türk Ticaret Kanunu'
 1-)Davalı ...A.Ş vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2026/69 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190693300)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

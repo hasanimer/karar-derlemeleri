@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2008/4421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870374600)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araca, davalıların malik, sürücü ve zorunlu mali sorumluluk sigortacısı oldukları aracın tam kusurlu çarpması sonucu hasar meydana geldiğini belirterek, sigortalısına ödediği 6.107.31 YTL’nin ödeme gününden itibaren işleyecek yasal faiziyle birlikte davalılardan (davalı ... poliçe limitinden sorumlu olmak üzere) müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ..., duruşmaya gelmemiş ve cevap vermemiştir.
@@ -35,6 +37,8 @@ Davalı ..., duruşmaya gelmemiş ve cevap vermemiştir.
 SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle, davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2008/4172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873448200)
 
 Davalı ... ... ve Kaplıca Fizik Tedavi ve Reh.
 
@@ -58,6 +62,8 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle kararın davacılar,
 
 ## Yargıtay 17. HD 2008/3725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872300000)
+
 Davacı vekili, davalıların ilgilisi bulunduğu aracın müvekkili şirkete kasko sigortalı araçta hasara neden olduğunu ve hasar bedelinin sigortalılarına ödendiğini açıklayarak, bakiye 5.750,00.YTL.tazminatın ödeme tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... vekili,davanın reddini istemiş,diğer davalı cevap vermemiştir.
@@ -71,6 +77,8 @@ Buna göre mahkemece davacının davalı aracının trafik sigortasını temin e
 SONUÇ; Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile davalı ... yönünden verilen hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2008/2292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16708200)
 
 Davacılar vekili, müvekkillerinden V... ve G....’ın çocukları, diğerlerinin kardeşi olan H.... N..’un, davalılardan M..... S...’in sürücüsü, davalı İ..
 
@@ -88,6 +96,8 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacılar vekili il
 
 ## Yargıtay 17. HD 2008/1945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870354200)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen hasar bedelinin sigortalıya ödendiğini belirterek 1.383.00.YTL'sı tazminatın ödeme tarihinden işleyecek avans faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... Sigorta A.Ş vekili kazanın meydana geldiği yerin karayolu olmadığı bu nedenle poliçe kapsamında bulunmadığını davanın reddini savunmuştur.
@@ -101,6 +111,8 @@ Kabule göre de;2918 sayılı Karayolları Trafik Kanunu'nun 99/1.maddesine gör
 SONUÇ;Yukarıda 1 ve 2 nolu bentte açıklanan nedenlerle davalı ... şirketinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davalı ... Şirketine geri verilmesine 15.4.2008 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2008/1227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870900100)
 
 Davacı vekili, müvekkiline kasko sigortalı ... plaka sayılı aracın, davalılardan ... ’nın maliki ve sürücüsü, ...'nin trafik sigortalısı, ... plaka sayılı aracın karışmış olduğu trafik kazası sonucu hasarlandığını belirtip, sigortalıya ödenen 2.775.000.000 TL tazminatın 09.05.2004 ödeme tarihinden itibaren işleyecek reeskont faizi ile birlikte davalılardan (sigorta şirketi açısından poliçe teminatı ile sınırlı olmak ve fazlaya dair hakları kalmak kaydı ile ) müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -122,6 +134,8 @@ SONUÇ:Yukarıda l nolu bentte açıklanan nedenlerle davalı ... vekilinin sair
 
 ## Yargıtay 17. HD 2008/1172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869963300)
+
 Davacı vekili müvekkili şirkete kasko sigortalı araçta meydana gelen 1.199.00YTL hasar bedelinin sigortalıya ödendiğini belirterek bu meblağın ödeme tarihinden işleyecek reeskont faizi ile davalı ... poliçe limitiyle sorumlu olmak üzere davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... AŞ. vekili hasar bedelinin davacı şirkete 8.12.2004 tarihinde havale edildiğini ancak davacı şirketin hesabından tekrar kendilerine iade edildiğini, borcu ödemekle mütemerrit olmaktan kurtulduklarını, bu nedenle faiz istenemeyeceğini, dava açılmasına sebebiyet vermediklerinden yargılama giderleriyle sorumlu tutulamayacaklarını, belirterek davanın reddini istemiştir.
@@ -140,6 +154,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... AŞ. vekilini
 
 ## Yargıtay 17. HD 2007/3376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871508000)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araca davalıların maliki ve zorunlu mali mesuliyet sigortacısı oldukları aracın çarparak hasara sebep olduğunu sigortasına ödediği 1.011.00.YTL'nin yasal faizi ile birlikte tahsili için başlatılan ilamsız icra takibinin davalıların itirazları sonucu durduğunu belirterek itirazın iptaliyle takibin devamına karar verilmesini talep etmiştir.
 
 Davalı ...Su ve Gıda San.tic.A.Ş duruşmaya gelmediği gibi davaya cevap da vermemiştir.
@@ -155,6 +171,8 @@ Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna göre davanın k
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenle davalı ... Su ve Gıda San.Tic.A.Ş vekilinin tüm temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hüküm fıkrasının 1. parağrafındaki "... takibin devamına" kelimesinden sonra "Ancak davalı ... Sigorta A.Ş yönünden asıl alacağa takip tarihinden itibaren yasal faiz yürütülmesine işlemiş faiz talebinin reddine " tümcesinin ilavesine ve hükmün bu şekilde düzeltilerek ONANMASINA …
 
 ## Yargıtay 17. HD 2007/3327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872624600)
 
 Davacı vekili müvekkiline ait araçta meydana gelen 3.424.00YTL hasar bedeli, 500.00YTL araç mahrumiyet gideri, 4.500YTL değer kaybı, 490.00YTL aracın bir sonraki kasko sigortasına yapılacak fazla ödeme bedeli olmak üzere toplam 8.913.00YTL tazminatın sigorta şirketi poliçe limiti ile sınırlı olmak üzere davalılardan olay tarihinden işleyecek reeskont faizi ile birlikte müşterek ve müteselsilen tahsilini talep etmiştir.
 
@@ -174,6 +192,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... vekilinin tü
 
 ## Yargıtay 17. HD 2007/1685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16007100)
+
 Davalı A.. Oyak Sigorta A.Ş.vekili kazada birden fazla araç hasar gördüğünden garamet hesabı yapılması gerektiğinden 2 yıllık zamanaşımı süresinin beklenmesini, temerrüd oluşmadığından reeskont faizi talebinin uygun olmadığını bildirmiş, dava açılmasına sebebiyet verilmediğinden faiz, masraf ve vekalet ücreti yönünden davanın reddini talep etmiştir.
 
 …
@@ -188,6 +208,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenler ile davalı A.. Oyak Sigor
 
 ## Yargıtay 17. HD 2007/1607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870875900) ⚠ Bedesten künyesindeki karar tarihi (11.05.2007) metindeki hüküm tarihiyle (10.05.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekili, davalıların işleteni, sürücüsü ve sigortacısı oldukları aracın müvekkili şirkete kasko sigortalı araçta trafik kazası sonucunda hasar meydana getirdiğini, davalı sürücünün kusurlu olduğunu, hasar bedelinin sigortalılarına ödenmiş olması nedeniyle, 6.300.000.000.TL.nin ödeme tarihinden itibaren avans faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... vekili, kusur durumunun mahkemece belirlenmesini ve KTK.nun 96.maddesinin uygulanmasını, davalı ... A.Ş.vekili, kusur durumu, hasar miktarı ve istenen faizi kabul etmediklerini, davalı ... ise, davayı kabul etmediğini savunarak davanın reddini istemişlerdir.
@@ -201,6 +223,8 @@ Mahkemece,toplanan deliller ve benimsenen bilirkişi raporuna göre,davanın kab
 SONUÇ: Yukarıda (1) nolu bentte yazılı nedenlerle davalı ... vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte yazılı nedenlerle, temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz edene geri verilmesine 10.5.2007 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2007/1372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16012400)
 
 Davacılar vekili, davalılardan ... 'e ait U... ... 'ın sevk ve idaresindeki 07 ..7802 plakalı aracıyla, müvekkillerinden Başkent Üniversitesi'ne ait 07 .. 4948 plakalı araç ile diğer davacı ... .'na ait 34 ..
 

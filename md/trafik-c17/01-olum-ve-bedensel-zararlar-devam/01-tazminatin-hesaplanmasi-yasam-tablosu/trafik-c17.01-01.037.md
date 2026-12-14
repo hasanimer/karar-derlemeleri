@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/1009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664228000)
+
 Dava, yaralamalı trafik kazası, sürekli işgöremezlik tazminatı ve sürekli işgöremezlik nedeni ile bakıcı gideri istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -38,6 +40,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2021/983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670564400)
+
 Çünkü Türk aile sisteminde desteğin geliri aile bireyleri tarafından birlikte paylaşılmakta, aile bireyleri arttıkça gelirden alınacak pay düşmekte, aile bireyi azaldıkça da gelirden alınacak pay yükselmektedir.
 Ana ve babadan birinin destekten çıkması ile payı diğerine aktarılmalı, ana ve baba ile çocukların tamamının destekten çıkması durumunda ise yine çocuksuz eş gibi desteğe 2 pay, eşe 2 pay esasına göre %50 pay desteğe, %50 pay eşe verilerek varsayıma dayalı biçimde gelir paylaştırılarak tazminat bu ilkelere göre hesaplanmalıdır.Somut uyuşmazlıkta dosyaya eklenen nüfus kaydının incelenmesinde; ölen destek ...'ın annesi ... sağ olduğu, babası ...'ın ise 20/01/2018 günü vefat ettiği, eşi ...'ın sağ olduğu, adı geçen desteğin ölüm tarihi itibarıyla sağ olan kızı ...'ın 42, oğlu ...'ın 38, diğer oğlu ...'ın ise 36 yaşında oldukları; yukarıda açıklanan ilkeler ışığında destek alacaklısı olarak davacı ... dışında, ölen desteğin anne ve babası ... ile ...'ın olduğu; hükme esas alınan aktüerya uzmanı bilirkişi raporunda ise raporun düzenlendiği tarihte sağ olan ölen desteğin babası ... ile halen sağ olan annesi ... için pay ayrılmadığı anlaşılmakta ise de, davalı ... şirketinin teminat limiti ile davacı lehine hükmolunan miktar karşılaştırıldığında, 21/10/2018 günü ölen ... ile ... için hesaplanması gereken bilinen destek miktarının teminat limitini aşma olasılığı bulunmadığı
 anlaşıldığından, davalı ... vekilinin bu konulara yönelen istinaf nedenleri yerinde görülmemiştir.Davalı işleten ...
@@ -48,6 +52,8 @@ Ticaret Limited Şirketine ait ... plaka sayılı kamyonun Zorunlu Mali Sorumlul
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesi kararına karşı yapılan istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658533000)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -84,6 +90,8 @@ dair yine belirli hastaneler, rehabilitasyon merkezleri yada ortez protez üreti
 Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655050900)
 
 İhtisas Kurulu Başkanlığı'nın 30/01/2017 tarihli raporunda; davacının davaya konu kaza nedeniyle E cetveline göre %10.3 oranında meslekte kazanma gücünden kaybetmiş sayılacağı ve geçici iş göremezlik süresinin kaza tarihinden itibaren 9 aya kadar uzayabileceğinin belirlendiği, yine dosya kapsamına Adli Tıp Kurumu İstanbul Trafik İhtisas Dairesi Başkanlığı'ndan alınan 08/12/2017 tarihli raporunda; davaya konu kazada; dava dışı sürücü ... %80 oranında kusurlu olduğu, maktul sürücü ... %20 oranında kusurlu olduğunun belirlendiği, ATK raporları nazara alınarak düzenlenen 17.07.2018 tarihli aktüerya bilirkişi raporunda; sürekli iş göremezlik dönemine ait %10,3 maluliyeti ile ilgili maddi zararının 53.890,22-TL olduğu, davacının her iki seçenekte belirlenen maddi zararının poliçe limitini aşmadığının belirlendiği, 01.06.2015 tarihinde yürürlüğe giren poliçe genel şartlarına paralel olarak 26.04.2016 tarihinde yürürlüğe giren Karayolları Trafik Kanunu'nun 90. maddesinde; "Zorunlu mali sorumluluk sigortası kapsamındaki tazminatlar bu kanun ve bu kanun çerçevesinde hazırlanan genel şartlarda öngörülen usul ve esaslara tabiidir.
 " şeklindeki düzenleme esas alındığında; davaya konu kaza tarihi itibariyle davacının aktüeryal yönteme (TRH 2010 yaşam+1,8 teknik faiz) göre; sürekli iş göremezlik dönemine ait %10,3 maluliyeti ile ilgili maddi zararının 53.890,22-TL olduğunun anlaşıldığı, davacı taraf her ne kadar birleşen dava ile geçici iş göremezlik tazminatı talep etmiş ise de; davacının olay tarihinde 15 yaşında olduğu, gelir getiren bir işte çalışması söz konusu olmadığı, dolayısıyla tedavi müddeti boyunca mahrum kaldığı herhangi bir kazancı olmadığından ATK tarafından belirlenen 9 aylık iyileşme dönemi için talep edilebilir maddi zararının söz konusu olmayacağı anlaşılmış, anlatılan nedenlerle asıl davanın kısmen kabulü ile birleşen davanın reddine dair aşağıdaki hükmü kurmak gerekmiştir." gerekçesiyle "1-Asıl davanın kısmen kabulüne, kısmen reddine 53.890,22-TL daimi maluliyet tazminatının dava tarihi olan 08/09/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı taraftan alınarak davacı tarafa verilmesine, fazlaya ilişkin istemin reddine, 2-Birleşen davanın davacının kaza tarihi itibari ile 18 yaşından küçük olması nedeniyle geçici iş göremezlik tazminatı talep edemeyceğinden REDDİNE,"
@@ -124,6 +132,8 @@ Yukarıda 1 numaralı bentte açıklanan nedenlerle davacılar vekilinin, 2 numa
 
 ## İstanbul BAM 9. HD 2021/617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648180800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -141,6 +151,8 @@ PMF yaşam tablosu uygulanmak suretiyle bakiye yaşam süresinin belirlenmesi su
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2021/560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667408900)
 
 Asliye Ticaret Mahkemesi'nin 2015/1175 E. sayılı dosyası ile görülen tazminat davasının sonucunun beklenilmesi gerektiğini, şayet bu davada davacının tazminat hakkının bulunmadığına karar verilirse sigorta şirketinin müvekkili şirkete rücu hakkının da kalmayacağına, araç sürücüsü ...'ın ehliyetsiz olması sebebiyle %100 kusurlu olduğu kabul edilmişse de, bu kusur oranının sigorta şirketinin araç maliki olan müvekkili şirkete rücu hakkının varlığının kabulü halinde uygulanacak kusur oranı olmadığını, iç ilişkide yani müteselsil sorumluların kendi aralarındaki sorumluluğun paylaştırılması noktasında ise ayrıca kusur ve sorumluluk oranının belirlenmesi gerektiğini, müvekkilinin kazayı yapan sürücü ... ile arasında araç kiralaması dahil hiç bir hukuki bağ ve ilişki bulunmadığını, müvekkilinin sürücü ...'nin aracı kullandığından haberi olmadığı gibi rızasının da bulunmadığını, kararın kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:
 Dava, zorunlu mali sorumluluk sigortacısı olan davacının zarar gören üçüncü kişiye ödediği tazminatın, sigortalısı olan davalıdan rücuen tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Trafik sigortacısı, 2918 sayılı Karayolları Trafik Kanunu'nun 95/2. maddesi ve zorunlu mali sorumluluk sigortası genel şartlarının B-4 maddesi gereğince, tazminat yükümlülüğünün azaltılması veya kaldırılmasına ilişkin halleri üçüncü kişilere karşı ileri süremeyeceğinden, zarar görene ödeme yaptıktan sonra, sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre kendi sigorta ettirenine rücu edebilir.

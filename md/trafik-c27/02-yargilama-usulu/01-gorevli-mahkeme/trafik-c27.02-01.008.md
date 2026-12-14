@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Diyarbakır BAM 2. HD 2025/1485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185158800)
+
 Dava, trafik kazasından kaynaklı tazminat istemine ilişkindir.
 
 …
@@ -31,6 +33,8 @@ Asliye Hukuk Mahkemesince davacının esnaf mı yoksa tacir mi olduğunun tespit
 haksız fiile dayalı malvarlığı haklarına ilişkin açılar davada görevli mahkeme Asliye Hukuk Mahkemeleri olduğu," gerekçesiyle karşı görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 17. HD 2025/1369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177533600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili nezdinde sağlık sigorta poliçesi ile sigortalının 01.03.2017 tarihinde gerçekleşen tek taraflı trafik kazasında yaralandığını, sigortalının tedavisi için müvekkil şirket tarafından tedavinin yapıldığı hastaneye toplam 12.550,39 TL ödendiğini, 6111 Sayılı Yasanın 59. maddesi ile değişik 2918 Sayılı Karayolları Trafik Yasası'nın 98. maddesi gereğince davalı ...'nın trafik kazasından kaynaklanan tedavi giderinden sorumlu olduğunu, diğer davalı sigorta şirketinin kazaya sebep olan aracın ZMMS sigortacısı olması nedeniyle sorumlu olduğunu ve davalı gerçek kişinin aracın sürücüsü olarak kazada kusurlu olması nedeniyle sorumlu olduğunu ileri sürerek 12.550,39 TL'nin kaza tarihlerinden itibaren işleyecek reeskont faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.Davalı ... vekili cevap dilekçesinde özetle; davadan önce kuruma yazılı olarak başvurulmadığından davanın usulden reddi gerektiğini, davada görevli mahkemenin İş Mahkemesi olduğunu, davanın KTK 109/2.
 
@@ -48,6 +52,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun
 
 ## Ankara BAM 13. HD 2025/1264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157661700)
+
 Dava, trafik kazasından kaynaklı maddi tazminat istemine ilişkindir.
 
 …
@@ -56,6 +62,8 @@ Somut olayda dava; haksız fiil teşkil eden trafik kazasından kaynaklı maddi 
 Birden fazla davalının bulunduğu hâllerde, davanın davalılardan birini sırf kendi yerleşim yeri mahkemesinden başka bir mahkemeye getirmek amacıyla açıldığı, deliller veya belirtilerle anlaşılırsa, mahkeme, ilgili davalının itirazı üzerine, onun hakkındaki davayı ayırarak yetkisizlik kararı verir." hükmüne yer verilmiş olup, davalı ...’nın yerleşim yerinin ... ilçesi olması nedeniyle yetkili mahkemenin Ankara Mahkemeleri olduğu, davalı sigorta şirketine karşı açılan dava yönünden ise, HMK'nın 7. maddesi uyarınca davanın birden fazla davalıya açılması nedeni ile Ankara mahkemelerinin yetkili hale geldiği, sürücü ve aynı zamanda işleten olan davalı ... ile davalı sigorta şirketinin sorumluluğunun aynı maddî olaydan kaynaklandığı ve zararın tek olduğu anlaşılmaktadır. Mahkemece, birlikte görülmesi gereken davaların sonradan tefrik edilmesi, yetkiye ilişkin kuralları değiştirmez. Bütün davalılar yönünden ihtilafın yetkili mahkeme olan Ankara 12. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Ankara BAM 26. HD 2025/1146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174971500)
 
 Davacı vekili 22.12.2022 tarihli dilekçesi ile; daha önce ...'nin vefatı nedeniyle davasını ıslah etmediğini, ödemede bulunan ... Sigorta AŞ tarafından sigortalı aracın sürücüsü ve işleteni olan davalılar ... Nakliyat Ltd Şti ve ... yönünden de, destek tazminatına yönelik talebini ıslah ederek, bu davalılar yönünden de 163.940,02 TL destek tazminatının, müştereken ve müteselsilen tahsilini istemiştir.
 
@@ -68,6 +76,8 @@ Davalı ... Sigorta Şirketi vekili cevap dilekçesinde; davanın yetkisiz mahke
 Yine birleşen Ankara 14. Asliye Ticaret Mahkemesi 2018/486 E. Sayılı, ...'in dosyasında; davacı ...'nın daha önce istinaf edilmeyen ilk derece mahkemesinin Dairemizce, davalılar lehine kaldırılan kararında maddi tazminat alacağı tam kusura göre 60.789,71 TL olarak belirlenmiş, davacı ... annesinin vefatı nedeniyle destek zararını, annesinin araç işleteni olması ve KTK'nın 85/son maddesi kapsamında sürücünün kusuru ile oluşan zarardan kendisinin de sorumlu olması karşısında, iç ilişkide zarardan sorumlu olan işletenin ölümü nedeniyle oluşan destek zararı karşı araç sürücüsü, işleteni ve sigortasından ancak kusura göre talep edilebileceğinden, bu miktarda 15.197,43 TL olduğundan birleşen Ankara 14. Asliye Ticaret Mahkemesinin dosyasında davacı ...'nın destek tazminatı talebinin bu miktar üzerinden kısmen kabulüne karar verilmesi gerektiğinden asıl ve birleşen davalarda davalılar ... Sigorta AŞ vekili ile davalılar ... ve ... Nakliyat Gıda İnşaat Turizm Tekstil ve Oto Sanayi Tic. Ltd. Şti. vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, HMK'nın 353/1.b.2. Maddesi gereğince kesinleşen yönler korunarak aşağıdaki hüküm tesis edilmiştir.
 
 ## Ankara BAM 26. HD 2025/1104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173699700)
 
 Davacılar vekili dava dilekçesinde; 31.03.2017 tarihinde davacılar ... ve ...’in oğlu, ...’in kardeşi olan polis memuru ... ...’ın görevini ifa ettiği sırada, ... İl Emniyet Müdürlüğüne ait, davalı ... Sigorta AŞ'ye zorunlu mali sorumluluk sigortası ile sigortalı araçta yolcu olarak bulunduğu sırada, araç sürücüsünün her yöne fasılalı kırmızı ışığın yandığı kavşağa girdiği sırada, ... ...
 
@@ -87,6 +97,8 @@ Yargıtay uygulamalarına göre yapılan ödeme nedeniyle manevi tazminatın bö
 
 ## İstanbul BAM 8. HD 2025/982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154846700)
+
 Dosya da davanın İstanbul Ticaret Mahkemesinde açılmasını gerektirecek herhangi bir özel yetki kuralının olmadığı ve davanın HMK 6/1 maddesi uyarınca genel yetki kuralı gereğince davalının ikameti olan Konya Asliye Ticaret Mahkemesinde açılması gerektiğinden genel yetki kuralı gereği davalının yerleşim yeri mahkemesi olan Konya Asliye Ticaret Mahkemesinin yetkili olduğu sonucuna varılmıştır." gerekçesiyle; Mahkememizin YETKİSİZLİĞİNE, dava dilekçesinin yetkisizlik nedeniyle reddine, yetkili mahkemenin Konya Nöbetçi Asliye Ticaret Mahkemesi olduğuna, hüküm kesinleştiğinde ve talep halinde dava dosyasının yetkili Konya Nöbetçi Asliye Ticaret Mahkemesine gönderilmesine, karar verilmiştir.Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.
 İstinaf nedenleri; haksız fiilden doğan davalarda zarara uğrayanın yerleşim yeri mahkemelerinin de yetkili olduğu, müvekkilinin merkez adresi Sarıyer/İstanbul olup, yetkili mahkemelerin İstanbul Mahkemeleri olduğu, yetkisizlik kararı verilmesinin usul ve yasaya aykırı olduğu, kararın kaldırılarak dosyanın esası hakkında inceleme yapılması için ilk derece mahkemesine gönderilmesine karar verilmesi gerektiğine yöneliktir.Dava, trafik kazasından kaynaklanan maddi zararın tahsili istemine ilişkindir.6100 sayılı HMK'nın 6.maddesi gereğince genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir.6100 sayılı HMK'nın 16. maddesinde "Haksız fiilden doğan davalarda haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir." düzenlemesini benimsemiştir. Bir davada birden fazla genel ve özel yetkili mahkeme varsa, davacı bu mahkemelerden herhangi birinde dava açmak hususunda seçimlik hakka sahiptir.
 Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede dava açarsa, ancak o zaman seçme hakkı davalı tarafa geçer. Somut olayda; kaza tespit tutanağına göre trafik kazası Tuzla/İstanbul ilinde meydana gelmiştir. Davalıların yerleşim yeri Konya ve Karanan olup, dosyadaki bilgi ve belgelere göre davacının adresi ... Mahallesi, ...
@@ -96,6 +108,8 @@ Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz v
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 5. Asliye Ticaret Mahkemesi'nin 21/03/2025 tarih ve 2024/770 Esas 2025/182 K. sayılı kararının HMK'nın 353/1-a/3 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2025/959 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158257900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacının sigortalısı ...'ın Türk vatandaşı olduğu, trafik kazasından yaralanmasından kaynaklı tedavi giderinden SGK sorumlu olup davalı işleten ve sigorta şirketinin sorumluluğu bulunmadığı, Alman vatandaşı olan ...'ın tedavi giderinden ise davalılar işleten ve sigorta şirketinin sürücünün kusuruna isabet eden oranda zarardan sorumlu olduğu, ancak davalı sigorta şirketinin ... için 16/09/2005 tarihinde 40.000,00 TL ödediği, yine ... için de aynı tarihte 33.104,00 TL ödediği, yapılan ödemeler nedeniyle davacı sigorta şirketinin sigortalılarına halef olamayacağı, aksinin kabulü halinde mükerrer ödeme söz konusu olacağı gerekçesiyle davanın reddine karar verilmiştir.Karar yasal süresinde davacı vekili tarafından istinaf edilmiştir.
 
@@ -117,6 +131,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 
 ## İstanbul BAM 8. HD 2025/920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151337300)
+
 Mahkemenin sadece birleşen İstanbul 1.ATM 2017/102 esas sayılı dosyasından davalı olarak taraf kaydı bulunup esas dosyada taraf olmadığından, Mahkemenin gerekçeli kararının ilk sayfasında esas dosya taraf bilgileri arasında davalı olarak yer alan "... ve Güvence hesabı vekiline ilişkin bilgilerin" karar şablonundan çıkarılmasına,3-İş bu tavzih/tashih kararının gerekçeli kararın tüm nüshalarına eklenmesine, karar verilmiş, ek karar taraflara tebliğ edilmiş, ek karara karşı istinaf kanun yoluna başvurulmamıştır.İstinaf nedenleri:Davacı vekili, maluliyet raporunun bizzat müvekkilinin muayenesi yapılmadan alındığını, Genişletilmiş ATK Kurulu'ndan alınmadığını, Bam kararının aksine maluliyete ilişkin raporlar arasındaki çelişkilerin giderilmediğini, davalı ... tarafından ilk karar istinaf edilmediğinden lehlerine usuli kazanılmış hak doğduğunu, ilk karara karşı ... lehine hükmedilen 18.200-TL vekalet ücretine karşı maktu ( 9.200-TL) olması gerektiği gerekçesiyle istinaf kanun yoluna başvurduklarını, ancak BAM tarafından kaldırma nedenine göre sair bu husustaki istinaf itirazlarının incelenmediğini, birleşen İstanbul 1.
 Asliye Ticaret Mahkemesi'nin dosyasında davalı ... lehine hükmedilen 30.000,00-TL vekalet ücretinin hatalı olduğunu, kazaya neden olan araç ticari araç-otobüs olduğundan avans faizine hükmedilmesi gerektiğini, müvekkili davacı üniversite mezunu olup emsal ücret araştırması yapılması gerektiğini, davacının geçici iş göremezlik dönemi olan 9 ay için bakıcı gideri talep etme hakkı olduğunu, hükmedilen manevi tazminatın az olduğunu belirterek, kararın kaldırılmasını istemiştir.Davalı ... Taşımacılık Tic. Ltd Şti vekili, kusur tespitinin hatalı olduğunu, maluliyeti bulunmadığı tespit edilen bir kişi için 60.000,00-TL manevi tazminata hükmedilmesinin doğru olmadığını, manevi tazminatın fahiş olduğunu, maluliyeti bulunmadığı tespit edilen bir kişi için 9 ay geçici iş göremezlik süresinin de fazla olduğunu, davacının 3 ay bakıcı gideri oluştuğunun ispat edilemediğini, davalı sigorta şirketi yönünden temerrüdün kaza tarihinde oluştuğunun kabul edilmesi gerektiğini belirterek, kararın kaldırılmasını istemiştir.Davalı ...
 
@@ -125,6 +141,8 @@ Asliye Ticaret Mahkemesi'nin dosyasında davalı ... lehine hükmedilen 30.000,0
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/İstanbul 18. Asliye Ticaret Mahkemesi'nin 02/12/2024 tarih ve 2023/488 Esas 2024/862 Karar sayılı kararına karşı yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekili, davalı sigorta şirketi vekili ile davalı ... Şti vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158002100)
 
 Davacı vekili, 02.04.2015 tarihinde davalı ...’ın idaresinde olan ve davalı ...Şirketine zorunlu mali sorumluluk sigortası ile sigortalı olan ... plakalı özel halk otobüsünün davalı ... Genel Müdürlüğünün sorumluluğunda olan rögar kapağının açık olması nedeniyle çukura düşmesi sonucunda meydana gelen kazada otobüste yolcu olarak bulunan davacının yaralandığını, davalı araç sürücüsü ve davalı şirketlerin kusurlu olduğunu, yolcu olan davacının kusuru bulunmadığını, davacının maddi ve manevi olarak zarar gördüğünü, davanın belirsiz alacak davası olarak açıldığını belirterek, fazlaya ilişkin talep hakları saklı kalmak kaydıyla, 500,00 TL maddi tazminatın davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, 30.000,00 TL manevi tazminatın davalılar ..., ...
 
@@ -159,6 +177,8 @@ Dava; trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli
 Davalı . . vekilinin istinaf başvurusunun kabulü ile ... Karar sayılı kararının HMK'nın 353/1-a,6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2025/845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127359800)
 
 K A R A R İstanbul Anadolu 30. Asliye Hukuk Mahkemesince, "...davacı ve davalı araç malikinin tacir olduğu, meydana gelen trafik kazası nedeniyle şirket adına kayıtlı araca ilişkin hasar bedeli, değer kaybı ve araç mahrumiyeti nedeniyle tazminat talebinde bulunduğu, davalı şirket adına kayıtlı aracın kazaya sebebiyet verdiğinin iddia edildiği, davanın tarafların ticari işletmeleri bünyesindeki araçların kazaya karışması nedeniyle haksız fiile dayalı ticari dava niteliğinde olduğu anlaşılmakla, davanın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekir..." denilmek suretiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 4. Asliye Ticaret Mahkemesi ise, "...yargılama konusu uyuşmazlığın, doğrudan Türk Ticaret Kanunu kapsamında düzenlenen bir husustan doğmadığı, hal böyle olunca da davanın, TTK'nın 4.maddesi kapsamında mutlak ticari dava olmadığı, davacı tacir olmakla birlikte aracın hususi araç olduğu, bu durumda TTK'nın 4/1.maddesi kapsamında nispi ticari davadan da söz edilemeyeceği, anlaşılmakla uyuşmazlığın Asliye Hukuk Mahkemelerinde görülmesi gerektiği..." gerekçesiyle görevsizlik yönünde karar vermiştir.
 Türk Ticaret Kanununun 3. maddesi, ”Bu Kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bütün işlem ve fiiller ticari işlerdendir” hükmünü amirdir. Aynı Kanunun 4/1. maddesine göre de, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ticari dava sayılır. Somut olayda, taraflara ait araçların karıştığı trafik kazası nedeniyle davacı aracında oluşan hasar bedeli, değer kaybı ve mahrumiyet zararının, davalı gerçek kişi ile birlikte karşı araç işleteni olan diğer davalı şirketten tazmini talep edilmektedir. Davacı ve diğer davalı tüzel kişi tacirdir. Uyuşmazlık tacirler arası haksız fiilden kaynaklanmakta olup nisbi nitelikteki ticari davanın, her iki davalı bakımından özel görevli mahkeme olan Asliye Ticaret Mahkemesinde görülmesi gerekmektedir.Keza TTK 19. madde gereği ticaret şirketlerinin tüm işlemlerinin ticari nitelikte olmasına göre aracın kullanım şeklinin hususi olması sonuca etkili değildir.

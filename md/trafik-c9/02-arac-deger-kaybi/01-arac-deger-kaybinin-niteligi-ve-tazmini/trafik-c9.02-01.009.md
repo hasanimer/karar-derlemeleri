@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2014/15734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106754400)
+
 Davacı vekili, davalıların sürücüsü ve Zorunlu Mali Sorumluluk Sigortacısı olduğu aracın, kırmızı ışıkta beklemekte olan kendi aracına ve akabinde müvekkiline ait araca çarparak hasarlanmasına sebebiyet verdiğini, araçta meydana gelen hasarın davalı sigorta şirketince karşılandığını, hasar sebebiyle araçta değer kaybı olduğunu, ayrıca müvekkilinin aracının, özürlü aracı olması sebebiyle tamir süresince (7.7.2012 kaza tarihinden 7.8.2012 servisten çıkış tarihine kadar) zorunlu yol giderleri yapıldığını, davalı sürücünün olayda %100 kusurlu olduğunu belirterek şimdilik 1.500 TL değer kaybı ve araç mahrumiyeti zararının (davalı sigorta şirketi poliçe limitiyle değer kaybı zararından dava tarihinden işleyecek faiziyle sınırlı sorumlu olmak üzere) kaza tarihinden işleyecek faiziyle davalılardan tahsilini talep etmiş; 18.11.2013 tarihli ıslah dilekçesi ile talebini 5.600 TL daha artırarak toplam 7.100 TL'nın (5.000 TL değer kaybı, 2.100 Tl emsal araç kiralama bedeli) aynı şartlarla davalılardan tazminini istemiştir.
 
 Davalı A.. A... vekili, sigortalının kusuru oranında azami 22.500 TL limitle gerçek zarardan sorumlu olduklarını, değer kaybının teminat kapsamında bulunmadığını, müvekkilinin ihbar üzerine hasar dosyası açarak 14.8.2012 tarihinde davacı aracında meydan gelen 4.894,12 TL hasar bedelini davacıya ödediğini, sorumluluklarının kalmadığını belirterek davanın reddini savunmuştur.
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı taraf vekillerini
 
 ## Yargıtay 17. HD 2014/15727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106753500)
+
 Davacı, davalı tarafın sürücüsü, işleteni ve ZMSS şirketi olan aracın yönetimindeki araca çarparak hasarlanmasına sebebiyet verdiğini, araçta kaza sebebiyle değer kaybı olduğunu, davalı sürücünün olayda %100 kusurlu bulunduğunu belirterek 5.400,00 TL. değer kaybı zararının kaza tarihinden işleyecek avans faizi ile 573,20 TL. tespit masrafının 29.02.2012 tarihinden işleyecek yasal faiziyle davalılardan tahsilini talep etmiştir.
 
 Davalı A.. A... kazaya karışan ve diğer davalının işleteni olduğu aracın müvekkiline trafik sigortalı olduğunu, sigortalının kusuru oranında azami 22.500,00 TL. limitle sorumlu bulunduklarını, temerrüde düşmediklerini, değer kaybının teminat içinde olmadığını, kaza tarihinden faiz istenemeyeceğini, avans faizi talep edilemeyeceğini belirterek davanın reddi savunmuştur.
@@ -61,6 +65,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı-karşı davacı v
 
 ## Yargıtay 17. HD 2014/13988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106504800)
+
 Davacı vekili, davalı şirkete kasko sigortalı, müvekkiline ait aracın tek taraflı kazada hasarlandığını, ihbara rağmen davalının zararı karşılamadığını belirterek 10.572,62 TL. hasar, 1.764,00 TL. araç kiralama bedeli, 2.000,00 TL. değer kaybı ve 300,00 TL. çekici gideri toplamı 14.636,62 TL.'nin ihbar tarihinden işleyecek ticari faiziyle davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, aracın sürücünün tespit edilemediğini, sürücünün kim olduğunun, ehliyetli ve alkolsüz olduğunun davacı tarafça ispat edilmesi gerektiğini, poliçe hükümlerine göre aracın kiralık olarak kullanılması halinde zararın %50'nin talep edilebileceğini, sürücünün alkollü olmasının kuvvetle muhtemel bulunduğunu, talebin fahiş olduğunu, araç kiralama bedeli, değer kaybı ve çekici ücretinin teminat kapsamında bulunmadığını, temerrüde düşmediklerini belirterek davanın reddini savunmuştur.
@@ -74,6 +80,8 @@ Bu durumda mahkemece, davacı aracında meydana gelen değer kaybı ve kiralık 
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalı A.Sigorta A.Ş. vekilinin temyiz itirazlarının kabulü ile hükmün davalı lehine BOZULMASINA peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 23.10.2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2014/13584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106387500)
 
 Davacı vekili, davalı tarafa ait aracın, müvekkiline ait araca çarparak hasarladığını, araçta 3.803,81 TL tutarında zarar olduğunu, müvekkilinin ticaretle uğraştığını, kaza sonucu aracın 27.2.2013 tarihi ile 12.3.2013 tarihleri arasında kullanılamadığını, işine ve müşterilerine ulaşımının engellendiğini, maddi zarara uğradığını, araçta kaza nedeniyle değer kaybının da oluştuğunu, aracın serviste olduğu sürede müvekkilinin işlerini yapamadığını, kazanç kaybına uğradığını belirterek şimdilik 1.000 TL değer kaybı ile 100 TL kazanç kaybının davalılardan tahsilini talep etmiştir.
 
@@ -91,11 +99,15 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair tem
 
 ## Yargıtay 18. HD 2014/12813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106857800)
+
 Bu durumda artan kesimdeki değer kaybı oranı davalılar lehine usulü kazanılmış hak oluşturacağı gözetilmeden, bozma sonrası alınan bilirkişi kurulu raporunda artan kesim için değer kaybının hesaplanmaması ve mahkemece de değer kaybına hükmedilmemiş olması doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/12725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106698700)
 
 Davacı vekili, müvekkiline ait .... plaka sayılı araç ile davalının işleten ve sürücüsü olduğu ... plakalı aracın çarpışması sonucu müvekkilinin aracında değer kaybı meydana geldiğini, davalının kusurlu olduğunu ileri sürerek, araçta meydana gelen toplam 10.060,00 TL değer kaybının faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -113,6 +125,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 5. HD 2014/12501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/96223200)
+
 Mahkemece, bozma ilamına uyulmasına karar verilmiş ise de; bozma gerekleri tam olarak yerine getirilmemiştir. Şöyle ki;
 
 Dairemizin 18.04.2012 tarihli bozma ilamında mahkemece hükme esas alınan 17.03.2011 tarihli bilirkişi kurulu raporu ile belirlenen 101,62-TL'lik metrekare birim fiyatı ile, taşınmazdan geçen irtifak hakkı nedeniyle oluşan %14,5 oranındaki değer kaybının uygun bulunduğu gözetilerek, mahkemece, uyulan bozma ilamı sonrasında söz konusu bilirkişi kurulu raporu uyarınca pilon yeri bedeli ve irtifak hakkı karşılığı olarak, toplam 14.727,88-TL tazminata hükmolunması gerekirken, bozma kapsamı dışında tutulan metrekare birim fiyatı ve değer kaybı oranı yönünden davalı idare lehine usuli kazanılmış hak oluştuğu dikkate alınmadan, yeniden keşif yapılıp alınan rapora göre yazılı şekilde karar verilmesi, doğru olmadığı gibi, …
@@ -122,6 +136,8 @@ Dairemizin 18.04.2012 tarihli bozma ilamında mahkemece hükme esas alınan 17.0
 Taraf vekillerinin temyiz itirazları doğrultusunda hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/4418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103038700)
 
 Davacı, davalı firmadan 20/03/2012 tarihinde 65.000,00-TL bedelle donanımlı olarak satın aldığı Peugeot 5008 Premium Pack 1.6 marka ve modeldeki aracın park paketi, alarm paketi, WIP connect ve video paketinin bulunmadığını ileri sürerek ayıpsız misli ile değiştirilmesini istemiştir.
 
@@ -138,6 +154,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının diğer temyiz itir
 
 ## Yargıtay 8. HD 2014/4232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/335923800)
+
 Davacı-karşı davalı ... vekili, 30.01.2000 tarihinde evlenen tarafların 2007 yılında boşandıklarını, evlilik birliği içinde satın alınan ve davalı adına tescil edilen 1025 ada 174 parseldeki 11 numaralı dairenin alımında, davacıya ait takıların satımından elde edilen para ile kız kardeşinden alınan 4.000 TL ve annesinden alınan 5.000 TL'nin kullanıldığını, sonraki ödemelerin müşterek hesaptan yapıldığını, davalı-karşı davacının kuvvet kullanması nedeniyle evden ayrılmak zorunda kalan davacının dava dilekçesinde miktar ve niteliği yazılı takıları ile eşyalarını alamadan evden ayrılmak zorunda kaldığını ve ayrıca birlikte edinilen eşyaların da davalıda kaldığını açıklayarak, taşınmazdan kaynaklanan katılma ve değer artış payı alacağı ile mevcut ise ziynet ve eşyaların aynen iadesini, bunun mümkün olmaması halinde, bunlardan kaynaklanan alacağın davalıdan tahsiline karar verilmesini istemiş, 12.06.2010 tarihli açıklamasında katılma alacağı olarak taşınmazın değerinin ½'si olan 85.000 TL ve eşyalar için 15.000 TL istediklerini bildirmiş, 20.12.2010 tarihli dilekçesiyle talebini 45.900 TL'si değer artış payı olmak üzere 107.950 TL olarak ıslah etmiştir.
 
 Davalı-karşı davacı ... vekili, 1025 ada 174 parsel 11 numaralı dairenin davalının babasına aitken değerinin altında 55.000 TL'ye davalıya satıldığını, eve ilişkin ödemelerin çoğunun fiili ayrılık döneminde yapıldığını, davalının gelirinin davacıdan fazla olması nedeniyle ½ katkının söz konusu olamayacağını, davalıya ait takıların davacının kiralamış olduğu banka kasasında muhafaza edildiğini, ilk fiili ayrılıktan sonra tarafların yeniden bir araya gelirken satın aldığı ev eşyalarının ödemesinin davalı tarafından yapıldığını açıklayarak davanın reddine karar verilmesini savunmuş, karşı dava olarak davalı adına kayıtlı bulunan 2971 ada 3 parsel 3 numaralı dairenin iç onarımının davalı-karşı davacı koca tarafından gerçekleştirildiğini, bu nedenle davacının TMK'nun 227. maddesine göre değer artış payı alacağı bulunduğunu, yine evlilik birliği içinde edinilen ve davacı-karşı davalı kadın adına kayıtlı ... plaka sayılı araç ile davalıda kalan ev eşyalarından kaynaklanan alacağı bulunduğunu açıklayarak taşınır ve taşınmazların aynen teslimine, mümkün değilse tazminata karar verilmesini istemiş, 14.06.2010 tarihli dilekçesiyle taşınmazın tapusunun iptaliyle ½ payın davacı adına tesciline,
@@ -152,6 +170,8 @@ mümkün olmadığı takdirde 52.500 TL ile araçtan kaynaklanan 12.500 TL'nin d
 Davacı- karşı davalı vekilinin temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile usul ve kanuna aykırı görülen hükmün 6100 sayılı HMK'nun Geçici 3.maddesi yollaması ile HUMK’nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/2175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106516700)
 
 Davacı vekili, davalı taraf aracının, müvekkiline ait park halindeki araca çarparak hasarladığını, davalı sürücünün %100 kusurlu olduğunu, araçta 9.485 TL tutarında hasar ve tespit raporuna göre 2.000 TL değer kaybı bulunduğunu belirterek şimdilik 1.000 TL hasar, 2.000 TL değer kaybı olmak üzere toplam 3.000 TL'nın kaza tarihinden işleyecek faizi ile davalılardan tahsilini talep etmiş; 6.3.2013 tarihli ıslah dilekçesi ile hasara ilişkin talebini 6.650,08 TL daha artırarak toplam 7.650,08 TL hasar bedeli, 2.000 TL değer kaybının davalılardan kaza tarihinden işleyecek faizi ile tazminini talep etmiştir.
 
@@ -171,6 +191,8 @@ Bu durumda mahkemece,davalı sigorta şirketinin de 7.650.08 TL. hasar bedeli il
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı M.. A.. vekilinin sair temyiz itirazlarının reddine, 2 ve 3 nolu bentlerde açıklanan nedenlerle davalı M.. A.. vekilinin temyiz itirazının kabulü ile hümün bu davalı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2014/1419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/304668900)
 
 Davacı ... vekili, dava dilekçesinde; evlilik birliği içerisinde ... plakalı araçların edinildiğini, ilkinin vekil edeni adına diğer aracın ise davalı adına trafikte kayıtlı olduğunu, ayrıca davalı adına bankadan hesabının bulunduğunu, düğünde vekil edenine takılan tüm takılar düğün ertesinde davalı ve annesi adına kayıtlı kiralık kasaya konduğunu, kişisel malı niteliğinde bulunan ziynet eşyalarına ulaşılmasının mümkün olmadığını, kaldı ki davalı tarafından davacının evden kovulduğunu, ziynet eşyalarının da kiralık kasada kaldığını açıklayarak fazlaya ilişkin hakları saklı kalmak koşuluyla ziynet eşyaları mevcutsa aynen, değilse yaklaşık değeri 15.000 TL ve araçlardan kaynaklanan katkı, katılma ve değer artış payı karşılığı olmak üzere 15.000 TL, ki toplam 30.000 TL'nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, mahkemenin isteğini açıklattırılmasını istemesi üzerine davacı vekili 29.09.2011 tarihli açıklama dilekçesi ile bankadaki hesap ve araçlar için 15.000 TL, ziynet eşyaları bakımından ise annesi ve kayınvalidesi yüzük kolye, küpeden oluşan set ile bilezik ve bileklik hariç olmak üzere diğer ziynet eşyaları için 15.000
 TL'nin hüküm altına alınması isteğinde bulunmuş, aynı vekil 27.04.2012 havale tarihli ıslah dilekçesiyle bankadaki para için isteğini 23.500 TL artırarak toplam 38.500 TL , ziynet eşyaları ile ilgili isteğini ise 15.000 TL'den 47.240 TL'ye yükseltmiş ve toplam 85.740 TL'nin davalıdan yasal faizi ile birlikte tahsiline karar verilmesi isteğinde bulunmuştur.
@@ -195,6 +217,8 @@ Davacı-karşı davalı ... vekilinin ...plakalı araçtan kaynaklanan katılma 
 
 ## Yargıtay 13. HD 2013/31304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490340500)
+
 Davacı, davalıların üreticisi ve satıcı olduğu Ford C Max Tit otomobili satın aldığını, teslim aldıktan kısa bir süre sonra motorda gizli ayıplar nedeniyle arızalar meydana geldiğini ileri sürerek, aracın misli ile değiştirilmesi olmazsa bedelinin iadesine karar verilmesini istemiştir.
 
 Davalılar, onarım hakkı kullanıldığını belirterek davanın reddini dilemişlerdir.
@@ -209,6 +233,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2013/25173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510118500)
+
 Davacı, davalıdan satın aldığı aracın boyasında satın aldığı tarihten itibaren, sürekli olarak kabarmalar meydana geldiğini, bu kabarmaların servis elamanlarınca da tespit edildiğini, dava konusu aracın belli aralıklarla ... Otomotiv şirketi servisinde komple boyandığını, ancak kabarmanın sürekli tekrar ettiğini, araçtaki sorunun çözülemediğini ileri sürerek dava konusu aracın misliyle değişimine, aksi takdirde aracın iadesi ile araç bedeli olan 38.750,00TL'nin ticari avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalılar, dava konusu aracın servise ilk kez 2007 yılının 11. ayında, aracın kaza geçirmesi ve hasarlanması neticesinde getirildiğini, aracın kazası olduğundan, ücretli olarak komple boyandığını, bu nedenle araçta var olduğu iddia edilen bozulmaların ne zaman başladığının tespit edilemeyeceğini, araçta imalattan kaynaklanan bir hata olmadığını belirterek, davanın reddini dilemiştir.
@@ -222,6 +248,8 @@ Dava, satın alınan araçtaki boyanın gizli ayıplı olduğu iddiasıyla açı
 SONUÇ:Yukarıdaki 1 .bentte açıklanan nedenlerle davalıların temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle, kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/20333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633359800)
 
 Davacı vekili, müvekkili şirketin 2003 model jeep marka arazi taşıtını 26.12.2002 günlü fatura ile davalı Chrysler Jeep Tic. A.Ş.'nin bayii olan Koluman Mot. Araç.
 

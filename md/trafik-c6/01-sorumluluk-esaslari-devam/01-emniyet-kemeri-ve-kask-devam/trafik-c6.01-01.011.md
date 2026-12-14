@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653447000)
+
 Yerel mahkemenin gerekçeli kararında müvekkilin hesap raporunda hesap edilen 114.002,63 TL maddi tazminattan %20 oranında hakkaniyet indirimi yapılarak müvekkil ve temlik alan lehine toplam 91.202,10 TL tazminata hükmedildiğini, hakkaniyet indiriminin gerekçesi olarak müvekkilin kask kullanmaması ve darbenin kafa bölgesinden alınmasının gösterildiğini fakat kaza tespit tutanağında koruyucu tedbirlere ilişkin herhangi bir tespit yapılmamış olup davalı tarafta böyle bir iddiayı destekleyecek delil sunmadığını, müvekkilin kaza anında kaskı ve diğer koruyucu tedbirleri bulunmasına rağmen kaza sırasında almış olduğu şiddetli darbe sonucunda kaskı kafasından çıktığından hakkaniyet indirimini kabul etmediğini, mahkemece hakkaniyet indirimi olarak yapılan indirim tutarının gerekçeli kararda kısmen red olarak gösterilerek reddedilen kısmın davalı lehine vekalet ücretine hükmedildiğini ancak yapılan indirimlerden dolayı karşı vekalet ücretine hükmedilemeyeceği belirterek istinaf yasa yoluna başvurmuştur.
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Zararın meydana gelmesinde veya artmasında zarar görenin de kusurunun bulunması halinde söz konusu olan müterafik kusur Borçlar Kanunu'nun 44. maddesinde (6098 sayılı TBK md. 52) düzenlenmiştir. Buna göre zarara uğrayan, zarar doğuran eyleme razı olmuş veya kendisinin sebep olduğu hal ve şartlar zararın meydana gelmesine etki yapmış veya tazminat ödevlisinin durumunu diğer bir surette ağırlaştırmış ise, hakim tazminat miktarını hafifletebilir. Müterafik kusur indiriminde her somut olayın özelliğine göre olayın meydana geliş tarzı ve zararın artmasında zarar görenin kusurlu davranışının sonuca etkisi değerlendirilerek uygun oranda bir indirim yapılması gerekir ve zarar görenin müterafik kusurunun tespiti halinde BK.nun 44.maddesi uyarınca tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay İçtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır.
 
@@ -32,6 +34,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin isti
 
 ## İzmir BAM 11. HD 2021/739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664485400)
+
 Davacı tarafça, Teknik Şartname m.6.10 da ; "Yüklenici işin denetiminde kullanılmak üzere beş yaşını (0-5) geçmemiş bir adet sürücüsüz binek aracını idareye teslim edecektir.Aracın zorunlu trafik sigortası ve Kasko sigortası yapılmış olacaktır. Aracın yakıt ve bakım giderleri yüklenici tarafından giderilecektir ...araç için herhangi bir bedel ödenmeyecektir." ve İçme Suyu Tankeri Kiralanması işi için Hizmet Alımı Teknik Şartnamesi madde 1 e göre; Bu Şartname "... tarafından Su Tesisleri Dairesi Başkanlığı'nın ihtiyacı için altı adet Sürücülü İçme Suyu Tanker kiralanması işidir." şeklinde düzenlendiğini, ...
 İhalesi kapsamında sürücülü olarak su tankeri kiralandığını, dava konusu ... aracın ise m.6.10 uyarınca ihale kapsamında bedelsiz olarak idareye tahsis edildiğini,Kasko sigorta sözleşmesine göre,aracın kiralanmasının faaliyet klozuna aykırılık teşkil ettiğini, faaliyet klozunda, başka kurum, kurum çalışanlarınca kullanılmak üzere tahsis edilmesi ibaresinin bulunmadığını, tahsis edilen araç için ücret alınmadığından, aracın kiralandığı şeklinde değerlendirelemeyeceğini, ihale ve sözleşme içeriğinden kiralanmadığının açık olduğunu, Faaliyet klozunda, başka kurum, kurum çalışanlarınca kullanılmak üzere tahsis edilmesi ibaresinin bulunmadığını, bu sebeplerle % 80 muafiyet uygulanamayacağını iddia edilmektedir.
 
@@ -40,6 +44,8 @@ Davacı tarafça, Teknik Şartname m.6.10 da ; "Yüklenici işin denetiminde kul
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651697300)
 
 Sigorta AŞ ne ZMM sigorta poliçesi ile sigortalı ... plakalı araç sürücüsünün, ... plakalı araca çarpması sonucu meydana gelen trafik kazasında ... plakalı aracı sevk ve idare eden ...'nın ölümü nedeniyle destekten yoksun kalma tazminatı talep edildiği anlaşılmaktadır.Davalı ... 10/09/2007 - 2008 tarihleri arasında geçerli ZMMS sigorta poliçesini; ... (... ....) 17/10/2007 - 2008 tarihleri arasında geçerli, ihtiyari mali mesuliyeti de içerir kasko sigorta poliçesini sunmuştur. ... Sigorta tarafından sunulan 25976249 nolu poliçe eki bilgilendirme formunda teminatı veren sigortacının .... ve sözleşmeye aracılık eden sigorta şirketinin ... Ltd, Şti. olduğu da açıklanarak, C. Genel Bilgiler 3/A maddesinde Yurtdışı teminatın ek sözleşme ile teminat kapsamına dahil edilebileceği açıklanmıştır. Dosyada bulunan ... .... tarafından düzenlenen ... nolu poliçenin 1. sayfasında "yurt dışı kasko:yok" olarak yazılı ise de 2.sayfasında "Açıklamalar" başlığı altında "Yurtdışı kasko teminatı Irak, İran, Suriye ve diğer orta doğu ülkelerinde geçerli değildir." açıklamasına yer verilmiştir.
 Yine davacının istinaf dilekçesine ekli olarak sunduğu ... nolu poliçesinin üzerinde imzada bulunan fotokopisinde ise 1. sayfasında "yurt dışı kasko:var %50 ek prim " ibaresinin yazılı olduğu görülmüştür. Davalı ...Ş. (... ....) vekili tarafından cevap dilekçesi ekinde sunulan poliçe ile davacı vekilinin istinaf dilekçesi ekinde sunmuş olduğu poliçelerin numaraları, tanzim tarihleri ve tarafları aynı olmasına rağmen iki poliçenin ön sayfalarında "yurtdışı kasko" bilgilerinin birbirinden farklı olduğu anlaşıldığından Dairemiz tarafından ..., poliçeyi düzenleyen ... Ltd Şti.'ne ve Türkiye Sigorta ve Reasürans Şirketleri Birliğine müzekkere yazılarak poliçenin aslından çekilecek bir sureti istenmiş ise de ... Ltd Şti. ne yazılan yazıya ... nolu poliçe aslının taraflarında bulunmadığı yönünde cevap verilmiş, davalı ... ise cevabında çelişkinin neden kaynaklandığını açıklamamış bu nedenle yanıtlar yeterli olmadığından poliçe suretleri arasındaki çelişki giderilememiştir.
@@ -52,6 +58,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davacı vekilinin istina
 
 ## İstanbul BAM 37. HD 2021/704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649715000)
+
 K A R A R Dava, kasko sigortası poliçesinden kaynaklanan tazminat talebine ilişkindir. Bakırköy 1. Tüketici Mahkemesince, " ...davacı şirketin davalı ... şirketine kasko sigortası ile sigortalanmış olan dava dışı 3. Kişi ...' a ait ... plaka sayılı aracın park halindeyken 06.04.2018 tarihindeki maddi hasarlı trafik kazası sonucu araçta meydana gelen hasar onarım bedeli alacağının araç maliki tarafından davacıya temlik edildiği, bu kapsamda davacının davalı ... şirketinden 7.000.00.TL hasar onarım bedeli ile 354.00TL ekspertiz ücreti masrafının davalıdan alınmasına karar verilmesini talep edildiği, her ne kadar olayda ... plakalı araç maliki olan ...' ın tüketici sıfatının bulunduğu bu kapsamda araçta oluşan hasarın davacı ... şirketinden dava yolu ile talep edebileceği görülmekte ise de; bu alacağını temlik yolu ile davacı şirkete temlik etmiş olduğu, davacı şriketin LTD.ŞTİ olup, ticari ve mesleki faaliyet yürüttüğü, mevcut davada tüketiciyi temsilen rücu şartlarının bulunmadığı, her iki davalı şirket arasındaki alacağın ticari nitelik taşıdığı,..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 5.
 Asliye Ticaret Mahkemesi tarafından ise, davacı, gerçek kişi tüketiciden temlik alan olup temlik edenin haklarına halef olması sebebiyle tüketicidir ve uyuşmazlığın 6502 sayılı yasa hükümleri uyarınca Tüketici Mahkemesinde sonuçlandırılması gerektiği gerekçesiyle karşı görevsizlik kararı verilmiştir. 28.11.2013 tarihli Resmî Gazetede yayımlanan ve 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun (TKHK) 2. maddesinde Kanunun kapsamı "Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar" şeklinde açıklanmıştır. Kanunun "Tanımlar" başlıklı 3. maddesinin birinci fıkrasının (l) bendinde ise tüketici işlemi, "Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukukî işlemi ifade eder" biçiminde tanımlanmıştır.
 6502 sayılı TKHK'nın 73. maddesi uyarınca tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda tüketici mahkemesi görevli kılınmıştır. Bunun yanında Kanunun 83. maddesinde de taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir. Bir hukukî işlemin sadece 6502 sayılı Kanunda düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Somut olayda; davacı vekili, dava dışı ...' a ait sigortalı aracın hasarlanması nedeniyle oluşan hasar bedeli ve ekspertiz ücreti alacağının müvekkiline temlik edildiğini ileri sürerek, bu tutarın Kasko Sigorta Poliçesi uyarınca davalıdan tahsiline karar verilmesini talep etmektedir. Davacı tacir ise de, alacağını temlik eden ... ile davalı şirket arasında akdi bir ilişki olup, davalının sorumluluğunun kaynağı bu sözleşmedir.
@@ -59,9 +67,13 @@ Temlik eden ...' ın tacir olduğuna dair dosyada bir delilin bulunmadığı, t�
 
 ## İstanbul BAM 13. HD 2021/690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652541500)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; kasko poliçesi kapsamında hasar tazminatı talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nce 1 Eylül 2020 tarihi itibari ile uygulanmasına karar verilen Bölge Adliye Mahkemeleri iş bölümü kararlarından İstanbul Bölge Adliye Mahkemesi için düzenlenen iş bölümünün 8., 9. ve 40. Hukuk Daireleri iş bölümü 13. bendine göre; sigortalının kendi trafik kasko sigortasına, trafik sigortasının da kendi sigortalısına karşı açtığı tazminat davaları ile yolcu taşıma ilişkisi dâhil sigortanın taraf olduğu her türlü cismani ve maddi zararlı trafik kazalarından doğan davalar nedeniyle verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 8, 9 ve 40. Hukuk Daireleri' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 8., 9. ve 40. Hukuk Dairesi'ne gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 8. HD 2021/662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648146400)
 
 Dava, trafik kazası sonucunda meydana gelen ölüm olayına dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.
 
@@ -100,6 +112,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 8. HD 2021/472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639921000)
+
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle davacıların maddi tazminata ilişkin davadan feragat etmeleri nedeninin yargılama sırasında zarar sorumlularından biri olan sigorta şirketince yapılan ödeme olması ve bu ödemeden diğer zarar sorumlularının yararlanacak bulunması karşısında, maddi tazminata ilişkin olarak verilen ret kararına bağlı olarak davalı taraf yararına vekalet ücreti takdir edilmemiş olmasında usul ve yasaya aykırı bir yön tespit edilemediğinden davalı ... vekilinin bu yöne ilişen istinaf itirazları yersizdir.Davalı vekilinin manevi tazminata ilişkin istinaf itirazına gelince;Görülmekte olan davada, dava dilekçesindeki açıklamalara göre, manevi tazminat istemi sadece davalılar ... ve ... yönletilmiş olduğu, yargılama sırasında aracın ihtiyari mali mesuliyet sigortacısı olduğu belirlenen davalı ... A.Ş'nin aynı zamanda aracın kasko sigortacısı bulunduğunu kabul ederek davacı tarafa toplam 50.000,00-TL manevi tazminat ödemesi yaptığı dosya kapsamından anlaşılmaktadır.
 Davacının uğradığı zarar tek bir olaydan kaynaklanmakta olup, 2918 sayılı KTK'nın 88 ve TBK'nın 162 ve devamı madde hükümlerine göre; sigortacı dahil haksız eylem sorumlularından her biri teselsül hükümleri uyarınca tam tazminatla yükümlüdürler. Kusursuz veya bir miktar kusurlu olan davacı taraf, yasanın verdiği müteselsil talep hakkından açıkça vazgeçmedikçe, kendi kusuru dışında kalan kusur sorumlularının tamamına veya birkaçına ya da sadece birine karşı dava açarak uğradığı zararın tamamının giderilmesini isteyebilir. Bu durumda, kazaya neden olan aracın, davalı ... Sigorta A.Ş nezdinde kasko sigortalı olması, görülmekte olan davada manevi tazminat taleplerinin aracın maliki ve sürücüsüne yöneltilmesine engel olmayacağı açıktır. 6098 sayılı Türk Borçlar Kanunu’nun 56/1. maddesine göre, hakimin olayın özelliklerini göz önünde tutarak manevi tazminat adı ile hak sahibi yararına takdir edeceği para tutarı, adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır.
 
@@ -108,6 +122,8 @@ Davacının uğradığı zarar tek bir olaydan kaynaklanmakta olup, 2918 sayıl�
 HÜKÜM: Gerekçe uyarınca;1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı ... (...) vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645086600)
 
 Dava, yaralamalı trafik kazası nedeni ile geçici ve tam işgöremezlik tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -137,6 +153,8 @@ HMK 355.maddesi gereğince istinafa başvuranın sıfatı, istinaf konusu yapıl
 
 ## İzmir BAM 11. HD 2021/293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635311000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davacının yolcusu olduğu araç sürücüsünün % 100 kusuruyla gerçekleşen kazada yaralanan davacıda, Ege Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı'ndan alınan raporda % 12.3 oranında malul kaldığının tespit edildiği, hesap raporunda kusur ve maluliyet oranına göre, davacının sürekli iş görmezlik ( efor kaybı) tazminatının 84.308,69 TL olduğunun tespit edildiği, bilirkişi raporlarının benimsendiği gerekçesiyle, davanın kabulüne ve 84.308,69 TL'nin dava tarihinden itibaren işleyecek ticari faiz ile birlikte davalıdan tahsiline karar verilmiştir.
 
 …
@@ -148,6 +166,8 @@ Olaya ilişkin düzenlenen kaza tespit tutanağı ve savcılıkça yapılan kovu
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629156400)
 
 Dava, kasko sigortasından kaynaklanan alacağın tahsiline yönelik icra takibine yapılan itirazın iptali isteğine ilişkindir.
 

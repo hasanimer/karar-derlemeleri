@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2022/26 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730987500)
+
 Dava, trafik kazasından kaynaklanan hasar tazminatı istemine ilişkindir.
 
 …
@@ -54,6 +56,8 @@ Açıklanan nedenlerle, dosya kapsamı, kararın dayandığı delillerle gerekti
 
 ## İstanbul BAM 16. HD 2021/2276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714334800)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatına ilişkindir.
 
 …
@@ -68,6 +72,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile: Davalı vekilinin istinaf istem
 
 ## İstanbul BAM 8. HD 2021/1955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711373800)
+
 Sigorta A.Ş. tarafından trafik sigortası yapılmış olan ... plakalı aracın 02/10/2015 günü kazaya karıştığı, kazada davacıların desteğinin vefat ettiği, müteakip davacıların eldeki davayı açtığı anlaşılmıştır. Davanın konusunu oluşturan trafik kazası 02/10/2015 tarihinde meydana gelmiş olup, ilk derece mahkemesi tarafından 14/05/2015 tarihli 29355 sayılı resmi gazetede yayınlanan ve 01/06/2015 tarihi itibarıyla yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca değerlendirme yapılıp karar verilmiştir. Bilindiği üzere Karayolları Trafik Kanunu'nun 90 ve 92.maddeleri içeriğindeki "Trafik Sigortası Genel Şartları" ifadeleri Anayasa Mahkemesi'nin 09/10/2020 tarihli Resmi Gazetede yayınlanan 17/07/2020 tarih ve 2019/40 Esas sayılı kararı ile iptal edilmiştir. Hemen belirtilmelidir ki, Anayasa'nın 153.maddesine göre, Anayasa Mahkemesinin iptal kararları gerekçesi yazılmadan açıklanamamakta, Resmi Gazetede yayımlandıktan sonra yürürlüğe girmektedir. Anayasa Mahkemesinin iptal kararları Anayasa gereğince yasama, yürütme, yargı organları, idari makamlar, gerçek ve tüzel kişileri bağlayıcı niteliktedir.
 O halde öncelikle Anayasa Mahkemesi'nin bu iptal kararının eldeki davada uygulanabilirliğinin tespiti gerekir. Anayasasının 153. maddesinin 6.fıkrasında; "Anayasa Mahkemesi kararları Resmi Gazetede yayınlanır ve yasama, yürütme ve yargı organlarını, idare makamlarını, gerçek ve tüzel kişileri bağlar" düzenlemesi mevcut olup, bu düzenlemenin doğal sonucu olarak Anayasa Mahkemesi'nce bir kanun veya kanun hükmünde kararnamenin tümünün ya da bunların belirli hükümlerinin Anayasa'ya aykırı bulunarak iptal edildiğinin bilindiği halde görülmekte olan davaların Anayasa'ya aykırılığı saptanan kurallara göre görüşülüp çözümlenmesi, Anayasa'nın üstünlüğü prensibine ve hukuk devleti ilkesine aykırı düşeceği için uygun görülemeyeceği kabul edilmektedir. (Danıştay 4.
 
@@ -76,6 +82,8 @@ O halde öncelikle Anayasa Mahkemesi'nin bu iptal kararının eldeki davada uygu
 HÜKÜM: Gerekçe uyarınca, 1-Davacılar vekilinin istinaf başvurusunun kabulü ile, istinafa konu başlıkta yazılı ilk derece mahkemesinin kararının HMK'nın 353/1-a/6.maddesi hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2021/1938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720415100)
 
 Hukuk Dairesinin 2019/6267 (E)-2020/6402(K) sayılı 03/11/2020 tarihli kararında ve benzer nitelikteki kararlarında da ifade edildiği üzere; destekten yoksun kalma tazminatının konusu, desteğin yitirilmesi nedeniyle yoksun kalınan zarardır. Buradaki amaç, destekten yoksun kalanların desteğin ölümünden önceki yaşamlarındaki sosyal ve ekonomik durumlarının korunmasıdır. Olaydan sonraki dönemde de, destek olmasa bile, onun zamanındaki gibi aynı şekilde yaşayabilmesi için muhtaç olduğu paranın ödettirilmesidir. Haksız bir eylem sonucu desteğini yitiren kimse, 818 sayılı BK'nın 45 (6098 sayılı TBK'nın 53). maddesine dayanarak uğradığı zararın ödettirilmesini isteyebilir. 818 sayılı BK'nın 45 (TBK'nın 53/3). maddesine göre destekten yoksun kalma tazminatı, desteğin mirasçısı olarak geride bıraktığı kişilere değil, desteğinden yoksun kalanlarına aittir. Destekten yoksun kalma tazminatı isteyebilecek kişiler, mirasçılardan başka kişiler de olabileceği hususunda da herhangi bir ihtilaf yoktur.
 Murisin trafik kazasından kaynaklanan bir sorumluluğu söz konusu olduğunda ve koşulları oluştuğunda mirasçıları bundan sorumlu olduğu halde, aynı olay nedeniyle destekten yoksun kalan ve fakat mirasçı olmayan kişiler bundan sorumlu değildir (HGK.'nın 15.06.2011 gün ve 2011/17-142 E.-411 K. sayılı ilamı). Davacının destekten yoksun kalma tazminatı talebine dayanak olarak gösterdiği zarar; sürücünün ölümü sonucunda meydana gelmekle birlikte salt onun desteğinden yoksun kalınması olgusuna dayalı, mirasçılık sıfatıyla bağlı olmaksızın uğranılabilen bir zarardır. Sürücünün ölümü zararı doğuran olay olmakla birlikte, zarar doğrudan üçüncü kişi durumundaki destekten yoksun kalanlar üzerinde oluşmuştur. Bu zarardan doğan hak desteğe ait olmadığına göre, onun kusurunun bu hakka etkili olması da düşünülemez.
@@ -88,6 +96,8 @@ Dolayısıyla, davacının, ölenin mirasçısı sıfatına dayanmayan, doğruda
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2021/1901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712201200)
 
 Esas sayılı dosyası ile 3.713,92-TL asıl alacak, 445,67-TL vekalet ücreti, 61,20-TL mahkeme masrafı, 2.232,08-TL faiz toplamı 6.452,87-TL için ilamlı icra takibi yapıldığı, ...'nın icra dosyasına kapatma hesabı olarak 11.03.2015 tarihinde 7.634,27-TL tutarında ödeme yaptığı; akabinde ...'nın yaptığı harici araştırma sonucunda kazaya sebebiyet veren kusurlu ... plakalı aracın davalı sigorta şirketi nezdinde kaza tarihini kapsar şekilde trafik sigortalı olduğunun anlaşılması üzerine, ... tarafından ödenen bedelin rücuen tahili için, davalı sigorta şirketi aleyhine Beykoz İcra Müdürlüğü'nün ... Esasında 7.634,27-TL asıl alacak, 137,42-TL işlemiş faiz, 185,31-TL karar ve ilam harcı ve 3,24 Tl işlemiş faiz olarak toplam 7.960,24-TL üzerinden ilamsız takip yapıldığı, davalı sigorta şirketinin itirazı üzerine iş bu eldeki davanın açıldığı anlaşılmaktadır. ... Yönetmeliği'nin 9. maddesi uyarınca üçüncü kişiye ödenen tazminat, yönetmeliğin 16. maddesi gereğince rücuen talep edilebilir. ...nın rücu edebileceği tazminat tutarı, sürücünün kusur oranına ve zarar görenlerin gerçek zararına göre belirlenir.
 Somut olayda davacı ..., kazaya sebebiyet veren ve kazanın meydana gelmesinde %100 kusurlu olan ... plakalı aracın trafik sigortacısından, ödediği tazminatın rücuen tahsilini isteyebilecektir. Ancak, iş bu davanın dayanağını oluşturan ilama dayalı ödemenin nedeni olan ve İş Mahkemesinde görülüp kesinleşen dava dosyasında dava, ... tarafından sigorta şirketine ihbar edilmemiştir.Davacı ..., dava dilekçesinde eldeki dava açılmadan önce davalı sigorta şirketine rücuen ödeme yapması için başvurulduğunu, cevap vermemesi üzerine eldeki davanın açıldığını iddia etmiş; davalı sigorta şirketi ise davacının asıl alacak dışında, mahkeme masrafları, vekalet ücreti ve faiz isteyemeyeceğini, faizi ise ancak ihbar tarihinden itibaren isteyebileceğini savunmuştur.
@@ -120,6 +130,8 @@ Bu itibarla, davalının üçüncü kişilerin zararlarından sorumluluğunun zo
 
 ## İstanbul BAM 40. HD 2021/1890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716120700)
+
 Davacı vekili dava dilekçesinde özetle; trafik sigortası bulunmayan dava dışı ...in yönetimindeki ... plakalı aracın müvekkiline çarparak yaralanmasına neden olduğunu belirterek, fazlaya dair talep ve dava hakları saklı kalmak koşuluyla sürekli iş göremezlik nedeni ile 100,00 TL, geçi işgöremezlik nedeniyle 50,00 TL, geçici bakıcı gideri için 50,00 TL olmak üzere toplam 200,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.Davalı vekili cevap dilekçesinde özetle; dava şartı yerine getirilmediğinden davanın usulden reddi gerektiğini belirterek davanın aracın sürücüsü ve işletenine ihbar edilmesini talep etmiş, geçici iş göremezlik ve bakıcı giderinden müvekkili kurumun sorumlu olmadığını belirterek davanın esastan reddine karar verilmesini talep etmiştir.
 
 …
@@ -137,6 +149,8 @@ Davacı vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numar
 …
 
 ## İstanbul BAM 9. HD 2021/1867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702324600)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi (sürekli maluliyet) tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -193,6 +207,8 @@ Bu durumda, yukarıda açıklanan düzenlemeler çerçevesinde değerlendirme ya
 Davalı ... AŞ. vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/1824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713634200)
 
 Sigorta A.Ş. yönünden dava tarihi olan 27.09.2014 olduğu kanaatine varılmıştır.” denilmiş olup hüküm kısmında faiz başlangıcını temerrüt tarihi olan 06.07.2016 olarak yazıldığı, içerik ve hüküm arasında çelişki bulunduğu, bu çelişkinin giderilerek faiz başlangıç tarihi olarak dava tarihinin esas alınması gerektiği, hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Asıl dava, trafik kazası nedeniyle maddi tazminatın aracın ZMM Sigortacısından, birleşen davanın ise poliçeyi aşan kısmın kasko sigortacısından tahsili istemine ilişkindir. 05.10.2010 tarihinde davacının sevk ve idaresinde ki ... plakalı aracın ... plakalı araç ile çarpışması neticesinde trafik kazası meydana geldiği, davacının yaralandığı, müteakip elde ki asıl ve birleşen davayı açtığı, anlaşılmıştır.
 

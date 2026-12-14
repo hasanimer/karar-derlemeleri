@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2024/945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046904000)
+
 Davacılar vekili dava dilekçesinde;19/02/2018 tarihinde davalı ... sevk ve idaresindeki araç ile ... idaresindeki aracın ölümlü ve maddi hasarlı trafik kazası yaptığını, bu kazada ...'ın eşi, diğer davacılar ... ve ... babası olan ...'ın öldüğünü, Trafik Kazası Tespit Tutanağına göre davalı ...'ın asli ve tam kusurlu olduğunun anlaşıldığını, kusurlu aracın ... A.Ş. tarafından kasko poliçesi düzenlendiğini, davacıların tek desteklerini davalı sürücünün kusurlu davranışları sebebiyle yitirdiklerini belirterek, eş ... için 150.000 TL, çocuklar ... için 150.000 TL, ... için 150.000 TL olmak üzere toplam 450.000,00 manevi tazminatın müştereken ve müteselsilen davalılardan tahsilini istemiştir.
 
 Davalı ... A.Ş. vekili cevap dilekçesinde; poliçe ile manevi tazminat dahil 100.000 TL limitle sınırlandığını, davalı şirketin sigortalının kusuru oranında sorumlu olduğunu, davacıların manevi teminata ilişkin taleplerinin fahiş olduğunu, faizin dava tarihi itibari ile yasal faiz olması gerektiğini bildirerek, davanın reddini savunmuştur.
@@ -44,6 +46,8 @@ Davalı ...'ın istinaf başvurusunun KABULÜ ile Ankara 12. Asliye Ticaret Mahk
 
 ## İstanbul BAM 8. HD 2024/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033429800)
+
 Haksız fiil sorumluluğuna dayanan tazminat davalarında kusur araştırması yaptırılması gerekti inden açılan kamu davasının sonuçlanması ve kesinleşmesi beklenmiştir.İlgili ceza davasında alınan bilirkişi raporunda davalı sürücü ...'ın K. çekmece 7 Asliye Ceza Mahkemesinin 2016/377 esas sayılı dosyada kusurunun bulunmaması nedeniyle( taksirli birden fazla kişinin yaralanması nedeniyle açılan kamu davasında )beraat ettiği iş bu kararın da kesinleştiği anlaşıldığından, Kusur sorumluluğuna dayalı iş bu haksız fiilden kaynaklanan maddi manevi tazminat davalarında davalıları kusur izafe edilemeyeceğinden davacının açtığı davanın reddi gerekmiştir." gerekçesiyle; davanın reddine karar verilmiştir. Karara karşı davacılar tarafından birlikte istinaf yasa yoluna başvurulmuştur.
 Davacı asillerin istinaf nedenleri; davalı tarafın kazanın oluşumunda kusursuz olduğuna ilişkin belirleme ve değerlendirmelerin hükme esas alınmasının hatalı olduğu, zira kaza yeri incelenerek düzenlenen ve kendilerinin asli, karşı tarafın ise tali kusurlu olduğunu belirleyen rapor bulunduğu, bu durumda kusur tayini yönünden çelişki olduğunun gözetilmesi gerektiği, ayrıca kaza neticesinde her iki davacı yönünden büyük maddi ve manevi zararlar söz konusu olduğu halde, ilk derece mahkemesince davanın reddine karar verilmesinin hakkaniyetle bağdaşmadığı hususlarına ilişkin olup; istinaf süresi geçirildikten sonra sunulan ve itiraz gerekçelerine ek beyanları içeren 10/02/2021 günlü dilekçede de tedavilerine ilişkin tüm bilgi ve belgelerin yeterince değerlendirilmediğinden yeni delil teşkil edecek raporların ve ifade tutanaklarının dikkate alınması talebinde bulunulduğu anlaşılmıştır. Dava; trafik kazası neticesinde meydana gelen, bedensel zarara dayanılarak açılmış, maddi ve manevi tazminat isteğine ilişkin olup, davacıların istinaf yasa yoluna başvuru dilekçesinde açıkça ileri sürülen sebeplerle sınırlı olarak yapılan inceleme sonucunda;
 
@@ -52,6 +56,8 @@ Davacı asillerin istinaf nedenleri; davalı tarafın kazanın oluşumunda kusur
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacılar tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048332300)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
@@ -69,6 +75,8 @@ Davacılar vekilinin dilekçesinde ileri sürdüğü istinaf nedenlerinin incele
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... AŞ vekili ile davalılar ... ve ... Ticaret Limited Şirketi vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 8. HD 2024/788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024499900)
 
 Kazanın oluşumunda müvekkilinin kusursuz olduğu, haksız fiilden kaynaklanan tazminat davalarında tazmin yükümlülüğünün olay tarihi itibariyle muaccel hale geldiği, yaklaşık ispat koşulu gerçekleşmesine rağmen mahkemece ihtiyati haciz talebinin kabulü yerine reddine karar verilmesinin hukuka aykırı olduğu, ayrıca adli yardım taleplerinin kabulü ile müvekkilinin dava ile ilgili harç ve masraflar bakımından adli yardımdan faydalanmasına karar verilmesi gerekirken mahkemece adli yardım taleplerinin reddine karar verilmesinin de hatalı olduğu, hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 (1)İlk derece mahkemesince verilen hangi kararlara karşı istinaf yasa yolun başvurulabileceği, HMK'nın 341-(1) maddesinde "İlk derece mahkemelerinin aşağıdaki kararlarına karşı istinaf yoluna başvurulabilir: a) Nihai kararlar b) İhtiyati tedbir ve ihtiyati haciz taleplerinin reddi kararları, c) karşı tarafın yüzüne karşı verilen ihtiyati tedbir ve ihtiyati haciz kararları, d) karşı tarafın yokluğunda verilen ihtiyati tedbir ve ihtiyati haciz kararları" olarak belirtilmiştir.Adli yardım, 6100 sayılı HMK'nın 336 ve devamı maddelerinde düzenlenmiştir. HMK'nın 337/2 maddesinde "adli yardım talebinin reddine ilişkin kararlara karşı, tebliğden itibaren bir hafta içinde kararı veren mahkemeye dilekçe vermek suretiyle itiraz edilebilir. Kararına itiraz edilen mahkeme, itirazı incelemesi için o yerde adli yardım talebi yapılan hukuk mahkemesinin birden fazla dairesinin bulunması halinde, numara olarak kendisini izleyen daireye, son numaralı daire için birinci daireye, o yerde adli yardım talebi yapılan hukuk mahkemesinin tek dairesini bulunması halinde ise aynı işlere bakmakla görevli en yakın daireye gönderir. İtiraz incelemesi neticesinde verilen karar kesindir.
@@ -102,6 +110,8 @@ Dava, trafik kazası sonucu ölüm nedeniyle ölenin yakınlarının destekten y
 
 ## İstanbul BAM 9. HD 2024/667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030190200)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -114,6 +124,8 @@ Sigorta Şirketi'ni ve araç işleteni ile araç sürücüsünü, 21.08.2016 tar
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027910800)
 
 Davacılar vekili dava dilekçesinde; 07/12/2018 tarihinde küçük ...'ın davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu servis aracında okula gitmek için indiğini, engel durumu nedeniyle ağır hareket ettiği sırada araç sürücüsünün çevre kontrolü yapmadan harekete geçmesi nedeniyle aracın küçüğün ayağının üzerinden geçmesi sonucunda ...'ın yaralandığını ileri sürerek, davacı ... için 1.000,00 TL maddi tazminatın davalılardan, davacı ... için 50.000,00 TL, davacı anne ... için 20.000,00 TL ve davacı baba ... için 20.000,00 TL manevi tazminatın araç işleteni ve sürücüsünden kaza tarihinden itibaren işleyecek avans faizi ile tahsiline karar verilmesini talep etmiştir.
 
@@ -156,6 +168,8 @@ Davacıların desteğinin vefat etmesine neden olan trafik kazasında, müteveff
 
 ## İstanbul BAM 9. HD 2024/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009374200)
+
 Hukuk Dairesi'nin kaldırma ilamında "Mahkemece önceden ödetilmesine karar verilen bu miktarı geçmemek ve tahsilde tekerrür etmemek kaydıyla tahsile karar verilmesi" gerektiği yönünde karar verildiğini ancak mahkemece hüküm kurulurken yine müvekkil ... ve diğer davalı ... ile birleşen dosya davalısı ...nın sorumlulukları farklıymış gibi hüküm kurulduğunu, asıl dava ile birleşen davada hükmolunan tazminat aynı zarar iddiasına karşılık olarak hukuka aykırı olarak mükerrer olarak hükmolunan tazminat olup tek alacak için ayrı ayrı mükerrer olarak tazminata ve vekalet ücretine hükmolunduğunu, ilamın 12. maddesinde "Asıl davada davalı ... kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan AAÜT uyarınca reddolunan manevi tazminat miktarı üzerinden hesaplanan 2.000,00 TL vekalet ücretinin davacılardan alınarak davalıya verilmesine" karar verilmiş ise de, iki davacı arasında zorunlu dava arkadaşlığı bulunmadığını, iki davacı yönünden reddolunan manevi tazminat tutarı yönünden ayrı ayrı ve nispi vekalet ücretine hükmolunması gerektiğini tazminat miktarı kadar ve tek vekalet ücretine hükmolunmuş olması da hukuka aykırı olduğunu belirterek istinaf yasa yoluna
 başvurmuştur. Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Mahkemece ilk verilen hükmün davacılar vekili, davalı ... vekili, davalı ... vekili, davalı ... tarafından istinaf edilmesi üzerine Dairemizin 21/04/2022 tarih, 2020/385 Esas ve 2020/796 Karar sayılı kararı ile "... Davalı tarafın zamanaşımına yönelik istinaf itirazı yerinde değildir. Davalı ..., ... plakalı aracın maliki olduğuna göre, işleten olarak kaza anında bu aracı kullanan sürücünün kusurundan dolayı doğan zarardan davacıya karşı müteselsilen sorumludur. Aracın bir başkası tarafından işletilmesi de bu sorumluluğu kaldırmayacaktır. Bu nedenle Mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik yoktur.
 
@@ -164,6 +178,8 @@ başvurmuştur. Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993929800)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 

@@ -38,9 +38,13 @@ Türk Borçlar Kanunu'nun 163. maddesinde yazılı olduğu şekilde zarara uğra
 
 ## İstanbul BAM 37. HD 2022/2857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828788900)
+
 Sigorta A.Ş aleyhine açılan davanın 6325 Sayılı Kanun'un 18/A maddesi uyarınca davacı tarafça dava şartının yerine getirilmediği, iş bu dava şartının sonradan tamamlanabilir nitelikte de olmadığı, aksinin kabulü düzenlemenin amacına aykırı olacağı değerlendirilerek davanın usulden reddine karar verildiği anlaşılmıştır.Zorunlu mali sorumluluk sigortacısı olan davalılar ... Sigorta A.Ş hakkındaki dava dosyadan tefrik edildikten sonra, dosyada kalan davalı ile davacı gerçek kişidir. Davacının ve davalının dosyada tacir olduğuna dair bir delil bulunmadığından, açılan dava TTK'nın 4/1. maddesinde açıklandığı şekilde ticari dava niteliğinde değildir. Başka bir ifadeyle davacı ile davalı gerçek kişiler arasındaki uyuşmazlık, haksız fiil niteliğinde olup, uyuşmazlığın genel hükümler uyarınca İstanbul Anadolu 15. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Erzurum BAM 3. HD 2022/2400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846215500)
 
 Davacı vekili 25/10/2019 havale tarihli dava artırım dilekçesi ile davacılardan ... için başlangıçta 1.000,00 TL destekten yoksun kalma maddi tazminat taleplerini, dosyaya sunulan bilirkişi raporu doğrultusunda 237.152,86 TL arttırarak 238.152,86 TL üzerinden, ... ... için başlangıçta 1.000,00 TL destekten yoksun kalma maddi tazminat taleplerini, dosyaya sunulan bilirkişi raporu doğrultusunda 35.480,68 TL arttırarak 36.480,68 TL olmak üzere toplamda 274.633,54 TL üzerinden, manevi tazminat taleplerinin ise, dava dilekçesinde belirtildiği şekilde karar verilmesini talep etmiş, dava artırım harcını da yatırdıkları görülmüştür.
 
@@ -63,6 +67,8 @@ sigorta sorumluluğunun olmadığını, zarardan kurumun sorumlu olmadığını,
 Erzurum Asliye Ticaret Mahkemesi'nin 28/02/2020 tarih ve 2015/437 Esas, 2020/120 Karar sayılı kararının, HMK’nın 355, 353/(1)-a-6. maddesi gereğince RE'SEN KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/2289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848130200)
 
 Dosya kapsamından, 05/04/2014 tarihinde davalı şirket adına kayıtlı ve diğer davalı ... AŞ tarafından ZMMS ile sigortalanan ... plakalı aracın davalı ...'nun sevk ve idaresinde iken, davacının yolcu olarak bulunduğu dava dışı ...'nın kullandığı ... plakalı araca çarpması ile meydana gelen trafik kazasında davacının yaralanması nedeniyle davalı sürücünün kusuru ile sınırlı olmak kaydıyla maddi manevi tazminat talep edildiği anlaşılmaktadır. Birleşen dosyada ise davacı vekili dava dilekçesi ile; "İstanbul 18. Asliye Ticaret Mah. 2015/491 E. sayılı dosyasında daha önce davamızı ıslah ettiğimiz ve aynı davada tekrar ıslah yapılamayacağı ise HMK 176/2 "(2) Aynı davada, taraflar ancak bir kez ıslah yoluna başvurabilir." maddesinin bir sonucudur. Bu nedenle 24.01.2020 tarihli bilirkişi ek raporu ile davalıların sorumlu tutulacağı miktar olan %20 kusur oranı ile orantılı olarak 5.576,43 TL tutarı ve 27.03.2018 tarihli ıslah dilekçemiz ile 4.092,44 TL'ye ıslah edilince taleplerimizde eksik kalan 1.483,99 TL maddi tazminat için işbu davayı açma ve işbu davanın İstanbul 18. Asliye Ticaret Mahkemesi 2015/491 Esas sayılı dosyasında birleştirilmesini talep etme zarureti hasıl olmuştur.
 " şeklindedir. HMK'nın 341/2. maddesine göre miktar veya değeri üçbin Türk Lirasını geçmeyen mal varlığı davalarına ilişkin kararlar kesindir. Yeniden değerleme oranındaki artış sonucu somut olayda yerel mahkeme hükmünün verildiği 2020 yılı için HMK'nın 341/2. maddesindeki kesinlik sınırı 5.390,00 TL olacaktır. Bu halde, davanın kabul edilen maddi tazminat miktarı karar tarihine göre uygulanması gereken 2020 yılı için öngörülen kesinlik sınırının altında kaldığından tarafların İlk Derece Mahkemesince verilen karara karşı HMK'nın 341/4.fıkrası gereğince istinaf hakkı yoktur. Yerel mahkemece, kanun yolunun açık olduğunun belirtilmesi de sonuca etkili değildir. Bu nedenle davacı vekilinin istinaf başvurusunun HMK'nın 352/1-b maddeleri gereğince reddine karar verilmiştir. Yargıtay 17.
@@ -93,6 +99,8 @@ Somut uyuşmazlıkta davacıda meydana gelen bedensel zararlar nedeniyle ..... .
 
 ## İstanbul BAM 40. HD 2022/2235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860775300)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemlerine ilişkindir.
 
 …
@@ -105,6 +113,8 @@ Hukuk Dairesi 2020/2063 E.-2021/3301 K. sayılı ilamı ve benzer nitelikteki Ya
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1) Davacılar ... ve ... vekilinin ve davalılar ... ile ... Turizm Ltd. Şti. vekilinin istinaf başvurularının HMK'nın 353/1-b/1.maddesi gereğince ayrı ayrı esastan reddine …
 
 ## Ankara BAM 26. HD 2022/2190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837319800)
 
 Davacı vekili dava dilekçesinde özetle; 27.03.2014 tarihinde davalılardan ...’a ait ...’ın sevk ve idaresindeki ... Sigorta A.Ş.’ye Zorunlu Mali Mesuliyet Sigortası ile sigortalı ... plakalı araç ile davacının içinde yolcu olarak bulunduğu dava dışı ...’nın sevk ve idaresindeki davalı
 
@@ -134,6 +144,8 @@ Yukarıda 1 ve 4 no'lu bentlerde açıklanan nedenlerle davacı vekilinin, 1,2,3
 
 ## Kayseri BAM 3. HD 2022/2067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845233900) ⚠ Bedesten künyesindeki karar tarihi (23.12.2022) metindeki hüküm tarihiyle (21.12.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 3-) Davalı sigorta şirketi, kazaya karışan ..... plaka sayılı aracın trafik sigortacısı olup, 2918 sayılı KTK'nun 99/1. maddesi ile ZMSS Genel Şartları'nın B.2. maddesi uyarınca, rizikonun ihbar edildiği tarihten itibaren 8 iş günü içinde sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır. Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalının temerrüt faizinden sorumlu olduğunun kabulü gerekir. Ancak, bu tür davalarda sigorta şirketleri yönünden faiz başlangıcı (temerrüt) tarihinin hiç bir duraksamaya yer vermeyecek açıklıkta belirlenmesi gerekir. İlgililerce gerekli belgeler eklenerek 2918 sayılı Kanunun 98 ve 99. maddelerinde yazılı şekilde sigorta şirketine başvurulmasına karşın sekiz iş günü içerisinde ödeme yapılmadığı takdirde anılan sürenin sonunda temerrüt olgusunun gerçekleştiğinin ve faiz başlangıcının da bu süre sonuna karşılık gelen tarih olduğunun kabulü gerekmektedir. Hiç başvurulmaması veya gerekli belgeler eklenmeksizin başvurulması durumunda ise sigorta şirketinin temerrüdünden söz edilemeyeceğinden, şirkete karşı girişilen icra takip tarihinin veya takibe girişilmeden dava açılmışsa dava tarihinin faiz başlangıcı olarak kabulü zorunludur.
 (Benzer bir uyuşmazlıkta Yargıtay 17. Hukuk Dairesi'nin E:2018/3847, K:2020/823 sayılı kararında da aynı yönde kabul ve açıklamalara yer verilmiştir.)
 
@@ -145,6 +157,8 @@ Yukarıda ayrıntılı olarak belirtildiği üzere davanın çözümünü sağla
 1-) Tarafların istinaf başvurularının, gerekçe bölümünde ayrıntılı olarak belirtilen sebepler yönünden KABULÜ İLE; 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince Kayseri 2. Asliye Ticaret Mahkemesinin 02.11.2021 tarihli, 2019/323 Esas, 2021/901 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2022/1950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838142600)
 
 Davacılar vekili dava dilekçesinde özetle; 08/09/2018 tarihinde ... plakalı aracın yaya yolunda karşıya geçen müvekkillerinin kardeşi ... 'e çarparak ağır şekilde yaralanmasına sebebiyet verdiğini, müvekkillerinin kaza nedeniyle yaşadıkları acı ve ızdırabın tartışmasız olduğunu, bu nedenlerle usul ekonomisi bakımından davanın Kayseri 1. Asliye Ticaret Mahkemesinin 2018/809 Esas sayılı dosyası ile birleştirilmesine karar verilmesini talep etmiştir. Davalı ... vekili cevap dilekçesinde özetle; talep edilen alacağın zamanaşımına uğradığını, kazanın müvekkilinin yeşil ışıkta geçerken davacının yola atlaması nedeniyle meydana geldiği, müvekkilinin ışık ve hız ihlali yapmadığını, yaralanan şahsın bizzat kendisinin dava açabileceğini, bu nedenlerle davanın reddine karar verilmesini talep etmiştir.
 
@@ -160,6 +174,8 @@ Somut olayda, mahkemece manevi tazminat davası yönünden, talebin kabul edilen
 
 ## İstanbul BAM 8. HD 2022/1920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849632600)
+
 30/01/2011 günlü trafik kazasına karıştığı ileri sürülen ... plaka sayılı araç, vekil edeni sigorta şirketi nezdinde ZMM sigortalı ise de davacı sigorta şirketi tarafından yapıldığı belirtilen ödemenin hangi yöntemle yapıldığı belli olmadığı gibi ödenmesi gereken gerçek bir meblağ olup olmadığının tespit edilemediğini, kaldı ki ...'ın doğrudan müvekkili şirket nezdinde sigortalı olması ve sigortalı aracın işleteni bulunması nedeniyle bu kişiye yapılan bir ödemenin vekil edeni şirketten rücu edilemeyeceğini ve zaman aşımı süresini de geçirmiş bulunduğu ileri sürülerek davanın reddine karar verilmesini savunmuştur.Mahkemece: iddia, savunma, toplanan deliller, bilirkişi raporu, icra takip dosyaları, Samsun Asliye Ticaret Mahkemesinde görülerek sonuçlandırılan 2014/724 Esas sayılı dava dosyası ve tüm dosya kapsamı değerlendirilerek;
 Davacı sigorta şirketi nezdinde ZMM sigortalı olan ... plaka sayılı araçla davalı sigorta şirketi nezdinde ZMM sigortalı bulunan ... plaka sayılı aracın karıştığı trafik kazasının oluşumunda davacı sigorta şirketince sigortalanan araç sürücüsünün %75 oranında, davalı sigorta şirketi tarafından sigortalanan araç sürücüsün ise %25 oranında kusurlu olduğunun tespit edildiği, söz konusu bu kazada yaralanan şahısların Samsun Asliye Ticaret Mahkemesinde açtıkları dava sonucunda, davacı sigorta şirketince icra dosyasına ödenen meblağın davalı sigorta şirketince sigortalanan araç sürücüsünün %25'lik kısmına isabet eden tutarın tahsili için 2 yıllık yasal rücu süresinde açılan icra takibinde davalı borçlunun itiraz etmesi üzerine eldeki davanın açıldığının anlaşıldığı, böyle bir durumda dava dışı şahıslara ödenen meblağın, ödeme tarihinden itibaren işletilecek yasal faizi ile birlikte (kusura isabet eden kısmının) davalı sigorta şirketince karşılanması gerektiği halde herhangi bir bilgi ve belge olmaksızın yapılan takibe itirazın kötü niyetli olduğu, davalılar lehine icra inkar tazminatına hükmedilmesi gerektiği şeklindeki gerekçeyle; -DAVANIN KABULÜNE -Davaya konu İstanbul ...
 İcra Müdürlüğünün ... Esas sayılı icra dosyasında davalı-borçlunun yaptığı tüm itirazların ayrı ayrı İPTALİNE, icra takibinin;
@@ -173,6 +189,8 @@ HÜKÜM/ Gerekçe uyarınca;1-Davalı vekilinin istinaf başvurusunun yukarıda 
 
 ## Kayseri BAM 3. HD 2022/1904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838190400)
+
 Somut olayda, müteveffalar ... ve ... davalı ... 'in kullandığı otomobilde yolcu konumundadır. Bu otomobilin işleteni davalı ... 'dir. Meydana gelen trafik kazasında asıl ve birleşen dosyalar davacılarının destekleri olan ... ve ... vefat etmiştir. Davalılar tarafından süresinde hatır taşıması def'inde bulunulmuştur. Yargılama sırasında dinlenen davacı tanığı ... , davalı ... 'in ücret karşılığında oğlu müteveffa ... ve diğer arkadaşlarını staj yerine götürdüğünü oğlu ... 'ın kendisine anlatmasından dolayı bildiğini beyan etmiştir. Yargıtay uygulamaları doğrultusunda davacı tanığının beyanlarının bazıları oğlundan duyum, bazıları ise görgüye dayalı olmayan beyanlar olup hükme esas alınamaz. Kaldı ki adı geçen tanık aynı mahiyette açılan ve Kayseri 1. Asliye Ticaret mahkemesinde görülen başka bir davanın davacısı konumunda olup hatır taşıması olup olmaması onun menfaatlerini de yakından etkilemektedir. Tanık ... hatır taşıması konusunda herhangi bir anlatımda bulunmamıştır. Davalı ... ve... tanığı ... ise davalı ... 'in ücret karşılığı taşıma yapmadığını beyan etmiştir.
 Bu tanık bizzat davalı ... 'in kullandığı otomobilde yolcu konumunda olup, kazaya karışan aracın hususi kullanıma tahsisli otomobil olduğu, davalı ... 'in mesleğinin taşımacılık olmadığı, arabasına bindirdiği kişilerin beraberce staj yaptıkları arkadaşları olduğu dikkate alındığında tanık ... 'nin anlatımları hayatın olağan akışına uygun görülmüş, meydana gelen kazada ücret karşılığı bir taşımanın söz konusu olmayıp hatır taşımasının söz konusu olduğu kanaatine varılmıştır. Dolayısıyla ilk derece mahkemesince aktüer bilirkişi raporunda tespit edilen destekten yoksun kalma zararlarından hatır taşıması nedeni ile Türk Borçlar Kanunu'nun 51. maddesi gereğince Yargıtay 4. Hukuk Dairesinin yerleşik uygulamasına uygun şekilde %20 oranında indirim yapılması doğru olup davacılar vekilinin somut olayda hatır taşımasının söz konusu olmadığı ve hatır taşıması indirim oranının yüksek yapıldığı yönündeki istinaf itirazları yerinde bulunmamış ve reddedilmiştir.
 
@@ -181,5 +199,7 @@ Bu tanık bizzat davalı ... 'in kullandığı otomobilde yolcu konumunda olup, 
 Hal böyle olunca yukarıda açıklanan nedenler ve tüm dosya içeriğine göre; istinaf başvurusunda bulunanın sıfatı ve istinaf nedenleriyle sınırlı olarak yapılan inceleme üzerine; ilk derece mahkemesince taraflarca gösterilen delillerin toplanmasında, değerlendirilmesinde esas ve usul bakımından istinaf kanun yoluna başvuran tarafların aleyhine sonuç doğuracak mahiyette hukuka aykırılık bulunmadığı, asıl ve birleşen dosya davacıları vekili ile asıl ve birleşen dosya davalısı... A.Ş. vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 sayılı HMK'nun 353/1. fıkrası (b-1) bendi uyarınca istinaf başvurularının esastan reddine ilişkin karar verilmesi gerektiği anlaşılarak aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Kayseri BAM 3. HD 2022/1903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840507100)
 
 DELİLLERİN DEĞERLENDİRİLMESİ Ve GEREKÇE:Dava, trafik kazasından kaynaklı 6098 sayılı Türk Borçlar Kanunu'nun 54. maddesi gereği cismani zarardan, tedavi giderlerinden oluşan maddi tazminat davası ve aynı kanunun 56/1. maddesi gereği manevi tazminat istemine ilişkindir.Kayseri 2. Asliye Ticaret Mahkemesi’nin 14/07/2021 tarih 2016/795 Esas 2021/612 Karar sayılı kararı ile, trafik kazasından kaynaklı maddi tazminat ve manevi tazminat davasının kısmen kabulüne kısmen reddine karar verilmiştir.İlk derece mahkemesi kararına karşı süresi içerisinde davacılar vekili, davalı ... Sigorta vekili, davalı ... vekili, davalı ... Sigorta vekili, davalı ... şirketi vekili tarafından istinaf kanun yoluna başvurulmuştur.İstinaf incelemesi HMK 355. maddesi gereğince ileri sürülen istinaf sebepleri ve kamu düzeni ile sınırlı olarak yapılmıştır.Duruşma açılmasını gerektiren sebepler bulunmadığından HMK'nın 353 ve 355 maddeleri gereğince inceleme ve müzakereler dosya üzerinden yürütülmüştür.

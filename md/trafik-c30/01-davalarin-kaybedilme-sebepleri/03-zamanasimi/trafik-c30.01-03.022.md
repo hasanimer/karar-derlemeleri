@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2019/1617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514841400)
+
 Davacılar vekili dava dilekçesi ile; 25/08/2008 tarihinde davacıların içinde yolcu olarak bulunduğu sürücü...'ın sevk ve idaresindeki Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Sigortası bulunmayan ... plakalı aracın ...'ın sevk ve idaresindeki ... plakalı tıra arkadan çarpması şeklinde gerçekleşen trafik kazası sonucu davacıların yaralandığını ve malul kaldıklarını, kazaya karışan ... plakalı aracın Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Sigortasının bulunmaması nedeniyle Sigortacılık Kanununun 14. maddesi gereğince Güvence Hesabına başvuru yapıldığını ancak talebin sonuçsuz kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla her bir davacı için ayrı ayrı 50,00'şer TL maddi tazminatın davalı ... Hesabından tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Davacılar vekilinin istinaf talebinin KABULÜ ile; İstanbul 12. Asliye Ticaret
 
 ## İstanbul BAM 8. HD 2019/1267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509997800)
+
 26/05/2007 günlü kazaya karıştığı belirtilen ... plaka sayılı aracın, vekil edeni nezdinde trafik sigortalı olduğunu, ancak talebin zamanaşımına uğradığını belirterek, davanın reddine karar verilmesini istemiş; vekil edeni şirketin sorumluluğu yoluna gidilecek olur ise de, maluliyetin usulüne uygun şekilde belirlenmesi ile birlikte, maluliyetin kazayla illiyetli olup olmadığının ve ayrıca değişen durum olup olmadığının tespit edilmesi gerektiğini ileri sürerek, davaya karşı koymuştur.Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, davalı ... şirketi nezdinde trafik sigortalı bulunan aracın neden olduğu trafik kazasında araç içinde yolcu olarak bulunan davacının yaralandığı, yaralanmaya bağlı oluşan maluliyet oranının başvuruya eklenen dayanak rapordan da anlaşılacağı üzere, 21/06/2016 tarihinde öğrenildiği ve sigorta şirketine 22/07/2016 tarihinde başvuruda bulunulduğu, dolayısıyla zamanaşımı süresinin geçirilmemiş olduğu, dayanak maluliyet raporunun da usulüne uygun bir rapor niteliğinde bulunduğu görüşünden hareketle, hükme esas alınan aktüer bilirkişi raporu doğrultusunda davanın kabulü ile 60.000,00-TL maluliyet zararının 27/12/2016 tarihinden işletilecek yasal faizi ile
 birlikte davalı ... şirketinden tahsiline karar verilmiş, davalı ... şirketi vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine itirazı üzerine; itiraz reddedilmiş, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı davalı ... şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; kazanın 26/05/2007 tarihinde meydana geldiği gözetildiğinde, görülmekte olan davanın 8 yıllık uzamış ceza zamanaşımı süresinin dolmasından sonra açılması nedeniyle reddi gerektiği, ayrıca dayanak maluliyet raporunda kaza ile illiyet bağı kurulmadığı ve usulüne uygun olarak düzenlenmiş geçerli bir rapor niteliğinde bulunmadığı, kusur yönünden de herhangi bir inceleme yapılmadığı halde, yazılı biçim ve şekilde karar verilmesinin hatalı olduğu, kabule göre de, vekalet ücretinin doğru şekilde belirlenmediği hususlarına yöneliktir.İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;Dava, trafik kazasından kaynaklanan maluliyet zararının giderilmesi isteğine ilişkindir.Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ile bir talepte bulunulması halinde zararın kapsamının belirlenmesi açısından
 malûliyetin varlığı ve oranının belirlenmesi esaslı unsurdur.
@@ -48,6 +52,8 @@ malûliyetin varlığı ve oranının belirlenmesi esaslı unsurdur.
 HÜKÜM: Gerekçe uyarınca;1-Davalı ... vekili yapılan istinaf başvurusunun yukarıda açıklanan nedenle KABULÜ ile; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 07/09/2017 gün ve 2017/İ.2371-2017/İHK.3376 sayılı kararını HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/475286300)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, davalının yetki itirazı HMK 10.maddesi gereğince rededilerek ,TTK 855/1 maddesi gereğince taşıma sözleşmesinden kaynaklı ve eşyaya ilişkin açılacak davaların 1 yıllık zamanaşımına tabi olduğu, TTK 855/5 maddesine göre taşıyıcının kastından veya pervasızca davranışından yahut ihmalinden dolayı zarar halinde 3 yıllık sürenin olduğunu, taşıyıcının trafik tutanağında bu tür davranışlara dair delil bulunmayıp eşyanın tesliminden itibaren 1 yıllık zamanaşımı süresi dolduğu gerekçesiyle zamanaşımı nedeniyle davanın reddine karar verilmiştir.
 
@@ -62,6 +68,8 @@ Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 40. HD 2019/49 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529884800)
+
 Ancak eylem suç teşkil ediyor olması halinde uzamış zamanaşımı uygulanacaktır.Söz konusu yasal düzenleme ve Yerleşik Yargıtay içtihatları gereği failin sonradan öğrenilme ve maluliyete ilişkin gelişen durum bulunmadığı müddetçe zamanaşımı başlangıcı kaza tarihidir. Davacı gerçekleşen trafik kazası nedeniyle aynı gün ameliyata alınmış ve ceza dosyasına mudahil olmuştur. Bu durumda zarar gören kaza tarihi itibariyle zararı ve faili öğrenmiş bulunmaktadır. Gelişen bir durumun varlığı iddia ve ispat edilmiş olmadığına göre itiraz hakem heyetinin zamanaşımına ilişkin başangıç tarihine dair kabulünde isabet bulunmamaktadır.
 O halde kaza tarihi olan 27/10/2008 tarihinden işbu hakeme yapılan başvuru tarihi olan 25/01/2017 tarihine kadar (kazada yaya olarak cismani zarara uğrayan davacının yaralanması aynı zamanda suç teşkil ediyor olması nedeniyle eylem tarihinde yürürlükte bulunan 5237 sayılı Ceza Kanunu gereğince uzamış zamanaşımı süresi 8 yıldır) zamanaşımını kesen veya durduran bir sebep bulunmaması durumunda zamanaşımı süresinin dolduğu kabul edilecektir.Öncelikle zamanaşımı kesen sebepler arasında alacağın haricen aranması (sigortaya müracaat) süreyi kesen bir neden olarak kabul edilmemiştir. Sigortaya müracaaat, 2918 sayılı Yasının 97. ve BK'nın 153/6. maddeleri uyarınca zamanaşımı süresini durduran bir neden olarak kabul edilse dahi bu durumda da tahkime müracaat tarihi itibariyle süre dolmuştur.Ne var ki; dosya içeriğinden anlaşıldığı kadarıyla zarar gören vekili tarafından kazaya karışan diğer aracın sigortacısına yönelik yapılan müracaat neticesinde ödeme yapıldığı ileri sürülmektedir. BK'nın 61. maddesi uyarınca birden çok kişi birlikte bir zarara sebebiyet verdikleri takdirde bu zarardan müteselsilen sorumlu bulunmaktadırlar.
 Uyuşmazlığa konu trafik kazası ...'ın sevk ve idaresindeki ... plakalı araç ile davalı tarafa sigortalı olan ....'ın kullandığı .... plakalı aracın seyir halinde oldukları sırada çarpışmaları neticesinde...'ın direksiyon hakimiyetini kaybederek o sırada yolda yaya olarak yürüyen zarar gören ...'ye çarpması şeklinde meydana geldiği karşısında, araç sürücüleri, işletenleri ve ZMMS sigortacıları zarardan müteselsilen sorumludurlar.
@@ -71,6 +79,8 @@ Uyuşmazlığa konu trafik kazası ...'ın sevk ve idaresindeki ... plakalı ara
 KARAR :Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-a/6. maddesi uyarınca sigorta vekilinin istinaf kanun yoluna başvuru talebinin KABULÜNE,2-İtiraz Hakem Heyeti KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/1426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452225000)
 
 Davalı vekili yasal süresi içerisinde dosyaya sunmuş olduğu cevap dilekçesinde; dava konusu alacağın zamanaşımına uğradığını, davaya konu ... plaka sayılı aracın 17/12/2010-2011 tarihleri arasında ... sayılı kasko poliçesi ile müvekkili şirkete sigortalandığını, davaya konu olaydan sonra davacının müvekkili şirkete başvurduğunu ve ... sayılı hasar dosyasının açıldığını, ilgili hadisenin emniyeti suistimal sureti ile meydana geldiğinin ve davacıya ait aracın çalınmadığının anlaşıldığından talebin reddedildiğini, bu sebeple davanın da reddinin gerektiğinden bahisle öncelikle davanın zamanaşımı nedeni ile reddine, esasa geçilmesi halinde teminat dışında kalan talebi havi davanın reddine karar verilmesini talep etmiştir.
 
@@ -91,6 +101,8 @@ davanın reddi yönündeki yerel mahkeme kararında isabetsizlik bulunmadığı 
 HMK'nın 353/1-b/1.maddesi gereğince, davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2018/1221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416339500)
 
 Davacı vekili, 08.12.2017 tarihli dava dilekçesinde, müvekkili şirket ile davalı şirket arasında, gıda şirketim paket poliçesi düzenlendiğini, poliçede bina hırsızlık başlığı olduğunu, müvekkili şirket işyerinde 05.03.2015 ve 12.05.2015 tarihlerinde iki ayrı hırsızlık olayının meydana geldiğini , poliçe kapsamındaki zararların davalı şirketten talep edilmişse de ,15.05.2015 tarihli cevaplarında reddedildiğini, davalı şirketin hırsızlıktan kaynaklanan bu zararlarını karşılaması gerekirken talebin reddine karar verilmesinin sözleşme ve hukuka aykırı olduğunu iddia ederek, davanın HMK 107. madde gereğince belirsiz alacak davası olarak ele alınmasını , hırsızlık nedeniyle uğranılan zarar miktarının tespit edilerek şimdilik 10.000,00 TL maddi tazminatın davalıdan tahsiline, fazlaya ilişkin hakların saklı tutulmasına karar verilmesini talep ve dava etmiştir.
 
@@ -113,6 +125,8 @@ Diğer kanunlardaki hükümler saklıdır “ ifadelerine yer verilmiştir.Bu al
 Davacının bir diğer iddiası, hırsızlık olayı ile ilgili ceza davası açıldığı ve bu durumda 6098 sayılı TBK nun 72. maddesi gereğince uzamış ceza zamanaşımı uygulanması gerektiğine ilişkindir.Davacı , davalı ... şirketine karşı davasını haksız fiil hükümlerine göre değil ,sigorta sözleşmesi hükümlerine göre ileri sürmüştür.Uzamış ceza zamanaşımı hükümlerinin iş bu davada sigorta şirketine karşı uygulanması mümkün değildir.Yukarıda ifade edildiği üzere, sigorta ilişkisinden doğan her türlü talep hakkı iki yıllık zamanaşımı süresine tabidir.Zamanaşımı süresini değiştiren sözleşme hükümleri geçersizdir.Zamanaşımın başlangıç tarihi alacağın muaccel olduğu tarihtir.TTK 1420/2’de , diğer kanunlardaki hükümler saklı tutularak , zamanaşımı süresi İle ilgili olarak başka kanunlarda farklı bir düzenleme yapılabileceği öngörülmüştür. Nitekim , 2918 sayılı Karayolları Trafik Kanunun 109. maddesinde TTK 1420 ‘den daha değişik bir düzenleme mevcuttur. Ancak söz konusu düzenleme somut uyuşmazlığa ilişkin değildir.
 
 ## İstanbul BAM 9. HD 2018/1218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/446363900)
 
 Davacı vekili, dava dilekçesinde özetle; 22/12/2014 tarihinde, müvekkiline ait ... plakalı araca, ... adına kayıtlı ... plakalı aracın çarparak araçta değer kaybı oluşmasına neden olduğunu, karşı aracın davalı tarafça ZMSS poliçesi ile sigortalı olduğunu, sürücüsünün tam kusurlu olduğunu, müvekkiline ait aracın serviste onarım gördüğünü, toplam hasarının KDV dahil 4.005,39 TL olarak belirlendiğini, müvekkilinin aracında değer kaybı oluştuğunu iddia ederek fazlaya ilişkin haklarının saklı tutulması koşuluyla 500,00 TL değer kaybı tazminatının kaza tarihinden itibaren ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 

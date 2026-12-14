@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/2123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714093800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -33,6 +35,8 @@ Bu durumda kazanın meydana geldiği ve poliçenin tanzim edildiği tarihe göre
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2021/2096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709467700) ⚠ Bedesten künyesindeki karar tarihi (15.12.2021) metindeki hüküm tarihiyle (14.12.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece uzlaşma nedeniyle davanın reddine karar verilmiştir.
 
@@ -72,6 +76,8 @@ Antalya 1. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 30/10/2019
 
 ## İstanbul BAM 40. HD 2021/1998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719201500)
+
 Adli Tıp Kurumu 3'üncü Adli Tıp İhtisas Kurulunun 22/1/2018 tarihli raporunda davacı ...'nın 16/7/2015 günü geçirdiği yaralanması araz bırakmamış olduğundan sürekli maluliyet tayinine mahal olmadığı, iyileşme süresinin 6 aya kadar uzayabileceği, 12/7/2017 tarihli raporunda ise davacı ...'nın 16/7/2015 tarihinde geçirdiği trafik kazasına bağlı yaralanmasının araz bırakmadığından maluliyet tayinine yer olmadığı, iyileşme süresinin 3 aya kadar uzayabileceği bildirilmiştir.
 Mahkemenin hükmüne esas aldığı Adli Tıp Kurumu Trafik İhtisas Dairesinin raporunda, davalı sürücü ... ile davacı sürücü ...'nın yönetimindeki araçların kaza sırasındaki konumları ve adları geçen sürücülerin davranışları irdelenerek, davalı sürücünün olayın meydana gelmesindeki kusur oranının yasal dayanaklarıyla birlikte, eylemler ile sonuç arasındaki nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığı anlaşılmış; aktüerya uzmanı bilirkişi raporunda, davacıların uğradığı zararın Adli Tıp Kurumu 3'üncü Adli Tıp İhtisas Kurulu raporunda belirtilen iyileşme sürelerine göre hesaplandığının anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan aktüerya uzmanı bilirkişinin raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı anlaşıldığından, bu konulara ilişkin istinaf dilekçelerinde ileri sürülen istinaf nedenleri isabetli kabul edilmemiştir.
 25/2/2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 13/2/2011 tarihli 6111 sayılı Kanunun 59'uncu maddesi ile 2918 sayılı Karayolları Trafik Kanununun (KTK) 98'inci maddesi değiştirilmiş, buna göre 6111 sayılı Kanunun 59'uncu maddesinde "trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanacağı" düzenlemesine;
@@ -81,6 +87,8 @@ Mahkemenin hükmüne esas aldığı Adli Tıp Kurumu Trafik İhtisas Dairesinin 
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sigorta Şirketi vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2021/1997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722149800)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
@@ -101,6 +109,8 @@ Diğer yandan, 2918 KTK'nin 90'ncı maddesinde yer alan "bu Kanun çerçevesinde
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; I-Davalı ... AŞ vekilinin, yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2021/1972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721825500)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
@@ -135,6 +145,8 @@ Hukuk Dairesinin içtihat değişikliği nedeniyle TRH2010 Yaşam Tablosu ve "pr
 Davalı ... ... Hiz. Ve Tic. A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/1825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702668800)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -219,6 +231,8 @@ Yukarıda açıklanan nedenlerle davalı ... şirketinin savunmaları üzerinde 
 Davalı ...Ş. vekilinin istinaf başvurusunun KABULÜ İLE; HMK.nın 353/1.a.6 maddesi gereğince ilk derece mahkemesi kararının kaldırılmasına …
 
 ## Kayseri BAM 3. HD 2021/1707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717005700)
 
 Bu durumda mahkemece; desteğin ölüm tarihinde geride kalmış olup destekten yoksun kalma tazminatı talep erebilecek olan eşi ..., oğlu... (25 yaşına kadar) ve dava dışı annesi ...’nun dikkate alınarak destek paylarının belirlenmesi ve bu destek payları oranı gözetilerek davacıların destekten yoksun kalma tazminatının hesaplanması ve sonucuna göre karar verilmesi gerekirken eksik inceleme neticesinde fazla tazminata hükmedilmesi isabetli olmamış olup, ilk derece mahkemesi kararının kaldırılarak, aktüerya bilirkişisinden ek rapor alınması ve sonucuna göre işlem yapılması için dosyanın ilk derece mahkemesine gönderilmesi gerektiği görülmüştür. Davanın dayanağı olay, trafik kazasını da içinde barındıran bir kaza olup, KTK'nın 88. maddesi gereğince "Bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulur.” Yani işletilen bir aracın neden olduğu kaza sonucu araç sürücüsü, işleten ve sigorta şirketi ve varsa başka sorumlular müteselsilen sorumludur. Müteselsil sorumluluk "dış ilişkide" TBK 61. maddesinde;
 “Birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanır.” şeklinde düzenlenmiştir. Buna göre, araç işletenin sorumluluğunun dayanağı 2918 sayılı KTK'nın 85. maddesi, zorunlu mali sorumluluk sigortasının sorumluluğu aynı kanunun 91. maddesi sürücünün sorumluluğu TBK'nın 49. maddesi ve ev başkanın sorumluğu ise TMK'nın 369. maddesidir. Müteselsil sorumlular arasındaki ilişki ise aynı zarardan çeşitli nedenlerden dolayı sorumlu olma halidir.

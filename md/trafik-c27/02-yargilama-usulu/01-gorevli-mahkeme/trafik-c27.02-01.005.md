@@ -212,6 +212,8 @@ Davalı . . Turizm İnşaat Nakliye Sanayi ve Ticaret Limited Şirketi vekilinin
 
 ## Ankara BAM 26. HD 2026/722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208256400)
+
 Davacı vekili 23.10.2023 tarihli ıslah dilekçesi ile bilirkişi rapor ve ek raporunda % 30 kusur durumuna göre hesaplama yapılmış ise de asıl ve birleşen davalıların davacıya karşı müşterek ve müteselsilen sorumlu oldukları, bu nedenle taleplerinin tüm zararın asıl ve birleşen davalılardan müştereken ve müteselsilen tahsili talebine ilişkin olduğunu belirterek 27.718,60 TL geçici iş göremezlik tazminatının, 1.447.975,96 TL sürekli iş göremezlik tazminatının ve 5.886,00 TL bakıcı giderinin kaza tarihinden işleyecek yasal faizi ile birlikte asıl ve birleşen davanın davalılarından müştereken ve müteselsilen tahsiline, 50.000,00 TL manevi tazminatın asıl davanın davalısı ... ve birleşen davada davalılar ... ve ... Genel Müdürlüğünden kaza tarihinden itibaren yasal faizi ile müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalı ... Sigorta AŞ vekili, davacı tarafça davadan önce usulüne uygun başvuru yapılmadığından davanın reddi gerektiğini, davalı sigorta şirketinin sorumluluğu sigortalı araç sürücüsünün kusuru oranında ve poliçe limiti ile sınırlı olduğunu, kusur ve maluliyete ilişkin Adli Tıp Kurumundan rapor alınması gerektiğini, davalı sigorta şirketinin geçici iş göremezlik ve tedavi giderlerinden sorumluluğu bulunmadığını, dava tarihinden itibaren yasal faizden sorumlu tutulabileceklerini belirterek davanın reddini savunmuştur.

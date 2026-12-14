@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/2012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185332600)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı sürücü ...'ün sevk ve idaresindeki ZMM Sigorta Poliçesi bulunmayan ... plaka sayılı motosiklet ile vekil edeninin yönetimindeki ... plaka sayılı aracın çarpışması neticesinde meydana gelen 03/08/2016 günlü trafik kazası neticesinde müvekkilinin yaralandığını, kaza tespit tutanağındaki tespitlere göre ... plakalı araç sürücüsünün kazanın oluşumunda kusuru bulunduğunu ve müvekkilinin uğradığı bedensel zararın tazmini amacıyla ...
 
 …
@@ -37,6 +39,8 @@ Hesabı'nın sorumluluğu yoluna gidilemeyeceği hususu karar yerinde gözetilme
 
 ## İstanbul BAM 8. HD 2025/1963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187338000)
+
 Davalı vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir. İlk derece mahkemesince yapılan yargılama neticesinde; kazanın meydana gelme şeklinin münhasıran alkol etkisi altında oluşup oluşmadığının tespiti için tedavi belgelerinin uzman bir hekimin incelemesi neticesinde, mevcut belgelerle kazanın alkolün etkisinde oluşup oluşmadığını gösterir yeterli tıbbi belgelerin dosya kapsamında mevcut olmadığı, bu tür davalarda karinenin sigorta şirketinin ödemesi olup, aksini ispat yükünün davalı tarafta olduğu, dava konusu ... plakalı çekicide oluşan 25.582,51 TL hasar tutarının temerrüt tarihi 28.11.2016 itibariyle avans faizi ile talep edilebileceği, gerekçesiyle;
 
 …
@@ -50,6 +54,8 @@ teminat kapsamında olduğunu ispat etmelidir.Hal böyle olunca ispat yükü ken
 2-)İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 25/05/2022 tarih ve 2016/1394 Esas - 2022/397 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185034100)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... nezdinde ZMM sigortalı bulunan ... plaka sayılı aracın, müvekkilinin sevk ve idaresindeki ... plaka sayılı motosiklete çarpması neticesinde meydana gelen 04/09/2017 günlü trafik kazasında ciddi bir biçimde yaralandığını, sol elinin ikinci, üçüncü, dördüncü ve beşinci parmaklarının kırıldığını, bu nedenle elini ve parmaklarını tam olarak kullanamadığını, ayrıca kazada ayaklarında da ciddi ezilmeler ve yaralanmalar oluştuğunu, kazaya karşı yönden gelen ve alkollü bir biçimde araç sevk eden davalı ...'in sebebiyet verdiğini ve eldeki dava açılmadan önce davalı ... şirketine yapılan başvurudan da sonuç alınamadığını ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla 100,00-TL'si geçici iş göremezlik, 100,00-TL'si kalıcı iş göremezlik, 50,00-TL'si bakım ve bakıcı gideri, 50,00-TL'si de tedavi için yapılmak zorunda kalınan yol masrafına karşılık olmak üzere toplam 300,00-TL maddi tazminatın olay tarihinden işletilecek avans faiziyle birlikte her iki davalıdan müştereken ve müteselsilen tahsiline karar verilmesini, ayrıca 50.000,00-TL manevi tazminatın da sadece davalı ...'ten kaza tarihinden işletilecek avans faiziyle birlikte
 alınarak müvekkiline verilmesini istemiş;
@@ -66,6 +72,8 @@ promil alkollü bir kişinin güvenli sürüş yeteneğini kaybedip kaybetmeyece
 1/İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 18/11/2021, 2018/483 Esas - 2021/1236 Karar sayılı kararına yönelik olarak davacı vekili ile davalı ... vekili tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185875000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, kaza tespit tutanağında davacı motosiklet sürücüsünün 2918 sayılı KTK'nın 56/1-a (şerit izleme ve değiştirme kurallarına uymama) ve 48/5 (Alkollü olarak araç kullanmak) maddelerini ihlal ettiğinden asli kusurlu, .... plakalı motosiklet sürücüsü ....'ın ise 39/2 (sürücü belgesi sınıfına göre sürmeye yetkili olmadığı aracı kullanmak) maddesini ihlal ettiğinden tali kusurlu olduğu şeklinde tutanak düzenlendiği; Ankara Trafik İhtisas Dairesi Başkanlığı'nın 08.02.2023 tarihli raporuna göre, davacının şerit ihlali ile karşı yol bölümüne girmesi neticesinde kazanın meydana gelmesinde kusurlu olduğu, dava dışı sürücü .....'ın davacı sürücünün şerit ihlali yaparak seyir şeridine girmesi neticesinde dahil olduğu olayda kusurunun bulunmadığı yönünde görüş bildirildiği;
 Ege Üniversitesi Tıp Fakültesi Adli Sağlık Kurulu tarafından düzenlenen 30.11.2022 tarihli raporda davacının %34,2 oranında sürekli iş göremezliğinin oluştuğu, iyileşme süresinin 9 ay olduğu, 2 ay boyunca başka birinin yardımına muhtaç olduğu; ancak davacının kazanın meydana gelmesinde %100 oranında kusurlu olduğu, düzenlenen raporun kaza tespit tutanağı ile uyumlu olduğu, davacının kendi kusuru neticesi meydana kaza sonucu oluşan sürekli ve geçici iş göremezlik zararları, tedavi amaçlı yol gideri ve bakıcı giderin için ....ndan talepte bulunamayacağı gerekçesiyle davanın reddine karar verilmiştir.
@@ -99,6 +107,8 @@ Poliçenin akdedildiği tarihte yürürlükte bulunan ..., "Tazminatın Azaltıl
 
 ## İstanbul BAM 8. HD 2025/1830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183422300)
+
 Davacı vekili dava dilekçesinde özetle: müvekkili nezdinde Zorunlu Mali Mesuliyet (trafik) Sigorta Poliçesi ile sigortalı ... plakalı aracın, 09/04/2011 tarihinde karıştığı tek taraflı kazada, aracın alkollü sürücüsü ...'ın vefat ettiğini, ölenin mirasçılarına müvekkili şirket tarafından 01/07/2015 tarihinde 122.207,00-TL destekten yoksun kalma tazminatı ödemesi yapıldığını, müvekkili şirketin sigortalısına rücu hakkı bulunduğunu ileri sürerek, 122.207,00-TL'nin ödeme tarihi olan 01/07/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini, talep ve dava etmiştir.Davalı vekili cevap dilekçesinde özetle, müvekkili davalının ...Kiralama ismi altında Denizli' de uzun ve kısa süreli araç kiralama işi ile ilgili faaliyet gösterdiğini, kazaya karışan aracın müvekkili tarafından 01/04/2011 tarihli Uzun Süreli Oto Kiralama Sözleşmesi ile dava dışı ...
 
 …
@@ -117,6 +127,8 @@ doğru olmasına, her ne kadar davacı vekili tarafından davanın tam kabulün�
 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı tarafların avukatlarının istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince ayrı ayrı esastan reddine …
 
 ## İzmir BAM 11. HD 2025/1804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183667100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, yargılama konusu 16.09.2019 tarihinde meydana gelen kazaya ilişkin İTÜ Trafik Kürsüsünden alınan 05.08.2022 tarihli rapordaki kusur kanaati benimsenmekle birlikte dosyaya kazandırılan en son 03.11.2022 tarihli aktüer raporundaki %15 kusur nispetinde hesaplanan tazminat miktarlarına müterafik kusur ve hatır taşıması olmak üzere indirim yapılmakla davacılar DYK maddi tazminat talebinin kısmen, cenaze ve defin gideri talebinin talep gibi ve manevi tazminat talebinin ise yine kısmen kabulüne karar verilmiştir.
 

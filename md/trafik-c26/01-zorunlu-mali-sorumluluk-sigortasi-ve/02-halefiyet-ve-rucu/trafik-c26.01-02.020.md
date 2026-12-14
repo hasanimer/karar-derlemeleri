@@ -43,6 +43,8 @@ Davacı, davalılar ... , ... ve ... vekili ile ... Sigorta A.Ş'nin istinaf ba�
 
 ## Kayseri BAM 3. HD 2022/1903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840507100)
+
 Trafik kazası ile ilgili olarak, ceza dosyasında alınan kusur bilirkişisi raporu, eldeki davada alınan kusur bilirkişisi raporu ile aynı trafik kazasına bağlı olarak açılmış olan diğer tazminat davalarında alınmış olan kusur bilirkişisi raporlarının tutarlı olup, birbiriyle çelişkili olmaması gerekir. Raporlar arasında çelişki olduğu takdirde çelişkinin mahkemece Karayolları Genel Müdürlüğü Trafik kürsüsünden seçilecek heyetten ya da İTÜ trafik kürsüsünden seçilecek heyetten rapor aldırılmak suretiyle çelişkinin giderilmesi gerekir.
 
 Somut olayda, eldeki davada Ankara ATK’dan alınmış olan 07/12/2017 tarihli kusur raporuyla, kaza tespit tutanağının uyumlu olduğu, arasında herhangi bir çelişkinin olmadığı, olaya ve oluşa uygunluk teşkil eden Ankara ATK'nın 07/12/2017 tarihli raporunun hükme esas alınmak suretiyle karar verilmiş olması isabetli olup, davalı ... vekilinin, davalı ... Ltd.Şti. vekilinin kusura ilişkin istinaflarının yerinde olmadığı görülmüştür.Davanın dayanağı olay, trafik kazasını da içinde barındıran bir kaza olup, KTK'nın 88. maddesi gereğince "Bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulur.” Yani işletilen bir aracın neden olduğu kaza sonucu araç sürücüsü, işleten ve sigorta şirketi ve varsa başka sorumlular müteselsilen sorumludur. Müteselsil sorumluluk "dış ilişkide" TBK 61. maddesinde;
@@ -74,6 +76,8 @@ Davalı vekilinin istinaf başvurusunun HMK’nın 353/1-b-1.madde ve bendi uyar
 
 ## İstanbul BAM 8. HD 2022/1793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847953600)
+
 Dava, trafik kazası nedeniyle ödenen araç hasarının rücuan tahsili için başlatılan ilamsız icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -84,6 +88,8 @@ Sigorta A.Ş ile müteselsilen ve müştereken yüklenen bir sorumluluk bulunmad
 K A R AR/ Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/1688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847701300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davalı mahkemenin yetkisine de itirazda bulunmuş ise de taraflar arasındaki ihtilaf konusu haksız fiilden doğduğu, davacının sigortalısına ait emtianın taşınması sırasında meydana geldiği, bu nedenle TTK 890 maddesi gereğince malın teslim alındığı veya teslim için öngörülen yer mahkemesi yetkili olduğu göz önüne alınarak malın teslim alındığı yerin İstanbul Yenibosna olması sebebiyle davacının seçimlik hakkını kullandığı, bu nedenle yetki itirazının reddine karar verilmiştir.
 
@@ -119,6 +125,8 @@ Davalının Antalya 13. İcra Müdürlüğü'nün ... Esas sayılı takip dosyas
 
 ## Sakarya BAM 3. HD 2022/1612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833807400)
+
 Davacı vekili dava dilekçesinde, 14.11.2019 tarihinde meydana gelen trafik kazası sonucu davalı sigorta şirketi tarafından kazada zarar gören dava dışı 3. şahısa tazminat ödemesini yapıldığını, yapılan ödemenin rücusu amacıyla Kaynarca İcra Dairesi 2021/221 esas sayılı dosyası ile hem davacı hem de dava dışı ... hakkında takip başlatıldığını, ancak davacının söz konusu hukuki ilişkiler kapsamında sigorta sözleşmesine taraf olmaması nedeniyle davalı şirkete borcunun bulunmadığını beyan ederek Kaynarca İcra Müdürlüğü 2021/221 Esas sayılı dosyası yönünden borçlu olmadığının tespitine ve icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 İlk derece mahkemesince mahkemenin görevsizliği nedeni ile HMK'nın 114/1-c ve 115/2 maddeleri gereği davanın dava şartı yokluğu nedeni ile usulden reddine, karar kesinleştiğinde ve yasal süresi içerisinde talep edilmesi halinde dosyanın görevli Sakarya Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir.
@@ -132,6 +140,8 @@ Dava, menfi tespit istemine ilişkindir.
 Somut olayda, davalı nezdinde zorunlu mali mesuliyet sigortalı araç davacının sevk ve idaresindeyken 14.11.2019 tarihinde trafik kazasına karışmış, davalı sigorta şirketi tarafından dava dışı yaralı şahsa yapılan ödemenin rücuen tahsili için başlatılan icra takibine hem davacı sürücü, hem dava dışı davalı sigorta şirketinin sigortalısı/işletence itiraz edilmiş, takip durmuştur. Davacı sürücü tarafından işbu davada davalı sigorta şirketine kaza nedeniyle borcu bulunmadığının tespiti istenmektedir. Mahkemece, hatalı şekilde dava, halefiyete dayalı itirazın iptali davası olarak nitelendirilerek Asliye Hukuk Mahkemesine görevsizlik kararı verilmiş ise de; olayda TTK'nun 1472.maddesi kapsamında halefiyete göre açılan bir itirazın iptali davası sözkonusu değildir. Dava, TTK'da düzenlenmiş olan sigorta hukukuna dayandığından TTK'nın 4/1. maddesine göre mutlak ticari dava olup ihtilafın çözümünde görevli mahkeme Asliye Ticaret Mahkemesidir.
 
 ## İzmir BAM 20. HD 2022/1470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815218800)
 
 Davalı vekili ihtiyati haciz talebine itirazını içeren cevap dilekçesinde özetle; müvekkili şirketin otoyolda trafik düzeninin ve güvenliğinin sağlanması için üzerine düşen tüm sorumluluğu yerine getirdiğini, otoyolda can ve mal güvenliğini sağlamak ve otoyola hayvan girişini engellemek için bariyer ve çelik tellerin bakım, onarım ve denetiminin düzenli olarak yapıldığını, otoyolun 7/24 izlendiğini ve trafik devriye ve bakım ekipleri tarafından sürekli kontrol edildiğini, her türlü önlemi almasına rağmen otoyola köpek çıkmasında müvekkili şirketin kusurunun bulunmadığını, davacı tarafın bu iddiasını ispatla yükümlü olduğunu, kabul anlamına gelmemek kaydıyla, davanın müvekkili şirkete yöneltilmiş olmasının kanuna aykırı olduğunu, davanın husumet yokluğu nedeniyle reddedilmesi gerektiğini, Karayolları Trafik Kanununa göre, otoyollardaki can ve mal güvenliğini sağlamak ve yaban hayvanlarının trafik akışını tehlikeye atacak şekilde yola çıkmasını önlemenin Karayolları Genel Müdürlüğünün sorumluluğunda olduğunu, somut olaya yönelik bir kusursuz sorumluluk halinin mevzuatta bulunmadığını, özel bir şirket olan müvekkili şirketin, idari kurumlarda olduğu gibi hizmet kusuru benzeri bir
 sorumluluk türüyle sorumlu tutulmaya çalışıldığını, halbuki böyle bir yaklaşımın hukukumuzda yeri ve temelinin olmadığını, somut olayda ihtiyati haczin şartlarının oluşmadığını, dosyada delil bulunmadığı gibi alacağın varlığının da yargılamayı gerektirdiğini, kaldı ki müvekkili şirketin İzmir-İstanbul otoyolunu işleten şirket olduğunu, işbu davanın değeri gibi bir meblağ için mal kaçırmasının ya da borcunu ödeyememesinin söz konusu olmadığını beyanla, ihtiyati haciz isteminin reddine karar verilmesini talep etmiştir.
@@ -155,6 +165,8 @@ Davacı/ihtiyati haciz talep eden vekilinin Manisa Asliye Ticaret Mahkemesi'nin 
 
 ## İstanbul BAM 9. HD 2022/1112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781904800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -169,6 +181,8 @@ O halde İlk Derece Mahkemesince yapılması gereken olay yerinin çalışma ala
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/1105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815545700)
 
 Davalılar vekili cevap dilekçesinde özetle; dava konusu kazadan önce müvekkili aracının karıştığı trafik kazası sonrasında müvekkili sürücünün aracın arkasına yolun işlek ve kavşak noktası olması sebebiyle diğer sürücülerin görebileceği şekilde reflektör koyduğunu, trafik ekibinin beklendiği sırada davacının sigortalısına ait aracın yüksek hızla ve taşıdığı malzemenin yükleme sırasında gerekli önlemlerin alınmaması nedeniyle ani fren ile taşıdığı yükün yıkılacak, yola savrulacak olmasından dolayı ani frenden kaçınarak, reflektörü ve duran araçları geç görmesi sonucu, frene basmakta geç kaldığından dava konusu kazanın meydana geldiğini, ikinci kazadaki tüm kusurun sigortalı araç sürücüsüne ait olduğunu, sigortalı aracın müvekkilinin aracına arkadan çarptığını, avans faizi talep edilemeyeceğini bildirerek davanın reddini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 3. HD 2025/1276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144156900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacı ... yönünden maddi tazminat taleplerinin reddine, davacı ... yönünden maddi tazminat taleplerinin reddine, davacı ... yönünden açılan davanın kısmen kabulü ile; 35.950,08 TL destekten yoksun kalma tazminatının 05/08/2020 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, davacı ... yönünden açılan davanın kısmen kabulü ile; 24.450,97 TL destekten yoksun kalma tazminatının 05/08/2020 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin taleplerin reddine karar verildiği görüldü.
 
 …
@@ -30,6 +32,8 @@ Tüm dosya kapsamı, bilirkişi raporları, birlikte değerlendirildiğinde dest
 Öte yandan ... plakalı sigortasız aracın sürücüsünün 47110 sokağı takiben 47062 sokak yönünde seyir halinde iken, ilk geçiş hakkını kullanarak 47053 sokak kavşak ortak alanına giriş yaptığı ve kavşak ortak alanını geçmekte iken, sol tarafındaki kavşak kolundan gelen motosiklet cinsi araç tarafından sol arak yan tarafından çarpıldığı olayda trafik kurallarına aykırı bir hareketi görülmediğinden olayda kusursuz olduğu belirlenmiştir. Bu tespite göre kazanın oluşumunda davalı güvence hesabının sorumluluğunda bulunan sigortasız araç sürücüsünün bir kusurunun olmadığı belirlenmiş olmakla davacıların tazminat istemlerinin reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması hatalı görülmüştür.
 
 ## İstanbul BAM 8. HD 2025/1248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165653500)
 
 26/04/2016 tarihinde yürürlüğe giren 6704 sayılı kanunun 5.maddesi ile değişik 2918 sayılı KTK'nun 97.maddesinde zarar görenin dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerektiği düzenlenmiş ve bu şekildeki yasal değişiklikle sigorta şirketine başvuru şartı dava şartı haline getirilmiş ise de, söz konusu bu dava şartının tamamlanabilir dava şartı niteliğinde olduğu gözetildiğinde, mahkemece davacı vekiline yasada öngörülen başvuruya ilişkin eksikliği gidermesi için süre verilmesi ve ondan sonra oluşacak duruma göre karar verilmesi gerekirken, dava şartı yokluğundan davanın usulden reddine karar verilmesinin doğru olmadığına işaret edilerek, davacılar vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesince verilen 06/04/2017 günlü kararının HMK.m.353/1-a/6 hükmü kapsamında kaldırılmasına karar verilmiştir.Kaldırma gönderme kararından sonra dosya yeniden İstanbul Asliye Ticaret Mahkemesinin 2019/255 Esasına kaydedilmiş ve kaldırma gönderme kararından sonra davacılar vekilince Güvence Hesabına yazılı başvuruda bulunulduğu,Güvence Hesabı tarafından hasar dosyası açıldığı ancak herhangi bir ödemede bulunulmadığının tespitini müteakip
 mahkemece yapılan yargılama sonucunda; "... davaya konu trafik kazasında tarafların kusur durumunun net olarak anlaşılamaması sebebiyle Yargıtay Hukuk Genel Kurulunun 2007/11-104 E-2007/180 K.
@@ -54,6 +58,8 @@ Sigorta şirketinin, 5684 sayılı Sigortacılık Kanunu'nun 14. maddesi ve Güv
 
 ## İstanbul BAM 8. HD 2025/1127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158111500)
+
 AŞ adına Güvence Hesabı tarafından dava tarihinden sonra 175.000,00-TL ödeme yapıldığı, yargılama gideri, faiz ve vekalet ücreti bakımından davaya devam ettiklerini bildirdiği ve bilirkişi incelemesi yapılmasını talep ettiği, mahkemece davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına, davacı taraf yararına 2.180,00-TL vekalet ücretine hükmedildiği, mahkeme ilamının, kanun yoluna başvurulmaması üzerine 27.11.2018 tarihinde kesinleştiği görülmüştür.Somut olayda; davaya dayanak yapılan İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 2016/93 Esas sayılı dosyası ile 22.01.2016 tarihinde, davalının sorumluluğu yönünden dava dışı Güvence Hesabı aleyhine dava açıldığı, yargılama aşamasında Güvence Hesabı tarafından 06.04.2018 tarihinde 175.000,00-TL ödemede bulunulduğu, davacı vekili tarafından 25.09.2018 tarihli celsede, poliçe teminat miktarı ödenmiş ise de tazminatın faiz ve vekalet ücretine yönelik ferileri yönünden yargılamaya devam edildiğinin bildirilmesi üzerine, ilk derece mahkemesince davacı lehine hem davalının sorumluluğu kapsamında dava dışı Güvence Hesabı hem de söz konusu dosyanın diğer davalısı ...
 Sigorta şirketi aleyhine ve davacı lehine 2.180,00-TL vekalet ücretine hükmedildiği, vekalet ücreti yönünden davacı tarafça istinaf kanun yollarına başvurulmayarak söz konusu vekalet ücreti miktarının kabul edildiği, ayrıca söz konusu dosyada, davanın 1.000,00-TL değer üzerinden açıldığı ve dava değerinin artırılmadığı da göz önünde bulundurulduğunda davacı tarafın vekalet ücretine yönelik talebinin reddine karar verilmesi gerekirken kabulü yönünde hüküm kurulması hatalı olduğu gibi, davalı ... yönünden tazminat alacağının, dava açılmadan evvel başvuruda bulunulmamış olması sebebiyle davanın açıldığı 22.01.2016 tarihinde muaccel olacağı, bu nedenle de ancak 22.01.2016 ila ödeme yapılan 06.04.2018 tarihleri arası için işlemiş faiz istenebileceği göz ardı edilerek kaza tarihinden itibaren faizin başlatılması ve faize faiz işletilmesine neden olacak şekilde hükmolunan faiz miktarına ödeme tarihinden itibaren faiz işletilmesine karar verilmesi de hatalıdır.
 
@@ -62,6 +68,8 @@ Sigorta şirketi aleyhine ve davacı lehine 2.180,00-TL vekalet ücretine hükme
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/İstanbul 4. Asliye Ticaret Mahkemesi'nin 31/05/2023 tarih ve 2020/393 Esas ve 2023/472 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun KABULÜNE,a/İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul 4. Asliye Ticaret Mahkemesi'nin 31/05/2023 tarih ve 2020/393 Esas- 2023/472 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/1117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172408400)
 
 Davalı ... vekili cevap dilekçesinde; davanın reddine karar verilmesini talep etmiştir.
 
@@ -78,6 +86,8 @@ Asıl ve birleşen davada davalı ... Sigorta A.Ş. vekili ile asıl ve birleşe
 
 ## İstanbul BAM 40. HD 2025/1115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163303600)
+
 Davacı vekili dava dilekçesinde özetle; davalı kurum tarafından müvekkiline 23/02/2017 tarihli, ... E takip kart numaralı ve ... varide sayılı ödeme emrinin gönderildiğini, davalı kurumun aynı alacak konusunda ... Sigorta AŞ'ye ödeme emri gönderdiğini, ...
 
 …
@@ -93,6 +103,8 @@ Maddenin gönderme yaptığı 5510 sayılı Kanunun 89'uncu maddesinin 2. fıkra
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekili ile davalı vekilinin istinaf başvurularının HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 45. HD 2025/974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175796000)
 
 Davacı vekili dava dilekçesinde; dava dışı ...’ün ... poliçe numaralı grup sağlık sigortası sertifikası ile müvekkili şirket sağlık sigortası teminat altında iken 20.06.2018 tarihinde ... plakalı aracın içerisinde trafik kazası sonucu yaralandığını, kaza sebebiyle gördüğü tedavilere ait giderlerin müvekkili tarafından karşılandığını, müvekkil şirketin sigortalısının yaralanmasına sebep olan ... plakalı aracın davalı şirket nezdinde zorunlu mali mesuliyet sigortası ile sigortalı olduğunun tespit edildiğini, sağlık giderlerinin SUT kapsamında kalan kısmının 11.581,46 TL olup bu tutarın SGK tarafından ödenmesinin talep edildiğini, tedavi masraflarının SUT'u aşan kısmının ise 64.569,22 TL olup bu tutarın davalı şirket tarafından ödenmesi talep edilmesine rağmen davalı şirketin müvekkiline herhangi bir ödeme yapmadığını belirterek fazlaya dair haklar saklı kalmak kaydıyla şimdilik 5.000,00 TL tazminatın ödeme tarihinden itibaren ticari temerrüt faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -114,6 +126,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun
 
 ## Kayseri BAM 3. HD 2025/900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141571200)
+
 Davalı ...vekili, yasal süresi içinde ibraz ettiği cevap dilekçesinde özetle;
 Davacı tarafından, talep edilen belgeler ibraz edilmediğinden başvuru şartının yerine tam olarak getirilmediğini, müvekkil kurum tarafından davacıya yapılan ödeme doğrultusunda müvekkil kurumun kaza nedeniyle sorumluluğunun kalmadığını, müvekkil kurum nezdinde açılan ... hasar numaralı dosya nezdinde alınan kusur, maluliyet ve aktüer raporu çerçevesinde davacıya ödeme yapılmadığını, yapılan bu ödeme ile müvekkili kurumun kaza nedeniyle sorumluluğunun kalmadığını, davacı tarafından taleplerin somutlaştırılması gerektiğini, kazanın oluşumunda kusur oranın tespit edilmesi gerektiğini, kaza nedeniyle davacı ...'ın maluliyeti oluşup oluşmadığı ve oluşmuşsa bunun kaza nedeniyle olup olmadığının tespit edilmesi gerektiğini, müvekkili kurumun sürekli ve geçici iş göremezlik zararlarını ve tedavi, bakıcı giderlerini karşılamasının mümkün olmadığını, Sosyal Güvenlik Kurumu tarafından kaza nedeniyle davacıya maddi tazminata mahsuben ödeme yapılıp yapılmadığı hususunun sorulması gerektiğini, müvekkili kurumun sorumluluğunun teminat limitleri dahilinde olduğunu, sorumluluğu aşar nitelikte karar verilmemesi gerektiğini, müvekkili kurumun temerrüt dava tarihi itibariyle oluştuğunu, ticari şirket
 olmadığından yasal faize hükmedilmesi gerektiğini belirterek haksız, yersiz ve kötü niyetli olarak açılan davanın reddine, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini arz ve talep etmiştir.
@@ -130,6 +144,8 @@ B-) 1-) Davalı ...'nın istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 
 
 ## İstanbul BAM 8. HD 2025/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150716700)
+
 KTK'nın 91. maddesinde, işletenlerin bu kanunun 85/1. maddesine göre sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmalarının zorunlu olduğu, aynı kanunun 94. maddesinde, sigortalı aracı işletenlerin değişmesi halinde, devreden kişinin 15 gün içinde sigortacıya durumu bildirmek zorunda olduğu, sigortacının sigorta sözleşmesini durumun kendisine tebliği tarihi itibariyle 15 gün içinde feshedebileceği, sigortanın fesih tarihinden 15 gün sonrasına kadar geçerli olacağı düzenlemelerine yer verilmiştir. KTK'nın 95. maddesinde ise, sigorta sözleşmesinden veya sigorta sözleşmesine ilişkin kanun hükümlerinden doğan ve tazminat yükümlülüğünün kaldırılması veya miktarının azaltılması sonucunu doğuran hallerin zarar görene karşı ileri sürülemeyeceği, ödemede bulunan sigortacının, sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre tazminatın kaldırılmasını veya azaltılmasını sağlayabileceği oranda sigorta ettirene başvurulabileceği hükümlerine yer verilmiştir.
 Bu bakımdan olay tarihini kapsayan zorunlu mali sorumluluk sigortası poliçesinin varlığı halinde KTK'nın 95/2. maddesi gereğince sigortacının tazminat yükümlülüğünün azaltılması ve kaldırılmasına ilişkin poliçenin iptal edildiği, geçersiz olduğu bu nedenle sorumluluğunun bulunmadığı gibi haller sigortacı tarafından 3. kişilere karşı ileri sürülemeyeceğinden, sigortacı zarar görene ödeme yaptıktan sonra sigorta sözleşmesinin sözleşmeye ilişkin kanun hükümlerine göre tazminatın kaldırılmasını ve indirilmesini sağlayabileceği oranda kendi sigorta ettirenine rücu edebilecektir. Somut olayda; davacının sevk ve yönetimindeki araca çarpan dava dışı sürücü ... sevk ve yönetimindeki ... (eski plaka ...) plakalı aracın 01/03/2019-01/03/2020 tarihleri arasında davalı sigorta şirketi nezdinde ZMMS poliçesi ile sigortalı olduğu, aracın 17/07/2019 tarihinde satıldığı ve malikinin değiştiği, davalı tarafından poliçenin iptal edildiği, poliçe iptal işleminin 11/03/2020 tarihinde yapıldığı, ilk derece mahkemesince; davacı vekilinin dosyaya ibraz ettiği Güvence Hesabının "aracın ...
 
@@ -145,6 +161,8 @@ Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 14. Asliye Ticaret Mahkemesi'nin 26/11/2024 tarih ve 2024/225 Esas - 2024/800 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2025/630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136971100)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat talebine ilişkindir.
 

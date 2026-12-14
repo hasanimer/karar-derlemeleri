@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2020/383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577252300)
+
 Dava yaralamalı trafik kazasından kaynaklanan sürekli, geçici iş göremezlik ve tedavi gideri tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 9. HD 2019/4112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559108500)
+
 Dava yaralamalı trafik kazasından kaynaklanan sürekli iş göremezlik tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -50,12 +54,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2019/4002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544671800)
+
 Asliye Ceza Mahkemesinin 2016/856 Esas sayılı dosyasındaki 16/01/2017 tarihli rapor ile kazanın meydana gelmesinde ... plâkalı araç sürücüsü ...ile ... plâkalı araç sürücüsü ...asli derecede kusurlu olduklarının tespit edildiği bu anlamda sigortalı araç sürücüsünün %100 kusurlu bulunduğu, sigortalı araç sürücüsünün %50 kusurlu olduğu kabûl edilerek karar verilmesinin hatalı olduğu hususlarına ilişkindir.Dava trafik kazası nedeniyle destekten yoksun kalma tazminatına ilişkin bulunmaktadır.İstinaf edenin sıfatına, istinafın kapsam ve nedenine, dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, dairemizce verilen kaldırma kararından sonra İtiraz Hakem Heyetinin 05/03/2019 tarihli ara kararı ile davacı tarafa kusur durumuna ilişkin bilirkişi raporu düzenlenmesi için 400,00-TL bilirkişi ücretinin 2 gün içerisinde yatırılması, ücretin yatırıldığına dair belgenin e-posta ile koordinatör hakeme gönderilmesi, belge aslının Sigorta Tahkim Komisyonuna gönderilmesi, bilirkişi ücretinin verilen süre içerisinde yatırılmaması halinde mevcut delillerle karar verileceğinin ihtar edilmiş olmasına,
 davacı vekiline ara kararın 05/03/2019 tarihinde e-mail yoluyla bildirilmesine, davacı vekilince kendisine verilen 2 günlük süre içerisinde bilirkişi ücretinin yatırılmamasına, yine hakem heyeti ara kararına karşı 2 günlük süre geçtikten sonra 11/03/2019 tarihinde itiraz edilmiş olmasına göre davacı vekilinin kendisine verilen süre içerisinde ara karar gereğini yerine getirmediğinin sabit olmasına göre, hakem heyetince verilen karar usûl ve yasaya uygun olup davacı vekilinin istinaf talebinin HMK.353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçe uyarınca;1-Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 03/04/2019 tarih ve 2017/İ.835-KIT/2019-52 sayılı kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK.353/1-b/1 madde gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2019/3509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527479700)
 
 Maddesi gereğince taraflardan her birinin ikame ettiği delil için mahkemece verilen süre içerisinde delil avansına ödemesi, aksi halde sunulu delilin ikamesinde vazgeçilmiş sayılacağı düzenlendiği, mahkemece verilen kesin süreye rağmen bilirkişi avansının yatırılmaması nedeni ile bilirkişi incelemesinin yapılamadığı, davanın çözümü için bilirkişi incelemesinin zorunlu olduğu, zararın ancak ZMSS poliçesi genel şartları eki olan hesap tablosuna göre hesaplama yapılarak belirlenebileceği, bu tür bir belirleme yapılmadan mahkemece TBK'nun 50.maddesi gereğince de zararın takdir edilemeyeceği, dolayısıyla davanın kanıtlanamadığı görüşünden hareketle; davanın reddine, miktar itibariyle kesin olmak üzere karar verilmiştir. Karara karşı, davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.
 İstinaf nedenleri; fazlaya ilişen haklar saklı tutularak belirsiz alacak davası niteliğinde açılmış davada, davanın kesin nitelikte olduğundan söz edilemeyeceği, bu nedenle kararın kesin olarak verilmesinin hatalı bulunduğu; ayrıca, davanın reddine dayanak gösterilen 29/01/2019 günlü duruşma oturumundaki bilirkişi ücretinin yatırılması yolundaki, 8 nolu kesin mehilli ara kararından da anlaşılacağı üzere, 4-5-6 ve 7 nolu eksikliklerin ikmalinden sonra, dosyanın bilirkişiye tevdi edileceğinin belirtildiği, oysa araç kaydının celbine ilişkin ara kararı gereklerinin yerine getirilmediği, bu durumda, bilirkişi ücreti yatırılmış olsa dahi, evrak eksikliği nedeniyle dosyanın bilirkişiye tevdi edilemeyeceğinin belirgin olduğu, dolayısıyla taraflarınca davanın uzamasına sebebiyet verilmediği, kaldı ki, kesin mehilli ara kararların sonuç doğurabilmesi için, hiçbir duraksamaya neden olacak şekilde, açık olması gerektiği, söz konusu ara kararın bu niteliğe sahip olmadığı halde, yazılı biçim ve şekilde davanın reddine karar verilmesinin usul ve yasaya aykırı olduğu hususuna ilişkindir. Dava, trafik kazasından kaynaklanan araç değer kaybı zararının tahsili isteğine ilişkindir.
@@ -69,6 +77,8 @@ Mahkemece bu gereklilik görülerek bilirkişi incelemesi yapılabilmesi için, 
 Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2019/470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506477500)
 
 Uyuşmazlık Hakem Heyetince: Başvuru sahibinin talebinin kabulü ile 220.253,00 TL tazminatın 07/12/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte sigorta şirketi tarafından başvuru sahibine ödenmesine karar verilmiş, bu karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince sigorta şirketi vekilinin itirazının kabulüne, Uyuşmazlık Hakem Heyeti kararının kaldırılarak yeniden hüküm kurulmasına, başvuran vekilinin verilen kesin sürede ara kararına uygun bir rapor alınması için müracaat ettiğini belgelemediğinden kanıtlanamayan başvurunun reddine karar verilmiş, karara karşı davacı vekilince istinaf başvurusunda bulunulmuştur. Davacı vekili istinaf başvuru dilekçesinde:
 Dava dilekçesi ekinde sunmuş oldukları raporun müvekkilinin maluliyetinin kaza ile illiyet bağını gösterir ve karar vermeye elverişli bir rapor olduğunu, müvekkilinin ara karar döneminde İzmir'de ikamet ettiğini, bu nedenle ara kararda istenilen raporun Sağlık Bilimleri Üniversitesi İzmir Tepecik Eğitim ve Araştırma Hastanesinden temin edildiğini, ara kararda belirtilen usullere uygun olarak yapılan heyet incelemesi ile müvekkilinin maluliyetinin belirlenmiş olduğunu ve raporun yasal süresi içerisinde hakem heyetine iletildiğini belirterek İtiraz Hakem Heyeti kararının kaldırılarak talepleri doğrultusunda karar verilmesini talep etmiştir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.Öncelikle, kesin sürenin hukuki sonuç doğurabilmesi için, buna ilişkin ara kararının yasaya ve içtihatlara uygun şekilde oluşturulması, hiçbir tereddüde yer vermeyecek derecede açık olması ve kesin süreye uyulmamasının sonuçlarının ilgili tarafa ihtar edilmesi gerekir.
@@ -86,6 +96,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf
 …
 
 ## İstanbul BAM 9. HD 2019/309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489825000)
 
 Bu nedenle, kazaya karışan araç ile ilgili öncelikle bu araştırmanın yapılarak, araç hurdaya ayrılmış ise, KTK yönetmeliğin 36-38’e göre hurdaya ayrılan araçların yeniden trafiğe tescili mümkün olmadığı gözönüne alınarak güvence hesabının sorumluluğunun tartışılması gerekirken yazılı biçimde hüküm kurulması isabetli görülmemiştir...." gerekçesiyle HMK'nın 353/1-a/6.maddesi gereğince kaldırılmasına, dosyanın dairemiz kararında gösterilen biçimde inceleme ve değerlendirme yapılmak için Sigorta Tahkim Komisyonuna gönderilmek üzere mahkemesine iadesine karar verilmiştir.Bu karar üzerine İtiraz Hakem Heyetince yapılan değerlendirme sonrasında 11/09/2018 tarih ve KİT/2018/132 sayılı kararla; davacıya verilen kesin süre içerisinde motosikletin trafik kayıt belgesini sunmadığından aracın hurdaya ayrılmış olduğu kabulü ile davalı tarafça 16/05/2016 tarih ve K.2016/13982 sayılı Uyuşmazlık Hakem Heyeti Kararına karşı yapılan itirazın kabulü ile kararın ...yönünden kaldırılmasına, diğer başvuru sahipleri hakkındaki karar kesinleştiğinden yeniden hüküm tesisine yer olmadığına, ...'in başvurusunun reddine karar verilmiş, bu karara karşı davacı... vekilince istinaf başvurusunda
 bulunulmuştur.Davacı ...vekili istinaf başvurusunda; kanundaki düzenleme gereğince sigortasını yaptırmamış olanların sebebiyet verdiği bedensel zararların güvence hesabınca karşılanacağının öngörüldüğü, kazaya sebebiyet veren ... plakalı aracın hurdaya ayrılmış olup sigortasının bulunmadığı, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına sunulan muhalefet şerhinde sayın hakem ...ın da belirttiği üzere aracın hurdaya ayrıldığı halde kullanılması suretiyle oluşacak cana gelecek zararların koruma altına alınmasının ZMMS Genel Şartlarının ihdas amacına ve Güvence Hesabı'nın kuruluş amacına uygun düştüğü, aracın hurdaya çıkarılmış olmasının oluşan zararın, Güvence Hesabınca karşılanmasından muaf tutulmasına sebebiyet vereceği anlamının yasal düzenlemede mevcut olmadığı yönlerine ilişkindir.Dava, trafik sigortası bulunmayan araç sürücüsünün kusuru ile meydana gelen ölümlü trafik kazası nedeniyle, ölenin yakınlarının destekten yoksun kalma tazminatı istemlerine ilişkindir.2918 sayılı Karayolu Trafik Kanunu'nun 91. maddesi uyarınca motorlu araçların trafik sigortası yaptırması zorunludur.

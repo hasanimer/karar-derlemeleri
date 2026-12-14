@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2009/8653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876650700)
+
 Davacılar vekili dava dilekçesiyle, davalıya Zorunlu Mali Sorumluluk sigortası ile sigortalı olan araç ile tek taraflı olarak kaza yapan davacıların murisi sürücünün öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı ... için 10.000 YTL, ... için 8.000 YTL destekten yoksun kalma tazminatının temerrüt tarihi 08.01.2007 tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... vekili cevap dilekçesiyle, davacının murisi olan sürücünün tam kusurlu olması nedeni ile zararın teminat dışı olduğunu belirterek davanın reddini savunmuştur.
@@ -40,6 +42,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 17. HD 2009/7544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868502200)
+
 Davacı vekili dava dilekçesinde, davalının zorunlu mali sorumluluk sigortacısı olduğu aracın devrilmesi sonucu, müvekkilinin desteği ve babası ...’ın vefat ettiğini, başvuruya rağmen davalı sigorta şirketince ödeme yapılmadığını belirterek, fazlaya ilişkin haklar saklı kalmak kaydıyla, 1.880.95 YTL destek tazminatının 20.06.2006 tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde, poliçe teminat limiti 50.000.00 YTL olup, sigortalının tam kusuru nispetinde ve aktüer raporu ile tespit olunan toplam 45.970.13 YTL destekten yoksun kalma tazminatının ölenin mirasçılarına ödendiğini, davacı kaza tarihinde reşit olduğundan ve destekten yoksun kalma durumu bulunmadığından tazminat talebinin reddedildiğini, daha önceden sehven davacı adına bankaya yatırılan paranın ise geri çekildiğini, ticari faiz istenemeyeceğini, davacıya Sosyal Güvenlik Kurumundan ödeme yapılmışsa tazminat miktarından indirilmesi gerektiğini bildirerek, davanın reddini savunmuştur.
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin temy
 
 ## Yargıtay 17. HD 2009/5092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868594500)
+
 Davacılar vekili, davalının trafik sigortacısı olduğu aracın neden olduğu kaza sonucunda müvekkillerinin desteğinin hayatını kaybettiğini ileri sürerek, 11.000,00 YTL’nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, kazada birden fazla kişinin hayatını kaybettiğini, sorumluluklarının garameten paylaştırılması gerektiğini, müvekkilinin temerrüde düşürülmediğini savunarak, davanın reddini istemiştir.
@@ -69,6 +75,8 @@ Ayrıca, davalı kazaya neden olan aracın zorunlu mali sorumluluk sigortacısı
 SONUÇ:Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, 2 ve 3 numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867161500)
 
 Davacı vekili dava dilekçesinde, müvekillerinin murisinin trafik kazası sonucu hayatını kaybettiğini, davalı ... şirketinin murisin idaresinde bulunan aracın ZMMS sigortacısı olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak üzere 6.000YTL destekten yoksun kalma tazminatın ihbar tarihinden 8 gün sonrasından itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -92,6 +100,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı ... Siorta A.Ş. Vekilinin temyi
 
 ## Yargıtay 17. HD 2008/4536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16721500)
+
 Davalı sigorta şirketi vekili, kaza yapan araç kaza tarihinde A... Sigorta A.Ş.'ye sigortalı olduğundan kendilerine ait sorumluluk bulunmadığını, sorumluluklarının kusur oranında poliçe limiti ile sınırlı olduğunu savunarak davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma ve toplanan kanıtlara göre, davanın kabulü ile, davacı anne ... için 17.709,00 YTL, davacı baba ... için 16.449,00 YTL destekten yoksun kalma tazminatı ve 500,00 YTL de cenaze giderinin temerrüt tarihi olan 11.08.2006 tarihinden itibaren işleyecek değişken oranlı yasal faizi ile davalıdan tahsiline karar verilmiş, hüküm, davacılar vekili ile davalı vekili tarafından temyiz edilmiştir.
@@ -109,6 +119,8 @@ Somut olayda, ölen araç sürücüsü olup, trafik kazası ile ilgili kusur ora
 S o n u ç: Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının reddine, (2) ve (3/A-B) nolu bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün (BOZULMASINA)
 
 ## Yargıtay 17. HD 2008/3935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871647800)
 
 Davalı ... vekili, sorumluluklarının kusur oranında poliçe limiti olan 40.000 YTL ile sınırlı olduğunu ,davanın yetkisiz mahkemede açıldığını savunarak davanın reddini istemiştir.
 
@@ -193,6 +205,8 @@ Davacılar vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kar
 
 ## Adana BAM 3. HD 2026/838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198153600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kısmen kabul kısmen reddi ile maddi tazminat yönünden davacı ... yönünden 456.833,43 TL destekten yoksun kalma tazminatının 09.04.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ...' tan müşterek müteselsil tahsili ile davacıya verilmesine, cenaze ve defin giderleri talebinin reddine, davacı ... yönünden 288.649,59 TL destekten yoksun kalma tazminatının 09.04.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ...' tan müşterek müteselsil tahsili ile davacıya verilmesine, cenaze ve defin giderleri talebinin reddine, davacılar ... ve ... yönünden destekten yoksun kalma tazminatı taleplerinin reddine, manevi tazminat yönünden davacı ... için 70.000,00 TL, davacı ... için 70.000,00 TL, davacı ... için 30.000,00 TL, davacı ... için 30.000,00 TL manevi tazminatın 09.04.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ...' tan müşterek müteselsil tahsili ile davacılara belirtilen miktarda verilmesine, davalı ...
 
 …
@@ -235,6 +249,8 @@ Zorunlu mali sorumluluk sigortası sözleşmesinin konusu, karayolunda motorlu t
 
 ## İstanbul BAM 8. HD 2026/625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204097300)
+
 Davacılar vekili dava dilekçesinde özetle; davalı ... nezdinde ... sigortalı bulunan ... plaka sayılı aracın, yaya konumunda olan 10/05/1968 doğumlu ...'e çarpması neticesinde meydana gelen 14/04/2015 günlü trafik kazasında hayatını kaybeden ...'in annesi olan davacı ...'in ve kardeşleri olan diğer davacıların desteğinden yoksun kaldıklarını ve kazanın oluşumunda sigortalı aracın sürücüsü dava dışı ... ...'nun kusurlu olduğunu ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla (-belirsiz alacak) toplam 100,00 TL destekten yoksun kalma tazminatının kaza tarihinden işleyecek yasal faiziyle birlikte davalı ... şirketinden tahsiline karar verilmesini istemiştir. Davalı ise davanın reddine karar verilmesini savunmuştur.Mahkemece yapılan yargılama neticesinde;
 
 Davaya konu trafik kazası ile ilgili olarak Sakarya 1. Asliye Ceza Mahkemesi'nin 2015/725 esas sayılı dosyası ile yargılamaya yapıldığı, mezkur dosya kapsamında bulunan ATK Trafik İhtisas Kurulu'nun 17.06.2015 tarihli raporunda müteveffa ...'in %100 kusurlu olduğunun ve davalının sigortalısı olan ... plakalı araç sürücüsünün kusurunun bulunmadığının belirtildiği, Sakarya 1. Asliye Ceza Mahkemesi'nin 2015/725 esas 2016/61 karar sayılı kararı ile davalının sigortalısı aracın sürücüsünün beraatine karar verildiği, Yargıtay 12. Ceza Dairesi'nin 2020/5130 esas 2023/3901 karar sayılı kararı ile beraat kararının onanarak kararın 11.10.2023 tarihinde kesinleştiği hususları birlikte değerlendirildiğinde somut olayda davacıların murisi ...'in kazanın meydana gelmesinde %100 oranında kusurlu olduğu, davalının sigortalısı olan araç sürücüsünün kusurunun bulunmadığı, bu sebeple davalının sorumlulu -ğunun olmadığı..." gerekçesiyle, davanın reddine karar verilmiştir.Karara karşı davacılar vekili tarafından istinaf yasa yoluna başvur -ulmuştur. İstinaf nedenleri;
@@ -245,6 +261,8 @@ TBK'nın 74. madde hükmü uyarınca hukuk hakimi, ceza hukuku sorumlulukla ilgi
 1/İstanbul Anadolu ... Asliye Ticaret Mahkemesi'nin .../11/2024 tarih, 2016/.. Esas - 2024/.... Karar sayılı kararına yönelik olarak davacılar vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2026/589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194763100)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalan davacıların maddi ve manevi tazminat istemine ilişkindir.
 
@@ -257,6 +275,8 @@ Buna göre eldeki dosyaya baktığımızda davacıların ölümlü trafik kazas�
 İlk Derece mahkemesi kararı usul ve yasaya uygun olduğundan, davalı ... vekili ve davalı ... A.Ş. vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205841300)
 
 Davacılar vekili dava dilekçesinde özetle; davalı......... nezdinde ZMMS Poliçesiyle sigortalı ........ plakalı aracın 19/10/2015 tarihinde müteveffa sürücü ...'un sevk ve idaresinde iken direksiyon hakimiyetini kaybetmesi sonucunda meydana gelen trafik kaza sonucu ..........'un vefat ettiğini, müvekkillerinin 3. kişi konumunda olduklarını, Yargıtay'ın istikrar kazanmış kararlarına göre, davacıların salt mirasçı değil 3. kişi konumunda olduklarından tazminat talebinde bulunabileceklerini tespit edildiğini beyanla, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla (HMK.m.107) davacı eş ...... için 2.000,00-TL, çocuk ...... için 1.000,00-TL, çocuk ......için 1.000,00-TL ve çocuk ......için 1.000,00-Tl olmak üzere toplam 5.000,00-TL nin (davalı sigorta şirketinin azami poliçe limitiyle sorumlu olmak kaydıyla) olay tarihinden işleyecek avans faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

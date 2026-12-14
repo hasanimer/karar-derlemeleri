@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132748300)
+
 Dava, kazaya sebebiyet verdiği iddia olunan aracın zorunlu mali mesuliyet sigortacısından bakiye maluliyet tazminatı istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ Davalıların sorumluluğunun belirlenebilmesi için olayın oluşumunda tarafla
 Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158576300)
 
 Davacı; sigortalısı olan ....... plakalı araç için 05/03/2020-10/10/2020 tarihleri arasını kapsayan kasko sigorta poliçesi tanzim edildiğini, 04/04/2020 tarihinde.................plakalı çekici ve buna bağlı ............ plakalı römorkun, .. bulvarı .............. tır garajı içerisinde park halinde iken kendiliğinden hareket ederek park halinde olan ........... plakalı sigortalı araca çarpması ile trafik kazası meydana geldiğini, sigortalı araç üzerinde ekspertiz incelemesi yaptırılarak toplam 35.568,92-TL'nin, 27/05/2020 tarihinde sigortalıya ödendiğini, davalıya ait ............ plakalı aracın sürücüsünün kazanın meydana gelmesinde % 100 kusurlu olduğunu, Türk Ticaret Kanununun 1472. maddesi uyarınca sigortalısına halef olarak bu hasara sebep olan kişiye ve zarardan kanunen sorumlu bulunanlara rücu etmek hakkı bulunduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 35.568,92-TL'nin, ödeme tarihi olan 27/05/2020 tarihinden işleyecek avans faizi ile birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -65,6 +69,8 @@ Davalı ... vekili cevap dilekçesinde özetle; 2918 Sayılı Karayolları Trafi
 Dosyadaki belgelere, ilk derece mahkemesi kararının gerekçesine, kararın dayandığı delillerle gerektirici nedenlere, mahkemece hükme esas alınan kusura yönelik bilirkişi raporunun, kaza tespit tutanağı ve ceza dosyası ile aynı yönde ve olayın oluşuna uygun olarak tanzim edilmesine ve davalı ...'ın KTK 52/1-c ve 56/1-c maddelerini ihlal ederek sevk ve idaresindeki aracın hızını yol ve trafik durumuna göre ayarlamaması ve takip mesafesini korumamış olmasının etkisiyle önde seyreden ve zorunlu olarak durmuş araca arkadan çarpmış olması dikkate alındığında kazanın meydana gelmesinde tam kusurlu olmasına göre, ilk derece mahkemesi karar ve gerekçesinin usul ve yasaya uygun olduğu, kanunun olaya uygulanmasında hata edilmediği, ihtilafın doğru tanımlandığı anlaşmakla; davalı ...'ın istinaf başvurusunun HMK'nın 353/1-b.1 maddesi uyarınca esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 9. HD 2025/595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135267000)
 
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -103,6 +109,8 @@ Davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi gereğ
 
 ## İstanbul BAM 8. HD 2025/566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135725100)
+
 Haksız bir fiil sonucu zarar oluştuğu iddiasıyla bir talepte bulunulması halinde, kazanın oluşumunda taraf kusurlarının ne olduğunun belirlenmesinin esaslı unsur olduğu, zira sorumluluğun belirlenecek bu duruma göre tespit edileceği, ancak zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde, yani zarara uğrayan zarar doğuran eyleme razı olmuş veya kendisinin sebep olduğu hal ve şartlar zarar meydana gelmesinde etki yapmış veya zarar sorumlusunun durumunu ağırlaştırmış ise bu durumda TBK'nın 52.maddesi uyarınca hakimin tazminat miktarını hafifletebileceği, kazanın oluşumundaki kusur durum ve oranı ile müterafik kusur durumu ayrı kavramlar olduğundan, birbiri ile karıştırılmaması, diğer bir ifade ile mağdurun kazanın oluşumundaki kusuru ile müterafik kusuru olup olmadığının ayrı ayrı belirlenip değerlendirilmesi gerektiği, yani araç sürücüsü bir kişinin ehliyetsiz olması veya kaza anında alkollü bulunmasının, kazanın oluşumuna kendiliğinden etki eden hallerden olmadığı, eğer böyle bir durum varsa kazanın oluşumuna nasıl katkı sağladığının somut olarak belirlenmesi ve nedenlerinin açıkça gösterilmesi gerektiği; ayrıca emniyet kemeri veya kask takmamak ya
 da diğer koruyucu ekipmanları kullanmamak olgusunun ise kazanın oluşumuna herhangi bir etki sağlamayacağından, sadece şartları varsa müterafik kusur olarak değerlendirilebileceğine işaret edildikten sonra; "Hal böyle olunca; hükme esas alındığı anlaşılan 28/11/2018 günlü heyet raporu ile 10/05/2017 günlü ATK raporundaki belirleme ve değerlendirmelerin, destek sürücü ...'nın eylemlerinin kazanın oluşumunda (ölümle sonuçlanması değil) nasıl etkili olduğu, kazayı önleme bakımından alabileceği herhangi bir önlem bulunup bulunmadığı, varsa nedeni konusunda yeterli, açık, denetlenebilir gerekçeler içermedikleri, ve kazanın meydana geldiği an ile kazanın gerçekleştiği yolun nitelikleri bakımından çelişkili bilgiler içerdikleri açıktır.
 
@@ -114,6 +122,8 @@ O halde mahkemece olayın özellikleri ve konunun önemi de dikkate alınmak ve 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 12. Asliye Ticaret Mahkemesi'nin 03/07/2024 tarih ve 2022/794 Esas - 2024/581 K. sayılı kararının HMK'nın 353/1-a/4 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137780900)
 
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -128,6 +138,8 @@ Kazanın meydana geliş şekli ve kesinleşen maddi olguya göre davalı sürüc
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı - karşı davalılar ..., ..., ... vekili ile davalı- karşı davacılar ... ve Tasfiye Halinde ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135684800)
 
 Davacı vekili, 27.10.2023 tarihinde davalı Sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı, davalı ...'un işleteni olduğu, davalı ...'un sevk ve idaresindeki ... plakalı aracın direksiyon hakimiyetini kaybetmesi sonucu yolun sağ tarafında, önünde park halinde arızalı olan ... plakalı araca çarptığını, aracı tamir etmek için kriko ile aracın arka tarafını kaldıran, aracın altında aracı tamir etmekte olan davacının üzerine aracın krikodan kurtularak düşmesi sonucu ... plakalı aracın park halinde olan ... ve ... plakalı araçlara da çarpması sonucu maddi hasarlı ve yaralamalı trafik kazası meydana geldiği, araç sürücüsünün kaza mahallinden yaya olarak kaçtığını, kaza tespit tutanağına göre davalı ...'nın kusurlu bulunduğu gerekçesiyle Ankara Cumhuriyet Başsavcılığının 2023/234233 sayılı soruşturması ile iddianame düzenlendiğini ve Ankara 78.
 
@@ -149,6 +161,8 @@ tarafların kusur oranı ile manevi tazminat alacağının miktarının toplanac
 Davacı vekilinin 04.03.2025 tarihli ara karara yönelik istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140531100)
 
 Davacı vekili dava dilekçesinde;16.02.2022 tarihinde, davalı sigorta şirketine sigortalı, davalı ...'nın maliki olduğu diğer davalı ...'nın idaresindeki aracın, davacının malik ve sürücüsü olduğu araca çarpmasıyla meydana gelen kazada davacıya ait aracın hasarlandığını ve aracın değer kaybına uğradığını, meydana gelen kazada davalı araç sürücüsünün %100 oranında kusurlu olduğunu belirterek, şimdilik 500,00 TL hasar bedeli ve 500,00 TL değer kaybı tazminatının davalılardan kaza ve başvuru tarihinden itibaren işleyecek avans faiziyle birlikte müştereken ve müteselsilen tahsili ile davacıya verilmesini talep etmiş, ıslah dilekçesi ile talebini hasar bedeli yönünden 170.000,00-TL'ye yükseltmiştir.
 
@@ -208,6 +222,8 @@ kişilik bir bilirkişi kurulundan taraf ve istinaf denetimine açık ve raporla
 Denizli 1. Asliye Ticaret Mahkemesinin... Esas ve...Karar sayılı, 12/10/2021 tarihli kararının 6100 Sayılı HMK'nun 355 ve 353/1 fıkra (a-6) bendi gereğince ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157760000)
 
 Davalı vekili cevap dilekçesinde özetle; davacının taleplerinin sürücü değişikliği nedeniyle reddedildiğini, kaza sonrasında kolluk kuvveti tarafından düzenlenen tutanak içeriğinde sürücü olduğunu beyan eden ...'in sürücü olmadığı kanaatine varıldığının belirtildiğini, Kara Araçları Kasko Sigortası Genel Şartlarının A.5.10 maddesi uyarınca zararın teminat dışında kaldığını, sürücü olduğunu iddia edenin davacı ile bağlantısının ispat edilemediğini belirterek haksız ve hukuki dayanaktan yoksun davanın reddine, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep ve beyan etmiştir.
 

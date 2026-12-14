@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/1357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168327600)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -34,6 +36,8 @@ Kaza tarihi itibariye ZMMS sakatlanma/ölüm limitinin 330.000,00 TL olduğu gö
 A-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184324000)
 
 Davacılar vekili değer arttırım dilekçesi ile, davacılar ... ve ... için talep ettiği destekten yoksun kalma tazminatı tutarını 154.661,99 TL'ye çıkarttığını bildirerek bu alacağın sadece 129.456,07 TL'lik kısmından ve ayrıca 2.475,00 TL'lik cenaze ve defin giderinden davalı .... A.Ş'nin sorumlu olması kaydıyla tüm davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -101,6 +105,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 8. HD 2025/1045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157625100)
+
 09/12/2009 tarihinde meydana gelen kazada davalı sigorta şirketine ZMMS ile sigortalı olan araç sürücüsü dava dışı ...'ın kazanın oluşumunda tam kusurlu olduğu, davacı ...'nın kamyonda yolcu konumunda bulunması sebebiyle kazanın oluşumunda atfı kabil kusurunun bulunmadığı, zarara sebebiyet veren aracın ticari kamyon olması sebebiyle davacının avans faizi talebinin yerinde olduğu, kaza tarihi itibariyle TRH 2010 yaşam tablosunun uygulanmasının mümkün olmadığı, bilirkişi tarafından PMF 1931 yaşam tablosuna göre hesaplama yapılmasının yerinde olduğu, bilirkişi raporunun denetime elverişli hüküm kurmaya yeterli olduğu, eldeki dava, dava konusu kazaya ilişkin maluliyet oranının davacı tarafından ilk olarak 23/02/2018 tarihli KTÜ ATK raporu ile öğrendiği anlaşılmakla dava tarihi itibariyle davalının zamanaşımına ilişkin itirazının yerinde olmadığı, ıslah dilekçesine karşı beyan dilekçesinde eldeki dosya bakımından hem müterafik kusur hem de hatır taşıması indirimi yapılması gerektiğinin talep edildiği, davacının ...plakalı çekici de yolcu olarak bulunduğu, davalı sigortalısı olan ... plakalı kamyonun park halinde çekiciye arkadan çarptığı ve olayın oluş biçimi dikkate alındığında
 davalının müterafik kusur, hatır taşımasına ilişkin itirazlarının yerinde olmadığı'' gerekçesiyle,Davanın kabulü ile, 46.469,46-TL sürekli iş göremezlik tazminatının, 4.459,38-TL geçici iş göremezlik tazminatının 30/01/2018 temerrüt tarihinden (başvuru tarihinden itibaren 8 iş günü ) itibaren işleyecek avans faizi ile birlikte davalıdan (davalı sigorta şirketi yönünden poliçe limitleri ile sınırlı olmak üzere) tahsil ile davacıya verilmesine karar verilmiş, davalı vekili tarafından; kaza tarihi 09/12/2009 olup uygulanacak ceza zaman aşımının 8 yıl olduğu, dava 06/03/2018 tarihinde açıldığından talep edilen alacakların zaman aşımına uğradığı, davanın zaman aşımından reddi gerekirken kabulünün hatalı olduğu belirtilerek, istinaf yasa yoluna başvurulmuştur.Dava, trafik kazasına bağlı cismani zarar sebebiyle geçici ve kalıcı iş göremezlik tazminatı isteğine ilişkindir.2918 sayılı KTK'nın 109. maddesinde haksız fiil niteliğindeki trafik kazalarından doğan tazminat taleplerinin, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağı, davanın, cezayı gerektiren bir fiilden doğması ve
 ceza kanununun bu fiil için daha uzun bir zamanaşımı süresi öngörmüş olması halinde, bu sürenin maddi tazminat talepleri içinde geçerli olacağı hüküm altına alınmıştır.
@@ -111,12 +117,16 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Karar başlığında bilgileri yaz�
 
 ## İstanbul BAM 40. HD 2025/965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157891900)
+
 Bu nedenle usul, yasa, Yargıtay içtihatları ile belirlenmiş hesaplama yöntemine göre tazminat hesabı içeren aktüerya raporunun hükme esas alınmasında ve sigorta şirketinin poliçe limitiyle sorumluluğunun belirtilmesinde bir isabetsizlik bulunmadığından bu hususa değinen istinaf itirazlarının reddi gerekmiştir.Davalı vekilinin istinaf dilekçesi ekinde sunduğu ve ödemeye yönelik ileri sürdüğü makbuz içeriği ile iş bu dava arasında bağlantı kurulamadığı, sunulan belgede dosya, taraf vb. bilgisi bulunmamaktadır. Şayet iddia edilen ödeme eldeki dosya için yapılmış ise bu ödeme iddiası infaz aşamasında dahi ileri sürülebilecektir. Yine, davacı vekili, davalı ... şirketine 04/06/2018 tarihinde başvurusunu yaptıktan sonra verilen olumsuz yanıt üzerine (belirsiz alacak olarak) dava açtığına göre KTK'nin 97. madddesindeki başvuru koşulunun yerine getirildiğinin kabulü ile davalı ... yönünden başvuru tarihinden itibaren 8 gün sonrasından itibaren faize hükmedilmesi gerekir. Ancak mahkemece dava tarihinden itibaren tazminata faiz işletilmesi davalı yararına olmakla, bu yöndeki istinaf itirazında hukuki yararının bulunmadığı kabul edilmiştir. Öte yandan, davalı ...
 AŞ'nin davaya cevap dilekçesi sunmadığı, dolayısıyla ilk derece mahkemesinde davaya cevapta ileri sürülmeyen hatır taşımasına ilişkin istinaf itirazı yerinde görülmemiştir.
 
 KARAR:Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2025/916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150830400)
 
 Ağır Ceza Mahkemesinin 2017/162E sayılı dosyasında taksi şöforü olduğunun açıkça anlaşıldığı, İstanbul Şoförler Esnaf Odası ve Birleşik Taksi Şoförleri Derneği'nden olası emsal kazançlara dair cevabi yazı dosyamız arasına kazandırılarak destek hesabı yaptırıldığı, her ne kadar Adli Tıp Kurumu'nun 04/08/2016 tarihli raporunda sürücü ...’in %30 kusurlu olduğu, Sürücü ...’ün %60 kusurlu olduğu, yolcu ...'in %10 kusurlu olduğu belirtilmiş ise de kusur değerlendirilmesinde yolcu konumunda bulunanlara kusur atfedilemeyeceği anlaşıldığından dosya yeniden ATK ya gönderilmiş Adli Tıp Kurumu'nun 11/03/2021 tarihli ek raporunda Sürücü ...’in %35 oranında kusurlu olduğu, sürücü ...’ün %65 oranında kusurlu olduğunun belirtildiği, iş bu rapor dosya kapsamına uygun ve karar vermeye elverişli olduğundan hükme esas alındığı, mahkememizce hüküm tarihine en yakın güncel verilere dayanılarak hazırlanan 24/06/2024 tarihli aktüer bilirkişi raporuna itibar edildiği, davacıların desteği ...'in yolculuk sırasında emniyet kemeri takması zorunlu olup, müteveffanın emniyet kemeri takmadığı yolculuğu sırasında meydana gelen trafik kazasında araç dışına fırlaması akabinde öldüğü olayda tedbirsizliği ve
 kurallara aykırı hareket ettiği dosya kapsamından anlaşıldığı, dolayısıyla davacıların desteğinin TBK'nın 52. maddesi uyarınca müterafık kusurlu olduğunun kabulünün gerektiği, yerleşmiş Yargıtay içtihatlarına göre müterafık kusur halinde %20 oranında kusur indirimi yapılmasının benimsendiği, her bir davacı yönünden sonuç tazminattan ayrı ayrı indirim cihetine gidildiği, hatır taşıması yönünden ise; müteveffa ...'in, dava dışı ...'in sevk ve idaresinde olan ... plakalı araçta yolcu olarak seyahat ederken kazanın meydana geldiği, müteveffa ... ile dava dışı sürücü ...'in arkadaş olduğu, taşımanın, taşınanın menfaatine olduğu, tüm dosya kapsamından ve ceza dosyası içeriğinden anlaşılmış olup yalnızca davalı ...Sigorta cevap dilekçesinde hatır taşıması savunmasını ileri sürüldüğü anlaşılmakla ...Sigorta AŞ aleyhine hükmedilecek maddi tazminattan %20 oranında hatır taşıması indirimi yapılması gerektiği, ancak davacı ..., oğul ... ve ...yönünden hesaplanan tazminat miktarından %20 hatır taşıması yapılsa dahi davalı ...Sigorta AŞ'nin sigorta teminat limiti ile sorumlu olduğundan sigorta teminat limiti kapsamında tazminattan sorumlu tutulduğu,TTK'nun 5.
@@ -164,6 +174,8 @@ yönünden davanın reddine karar verildiği; yine geçici iş göremezlik tazmi
 İstinaf başvurusunun HMK’nin 353/1-b-1 maddesi gereğince esastan reddine …
 
 ## İzmir BAM 11. HD 2025/402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126568200)
 
 Somut olayda, davacının 06/05/2020 tarihinde sürücü ...'ın sevk ve idaresindeki ... plakalı araçta yolcu olarak bulunduğu sırada sürücünün aracın direksiyon hakimiyetini kaybetmesi nedeniyle meydana gelen tek taraflı trafik kazası nedeniyle malul kaldığı, mahkemece tespit olunan kusur ve maluliyet oranı doğrultusunda davacının sürekli iş görmezlik tazminatının hesaplandığı, davalı ... sürücüsü ... ve davacının kolluk aşamasında adli soruşturma kapsamında alınan ifadelerinde ilaçlama firmasında işçi olup, iş sebebi ile araçta bulunduklarını beyan etmeleri karşısında somut olayda hatır taşımasının bulunmadığı, diğer taraftan aldırılan ATK raporuna göre davacıda saptanan yaralanmanın niteliği ve kazanın oluş şekli birlikte değerlendirildiğinde davacının emniyet kemeri takmamasının zararın artmasında etkili olacağının söylenemeyeceği birlikte nazara alındığında, davalı vekilinin hatır taşıması ve müterafik kusur hususunda ileri sürdüğü istinaf itirazlarının yerinde olmadığı, öte yandan yukarıda değinildiği üzere davalı ... sürücüsü ... ve davacının kolluk aşamasında adli soruşturma kapsamında alınan ifadelerine göre işçi oldukları ve ilaçlama işi sebebi ile araçta bulundukları dikkate
 alındığında mahkemece söz konusu kazanın iş kazası olup olmadığı, bunun tespiti için SGK'ya yapılan herhangi bir başvurunun bulunup bulunmadığı, meydana gelen kazanın iş kazası olduğunun tespiti halinde SGK tarafından iş kazası kolundan davalılara bağlanan herhangi bir gelir bulunup bulunmadığının araştırılması gerekmekte ise de, aldırılan aktüerya bilirkişisi raporuna göre davacının hesaplanan sürekli iş görmezlik tazminatı tutarının 1.957.168,64 TL olup, mahkemece davalının poliçe limiti olan 410.000 TL ile sınırlı olarak tazminattan sorumlu tutulmasına verildiği, gelen yazı yanıtına göre söz konusu kaza nedeniyle davacının başvurusunun bulunmaması nedeniyle SGK tarafından bağlanan herhangi bir rücuya tabi gelir bulunmadığı anlaşılmakta ise de, davacı lehine hesaplanan tazminat miktarının yüksekliği karşısında SGK tarafından bağlanması muhtemel rücuya tabi gelirin davalı ... şirketinin sorumluluk limiti yönünden sonuca etkili olmayacağı dikkate alınarak davalı vekilinin bu yöndeki istinaf itirazının esasa etkisinin bulunmadığı değerlendirilmiştir.

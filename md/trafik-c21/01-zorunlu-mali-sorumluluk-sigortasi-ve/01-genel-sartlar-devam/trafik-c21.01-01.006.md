@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/1223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183132600)
+
 Davalı SGK vekili cevap dilekçesi ile; görevli mahkemenin İş Mahkemeleri olduğunu, kanun, yönetmelik ve genelge hükümleri çerçevesinde, trafik kazası nedeniyle sunulan sağlık hizmet bedellerinin sağlık uygulama tebliği kapsamında kurumca karşılandığını, iş göremezlik, maddi-manevi tazminat ve bakıcı giderleri gibi kurumca karşılanmayan talepler için sigorta şirketlerinin sorumluluklarının devam ettiğini, tüm bu nedenlerle davanın kurum yönünden reddini savunmuştur. Davalı ...
 
 …
@@ -48,6 +50,8 @@ Davalı SGK vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 352/1.b madde
 
 ## İstanbul BAM 9. HD 2025/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159815100)
+
 Sigorta A.Ş.'ye ZMM poliçesiyle sigortalı ... plakalı otobüs, İstanbul İli Sarıyer İlçesi ... Cadde üzerinde ... istikametinden ... istikametine seyir halindeyken varyanttan döndükten sonra rampa aşağı indiği sırada kontrolden çıkarak önce ... plakalı araca arkadan çarpmış, ardından orta bariyerlere çarpıp takla atarak geçtiği yolun karşı istikamete ait bölümünde ... plakalı araçla çarpışmış, yoldan çıkarak ön kısmıyla bir ağaca çarptıktan sonra şarampole düşmüş ve ... plakalı otobüsün içindeki yolculardan olan ...'nın vefatı nedeniyle tazminat talep edildiği anlaşılmıştır. Davacılar vekili, davacıların davalıya trafik sigortalı otobüste yolcu iken 30/08/2013 tarihinde gerçekleşen kazada vefat ettiğini açıklayıp tazminat talebinde bulunmuş, davalı sigorta vekili davaya konu kaza nedeniyle öncelikle karayolu zorunlu taşımacılık mali sorumluluk sigortacısına başvuru yapılması gerektiğini savunmuştur.
 
 4925 sayılı yasa hükümleri ve Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası Genel Şartlarındaki tanımlara göre, Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası yaptırma zorunluluğu için öncelikle şehirlerarası veya uluslararası bir taşımanın mevcut olmasının gerekli olduğu anlaşılmaktadır.Davaya konu kazayı yapan aracın, kaza tarihi itibariyle Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta poliçesinin bulunmadığı dosya kapsamıyla sabit ise de somut olayda kazanın, il içi taşıma esnasında meydana geldiği anlaşıldığından, 4925 sayılı yasa ve Genel şartlar gereğince Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası yaptırma mecburiyeti bulunmadığından davacı aracın kaza tarihinde geçerli zorunlu mali mesuliyet sigortacısına (ZMMS'sine) karşı da dava açabileceği kabul edilmiştir (Yargıtay (kapatılan) 17. Hukuk Dairesinin 2019/4919 Esas ve 2020/162 Karar sayılı kararı). Kazada davacıların desteği araçta yolcudur.
@@ -58,6 +62,8 @@ Davacının kazanın meydana gelmesinde kusurundan söz edilemeyeceğine göre d
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sigorta A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/1146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174971500)
 
 Davacı vekili 22.12.2022 tarihli dilekçesi ile; daha önce ...'nin vefatı nedeniyle davasını ıslah etmediğini, ödemede bulunan ... Sigorta AŞ tarafından sigortalı aracın sürücüsü ve işleteni olan davalılar ... Nakliyat Ltd Şti ve ... yönünden de, destek tazminatına yönelik talebini ıslah ederek, bu davalılar yönünden de 163.940,02 TL destek tazminatının, müştereken ve müteselsilen tahsilini istemiştir.
 
@@ -74,6 +80,8 @@ Yine, 2918 Sayılı Yasanın 85/son maddesinde "İşleten ve araç işleticisi t
 
 ## İstanbul BAM 8. HD 2025/1113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158740200)
+
 Sigorta şirketi ilgiliye karşı sahip olduğu rücu hakkını ilgili risk için sigorta teminatının bulunmadığı durumda kullanabilir. Sigorta ettiren ve sigortalı, sigortacının açabileceği davaya veya takibe yararlı ve elde edilmesi mümkün belge ve bilgileri vermeye zorunludur. "hükmünü amirdir hüküm gereği, davacının rücu talebini öncelikli olarak zarara sebep olan aracın trafik sigortacısına yöneltmesi gerekmektedir. (-bkz..Yargıtay 17. Hukuk Dairesi'nin 2015/9080 E. - 2016/3878 K. sayılı kararı-)Davacı taraf istinaf talebinde kazanın kara yolu dışında meydana geldiği, dava dışı ... Sigorta Şirketine yapılan başvurunun bu nedenle reddedildiği ve davanın bu nedenle davalılara yöneltildiği iddia edilmiş olmakla bu husustaki uyuşmazlığın açıklığa kavuşturulması gerekmektedir. 2918 sayılı Karayolları Trafik Kanunu (KTK)’nun 2. maddesinde bu Kanunun, karayollarında uygulanacağı belirtildikten sonra, bu kural biraz daha genişletilerek aynı maddenin (a) ve (b) fıkralarındaki durumlarda da uygulanabileceği öngörülmüş; karayolu tanımına girmediği halde genel trafiğin kullanımına açık olan yerler “karayolu gibi” kabul edilmiştir.
 Bu bağlamda, karayolu dışındaki alanlardan kamuya açık olanlar ile park, bahçe, park yeri, garaj, yolcu ve eşya terminali, servis ve akaryakıt istasyonlarında karayolu taşıt trafiği için faydalanılan yerler ile, erişme kontrollü karayolunda ve para ödenerek yararlanılan karayollarının kamuya açık kesimlerinde ve belirli bir karayolunun bağlantısını sağlayan deniz, göl ve akarsular üzerinde kamu hizmeti gören araçların, karayolu araçlarına ayrılan kısımlarında da, bu Kanun hükümlerinin uygulanacağı; bu haliyle, toplu trafiğin bulunduğu yerler ile karayoluyla bağlantısı olan yerlerin de bu kapsama alındığı belirtilmiştir. Anılan yasal düzenlemeler gereğince kamunun yararlandığı tüm yollar karayolu tanımı içindedir. Bu açıdan karayolunda taşıt trafiğine kamu yönetimince izin verilip verilmemesi önemli olmayıp fiilen bu amaçla kullanılması yeterlidir.
 
@@ -85,6 +93,8 @@ Hukuk Dairesi'nin 2022/3377 E. - 2024/7449 K. sayılı kararı-) davacı tarafç
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1-İstanbul 19. Asliye Ticaret Mahkemesi'nin 14/01/2025 tarih ve 2023/173 Esas - 2025/22 Karar sayılı kararına karşı davacı vekilinin istinaf başvurusunun KABULÜNE, a/İstinaf yasa yoluna başvuran davacı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davacıya iadesine, b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c/İstinaf yasa yoluna başvuran taraflar tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2-)İstanbul 19. Asliye Ticaret Mahkemesi'nin 14/01/2025 tarih ve 2023/173 Esas - 2025/22 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157619200)
 
 12/04/2019 tarihli kusura dair aldırılan bilirkişi raporu ile, kazanın meydana gelmesindedavacı ...'ın %75 oranında kusurlu olduğu, dava dışı sürücü ...'ın %25 oranında kusurlu olduğunun tespit edildiği,İstanbul Adli Tıp Kurumu tarafından düzenlenen 21/06/2019 tarihli rapora göre; davacı ...'ın 07/09/2016 tarihinde geçirdiği trafik kazasına bağlı yaralanması nedeniyle "Özürlülük Ölçütü ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" çerçevesinde özürlülük oranının %1 olduğu, iş göremezlik süresinin (3) aya kadar uzayabileceğinin belirtildiği, mahkememizce aktüerya bilirkişisinden alınan ve TRH 2010 yaşam tablosu ve güncel yasa ve içtihat hükümleri dikkate alınarak yapılan hesaplamada davacının kusur oranı dikkate alındığında talep edebileceği 3 aylık devrede karşılanmamış 186,84 TL kazanç kaybı oluştuğu, davacının çalışma gücünde %1 eksilme meydana gelmesi sebebiyle 6.212,01 TL sürekli iş göremezlik zararının oluştuğu, hesaplanan tazminat miktarından indirim gerektiren bir hususun bulunmadığı, davalının ZMSS olarak zarardan sorumlu olduğu, davalı ...şirketinin 07/09/2017 tarihinde KTK.'nın 99. maddesi gereği temerrüte düştüğü gerekçesi ile;Davanın kısmen
 kabulüne;Davacı ...'ın uğramış olduğu bedensel zararlar için hesaplanan 169,44 TL geçici, 6.212,01 TL sürekli iş göremezlik zararı olmak üzere 6.381,45 TL toplam maddi tazminatın 07/09/2017 tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan tahsiline, davacıya ödenmesine, fazlaya ilişkin istemin reddine, karar verilmiştir.Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; davacının Selçuk Üniversitesi Tıp Fakültesi Hastanesi Adli Tıp Anabilim Dalı tarafından 09.01.2019 tarihinde hazırlanan maluliyet raporuna göre 07/09/2016 tarihinde geçirdiği trafik kazası nedeniyle uğradığı sürekli iş göremezlik oranının %8.2 olarak tespit edildiği, Anayasa Mahkemesi tarafından verilen iptal kararı sonrası düzenlenecek maluliyet raporlarında 01/06/2015 tarihinden itibaren uygulanan Genel Şartların, bu halde genel şartlarla belirlenen 30/03/2013 tarih ve 28603 Sayılı Resmi Gazete'de yayımlanan "Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" ile 20.02.2019 tarih ve 30692 sayılı Resmi Gazete’de yayımlanan“Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik” hükümlerinin
@@ -100,6 +110,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1-Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 9. HD 2025/1107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159801700)
+
 Dava, yaralamalı trafik kazası nedeniyle sigorta şirketi tarafından ödenen tazminat bedelinin rücuen tahsili için yapılan takibe itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -112,6 +124,8 @@ Somut uyuşmazlıkta, tazminata konu trafik kazasının 17.07.2010 tarihinde mey
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş. vekili ile davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE 2-a)Harçlar Yasası'na göre alınması gereken 6.163 …
 
 ## İstanbul BAM 9. HD 2025/1078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159628900)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

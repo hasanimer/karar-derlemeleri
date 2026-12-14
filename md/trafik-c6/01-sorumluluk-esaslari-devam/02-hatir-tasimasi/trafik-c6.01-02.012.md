@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2023/1589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043523200)
+
 Davacı vekili dava dilekçesinde özetle; 13/07/2019 tarihinde davalı ...'ya ait ... plakalı aracın ...'nın idaresinde yaptığı kazada müvekkili şirket sigortalısı ...'ın ağır yaralandığını, yaralının Almanya'da uzun süre tedavi gördüğünü, davacı tarafından karşılanan tedavi giderleri için 9.064,53 Euro harcamanın davalı sigortası ...Sigorta AŞ'ye yapılan müracaatlarda talebinin 6111 sayılı yasanın geçici 1. maddesi gereğince SGK tarafından tazmin edileceği gerekçesi ile reddedildiğini, SGK için yapılan başvurularda ilgili kurulun 2012/5 sayılı genelgesinin 5.maddesine göre yabancılar için yurtdışı tedavilerinin SGK tarafından karşılanmayacağı gerekçesi ile reddedildiğini beyanla, tespit edilen miktar ile sınırlı olmak üzere alacağın tahsil tarihindeki kur üzerinden tahsilini diğer davalılar ile birlikte müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı Sosyal Güvenlik Kurumu Başkanlığı vekili cevap dilekçesinde özetle; yabancı uyruklu kişilerin trafik kazalarına bağlı tedavilerinin devamını yabancı ülkelerde sürdürmeleri halinde yurtdışında verilen hizmetlerin bedelinin SGK tarafından karşılanmayacağını, sorumluluklarının bulunmadığını belirterek davanın reddini savunmuştur.
@@ -41,6 +43,8 @@ Davacı vekilinin ve davalı ...Sigorta AŞ vekilinin istinaf başvurusunun HMK'
 
 ## İstanbul BAM 9. HD 2023/1456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936212000)
+
 Adı geçen kısmın (e) bendinde "Tazminatı gerektiren olay, yolcu taşımaya ruhsatlı olmayan araçlarda yolcu taşınması veya yetkili makamlarca tespit edilmiş olan istiap haddinden fazla yolcu veya yük taşınması yüzünden meydana gelmiş ise" hükmü getirilmiş olup, sigortacının istiap haddinin aşılması nedeniyle işletene rücu edebilmesi, kazanın münhasıran (salt) istiap haddinin aşılmasından kaynaklanmış olması şartına bağlanmıştır.Somut olayda; trafik kazasının meydana gelmesinde istiap haddi aşımının etkili olup olmadığının belirlenmesi bakımından, alınan bilirkişi raporunda kazanın istiap haddi aşımının kazada münhasıran etkili olup olmadığı ve başka etkenlerin kazada rol oynayıp oynamadığı konusunda bir değerlendirme yapılmamış olması doğru olmamıştır. Yine mahkemece ATK trafik ihtisas Dairesi'nden aldırılan kusur raporunda istiap haddinin tartışılmadığı görülmüştür. Mahkemece bu raporların hükme esas alınarak karar verilmesi eksik incelemeye dayalı olmuştur.
 Dosya kapsamındaki tüm iddia ve savunmalar ile deliller göz önünde bulundurulmak suretiyle, mahkemece davalı sigortalının kaza esnasında istiap haddini aşar şekilde yolcu taşıyıp taşımadığı (taşınan yolcu sayısı- yolcuların yaş ve ağırlıkları- araç istiap haddi vs. gözetilip), anılan tarzda bir taşıma varsa istiap haddi aşımının kazanın meydana gelmesinde münhasıran etkili olup olmadığı konularında, İTÜ veya Karayolları Genel Müdürlüğü Fen Heyetinden seçilecek uzman bilirkişi heyetinden ayrıntılı, gerekçeli ve denetime elverişli bir rapor alınarak, rapor sonucuna göre müterafik kusur bulunup bulunmadığının tartışılması gerektiğinin gözetilmemiş olması doğru olmamıştır. (Yargıtay 17. Hukuk Dairesi'nin 2018/4497 Esas 2020/326 Karar).Kabule göre de; mahkemece, taşımanın hatır için olduğu değerlendirilerek tazminattan hatır indirimi yapılabilmesi için davalının bu yönde savunma getirmesi ve taşımanın hatır için olup olmadığı, tarafların yakınlığı, varsa hatır için taşımanın kimin arzusu ve ne amaçla yapıldığı gibi olayın özel şartlarını ortaya koyması gerekmektedir.
 
@@ -49,6 +53,8 @@ Dosya kapsamındaki tüm iddia ve savunmalar ile deliller göz önünde bulundur
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/1443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975214100)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
@@ -60,6 +66,8 @@ Karayolları Trafik Yönetmeliği'nin 150/2-b maddesi düzenlemesine göre vefat
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İzmir BAM 11. HD 2023/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939050900)
 
 Trafik kazasında cismani zarara uğrayan ve buna dayalı olarak işgücü kaybı tazminatı isteminde bulunan hak sahiplerinin bakiye ömürleri daha önceki yıllarda Fransa'dan alınan 1931 tarihli "PMF" cetvellerine göre saptanmakta ise de; Başbakanlık Hazine Müsteşarlığı, Hacettepe Üniversitesi Fen Fakültesi Aktüerya Bilimleri Bölümü, BNB Danışmanlık, Marmara Üniversitesi ve Başkent Üniversitesi'nin çalışmalarıyla "TRH 2010" adı verilen "Ulusal Mortalite Tablosu" hazırlanmıştır. Gerçek zarar hesabı, özü itibariyle varsayımlara dayalı bir hesap olup, gerçeğe en yakın verilerin kullanılması esastır. Bu durumda; Yargıtay Daireleri arasında tazminat hesabında birliğin sağlanması açısından ve yine bu tablonun ülkemize özgü ve güncel verileri içerdiği göz önüne alındığında, Yargıtay 4. Hukuk Dairesince(Kapatılan 17. H.D) de tazminat hesaplamalarında TRH 2010 Tablosu'na göre bakiye ömür sürelerinin belirlenmesinin, güncel verilere ve ülkemiz gerçeklerine daha uygun olacağına karar verilmiştir. Anayasa Mahkemesi'nin 17.07.2020 tarih- 2019/40 - 2020/40 sayılı kararı ile;
 KTK'nun 90. maddesindeki "bu Kanun çerçevesinde hazırlanan genel şartlarda öngörülen usul ve esaslara tabidir" bölümündeki "bu Kanun çerçevesinde hazırlanan genel şartlarda" ibaresinin Anayasa'ya aykırı olduğu gerekçesiyle iptaline karar verilmiştir. Bu nedenle; işgücü kaybı tazminatı hesabında, yeni ZMSS Genel Şartları ekindeki cetvellerin kullanılması mümkün olmadığından ve %1,8 teknik faiz uygulaması da anılan cetvellerle getirildiğinden artık uygulanamaz. (Yargıtay 4. H.D. 22.06.2021 tarih 2021/3089E, 2021/3441K). Bu açıklamalar ışığında somut olaya dönüldüğünde, hükme esas alınan aktüerya raporunda TRH 2010 Yaşam Tablosuna ve gelirin %10 artırılıp %10 iskonto edilmesi esasına dayalı progresif rant metoduna göre yapılması yerindedir, istinafa gelenin aksi yöndeki istinaf nedenleri yerinde değildir.
@@ -75,6 +83,8 @@ Davalı ... A.Ş vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 3
 
 ## İstanbul BAM 9. HD 2023/1343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918385900)
+
 Bu durumda sürücü ile taşınanın sadece akraba olmaları hatır taşımasının kabulü için yeterli olmayıp taşıma ya da kullanmanın kimin çıkar ve yararına olduğunun saptanması önemlidir. Taşıma ve kullanmada işletenin veya eylemlerinden sorumlu olduğu kişilerin bir çıkarı veya yararının bulunması halinde hatır taşımasından söz edilemeyecektir. Somut olayda, davacı ile sürücünün akraba oldukları anlaşılmakta ise de dosya ve uyap sisteminden dosyaya aktarılan emniyette alınan ifade tutanakları içeriğinden, taşımanın davacının veya sürücünün çıkarına olup olmadığı anlaşılamamaktadır. Taşımada sürücünün menfaatinin bulunmadığı iddiası davalı tarafça ispat edilememiştir. Bu halde, hatır taşıması indirimi yapılmaması gerektiği yönündeki davacı vekilinin itirazının yerinde olduğu kanaatine varıldığından kararın bu yönden, hatır indirimi çıkartılmak sureti ile davanın ıslah edilmiş hali ile kabulüne karar verilmesi gerekmektedir. Trafik kazası nedeniyle açılan tazminat davalarında maluliyete ilişkin alınacak raporların nasıl düzenleneceğine ilişkin ne Karayolları Trafik Kanun’unda ne de Türk Borçlar Kanun’unda düzenleme yapılmamış, Yargıtay 4.
 Hukuk Dairesinin içtihatları ile kaza tarihine göre dönemsel olarak uygulanması gereken Yönetmelikler açıklanmıştır. Buna göre maluliyete ilişkin alınacak raporların, 11/10/2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik'i, 01/09/2013 tarihi ile 01/06/2015 tarihleri arasında sonrada Maluliyet Tespiti İşlemleri Yönetmelik'i, 01/06/2015 tarihi ile 20/02/2019 tarihleri arasında Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine, 20/02/2019 tarihinden sonrada Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir. (Yargıtay 4.Hukuk Dairesinin 2021/12907 E. ve 2022/6237 K., 2021/12288 E. ve 2022/6235 K., 2021/11515 E. ve 2022/5238 K. sayılı kararları).
 
@@ -83,6 +93,8 @@ Hukuk Dairesinin içtihatları ile kaza tarihine göre dönemsel olarak uygulanm
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/1243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941909100)
 
 Davacı vekili dava dilekçesinde özetle; ... plakalı kamyonet ile sürücüsü ... olan ... plakalı aracın çarpıştığını, ... plakalı motor üzerinde yolcu olarak bulunan müvekkili ...'nın kaza sonucu yaralandığını, kazaya karışan araçlardan ... plakalı aracın davalı ... A.Ş. tarafından, ... plakalı aracın ise davalı ... A.Ş. tarafından ZMMS sigortalı olduğunu, müvekkilinin kaza sonrası ...
 
@@ -106,6 +118,8 @@ Davalılar ... AŞ. ve ... AŞ. vekilllerinin istinaf itirazlarının KISMEN KAB
 
 ## İstanbul BAM 40. HD 2023/1197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937099800)
+
 2004/171 K. sayılı ilamında belirlendiğini, kaza neticesinde malul olan ...'in taşımasının hatır taşıması olduğunu, dolayısıyla davalı ...'dan tazminat talep hakkı olmadığını, ödenen tazminat miktarının olayın oluş şekli ve maluliyet oranına göre çok yüksek olduğunu belirterek istinaf kanun yoluna başvurmuştur. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi manevi tazminat istemine ilişkindir. Davacı, yolcu olarak bulunduğu ve davalı ...'nın işleten, davalı ...'ın ise sürücüsü olduğu motosikletin tek taraflı kazası sonucu yaralanması nedeniyle geçici ve sürekli iş göremezlik tazminatı ile manevi tazminat talep etmektedir. İlk derece mahkemesince ATK Trafik İhtisas Kurulundan alınan kusur raporunda davalı ...'ın %100 kusurlu olduğu, ATK 2.
 İhtisas Kurulu'ndan alınan maluliyet raporunda davacının kaza tarihi olan 08/10/2017 tarihinden itibaren 4 ay bakıma muhtaç olduğu, davacının %77 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme süresinin (geçici iş göremezlik süresi) olay tarihinden itibaren 12 aya kadar uzayabileceği tespit edilmiştir. Davalı ... vekili vekilinin istinaf başvurusu kapsamında: 1- Aracın işleteni olmadığına ilişkin istinaf itirazlarının incelenmesi; KTK'nın 3. maddesinde işleten: "Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehin gibi hallerde kiracı, ariyet veya rehin alan kişidir. Ancak, ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiği ve araç üzerinde fiili tasarrufu bulunduğu ispat edilirse, bu kimse işleten sayılır." şeklinde tanımlanmıştır.
 
@@ -121,6 +135,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... vekilinin isti
 
 ## İstanbul BAM 40. HD 2023/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910919800)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
 
 …
@@ -132,6 +148,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2023/988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907305900)
+
 Ancak bu sigortanın hiç yapılmamış olması, yapılmış fakat geçersiz hale gelmiş olması, süresinin bitmiş olması veya meydana gelen zararın bu sigorta teminatlarının üzerinde bulunması halinde teminatların üzerinde kalan kısım için, sırasıyla zorunlu mali sorumluluk sigortasına ve varsa ihtiyari mali sorumluluk sigortasına başvurulur. Bahse konu düzenlemelerden de anlaşılacağı üzere, yasa koyucu yolcuların uğradığı bedeni zararlar bakımından taşımayı yapan aracın zorunlu karayolu taşımacılık sigortacısı, trafik sigortacısı ve varsa ihtiyari mali sorumluluk sigortacısı bakımından müştereken ve müteselsilen bir sorumluluk öngörmemiş, sıralı bir sorumluluk düzenlemiştir. Başka bir anlatımla, yolcunun uğradığı bedeni zararlar, taşımayı yapan aracın zorunlu karayolu taşımacılık sigortası kapsamında ise bu aracın trafik veya ihtiyari mali mesuliyet sigortacısının sorumluluğu doğmayacaktır. Ancak limit aşımında sırasıyla zorunlu ve ihtiyari mali mesuliyet sigortacılarının sorumluluğu söz konusu olacaktır. Somut olayda, davacıların çalıştığı işyerine ait ... plaka sayılı servis aracı, işyeri çalışanlarını götürmek üzere taşıma esnasında çift taraflı kaza yapmıştır.
 Kazanın Burdur/Antalya karayolunda meydana gelmesi, taşımanın şehirler arası taşıma olması, ayrıca aracın servis aracı olup, işçi-işveren ilişkisi içerisinde değerlendirildiğinde ücretsiz taşımanın olduğuda düşünülemez, taşıma ticaridir. Yukarıda açıklanan düzenlemeler çerçevesinde değerlendirme yapıldığında somut olayda ticari taşıma olup, ... plaka sayılı aracın sigortacısı olan dava dışı ... Sigorta A.Ş'nin zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta poliçesinden kaynaklanan sorumluluğu ile davalı ... Sigorta A.Ş'nin ZMMS sigorta poliçesi kapsamındaki sıralı sorumlulukları uyarınca Taşıma ve Ticaret Kanunu hükümlerine göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir." gerekçesi ile, davalı vekilinin istinaf talebinin kabulü ile kararın HMK 353/1a/6 maddesi uyarınca kaldırılmasına karar verilerek dosya mahkemesine iade edilmiştir.
 
@@ -140,6 +158,8 @@ Kazanın Burdur/Antalya karayolunda meydana gelmesi, taşımanın şehirler aras
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacılar vekili ile davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907440600)
 
 Her ne kadar yeni genel şartların A.5.b. maddesinde tedavi süresine ilişkin geçici bakıcı gideri ve çalışma gücünün kısmen veya tamamen azalmasına bağlı giderler sağlık giderleri teminatı kapsamında olduğu ve bu teminatın da Sosyal Güvenlik Kurumunun sorumluluğunda olduğu, bu nedenle sigorta şirketlerinin sorumluluğunun bulunmadığı açıklanmış ise de 6111 sayılı yasa ile değişik 2918 sayılı Yasanın 98. maddesinde Sosyal Güvenlik Kurumu tarafından karşılanacak tedavi giderleri arasında geçici işgöremezlik ve geçici bakıcı gideri tazminatı sayılmamıştır. Bu durumda Sosyal Güvenlik Kurumunun sorumluluğu alt norm düzeyindeki genel şartlar ile genişletilemiyeceğinden ötürü sözü geçen ilgili genel şart hükmünün uygulanma kabiliyeti bulunmamaktadır. Dolayısıyla sigorta şirketlerinin/Güvence Hesabı'nın geçici iş göremezlik zararından sorumluluğu devam etmektedir. Bu yöne ilişkin mahkeme kabulünde herhangi bir isabetsizlik bulunmamaktadır.
 Davacı taraf davalı ... şirketi tarafından trafik sigortasıyla teminat altına alınan ... plaka sayılı araçta yolcu konumunda olup, mahkemenin gerekçeli kararında da belirtildiği üzere kaza esnasında emniyet kemerinin takılı olup olmadığı hususu belli değildir. Bilirkişi raporunda yaralanmanın mahiyetine atıfta bulunularak emniyet kemerinin takılı olmayabileceğine dair bir değerlendirme yapılmış ise de, bu değerlendirme faraziyeye dayalı olup, kesinlik arz etmemektedir. Diğer yandan, taşımanın davacının yararına olup olmadığı giderek hatır taşıması niteliğinde bulunup bulunmadığı hususu kanıtlanamamıştır. İlk derece mahkemesinin gerek müterafik kusur ve gerekse hatır taşımasına dair kabul şeklinde bir isabetsizlik bulunmamaktadır. 2-Davacı vekilinin istinaf başvurusunun değerlendirilmesi; İlk derece mahkemesince verilen karar tarihinden sonra Resmi Gazetede yayımlanan Anayasa Mahkemesinin 17/7/2020 tarihli ve E.: 2019/40, K.: 2020/40 sayılı Kararı ile, 2918 sayılı 90. maddesinin birinci cümlesinde yer alan …
@@ -165,6 +185,8 @@ ibaresinin Anayasa’ya aykırı olduğuna ve iptaline karar verilmiştir.
 KARAR: Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi uyarınca davacı ... vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 8. HD 2023/774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892781900)
 
 Dava, trafik kazazsından kaynaklanan cismani zarar nedeniyle maddi (geçici ve sürekli iş göremezlik) tazminatı istemine ilişkindir.
 

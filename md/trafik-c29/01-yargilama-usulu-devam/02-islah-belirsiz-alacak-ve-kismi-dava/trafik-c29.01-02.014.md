@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/1393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954641700)
+
 Davacı vekili dava dilekçesinde; 02/11/2017 tarihinde davalı sigorta şirketine ZMMS poliçesi ile sigortalı aracın motosiklet sürücüsü davacıya çapması sonucu meydana gelen kazada müvekkilinin yaralandığını, geçici ve sürekli iş göremezliğinin oluştuğunu, belirterek, fazlaya ilişkin talep hakları saklı kalmak kaydıyla 50,00 TL geçici ve 40,00 TL sürekli iş göremezlik tazminatı, 10,00 TL bakıcı gideri tazminatı olmak üzere toplam 100,00-TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ Faiz başlangıcına gelince, sigorta şirketinin poliçe kapsamında sorumlu ol
 Davalı sigorta vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/1349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975235200)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -74,6 +78,8 @@ Somut olayda; Taksirle birden fazla kişinin yaralanmasına veya ölümüne nede
 
 ## İstanbul BAM 8. HD 2023/1093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909706700)
+
 Dava ve karar tarihinde yürürlükte bulunan 6100 sayılı HMK'nin kısmi dava başlıklı 109/1. Maddesinde "Talep konusunun niteliği itibarıyla bölünebilir olduğu durumlarda, sadece bir kısmı da dava yoluyla ileri sürülebilir." düzenlemesine yer verilmiştir. Her ne kadar eldeki dava 6100 Sayılı HMK döneminde açılmış ise de, dava dilekçesinde davanın açıkça belirsiz alacak davası olarak açıldığı belirtilmemekle, dava kısmi alacak davasıdır (Yargıtay 17. Hukuk Dairesi'nin 02.12.2019 tarihli 2017/4833 E- 2019/11369 K, 27.09.2018 tarihli 2015/9232 E-2018/8290 K, 31/10/2017 tarihli 2015/4404-2017/9899 K sayılı ilamları). Islah; iddia ve savunmanın genişletilmesi ve değiştirilmesi yasağının istisnalarından olup taraflardan birinin yapmış olduğu bir usûl işlemini tamamen veya kısmen düzeltmesi olarak tanımlanmaktadır. Islah ile taraflar, dava sebebini, dava konusunu veya talep sonucunu değiştirebilirler. Usûlüne uygun olarak açılmış bir davanın bulunması şartı ile davanın tamamen veya kısmen ıslahı mümkündür. Dava sebebinin veya dava konusunun değiştirilmesi tamamen ıslah hâlleridir. (... 4. Cilt s. 3990).
 Davanın kısmen ıslahında ise, dava dilekçesinden sonraki bir usûl işleminin ıslahı söz konusudur. Gerek doktrinde gerekse Yargıtay uygulamalarında kabul edildiği üzere müddeabihi (dava değerini) arttırma hâlinde kısmi ıslah söz konusu olup kısmi ıslahta, tamamen ıslahın aksine ıslah tarihine kadar yapılan bütün usul işlemleri yapılmamış sayılmaz. Kısmi ıslah yapıldığı tarihten ileriye dönük olarak hüküm ifade eder. Olay tarihinde yürürlükte olan 6098 sayılı TBK'nun 72. maddesinde haksız fiilden zarar görenin bundan kaynaklanan zararının tazmini istemiyle açacağı davaların zararı ve faili öğrendiği tarihten itibaren 2 yıl ve herhalde haksız fiil tarihinden itibaren 10 yıllık zamanaşımı süresine tabi olduğu belirtilmiştir.Buna karşılık 2918 sayılı KTK'nun 109/1. maddesinde; motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler için, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak 2 yıl ve herhalde kaza gününden başlayarak 10 yıllık zamanaşımı süresi öngörülmüştür.
 
@@ -85,6 +91,8 @@ Davaya konu trafik kazası 30/08/2012 tarihinde meydana gelmiş, davacı tarafı
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 5. Asliye Ticaret Mahkemesi'nin 28/06/2022 tarih ve 2021/836E. 2022/473K. sayılı kararına karşı davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜNE, a-İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davacıya iadesine, c-İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, d-İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2-) İstanbul 5. Asliye Ticaret Mahkemesi'nin 28/06/2022 tarih ve 2021/836 E. 2022/473 K. sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2023/1030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901206600)
 
 Davalı ... vekili cevap dilekçesinde özetle; ... plakalı aracın müvekkili nezdinde ZMMS poliçesi ile sigortalı olduğunu, müvekkilinin sorumluluğunun sigortalı araç sürücüsü kusur oranı ve poliçe limiti ile sınırlı olduğunu, davacı zararlarının ispatı gerektiğini, müvekkili şirket nezdinde sigortalının kusurunun bulunmadığını, kusur oranının tespiti gerektiğini, davacı tarafın oluşan zararlarda müterafik kusurunun olup olmadığının tespiti gerektiğini, davacı vekili tarafından talep edilen manevi tazminatın tutarının fahiş olduğunu, usule ilişkin itirazlarının kabulü ile davanın usulden reddine karar verilmesini talep etmiştir.
 
@@ -99,6 +107,8 @@ Somut olayda, davacı tarafça dava açılmadan önce 08/07/2019 tarihinde ödem
 Yukarıda izah edilen sebeplerle, ilk derece mahkemesi kararında davanın esasıyla ilgili hükme etki edecek tüm delillerin toplandığı, ihtilafın doğru olarak tanımlandığı, kanunun olaya uygulanmasında hata edilmediği anlaşılmakla, davacılar vekilinin ve davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Ankara BAM 26. HD 2023/986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974991300)
 
 Davacı vekili, 10.05.2019 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı dava dışı ... idaresindeki ... plakalı araç ile davacının idaresindeki ... plakalı aracın çarpışması sonucunda meydana gelen kazada davacıya ait aracın hasar gördüğünü, düzenlenen kaza tespit tutanağının olayın oluş şekline uygun düşmediğini, davacının %100 kusurlu olarak belirlendiğini, trafik uzmanı mütalaasına dayanılarak kusur oranına itiraz ettiğini ve zararının karşılanmasını istediğini ancak ödeme yapılmadığını, kaza sonucunda davacının aracında hasar ve değer kaybı oluştuğunu, ayrıca eksper raporu için ödeme yaptığını ileri sürerek, kazada tarafların kusur durumunun bilirkişi marifetiyle tespitine, fazlaya ilişkin hakları saklı kalmak kaydıyla 8.427,58 TL hasar bedelinin başvuru tarihi olan 01.07.2019 tarihinden itibaren işleyecek yasal faizi ile, değer kaybının nedeniyle 4.500,00 TL’nin ve eksper ücreti 800,00 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında değer kaybı talebini 4.794,75 TL, olarak ıslah etmiştir.
 
@@ -131,6 +141,8 @@ Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi taz
 
 ## İzmir BAM 11. HD 2023/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888127500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının trafik kazası sonucunda meydana gelen hasara ilişkin talepte kaza tarihi itibariyle mahkememizde görülen dosya nedeniyle belirsiz alacak davasına konu edilip edilmeyeceğidir. HMK'nın 107. maddesine göre: (1) Davanın açıldığı tarihte alacağın miktarını yahut değerini tam ve kesin olarak belirleyebilmesinin kendisinden beklenemeyeceği veya bunun imkânsız olduğu hâllerde, alacaklı, hukuki ilişkiyi ve asgari bir miktar ya da değeri belirtmek suretiyle belirsiz alacak davası açabileceği belirtilmektedir.
 
 …
@@ -145,6 +157,8 @@ Tüm bu açıklamalar ışığında somut uyuşmazlık değerlendirildiğinde; d
 İzmir 6.Asliye Ticaret Mahkemesince verilen 12.12.2022 gün ve 2021/936 E. 2022/872 K. sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890172800)
 
 Davacı vekili dava dilekçesinde; 29.04.2020 tarihinde ... plakalı araç, ... plakalı araç ve ... plakalı araçlar arasında çok taraflı trafik kazası meydana geldiğini, meydana gelen kaza sonucu davacıya ait ... plakalı aracın hem hasar gördüğünü hem de değer kaybına uğradığını, davalı sigorta şirketine sigortalı ... plakalı aracın davacıya ait araca tam kusurlu olarak çarptığını, davacıya ait aracın da aldığı darbenin etkisiyle dava dışı ... plakalı araca çarptığını belirterek, davacının aracında meydana gelen değer kaybı için 500,00 TL ve hasar tutarı için de 18.861,57 TL olmak üzere toplam 19.361,57 TL’nin davalı sigorta şirketinden temerrüt tarihi olan 05.08.2020 tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
@@ -164,6 +178,8 @@ Sigorta A.Ş.'ye meydana gelen kazada hasarlanan davacıya ait araca ilişkin ya
 Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876204000)
 
 B-Birleşen davada istenen maddi tazminat talebinin KABULÜNE; 1-a)Davacı ... için 123.778,95 TL , b)Davacı ... için 106.960,84 TL destekten yoksun kalma zararının davalılar ..... şirketi, ... ve …
 

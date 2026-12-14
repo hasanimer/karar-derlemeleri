@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 3. HD 2024/1982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092991600)
+
 Davalı vekili cevap dilekçesinde; 23.05.2019 tarihinde davacı ...'ye 44.620,01 TL, davacı ...'ye 10.344,40 TL ödeme yapılarak ibra edildiğini ve bu nedenle sorumluluklarının bulunmayacağını, alacağın zamanaşımına uğradığını, davada müterafik kusurun ve hatır taşımasının göz önüne alınması ve kabul anlamına gelmemekle birlikte tazminatın TRH 2010 yaşam tablosuna göre 1.8 teknik faiz uygulanarak hesaplanması gerektiğini belirterek davanın reddini talep etmiştir.
 
 İlk derece mahkemesince, davanın kabulü ile davacı ... için 70.000,00 TL ve davacı ... için 30.000,00 TL destekten yoksun kalma tazminatının davalı ... şirketinden 24.04.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte poliçe limitleri dahilinde olmak üzere davalıdan alınarak davacılara ödenmesine, karar verilmiştir.
@@ -36,6 +38,8 @@ Ceza Dairesinin 13.04.2021 Tarih 2020/2649 Esas 2021/1057 Karar sayılı ilamı 
 kusursuz, diğer çekici araç sürücüsünün asli kusurlu olduğu, her iki durumda da destek ...'nın alkollü olduğunu bildiği araca binmesi nedeniyle tali kusurlu olduğu yönünde uzmanlık görüşünün bildirildiği, ceza mahkemesindeki kabule göre ise, trafik bilirkişisinin 03.07.2019 tarihli raporunun hükme esas alındığı, eldeki davada ATK tarafından düzenlenen 27.10.2022 tarihli raporda ise; sürücü ...'nın sağ şerit üzerinde seyrederken kontrolsüzce orta şeride manevra yaptığı sırada olayın meydana gelmesinin kabulü halinde; sürücü ...'nın % 100 oranında kusurlu olduğu, sürücü ...'in kusursuz olduğu, sürücü ...'nın orta şerit üzerinde seyrettiği sırada olayın meydana gelmesinin kabulü halinde ise sürücü ...'nın kusursuz olduğu, sürücü ...'in % 100 oranında kusurlu olduğunun bildirildiği anlaşılmaktadır.
 
 ## İzmir BAM 20. HD 2024/1846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105289000)
 
 Davalı vekili cevap dilekçesinde özetle; davanın araç sürücüsü olan ...'ya ve araç maliki ...'ya davanın ihbarını talep ettiğini, usule ilişkin dava dilekçe eklerinin tebliğ edilmediğini, 53.204,00 TL daimi iş göremezlik tazminatının 21/01/2020 tarihinde ödendiğini, kusur oranının Adli Tıp Kurumundan alınmasının gerektiğini, maluliyetin zorunlu mali sorumluluk sigortası Genel Şartları A.5 bendindeki şartları taşımasının gerektiğini, davacının sosyal güvenlik kurumundan aldığı ödemelerin tespitini, tazminat hesabının aktüerya bilirkişi tarafından hesaplanmasını, bakıcı ve geçici iş göremezlik tazminatından sorumlu olamayacaklarını, hatır taşıması kusur indiriminin yapılmasını, başvuru tarihi itibariyle faiz talep edilemeyeceği öncelikle usulde olmaz ise esastan reddine karar verilmesini talep ettiği görülmüştür.
 
@@ -62,6 +66,8 @@ Katılma yoluyla davacı vekili ile davalı vekilinin istinaf itirazlarının a�
 
 ## İstanbul BAM 8. HD 2024/1835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086852700)
+
 İlk derece mahkemesince; davalı tarafça zamanaşımı itirazında bulunulmuş ise de, kazanın yaralamalı olması nedeniyle kaza tarihi itibari ile yürürlükte bulunan 5237 sayılı TCK gereğince öngörülen 8 yıllık ceza zamanaşımı süresinin dava tarihi itibariyle dolmadığı, davacının, kazaya karışan araçta yolcu olarak bulunduğunu iddia ettiği, davalı yanın ise aracı kullanan sürücünün tespit edilmesi gerektiğini savunduğu, bu nedenle kazaya karışan araç sürücüsünün tespitine yönelik inceleme yapılması gerektiği, Menderes Asliye Ceza Mahkemesi'nin 2019/128 esas, 2019/233 karar sayılı ilamı ile 1.26 promil alkollü olarak araç kullanan sanık ...'in (davacı) güvenli sürüş yeteneğini kaybettiği gerekçesi ile TCK'nın 179/3 maddesi delaleti ile 179/2, 62 maddeleri gereğince cezalandırılmasına karar verildiği, kararın 28/06/2019 tarihinde kesinleştiği, TBK'nın 74. maddesi gereğince ceza mahkemesinde verilen beraat kararı hukuk hakimini bağlamaz ise de hukuk hakiminin bu bağımsızlığının sınırsız olmayıp, ceza mahkemesinin maddi vakıaların belirlenmesine ilişkin mahkumiyet kararının hukuk hakimini bağlayıcı nitelikte olduğu, taraflar yönünden kesin delil niteliği taşıdığı, ceza mahkemesince verilecek
 mahkûmiyet kararı ve belirlenecek maddi vakıalar hukuk hâkimi yönünden bağlayıcı olmakla huzurdaki davacının kazaya kendi fiili neticesinde sebebiyet verdiği, kimsenin kendi kusuruna dayanarak hak talep edemeyeceği gerekçesi ile davanın reddine karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur. Davacı vekilinin istinaf nedenleri; ceza yargılamasında müvekkilinin aracı kullandığı kabul edilerek mahkumiyet kararı verilmiş ise de verilen kararın hukuk hakimini bağlamadığı, aracı dava dışı meçhul şahsın kullandığı ve aksine kanıt bulunmadığı, kazaya karışan aracın müvekkili tarafından kullanıldığının ispatlanamadığı, müvekkilinin kazadan sonra alkollü olduğunun tespit edildiği, yapılan soruşturma neticesinde araç kullananın kimliğinin belirlenemediği, ceza mahkemesince kusur ve sorumluluğa ilişkin kararının davaya dayanak yapılmasının hatalı olduğu hususlarına ilişkindir. Dava, trafik kazasına bağlı cismani zarar nedeniyle tazminat istemine ilişkindir.
 
@@ -72,6 +78,8 @@ Dosya içeriğine, hükmün dayandığı yasal ve hukuksal gerekçeye, delilleri
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/1612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104514000)
 
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacı tarafından talep edilen miktarın asıl nedeninin davacıya açıklattırılması ve somutlaştırılması gerektiğini, kaza sebebi davacının yetersiz ehliyetli şoför istihdamı kaynaklı ağır kusurundan kaynaklanmakta olduğundan poliçe teminatı kapsamı dışında olduğunu, 211583572/3 nolu sigorta poliçesi "C Özel Şartlar ve Açıklamalar" başlığı altında yer alan 2. ve 9. maddeleri incelendiğinde aslında davalı şirketin .../... plakalı vasıtalar ile hasarlanan emtialara ait tazmin yükümlülüğünün bulunmadığı görüleceğini, zira kaza sebebi davacının yetersiz ehliyetli şoför istihdamından kaynaklı ağır kusurundan kaynaklandığını, .../... plakalı araç sürücüsü ...'in SRC belgesinin eksik olduğu görüleceğini, bizzat davacının beyanıyla da şoförün SCR belgesinin olmadığı ikrar edildiğini, konteyner zararları da teminat dışında olduğunu, davacı tarafından sunulmuş ekspertiz raporunda kaza sebebiyle konteynerlerin uğramış olduğu zararlar poliçe kapsamında değerlendirilse de ilgili poliçenin C.Özel Şartlar ve Açıklamalar md.17 uyarınca poliçe kapsamı dışında olduğunu, bu nedenlerle davanın reddine, karar verilmesini talep etmiştir.
 
@@ -86,6 +94,8 @@ Kocaeli Dilovası Devlet Hastanesinden alınan raporda ...'in alkolsüz olduğu,
 
 ## İstanbul BAM 40. HD 2024/1467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096109700)
+
 Dava, zorunlu mali sorumluluk sigortacısı olan davacının zarar gören üçüncü kişiye ödediği tazminatın, sigortalısı olan davalıdan rücuen tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -99,6 +109,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... Sigorta AŞ v
 
 ## İstanbul BAM 8. HD 2024/1394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066777400)
+
 Taraflar arasında düzenlenen poliçenin başlangıç tarihi olan 11/03/2015 tarihinde yürürlükte bulunan Zorunlu Mali Sorumluluk Sigortası Genel şartlarının B.4.d maddesinde, tazminatı gerektiren olay işletenin ve eylemlerinden sorumlu oluğu kişilerin veya motorlu aracın hatır için karşılıksız olarak kendilerine verilen kişilerin uyuşturucu veya keyif verici maddeler almış olarak aracı sevk ve idare etmeleri halinde meydana gelmiş veya olay yukarıda sayılan kişilerin alkollü içki almış olmaları nedeniyle, aracı güvenli sürme yeteneklerini kaybetmiş bulunmalarından ileri geliyorsa, sigortacının sigorta ettirene rücu hakkı olduğu açıklanmıştır.
 Söz konusu Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4.d maddesinin dayanağını teşkil eden KTK'nun 48.maddesindeki "Uyuşturucu veya keyif verici maddeleri almış olanlar ile alkollü içki almış olması nedeniyle güvenli sürme yeteneklerini kaybetmiş kişilerin, karayolunda araç sürmeleri yasaktır." şeklindeki önceki düzenleme 24/05/2013 tarihinde kabul edilen ve Resmi Gazete'de 11/06/2013 tarihinde yayımlanarak yürürlüğe giren 6487 sayılı Kanun'un 19.maddesi ile değiştirilmiş ve yerine "uyuşturucu veya uyarıcı maddeler almış sürücüler ile alkollü olan sürücülerin karayolunda araç sürmeleri yasaktır" şeklinde düzenleme yapılmış ve bu düzenleme 01/06/2015 tarihinde yürürlüğe giren Genel Şartların sigortalıya rücu şartlarını düzenleyen b.4.c maddesini aynen aktarılmış ise de, bu düzenlemelerin davalı ... şirketinin ve davalı tarafın sorumluluklarının kapsamını belirleyen poliçenin başlangıç tarihinden sonra olması nedeniyle somut olaya uygulanma imkanı bulunmamaktadır.
 Kaldı ki, Yargıtay'ın benzer konudaki pek çok içtihadından da anlaşılacağı üzere, hasarın ZMSS sigortası teminatı dışında kalabilmesi ve davacı sigortacının sigortalısına rücu hakkının doğabilmesi için kazanın meydana geliş şekli itibariyle sürücüsünün salt (münhasıran) alkolün etkisi altında kaza yapması gerekmektedir. Yani sürücünün alkollü olması tek başına hasarın teminat dışı kalmasını gerektiren bir durum değildir. (bkn. Yargıtay 17.
@@ -108,6 +120,8 @@ Hukuk Dairesinin 25/11/2020 gün ve 2019/2902 E., 2020/7675 K.sayılı ilamı) H
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/1347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081286400)
 
 Davacı vekili dava dilekçesinde, 30/10/2015 tarihinde davalı ...'ın ... plakalı aracı ile Yenikent istikametinden Yenikayı istikametine seyir halinde iken direksiyon hakimiyetini kaybettiğini, karşı şeride geçerek Yenikayı istikametinden Yenikent istikametine seyir halinde olan davacı ...'un sevk ve idaresindeki ... plakalı araca çarpması neticesinde ...'un yaralandığını, davalı ...'ın 2918 Sayılı KTK'nun 84/9 kuralını ihlal ettiğini, kazaya sebebiyet verdiğini ve asli kusurlu olduğu, davacı ...'un ise herhangi bir kural ihlali olmadığını belirterek, davacı için 50.000,00 TL manevi tazminatın kaza tarihi olan 30/10/2015 tarihinden itibaren yasal faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 

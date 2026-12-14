@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2023/502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879357900)
+
 Davalı ... Şti vekili, kazanın Balıkesir İli Edremit ilçesinde meydana gelmiş olması nedeniyle davanın bu yer mahkemesinde görülmesi gerektiğini, kazanın meydana gelmesinde davacının tam ve asli kusurlu olduğunu, kaza tespit tutanağının olayın şoku ile imzalandığını, tutanağın davacı tarafından tanzim edilmiş olması nedeniyle gerçeği yansıtmadığını, davacı tarafından davadan önce yokluklarında alınan raporu kabul etmediklerini, talep edilen tazminat tutarının TL olarak talep edilmesi ve mahkemece yapılacak değerlendirmenin de TL üzerinden Türkiye'deki rayiçlere göre belirlenmesi gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -59,6 +61,8 @@ Davalı ... AŞ vekilinin istinaf başvurusunun KABULÜ İLE; HMK.nın 353/1.a.6
 
 ## İzmir BAM 11. HD 2023/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868204700)
+
 6100 sayılı HMK.'nın genel yetkiyi düzenleyen 6/1.maddesinde genel yetkili mahkemenin davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğu, aynı Yasa'nın 16. Maddesinde haksız fiilden doğan davalarda, haksız fiilin işlendiği yer ya da zarar görenin yerleşim yeri mahkemesinin de yetkili olduğu, diğer taraftan 2918 sayılı Karayolları Trafik Kanunu'nun 110. maddesi ve ZMSS Genel Şartlarının C.7. Maddesi ile de motorlu araç kazalarından dolayı hukuki sorumluluğa ilişkin davaların sigortacının merkez veya şubesinin veya sigorta sözleşmesini yapan acentenin bulunduğu yer mahkemelerinden birinde açılabileceği gibi, kazanın vuku bulduğu yer mahkemesinde de açılabileceği düzenlenmiştir. Bu bağlamda ilk derece mahkemesinin yetkili olduğu sabit olmakla birlikte davalı yanca süresi içerisinde yapılmış herhangi bir yetki itirazı da bulunmamaktadır. Yine davalının istinaf nedenleri arasında gösterilen İzmir 1. Asliye Ticaret Mahkemesi'nde ikame edilmiş olduğu belirtilen 2018/1357 Esas sayılı dosyaya ilişkin olarak davalı yanca yapılan yargılama sırasında herhangi bir delil, beyan sunulmamıştır.
 HMK 357 maddesi 1.fıkrasına göre ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmaların istinaf aşamasında dinlenmesi mümkün değildir. Davalı tarafın bu hususlara ilişkin istinaf istemleri bu nedenle yerinde değildir.
 
@@ -73,6 +77,8 @@ kazasının meydana geldiği bilirkişi raporunda açıklanan gerekçelerle dava
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854697200)
 
 Davalı ...'ın davaya cevap vermediği anlaşılmaktadır.
 
@@ -94,6 +100,8 @@ HD 18.05.2016 tarih 2016/3196 Esas - 2016/6047 Karar Sayılı ilamı), somut ola
 Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841880300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, alınan bilirkişi raporunda dava konusu trafik kazasının meydana gelmesinde davalı sigortalı araç sürücüsünün %100 oranında asli ve tam kusurlu olduğu, davacıya ait araçta trafik kazası nedeniyle meydana gelen hasar onarım bedeli dikkate alındığında, aracın pert-total kabul edilmesinin gerektiği, bu kapsamda davacıya ait aracın kaza tarihi itibarıyla 2.el rayiç değeri olan 60.000,00 TL'den 20.000,00 TL sovtaj değeri düşüldüğünde davacının bakiye 40.000,00 TL hasar tazminatı talep edebileceği, ancak davaya konu sigorta poliçesinde maddi zararlar için araç başına sigorta teminat limiti 36.000,00 TL olarak gösterilmiş olduğundan davalı ... sigorta poliçesindeki sigorta teminatı limitiyle sorumlu olduğundan bu miktar üzerinden davanın kabulüne ve 36.000,00 TL tazminatın dava tarihinden itibaren sigortalı araç ticari araç olmadığından yasal faiz işletilerek davalıdan tahsiliyle davacıya verilmesine, ayrıca İzmir 3.
 
@@ -117,6 +125,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 14. HD 2022/1688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847701300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davalı mahkemenin yetkisine de itirazda bulunmuş ise de taraflar arasındaki ihtilaf konusu haksız fiilden doğduğu, davacının sigortalısına ait emtianın taşınması sırasında meydana geldiği, bu nedenle TTK 890 maddesi gereğince malın teslim alındığı veya teslim için öngörülen yer mahkemesi yetkili olduğu göz önüne alınarak malın teslim alındığı yerin İstanbul Yenibosna olması sebebiyle davacının seçimlik hakkını kullandığı, bu nedenle yetki itirazının reddine karar verilmiştir.
 
 …
@@ -132,6 +142,8 @@ Fabrikasına taşındığı, dorse içindeki ekipmanlarda hasar meydana geldiği
 HÜKÜM: Yukarıda açıklanan nedenlerle; Davalı vekilinin istinaf başvurusunun HMK'nın 353.1.b.2. ma.ddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının icra inkar tazminatı yönünden düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2022/1634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800324200)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -153,6 +165,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile daval�
 …
 
 ## Sakarya BAM 3. HD 2022/1608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831047000)
 
 Davalı HDI Sigorta şirketi vekili cevap dilekçesinde ; dava konusu kazaya karışan kazada kusursuz sürücünün sevk ve idaresindeki ... plakalı aracın, davalı şirket nezdinde, ...-3 poliçe numaralı 20.09.2018-20.09.2019 vadeli Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası ile sigortalı olduğunu, davacının davalı şirkete başvurusu üzerine ... numaralı hasar dosyası açıldığını ve hasar dosyası kapsamında başvurunun, sigortalı araç sürücüsünün kusursuz olduğu gerekçesiyle reddedildiğini, davalı şirkete KTK 86.
 

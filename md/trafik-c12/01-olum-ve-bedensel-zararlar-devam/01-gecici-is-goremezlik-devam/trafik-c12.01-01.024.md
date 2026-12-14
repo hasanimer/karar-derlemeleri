@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/2228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980602600)
+
 Dava, trafik kazası neticesinde meydana gelen bedensel zarara dayanılarak açılmış, maddi tazminat isteğine ilişkindir.
 
 …
@@ -36,6 +38,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Bilgileri karar başlığında ya
 
 ## Kayseri BAM 3. HD 2023/2197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973448700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİİlk derece mahkemesince yapılan yargılama sonucunda; davanın kısmen kabulü kısmen reddi ile, 87,86-TL geçici iş göremezlik tazminatı ile 67.580,48-TL kalıcı iş göremezlik tazminatı olmak üzere toplam 67.668,34-TL maddi tazminatın temerrüt tarihi olan 05/12/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine dair karar verildiği görülmüştür.
 
 …
@@ -46,6 +50,8 @@ Yargıtay yerleşik uygulamalarına göre, her ne kadar davacıya ait kaza tarih
 
 ## İstanbul BAM 8. HD 2023/2186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980616700)
+
 İhtisas Kurulu tarafından düzenlenen rapora göre davacının kaza neticesinde %15 oranında kalıcı maluliyetinin bulunduğu ve iyileşme süresinin kaza tarihinden itibaren 4 aya kadar uzayabileceği, hüküm kurmaya elverişli 18.02.2020 tarihli aktüer bilirkişi raporunda, SGK tarafından yapılan ödemenin tenzili neticesinde davacının geçici iş göremezlik zararının kalmadığı, kalıcı iş göremezlik zararının ise 58.130,13-TL olduğunun bildirildiği, davadan önce yapılan başvuru ile davalının 03.04.2018 tarihinde temerrüde uğradığı gerekçesi ile; "1-Davanın KABULÜNE, 2-Sigorta poliçesi limiti ile sınırlı olmak kaydıyla ıslah ile arttırılan 58.180,13 TL'nin temerrüd tarihi olan 03/04/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine" karar verilmiş, karara karşı davalı vekilince istinaf kanun yoluna başvurulmuştur.
 Davalı vekilinin istinaf nedenleri; davanın zamanaşımına uğradığı, ceza mahkemesi tarafından alınan kusur raporunun hükme esas alınmasının hatalı olduğu, mahkemece ATK'dan kusur raporu alınması gerektiği, mahkemece taleplerine rağmen davacının müterafik kusuru bulunup bulunmadığının tespit edilmediği, istiap haddinin aşılması ve emniyet kemerinin takılı olmaması halinde müterafik kusur indirimi yapılması gerektiği hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
 
@@ -54,6 +60,8 @@ Davalı vekilinin istinaf nedenleri; davanın zamanaşımına uğradığı, ceza
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1- İstanbul Anadolu 9. Asliye Ticaret Mahkemesi 25/06/2020 tarih ve 2018/427 Esas 2020/250 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/2 maddesi gereğince KISMEN KABULÜNE, a-)İstinaf yasa yoluna başvuran davalı tarafından yatırılan 995,00-TL istinaf karar ve ilam harcının talep halinde davalıya iadesine, b-)İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c-)İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2-) İstanbul Anadolu 9. Asliye Ticaret Mahkemesi 25/06/2020 tarih ve 2018/427 Esas ve 2020/250 Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2023/2154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957536800)
 
 Davalı ... ... cevap dilekçesinde özetle; kazanın meydana gelmesiyle başında kask olmayan ve koruyucu önlem almadan motosiklet kullanan davacının hafif sıyrıklar ve kesiler meydana geldiğini, davacının güvenlik önlemlerini almış olması halinde bu kazadan hiç yara almadan kurtulabileceğini belirterek davacının da kusuru sonucu oluşan yine davacının kasksız ve herhangi bir koruma olmadan binmiş olduğu motosiklet ile meydana gelen kaza sonucu taraflarından istenen tazminatın son derece haksız ve yersiz olduğunu belirterek davanın reddini savunmuştur.
 
@@ -77,6 +85,8 @@ Açıklanan sebeplerle eldeki davada; iptal edilen Karayolları Trafik Kanun’u
 
 ## İstanbul BAM 9. HD 2023/2150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977914200)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -94,6 +104,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 9. HD 2023/2147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978422400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -109,6 +121,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 8. HD 2023/2115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982523700)
+
 Asliye Ceza Mahkemesi'nin 2016/410 Esas sayılı dosyasında ATK Trafik İhtisas Dairesi'nden alınan rapora göre kazanın meydana gelmesinde davalı sürücünün asli, davacının tali kusurlu olduğu, mahkemece aldırılan ve ceza yargılamasındaki tespitler ile uyumlu bilirkişi raporuna göre kazanın meydana gelmesinde davacının %25, davalının ise %75 oranında kusurlu olduğu, davacının %4 oranında maluliyetinin bulunduğu ve iyileşme süresinin kaza tarihinden itibaren 9 ay olduğu, denetime elverişli bilirkişi raporuna göre davacının geçici iş göremezlik zararının 9.047,09-TL, sürekli iş göremezlik zararının 21.599,11-TL, motosikletindeki değer kaybının 1.125,00-TL olduğu, davacı tarafça tedavi giderine ilişkin sunulan fatura bedelinin toplam 3.888,52-TL olduğu ve taleple bağlı kalındığında tedavi gideri zararının 3.483,02-TL olduğu, bu hali ile maddi tazminat talebinin kısmen kabulü gerektiği, kazanın oluş şekli, tarafların sosyo ekonomik durumu, kaza tarihi, davacının yaralanmasının niteliği göz önünde bulundurularak manevi tazminat isteminin de kısmen kabulü gerektiği kanaati ile;"Davanın kısmen kabul kısmen reddi ile ;Maddi Tazminat:
 9.047,09 TL geçici tam iş göremezlik , 21.599,11 TL sürekli kısmi iş göremezlik ,1.125,00 TL araç değer kaybı , ve 3.483,02 TL tedavi masrafı olmak üzere 35.254,22 TL maddi tazminat alacağının davalılardan alınarak davacıya verilmesine, Maddi tazminat alacağına 13.07.2016 tarihinden itibaren yasal faiz uygulanmasına, fazlaya ilişkin talebin reddine Manevi tazminat : 6.000,00 TL manevi tazminat alacağının davalı ... dan alınarak davacı tarafa verilmesine Alacağa 13.07.2016 tarihinden itibaren yasal faiz uygulanmasına, fazlaya ilişkin talebin reddine" karar verilmiş, karara karşı davalı sigorta şirketi vekili ve davalı ... vekilince istinaf kanun yoluna başvurulmuştur. Davalı sigorta şirketi vekilinin istinaf nedenleri; geçici iş göremezlik ve tedavi giderinden sorumluluğun SGK'ya ait olduğu ve sigorta poliçe teminatı kapsamında olmadığı hususuna ilişkindir.
 
@@ -119,6 +133,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1- İstanbul Anadolu 1. Asliye Tica
 …
 
 ## İstanbul BAM 9. HD 2023/2073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970819800)
 
 Asliye Ticaret Mahkemesinde ikame edilen 2015/1048 Esas sayılı dava ile eldeki davanın aynı olduğunu belirtse de bu davaların aynı talepleri içeren davalar olmadığını, mahkemede görülen iş bu davanın "gelişen duruma" ilişkin olup müvekkilinin sağlık durumunun zaman içinde kötüleşmesi ve buna bağlı olarak zarar miktarının artması nedeniyle davanın açıldığını, yapılan inceleme neticesinde davanın reddine karar verilmiş olmasının usul ve yasaya aykırı olduğunu, İstanbul 6.
 Asliye Ticaret Mahkemesi'nin dava sürecinde alınan uzman heyet raporunda müvekkilinin maluliyet oranı %3,3 olarak tespit edilmişse de bu oranın müvekkilinin haleldar olan fiziksel sağlığının hiçbir zaman gerçek karşılığı olmadığını, müvekkilinin bahsi geçen dava döneminde de engel durumunun %3,3'den çok daha fazla olduğunu, oturmak gibi en basit eylemi bile gerçekleştiremediğini, sırtının üstünde yığıldığını ve zaman ilerledikçe ağrılarının dayanılmaz duruma geldiğini ifade ettiğini, müteakiben müvekkilinin ağırlaşan durumu karşısında somut gerçeğe uygun özür durumunun çok daha yüksek olduğunun İstanbul Üniversitesi İstanbul Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen raporla ispatlandığını, müvekkili için alınan iki raporda maluliyet oranları arasındaki farkın azımsanmayacak miktarda olduğunu, bu kapsamda yerel mahkemenin müvekkilinin kaza nedeniyle tedavi gördüğü hastanelerden tüm tedavi evraklarını celp etmesi ve artan maluliyetin tespiti için dosyayı Adli Tıp Kurumu'na göndermesi gerekirken davanın reddine karar verilmesinin hatalı olduğunu belirterek istinaf yasa yoluna başvurmuştur.
@@ -132,6 +148,8 @@ Aynı Yasa'nın 115/1 ve 2. maddelerine göre "1-Mahkeme dava şartlarının mev
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/4. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/2066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972820600)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -151,6 +169,8 @@ Hukuk Dairesinin 2021/12443 E. - 2022/6192 K.,02021/11174 E. - 2022/4055 K. say�
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalılar ... vekili, ... A.Ş. vekili ve ... A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/2015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976513700)
 
 Davadan önce müvekkili kuruma ZMMS Genel Şartları'nda belirtilen gerekli belgelerle başvuru yapılmadığından davanın usulden reddi gerekirken kabulünün hatalı olduğu, bu minvalde, davanın ikame edilmesine sebebiyet vermeyen müvekkili kurum aleyhine yargılama gideri, vekalet ücreti ve faize hükmedilmesinin de hatalı olduğu, davacının maluliyetinin Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre ve Sağlık Bakanlığı tarafından yetkilendirilen hastane tarafından belirlenmesi ve zararın buna göre hesaplanması gerekirken bu kapsamda alınmayan sakatlık raporunun hükme esas alınmasının hatalı olduğu, davacının fiilen çalıştığı tespit ve ispat olunmadığından geçici iş göremezlik talebinin reddi gerektiği, davada ıslah yolu ile talep edilen alacağın zamanaşımına uğradığı, davada uzamış (ceza) zamanaşımı süresi (8 yıl) dolduğundan gerek dava gerekse ıslah edilen alacak yönünden davanın reddine karar verilmesi gerekirken kabulünün hatalı olduğu, hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle iş göremezlik tazminatı istemine ilişkindir.
 05/07/2009 tarihinde ... plaka sayılı aracın karşıdan karşıya geçmekte olan davacıya çarpması sonucu ATK 2.İhtisas Kurulu'nun 12/04/2019 tarihli raporunda tespit edildiği üzere davacının; %27,0 oranında meslekte kazanma gücünden kaybetmiş sayılacak ve iyileşme süresi kaza tarihinden itibaren 9 aya kadar uzayabilecek şekilde yaralandığı, aracın ZMMS poliçesi bulunmadığından Güvence Hesabının sorumlu olduğu iddiasıyla iş gücü kaybı tazminatı istemiyle eldeki davanın açıldığı anlaşılmaktadır. (1)Dosya içeriğinde bulunan bilgi ve belgelere göre; davacı tarafça dava açılmadan önce 28/07/2016 tarihinde davalıya tazminat istemiyle başvuruda bulunulduğu, davalı tarafça her hangi bir ödeme yapılmadığı, müteakip görülmekte olan davanın açıldığı anlaşılmıştır. KTK'nın 97.madde hükmü uyarınca, dava şartı haline getirilen husus dava açılmadan önce sigorta şirketine yazılı başvuruda bulunulması gereğidir.

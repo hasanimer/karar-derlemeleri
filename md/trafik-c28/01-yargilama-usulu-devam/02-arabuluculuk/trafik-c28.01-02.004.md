@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2026/316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197077800)
+
 Davacı tarafça açılan dava hakkında, itirazın iptaline konu İstanbul ...... İcra Müdürlüğü'nün ... esas sayılı icra takibinin yetkisiz icra dairesinde başlatılmış olması nedeniyle İİK 50/2 maddesi gereğince ortada geçerli bir icra takibi bulunmadığından HMK 114/2 dava şartı eksikliğinden HMK 115/2 maddesi gereğince DAVANIN USULDEN REDDİNE" karar verilmiş, karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; birden fazla yetkili mahkeme bulunması nedeniyle seçimlik hakkın müvekkiline ait olduğu ve HMK m.7 gereğince birden fazla yetkili mahkeme bulunması halinde davalılardan birinin yerleşim yerinde dava açılabileceği, davalı sigorta şirketinin merkezi itibariyle İstanbul İcra Dairelerinin ve Mahkemelerinin yetkili olduğu, yetki itirazı doğru olsa dahi, davanın reddedilmemesi, takibin yetkili icra dairesine gönderilmesine karar verilmesi gerektiği, arabuluculuk ücretinin ve yüksek miktarda vekalet ücretinin hatalı şekilde müvekkiline yüklendiği hususlarına ilişkindir.
 Dava, trafik kazasına bağlı araç hasarının tahsiline yönelik başlatılan takibe itirazın iptali istemine ilişkindir.6100 sayılı HMK'nın 6. maddesi gereğince genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir. Aynı Kanun'un 7. maddesinde "Davalı birden fazla ise dava, bunlardan birinin yerleşim yeri mahkemesinde açılabilir. Ancak, dava sebebine göre kanunda, davalıların tamamı hakkında ortak yetkiyi taşıyan bir mahkeme belirtilmişse, davaya o yer mahkemesinde bakılır. Birden fazla davalının bulunduğu hallerde, davanın, davalılardan birini sırf kendi yerleşim yeri mahkemesinden başka bir mahkemeye getirmek amacıyla açıldığı, deliller veya belirtilerle anlaşılırsa, mahkeme, ilgili davalının itirazı üzerine, onun hakkındaki davayı ayırarak, yetkisizlik kararı verir." şeklinde düzenleme yapılmıştır. Yine aynı Yasa'nın 16. maddesinde ise; "Haksız fiilden doğan davalarda haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir." hükmü yer almaktadır.
 
@@ -33,6 +35,8 @@ HMK.'da kesin yetki halleri açıkça sayılmış olup, haksız fiile ilişkin d
 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul ..... Asliye Ticaret Mahkemesi'nin ...../11/2025 tarih ve 2025/..... Esas 2025/736 K. sayılı kararının HMK'nın 353/1-a/4 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2026/297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197265100)
 
 Davalı ... Sigorta A.Ş. vekili cevap dilekçesinde; davacının talebinin açık olmadığını, davanın hak düşürücü süre nedeniyle reddi gerektiğini, ibranameden sonra davayı kabul anlamına gelmemekle birlikte müvekkili şirket sorumluluğunun sigortalısının kusuru ve poliçe limiti ile sınırlı olduğunu, geçici iş göremezlik ve tedavi gideri taleplerinin teminat dahilinde olmadığını, zararın hesabı için seçilecek bilirkişinin aktüerler siciline kayıtlı kişilerden olması gerektiğini, müvekkili şirketin faizden yalnızca dava tarihinden itibaren sorumlu olabileceğini ve bu faizin yasal faiz olması gerektiğini bildirerek, davanın reddini talep etmiştir.
 
@@ -55,6 +59,8 @@ Her ne kadar davalı sigorta şirketi tarafından eldeki davanın KTK’nın 111
 Davacı vekili ile davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2026/141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196364100)
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, ihtiyari arabuluculuk anlaşma tutanağının geçersizliğinin tespiti ve iptali istemine ilişkindir.Somut olayda iptali istenen arabuluculuk tutanağının konusunu oluşturan trafik kazasından kaynaklanan maddi tazminat davalarında arabulucuya başvurulması zorunlu değildir, ancak bu taleplerle ilgili ihtiyari arabulucuya başvurmaya engel bir durum yoktur.6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) 18. maddesinin beşinci fıkrası "(5) (Ek:12/10/2017-7036/24 md.) Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz." şeklindedir. Bu düzenlemeyle kanun koyucu arabuluculuk anlaşma belgesindeki anlaşmanın iptal edilmesine ilişkin bir yasak getirmemiş olup hükmün amacı, arabuluculuk anlaşma belgesinin geçerli olması hâlinde aynı konularda dava açılamayacağının düzenlenmesidir.6325 sayılı Kanun'un 3. maddesinde arabulucuya başvurunun, sürecin devamının ve sonlanmasının iradiliğinden bahsedilmektedir.
 Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliğinin 5/1. maddesine göre taraflar bu sürecin içine zorla dahil edilemezler. İradilik ilkesi ihlal edilen arabuluculuk görüşmeleri ve bu doğrultuda düzenlenen tutanaklar, taraflardan birinin gabine uğramasına sebebiyet vereceği veya zarar uğratacağından arabuluculuk kurumunun kötüniyetle kullanılmasının önüne geçmek açısından bu maddeler kanun koyucu tarafından düzenlenmiştir. Anılan Yönetmeliğin 11. maddesi uyarınca arabulucu görevini ifa ederken özenli ve tarafsız olmak zorundadır. Bir tarafın kandırıldığı, hataya düşürüldüğünü fark etmesi ve bu duruma müdahale etmesi onun görevi ve sorumluluklarından bir tanesidir. Arabuluculuk tutanağı nitelik olarak bir sözleşme olup arabuluculuk tutanağı düzenlenirken genel geçer sözleşme hükümleri olan TBK'nin 1, 26 ve 27. maddeleri de göz önünde bulundurulmalıdır. Açıklanan maddeler uyarınca arabuluculuk tutanağının iptali söz konusu olabilecektir.
@@ -87,6 +93,8 @@ Somut olayda, TTK'nın 5/A maddesi, Karayolları Trafik Kanunu'nun 97 nci maddes
 
 ## İstanbul BAM 8. HD 2026/100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189376500)
+
 Davacı vekili dava dilekçesinde özetle; davalıya ait ... plaka sayılı aracın firari sürücüsünün kusuru ile meydana gelen 11/06/2018 günlü trafik kazasında, vekil edeni şirketin maliki bulunduğu ... plakalı aracın hasarlandığını, müvekkili aracında meydana gelen hasar bedelinin davalıya ait aracın ZMM sigortacısı tarafından karşılanmaması üzerine araç onarımının müvekkili tarafından gerçekleştirildiğini ve bunun için 6.531,30-TL ödeme yapıldığını, ayrıca vekil edeninin kaza neticesinde 400,00-TL kazanç kaybı ve 4.100,00-TL değer kaybı zararına uğradığının da yaptırmış oldukları ekspertiz incelemesiyle belirlendiğini, müvekkilinin uğradığı zararın davalı tarafından giderilmesi gerektiğini, bu nedenle davalı aleyhine İstanbul 31.
 
 …
@@ -109,6 +117,8 @@ faaliyetini sona erdirir ve son tutanağı düzenleyerek durumu derhal adliye ar
 
 ## İstanbul BAM 8. HD 2026/84 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192449900)
+
 İlk derece mahkemesince; davacının davasının zaman aşımı nedeniyle reddine karar verilmiş, karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.
 
 …
@@ -124,6 +134,8 @@ Sigorta Tahkim Komisyonu'na başvuru tarihi olan 10/07/2017 tarihinde zamanaşı
 
 ## İstanbul BAM 9. HD 2026/61 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189256400)
+
 ZMMS'de sigortacının rücu hakkı, TTK’nın 1301/2. maddesi, 2918 sayılı KTK'nın 95/2. maddesi ile ZMSS poliçesi genel şartlarında düzenlemeye tabi tutulmuştur. ZMSS Poliçe Genel Şartlarının 4. maddesinde düzenlenen ağır kusur veya kasıt hali, oto yarışına katılma, ehliyetnamesiz motorlu araç kullanmak, uyuşturucu veya alkollü olarak araç kullanmak istiap haddinin aşılması, aracın çalınması veya gasp edilmesinde işletenin kusuru gibi haller sigortacının sigortalısına rücu sebeplerindendir.
 Yine davaya konu kazanın meydana geldiği tarih itibariyle yürürlükte olan Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4.d maddesinde, tazminatı gerektiren olay, işletenin veya eylemlerinden sorumlu olduğu kişilerin veya motorlu aracın hatır için karşılıksız olarak verildiği kişilerin uyuşturucu veya keyif verici maddeler almış olarak aracı sevk ve idare etmeleri esnasında meydana gelmiş veya olay yukarıda sayılan kişilerin alkollü içki almış olmaları nedeniyle aracı güvenli sürme yeteneklerini kaybetmiş bulunmalarından ileri geliyorsa, sigortacının sigorta ettirene rücu hakkı olduğu açıklanmıştır.Hasarın teminat dışı kalabilmesi için kazanın meydana geliş şekli itibariyle sürücünün salt (münhasıran) alkolün etkisi altında kaza yapmış olması gerekmektedir. Diğer bir anlatımla, sürücünün alkollü olması tek başına hasarın teminat dışı kalmasını gerektirmez.
 Üstelik, böyle bir durumda hasarın teminat dışı kaldığını ispat yükü, 6762 sayılı TTK'nun 1281. maddesi hükmü gereğince sigortacıya düşmektedir.Dosya kapsamından 11/03/2012 tarihinde saat 03:00 dava dışı sürücü ...'in alkollü olarak Trabzon merkezden Akçaabat istikametine doğru ... plakalı aracı ile seyir halindeyken aracının direksiyon hakimiyetini kaybederek önce refüje ardından da ... plaka sayılı araca çarpması ile yaralanmalı ve maddi hasarlı trafik kazası trafik kazası meydana gelmiştir.Somut uyuşmazlıkta Kaza tespit tutanağına göre ... plakalı araç sürücüsünün asli kusurlu, ... plakalı araç sürücüsünün kusursuz olduğu belirlenmiştir. İlk Derece Mahkemesince; nöroloji uzmanının da bulunduğu 22/10/2021 tarihli bilirkişi heyet raporunda kazanın münhasıran alkolün etkisiyle oluştuğu tespit edilmiştir.
@@ -135,6 +147,8 @@ Bu durumda ZMMS poliçesi kapsamında ödeme yapan davacı sigorta şirketinin s
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2026/44 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188193900)
 
 Davacı vekili dava dilekçesinde özetle; 26.01.2019 tarihinde sürücü ... sevk ve idaresindeki ... plakalı aracın ... sevk ve idaresindeki ... plakalı araçla çarpışması sonucu meydana gelen kazada ... plakalı araçta yolcu olan ...’ in vefatı nedeniyle her ne kadar davalı sigorta şirketi tarafından 10.01.2020 tarihinde 110.500,00 TL ödeme yapılmış olsa da bu miktarın zararı karşılamadığını, şimdilik davacı ... için 1.000,00 TL maddi ve her bir davacı için ayrı ayrı 50.000,00 TL manevi tazminatın 26.01.2019 tarihinden itibaren işletilecek avans faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.Davalı ... ...
 
@@ -152,6 +166,8 @@ Davacılar vekili ile davalı ... ... Sigorta A.Ş. vekilinin yukarıda esas ve 
 
 ## Sakarya BAM 3. HD 2025/2401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185270000)
+
 Davalı HDI Sigorta vekili cevap dilekçesinde; davaya konu kazaya karışan 41 ...
 
 …
@@ -167,6 +183,8 @@ Dava, çift taraflı maddi hasarlı trafik kazası nedeniyle araç hasar, değer
 Dosya kapsamından, davacının istemlerine konu zararını belirleyen bilirkişi raporunun somut olayın özelliklerine, oluş şekline, dosyaya yansıyan bilgi ve belgelere ve güncel Yargıtay içtihatlarına uygun biçimde hazırlandığı tespit edilmekle, mahkemece bahse konu rapora itibarla davalı araç malikinin oluşan zarardan sorumlu tutulmasında isabetsizlik bulunmamaktadır. Ancak, hasar dosyası içeriğine göre davalı sigorta şirketi tarafından dava öncesi 19.12.2023 tarihinde ödenen 25.000 TL'nin değer kaybı ödemesi olduğu ve bilirkişi raporundaki tespite göre 45.000 TL değer kaybına hükmedilmesi gerektiği gözetilmeksizin sigorta şirketi tarafından yapılan ödemelerin tamamının hasar bedelinden düşülmesi isabetsiz görülmüş ise de bu husus istinaf eden davalının sorumlu tutulduğu nihai tazminat miktarı bakımından sonuca etkili olmadığından davalı ... vekilinin tazminatın belirlenen miktarına ve bunun dışında arabuluculuk ücretinden sorumlu tutulmasına ilişkin yerinde görülmeyen istinaf sebeplerinin reddi gerekmiştir.
 
 ## İzmir BAM 4. HD 2025/2333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182641600)
 
 Davacı vekili dava dilekçesinde özetle; 11/07/2020 tarihinde ...Şti. adına kayıtlı, .... tarafından sigortası yapılan ...plakalı aracın ... kontrolünde iken, müvekkilinin maliki olduğu ... kontrolündeki ... plakalı araca çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, polis ekiplerince tanzim edilen maddi hasarlı trafik kaza tutanak ve olay krokisinden de anlaşılacağı üzere meydana gelen kazada müvekkilinin bir kusurunun bulunmadığını, ...'in aracı alkollü (1.16 promil ) kullanması ve tam kusurlu (8/8) olarak gerçekleştirdiğini, ... Şirketinde ... hasar numarası ile dosya açıldığını, zararın giderilmediğini, sigorta şirketinin de zararın kendi ekspertiz raporları ile 17.000,00 TL'ye kadar karşılanacağını, aşan miktarda sorumluluğunun bulunmadığını beyan ettiğini, İzmir 7.
 

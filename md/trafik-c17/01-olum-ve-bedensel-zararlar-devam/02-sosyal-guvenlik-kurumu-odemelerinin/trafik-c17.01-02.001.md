@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163428800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 22.08.2010 tarihinde evinin önünde yaya olarak bulunduğu sırada dava dışı sürücü ...'ın sevk ve idaresindeki yabancı plakalı aracın çarpması neticesinde yaralandığını, kazanın dava dışı sürücünün kusuruyla gerçekleştiğini, aracın kaza tarihi itibariyle geçerli Uluslararası Motorlu Taşıt Sigorta Kartı (Yeşil Kart) bulunmadığından Güvence Hesabının sorumlu olduğunu ancak başvuruya rağmen ödeme yapılmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla geçici ve kalıcı iş göremezlik ve bakıcı gideri tazminatı olmak üzere 4.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faiziyle davalıdan tahsiline karar verilmesini talep etmiş, talebini 167.425,65 TL olarak artırmıştır.
 
 …
@@ -47,6 +49,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761761400)
+
 Davacı vekili dava dilekçesinde; davalı ...'nin sürücüsü olduğu diğer davalı ... Paz.
 
 …
@@ -70,6 +74,8 @@ Yine 6111 sayılı Kanun’un geçici 1. maddesi ile de; "Bu Kanunun yayımland�
 Davalı kurum vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726561200)
 
 4\.
 
@@ -104,9 +110,13 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2026/1253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196487600)
+
 B.Davacının kaza tarihi itibariyle bağlı olduğu kuruma yazı yazılarak, davaya konu 19.08.2021 tarihli trafik kazası nedeniyle, 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun dahilinde davacıya bir ödeme yapılıp yapılmadığı, ödeme yapılmışsa ödenen bedelin hangi kalemlere ilişkin olduğu (maddi- manevi tazminat miktarlarının ayrı ayrı belirtilmesi) ve rücuya tabi olup olmadığına ilişkin belgelerin dosya arasına alınması gerekmektedir.
 
 ## Yargıtay 10. HD 2026/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204709600)
 
 Davalı ... Araç Kiralama ...
 
@@ -126,9 +136,13 @@ Davacılar vekili ile davalı ... Ltd. Şti. vekilinin davacılar yararına hük
 
 ## Yargıtay 4. HD 2026/93 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191119500)
+
 Şu durumda, mahkemece SGK'ya yeniden yazı yazılarak davaya konu 06.05.2021 tarihli trafik kazasında davacı ... ...'in (T.C. No: 1...4 ) malul kalması nedeniyle davacıya herhangi bir ödeme yapılıp yapılmadığı, yapılmış ise ödemenin miktarı ve niteliği, rücuya tabi olup olmadığı hususlarının sorulması, dayanak ödeme belgeleri temin edilerek, gerekli belgeler tekrar geri çevirmeye mahal vermeyecek şekilde dosya arasına alındıktan sonra, temyiz incelemesi yapılmak üzere dosyanın Daireye gönderilmesi gerekir.
 
 ## Yargıtay 4. HD 2025/11829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191916500)
 
 Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kurallarına, davalı ... AŞ tarafından davadan önce yapılan ödemenin davacının zararını karşılamadığının anlaşılmasına, müteselsil sorumluluk hükümleri gereğince davalı ... AŞ'nin zararın tamamından sorumlu olmasına, aleyhe bozma yasağına, davacılara SGK tarafından bağlanan aylığın uzun vadeli sigorta hükümleri gereğince bağlandığının anlaşılmasına ve uzun vadeli sigorta hükümleri gereğince bağlanan aylığın tazminattan indirilmemesinde isabetsizlik olmamasına, desteğin yolcu olduğu aracın sürücüsünün kaza sırasında alkollü olmadığının Adli Tıp Kurumu tarafından tespit edilmiş olmasına, desteğin müterafik kusurunun somut olarak ispat edilememiş olmasına, birleşen davada davalı ...
 AŞ tarafından ZMSS poliçesi ile teminat altına alınan aracın kazadan önce satıldığı anlaşılmakta ise de satış nedeniyle anılan davalı tarafından düzenlenen poliçenin iptal edilmemiş olmasına, 2918 sayılı Karayolları Trafik Kanunu'nun 94 üncü maddesinin üçüncü ve dördüncü fıkraları ile 6102 sayılı Türk Ticaret Kanunu'nun 1484 üncü maddesinin ikinci fıkrası gereğince ... Sigorta AŞ'nin zarardan sorumlu olması ile kararda belirtilen gerekçelere göre usul ve kanuna uygun olup asıl davada davalı ... AŞ vekili, birleşen davada davalı ... AŞ vekilinin tarafından temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını gerektirecek nitelikte görülmemiştir.
@@ -138,6 +152,8 @@ AŞ tarafından ZMSS poliçesi ile teminat altına alınan aracın kazadan önce
 Yukarıda (2) numaralı bentte açıklanan nedenlerle asıl ve birleşen davada davalılar ... Sigorta A.Ş. ve ... Sigorta A.Ş.'nin, asıl ve birleşen davada davacı ...'a yönelik tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/10280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194195600)
 
 Davacı vekili dava dilekçesinde; desteğin yolcu olduğu davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan panelvan ile dava dışı aracın 09.07.2020 tarihinde karıştığı trafik kazası sonucu davacının eşi olan desteğin hayatını kaybettiğini belirterek fazlaya dair hakları saklı kalmak kaydı ile 100,00 TL destekten yoksun kalma tazminatının olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslahla toplam talebini 310.099,40 TL'ye yükseltmiştir.
 
@@ -154,6 +170,8 @@ Davalı vekili cevap dilekçesinde; davacının talebinin zamanaşımına uğrad
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/6045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185144800)
 
 Davacı vekili dava dilekçesinde; davalı tarafından zorunlu mali sorumluluk sigortası ile sigortalanan aracın karıştığı çift taraflı kaza neticesinde motorsiklet sürücüsü olan davacının yaralandığını ve % 35,2 oranında malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; yargılama sırasında ıslah dilekçesi ile talebini 320.016,92 TL'ye yükseltmiştir.
 
@@ -173,6 +191,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128500100)
+
 Davacı vekili dava dilekçesinde; davalıya trafik sigorta poliçesi ile sigortalı aracın 15.02.2017 tarihinde karıştığı tek taraflı trafik kazasında sigortalı araçta yolcu olan davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL sürekli iş göremezlik, 50,00 TL geçici iş göremezlik ve 50,00 TL bakıcı gideri olmak üzere 5.100,00 TL maddi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 14.06.2022 tarihli ıslah dilekçesi ile talebini 300.389,00 TL'ye yükseltmiştir.
 
 …
@@ -191,6 +211,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 11. HD 2025/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130057000)
+
 Davacı vekili dava dilekçesinde; 6111 sayılı Kanunla getirilen düzenleme ile özel sigortalara ait primlerin bir bölümünü sosyal sigortalara devredilerek, teminatların bir bölümünün de Sosyal Güvenlik Kurumu (SGK) tarafından karşılanmasının öngörüldüğünü, ticari faaliyete dayanan özel sigorta alacağından farkı bulunmayan davaya konu alacağın, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun (6183 sayılı Kanun) uyarınca kamu alacağı niteliğini taşımadığını, 2012 yılında ...
 
 …
@@ -207,6 +229,8 @@ Zira, 5510 sayılı Kanun'un 1. maddesinde belirtildiği üzere Kanun'un amacı 
 VI. SONUÇ: Yukarıdaki (1) ila (8) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/12124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119486600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -225,6 +249,8 @@ Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebepl
 
 ## Yargıtay 4. HD 2024/11168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114581600)
+
 Davacı vekili dava dilekçesinde; davalı tarafından zorunlu mali sorumluluk sigortası(ZMSS) ile teminat altına alınan araç ile müvekkilinin sevk ve idaresindeki aracın 13.08.2019 tarihinde karıştığı trafik kazası sonucunda müvekkilinin yaralandığını belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 4.000,00 TL sürekli iş göremezlik tazminatı, 500,00 TL geçici iş göremezlik tazminatı ve 500,00 TL bakıcı gideri olmak üzere toplam 5.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsilini talep etmiştir. Davacı vekil ıslah dilekçesi ile dava değerini 124.159,74 TL'ye yükseltmiştir.
 
 …
@@ -241,9 +267,13 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2024/5540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054714500)
+
 2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede, SGK Başkanlığınca dava konusu trafik kazası nedeniyle davacıya rücuya tabi ödeme yapılıp yapılmadığı konusunda araştırma yapılmadığı anlaşılmakla; bu hususun araştırılarak ödeme yapılmışsa rücuya tabi ilk peşin sermaye değeri ve ödeme belgeleri temin edildikten sonra temyiz incelemesi yapılmak üzere dosyanın gönderilmesi gerekmektedir.
 
 ## Yargıtay 4. HD 2024/4060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067707600)
 
 Davacı vekili dava dilekçesinde; 21.02.2016 tarihinde davalıya zorunlu trafik sigortalı aracın karıştığı tek taraflı trafik kazası sonucunda sigortalı araçta yolcu olan davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.000,00 TL sürekli iş göremezlik, 500,00 TL tedavi gideri ve 500,00 TL geçici bakıcı gideri olmak üzere toplam 5.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiş; 06.09.2022 tarihli ıslah dilekçesi ile talebini 285.475,00 TL'ye yükseltmiştir.
 
@@ -262,8 +292,12 @@ Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 4. HD 2024/2821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026066300)
+
 Sosyal Güvenlik Kurumu (SGK) tarafından davaya konu 26.11.2020 tarihli trafik kazasında davacı ...’e malul kalması nedeniyle herhangi bir ödeme yapılıp yapılmadığı, yapılmış ise ödemenin miktarı ve niteliği, rücuya tabi olup olmadığı hususuna ilişkin belgenin mahkemece anılan kurumdan istenmesi gerekir.
 
 ## Yargıtay 4. HD 2024/1101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009013200)
 
 2797 sayılı Yargıtay Kanunu’nun 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede, 24.08.2020 tarihinde meydana gelen ve davacının yaralandığı trafik kazasına ilişkin olarak Sosyal Güvenlik Kurumu tarafından olayla ilgili iş kazası soruşturması ve değerlendirilmesi yapılıp yapılmadığı, davacıya ödeme yapılıp yapılmadığı, ödeme yapılmış ise yapılan ödemenin rücuya tabi bir ödeme olup olmadığının sorularak yapılacak yazışma sonucunun dosya içerisine eklenmesi gerekmektedir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2019/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506477500)
+
 Uyuşmazlık Hakem Heyetince: Başvuru sahibinin talebinin kabulü ile 220.253,00 TL tazminatın 07/12/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte sigorta şirketi tarafından başvuru sahibine ödenmesine karar verilmiş, bu karara karşı davalı vekili tarafından yapılan itiraz üzerine İtiraz Hakem Heyetince sigorta şirketi vekilinin itirazının kabulüne, Uyuşmazlık Hakem Heyeti kararının kaldırılarak yeniden hüküm kurulmasına, başvuran vekilinin verilen kesin sürede ara kararına uygun bir rapor alınması için müracaat ettiğini belgelemediğinden kanıtlanamayan başvurunun reddine karar verilmiş, karara karşı davacı vekilince istinaf başvurusunda bulunulmuştur. Davacı vekili istinaf başvuru dilekçesinde:
 Dava dilekçesi ekinde sunmuş oldukları raporun müvekkilinin maluliyetinin kaza ile illiyet bağını gösterir ve karar vermeye elverişli bir rapor olduğunu, müvekkilinin ara karar döneminde İzmir'de ikamet ettiğini, bu nedenle ara kararda istenilen raporun Sağlık Bilimleri Üniversitesi İzmir Tepecik Eğitim ve Araştırma Hastanesinden temin edildiğini, ara kararda belirtilen usullere uygun olarak yapılan heyet incelemesi ile müvekkilinin maluliyetinin belirlenmiş olduğunu ve raporun yasal süresi içerisinde hakem heyetine iletildiğini belirterek İtiraz Hakem Heyeti kararının kaldırılarak talepleri doğrultusunda karar verilmesini talep etmiştir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.Öncelikle, kesin sürenin hukuki sonuç doğurabilmesi için, buna ilişkin ara kararının yasaya ve içtihatlara uygun şekilde oluşturulması, hiçbir tereddüde yer vermeyecek derecede açık olması ve kesin süreye uyulmamasının sonuçlarının ilgili tarafa ihtar edilmesi gerekir.
 6100 Sayılı HMK'nın 94. maddesi uyarınca kesin süreye ilişkin ara kararının hiçbir duraksamaya yer vermeyecek biçimde açık olması taraflara yüklenen yükümlülüklerin, yapılması gereken işlerin neler olduğunun hiçbir şüpheye yer vermeyecek şekilde açıklanması gerekir.
@@ -56,6 +58,8 @@ düzeyde' tali kusurlu, yaya ...'ın ise önceki raporlarda belirtilen kural ihl
 
 ## İstanbul BAM 9. HD 2019/217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490250800)
+
 Dava, trafik kazası sonucu oluşan maluliyet nedeniyle maddi tazminat istemine ilişkindir.
 
 …
@@ -69,6 +73,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 9. HD 2019/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496183400)
+
 Dava, trafik kazasından kaynaklanan güç kaybı tazminatı istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355.
 
 …
@@ -81,6 +87,8 @@ O halde, yapılması gereken, kaza tarihinde yürürlükte bulunan "Özürlülü
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜ ile HMK'nın 353/1-a/6. maddesi uyarınca, yukarıda tarih ve numarası yazılı İtiraz Hakem Heyeti kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2019/135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488033500)
 
 Davacı vekili başvuru dilekçesinde özetle; 12/03/2016 tarihinde, davacının içerisinde yolcu olarak bulunduğu ve sürücü ...'ın kullandığı .... plakalı araç ile sürücü ...'ın park ettiği ...plakalı araçların karıştığı kaza sonucunda davacının yaralandığını, davacıdaki yaralanmanın, %23 oranında fonksiyon kaybına yol açtığının sağlık kurulu raporu ile tespit edildiğini, kazaya sebebiyet veren ... plakalı aracın davalı nezdinde ZMSS poliçesi ile sigortalı olduğunu, davalı tarafça, 07/06/2017 tarihinde 81.796,85 TL ödeme yapıldığını ancak bu ödemenin yetersiz olduğunu iddia ederek fazlaya ilişkin haklarının saklı tutulması koşuluyla, 40.100,00 TL sürekli iş göremezlik tazminatının sigorta limiti aşılmamak kaydıyla, temerrüt tarihi olan 26/08/2017 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -99,6 +107,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜNE, İstanbul Anadolu 9. Asliye T
 
 ## İstanbul BAM 9. HD 2019/57 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483497700)
+
 Trafik kazası tespit tutanağına göre, meydana gelen olayda sürücü ve mütevaffanın her ikisinin de Karayolları Trafik Kanununa göre kural ihlali yaptıkları, ceza yargılamasında aldırılan Adli Tıp Kurumu Trafik İhtisas Dairesinin 01/08/2014 tarihli raporuna göre sürücü ... tali kusurlu, mütevaffa ... asli kusurlu olduğu, işbu dosyada aldırılan 20/04/2015 tarihli bilirkişi raporuna göre, sürücünün %25 oranında, müteveffanın %75 oranında kusurlu olduklarının tespit edildiği, bu raporlara itiraz edilmesi üzerine de üç kişilik heyetten alınan 12/02/2017 tarihli bilirkişi heyet raporuna göre, meydana gelen olayda sürücü ... % 25 oranında, müteveffa ... %75 oranında kusurlu olduğu tespit edilmiş ve kusura ilişkim tüm raporların birbiriyle örtüştüğü anlaşılmıştır. Buna göre, İlk Derece Mahkemesince, davalı sürücünün %25 oranında, müteveffanın %75 oranında kusurlu kabul edilerek karar verilmesi, dosya kapsamına, usul ve yasaya uygundur.
 Başka bir deyişle, davacılar vekili ile davalı ... vekilinin bu yöndeki istinaf iddia ve itirazlarının yerinde olmadığı anlaşılmıştır.TBK'nın "manevi tazminat" başlıklı 56.maddesine göre, "Hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir. Ağır bedensel zarar veya ölüm halinde, zarar görenin veya ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir. "TBK’nın 56. maddesi gereğince, hükmedilecek para, zarara uğrayanda manevi huzur duygusunu doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir. O halde, tazminatın miktarı onun amacına göre belirlenmelidir.Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerektiği kadar olmalıdır.
 
@@ -111,6 +121,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davacılar vekili ile dava
 
 ## İstanbul BAM 16. HD 2018/2514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479841700)
+
 …
 
 : Dava, trafik kazası nedeniyle maddi tazminat davasıdır. Mahkemece, maluliyet oranının tespiti için tek adli tıp uzmanından rapor alınmıştır. Alınan rapora davalı tarafça itiraz edilmiştir. Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının doğru biçimde belirlenmesi gerekir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi ve üniversite hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden haksız fiilin gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekir ( Bakınız. Yargıtay 17.HD'nin 2014/23205 Esas 2017/6366 Karar). Bu açıklamalardan sonra somut olaya bakıldığında mahkemece, tek adli tıp uzmanından rapor alınması doğru olmadığı gibi, alınan rapor da maluliyet yönünden iki farklı orana yer verilmesi nedeniyle hükme esas alınabilecek nitelikte değildir.
@@ -119,6 +131,8 @@ Bu durumda mahkemece yukarıda bahsedildiği üzere maluliyet oranı yönünden 
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin KABULÜNE,2-İstanbul Anadolu 2.Asliye Ticaret Mahkemesinin 22/12/2016 tarih, 2014/99 esas, 2016/946 karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/1625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457270200)
 
 Davalı sigorta şirketi vekili cevabında özetle; başvuruya konu olan trafik kazasına karışan aracın vekil edeni şirket nezdinde ZMM sigorta poliçesi ile sigortalı bulunduğunu, davacının davadan önce yaptığı başvuru sonucunda hasar dosyası açıldığını, talebe dayanak olan maluliyet ilişkin raporun teyidi amacıyla ... firmasından görüş alındığını, eksper raporunda davacının dayanağı olan raporun yetersiz olduğunun belirtilmesi nedeniyle itiraz prosedürünün başlatıldığını ve bu nedenle ödeme yapılmadığını, davacının ise itiraz prosedürü beklemeksizin görülmekte olan davayı açması nedeniyle, başvurusunun reddi gerektiğini savunmuştur.
 
@@ -137,6 +151,8 @@ Usul ve esas yönünden hukuka uygun bulunan 02/05/2017 gün ve 2017/İ.1118-201
 
 ## İstanbul BAM 9. HD 2018/1559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457393900)
+
 Dava, çift taraflı trafik kazası neticesi yaralanan araç sürücüsünün, karşı taraf aracının zorunlu mali mesuliyet sigortasının temin eden davalı sigorta şirketinden maluliyet, geçici iş göremezlik ve bakıcı gideri tazminatı istemine ilişkindir.
 
 …
@@ -151,6 +167,8 @@ Bu çerçevede; Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararı usul ve ya
 
 ## İstanbul BAM 16. HD 2018/1184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405059800)
+
 Davacı vekili, "davalı ...'in kullandığı ve mülkiyeti diğer davalı ...'e ait olup, davalı ... taraıfndan ZMMS poliçesi yapılan ... plakalı aracın, 26.12.2012 tarihinde %100 kusurlu olarak müvekkilinin kullandığı ... plakalı araca arkadan çarptığı, müvekkilinin ancak öndeki araca vurarak durabildiğini, kaza nedeniyle 5 parçada boya yapıldığını ve aracın değer kaybına uğradığını, araçtaki 16.523,06 TL'lik hasarın, davalının zorunlu poliçesi tarafından karşılandığını, ancak değer kaybı zararının giderilmediğini, aracın değer kaybının 15.000 TL olduğunu, 200 TL expertiz ücreti ödediğini" iddia ile araçta oluşan 15.000 TL değer kaybı ile 200 TL expertiz ücretinin kaza tarihi itibariyle yasal faiziyle birlikte, sigorta şirketinin poliçesinde belirlenen sorumluluk kadar olmak üzere, davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
 Davalı ... cevaben, "davalının dayandığı expertiz raporunun denetimden geçmediğini, bu konuda uzman bilirkişiler vasıtasıyla inceleme yapılması gerektiğini, expertiz ücretine ilişkin talebin de dayanaktan yoksun olduğunu, müvekkilinin ancak poliçe teminatları dahilinde sorumlu olduğunu, kazadan itibaren faiz istenemeyeceğini" savunarak davanın reddini istemiştir.
@@ -160,6 +178,8 @@ Davalı ... cevaben, "davalının dayandığı expertiz raporunun denetimden ge�
 Her ne kadar mahkemece değer kaybı konusunda Adli Tıp Kruumundan alınan rapora itibar edilmeyip, yeniden bilirkişi incelemesi yaptırılarak alınan ek rapora göre hüküm kurulmuş ise de, İstanbul Adli Tıp Kurumu Trafik İhtisas Dairesi'nden alınan 25.04.2016 tarihli raporun dosya kapsamıyla uyumlu ve kanaat verici olduğu gözetilerek, adli tıp kurumu raporuna itibar edilerek hüküm kurulması gerekirken, denetlemeye elverişli olmayan bilirkişi raporuna itibar edelirek karar verilmesi yerinde görülmemiş, özel expere ödenen 200 TL ücretin tazminat kalemi olarak kabulü mümkün görülmemiş, bu nedenle hükmün kaldırılarak aşağıdaki biçimde karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 8. HD 2018/1029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/436546800)
 
 Davacı vekili dava dilekçesi ile; davalı ... şirketince ZMMS poliçesi ile sigortalanan ... plakalı aracın 11/09/2006 tarihinde davacıya çarpması şeklinde gerçekleşen kaza sonucu davacı ...'ın yaralanmasına neden olduğunu, davacı müvekkilinin sürekli sakat kaldığını belirterek; fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla şimdilik, müvekkili için 500,00-TL bakıcı ve ulaşım gideri, 500,00-TL geçici iş göremezlik gideri, 500,00-TL sürekli sakatlık tazminatı olmak üzere toplam 1.500,00-TL maddi tazminatın avans faiziyle birlikte davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 14/02/2018 tarihli talep artırım dilekçesi ile talebini 57.500,00-TL'ye yükseltmiştir.
 
@@ -183,6 +203,8 @@ Bu itibarla, Mahkemece işin esasına girilerek karar verilmesi gerekirken davan
 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408269500)
 
 Davalı ... şirketi cevap dilekçesinde; kazaya karışan ... plakalı aracın müvekkil şirkette sigortalı olduğu, kusur durumunun belirlenmesi gerektiği, maluliyetin olup olmadığının belirlenmesi için Üniversite Hastanelerinin Adli Tıp bölümlerinden rapor alınması gerektiği, tazminat hesabının uzman bilirkişi tarafından yapılması gerektiği, bilinen ücret yoksa hesaplamada asgari ücretin esas alınması gerektiği, yasal faiz uygulanması gerektiği, vekalet ücretinin her iki yan için de 1/5 olarak uygulanması gerektiği, belirtilerek kusur tespiti yapılması, Üniversite Hastanelerinin Adli Tıp bölümlerinden rapor alınması, aktüeryal kurallara göre hesaplama yapılması, vekalet ücretinde ilgili Yönetmelik maddesinin uygulanması, yargılama masrafları ve vekalet ücretinin karşı tarafa yükletilmesi talep edilmiştir.
 

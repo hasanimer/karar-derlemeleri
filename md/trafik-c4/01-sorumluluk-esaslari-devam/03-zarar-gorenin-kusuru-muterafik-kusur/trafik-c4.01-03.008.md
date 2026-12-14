@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2026/186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197927900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ve eşi müteveffa ...'ın yolcu olarak bulundukları, sürücü belgesiz dava dışı ... ...'ın idaresindeki ... plakalı otomobil ile sürücü belgesiz dava dışı ...'ın idaresindeki kaza tarihi itibarıyla Zorunlu Mali Sorumluluk Sigortası (ZMSS) bulunmayan... plakalı traktörün karıştığı trafik kazası sonucu davacının yaralandığını, eşi ...'ın ise vefat ettiğini ve eşinin desteğinden yoksun kaldığını belirterek zararın değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğu anda artırılarak sigortasız... plakalı aracın kusuruna karşılık gelecek olan miktara yükseltilmek üzere 1.000 TL meslekte kazanma gücü kaybı tazminatı, 1.000 TL destekten yoksun kalma tazminatı olmak üzere toplam 2.000 TL olan maddi tazminat istemlerinin temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 02/04/2024 tarihli bedel belirleme dilekçesiyle kalıcı iş gücü kaybı tazminatı talebini 163.401,49 TL, destekten yoksun kalma tazminatı talebini ise 198.024,30 TL olarak belirlemiştir.
 
 Davalı vekili cevap dilekçesinde davanın reddini talep etmiştir.
@@ -40,6 +42,8 @@ iş göremezlik tazminatı, 128.734,80 TL sürekli iş göremezlik tazminatı, 1
 
 ## Adana BAM 3. HD 2026/180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188240000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile; 57.556,55 TL tazminatın .... tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsil edilerek davacıya ödenmesine karar verilmiştir.
 
 …
@@ -56,6 +60,8 @@ Davacı tarafından .... Asliye Ticaret Mahkemesinin .... Esas sayılı dosyası
 Esas Karar sayılı dosyasında verilen fazlaya ilişkin hakların saklı tutulmasına ilişkin hükmünün kesinleşmiş olması nedeni ile davacının zamanaşımı süresi içerisinde söz konusu bakiye zararını isteyebileceği, eldeki dosyada davacının bu bakiye zararını istediği, dolayısıyla ek dava niteliğindeki bu dava yönünden Mahkemesince .... - .... Esas Karar sayılı dosyasında verilen kararın dava şartı niteliğinde olan kesin hüküm teşkil etmeyeceği kanaatine varılmıştır.
 
 ## İstanbul BAM 40. HD 2026/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199454200)
 
 Davacı vekili dava dilekçesince özetle; 11/04/2019 tarihinde müvekkili ... ve dedesi ...'ın, yaya geçidinden geçerken plakası ve markası bilinmeyen aracın müvekkili ...'a çarparak sakat kalmasına sebep olduğunu, davalıya yapılan başvurunun reddedildiğini belirterek fazlaya ilişkin tüm dava ve talep haklarının saklı kalmak kaydıyla şimdilik talep edilen 100 TL geçici ve sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketinden tahsilini talep etmiştir.Davacı vekili ıslah dilekçesinde; 109.437,93 TL tutarındaki sürekliş iş göremezlik tazminatının davalı ... .... temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiştir. Davalı vekili cevap dilekçesinde özetle; davanın reddini savunmuştur.
 
@@ -100,6 +106,8 @@ Taraflar vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Kayseri BAM 3. HD 2026/36 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188627700)
+
 Davalı ... vekili cevap dilekçesinde özetle; açılan bu ek davayı kabul etmediklerini, davacı tarafça 06/11/2017 tarihinde açılan aynı konu, sebep ve tarafla ilgili iddiaları kapsayan ilk dava dosyası incelendiğinde, açılan davanın belirsiz alacak davası mı, kısmi dava mı olduğunun anlaşılmadığını, mahkemenin de bu konuda yeterince inceleme yapılmadığını, açılan ilk davayı kısmi dava olarak değerlendirilecekse, açılmış olan ikinci dava için açılan ilk davada davacı tarafın, kısmi davanın sağlamış olduğu ıslah hakkını bilerek ve isteyerek kullanılmadığını, bunun iyiniyet ve dürüstlük kurallarıyla bağdaştırılamayacağını, asıl davada elde edebilecekleri menfaati, ek dava ile elde etmek istemelerinin karşı taraf olan müvekkili için birden fazla ve haksız yargılama gideri doğmasına sebep olacağını, bu durumun da hakkın kötüye kullanılması yasağına aykırılık oluşturduğunu, açılan ek davanın emredici nitelikte olan ve hakimin resen nazara alması gereken T.C.
 
 …
@@ -136,6 +144,8 @@ amaçlı olduğu hâlde yasal faize hükmedilmemesinin doğru olmadığı anlaş
 
 ## İstanbul BAM 9. HD 2025/2241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187367400)
+
 Davacı vekili dava dilekçesinde özetle ; 04/12/2022 tarihinde davalı sigorta şirketi tarafından ZMMS poliçesi ile sigortalı ... plakalı aracın tek taraflı trafik kazası sonucu araç içinde yolcu olan davacıların kızı ...’ ın vefat ettiğini, dava öncesi 18/04/2023 tarihinde davalı sigorta şirketine yazılı başvuruda bulunulduğunu, 26/05/2023 tarihinde davacı müteveffanın babası ... için 156.107,82 TL, davacı anne ... için 198.998,23 TL maddi tazminat ödemesi olmak üzere toplam 355.106,05 TL ödeme alındığını, ancak yapılan bu ödeme ile müvekkillerinin maddi zararlarının karşılanmadığını fazlaya dair haklar saklı kalmak kaydıyla şimdilik 15.000,00 TL bakiye destekten yoksun kalma / maddi tazminatın davalı sigorta şirketinden, başvuru tarihi olan 18/04/2023 tarihinden itiabren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -148,6 +158,8 @@ Bu doğrultuda, usul ekonomisi de gözetilerek resen hükme esas alınan 07/10/2
 varılmıştır. Bu nedenle; HMK'nın 353/1-b/2. maddesi gereğince davalı vekilinin istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararı düzeltilerek yeniden hüküm kurulmasına karar verilmiş;
 
 ## İstanbul BAM 9. HD 2025/2123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185569400)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

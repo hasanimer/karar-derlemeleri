@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2023/1124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984381300)
+
 Davacı vekili, 24.06.2017 tarihinde birden fazla aracın karıştığı trafik kazasında davacının eşi ve desteği ...’un vefat ettiğini, kazanın oluşumunda birden fazla aracın kusurlu olup soruşturma aşamasında düzenlenen bilirkişi raporunda davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç sürücüsü asli, bu davaya taraf olmayan ... plakalı araç sürücüsünün ise tali kusurlu olduğunun tespit edildiğini, davalı sigorta şirketine başvuru yapıldığını ancak ödeme yapılmadığını, müteveffanın kaza tarihinde servis şoförü olarak çalıştığını, aylık 8.081,26 Tl kazancının olduğunu, hesaplanacak destekten yoksun kalma tazminatında elde ettiği kazancın dikkate alınması gerektiğini ve davanın 6100 sayılı HMK’nin 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla zorunlu mali sorumluluk sigortası kapsamında destekten yoksun kalma tazminatının belirlenmesi ve davacı için 1.00,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren avans faizi ile birlikte sigortalısının kusuru oranında davalıdan tahsiline karar verilmesini talep etmiş, yargılama sırasında talebini 330.000,00 TL
 olarak artırmıştır.
 
@@ -42,6 +44,8 @@ Davacı vekili ve davalı vekilinin istinaf başvurularının kabulü ile; ilk d
 
 ## Ankara BAM 26. HD 2023/1001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974584900)
+
 Davacı vekili, 31.01.2020 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ...’nun sevk ve idaresindeki ... plakalı halk otobüsü ile durağa yaklaşırken aniden fren yapması üzerine araçta yolcu olarak bulunan ve inmeye hazırlanan davacının koltuktan fırlayarak yere düşmesi sonucu sağ kolundan yaralandığını,Katip Çelebi Üniversitesi Atatürk Eğitim Araştırma Hastanesinden alınan 14.09.2020 tarihli rapor gereğince davacının özür oranını %11, iyileşme süresinin 120 gün, bakıcı ihtiyacının 60 gün olarak belirlendiğini, Çanakkale 6 Asliye Ceza Mahkemesinin 2020/240 Esas sayılı dosyasında davacının kusursuz, davalı sigortalı araç sürücüsünün asli ve tam kusurlu olduğunun tespit edildiğini, dava öncesi davalıya 12.03.2021 tarihinde yaptıkları başvuru üzerine davalı tarafından 39.000 TL ödenmiş ise de ödemenin yetersiz olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 500 TL sürekli işgöremezlik, 500 TL geçici işgöremezlik tazminatı olmak üzere toplam 1.000 TL maddi tazminatın kaza tarihinden işleyecek temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -61,6 +65,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, ilk derece mahkemesi karar�
 
 ## İstanbul BAM 40. HD 2023/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904156100)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
 
 …
@@ -72,6 +78,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf
 
 ## Adana BAM 3. HD 2023/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893927900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacı ...'ın davalılara karşı açtığı maddi tazminat davasının reddine, 11.980,44 TL tazminatın davalılardan müştereken tahsili ile davacı ...'ya verilmesine, davalı ... ve ... için kaza tarihinden itibaren, davalı ... için dava tarihinden itibaren yasal faiz işletilmesine, davacı ... için 15.000TL manevi tazminatın davalı ... ve ...'dan kaza tarihinden itibaren işleyecek yasal faizi ile birlikte alınarak davacıya verilmesine, davacı ... için 15.000TL manevi tazminatın davalı ... ve ...'dan kaza tarihinden itibaren işleyecek yasal faizi ile birlikte alınarak davacıya verilmesine, fazlaya ilişkin manevi tazminat istemlerinin reddine karar verildiği görüldü.
 
 …
@@ -80,6 +88,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2023/391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875271800)
+
 Sigortacılık Kanunu'nda İtiraz Hakem Heyeti kararlarının mahkeme kararları gibi kesin hüküm teşkil edeceğine ilişkin herhangi bir hüküm bulunmadığı, 5684 sayılı Sigortacılık Kanunu'nun 30/12.maddesinde ise hakemin vermiş olduğu kararların mahkeme kararları gibi ilam niteliğinde sayılmasına, kesin hüküm oluşturmasına ilişkin bir hükme yer verilmediği, bu sebeple yerel mahkemenin, söz konusu tahkim kararının kesin hüküm teşkil edeceği yönünde ki kararında isabet bulunmadığı, müvekkili ...'ın 23/04/2012 tarihli kaza sonucu malul kalması sebebiyle açılmış olan davada, yerel mahkemece delillerin değerlendirilmediği, gerekli incelemenin yapılmadığı, haksız şekilde davanın reddedildiği, davalının kesin hüküm itirazlarına ilişkin beyanda bulunmak için süre talep etmelerine rağmen, mahkemece bu taleplerinin değerlendirilmediği, Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince taleplerinin zamanaşımından reddine karar verilmesinin usul ve yasaya aykırı olduğu, zira somut olayda uygulanması gereken zamanaşımı süresinin 8 yıllık ceza zamanaşımı süresi olduğu ve söz konusu süreninde geçmediği, hal böyle olunca da, ilk derece mahkemesince delillerin toplanarak istemlerinin kabulüne karar verilmesi
 gerekirken, davanın kesin hüküm nedeniyle reddine karar verilmesinin usul ve yasaya aykırı olduğu, hususlarına ilişkindir. Görülmekte olan dava; trafik kazasına bağlı cismani zarar nedeniyle daimi maluliyet tazminatı istemine ilişkindir. Taraflar arasındaki uyuşmazlık; tahkim kararlarının, genel mahkemelerde görülen davalar bakımından kesin hüküm niteliği taşıyıp taşımadığı ve taşımakta ise kesin hüküm neden ve şartlarının somut olayda gerçekleşip gerçekleşmediğine ilişkindir. Bilindiği gibi kesin hüküm, ilişkin olduğu konuda uyuşmazlığı ortadan kaldırır.
 
@@ -87,6 +97,8 @@ Bu yüzdendir ki açılan bir dava hakkında kesin hüküm bulunmaması bir yarg
 2019/100459 K. sayılı kararla zamanaşımı nedeniyle, -Sigorta Tahkim Komisyonu nezdinde itiraz yolu açık olmak üzer- reddine karar verildiği, Sigorta Tahkim Komisyonu'nun 13/01/2021 tarihli cevabi yazısına göre, hakem kararının taraflara bildirildiği ancak itiraz yoluna başvuruda bulunulmayarak kesinleştiği, davacının sigorta tahkim komisyonunca verilen kararın kesinleşmesinden sonra aynı konuda, aynı dava nedenlerine dayanarak, aynı davalıya karşı artık genel yargı yoluna başvuramayacağının açık bulunması karşısında, yerel mahkemece yazılı biçim ve şekilde davanın reddine karar verilmiş olmasında usul ve yasaya aykırı bir yön tespit edilemediğinden, davacı vekilinin istinaf itirazının HMK'nın 353/1-b/1.maddesi hüküm gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 40. HD 2023/301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876370800)
 
 Dava, trafik kazasından kaynaklanan araç değer kaybı ve kazanç kaybı tazminatının tahsili istemine ilişkindir.
 
@@ -101,6 +113,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A- Davacı vekilinin isti
 
 ## İstanbul BAM 8. HD 2023/238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867677100)
+
 Açıklamalardan sonra somut olaya gelince; trafik kazası 28/07/2013 tarihinde gerçekleşmiştir. Az yukarıda açıklandığı üzere, meydana gelen trafik kazasında davacı yaralandığı için KTK'nın 109.maddesi hükmü gereğince olaya uygulanması gereken zamanaşımı süresi ceza zamanaşımı süresi olup TCK'nin 66.maddesi uyarınca zamanaşımı süresi kazanın gerçekleştiği tarihten itibaren 8 yıldır. Bu nedenle 28/07/2013 tarihinde meydana gelen trafik kazası ile ilgili açılacak davada zamanaşımı süresi 28/07/2021 tarihinde dolmaktadır. Ancak COVİD-19 salgının nedeni ile 25/03/2020 tarihinde kabul edilerek 26/03/2020 tarihli Resmi Gazete’de yayımlanan 7226 sayılı Kanun’un Geçici 1. maddesi ile süreler 13/3/2020 (bu tarih dâhil) tarihinden, 30.04.2020 tarihine kadar durdurulmuş olup, 30.04.2020 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 2480 sayılı Cumhurbaşkanı Kararı’na göre de, 7226 sayılı Kanun’un geçici 1. maddesinin 1. fıkrasında düzenlenen durma süresi 01.05.2020 (bu tarih dâhil) tarihinden 15.06.2020 (bu tarih dâhil) tarihine kadar uzatılmıştır. Bu düzenlemeler gereği dava zamanaşımı 13.03.2020 tarihinden 15.06.2020 tarihine bu tarih dahil olmak üzere durmuştur.
 Bu durumda davacının dava açabileceği son gün, covid-19 pandemisi nedeni ile duran 3 ay 2 günlük sürede dikkate alındığında 30/10/2021 tarihidir. Davacı 22/06/2021 tarihinde eldeki dava bakımından dava şartı olan zorunlu arabuluculuk başvurusu yapmıştır. Arabulucu tarafından tarafların anlaşamadığına dair son tutanak 12/08/2021 tarihinde düzenlenmiştir. Arabuluculukta geçen süre başlangıç ve bitiş tarihleri dahil olmak üzere 1 ay 21 gündür. 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunun "Arabuluculuk sürecinin başlaması ve sürelere etkisi başlıklı" 16/2 maddesinde "Arabuluculuk sürecinin başlamasından sona ermesine kadar geçirilen süre, zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz" düzenlemesine yer verilmiştir. Kanun'un dava şartı olarak arabuluculuğu düzenleyen 18/A maddesinin 15. fıkrası ile “ Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez “ düzenlemesine yer verilmiştir.
 
@@ -111,6 +125,8 @@ Salgın hastalık nedeniyle duran sürelerinin eklenmesi neticesinde bulunan zam
 GEREĞİ DÜŞÜNÜLDÜ / Açıklanan sebeplerle, 1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun kabulü ile kararın HMK'nın 353/(1)-a.4 maddesi uyarınca kaldırılmasına …
 
 ## İzmir BAM 20. HD 2023/200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867332200)
 
 Davalı ...
 
@@ -141,6 +157,8 @@ Davacı vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 5. Asliye Tic
 
 ## Ankara BAM 35. HD 2023/127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869713500)
+
 Davacı vekili dava dilekçesinde; 01/10/2019 tarihinde müvekkilinin aracı ile davalı tarafından ZMMS sigorta poliçesi ile sigortalanan aracın yapmış olduğu trafik kazasında müvekkilinin aracının tali, davalı sigorta şirketine ait aracın asli kusurlu olduğunu, kaza nedeniyle müvekkilinin aracında hasar meydana geldiğini, zararının karşılanması için davalıya müracaat ettiğini, zararının karşılanmadığını, bunun üzerine 15/11/2021 tarihinde Sigorta Tahkim Komisyonuna müracaat ettiğini, Sigorta Tahkim Komisyonu Uyuşmazlık Hakeminin 14/04/2022 tarihli kararı kararı ile "tahkim yargılama koşuları ve yetkileri sağlıklı bir yargılama yapılmasının mümkün olmaması ve dolayısı ile yargılamanın sürdürülmesinin imkansız bulunması, mevcut koşullara ve yargılama usulüne göre sağlıklı karar verilemeyeceği" gerekçesi ile dosyadan el çekilmesine karar verildiğini, tarafların sonrasında arabuluculuk yolu ile de anlaşamadıklarını, davalının zararlarından sorumlu olduğunu ileri sürerek, fazlaya ilişkin haklarını saklı tutarak, 1.000,00 TL hasar tazminatının 17/09/2021 tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini istemiştir.
 
 Davalı vekili cevap dilekçesinde; davanın 2 yıllık zamanaşımı süresi içerisinde açılmadığını, ayrıca kazanın meydana gelmesinde davacının %100 kusurlu olduğunu belirterek davanın reddini istemiştir.
@@ -164,6 +182,8 @@ Bu durumda, Sigorta Tahkim Komisyonu tarafından verilen karar tarihinden itibar
 Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 10. Asliye Ticaret Mahkemesi tarafından verilen 01/12/2022 tarihli 2022/397 Esas - 2022/857 Karar sayılı kararın, HMK’nın 353/1-a-(4)-(6). maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847130900)
 
 Her ne kadar istinaf eden tarafça dosyada alınan raporlar arasında çelişki bulunduğu, çelişkinin giderilmesi için yeniden rapor alınması gerektiği istinaf nedeni olarak ileri sürülmüş ise de, kazanın meydana geldiği yerde kavşakta yollardan birinin üstün olduğunu gösteren trafik işaretinin bulunmadığı, bu nedenle ATK tarafından yolların eş değer olduğu kabul edilerek KTK'nun kavşaklarda geçiş ile ilgili 57.maddesinin c bendi dikkate alınarak olayın değerlendirildiği, Sigorta Tahkim Kurulu'na verilen raporda ve Sigorta Bilgi ve Gözetim Merkezi kayıtlarındaki değerlendirmede ise davacı aracının seyrettiği yolun anayol, davalı aracının geliş yolunun tali yol olduğunun kabul edildiği, olay yerindeki yol isimlerinden davacı aracının seyrettiği yolun cadde, diğer aracın geliş yolunun sokak olduğu belirtildiği, dosya içerisindeki olay yeri fotoğraflar incelendiğinde fiziki olarak cadde olarak isimlendirilen davacı aracının seyir yolunun anayol niteliğinde olduğunun görüldüğü, bu hususun olaydan sonra tanzim edilen kaza tespit tutanağı ile de sabit olduğu değerlendirilmekle davalı tarafın kusura ilişkin istinaf nedenleri yerinde değildir.
 

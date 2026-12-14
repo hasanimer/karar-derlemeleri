@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2018/743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407035000)
+
 Davacı vekili, Sigorta Tahkim Komisyonuna başvurusunda; davalı ...Sigorta AŞ. nezdinde ZMM sigorta poliçesiyle sigortalı ...plakalı araç ile, davalı ... Kooperatifi nezdinde ZMM sigorta poliçesiyle sigortalı ... plakalı aracın 10.06.2016 tarihinde karıştığı trafik kazası neticesinde, ... plakalı araçta yolcu olarak bulunan müvekkilinin murisi ...'ın vefat ettiğini, müvekkilinin, vefat nedeniyle ...nın desteğinden yoksun kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.100,00 TL maddi tazminatın 22.09.2016 tarihinden itibaren işleyecek avans faizi ile birlikte ve diğer kusurlu kişilerin kusurlarına düşen sorumluluk dahil olmak üzere limit sınırları içerisinde KTK'nın 88. Ve TBK'nın 163. maddeleri gereğince teselsül hükümleri ve HMK 107. maddesi uyarınca davalı sigorta şirketlerinden müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ Karayolları Trafik Kanunun 85 maddesi “Bir motorlu aracın işletilmesi bir k
 
 ## İstanbul BAM 9. HD 2018/742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407040400)
+
 Davacı vekili, Sigorta Tahkim Komisyonu'na ibraz ettiği başvururu dilekçesi ile; 09.09.2016 tarihinde ... plakalı araç ile, ... plakalı aracın karıştığı trafik kazası neticesinde, ...plakalı araçta yolcu olarak bulunan, müvekkilleri ....'nin oğlu, ...'in eşi, ...e'nin babası ....'nın vefat ettiğini, müvekkillerinin, ölenin desteğinden yoksun kaldıklarını, davalı şirkete başvuru yapılarak hasar dosyası açıldığını, bir kısım ödeme yapılmış ise de, ödemenin destek zararının altında bulunduğunu, davalı şirket tarafından %10 hatır taşıması indirimi yapılmasının haksız olduğunu, ferdi koltuk teminatı ile cenaze defin giderlerinin ödenmediğini belirterek, fazlaya ilişkin alacak, munzam zarar ve manevi tazminattan doğan alacakları saklı kalmak kaydıyla, eş ...için 41.000,00 TL, küçük kız.... ile anne ve baba için ayrı ayrı 5.000,00 TL destek zararı, 1.000,00 TL cenaze defin gideri, 1.000,00 TL ferdi koltuk teminatı olmak üzere toplam 58.000,00 TL maddi tazminatın, temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -60,6 +64,8 @@ Davacıların desteğinin vefatı ile sonuçlanan trafik kazası 09.09.2016 tari
 İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 29/05/2017 tarih, 2017/2417 D.İş.E.- 2017/2417 D.İş.K. Sayılı kararı ile saklanmasına karar verilen, Sigorta Tahkim Komisyonu-İtiraz Hakem Heyeti'nin 24/04/2017 Tarih 2017/İHK-1364 K. sayılı kararının HMK'nın 353/1(a)6. Maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2018/18 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393362300)
 
 Davacı vekili dava dilekçesi ile, müvekkilinin filo kiralama alanında faaliyet gösteren bir şirket olup adına kayıtlı çok sayıda aracın bulunduğunu ve davalı şirketten bazı araçlar için trafik sigorta poliçesi satın alındığını, müvekkiline ait 3 araç için davalı tarafından 17/02/2015 vadeli poliçeler düzenlendiğini, anılan poliçelerin vadesinin sona ermesinine müteakip düzenlenen 17/02/2016 vadeli poliçelerde bir önceki vade döneminin yaklaşık 4 katı tutarında primin tahakkuk ettirildiğini, trafik poliçelerinin düzenlenmesinin zorunlu olduğunu, davalı tarafından keyfi fiyat artışı yapılmasının kabul edilebilir olmadığını, bu konuda Rekabet Kurulu tarafından bazı sigorta şirketleri hakkında işlem yapıldığını, 2015 yılı için 3 poliçe nedeniyle 1.505,28.TL ödenmesine rağmen 2016 yılında aynı poliçeler için 5.986,30 TL talep edildiğini, aradaki farkın 4.481,02.TL olduğunu, fahiş prim artışıyla müvekkilinin mağdur edildiğini ileri sürerek, haksız olarak kendisinden tahsil edilen 4.000,00.TL primin iadesine karar verilmesini talep etmiştir.
 

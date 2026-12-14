@@ -36,6 +36,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1.
 
 ## Sakarya BAM 3. HD 2026/914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205141500)
+
 Davacı vekili dava dilekçesinde; davacıya ait 41 ... plakalı araç ile 54 ... plakalı araçların 16/03/2023 tarihinde yaptıkları kaza nedeniyle davacının aracında değer kaybı meydana geldiğini, davalı sigorta şirketinin sadece 50.000,00 TL ödeme yaptığını, davacının iki ay araç kullanmaktan mahrum kaldığını beyan ederek; 100,00 TL değer kaybı tazminatının ve 100,00 TL araç mahrumiyet bedelinin sigorta şirketi dışındaki davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı sigorta vekili cevap dilekçesinde; davacının zararının layığı ile giderildiğini, sorumluluklarının poliçe limiti ile sınırlı olduğunu, değer kaybının ZMSS genel şartlara göre yapılması gerektiğini, faiz istemini kabul etmediklerini beyan ederek davanın reddini talep etmiştir.
@@ -66,6 +68,8 @@ Kazasının kişilerin alım satım tercihlerinde önceki 8 kazaya rağmen yine 
 
 ## İstanbul BAM 13. HD 2026/629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203510200)
+
 Davacı vekili dava dilekçesinde özetle; Davacı vekili dilekçesinde özetle; Müvekkili firmanın 30.03.2016 tarihli fatura ile davalı satıcı -dan ... plaka nolu, ...şase ... motor no'lu ....model......otomatik aracı -0- km olarak satın aldığını, satın alma sonrasında çok sayıda arıza ortaya çıktığını, bütün bakımlarının yetkili servislerde yapıldığını, otomobilin ayıplı mal olarak değerlendirilmesi gerektiğini iddia ederek, dava konusu otomobilin faturasında gösterilen tüm ek donanımlarla birlikte -0- km ayıpsız misli ile değiştirilmesine, araç için yapılan yağ ekleme ve tamirat masraflarına karşılık olmak üzere şimdilik 1000-TL, müvekkilin araçtan mahrum kaldığı (serviste kaldığı) tüm günlerin araba kirası karşılığı hesaplanarak araç mahrumiyeti tazminatı olarak şimdilik 1.000 TL'nin ihtarname tarihin den itibaren avans faizi ile birlikte davalıdan tahsilini talep ederek dava açmıştır.Davalı vekili cevap dilekçesinde özetle;
 Davacı taraf dava dilekçesinde özetle, ... plakalı aracın alındığı günden bu yana sürekli yağ yakma problemi olduğunu, bütün bakımlarının düzenli yapıldığını, defalarca yolda kaldığını iddia ederek aracın satıcıya iadesi ile ayıpsız misli ile değişim ve başkaca zararlarının tazmini talep edildiğini, bu taleplerin reddinin gerektiğini, davacının taleplerinin zamanaşımına uğradığını, davacı tarafın yasanın öngördüğü ayıp ve ihbar yükümlülüğüne uygun davranmadığını, bu nedenle de dava hakkı ortadan kalktığını, dava konusu araçta üretim hatasın dan kaynaklanan herhangi bir ayıp olmadığını, davacı tarafın karşılaştığını öne sürdüğü problem sonrasında araç yetkili servise getirildiğini, yetkili servis tarafından davacının araca ilişkin bakımları gereği gibi yapıldığını, ayrıca beyan ettiği şikayetler doğrultusun -da da araç kontrol edildiğini ve sorunsuz olarak davacıya teslim edildiğini, gizli ayıplı bir aracın 6 yıl boyunca sorunsuz bir şekilde kul-lanılmasının ve 120.000 KM yol yapmasının mümkün olmadığını, misli ile değişim kararı verilmesinin hakkaniyete aykırı olacağını, davacının araç kiralama bedeli ve tamirat bedeli taleplerinin haksız ve mesnetsiz olduğunu, bu nedenlerle
 davanın yetkili mahkeme-de açılmaması nedeniyle reddine, zaman aşımı süresi geçmiş olmakla davanın zaman aşımı nedeniyle reddine, esas yönünden haksız ve mesnetsiz olan davanın reddine karar verilmesini talep etmiştir.
@@ -81,6 +85,8 @@ Davacı tarafından dava dilekçe içeriğinde 19/03/2021 tarihli (raporda 29/03
 İstanbul... Asliye Ticaret Mahkemesi'nin .../05/2023 tarih ve 2022/.... Esas ve 2023/. Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200289800)
 
 Davacı vekili dava dilekçesinde özetle; 14.01.2021 tarihinde, davalı sigorta şirketine 45943286 numaralı kasko poliçe sigortası ve aynı zamanda ihtiyari mali mesuliyet sigorta poliçesi ile sigortalı olan ... plakalı kamyonun, davacı şirkete ait ... plakalı araca çarpması ile araçta hasara ve değer kaybına sebebiyet verdiğini, davalı şirketin, zorunlu mali sorumluluk sigorta poliçesi limiti üzerinde kalan zarardan sorumlu olduğunu belirterek şimdilik 20.000,00 TL hasar bedeli ile 1.000,00 TL değer kaybının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesi ile, talebini değer kaybı için 23.940,00 TL'ye, tamir bedeli için 209.647,44 TL 'ye yükseltmiştir.
 
@@ -129,6 +135,8 @@ Denizli 1. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 22/11/2022
 
 ## Ankara BAM 26. HD 2026/313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198883600)
+
 Davacı vekili dava dilekçesinde özetle; 26.10.2022 tarihinde davacı tarafından zorunlu mali mesuliyet sigorta poliçesi ile sigortalı davalıya ait iş makinesi ile dava dışı sürücü ... sevk ve idaresindeki ... plaka sayılı aracın çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, düzenlenen kaza tespit tutanağı ile davalıya ait iş makinası sürücüsü ...’ın 2918 sayılı Karayolları Trafik Kanununun 57/B-7 maddesi ihlal ettiği ve iş makinası kullanımı için yeterli sürücü belgesine sahip olmadığının saptandığını, mevcut olay sebebiyle meydana gelen zarar için 29.09.2023 tarihinde 28.627,78-TL ödeme yapıldığını, buna ek olarak 1.034,20-TL KDV tevkifatı ve 2.068,40-TL stopaj ödendiğini, davalıya ait aracın sürücüsünün iş makinesi kullanmak için yeterli sürücü belgesine sahip olmadığını, bu nedenle ZMSS Poliçesi genel şartları uyarınca davacının ödediği tazminattan dolayı sigortalısına rücu hakkına haiz olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 31.730,38-TL’nin ödeme tarihi olan 29.11.2022’den itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; davanın zamanaşımına uğradığını, kaza tarihinden itibaren 2 yıllık zamanaşımı süresi dolduğunu, davanın belirsiz alacak davası olarak açılamayacağını, ... plakalı araç sürücüsünün dava konusu kazanın gerçekleşmesinde asli ve tam kusurlu olduğunu, kusur durumun tespit edilmesi ardından davacının hasarının hesaplanması yoluna gidilmesi gerektiğini, davacı tarafın davalının muayene hakkını elinden aldığını ve iskonto uygulaması olmak üzere zararı azaltıcı önlemleri almasını engellediğini, hasarla beraber KDV isteminin haksız olduğunu, söz konusu aracın davalı tarafından şoförsüz olarak ...
@@ -165,6 +173,8 @@ geçen sürenin ise yargılamada geçmiş olması, yani davacının 2018 yılın
 
 ## İstanbul BAM 12. HD 2025/2190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190088600)
+
 3.bilirkişi kurulundan alınan 27.04.2021 tarihli bilirkişi kurulu raporunda; araçların imalat aşamasında fabrikada veya servis ortamında yapılan boyama işlemlerinin, ortalama boya kalınlığını araç genelindeki veya muadil araçların ortalama boya kalınlığı üzerine çıkaran, aracın objektif olarak sahip olması gereken özellikleri taşımamasına, boya ömrünün kısalmasına ve aracın piyasa değerinin azalmasına neden olan ve bu sebeple alıcının aracı satın alıp almama konusundaki iradesini etkileyen işlemler olduğu, boya bakımından bir veya birden fazla parçaya sahip araçların muadillerinden farklı olmaları nedeniyle ayıplı mal niteliği taşıdığı, araç sol ön kapı üzerindeki boyanın robotik ortamda yapılmış fabrikasyon boya olduğu, kapının karoseri bakımından da orijinal olduğu, ancak civata ve menteşelerde önceden sök tak yapıldığına dair ufak izler tespit edildiği, bu nedenle kapının üretim esnasında araç üzerinden sökülerek tekrar orijinal boyalı bir kapı parçasının yeniden takıldığı kanaatine varıldığı, boya ve parçanın orijinalliği nedeniyle sol ön kapının sökülüp takılmasının ayıp kapsamında nitelendirilemeyeceği ve değer kaybı oluşturmayacağı, aracın boya kalınlığındaki kusurun ayıp
 niteliğinde olduğu, bu durumun satış esnasında davacıya bildirildiğine dair bir belge olmadığı dikkate alındığında ayıbın gizli ayıp niteliğinde olduğu, boya kusuru nedeniyle araçta satış tarihindeki değerinin %10'u oranında olmak üzere 18.828,15-TL değer kaybı meydana geldiği bildirilmiştir. Aynı kuruldan alınan 12.10.2021 tarihli ek raporda; değer kaybı tutarının nispi metoda göre hesaplanması gerektiği, buna göre gizli ayıplı aracın satış tarihideki değerinin 160.000-TL olabileceği, buna göre araçtaki değer kaybının 28.281,51-TL olduğu, dava konusu ayıbın davalının ağır kusuru ile davacıdan gizlendiğinin kabulünün gerektiği bildirilmiştir. Araçta mevcut boya kalınlığı ilk olarak 12.07.2018 tarihinde yaptırılan ekspertiz sonucu düzenlenen aynı tarihli ekspertiz raporu ile tespit edilmiş olup, ayıbın gizli ayıp niteliğinde oluşu da dikkate alındığında, davacının ayıp ihbarının süresinde olduğunun kabulü gerekir.Davalı ..., aracın satıcısı ve üreticisi olmayıp, ithalatçı konumundadır.
 
@@ -173,6 +183,8 @@ niteliğinde olduğu, bu durumun satış esnasında davacıya bildirildiğine da
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/1969 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183452200)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat ile araçtaki hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

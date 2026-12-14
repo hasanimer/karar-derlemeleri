@@ -55,6 +55,8 @@ Davalılar, kaza tarihi itibarıyla ölüm ve sürekli sakatlık teminat limiti 
 
 ## İzmir BAM 11. HD 2026/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196451700)
+
 Bu durumda tarafların sair istinaf itirazları yerinde değil ise de bakiye poliçe limitinin sunulan ödeme belgelerine göre değerlendirilmesinde, dava öncesinde yapılan 04.01.2022 tarihli 21.919,00-TL hasar ödemesi ile 07.04.2023 tarihli 10.000,00-TL tutarlı değer kaybı zararı ödemesi sonrasında davalının poliçe limitinden 31.919,00-TL eksilme gerçekleşeceği ve bakiye poliçe limitinin 11.081,00-TL olduğu dikkate alınarak sigorta şirketinin sorumluluğunun bu miktar ile sınırlandırılması ve yargılama giderlerinin de dava değeri ile sigorta şirketinin sorumluluk sınırı orantılanmak suretiyle belirlenmesi gerekirken sigorta şirketinin tazminatın ve yargılama giderlerinin tümünden sorumlu tutulması yerinde görülmemiştir. Davalı ....A.Ş. Vekilinin bu yöndeki istinaf itirazları yerindedir.
 
 ## Antalya BAM 4. HD 2026/267 K.
@@ -81,6 +83,8 @@ Somut olayda aktüer bilirkişi tarafından geçici iş göremezlik tazminatı 8
 
 ## İzmir BAM 11. HD 2026/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194495200)
+
 Davalı .... ve .... vekili cevap dilekçesinde özetle;
 Kaza tespit tutanakları aksi sabit olana kadar geçerli belgeler olduğunu, kaza tespit tutanağındaki kusur oranlarını kabul etmediklerini, müvekkili aracını konumun hız sınırı kurallarına uygun olarak sevk ettiğini, müvekkiline araçlara yeşil ışık yanmaktayken davacı.... aniden müvekkilinin önüne çıktığını, trafik kaza tespit tutanağında kaza yerinde trafik lambasının olmadığı belirtilmiş ise de bu hususa katılmak mümkün olmadığını, kaza yerinde trafik lambasının olduğu ve müvekkiline kaza esnasında yeşil ışığın yandığı keşif mahallinde dinletilecek tanık beyanlarıyla da ispat edileceğini, kusur oranlarının tespiti için kaza mahalinde keşif yapılmasını, kaza tespit tutanağındaki doğru olmayan hususların aydınlatılmasını ve dosyanın Adli Tıp Trafik İhtisas Dairesi’ne gönderilerek kusur oranlarını belirtir ayrı bir bilirkişi heyet raporu alınması gerektiğini, ceza soruşturması ve açılırsa ceza davası sonuçlanması beklenmesi gerektiğini, davacı taraf Aydın Cumhuriyet Başsavcılığının 2021/17139 soruşturma nolu dosya kapsamında kusursuz olduğunun sabit olduğunu iddia ettiğini, savcılık dosyası halen sonuçlanmadığını, kusur oranlarının değişme ihtimali kuvvetle muhtemel olduğunu, bu
 yüzden bu dosyanın mahkememizce bekletici mesele yapılmasını talep ettiklerini, davacı taraf kat’i maluliyet raporu alınmadığı halde kaza konusunda durumu hakkında tespit yaptığını ve buna göre tazminat istediğini, davacı taraf işbu kaza sonucu fiziksel engelli hale geldiğinden artık sahada çalışamadığını iddia ettiğini, ortada daha kat’i rapor olmadığını, bunu neye dayanarak iddia ettiği bilinmediğini, bu durum kesin maluliyet raporu alınmadan belirlenemeyeceğini, kaza ile sakatlık arasındaki illiyet bağının tespit edilmesi gerektiğini, davacının kazadan önceki bir zaman diliminde benzer bir yaralanma geçirip geçirmediğinin SGK’dan sorulmasını, davacının kesin maluliyet oranının kaza tarihi itibariyle yürürlükte olan yönetmeliğe göre davacının da sevki sağlanarak Adli Tıp Kurumu 3.
@@ -94,6 +98,8 @@ Zorunlu Mali Sorumluluk Sigortası Genel Şartları gereği sigorta şirketi, po
 Aydın Asliye Ticaret Mahkemesince verilen 26/02/2025 gün ve 2022/444 Esas - 2025/129 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197938700)
 
 Davalı ... AŞ vekili cevap dilekçesinde; davalı şirkete usulüne uygun başvuru yapılmadığını, dava şartı noksanlığından davanın usulden reddi gerektiğini, davalılardan ...'a ait aracın davalı şirkete 22.12.2019- 22.12.2020 vadeli Zorunlu Mali Sorumluluk Sigorta Poliçesi ile sigortalı bulunduğunu, sorumluluklarının sigortalı araç sürücüsünün kusur oranı ve poliçe limiti ile sınırlı olduğunu, kazanın oluşumunda kusur oranlarının tespiti için Adli Tıp Kurumu Trafik İhtisas Dairesinden rapor alınmasını talep ettiklerini, kabul anlamına gelmemek üzere gelirin asgari ücret üzerinden hesap edilmesi gerektiğini, avans faizi talebinin haksız olduğunu savunarak davanın reddini istemiştir.
 
@@ -111,6 +117,8 @@ Davalı ... AŞ'nin karar ilam hacınından sorumlu olduğu miktarın hatalı te
 Bu durumda davalı ... şirketinin bu miktar üzerinden hesaplanan 24.187,17 TL karar ve ilam harcından sorumlu olacağı gözetilerek, peşin ödenen harcında mahsubundan sonra bakiyesine üzerinden davalının sorumluluğuna karar verilmesi gerekirken, 390.000,00 TL poliçe limiti üzerinden hesaplanan 26.640,90 TL karar ve ilam harcından sorumlu tutulması, bunun yanı sıra, davacı tarafından yatırılan peşin harç ve ıslah harcı, bu davalının sorumlu olduğu harçtan mahsup edilmediği halde, yargılama gideri olarak kısmen bu davalıdan da limit ölçüsünde davacının talep edebileceği kabul edilerek, karar ilam harcından davalının sorumluluğunun daha da artırılmış olması doğru görülmemiş, davalının buna yönelik istinaf sebeplerinin kabulü gerekmiştir.
 
 ## Ankara BAM 35. HD 2026/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197247200)
 
 Davacı vekili dava dilekçesinde; 22.12.2021 tarihinde müvekkili ... Mermer Sanayi ve Ticaret Anonim Şirketi unvanlı şirketin adına kayıtlı ... plakalı araç, 39304133 sigorta poliçe numaralı Zorunlu Mali Sorumluluk (Trafik) Sigortası ile ... Sigorta Anonim Şirketi'nde sigortalı kaza tarihi itibariyle ...
 
@@ -154,6 +162,8 @@ Taraf vekillerinin istinaf başvurusunun kabulü ile ... Asliye Ticaret Mahkemes
 
 ## Ankara BAM 35. HD 2026/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197261300)
+
 Mahkemece yapılan ilk yargılamada asıl davanın kabulüne, davacı ... yönünden 23.741,44-TL sürekli iş göremezlik tazminatı, 4.351,52-TL geçici işgöremezlik tazminatı ve 414,16-TL bakıcı gideri olmak üzere toplam 28.507,12-TL alacağın dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, birleşen davanın kısmen kabulü ile; davacı ... yönünden 98.167,67-TL sürekli iş göremezlik tazminatının dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, davacının dava konusu geçici işgöremezlik tazminatı talebinin reddine karar verilmiş, karar asıl ve birleşen davada davacılar vekili ve asıl ve birleşen davada davalı sigorta vekili tarafından ayrı ayrı istinaf edilmiş, Dairemizin 2022/892 Esas - 2023/791 Karar nolu 24/05/2023 tarihli ilamı ile kararın ‘hükme esas alınan ...’a ilişkin HÜTF tarafından tanzim edilmiş 25.11.2020 tarihli maluliyet raporunun davalı vekiline usulüne uygun şekilde tebliğ edilerek ve iki haftalık beyan süresinin dolması beklenerek, akabinde kaza neticesi küçük ...’ın femur şaft kırığı ve sağ iliak kanat üzerinde abrazyonu meydana geldiği, küçük davacının kaza anındaki
 yaşı ve yaralanmasının niteliği gözönüne alınarak ve mahkemece alınan maluliyet raporunda da belirtildiği üzere hastada mevcut şikayetlere yönelik Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları ve Göz Hastalıkları Anabilim Dallarından bu şikayetlerinin kaza ile illiyetini belirten tıbbi evrak getirtilerek önceki maluliyet raporunu tanzim eden HÜTF’den kaza tarihinde yürürlükte olan Yönetmelik hükümlerine göre düzenlenecek ek rapor alınarak, bu davacının kaza sonucu yaralanmasına bağlı maluliyeti oluşup oluşmadığı, oluşmuş ise kaza ile illiyeti olup olmadığı ve süresinin netlikle belirlenmesi, aktüer bilirkişiden yerleşik Yargıtay uygulamaları gereğince hesaplamada TRH 2010 Yaşam Tablosu uygulanarak, işleyecek/bilinmeyen dönem hesabının "progresif rant yöntemi" ile belirlenmesi ve sonucuna göre karar verilmesi, ayrıca hükmedilecek tazminata yasal faiz işletilmesi’ gerektiği gerekçesiyle, kaldırılmasına karar verilmiş, kaldırma kararından sonra mahkemece yeniden yapılan yargılamada asıl davanın değer artırım ve ıslah talebi gözetilerek kabulü ile (davacı ... yönünden) dava konusu 177.123,17-TL sürekli işgöremezlik tazminatı, 4.351,52-TL geçici işgöremezlik tazminatı ve 414,16-TL bakıcı
 gideri olmak üzere toplam 181.888,85-TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, birleşen davanın değer artırım talebi gözetilerek kısmen kabulü ile; (davacı ... yönünden)dava konusu 330.000,00-TL sürekli işgöremezlik tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, davacının dava konusu geçici iş göremezlik tazminatı talebinin reddine karar verilmiş, karar asıl ve birleşen davada davacılar vekili ve asıl ve birleşen davada davalı ...
@@ -165,6 +175,8 @@ Somut olayda, birleşen Ankara 11.Asliye Ticaret Mahkemesi’nin 2017/844 Esas n
 yapılmamış olması sonuca etkili görülmemiştir.
 
 ## Ankara BAM 26. HD 2026/190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197937700)
 
 Davacı vekili asıl davada, 30.04.2022 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı çekicinin direksiyon hakimiyetinin kaybetmesi sonucunda dorse kısmının kayarak karşı yönden gelen davacının idaresindeki ... plakalı araç ile çarpışması sonucunda davacığının ağır şekilde yaralandığını, kazanın meydana gelmesinde sigortalı araç sürücüsü kusurlu olup davacının kusuru bulunmadığını, davacının yaralanma nedeniyle uğradığı geçici ve sürekli iş göremezlik zararı ile bakıcı gideri ve tedavi giderleri için dava açıldığını, davalı sigorta şirketine başvuru ve arabuluculuk aşamasından sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL sürekli iş göremezlik tazminatı, 100,00 TL bakıcı gideri ve 250,00 TL tedavi giderinin temerrüt tarihi olan 10.06.2022 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, 10.07.2023 tarihli dilekçesi ile tedavi gideri talebinden vazgeçtiğini bildirmiş, yargılama sırasında sürekli iş göremezlik
 tazminatı talebini 500.000,00 TL, geçici iş göremezlik tazminatı talebini 20.920,54 TL ve bakıcı gideri talebini 5.004,00 TL olarak artırmıştır.
@@ -182,6 +194,8 @@ Kabul şekline göre; Asıl davanın yalnız zorunlu mali sorumluluk sigorta şi
 
 ## İstanbul BAM 8. HD 2026/177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191752700)
+
 …
 
 -Davacı ... yönünden 30.000,00 TL manevi tazminatın 27/06/2012 tarihinden itibaren işleyecek yasal faiziyle birlikte(davalı ... Şirketi azami ... poliçe limiti ile sorumlu olmak, davalı ... borcun tamamından sorumlu olmak, davalı ... Şirketi yönünden ise davanın reddine karar verildiğinden mezkur davalının herhangi bir alacak kaleminden sorumluluğu olmaması kaydıyla) davalılardan alınarak davacıya verilmesine, fazlaya ilişkin istemin REDDİNE, karar verilmiştir.Karara karşı davalı ...
@@ -195,6 +209,8 @@ gözetilerek taraflar yararına usuli kazanılmış hakların gözetilip gözeti
 Davacılar vekili ve davalı ... Şirketi vekilinin istinaf başvurularının yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 6. Asliye Ticaret Mahkemesi'nin 07/12/2023 tarih ve 2021/72 Esas - 2023/853 Karar sayılı kararının HMK'nın 353/1-a/4-6 madde hükümleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2026/166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191665600)
 
 A.Ş. ile sigortalı araç işleteni/maliki ve sürücünün mezkûr olay ve/veya poliçeden doğan tazmin sorumluluğunun ödeme nedeniyle sona erdiğinin kararlaştırıldığı, dolayısıyla manevi tazminat isteminin feragat nedeniyle reddine karar verilmesi gerektiği, davacı ... için istenilen maddi tazminat istemi yönünden ise, davacıya ilişkin düzenlenen maluliyet raporunda, tüm vücut engellilik oranının %0 (yüzdesıfır) olduğunun tespit edilmesi nedeniyle sürekli iş göremezlik zararına ilişkin talebinin ve davacının kaza tarihinde lise 1. sınıf öğrencisi olması nedeniyle, adli raporda belirtilen 3 aylık iyileşme süresince çalıştığına dair bir belge de sunulmamış olması nedeniyle geçici iş göremezlik zararının da reddine karar verilmesi gerektiği, davacılar arasında ihtiyari dava arkadaşlığı bulunması nedeniyle her bir davacı yönünden kabul ve redde göre ayrı ayrı vekalet ücreti verilmesi gerektiği, davacı tarafça, protokol gereğince yargılama gideri ve vekalet ücreti talebinde bulunulmadığı belirtilmiş ise de, dilekçe ekinde sunulan "İbraname, Feragatname ve Makuz" başlıklı belgede bu yönde bir beyana rastlanmadığı, davacı tarafça zorunlu trafik sigortasının poliçe teminat limitini aşan kısım
 yönünden ... A.Ş (... A.Ş)'den maddi tazminat talebinde bulunulduğu belirtildiğinden, reddedilen maddi tazminat talebi yönünden ... A.Ş. lehine vekalet ücreti takdir edilmediği gerekçesi ile;

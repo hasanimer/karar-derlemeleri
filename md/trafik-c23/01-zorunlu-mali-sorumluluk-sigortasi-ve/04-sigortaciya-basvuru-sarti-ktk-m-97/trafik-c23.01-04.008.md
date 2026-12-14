@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 3. HD 2025/1541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167207900)
+
 Davacı vekili dava dilekçesinde;
 01.09.2019 tarihinde saat 13:30 sıralarında ...Hastanesi yanı duraklarında plakası ve sürücüsü tespit edilmeyen ... nolu halk otobüsünün müvekkiline çarpması neticesinde yaralamalı trafik kazası meydana geldiğini, kaza tespit tutanağının olay yeri krokisi mağdur ve müşteki ifadelerinin ve söz konusu kazaya ilişkin tüm belgelerin Gebze Cumhuriyet Başsavcılığı'nın 2019/11166 Soruşturma dosyasında mevcut olduğunu, anılan soruşturma dosyasında bulunan belgelere göre kazanın meydana gelmesinde plakası ve sürücüsü tespit edilemeyen araç sürücüsünün kusurlu olduğunu, müvekkilinin kaza sonucunda sakat kaldığını ve tedavisinin halen devam ettiğini, müvekkilinin kaza nedeni ile uzun bir süredir çalışmadığını, uzun bir süre de çalışamayacağını, müvekkilinin yargılama esnasında ortaya çıkacak ve poliçe limitlerindeki maddi zararından davalı sigorta şirketinin sorumlu tutulmasını, müvekkilinin fazlaya ilişkin tüm dava ve talep hakları saklı kalmak kaydıyla şimdilik 4.000,00 TL daimi maluliyet tazminatı ve fazlaya ilişkin tüm dava ve talep hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL geçici iş görememezlik tazminatının davalı sigorta şirketinin tümerrüte düştüğü tarihten işleyecek yasal
 faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
@@ -39,6 +41,8 @@ Bu kapsamda, Güvence Hesabına başvurulabilecek durumları düzenleyen 5684 sa
 Öte yandan, 2918 sayılı Karayolları Trafik Kanunun 90. Maddesi kanunda ayrıca özel düzenleme bulunmayan maddi ve manevi tazminatlarla ilgili olarak 6098 sayılı Borçlar Kanunun haksız fiilere ilişkin hükümlerinin uygulanacağını açıkça düzenlemektedir. Genel kanun olan 6098 sayılı Borçlar Kanunun Haksız Fiilerden Doğan Borç İlişkileri başlıklı 49. Maddesi ve devamı maddelerine göre haksız fillerle ilgili düzenlemeler getirmektedir. 6098 sayılı Borçlar Kanunun 50. Maddesi bu tür davalar için genel ispat külfetine paralel bir düzenlemeyle "zarar gören zararını ve zarar verenin kusurunu ispat külfeti altındadır" şeklinde hüküm getirmiştir.
 
 ## İstanbul BAM 9. HD 2025/1424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171218400)
 
 Davacı vekili dava dilekçesinde özetle;
 12/09/2015 tarihinde dava dışı sürücünün kullanmakta olduğu ... plaka sayılı aracın seyir halinde iken davacı sürücünün kullanmakta olduğu motorlu bisiklete sol yanından çarptığını, çarpan aracın davalı sigorta şirketine sigortalı olduğunu, bu nedenle davalının zararlardan sorumlu olduğunu, çapma nedeniyle yaralanmalı ve maddi hasarlı trafik kazasının meydana geldiğini, müvekkilinde meydana gelen cismani zarara ilişkin tedaviye başlanıldığını belirterek davanın kabulü ile 3.300,00-TL tazminatın davalı şirkete başvuru yapılan 15.10.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.Davalı vekili cevap dilekçesinde özetle; müvekkilinin sorumluluğunun, sigortalısının kusuru oranında ve poliçe teminat limitleri içerisinde olduğunu, kaza tespit tutanağına göre davacının kazada kusurlu olduğunu, ayrıca müvekkili tarafından yaptırılan inceleme ile kaza ile davacıya meydana gelen zararlar arasında bir bağ bulunmadığının tespit edildiğini, davacının maluliyetine ilişkin olarak ATK incelemesinin yapılması gerektiği belirterek davanın reddine karar verilmesini talep etmiştir.Mahkemece yapılan yargılama sonucunda, "Davanın kabulü
@@ -61,6 +65,8 @@ Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkeme
 
 ## Ankara BAM 26. HD 2025/1335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181959700)
+
 Davacı vekili dava dilekçesinde özetle; 19.08.2024 tarihinde davalı sigorta şirketine sigortalı ... plakalı özel halk otobüsü ile ...plaka sayılı motosikletin çarpıştığını, özel halk otobüsünde yolcu olan davacının yaralandığını belirterek belirsiz alacak davası olarak şimdilik 1.000,00 TL sürekli iş göremezlik, 1.000,00 TL geçici iş göremezlik maddi tazminatın davalıdan tazminine karar verilmesini talep etmiştir.
 
 …
@@ -77,6 +83,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi karar�
 
 ## İstanbul BAM 8. HD 2025/1328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167396000)
+
 Yasal değişiklikle, zarar gören hak sahipleri ZMSS sigortacısına karşı artık doğrudan dava açamayacak olup yasa ile özel bir dava şartı getirilmiştir.KTK'nın 97. madde değişikliği ile sigorta şirketine başvurunun dava şartı haline getirilmesinin amacı zorunlu mali sorumluluk sigortası kapsamında dava yoluna gitmeden önce rizikonun gerçekleştiği konusunda bilgisi olmayan ilgili sigorta kuruluşuna yazılı başvuruda bulunulmasının sağlanması suretiyle taraflar arasındaki uyuşmazlığın yargıya taşınmadan çözülmesi böylece hem talepte bulunanın tazminat alacağına bir an önce kavuşmasının temini hem de yargının iş yükünün azaltılmasıdır. Görülmekte olan davada; dava tarihi itibariyle 2918 sayılı KTK'nın 97. maddesinde yapılan değişiklik yürürlükte olup, davacı tarafça dava tarihinden önce davalı sigorta şirketine başvuru yapılıp yapılmadığı, dava dilekçesinin içeriğinden anlaşılamadığı gibi bu hususta dosyada her hangi bir bilgi ve belgeye de rastlanmamıştır.Dava şartları, davanın esası hakkındaki yargılamanın devamı için gerekli olan şartlar olup, davanın açılabilmesi için değil, mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır.
 HMK'nın 115/2.maddesi uyarınca mahkeme dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı, dava şartı yokluğu sebebiyle usulden reddeder.Dava açılmadan önce sigorta şirketine başvurulması yönündeki dava koşulu, davanın devamında giderilmesi mümkün dava koşullarından olup, mahkemece resen gözetilmelidir.6325 sayılı Arabuluculuk Kanunu'nun “Dava şartı olarak arabuluculuk” başlığı altında düzenlenen 18/A maddesinin (18) numaralı bendinde “Özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvurma zorunluluğunun olduğu veya tahkim sözleşmesinin bulunduğu hallerde, dava şartı olarak arabuluculuğa ilişkin hükümler uygulanmaz.” hükmü yer almıştır.
 
@@ -88,6 +96,8 @@ HD'nin 27.02.204 tarihli 2022/2982 E. - 2024/2110 K. sayılı ilamı) Dairemizce
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/4 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/1289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170669100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, tevdii üzerine bilirkişiden alınan 08/08/2022 tarihli rapora göre davacı yan yönünden olayda kusurlu bir davranışın bulunmadığı, kazaya davalı sigorta nezdinde ZMMS li aracın sürücüsü ...'un tam kusurlu eyleminin sebebiyet verdiği, bahse konu kaza sebebiyle davacı aracında toplam 13.172,76 TL tutarında hasar meydana gelmekle birlikte sigorta tarafından yapılan 17/02/2022 tarihli hasar ödemesinin mahsubu ile 9.379,89 TL bakiye hasar yönünden davanın kısmen kabulüne yönelik hüküm kurulmakla birlikte değer kaybının oluşmayacağını yönünden bu yönden red karar verilmiştir.
 
@@ -104,6 +114,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İzmir BAM 11. HD 2025/1251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168621300)
+
 Dava, maddi hasarlı trafik kazasından kaynaklanan zarar nedeniyle tazminat istemine ilişkindir.
 
 …
@@ -118,6 +130,8 @@ Bu durumda, mahkemece davacı tarafça davadan önce davalı sigorta şirketine 
 
 ## İstanbul BAM 8. HD 2025/1248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165653500)
+
 26/04/2016 tarihinde yürürlüğe giren 6704 sayılı kanunun 5.maddesi ile değişik 2918 sayılı KTK'nun 97.maddesinde zarar görenin dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerektiği düzenlenmiş ve bu şekildeki yasal değişiklikle sigorta şirketine başvuru şartı dava şartı haline getirilmiş ise de, söz konusu bu dava şartının tamamlanabilir dava şartı niteliğinde olduğu gözetildiğinde, mahkemece davacı vekiline yasada öngörülen başvuruya ilişkin eksikliği gidermesi için süre verilmesi ve ondan sonra oluşacak duruma göre karar verilmesi gerekirken, dava şartı yokluğundan davanın usulden reddine karar verilmesinin doğru olmadığına işaret edilerek, davacılar vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesince verilen 06/04/2017 günlü kararının HMK.m.353/1-a/6 hükmü kapsamında kaldırılmasına karar verilmiştir.Kaldırma gönderme kararından sonra dosya yeniden İstanbul Asliye Ticaret Mahkemesinin 2019/255 Esasına kaydedilmiş ve kaldırma gönderme kararından sonra davacılar vekilince Güvence Hesabına yazılı başvuruda bulunulduğu,Güvence Hesabı tarafından hasar dosyası açıldığı ancak herhangi bir ödemede bulunulmadığının tespitini müteakip
 mahkemece yapılan yargılama sonucunda; "... davaya konu trafik kazasında tarafların kusur durumunun net olarak anlaşılamaması sebebiyle Yargıtay Hukuk Genel Kurulunun 2007/11-104 E-2007/180 K.
 
@@ -126,6 +140,8 @@ mahkemece yapılan yargılama sonucunda; "... davaya konu trafik kazasında tara
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/1194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158891000)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -155,6 +171,8 @@ KTK'nın 98/1 ve 99/1 maddeleri ile Zorunlu Mali Sorumluluk Sigorta Poliçesi Ge
 
 ## Sakarya BAM 7. HD 2025/1077 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154685800)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; görevli mahkemenin asliye ticaret mahkemesi olduğu, arabuluculuk şartının usulüne uygun olmadığı, Tabâbet ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanununun açık olduğu, dava konusu kararın müvekkili yönünden bağlayıcı olmadığı, adli tıp raporunun alanının uzmanı olmayan bilirkişilerce oluşturulduğu, kusur dağılımının belirlenmeden ödeme talep edilmesini kabul etmedikleri savunmaları ile davanın reddine, karar verilmesini talep etmiştir.
 
 …
@@ -172,6 +190,8 @@ Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şar
 Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının “Sigortanın Konusu" başlıklı B.5 maddesi "Zarar gören uğradığı zararın sigorta bedeline kadar olan kısmının tazminini, sigorta sözleşmesi için geçerli zamanaşımı süresi içinde kalmak şartıyla, doğrudan sigortacıdan isteyebilir." hükmünü havidir.
 
 ## Kayseri BAM 3. HD 2025/897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139982300)
 
 Davalı sigorta şirketi vekili cevap dilekçesinde özetle, dava öncesinde müvekkili kuruma başvuruda bulunulmuş olup davacı tarafa 20/03/2019 tarihinde 13.465,00-TL tazminat ödemesi yapıldığını, davacı tarafın varsa aşan zararını ispat etmesi gerektiğini, 2918 sayılı KTK'nun111. maddesi gereği fahiş bir fark bulunulmaması halinde davanın reddini talep etmiştir.
 

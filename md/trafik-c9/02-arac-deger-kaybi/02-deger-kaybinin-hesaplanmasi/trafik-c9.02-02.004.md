@@ -128,6 +128,8 @@ Davacı vekili ve davalı ... Gıda Temizlik Kozmetik Otomotiv ve Taşımacılı
 
 ## Ankara BAM 35. HD 2026/693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206853400)
+
 Davalı ...
 
 …
@@ -143,6 +145,8 @@ Dava, maddi hasarlı trafik kazasından kaynaklanan araç hasar bedeli ile değe
 İlk derece mahkemesi tarafından davacıya ait araçta meydana gelen hasar ve değer kaybı tutarının hesaplanması için bilirkişi incelemesi yaptırılmıştır. Alınan rapor teknik anlamda yeterli ve denetime elverişli olduğundan hükme esas alınmasında bir isabetsizlik görülmemiştir. Ancak;
 
 ## İzmir BAM 11. HD 2026/590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202970600)
 
 Davalı ..... A.Ş. vekili, davalı şirketin dava dışı.....A.Ş.'nin acentesi olarak faaliyet gösterdiğini, kazaya karışan .... plakalı çekici cinsi aracın davalı şirketin acentelik faaliyeti kapsamında.... tarafından sigortalandığını, davanın doğrudan müvekkil şirket aleyhine açılamayacağını, müvekkili şirketin herhangi bir kusuru bulunmadığı gibi taraflarına yazılı bir başvurunun da bulunmadığını belirterek davanın reddini istemiştir.
 
@@ -195,6 +199,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## Sakarya BAM 3. HD 2026/404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196013500)
+
 Davalı Axa Sigorta A.Ş vekili cevap dilekçesinde; davanın Istanbul mahkemelerinde görülmesi gerektiğini, sorumluluklarının poliçe limiti ile sınırlı olduğunu, kasko sigortacısına rücuen 120.000,00 TL ödeme yapıldığını, müvekkiline başvuruda bulunulmadığını beyan ederek davanın reddini talep etmiştir.
 
 …
@@ -206,6 +212,8 @@ Dava, trafik kazası nedeniyle değer kaybı istemine ilişkindir.
 Ancak; Yargıtay yerleşik içtihatlarına göre değer kaybı zararının, davacıya ait aracın olay öncesi hasarsız ikinci el piyasa rayiç değeriyle olay meydana geldikten ve tamir edildikten sonraki ikinci el piyasa rayiç değeri arasındaki farka göre belirlenmesi gerekirken hükme esas alınan raporda mutlak metoda göre belirlenmesi hatalı olup mahkemece aynı bilirkişiden değer kaybı zararının belirtildiği şekilde hesaplanması için ek rapor alınarak sonuca göre karar verilmesi gerekirken yetersiz bilirkişi raporuna göre yazılı şekilde karar verilmesi doğru görülmediğinden davalı ... ...'nın bu husustaki istinaf isteminin kabulü gerekmiştir.
 
 ## Ankara BAM 26. HD 2026/385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200289800)
 
 Davacı vekili dava dilekçesinde özetle; 14.01.2021 tarihinde, davalı sigorta şirketine 45943286 numaralı kasko poliçe sigortası ve aynı zamanda ihtiyari mali mesuliyet sigorta poliçesi ile sigortalı olan ... plakalı kamyonun, davacı şirkete ait ... plakalı araca çarpması ile araçta hasara ve değer kaybına sebebiyet verdiğini, davalı şirketin, zorunlu mali sorumluluk sigorta poliçesi limiti üzerinde kalan zarardan sorumlu olduğunu belirterek şimdilik 20.000,00 TL hasar bedeli ile 1.000,00 TL değer kaybının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesi ile, talebini değer kaybı için 23.940,00 TL'ye, tamir bedeli için 209.647,44 TL 'ye yükseltmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2025/502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141704900)
+
 Davacı vekili, 07.09.2020 tarihinde dava dışı sürücü idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç ile davacının idaresindeki ... plakalı aracın çarpışması sonucunda meydana gelen kazada davacının ağır şekilde yaralandığını, geçici ve sürekli iş göremezliğe maruz kaldığını ve bakıcı ihtiyacı doğduğunu, kazanın meydana gelmesinde davalının asli kusurlu olduğunu, davalı sigorta şirketine yapılan başvurudan ve arabuluculuk aşamasından sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, talep artırım hakkı saklı kalmak kaydıyla 9.800,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı ve 100,00 TL bakıcı gideri olmak üzere 10.000,00 TL maddi tazminatın kaza tarihinden itibaren avans faizi ile davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında sürekli iş göremezlik tazminatı tutarını 410.000,00 TL, bakıcı gideri talebini 8.829,00 TL olarak artırmıştır.
 
 Davalı vekili, davaya bakmaya İstanbul Anadolu Mahkemelerinin yetkili olup davanın yetkisiz mahkemede açıldığını, davacı tarafça usulüne uygun başvuru yapılmadığını, eksik belge ile başvuru halinde doğrudan dava yoluna gitme hakları bulunmadığını, davanın dava şartı yokluğu nedeniyle usulden reddi gerektiğini, tazminat hesabının Genel Şartlar hükümlerine uygun olarak yapılması gerektiğini, kazanın meydana gelmesinde sigortalı araç sürücüsünün kusuru bulunmadığını, emniyet kemeri kullanımının belirsiz olduğunu ve müterafik kusur nedeniyle tazminattan indirim yapılması gerektiğini, davacının avans faizi talebinin reddi gerektiğini, muaccel alacak bulunmadığından kaza tarihinden itibaren faize hükmedilemeyeceğini belirterek davanın reddini savunmuştur.
@@ -67,6 +69,8 @@ Davalı ... .... AŞ vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'n
 
 ## İstanbul BAM 9. HD 2025/474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130164800)
+
 Asliye Ceza Mahkemesine sunulan bilirkişi raporunda; kaza mahallinde keşif yapıldığı, KTK 68 a.c. yayaların uyacağı kurallara uymayarak yaya müşteki ...in asli kusurlu olduğu; KTK 47/1d maddesine aykırı hareket eden araç sürücüsü sanık sürücü ... ün tali kusurlu olduğu sonucuna varıldığını, bu sebeple davacıyı %75 kusurlu olarak kabul etmek yerinde olacağını, kabul anlamına gelmemek kaydıyla müvekkili şirket aleyhine bir tazminata hükmedilecekse PMF-1931 yaşam tablosuna göre yapılan hesaplamanın hükme esas alınması gerektiğini, TRH-2010 yaşam tablosu ancak 01.06.2015 tarihinden sonra düzenlenen poliçeler bakımından dikkate alınması gerektiğini belirterek istinaf yasa yoluna başvurmuştur.
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından, 15.01.2014 günü, saat 09:00 sıralarında davalı sürücü ... sevk ve idaresindeki ... plaka sayılı kamyonet ile ... sokağı takiben seyir halinde iken sağlı sollu park halinde olan araçların olduğu olay mahalline geldiği sırada, seyrine göre sağ tarafta park halinde olan araçların yanında peş peşe yürüyen yaya davacı ...e çarpması sonucu yaralanması nedeniyle tazminat talep edildiği alaşılmıştır. Mahkemece kaza nedeniyle davalı sürücünün yargılandığı ceza dosyasında alınan kusur raporunda tarafların eşdeğer kusurlu oldukları, mahkemece alınan bilirkişi raporunda davacının %75, davalı sürücünün ise %25 oranında kusurlu olduğu tespit edilmiştir.
 Bu nedenle mahkemece ceza dosyasında alınan kusur raporu ile mahkemece alınan kusur raporu arasındaki çelişkinin giderilmesi için Adli Tıp Kurumu Trafik İhtisas Dairesinden alınan 06/01/2021 tarihli ve Adli Tıp Kurumu Genel Kurulundan alınan kusur raporlarında ise kazada davacının %25, davalı sürücünün ise %75 oranında kusurlu oldukları tespit edilmiştir.
@@ -78,6 +82,8 @@ Bu durumda kusur raporlar arasındaki çelişkinin giderilmiş olması ve hükme
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2025/470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120096000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın kabulü ile, 11.309,85-TL kalıcı iş göremezlik tazminatının, 3.022,57-TL geçici iş göremezlik tazminatının 25.07.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 
@@ -96,6 +102,8 @@ Buna göre mahkemece alınan kusur raporunun dosya kapsamına ve olayın oluşun
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2025/467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120039100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın kabulüne; 29.413,40 TL tazminatın 09/10/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -156,6 +164,8 @@ Yerel Mahkemenin kararının HMK'nın 353/1-a,6 maddesi gereğince KALDIRILMASIN
 
 ## Sakarya BAM 3. HD 2025/444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120092400)
+
 Davalı Ethica Sigorta vekili cevap dilekçesinde; davanın yetkisiz mahkemede açıldığını, davanın ticaret mahkemelerinde görülmesi gerektiğini, davacının talebinin zamanaşımına uğradığını, faiz taleplerinin reddi gerektiğini, yargılama giderinden sigorta şirketinin sorumlu tutulamayacağını beyan ederek davanın reddini talep etmiştir.
 
 …
@@ -186,6 +196,8 @@ Dava konusu trafik kazasının meydana gelmesinde davalı sürücü ...'nin % 10
 
 ## Sakarya BAM 3. HD 2025/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119902700)
+
 Davalı Magdeburger Sigorta vekili cevap dilekçesinde;
 Somut olayda alacak miktarının belirlenebilir olmasına rağmen davacının dava dilekçesinde HMK 107 md doğrultusunda belirsiz alacak davası niteliğinde istemde bulunduğunu, bu sebeple davada belirsiz alacak davası açmakta hukuki yarar yokluğu nedeniyle davanın usulden reddi gerektiğini, kazanın oluşunda sigortalı araç sürücüsünün kusurunun bulunmadığını, davacı tarafından gerçek zarar miktarı muteber delillerle ortaya konulmadığını, zararın varlığı ve miktarının da denetimine engel olunduğunu, davalı sigorta şirketinin 20 Mart 2020 tarihli ve 31074 Sayılı Resmi Gazete'de yayınlanan Yeni Genel Şartlara Göre belirlenecek gerçek zarar miktarından sorumlu tutulabileceğini belirterek davanın belirsiz alacak olarak açılmasında hukuki yarar olmadığından dolayı davanın usulden reddini, davacının ilgili kazada %100 kusurlu olması sebebiyle haksız başvurusunun reddine, uyuşmazlığa konu araçta meydana gelen hasarın Genel Şartlara göre hesaplanmasına, sorumluluğa esas kusur oranlarının tespit edilebilmesi için konusunda uzman bilirkişi aracılığıyla inceleme yaptırılmasına, haksız ve mesnetsiz ekspertiz ücreti taleplerinin reddine karar verilmesini talep etmiştir.
 
@@ -198,6 +210,8 @@ Dava ve karşı dava, çift taraflı trafik kazasından kaynaklı onarım bedeli
 Buna göre öncelikle yukarıda belirtildiği üzere delil tespit dosyası kapsamında beyana göre düzenlenen kusur raporuna itibar edilmesine olanak bulunmamaktadır. Ankara Adli Tıp Grup Başkanlığı Trafik İhtisas Dairesi tarafından düzenlenen raporun ise olayın meydana geliş biçimine uygun olduğu, tarafların kusur durumlarının 2918 sayılı Karayolları Trafik Kanunu ve bu kanuna dayalı olarak hazırlanan Karayolları Trafik Yönetmeliğine olarak hazırlanmış olduğu değerlendirildiğinden; mahkememizce de davalı-karşı davacı araç sürücüsünün ışık ihlali nedeniyle kazanın gerçekleşmesinde asli (%100) oranında kusurlu olduğu ve anılan kazanın gerçekleşmesinde davalı karşı davacının trafik kural ihlalinin temel etken olduğu kabul edilmiştir.
 
 ## Erzurum BAM 3. HD 2025/431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145032600)
 
 Davalı ...
 
@@ -218,6 +232,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, gerektirici sebeplere ve 
 Davalı Erzurum ... Başkanlığı vekilinin birleşen dava yönünden istinaf isteminin KABULÜNE, yerel mahkeme kararının, HMK’nın 353/(1)-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135297100)
 
 Davacı vekili, 26.02.2016 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın aniden yola çıkan köpeğe çarpması sonucunda direksiyon hakimiyetini kaybettiğini ve meydana gelen kazada araçta yolcu olarak bulunan davacının yaralandığını, kaza tespit tutanağında sürücünün kusursuz olduğunun belirtildiğini, kaza nedeniyle davacının geçici iş gücü kaybı yaşadığı gibi kalıcı olarak da maluliyet yaşadığını, tazminat hesabının asgari ücrete göre yapılması gerektiğini, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, 500,00 TL geçici iş göremezlik tazminatı ve 3.000,00 TL kalıcı iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında kalıcı iş göremezlik tazminatını 102.812,63 TL, geçici iş göremezlik tazminatı talebini 1.972,88 TL olarak artırmış, 14.12.2022 tarihli ıslah dilekçesi ile bilirkişi raporunda belirlenen 290.000,00 TL maddi tazminatın tamamının kanundan doğan müşterek ve müteselsil sorumluluk hükümleri gereğince davalıdan tahsilini istemiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2020/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568209200)
+
 Dava, yaralamalı trafik kazasından kaynaklanan bakım ve bakıcı giderine yönelik tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 
 …
@@ -32,6 +34,8 @@ Bu doğrultuda poliçenin ve genel şartların tarafı olmayan SGK'yı yasal dü
 Davacının sürekli bakıcı gideri tazminat talebinin Sürekli Sakatlık Teminatı kapsamında kalmasına, bu teminat kapsamında dosyada bulunan dekontta göre 16.06.2016 tarihinde "sakatlık ödemesi" açıklaması ile sürekli maluliyet tazminatı olarak 310.000 TL'nin davacıya ödenmiş olması nedeniyle tüm limitin tüketilmiş olmasına göre İtiraz Hakem Heyeti tarafından başvuru sahibinin sürekli bakıcı gideri tazminatı talebinin reddine karar verilmesi gerekirken yazılı olduğu şekilde UHH tarafından tazminat talebinin kabulüne ilişkin karara itirazın reddine kararı verilmiş olması doğru olmamıştır. Davalı vekilinin vekalet ücretine yönelik istinaf incelemesine gelince ise Yargıtay 17.
 
 ## İstanbul BAM 8. HD 2019/4114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551359500)
 
 İhtisas Kurulundan rapor alınması gerektiği, emniyet kemeri takılmaması nedeniyle tazminattan müterafik kusur indirimi yapılması gerektiği, kaza tespit tutanağı ile davalı şirket sigortalı araç sürücüsüne %50 kusur izafe edilmişken %75 kusur oranı üzerinden karar verildiği, kusur durumunun belirlenmesi için yeniden rapor alınması gerektiği, vekâlet ücretinin hatalı belirlendiği hususlarına ilişkindir.Dava, trafik kazası nedeniyle malûliyet tazminatı talebine ilişkin bulunmaktadır.Dosya kapsamına göre, Sigorta Tahkim Komisyonunca, Trakya Üniversitesi Tıp Fakültesi Dekanlığı Adi Tıp Anabilim Dalı Başkanlığı tarafından 11/10/2008 tarihli Resmi Gazetede yayınlanan "Sosyal Güvenlik Kurumu Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği" ekindeki Meslekte Kazanma Gücünün Azalma Oranları Tespit Cetveli kapsamında düzenlenen 16/06/2017 tarihli rapor ve bu rapordaki belirlemeler dikkate alınarak, PMF yaşam tablosu esas alınıp progresif rant esasına göre gelirin %10 artırım, %10 iskontoya tabi tutularak teknik faiz 0 uygulanmak suretiyle düzenlenen hesap bilirkişisi raporuna istinaden karar verilmiştir.Dosyadaki bilgi ve belgelerle davaya konu kazanın
 22/09/2015 tarihinde meydana geldiği, ... A.Ş. tarafından düzenlenen ZMMS poliçe tarihinin 15/07/2015 olduğu anlaşılmaktadır.14/05/2015 tarihli 29355 sayılı resmi gazetede yayınlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları 01/06/2015 tarihi itibarıyla yürürlüğe girmiş bulunmaktadır.Sürekli sakatlık teminatı ilgili genel şartların A.5/c maddesinde düzenlenmiş yine genel şartlara ek olarak çıkarılan cetvel Ek:3'te sürekli sakatlık tazminatı hesaplamasının ne şekilde yapılacağı, belirtilmiştir. Ek:3 cetvelin 3.maddesinde 01/06/2015 tarihinden sonra meydana gelecek trafik kazalarında TRH-2010 tablosunun dikkate alınacağı belirtilmiş, yine diğer maddelerde de, sürekli sakatlık tazminatının ne şekilde hesaplanacağı ifade edilmiştir.
@@ -45,6 +49,8 @@ HÜKÜM: Gerekçe uyarınca;1-Davalı ... A. Ş. vekilinin istinaf talebinin KAB
 
 ## İstanbul BAM 8. HD 2019/3736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536342500)
+
 Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; davalı ... şirketi nezdinde trafik sigortalı olan ... plaka sayılı araçla, dava dışı ... plaka sayılı aracın karıştığı 29/11/2015 günlü çift taraflı trafik kazasında, ... plaka sayılı karşı araçta yolcu olarak bulunan davacının yaralanarak %12,3 oranında meslekte kazanma gücünü kaybettiği, kazanın meydana gelmesinde ... plaka sayılı araç sürücüsü ...'in asli, ... plaka sayılı araç sürücüsünün de tali kusurlu olduğunun ceza yargılamasında belirlendiği, bu durumda kusur oranlarının %75-%25 olarak kabul edilmesi gerektiği benimsenmek suretiyle, %12,3 maluliyet oranı, %75 kusur, seramik ustası olduğu belirlenen davacı için meslek kuruluşu tarafından bildirilen gelir ve çalışma süresi ile PMF Yaşam tablosu ve progresif rant yöntemi gözetilerek düzenlenen aktüer bilirkişi raporu doğrultusunda ve fakat talebin arttırılmamış olması dikkate alınarak, başvurunun kabulü ile 40.050,00-TL tazminatın (eksik belge ile başvuru nedeniyle temerrüt halinin dava tarihinden başlatılması gerektiği gerekçesiyle) Sigorta Tahkim'e başvuru tarihi olan 20/03/2017 tarihinden işletilecek yasal faizi ile birlikte davalı ... şirketinden tahsiline karar
 verilmiş, davacı vekilinin ve davalı ... şirketi vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine yaptıkları itirazlar üzerine, itiraz hakem heyetince, her iki tarafın itirazların reddine karar verilmiş, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı, davalı ... şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur. Sigorta şirketi vekilinin istinaf nedenleri; yeterli belge ile yapılmayan başvuru nedeniyle davanın dava şartı yokluğundan usulden reddine karar verilmesi gerekirken, kabulüne karar verilmesinin usul ve yasaya aykırı olduğu ve kabule göre de, zarar hesaplamasının 01/06/2015 tarihinde yürürlüğe giren Trafik Sigortası Genel Şartlarına göre yapılması gerekirken, PMF yaşam tablosunun baz alınmasıyla yapılmasının ve maluliyet ilişkin raporun ATK 3.İhtisas Kurulundan alınmamış olmasının da hatalı olduğu hususlarına ilişkindir.Dava, trafik kazası sonucunda meydana gelen maluliyet zararının giderilmesi isteğine ilişkindir.
 
@@ -53,6 +59,8 @@ verilmiş, davacı vekilinin ve davalı ... şirketi vekilinin Sigorta Tahkim Ko
 HÜKÜM:1-Davalı ... vekili tarafından yapılan istinaf başvurusunun yukarıda (2) sayılı bentte açıklanan nedenle KABULÜ ile Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 20/09/2017 gün ve 2017/İ.2775-2017/İHK.3319 sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA; davalı ... şirketinin diğer istinaf itirazlarının ise yukarıda (1) sayılı bentte gösterilen nedenlerle REDDİNE …
 
 ## İstanbul BAM 9. HD 2019/3634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537786700)
 
 Katip Çelebi Üniversitesi Atatürk Eğitim ve Araştırma Hastanesi Adli Tıp Anabilimdalı Başkanlığı tarafından tanzim edilen rapor Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik kapsamında tanzim edildiği, bahse konu rapor hüküm kurmaya ve Yargıtay denetimine elverişli olduğundan ve Adli Tıp Kurumu gibi, Tıp Fakültelerinin Adli Tıp Anabilim Dalları da resmi nitelik taşıyan ve aynı görevi yapacak olan "öncelikli" kurumlardan olduğundan, alınan rapor usulüne uygun bir şekilde düzenlendiği, sağlık Bakanlığı tarafından yayımlanan liste incelendiğinde görüleceği üzere katip Çelebi Üniversitesi Atatürk Eğitim ve Araştırma Hastanesi Özürlülük Ölçütü Yönetmeliği uyarınca rapor düzenlemeye yetkili hastanelerden olduğu, bu durumda hakem heyetince üniversite hastanelerinin Adli Tıp Anabilim dalı bölümünden usulüne uygun, denetime ve hüküm kurmaya elverişli olacak şekilde davacının maluliyet oranının belirlenmesi amacıyla rapor alınıp sonucuna göre hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde karar verilmesinin doğru olmadığını belirterek istinaf yasa yoluna başvurmuştur.
 Dava yaralamalı trafik kazasından kaynaklanan sürekli iş göremezlik tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.5684 sayılı Sigortacılık Kanunu'nun 30/13.maddesinin "Komisyona gidilebilmesi için, sigortacılık yapan kuruluşla uyuşmazlığa düşen kişinin, uyuşmazlığa konu teşkil eden olay ile ilgili olarak sigortacılık yapan kuruluşa gerekli başvuruları yapmış ve talebinin kısmen ya da tamamen olumsuz sonuçlandığını belgelemiş olması gerekir. Sigortacılık yapan kuruluşun, başvuru tarihinden itibaren onbeş iş günü içinde yazılı olarak cevap vermemesi de Komisyona başvuru için yeterlidir." hükmü ile Sigorta Tahkime başvuru için Sigorta şirketine başvurulması zorunlu hale getirilmiştir.
@@ -66,6 +74,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2019/1466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511846200)
+
 Kazaya karışan ... plakalı araç 10/12/2015-10/12/2016 tarihleri arasında davalı ... şiketi tarafından ZMSS poliçesi ile sigortalanmıştır.14/05/2015 tarihli 29355 sayılı resmi gazetede yayınlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları 01/06/2015 tarihi itibarıyla yürürlüğe girmiş bulunmaktadır.Sağlık giderleri teminatı ilgili genel şartların A.5/b maddesinde, sürekli sakatlık teminatı ise genel şartların A.5/c maddesinde düzenlenmiş yine genel şartlara ek olarak çıkarılan cetvel Ek:3'te sürekli sakatlık tazminatı hesaplamasının ne şekilde yapılacağı, belirtilmiştir. Ek:3 cetvelin 3.maddesinde 01/06/2015 tarihinden sonra meydana gelecek trafik kazalarında TRH-2010 tablosunun dikkate alınacağı belirtilmiş, yine diğer maddelerde de, sürekli sakatlık tazminatının ne şekilde hesaplanacağı ifade edilmiştir. Ayrıca genel şartlar A.5/c maddesinde, sürekli sakatlık tazminatına ilişkin sakatlık oranının belirlenmesinde, Sakatlık Ölçütü Sınıflandırılması Ve Özürlülere Verilecek Sağlık Kurulu Raporlarına İlişkin Mevzuat doğrultusunda hazırlanacak sağlık kurulu raporu dikkate alınacağı belirtilmiştir.
 
 Kaza tarihinin ve poliçe düzenlenme tarihinin 01/06/2015 tarihinden sonra olması dikkate alındığında, açılan davada 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca değerlendirme yapılıp, sürekli sakatlık tazminatının, sağlık gideri tazminatının buna göre belirlenmesi gerekirken yazılı olduğu şekilde karar verilmesi usulsüzdür.Bu nedenle yukarıda belirtilen hususlarda, açıklanan şekillerde inceleme ve değerlendirme yapılmadan karar verilmiş olması HMK.m.353/1-a/6 hükmü uyarınca yerinde görülmediğinden; davalı ... şirketi vekilinin bu husustaki istinaf talebinin kabulüne; tahkim komisyonu kararının kaldırılmasına, diğer istinaf sebeplerinin bu aşamada incelenmesine yer olmadığına " karar vermiştir.İstanbul Bölge Adliye Mahkemesi 8.Hukuk Dairesi'nin 2018/462 Esas 2018/773 Karar sayılı kararı üzerine itiraz hakem heyeti alınan bilirkişi raporları doğrultusunda davanın kısmen kabulü ile 269.974,14-TL sürekli iş göremezlik tazminatının 18/04/2017 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar vermiştir.Davalı vekili tarafından istinaf yoluna başvurulmuştur.Davalı vekili
@@ -77,6 +87,8 @@ HÜKÜM: Gerekçe uyarınca;1-Usul ve esas yönünden hukuka uygun bulunan 29/01
 
 ## İstanbul BAM 8. HD 2019/1023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504916900)
+
 San.Ltd.Şti.nin maliki, davalı ....AŞ.nin ZMM sigortacısı (19/09/2012-19/09/2013) olduğu ... plaka sayılı aracın diğer davalı .... sürücüsü yine davalı ....AŞ.nin ZMM sigortacısı (08/10/2012-08/10/2013) olduğu traktör ile çarpışması sonucu davacının yaralanarak malul kaldığı anlaşılmıştır.Dava, trafik kazası nedeniyle maddi ve manevi tazminat talebine ilişkin bulunmaktadır. 6098 sayılı Türk Borçlar Kanunu’nun 56/1. maddesine göre, hakimin olayın özelliklerini göz önünde tutarak manevi tazminat adı ile hak sahibi yararına takdir edeceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, malvarlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir. O halde, tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerektiği kadar olmalıdır. 22/06/1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde, takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar açıkça gösterilmiştir.
 Bunlar, her olaya göre değişebileceğinden; hakim, bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir. Dava konusu olayda, kazanın meydana geldiği tarih, kusur durumu, davacının olayda yaralanmış bulunması, maluliyetinin niteliği, yaşı ve tarafların dosyaya yansıyan ekonomik ve sosyal durumları, olay tarihindeki paranın alım gücü, manevi tazminatın bir sebepsiz zenginleşme aracı olmaması ile yukarıda açıklanan ilkeler göz önünde tutulduğunda;
 
@@ -86,6 +98,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve başlıkta yazılı 
 
 ## İstanbul BAM 40. HD 2019/348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556880000)
+
 İtiraz Hakem Heyeti karar ve gerekçesinde; davacının tedavi süreci tamamlanmadan hazırlanan maluliyet raporunun hükme esas alınmasının yerinde olmadığını, davalı sigorta şirketinin dosya sunmuş olduğu medikal exper raporunda tramva sonrası stres bozukluğu tedavisinin ve mağduriyetinin belirlenebilmesi için daha detaylı araştırma yapılması gerektiği bildirildiği için mevcut bilgi ve belgelere göre psikolojik tedavilerin tamamlanması, akabinde psikiyatrik muayenenin yapılması ve buna göre maluliyetin belirlenmesi gerekeceğinden, yargılamanın karar vermeye yetkili ve görevli mahkemede yapılması için dosyanın hakem heyetine iadesine karar vermiştir. Davacı vekili istinaf dilekçesinde; yargılamadan el çekilmesi kararının usul ve yasaya aykırı olduğunu, maluliyet raporunun yasanın aradığı şartları taşıdığını, hakem heyeti kararının kaldırılarak davanın kabulüne karar verilmesini talep etmiştir.Dava, trafik kazasından kaynaklanan maluliyet sebebiyle maddi tazminat davasıdır. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:
 Davacının dosyada mevcut maluliyet raporu incelendiğinde, travma sonrası stres bozukluğu adı altında ruhsal hastalığının olduğu, ilaç tedavisi ile kısmen düzelme olduğu, ilaç dozunun yükseltilerek poliklinik takibine devam edildiği, davalı sigorta şirketi tarafından sunulan medikal eksper raporu incelendiğinde, travma sonrası stres bozukluğuna ilişkin yapılmış olması lazım gelen takip tetkik ve tedavilere ilişkin poliklinik kayıt ve raporları ile sürekli ilaç kullanımına ait rapor ve reçeteler incelendikten sonra sürekli maluliyete ilişkin bir sonuca varılabileceği, bu haliyle bir sonuca varmanın mümkün olmadığı anlaşılmaktadır.
 
@@ -94,6 +108,8 @@ Davacının dosyada mevcut maluliyet raporu incelendiğinde, travma sonrası str
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2019/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479002400)
 
 Dava trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik ve bakıcı gideri tazminatı istemine istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -108,6 +124,8 @@ Eksik olduğu bildirilen kesin ve sürekli maluliyet oranını gösterir Sağlı
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 3. Asliye Ticaret Mahkemesi'nin 10/07/2018 tarih, 2017/641 Esas - 2018/756 Karar sayılı kararının HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2019/12 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/458001900)
 
 Davacı vekili dava dilekçesinde özetle; davalı sigorta şirketi nezdinde trafik sigortalı bulunan ... plâka sayılı araç sürücüsünün kusuru neticesinde 04.03.2008 tarihinde meydana gelen tek taraflı trafik kazasında araç içerisinde yolcu olarak bulunan vekil edeninin ağır biçimde yaralanarak Kanuni Sultan Süleyman Eğitim ve Araştırma Hastanesinden alınan 17.11.2016 günlü sağlık kurulu raporundan da anlaşılacağı üzere %47 oranında malûliyete uğradığını, davalı sigorta şirketine yapılan başvurudan ise sonuç alınamadığını, bu nedenle vekil edeninin Sigorta Tahkim Komisyonuna yaptığı başvuru üzerine; tahkim komisyonunca, malûliyet raporu temin edilemediği ve tahkim davalarının 4 ay içerisinde sonuçlandırılması gerektiğinden bahisle, dava açma hakları saklı tutularak Tahkim Yargılamasının sona erdirilmesine karar verildiğini ileri sürerek; vekil edeninin uğradığı zararın tam ve kesin olarak belirlenmesinin mümkün olduğu anda arttırılmak üzere (belirsiz alacak) şimdilik kaydıyla 3.500,00-TL maddi tazminatın temerrüt tarihinden işletilecek temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -130,11 +148,15 @@ Davacı ... vekili tarafından yapılan istinaf başvurusunun yukarıda açıkla
 
 ## İstanbul BAM 37. HD 2018/1621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441808500)
+
 Dava, trafik kazası gereğince zorunlu mali mesuliyet sigorta kapsamı çerçevesinde davalıya ödenen bedelin istirdatı istemine ilişkindir.
 
 Asliye Ticaret Mahkemesince, "... davacının sigortalısı nezdinde trafik sigorta poliçesi ile sigortalı aracın karıştığı kazada yaralanarak çalışma gücü kaybına uğradığı iddiası ile ödenen tazminatın davalının araz bırakmadan iyileştiğinden bahisle ödenen bedelin iadesi istemiyle dava açıldığı, davalının tacir olmadığı, uyuşmazlığın haksız fiilden kaynaklandığı, davalıdan fazla ödemenin tahsilinin talep edildiği, dolayısıyla uyuşmazlığın Asliye Hukuk Mahkemelerinde görülmesi ..." gerektiği gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 8. HD 2018/1400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/455318500)
 
 Davacı vekili Sigorta Tahkim Komisyonuna sunduğu dava dilekçesi ile, 07/07/2015 tarihinde ... plâkalı aracın, yaya olan davacı ...'a çarpması sonucu davacının malûl kaldığını, davalı Güvence Hesabına yapılan başvurunun reddedildiğini belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 5.000,00-TL malûliyet tazminatının davalı Güvence Hesabından tahsiline karar verilmesini talep etmiş, İtiraz Hakem Heyetine yapmış olduğu itiraz dilekçesi ekinde sunduğu ıslah dilekçesi ile talebini 85.070,00-TL'ye yükseltmiştir.
 
@@ -151,6 +173,8 @@ Kaza tarihinin 01/06/2015 tarihinden sonra olması dikkate alındığında, aç�
 Davalı vekilinin istinaf talebinin KABULÜNE, istinaf talebine konu Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti'nin 09/05/2017 tarih ve 2017/i.1290-2017/İHK-1582 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/1174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443193100)
 
 İstinaf nedenleri; kazanın 06/02/2016 tarihinde meydana geldiği gözetildiğinde, kalıcı beden gücü kaybı zararının 01/06/2015 tarihinde yürürlüğe giren Zorunlu Mali Sorumluluk Sigortası Genel Şartları dikkate alınarak belirlenmesi, ayrıca iş göremezlik oranının da ATK 3.İhtisas Dairesinden alınacak raporla tespit edilmesi gerektiği halde, geçersiz ve yetersiz Selçuk Üniversitesi Meram Tıp Fakültesi Ana Bilim Dalı Başkanlığınca düzenlenen raporun esas alınmasının isabetsiz olduğu, kabule göre de vekalet ücretinin hatalı belirlendiği hususlarına yöneliktir.
 

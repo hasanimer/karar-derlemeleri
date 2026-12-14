@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2025/1775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178576900)
+
 Davalı ... Ltd Şti vekili cevap dilekçesinde özetle; davacılar tarafından ileri sürülen kazanın tamamen ... plakalı araç sürücüsü ...'ın kusuru neticesinde meydana geldiğini, Yeşilhisar Cumhuriyet Başsavcılığı'nın 2021/1047 soruşturma sayılı dosyası içerisinde mevcut kusur raporlarından da anlaşılacağı üzere davacıların murisi ...'ın söz konusu kazada %75 oranında kusurlu olduğunun tespit edildiğini, bu sebeple kusur konusunda dava dilekçesinde ileri sürülen hususların gerçeği yansıtmadığını, davacı tarafın asli kusurlu olması nedeniyle, manevi tazminatın takdirinde de bu hususun özellikle göz önünde bulundurulmasını talep ederek, müvekkili şirkete ait aracın ...
 
 …
@@ -38,6 +40,8 @@ Somut olayda, trafik kazası neticesinde vefat etmiş olan ... ile ...'ın yakı
 Bu durumda, trafik kazasının meydana gelmesinde %75 oranında kusuru olan müteveffanın yakınları olan davacıların, müteveffanın kusur oranı dikkate alınmak suretiyle talep ettikleri manevi tazminatının tamamından müteselsil sorumluluk gereğince, aracın işleteni, sürücüsü ve İMMS'i, davacılara karşı birlikte sorumlu olup, davacı tarafça bunlardan birisine, bir kaçına ya da tamamına karşı dava ve icra takibi yapmakta seçimlik hakka sahip olduğu, TBK'nın 163.maddesi gereğince müteveffa ...'ın (dolayısıyla işleten ...'ın) kusuruna ilişkin maddi ve manevi tazminat taleplerinin olmadığının bildirilmesi, müşterek ve müteselsil sorumluluğu olan diğer davalılar yönünden feragat anlamı taşımadığı kanaatine varılmış olmakla, davalı ... vekilinin, davacı tarafın aracın İMMS'i olan ... Aş'den manevi tazminatın tahsiline karar verilmesinin yeterli olması gerektiği, müvekkili şirketten de tahsiline karar verilmesinin hatalı olduğu, davacı tarafça yönündeki istinafının yerinde olmadığı görülmüştür.
 
 ## İstanbul BAM 17. HD 2025/1685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187483900)
 
 Davacı vekili 13/07/2021 tarihli talep artırım dilekçesi ile, dava değerini 35.290,86 TL'ye arttırarak toplam 35.290,86 TL'nin ödeme tarihinden itibaren işleyecek ticari temerrüt faizi ile birlikte tahsilini talep etmiştir.
 
@@ -61,6 +65,8 @@ Yukarıda açıklanan mevzuat hükümleri ve yargı kararları dikkate alındı�
 
 ## Sakarya BAM 7. HD 2025/1522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169128600)
+
 Davalı ...
 
 …
@@ -76,6 +82,8 @@ Davacı vekili istinaf dilekçesinde özetle; aldırılan 27.04.2023 tarihli ve 
 Davacının istinaf istemleri yönünden; TTK'nın 1472. maddesinde halefiyet usulü düzenlenmiş olup, düzenlemeye göre sigortacının sigorta tazminatını ödediğinde hukuken sigortalının yerine geçeceği, sigortalının gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa bu hakkın tanzim edilen bedel kadar sigortacıya intikal edeceği belirtilmiş olup düzenleme ile birlikte somut olayda değerlendirildiğinde, davacı sigorta şirketince kasko sigorta poliçesi ile sigortalı bulunan aracın maddi hasarlı trafik kazası sonucu hasar bedelinin sigortalıya ödendiğinden bahisle rücuen alacak istemine ilişkin dava açılmıştır.
 
 ## İstanbul BAM 14. HD 2025/1505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171558100)
 
 Davacı vekili, dava dilekçesinde özetle; davacı tarafından ... dolumu yapılan üçüncü kişiye ait ... plakalı kara tankerinin 06.08.2005 tarihinde Gaziantep ili Şehitkamil ilçesi Dülükbaba/Başpınar mevkiinde ölümlü-yaralanmalı ve maddi hasarlı trafik kazasına karıştığını, trafik kazasında 19 kişinin hayatını kaybettiğini, ölenlerin yakınları tarafından maddi ve manevi tazminat talepli davalar açıldığını, davalı nezdinde davacı lehine düzenlenmiş olan ... poliçe nolu 3.
 
@@ -105,6 +113,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 8. HD 2025/1427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170236000)
+
 Sigorta şirketleri ve Güvence Hesabı tarafından ödenecek meblağın süresinde ödenmemesi halinde 31.05.2006 tarihli ve 5510 sayılı Kanunun 89. maddesinin ikinci fıkrası uyarınca Kuruma zorla tahsil yetkisi verilmiştir. 5510 sayılı Kanunun 88. maddesinde (ve 6183 sayılı Kanunun mükerrer 35. maddesinde) ise SKK'nın 5510 sayılı Kanun'dan doğan prim alacağına ilişkin olarak düzenleme getirilmiş olup buna göre aynı Kanun'un 4. maddenin birinci fıkrasının (a) bendinde belirtilen sigortalıları çalıştıran işverenlerin prim borcunu ödememesi halinde işveren konumundaki kamu idarelerinin tahakkuk ve tediye ile görevli kamu görevlileri ile tüzel kişiliği haiz diğer işverenlerin şirket yönetim kurulu üyeleri de dahil olmak üzere üst düzeydeki yönetici veya yetkililerinin müteselsil sorumluluğu düzenlenmiştir. Somut olaya, 2918 sayılı Kanun'da sayılan alacakların kamu alacağı niteliğinde olup olmadığı ve 6183 sayılı Kanun'un uygulanıp uygulanmayacağı açısından da bakmak gerekecektir. 6183 sayılı Kanun'un 1.maddesinde Kanunun uygulama alanının bulunduğu kurumlar sayılmıştır. Davalı SGK, bu kurumlar arasında değildir.
 SGK’nın söz konusu alacağı 6183 sayılı Kanun'un 1.maddesindeki kamu alacağı tarifine de girmemektedir. SGK, 2918 sayılı Trafik Kanunu'nun 98.maddesinden kaynaklanan alacaklarını genel hükümlere göre takip yapması gerekmektedir. 2918 sayılı Kanun'da hangi hallerde 6183 sayılı Kanun'a göre takip yapılacağı tek tek sayılmıştır. 35.maddesinde, araçların muayene için ödenmesi gereken Hazine payını süresinde ödemeyen ya da eksik ödeyen yetki verilen gerçek veya tüzel kişilerden, söz konusu tutarlar 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun hükümlerine göre ilgili vergi dairesince tahsil edileceği; 14.maddesinde, süresinde ödenmeyen para cezaları için 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun Hükümleri uygulanacağı düzenlenmiştir. Bunun gibi, 5510 sayılı Kanun'da da hangi alacakların 6183 sayılı Kanun'a göre takip edileceği tek tek sayılmıştır. Sonuç olarak;
 
@@ -115,6 +125,8 @@ Sosyal Güvenlik Kurumu'na prim aktarımı yapılmaması halinde SGK’nın sigo
 GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı SGK vekili ve davacı vekili tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178413100)
 
 Davalı ...
 
@@ -128,6 +140,8 @@ A.Ş.'ne karşı tazminat yönünden mesul tutulabileceği 290.197,31 TL. sını
 A-Davalı ... SİGORTA A.Ş. (Eski ünvan: ... Sigorta A.Ş.) vekilinin istinaf başvurusunun KISMEN KABULÜ İLE, İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 10/05/2022 tarih ve 2019/727 Esas - 2022/424 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/1258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174711700)
 
 Davacı vekili dava dilekçesinde; 21.03.2019 tarihinde sürücü ...’in sevk ve idaresindeki çekici ile seyir halinde olduğu sırada yol kavşağına geldiğinde, sürücü ...'ün sevk ve idaresindeki aracın sağ arka kısmına, çekicinin sağ ön kısmıyla, kavşak içerisinde çarpmasıyla meydana gelen kaza nedeniyle davacının dava dışı zarar gören ...'a 26.333,00 TL zarar ödemesi yatığını, sigortalı ... plakalı aracın ZMMS poliçe kapsamındaki zorunlu mali sorumluluk (trafik) sigorta poliçesi teminat kapsamında olduğunu, yapılan incelemelerle sigortalı araç sürücüsüne %25 oranında kusur atfedilmesi üzerine davacı tarafça davalı aleyhine kusur oranında rücu amacıyla Ankara 28.İcra Müdürlüğü’nün 2021/15813 Esas sayılı dosyası ile icra takibine başlandığını, ancak davalının itiraz etmesi üzerine takibin durduğunu belirterek, itirazın iptaline, takibin devamına ve %20'den aşağı olmamak kaydıyla icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -151,6 +165,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi
 
 ## İstanbul BAM 17. HD 2025/1210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177229800)
+
 Davalı ...
 
 …
@@ -167,6 +183,8 @@ Bu nedenle hastaneye ödenen 52.229,60 TL tedavi giderinden bir sorumluluğu bul
 Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun yukarıda belirtilen nedenlerle kısmen KABULÜ ile, İstanbul 14. Asliye Ticaret Mahkemesinin 2019/578 Esas, 2021/785 Karar sayılı ve 22/09/2021 tarihli kararının 6100 sayılı HMK'nun 353/1-b.2 bendi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158685200)
 
 Özel mahkemeler istisnai niteliktedir.Somut olayda; davalıya ait araçla ilgili ZMM sigorta poliçesini düzenleyen davacı sigorta şirketi trafik kazası neticesinde zarar gören üçüncü kişilerin zararlarını ödedikten sonra, ödediği bedeli olay yerini terk sebebine bağlı olarak sigorta sözleşmesinin tarafı (akiti) olan davalıdan rücuen tahsili için davalı hakkında başlattığı icra takibine itirazın iptalini talep etmektedir.Hal böyle olunca da; dava taraflar arasındaki sigorta sözleşmesinden kaynaklandığından ve davalı gerçek kişi bu ilişkide tüketici konumunda olduğundan, davaya bakma hususunda görevli mahkeme tüketici mahkemeleridir.Sonuç olarak, görülmekte olan davanın nispi yada mutlak ticari dava olmadığı, sigortalı ile davalı arasındaki ilişkinin tüketici ilişkisi olduğu ve bu suretle davaya bakma görevinin Tüketici Mahkemelerine ait olduğu gözetilerek mahkemece görevsizlik kararı verilmesi gerekirken, işin asasına girilerek istinaf incelemesine konu kararı verilmesi hatalı olmuş olup, davalı vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1-a/3. maddesi gereğince ilk derece mahkemesi kararının kaldırılmasına karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
 

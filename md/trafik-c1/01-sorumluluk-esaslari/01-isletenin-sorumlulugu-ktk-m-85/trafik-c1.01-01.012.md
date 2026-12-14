@@ -206,6 +206,8 @@ Somut uyuşmazlıkta yukarıda belirtilen yasal düzenlemeler gereğince trafik 
 
 ## Sakarya BAM 3. HD 2026/1028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207033900)
+
 Davacı vekili dava dilekçesinde; 10.12.2018 tarihinde davalı ...'nın tam kusuru ile yaya olan müvekkili ...'ye çarptığını ve yaralanmasına neden olduğunu beyan ederek; 1.000,00 TL maddi ve 50.000,00 TL manevi tazminatın, davalı sigorta şirketi maddi tazminattan sorumlu olmak üzere müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... cevap dilekçesinde; kazada kusuru olmadığını, kimsenin kendi eylemine ve kendi kusuruna dayanarak bir hak elde edemeyeceğini, soruşturma dosyasında kovuşturmaya yer olmadığına dair karar verildiğini, dolayısıyla davanın reddine karar verilmesini talep etmiştir.
@@ -233,6 +235,8 @@ Dava kasko sigorta poliçesinden ve İhtiyari Mali Sorumluluk Sigortasından kay
 Öte yandan İhtiyari Mali Sorumluluk Sigortasında sigortacı, işletenin 2918 sayılı KTK kapsamında hukuki sorumluluğunun zorunlu mali sorumluluk sigortası hadlerinin üzerinde kalan kısmını üstlenmiştir. Buna göre, İMSS'nin amacı, trafik kazaları sonucu 3. kişilere verilecek zararların güvence altına alınmasıdır.
 
 ## İzmir BAM 4. HD 2026/895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203902100)
 
 Davacı vekili dava dilekçesinde özetle; davalılardan ...'ın sürücüsü, davalı ...'in maliki olduğu ve olay tarihinde davalı Sigorta şirketine ZMM ile sigortalı olan ... plakalı aracın müvekkilinin kullandığı ... plakalı motosiklete çarpması ile meydana gelen kazada müvekkili ile birlikte yolcu olarak bulunan kızının yaralandığını, müvekkilinin olayın meydana gelmesinde bir kusurunun bulunmadığını, belirsiz alacak olarak şimdilik, müvekkili ... için sürekli iş gücü kaybından dolayı 500,00 TL, geçici iş göremezlik kaybından dolayı 250,00-TL ve SGK tarafından karşılanmayan tedavi ve bakıcı gideri bakımından 250,00-TL olmak üzere toplam 1000,00.-TL maddi tazminatın davalı ...
 

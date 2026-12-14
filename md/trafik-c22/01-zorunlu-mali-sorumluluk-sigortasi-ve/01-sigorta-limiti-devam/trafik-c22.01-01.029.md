@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2025/25 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104815400)
+
 Davalı vekili cevap dilekçesinde özetle; kabul anlamına gelmemek üzere müvekkili şirketin sorumluluğunun teminat limitleriyle sınırlı olduğunu, kaza ile meydana gelen yaralanma arasındaki illiyet bağının tespit edilmesi gerektiğini, davacının yaralanmasının hastane kayıtları olan epikrizlerde ve genel adli muayene raporlarında yer alması gerektiğini, aksi takdirde davacının daha önce vücudunda meydana gelen trafik kazası ile ilgisi olmayan arazların alınacak engel oranını gösterir rapora yansıması ihtimali olduğunu, bu takdirde müvekkilinin haksız şekilde fakirleşeceğini, davacının ise sebepsiz şekilde zenginleşeceğini, maluliyet oranının net olarak tespit edilmesi için dosyanın Adli Tıp Kurumu 3.
 
 …
@@ -41,6 +43,8 @@ Somut olayda sigorta poliçesinde ölüm ve sakatlanma kişi başına limit 390.
 Davalı vekilinin istinaf kanun yolu başvurusunun KISMEN KABULÜ ile, mahkemece verilen hükmün HMK’nın 355 ve 353/(1)-a-6. Maddeleri uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/23 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109818300)
 
 Davacılar vekili dava dilekçesinde,12/02/2018 tarihinde davalı sigorta şirketi nezdinde trafik sigortalı aracın sürücüsünün araçla seyri sırasında direksiyon hakimiyetini kaybetmesiyle meydana gelen tek taraflı kazada araçta yolcu olan ...'in hayatını kaybettiğini,davalı tarafından ölenin desteğinden yoksun kalan davacılara ödenen tazminatın yetersiz olduğunu ileri sürerek, davacı eş ... için 2.500,00 TL, oğulları ... için 100,00 TL, ... ve ... için 500,00'er TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek ticari temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini davacı ... için 113.094,66 TL, davacı ... için 1.750,14 TL, davacı ... için 12.109,40-TL olarak artırmıştır.
 
@@ -67,6 +71,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1.
 
 ## İstanbul BAM 9. HD 2024/2315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105481100)
+
 19.01.2022 tarihinde meydana gelen dava konusu maddi hasarlı trafik kazası nedeniyle müvekkil davacıya ait ... plakalı araçtaki hasar miktarının 40.280,94 TL olduğu, sigorta şirketi tarafından hasar nedeniyle 11.800,00 TL ödeme yapıldığı ve neticeten bakiye hasar bedelinin 28.480,94 TL olduğu ve sigorta bakiye teminat limiti içerisinde kaldığı anlaşılmakla davanın 28.480,94 TL üzerinden kabulüne karar verilmesi gerekirken, 8.340,47 TL üzerinden kabulüne karar verilmesi, açıkça dosyadaki delillere, usul ve yasaya aykırı, maddi hatalı olduğunu, müvekkil davacının ciddi anlamda mağduriyetine sebebiyet verdiğini belirterek istinaf yasa yoluna başvurmuştur. Dava, maddi hasarlı trafik kazası nedeniyle hasar bedelinin tahsili için başlatılan icra takibine itiraz üzerine itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Anayasa'nın 141/3. maddesine göre bütün mahkemelerin her türlü kararları gerekçeli olarak yazılır.
 HMK'nın 298/2.maddesi gereğince, gerekçeli karar tefhim edilen hüküm sonucuna aykırı olamaz. ...'nın 24.02.2010 tarihli 2010/1-86 Esas ve 2010-108 Karar sayılı kararında da belirtildiği üzere; "Yasanın aradığı anlamda oluşturulacak kararların hüküm fıkralarının açık, anlaşılır, çelişkisiz, uygulanabilir olmasının gerekliliği kadar; kararın gerekçesinin de sonucu ile tam bir uyum içinde, o davaya konu maddi olguların mahkemece nasıl nitelendirildiğini, kurulan hükmün hangi nedenlere ve hukuksal düzenlemelere dayandırıldığını ortaya koyacak; kısaca, maddi olgular ile hüküm arasındaki mantıksal bağlantıyı gösterecek nitelikte olması gerekir.
 
@@ -76,6 +82,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf 
 
 ## İstanbul BAM 9. HD 2024/2132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105479500)
+
 Mahkemece alınan 04/09/2019 tarihli bilirkişi heyet raporunda davalı sürücü ... 'ın tam kusurlu olduğu belirlenmiş ve yolun tamamen kapatılmamış olmasının kaza ile illiyet bağının olmadığı belirtilmiştir.Bu durumda Ceza Mahkemesi ve İlk Derece Mahkemesince alınan kusur raporlarının kaza tespit tutanağı, dosya kapsamına uygun olduğu ve teknik veriler ile hazırlandığı anlaşılmakla kusura; kusur belirlemesinin yapıldığı raporda yolun tamamen kapatılmamış olmasının kaza ile illiyet bağının olmadığı belirtilmiş olduğundan illiyet bağına ilişkin istinaf başvurusu yerinde görülmemiştir.Davacı vekili dava dilekçesinde "...İstanbul Büyükşehir Belediyesi Altyapı Hizmetleri Müdürlüğü, Kozyatağı E-5 (D-100) karayolu üzerinde bulunan yaya üst geçidinin İstanbul-Ankara ve Ankara-İstanbul yönü söküm işini...firmasına vermiştir... Belirtmekte yarar gördüğümüz bir diğer husus şudur; Kozyatağı E-5 (0-100) karayolu yaya üst geçidinin İstanbul-Ankara ve Ankara-İstanbul yönü söküm işini üstlenen .... A.Ş.'ye bağlı olup, ana grup şirket ... olması sebebiyle bu şirketi de davamızda hasım olarak göstermiş bulunmaktayız..." açıklamasında bulunmuştur. Söküm işinin üstlenen davalı ....
 A.Ş grup şirketleri içinde olsa dahi ayrı bir tüzel kişiliği bulunduğundan ve yapım işini bu şirketin üstlendiği davacının da kabulünde olduğundan ana grup şirketi olduğu belirtilen .... A.Ş.'ye salt bu husumet yöneltilemeyeceğinden Mahkemece bu şirket hakkında pasif husumet yokluğundan reddine karar verilmesinde isabetsizlik bulunmamaktadır.Kaza tarihine göre Yeni Genel Şartlar yürürlükte olmakla birlikte, Anayasa Mahkemesinin iptal kararı gereğince Yeni Genel Şartların " Ek 1. Değer Kaybı Hesaplaması" başlıklı kısmında açıklanan hesaplama yöntemi kullanılamayacaktır. Yargıtay 4. (kapatılan 17.) Hukuk Dairesi içtihatlarına göre değer kaybının belirlenmesinde aracın kaza tarihindeki hasar görmemiş piyasa değeri ile onarılmış haldeki piyasa değeri arasındaki fark kriteri esas alınmaktadır. Somut uyuşmazlıkta;
 
@@ -84,6 +92,8 @@ A.Ş grup şirketleri içinde olsa dahi ayrı bir tüzel kişiliği bulunduğund
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekili ile davalı ... Sigorta şirketi vekili vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2024/2110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095864100)
 
 Davalı ... Nakliyat İnş.San.Tic.Ltd.Şti cevap dilekçesinde; kaza tarihi itibariyle davalı aracın davalılardan ...'e bir yıl sureyle kiralandığını ve bu nedenle kusurlarının bulunmadığını beyanla, davanın reddini talep etmiştir.
 
@@ -101,6 +111,8 @@ Somut olayda dava davacı araç maliki tarafından, karşı aracın sürücüsü
 
 ## İstanbul BAM 8. HD 2024/2047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096012100)
+
 Fıkrasının (a) bendine göre; "Tazminatı gerektiren olay, sigortalının veya eylemlerinden sorumlu olduğu kişilerin kasti bir hareketi veya ağır kusuru sonucunda meydana gelmiş ise" ödemede bulunan sigortacı kazaya sebebiyet veren sigortalıya rücu edilebildiğini, müvekkilinin söz konusu kazada kast ya da ağır kusuru bulunmadığını, hal böyle iken davacının müvekkil ile aralarındaki trafik sigortası kapsamında ödemekle yükümlü olduğu bedeli müvekkiline rücu ettirmek istemesinin mesnetsiz olup hukuki dayanaktan yoksun olduğunu, hiçbir surette kabul anlamına gelmemekle birlikte bir an için aksi düşünülse dahi öncelikle kazadaki kusur oranlarının nihai olarak tespiti gerektiğini, kusur oranlarının netlik kazanması akabinde hasar bedeli üzerinden hesaplama yapılarak zarar görene ödeme yapılabileceğini, ancak davacı sigorta şirketinin, eksik araştırma neticesinde dava dışı 3. Kişiye yapmış olduğu ödemenin tamamını müvekkiline yükletmek için başlatmış olduğu icra takibinin usul ve yasaya aykırı olduğunu belirterek davanın reddine karar verilmesini talep etmiştir. İlk derece Mahkemesince, "Dosyadaki tüm belgeler incelendiğinde; dava dışı zarar gören ... plakalı araç sahibi ...
 A.Ş'nin araçta oluşan değer kaybına ilişkin olarak davacı ... A.Ş aleyhine Sigorta Tahkim Komisyonu'na müracaat ettiği ve Sigorta Tahkim Komisyonunca 2018/2646 Esas - 2018/11453 Sayılı kararı ile ... plakalı araçta meydana gelen değer kaybı yönünden 2.746,84TL tazminat ile yargılama gideri kapsamında bulunan 354TL değer kaybı ekspertiz ücreti ve 500TL yargılama gideri ve 2.180,00TL vekalet ücretinin davacı ... A.Ş'den tahsiline karar verildiği görülmektedir. Sigorta Tahkim Komisyonuna müracaat eden dava dışı ... A.Ş tarafından tahkim kararı, ... sayılı dosyası ile takibe konulmuş ve icra takip dosyasına 28.03.2018 tarihinde davacı tarafından 6.735,60TL ödeme yapılmıştır. Davacının, davalı tarafın maliki bulunduğu ... plakalı araca ait Zorunlu Mali Sorumluluk Sigorta Poliçesi teminatının kalmadığını, bu nedenle ...'ne ödediği 6.735,60TL'nin, teminat üstü kalmasından dolayı, sigortalısı davalı ...
 
@@ -114,6 +126,8 @@ GEREĞİ DÜŞÜNÜLDÜ:Gerekçe uyarınca, 1/Davacı vekilinin istinaf başvuru
 
 ## İstanbul BAM 8. HD 2024/1995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096457700)
+
 …
 
 -Davanın Kısmen Kabulü ile, 2.327, Euro'nun fiili ödeme tarihindeki TL karşılığı üzerinden davalılardan ( ...
@@ -125,6 +139,8 @@ olmadığı hususlarına yöneliktir.Dava; trafik kazası neticesinde meydana ge
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı ... şirketi vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/1975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120093000)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -140,6 +156,8 @@ Diğer yandan, davacı ... lehine hükmolunan vekâlet ücretinin, adı geçen d
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... Sigorta AŞ vekili ile davalı ... vekilinin, yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin, davacı ... lehine hükmolunan maddi tazminat hükümlerine yönelik istinaf dilekçesinin HMK'nin 341'inci maddesinin 2'nci fıkrası aracılığıyla aynı Kanun'un 352/1-b maddesi uyarınca reddine, II-Davacı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2024/1961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140330100)
 
 Sigorta AŞ, sigortalısı ve sigortalı araç sürücüsü yönünden ve davaya konu haktan gayri kabili rücu, ibra ve feragat edeceğini kabul, beyan ve taahhüt ettiklerinin; davacıların, yapılan ödeme ile Sigortadan veya sigortalıdan ek tazminat talebinde bulunmayacağının, bakiye poliçe limiti olan 125.000 TL'den anne ve baba payı ayrıldıktan sonra davacılara düşen 81.205 TL'lik kısmın ise davacıların Sigortaya haricen başvuru yapılması halinde ödeneceğinin, davacıların, sigorta poliçe limiti üzerinde kalan maddi tazminat alacaklarına ilişkin sigortalı aracın işleteni ve sürücüsüne karşı talep ve dava haklarının saklı olduğunun belirtildiği anlaşılmıştır. 2918 sayılı Karayolları Trafik Kanununun “Sorumluluğa ilişkin anlaşmalar” başlığını taşıyan 111. maddesinde ise “Karayolları Trafik Kanunu ile öngörülen hukuki sorumluluğu kaldıran veya daraltan anlaşmalar geçersizdir.Tazminat miktarlarına ilişkin olup da, yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten başlayarak iki yıl içinde iptal edilebilir” hükmüne yer verilmiştir. Somut olayda; birleşen dava açılmadan önce davacı tarafla davalı ...
 Sigorta AŞ arasında 04/03/2020 tarihli sulh protokolü yapılmış, davalı sigorta şirketi tarafından ödeme belgesi sunulmamış ise de sulh protokolünde asıl alacak olarak 100.000 TL'nin kararlaştırılmış olması, birleşen dava dilekçesinde davacılar vekilinin davalı sigorta şirketinin davacı ... için 50.000 TL, ... ve ... için ayrı ayrı 25.000 TL olmak üzere toplam 100.000 TL ödeme yaptığını bildirmesi karşısında her bir davacı için belirtilen miktarların ödendiğini kabul etmek gerekmiştir.Asıl davada alınan 07/05/2018 tarihli bilirkişi raporunda davacı ... için 313.007,97 TL, ... için 113.600,46 TL, ... için 57.792,27 TL destekten yoksun kalma zararı hesaplanmış olup davalı sigorta şirketince davacılara yapılan ödemeler mahsup edildiğinde (... için 50.000 TL, ... ve ... için ayrı ayrı 25.000 TL olmak üzere) davacı ...'nin 263.007,97 TL, ...'ın 88.600,46 TL, ...'nin 32.792,27 TL destekten yoksun kalma zararı bulunmaktadır.

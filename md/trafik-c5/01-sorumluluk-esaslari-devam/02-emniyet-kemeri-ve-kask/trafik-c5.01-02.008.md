@@ -44,6 +44,8 @@ Asliye Ticaret Mahkemesi olduğu, 6100 sayılı HMK'nın 114/c hükmüne göre m
 
 ## Adana BAM 3. HD 2026/1633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208892300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacının tedavi giderleri nedeni ile maddi tazminat davasının HMK madde 123 gereği açılmamış sayılmasına, davanın kısmen kabulü ile; davacının sürekli iş göremezlik ve bakıcı gideri nedeniyle maddi tazminat taleplerinin ayrı ayrı reddine, davacının geçici iş göremezlik nedeniyle maddi tazminat talebinin kabulü ile, 36.048,51 TL'nin temerrüt tarihi olan ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verildiği görüldü.
 
 …
@@ -75,6 +77,8 @@ Somut uyuşmazlıkta, 07/01/2026 tarihinde, dava dışı ... plakalı araç ile 
 Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2026/1412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205139600)
 
 Davacı vekili mahkemenin birleşen ... Esas sayılı dosyasına sunmuş olduğu dava dilekçesinde özetle: ... tarihinde davacının sevk ve idaresindeki traktöre, ... plakalı minibüsün arkadan çarpması sonucu meydana gelen trafik kazasında davacının yaralandığını, kaza tespit tutanağı ve ... ATK Trafik İhtisas Kurulu raporuna göre karşı aracın tam kusurlu olduğunu, davacının bel ve bacaklarında hasar oluştuğunu, ...
 
@@ -178,6 +182,8 @@ Dava, trafik kazasından kaynaklanan vefat nedeniyle destekten yoksun kalma tazm
 2918 sayılı Karayolları Trafik Kanunu'nun 78. maddesi ile atıf yapılan Karayolları Trafik Yönetmeliği gereğince belirli sürücülerin ve yolcuların, araçların sürülmesi sırasında emniyet kemerinin kullanılması zorunlu zorunlu olup illiyet bağı kurulması hâlinde meydana gelen zarar nedeniyle hesaplanan tazminattan müterafik kusur indirimi yapılarak tazminatın belirlenmesi gerekir.
 
 ## Adana BAM 3. HD 2026/1173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202891400)
 
 Dava, trafik kazası sonucunda araçta oluşan değer kaybı, hasar bedeli ve ikame araç bedelinin tazmini talebine ilişkindir.
 

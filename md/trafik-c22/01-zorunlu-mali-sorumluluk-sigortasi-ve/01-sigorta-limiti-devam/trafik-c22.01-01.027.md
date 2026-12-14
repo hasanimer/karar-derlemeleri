@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132552000)
+
 Ancak davaya dayanak teşkil eden dava konusu trafonun zarar görmesine neden olan ... plaka sayılı davalıya ZMM sigortası ile sigortalı araca ilişkin Zorunlu Trafik Sigorta Poliçesi'nde, poliçe vadesinin 29/09/2018-29/09/2019 tarihleri aralığında olduğu, teminatın araç başına 36.000,00-TL ve kaza başına 72.000,00-TL olarak belirlendiği, her ne kadar Yere Mahkemece bu limitlerden araç başına belirlenen 36.000,00 TL limit baz alınarak davanın kısmen kabulüne karar verilmiş ise de, meydana gelen olayda zarar görenin araç değil davacıya ait olan elektrik trafosu olduğu dikkate alındığında poliçe teminatları dahilinde kaza başına 72.000,00 TL tutarlı limitin esas alınması gerektiği, alınan bilirkişi raporunda belirlenen zarar tutarının bu bağlamda poliçe limitleri içerisinde kaldığı anlaşılmakla dava konusu takipte belirtilen asıl alacağın tamamının kabulüne karar verilmesi gerekirken araç başına belirlenen limit baz alınarak kısmen kabul kararı verilmesi isabetli olmamıştır. Davacı vekilinin bu husustaki istinaf istemi yerindedir.
 
 ## Kayseri BAM 3. HD 2025/475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125325100)
 
 Davalı ... vekili cevap dilekçesinde özetle; hukuki mesnetten yoksun davanın reddine karar verilmesini talep ettiklerini, davanın görevsizlik nedeniyle reddine karar verilmesini talep ettiklerini, davacılar tarafından her ne kadar görülmekte olan davanın mahkeme nezdinde ikame edilmiş ise de haksız fiilden kaynaklanan tazminat davalarında görevli mahkemenin genel hukuk mahkemesi olan Asliye Hukuk Mahkemesi olduğunu, davacının davasını hak düşürücü sürenin geçirilmesinin ardından ikame edilmesi nedeniyle reddine karar verilmesini talep ettiklerini, davalı ... ile davacılar arasında 06.07.2007 tarihinde yaralanmalı trafik kazası meydana gelmiş olduğunu, davalı ...’nın, kaza tarihinde diğer davalı ...
 
@@ -68,6 +72,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu’nun 353/1-b.
 
 ## İstanbul BAM 8. HD 2025/416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127120600)
+
 2019/1484 Esas, 2021/1027 Karar - 2019/1139 Esas, 2021/801 Karar) Taraflar arasındaki uyuşmazlığın çözümü amacıyla yapılan yargılama ve yargılama sırasında bilirkişiden alınan denetime elverişli rapor içeriğine göre; 21/08/2016 tarihinde meydana gelen maddi hasarlı trafik kazasında davalı ... şirketine sigortalı ... plakalı araç sürücüsü ...'un %100 oranında kusurlu olduğu, ... plakalı araç sürücüsü ...'un kusurunun bulunmadığı, dava konusu aracın onarımının ekonomik olmadığı, araçta meydana gelen gerçek zararın 5.100,00 Euro olduğu, kazanç kaybı zararının ZMSS teminatının kapsamında yer almadığı, davalının poliçe limiti olan 31.000,00 TL ile zarardan sorumlu olduğu, işbu davada faiz talep edilmediği..." gerekçesi ile; "1-Davanın kısmen kabulüne; 5.100,00 EURO'nun fiili ödeme günündeki Merkez Bankası Efektif Satış Kuru üzerinden hesaplanacak (TL) karşılığının davalıdan tahsiline, davalının poliçe limiti ile sınırlı sorumlu olmasına, tahsilde poliçe limiti olan 31.000,00 TL'nin aşılmamasına, Fazlaya ilişkin istemin reddine" karar verilmiş, karara karşı davalı vekilince istinaf kanun yoluna başvurulmuştur.
 Davalı vekilinin istinaf nedenleri; dava dilekçesi ile araçtaki değer kaybı ve aracın 14 gün kullanılamamasından kaynaklanan zarar talep edilmiş olmasına rağmen mahkemece taleple bağlılık ilkesine aykırı davranılarak maddi hasar tazminatına karar verilmesinin hatalı olduğu, bilirkişi raporuna itirazlarının değerlendirilmediği, kazanın Türkiye sınırları içerisinde meydana gelmesi ve kazanın akabinde aracın Türkiye'deki yetkili serviste tamir edilmesine rağmen yurt dışına döndükten ve olay tarihine göre döviz kurlarının artmasından sonra yöneltilen talebin hukuka aykırı olduğu, tazminatın haksız fiilden kaynaklanması ve para borcu olmaması nedeniyle zararın TL üzerinden belirlenmesi gerektiği, alınan kusur raporunun hüküm kurmaya elverişli olmadığı, bilirkişi tarafından hasara ilişkin açıklama yapılmadığı gibi davacı tarafça sunulan fatura içeriğinin kaza neticesinde meydana geldiği ileri sürülen hasar ile uyumlu olup olmadığının değerlendirilmediği, bilirkişi raporunun hüküm kurmaya elverişli olmadığı hususlarına ilişkindir.
 
@@ -76,6 +82,8 @@ Davalı vekilinin istinaf nedenleri; dava dilekçesi ile araçtaki değer kaybı
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2025/410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119504600)
 
 Davalı ZMMS sigorta şirketi vekili cevap dilekçesinde; davadan önce müvekkili sigorta şirketinde usulüne uygun başvuru yapılmadığını, dava şartı noksanlığı nedeniyle davanın usulden reddinin gerektiğini, sigortalı araç sürücüsünün kazanın meydana gelmesinde kusuru bulunmadığından müvekkili şirketin tazminat ödeme yükümlülüğünün bulunmadığını, müvekkili şirketin poliçeden kaynaklanan sorumluluğunun sigortalı araç sürücüsünün kusuru oranında ve poliçe limiti ile sınırlı olduğunu, vefat edenlerin davacıların dışındaki mirasçılarının destek paylarının zarar hesabında dikkate alınması gerektiğini, davacıların destek olgusunu ispatla yükümlü olduklarını, davacılara yapılan ödeme varsa belirlenecek tazminattan mahsubu gerektiğini beyanla, davanın reddine karar verilmesini istemiştir.
 
@@ -90,6 +98,8 @@ Bu çerçevede yapılan incelemede, hükme esas aktüer raporunun Yargıtay'ın 
 
 ## İstanbul BAM 13. HD 2025/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131787400)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 27/06/2018 tarih ve 2017/215 Esas - 2018/780 Karar sayılı kararında; "Uyuşmazlığın; davacı şirket çalışanı tarafından dava dışı 3. kişilere verilen zarar nedeni ile ödenen tazminatın taraflar arasında tanzim edilen 3. Şahıs Mali Mesuliyet Sigorta Poliçesi kapsamında rücuen tazmini istemine ilişkin başlatılan itirazın iptali istemine ilişkin olup hasarın teminat kapsamında kalıp kalmadığının belirlenmesi noktasında toplanmaktadır.
 
 …
@@ -100,6 +110,8 @@ sonucunu doğurmayacağı, mahkemece bu gerekçelerle davanın reddine karar ver
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133665000)
 
 Davacı vekili, 02.06.2013 tarihinde davalı ...'ın işleteni olduğu, davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı, davalı ...'ın idaresindeki ... plakalı aracın ters yöne girdiği yolda protesto gösterileri nedeniyle yoğun ve kalabalık toplulukların bulunmasına rağmen ilerlediğini, geri geri geldiği sırada davacıya çarptığını, davacının kafasının üzerinden geçerek ağır şekilde yaralanmasına neden olduğunu, davalı ... hakkında Ankara 2.
 
@@ -124,6 +136,8 @@ Davalı ... Sigorta AŞ, kazaya neden olan ... plakalı aracın zorunlu mali sor
 
 ## Ankara BAM 35. HD 2025/406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130489600)
+
 Davacı vekili dava dilekçesinde; 07/05/2016 tarihinde davalı sigorta şirketine ZMSS poliçesi ile sigortalı aracın, davacının kullandığı araca çarpması sonucu gerçekleşen trafik kazasında davacının yaralanarak malul kaldığını, zararın karşılanması için sigorta şirketine başvuru yapıldığını, bir kısım ödeme alındığını ancak zararlarının tamamen karşılanmadığını belirterek ve fazlaya ilişkin haklarını saklı tutarak şimdilik; geçici işgücü kaybı için 30,00 TL, kalıcı işgücü kaybı için 30,00 TL, tedavi gideri 20,00 TL ve bakım-bakıcı gideri için 20,00 TL olmak üzere toplam 100,00 TL’nin kaza tarihinden, aksi halde davalı yanın kısmi ödeme tarihinden itibaren avans faizi ile birlikte tahsiline karar verilmesini talep etmiş, talep artırım dilekçesi ile geçici işgöremezlik tazminatı talebini 33.147,80-TL, daimi işgöremezlik tazminatı talebini 62.633,30-TL geçici bakıcı gideri tazminatı talebini 3.705,75-TL, SGK tarafından karşılanmayan tedavi gideri talebini ise 9.216,82-TL olarak artırmış, BAM kaldırma kararı sonrası davacı vekili tarafından sunulan 02.05.2024 tarihli ıslah dilekçesi ile dava değeri daimi işgöremezlik tazminatı için 284.467,85-TL olarak artırılmıştır.
 
 Davalı vekili cevap dilekçesinde; kazaya karışan aracın davalı şirket nezdinde kaza tarihini kapsar şekilde sigortalı olduğunu, sorumluluklarının sigortalının kusuru ve poliçe limiti ile sınırlı olduğunu, maluliyet ve kusur tespitinin Adli Tıp Kurumunca yapılması gerektiğini, davalı şirketin davacıya 23/03/2017 tarihinde 25.532,15 TL ödeme yaptığını belirterek, davanın reddine karar verilmesini talep etmiştir.
@@ -144,6 +158,8 @@ Dosya kapsamına, toplanan delillere ve mahkeme kararının gerekçesine göre, 
 yapılan ödemelerin güncellenerek hesaplanan tazminattan düşülmesinde bir isabetsizlik bulunmamasına, buna göre davalı sigorta şirketi tarafından davacıya 23.03.2017 tarihinde 25.532,15 TL ödeme yapıldığı, yapılan ödemenin yeterli olmadığı, ödeme ile ölüm ve sakatlanma poliçe limitinden 284.467,85 TL kaldığı, TRH 2010 yaşam tablosu ve progresif rant tekniği ile yapılan hesaplamaya göre; davacının talep edebileceği geçici iş göremezlik tazminatının 22.025,92 TL, geçici bakıcı tazminatının 3.705,75 TL, sürekli iş göremezlik tazminatının 641.062,53 TL olduğunun belirlenmesine, sigortalı aracın ticari mahiyette olması nazara alındığında mahkemece hükmedilen tazminata avans faizi işletilmesinde bir isabetsizlik bulunmamasına göre istinaf eden davacı vekilinin bu yönlere ilişkin istinaf taleplerinin yerinde olmadığı anlaşılmıştır.
 
 ## Ankara BAM 26. HD 2025/392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133650800)
 
 Davacı vekili dava dilekçesinde özetle; 23.01.2018 tarihinde, davalı şirkete zorunlu mali sorumluluk sigorta poliçesi ile sigortalı aracın, yaya konumundaki davacıya çarparak yaralanmasına ve malul kalmasına neden olduğunu belirterek belirsiz alacak davası olarak 400,00 TL geçici iş gücü kaybı, 100,00 TL geçici bakıcı gideri, 5.500,00 TL sürekli iş gücü kaybı tazminatının temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesi ile maddi tazminat tutarını geçici ve sürekli iş gücü kaybı tazminatı için 294.162,00 TL’ye yükseltmiştir.
 
@@ -168,6 +184,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu’nun 353/1.b-
 
 ## Ankara BAM 26. HD 2025/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133408300)
+
 Davacı vekili, 25.07.2018 tarihinde davalı ...’e ait olup davalı ... idaresindeki davalı ... Sigorta AŞ’ye zorunlu mali sorumluluk sigortası ile, davalı ...Sigorta AŞ’ye ihtiyari mali sorumluluk sigortası ile sigortalı olan ... plakalı araç ile davalı ...’ye ait olup davalı ...’nün idaresindeki ... plakalı araçların çarpışması sonucunda meydana gelen kazada davacıya ait park halindeki ... plakalı araçların hasar gördüğünü, kazanın meydana gelmesinde davalı sürücülerin kusurlu olduğunu, meydana gelen hasar nedeniyle davalı ...
 
 …
@@ -183,6 +201,8 @@ Mahkemece, davanın trafik kazasından kaynaklanan araç hasar bedeli ve değer 
 Davalı ...Sigorta AŞ yönünden ise davalı sigorta şirketi kazaya karışan ... plakalı aracın ihtiyari mali sorumluluk sigortacısı olup sorumluluğu zorunlu mali sorumluluk sigortasının teminat limitleri üzerinde kalan zarar miktarı ve poliçesinde yazılı teminat ile sınırlıdır. Dosya içerisinde bulunan poliçede maddi hasarlar için teminat limitinin 25.000,00TL olduğu anlaşılmakla davacı vekilinin 18.11.2020 tarihli dilekçesi ile talep edilen 132.547,60 TL gözetildiğinde davacının zararının zorunlu mali sorumluluk sigortası teminat limitlerinin aştığı anlaşılmakla talep edilen zarar miktarına göre ihtiyari mali sorumluluk sigortası teminat limitinin tamamından sorumlu olduğundan davalı ...Sigorta AŞ vekilinin istinaf sebepleri de yerinde görülmemiştir.
 
 ## Ankara BAM 35. HD 2025/324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124246400)
 
 Davacı vekili dava dilekçesinde; 20.03.2022 tarihinde müvekkili Şirkete ait ... plakalı aracın sürücü ... tarafından kullanılırken ... plakalı araç sürücüsü ...'ün kontrolsüz şekilde yan yoldan çıkması ve ana yolda ilerleyen müvekkili Şirketin aracına çarpması sonucunda maddi hasarlı trafik kazası meydana geldiğini, davalının %100 kusurlu olduğunu belirterek, fazlaya ve ıslaha ilişkin tüm hakları saklı kalmak kaydıyla şimdilik araçta oluşan 500 TL değer kaybının davalılardan kaza tarihinden itibaren işleyecek reeskont faiziyle beraber müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini 19.200TL’ye yükseltmiştir.
 

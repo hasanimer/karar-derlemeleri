@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/2294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848014100)
+
 Oysa davanın, KTK'nın 111. maddesinde düzenlenen hak düşürücü süre de açıldığı anlaşıldığından Mahkemece; aktüerya bilirkişisinden ek rapor alınarak ödeme tarihi itibariyle yapılan ödemenin yetersiz olup olmadığının belirlenmesi amacı ile ödeme tarihi verileri dikkate alınarak yapılacak hesaplama sonucu bulunacak tutar ile ödeme miktarının karşılaştırılarak, ödemenin yeterli bulunması halinde ibra nedeni ile davanın reddine karar verilmesi; ödeme yetersiz ise davalının davadan önce ödediği bedelin, ödemenin yapıldığı tarih ile zarar hesabının yapıldığı tarih arasında işleyen yasal faiz hesaplanarak güncellenmesi ve güncellenmiş miktarın, tazminat miktarından mahsup edilmesi suretiyle sonucuna göre usuli kazanılmış haklarda gözetilerek karar vermek gerekirken eksik inceleme ile karar verilmiş olması doğru olmamıştır. Manevi tazminatın kapsamını belirleme biçimi ve tazminattan yapılacak indirimler ve sıralaması TBK 51 ve 52. (818 Sayılı BK 43-44 mad) maddelerinde düzenlenmiştir. TBK 51. maddesine(BK 43. mad.) göre hâkim, tazminatın kapsamını ve ödenme biçimini, durumun gereğini ve özellikle kusurun ağırlığını göz önüne alarak belirleyecektir.
 Hakim tarafların kusur durumunu dikkate alarak tazminatın kapsamını belirledikten sonra Yargıtay kararlarında yerleşmiş olduğu üzere tazminattan müterafik kusur indirimi yapılarak nihai zarar ve ödenmesi gereken tazminat belirlenecek, son olarak da davadan önce yapılan ödemenin güncellenen değeri düşülecektir. İlgili kanun maddeleri incelendiğinde,davalı tarafından yapılan ödemeler tazminatı belirlemede bir indirim nedeni olarak gösterilmediği gibi, Yargıtay uygulamaları ile artık yerleşik hale geldiği üzere borcu söndüren bir nitelik taşımaktadır.Somut olayda; davacıya, davadan önce davalı tarafından kısmi ödeme yapılmıştır. Mahkemece hesaplanan tazminattan, davadan önceki ödeme güncellenerek düşülmüş, bundan sonra da müterafik kusur ve hatır taşıması indirimi yapılarak tazminata hükmedilmiştir. Yukarıdaki açıklamalar ışığında hesaplanan tazminattan önce müterafik kusur ve hatır taşıması indirimi yapılıp, daha sonra güncellenen ödemenin düşülmesi gerektiğinden davalı vekili istinaf itirazları yerindedir (Yargıtay 4.
 
@@ -30,6 +32,8 @@ Hakim tarafların kusur durumunu dikkate alarak tazminatın kapsamını belirled
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2022/2277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847056100)
 
 İlk derece mahkemesince; davanın ıslah edilmiş hali ile kısmen kabulüne, 5.648,04 TL geçici iş göremezlik, 21.072,91 TL sürekli iş göremezlik, 1.569,38 TL bakıcı gideri ve 200 TL sair tedavi gideri olmak üzere toplam 28.490,33 TL'nin 14/05/2014 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiştir.Karara karşı davalı vekili, dosya kapsamındaki farklı kusur raporlarında davacının kazanın meydana gelmesinde % 100 asli ve tam kusurlu olduğu ve % 25 oranında kusurlu olduğu tespit edildiğini, kusur raporları arasındaki çelişki giderilmeden karar verildiğini, davacının maluliyetine neden olan arazlar nazara alındığında, seyahat esnasında kask/koruyucu elbise/dizlik kullanılmamasının bu zararın meydana gelmesine/zararın artmasına (dizde araz) sebebiyet verdiğini, davacının kask ve koruyucu elbise kullanmadığının kaza tespit tutanağında da tespit edildiğini, bu nedenle tazminattan müterafik kusur indirimi yapılması gerektiğini, davacıya SGK tarafından ödeme yapılıp yapılmadığının araştırılmadığını, bakıcı gideri tazminat hesabının brüt ücret üzerinden değerlendirilebilmesi için fiilen bakıcı
 tutulduğunun ve SGK priminin yatırıldığının ispat edilmesi gerektiğini aksi halde davacıya aile içinde bakıldığı kabul edilerek net ücret üzerinden hesap yapılması gerektiğini belirterek istinaf başvurusunda bulunmuştur. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir. Dosya kapsamından, 15/10/2013 tarihinde zorunlu mali sorumluluk sigortası poliçesi bulunmayan ... plakalı otomobil ile davacının yönetimindeki ... plakalı motosikletin karıştığı kaza sonucu davacının yaralandığı anlaşılmıştır. 1-Kusura yönelik istinaf itirazının incelenmesi; İlk derece mahkemesince hükme esas alınan 24/12/2018 tarihli bilirkişi kurulu raporunda, kazanın oluşumunda dava dışı sürücü ... 'ın % 75 oranında, davacı ...'in ise %25 oranında kusurlu olduğu tespit edilmiştir.
@@ -40,6 +44,8 @@ Mahkemece ATK'dan alınan maluliyet raporuna göre davacı motosiklet sürücüs
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Gaziantep BAM 17. HD 2022/2273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838180900)
 
 Davalı .... vekili cevap dilekçesinde; müvekkilinin bakıcı gideri yönünden hukuksal bir sorumluluğunun bulunmadığını, davacı asilin bakıcı veya tedaviye bağlı sair harcamaları, sigorta şirketleri ve ..... tarafından karşılanması gerektiğini, açılan davanın haksız ve hukuka aykırı olduğunu belirterek müvekkili aleyhine açılan davanın reddine karar verilmesini talep etmiştir.
 
@@ -61,6 +67,8 @@ Davacı vekili ile davalı ..... vekilinin istinaf başvurusunun HMK 353/1-b-1 m
 
 ## İstanbul BAM 9. HD 2022/2233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845533000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -80,6 +88,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2022/2198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846877300)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -93,6 +103,8 @@ KARAR: Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kan
 
 ## İstanbul BAM 9. HD 2022/2104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841698400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -104,6 +116,8 @@ Eksik belge ile müraacat yapılmış olsa dahi başvuru koşulunun yerine geldi
 A- Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/2006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838301600)
 
 Dava yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -121,6 +135,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A-Davacı vekilinin ve Dav
 
 ## İstanbul BAM 8. HD 2022/1994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850353500)
+
 355 gereğince istinaf edenin sıfatı, istinaf neden ve gerekçeleri ile kamu düzeni ile ilgili hususlarla sınırlı olarak yapılan incelemede; Dava, trafik kazası nedeniyle doğan destekten yoksun kalma tazminatı talebine ilişkindir. (1) Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde söz konusu olan müterafik kusur 6098 sayılı TBK’nın 52. maddesinde düzenlenmiştir. Mağdurun kusurunun zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması söz konusu olabileceği gibi, belirlenen kusura göre zarar ve ziyandan indirim yapılmasını da gerektirebilir.
 Müterafik kusura ilişkin savunma bir def’i olmadığından, mahkemece bu yönde bir savunma olmasa dahi resen araştırılması ve tartışılması gerekmektedir.Yolcunun istiap haddi aşılarak seyahat etmesi sürüş ve trafik akışı kusurlarından olmayıp, hakim tarafından tazminattan indirim sebebi olarak kabul edilecek hususlardandır.Somut olayda; kazaya karışan aracın 1998 model ... marka otomobil olduğu, kaza tespit tutanağına göre kazanın sürücünün direksiyon hakimiyetini kaybederek yolun sağında bulunan ... inşaat girişindeki mıcıra girip savrulması sonucu, yol platform bitişiğindeki 50 cm yüksekliğindeki beton duvara sağ yanından çarpması ile meydana geldiği, aracın azami yolcu kapasitesinin 5 kişi olmasına rağmen kaza anında araçta üçü çocuk, biri bebek ve dördü yetişkin olmak üzere sürücü dahil 8 kişi olduğu, kaza neticesinde 3 kişinin vefat ettiği, diğer kişilerin yaralandığı meydana gelen olayda istiap haddinin aşıldığının kabulü gerekmektedir.
 Bu durumda, mahkemece davalının bu yöndeki itirazının kabul edilerek %20 oranında müterafik kusur indirimi yapılması gerekirken, bu hususun gözetilmemiş olması doğru görülmemiştir.(2) Hatır taşımaları bir menfaat karşılığı olmadığı için, bu gibi taşımalarda tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay İçtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır.
@@ -130,6 +146,8 @@ Bu durumda, mahkemece davalının bu yöndeki itirazının kabul edilerek %20 or
 HÜKÜM / Gerekçe uyarınca;1-Davalı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 9. Asliye Ticaret Mahkemesi'nin 12/02/2020 tarih ve 2016/19 Esas 2020/126 Karar sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/1972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826669300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -143,6 +161,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 9. HD 2022/1958 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830797600)
+
 KTK'nın 111. maddesinde belirtildiği şekilde fahiş bir fark olup olmadığının bu şekilde değerlendirilmesi, şayet ödenmesi gereken tazminat miktarı ile ödenmiş olan miktar arasında fahiş fark olduğu saptanırsa, şimdiki gibi tazminat tutarından davalı tarafından yapılan ödemelerin güncellenerek düşülmesi sonucunda oluşacak duruma göre davanın esası hakkında bir karar verilmesi, ... SGK'dan davacıya rücuya tabi gelir bağlanıp bağlanmadığının araştırılması, ... davacılar yararına uygun miktarda manevi tazminata hükmedilmesi" gerektiği gerekçesiyle kararın kaldırılmasına karar verilmiş, belirsiz alacak, desteğin ücreti, kusur ve müterafik kusura ilişkin istinaf taleplerinin ise reddine karar verilmiştir. İlk Derece Mahkemesince Dairemiz kaldırma kararı doğrultusunda eksik hususlar giderilerek aktüerya bilirkişisinden rapor alınarak yazılı şekilde maddi ve manevi tazminata hükmedilmiştir.
 İlk Derece Mahkemesince verilen ilk karara karşı davalı ... vekilince kusurun hatalı belirlendiği, müteveffanın müterafik kusuru bulunduğu belirtilerek istinaf yasa yoluna başvurulmadığından davacı lehine usuli kazanılmış hak oluşmuş olması nedeniyle bu hususlara değinen istinaf talepleri yerinde görülmemiştir. Davalı ... Nak. ve Tic. Ltd. Şti. vekilinin kusura ilişkin istinaf talebinin ise Dairemizin 17/12/2020 tarih, 2018/ 4405 Esas ve 2020/4136 Karar sayılı kararı ile incelenerek karara bağlandığı, bu karar ile "Mahkemece alınan kusur bilirkişi raporuna göre davalı sürücü % 25, müteveffanın ise %75 oranında kusurlu olduğu, aynı olay nedeniyle ceza yargılamasının yapıldığı Büyükçekmece 2. Asliye Ceza Mahkemesinin 2014/247 esas sayılı dosyasında ATK'dan aldırılan 05/09/2014 tarihli kusur raporunda kazanın meydan gelmesinde davalı sürücü tali, müteveffanın ise asli kusurlu olduğunun tespit edildiği görülmektedir. Bu durumda Mahkemece aldırılan kusur raporu ile ceza yargılaması sırasında alınan kusur raporlarının birbiriyle örtüştüğü ve olayın oluşuna uygun düştüğü nazara alındığında kusura;
 Trafik kaza tespit tutanağında sürücü desteğin kask takıp takmadığı tespit edilemedi (7) işaretlenmiş ise de olayla ilgili Büyükçekmece C.
@@ -154,6 +174,8 @@ Başsavcılığınca yürütülen ceza soruşturmasında 2014/1554 sayılı Eman
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1- Davalı ... Nakliyat ve Tic. Ltd. Şti. vekili ile davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2022/1925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859657500)
 
 İlk Derece Mahkemesince; "Davacının 31/12/2015 tarihinde meydana gelen, içerisinde yolcu olarak bulunduğu otobüsün karıştığı trafik kazası nedeniyle yaralandığı sabittir. Meydana gelen kazada, bilirkişi raporu dahilinde % 60 oranında kusurlu bulunan otobüsün sigortacısı konumundaki davalı ...
 

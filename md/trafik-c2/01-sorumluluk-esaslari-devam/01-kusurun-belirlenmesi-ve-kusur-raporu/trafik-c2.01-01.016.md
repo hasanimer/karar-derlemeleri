@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2012/8005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794860900)
+
 Davalı ... Sigorta vekili, kazanın karayolunda değil, şantiyede meydana geldiğinden ... teminatı dışında olduğunu belirterek davanın reddini savunmuştur.
 
 …
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı ... Sigorta vekilinin temyiz it
 
 ## Yargıtay 17. HD 2012/7008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806884300)
+
 Davacılar vekili, davalı tarafa ZMSS ile sigortalı aracı kullanan davacıların desteği sürücünün yola çıkan sahipsiz ata çarptıktan sonra takla attığını ve meydana gelen kazada öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı anne için 500 TL, eş ... için 2.000 TL, diğer davacı çocuklar için 1.000'er TL den toplam 6.500 TL destekten yoksun kalma tazminatının temerrüt tarihi olan 9.1.2008 tarihinden itibaren işleyecek reeskont faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.Davacılar vekili ıslah ile maddi tazminat talebi miktarı toplamını bilirkişi raporu doğrultusunda davacı eş için 57.500 TL ye yükseltmiştir.
 
 Davalı ... şirketi vekili, davanın reddini savunmuştur.
@@ -49,6 +53,8 @@ Yukarıda açıklanan ilkeler ışığında davacılar, davalı trafik sigortas�
 SONUÇ:Yukarıda 1 numaralı bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2012/6724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638015900)
 
 Dava, itirazın iptali, takibin devamı ve icra inkar tazminatı istemine ilişkindir.
 
@@ -66,6 +72,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/6121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807458100)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araca, davalıların malik ve sürücüsü olduğu aracın çarpması sonucu hasarlandığını belirterek sigortalıya ödenen 12.216.00 TL'nın, davalı tarafın 6/8 kusur oranına isabet eden kısmından trafik sigortasından tahsil edilen 5.000.00 TL’nın mahsubu ile kalan 4.162.00 TL’nın faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı Elliüçüncü Uluslararası Kaynaşlı Mot. Taş.
@@ -81,6 +89,8 @@ Hükme esas alınan bilirkişi raporlarında, sigortalı araçtaki toplam zarar 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davalılar vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/5279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788144100)
 
 Davacı vekili müvekkili şirkete kasko sigortalı araçta meydana gelen 55.650 TL hasar bedelinin sigortalıya ödendiğini, davalı taraf aracının trafik sigortasından 4.000 TL tahsil edildiğini davalı sürücünün kaza tesbit tutanağına göre %80 oranında kusurlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 40.520 TL.nın ödeme tarihinden işleyecek reeskont faizi ile davalılardan tahsilini talep etmiş; 10.6.2009 tarihli ıslah dilekçesi ile talebini 11.130 TL daha artırarak toplam 51.650 TL.nın davalılardan tahsilini istemiştir.
 
@@ -100,6 +110,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... ile ... vekili
 
 ## Yargıtay 4. HD 2012/4627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490505800)
+
 Dava, trafik kazası nedeni ile yaralanmadan dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
 
 …
@@ -118,6 +130,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/4595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787759000)
+
 Davacı vekili, davalı taraf aracının müvekkiline ait araca çarparak hasarlandığını, aracın pert olduğunu, davalı sürücünün olayda tamamen kusurlu olduğunu belirterek 21.000 TL tazminatın kaza tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
 Davalı ... vekili kusuru kabul etmediğini belirterek davanın reddini savunmuştur.
@@ -135,6 +149,8 @@ Bu durumda mahkemece, davalıların kusur oranına göre ödemeleri gereken 10.2
 SONUÇ:Yukarıda açıklanan nedenlerle davalılar ... vekili ile ... vekilinin temyiz itirazının kabulü ile hükmün davalılar lehine BOZULMASINA …
 
 ## Yargıtay 4. HD 2011/9245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000614100)
 
 Dava, trafik kazası sonucu desteğin ölümü nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
 
@@ -164,6 +180,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bu boz
 
 ## Yargıtay 21. HD 2011/6322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823047400)
+
 Davacı, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
 …
@@ -179,6 +197,8 @@ Oysa hükme dayanak alınan 28.05.2008 tarihli kusur raporunda İş Kanununun 77
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/5934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791549500)
 
 Davacı, davalı taraf aracının, kendisine ait araca çarparak hasarlandığını, sürücünün olayda tamamen kusurlu olduğunu, davalı sürücünün alaycı ve pervasız tavırlarının kendisini son derece üzdüğünü ve manevi çöküntü yarattığını belirterek araçta meydana gelen 5.000 TL değer kaybı, 2.500 TL manevi tazminat ve 402,94 TL tesbit masrafı olmak üzere toplam 7.902,94 TL'nin dava tarihinden işleyecek faizi ile davalılardan tahsilini talep etmiştir.
 
@@ -198,6 +218,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı şirket vekilinin
 
 ## Yargıtay 11. HD 2011/3625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018208400)
+
 Davacı vekili, müvekkiline sağlık sigorta poliçesi ile sigortalı dava dışı ...’in, davalılardan sigorta şirketinin trafik sigortacısı diğer davalının maliki olduğu araç sürücüsünün tamamen kusurlu olarak kazaya sebebiyet vermesi sonucu yaralandığını, kaza sonrası ... için yapılan tedavi giderlerinin ödendiğini ileri sürerek, 43.505,64 TL'nın temerrüt faiziyle tahsiline karar verilmesini istemiştir.
 
 …
@@ -213,6 +235,8 @@ Bu durumda, mahkemece yapılacak iş, KTK’nun 109. maddesinde yazılı iki yı
 SONUÇ: Yukarıda açıklanan nedenlerle, davalılardan Ergo İsviçre Sigorta A.Ş. vekilinin temyiz itirazlarının kabulü ile kararın bu davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/3066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791884600)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı aracın davalıya ait büyükbaş hayvana çarptığını, araçta meydana gelen 16.002,13 TL. hasar bedelinin sigortalıya ödendiğini, davalının 6/8 kusuru oranına isabet eden tazminatın tahsili için yapılan icra takibine davalının itiraz ettiğini belirterek itirazın iptaline takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -230,6 +254,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2011/3012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540499200)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araca, davalının malik/sürücüsü olduğu aracın çarpması sonucu hasarlandığını belirterek, sigortalıya ödenen 15.632.00 TL’nın, davalının %50 kusur oranına isabet eden kısmından, trafik sigortası ödemesinin mahsubu ile kalan 2.000.00 TL’nın, ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı, duruşmaya gelmemiş ve davaya cevap vermemiştir.
@@ -245,6 +271,8 @@ Bu durumda mahkemece, yukarıdaki açıklamalar çerçevesinde, tehlikelerin eş
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 21. HD 2011/1467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824070400)
 
 Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -265,6 +293,8 @@ SONUÇ : Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2011/521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822576700)
+
 Davacı, murusinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
 …
@@ -281,6 +311,8 @@ SONUÇ : Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2010/16304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542428900)
+
 Dava; itirazın iptali, takibin devamı ve icra inkar tazminatı istemine ilişkindir.
 
 …
@@ -296,6 +328,8 @@ Diğer taraftan, dava dosyası içerisinde kazanın oluşumuna ilişkin kaza tes
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2010/6403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825019400)
 
 Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -315,6 +349,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/3278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507361800)
+
 Davacı vekili, müvekkiline kasko sigortalı ... plakalı aracın, davalının maliki olduğu ... plakalı aracın çarpması sonucu hasarlandığını belirterek, davalının trafik sigortasından alınacak 5.750,00 TL düşüldükten sonra kalan miktarın tahsili için yaptıkları icra takibine vaki itirazın iptaline ve takibin devamına karar verilmesini istemiştir.
 
 Davalı, kusura ve hasara itiraz ederek davanın reddini savunmuştur.
@@ -329,6 +365,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyi
 
 ## Yargıtay 17. HD 2010/2605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793120400)
+
 Dava trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -341,6 +379,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme istemi
 
 ## Yargıtay 9. HD 2010/1448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571862900)
+
 Somut olayda; Davacı işçi, davalı işyerinde şoför olarak çalışmaktadır. 24.10.2005 tarihinde meydana gelen maddi hasarlı trafik kazası ile ilgili olarak kusuru ve meydana gelen hasar miktarını yargılama sürecinde kabul etmemiştir. Kusur ve zarar miktarının belirlenmesi yönünden mahkemece bir araştırma ve inceleme de yapılmamıştır. İşverence İş Kanunun 25/ll-i maddesine dayanılarak yapılan feshin haklı nedene dayanıp dayanmadığının tespiti gerekir. Davacının olaydaki kusur durumu ile meydana gelen maddi zararın davacının kusur oranına isabet eden miktarın, 30 günlük ücreti tutarını geçip geçmediği belirlenmelidir.
 
 …
@@ -348,6 +388,8 @@ Somut olayda; Davacı işçi, davalı işyerinde şoför olarak çalışmaktadı
 SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/9071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871051600)
 
 Davacı vekili dava dilekçesinde, müvekkili şirkete kasko sigortalı araç ile davalının malik (işleteni) olduğu aracın sürücüsünün tam kusuru ile karıştığı trafik kazası sonucu sigortalı aracın hasara uğradığını, sigortalısına ödediği 14.400.00 YTL’nın rücuen tahsili için başlatılan ilamsız icra takibinin davalının itirazı üzerine durduğunu belirterek, itirazın iptaliyle takibin devamına karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2024/409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019203600)
+
 Davacı vekili dava dilekçesinde; davacı kuruluşa ait belediye otobüsünün, 18.08.2021 tarihinde seyir halinde iken davalı Kuruma ait “rögar kapağının” açılarak araca çarpması sonucunda, otobüste maddi hasar meydana geldiğini, trafik kazası tespit tutanağında belirtildiği üzere kazanın meydana gelmesinde davalı tarafın kusurlu olduğunu, meydana gelen kaza sonucu davacıya ait otobüste maddi hasar oluştuğu gibi otobüsün bir süre servis dışı kalması sonucu gelir yoksunluğuna da uğranıldığını, maddi hasar ve gelir yoksunluğu zararından dolayı toplam 17.276,92 TL alacağın tahsili için Ankara 32.
 
 …
@@ -38,6 +40,8 @@ Buna göre; dosya kapsamına, kararın dayandığı delillerle, yasaya uygun ger
 "Karayolunun yapımı, bakımı, işletilmesi ile görevli ve sorumlu bütün kuruluşlar, karayolu yapısını, trafik güvenliğini sağlayacak durumda bulundurmakla yükümlüdür." hükmüne göre davalının %100 oranında kusurlu olduğunun kabul edilmiş olmasında isabetsizlik bulunmamasına, alınan kusur ve hasar raporunun da karar vermeye elverişli olmasına, araçtaki hasara ilişkin tutanak ile Kaza Tespit Tutanağındaki tespitlerin birbiri ile uyumlu olmasına, yapılan hesaplamanın Yargıtay tarafından benimsenen hesaplama yöntemleri ile uyumlu olmasına, davacı tarafından yapılan onarım işçilik bedellerinin pişyasa koşullarına uygun olduğunun bilirkişi tarafından değerlendirilmiş olmasına göre; davalı vekilinin aşağıdaki bendin kapsamı dışındaki tüm istinaf sebepleri yerinde görülmemiştir.
 
 ## Ankara BAM 26. HD 2024/375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012906300)
 
 Davacı vekili, 30.06.2012 tarihinde davalıların sürücüsü, işleteni ve zorunlu mali mesuliyet sigortacısı olduğu otobüsün, trenle çarpışması sonucu meydana gelen kazada, trende teşkil memuru olarak görev yapan davacının yaralandığını, sağ ayağının kesildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla davacının kaza tarihinden itibaren protez uygulanması sebebi ile yapmış olduğu toplam 17.131,75 TL protez tedavi giderinin ödeme tarihlerinden itibaren işleyecek avans faizi ile birlikte, davacının yaşam süresi boyunca her 5 yılda bir rutin olarak ileride değişecek banyo protezi de dahil olmak üzere tüm protez bedellerinin tazmini için şimdilik 1.000 TL tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 17.06.2021 tarihli dilekçesiyle HMK.m.180 uyarınca davayı tamamen ıslah ettiklerini belirterek ileride değişecek protez bedellerine yönelik talebi için açtığı davayı belirsiz alacak davasına dönüştürdüğünü beyan etmiş, davacının kaza tarihinden itibaren protez uygulaması sebebi ile yapmış olduğu toplam 17.131,75 TL protez tedavi giderinin ödeme tarihlerinden (600,00 TL'si için 25.01.2013, 4.750,00 TL'si için 10.05.2014, 6.000,00
 TL'si için 04.06.2016 ve 5.781,75 TL'si için 14.05.2018) itibaren işleyecek avans faizi ile birlikte davalılar...Sigorta AŞ, ...
@@ -89,6 +93,8 @@ Bilirkişi ve ek rapor arasındaki değer kaybı farkının aracın kaza tarihi 
 
 ## Ankara BAM 26. HD 2024/349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012906900)
+
 Davalı, davaya karşı cevap dilekçesi vermemiştir.
 
 …
@@ -107,6 +113,8 @@ Türk Borçlar Kanunu'nun müteselsil borçluluk ve dış ilişki de borçlular�
 Somut olay yukarıda açıklanan Kanun hükümleri ve ilkeler doğrultusunda değerlendirildiğinde, 18/03/2018 tarihinde kaza tespit tutanağına göre davacı ... şirketine zorunlu mali sorumluluk sigortası ile sigortalı olan ve dava dışı sürücü idaresindeki ... plakalı motosikletin kavşağa geldiği sırada dava dışı sürücünün idaresinde olan ... plakalı araç ile çarpışması sonucunda trafik kazası meydana geldiği ve kazada sigortalı motosiklette yolcu olarak bulunan davalının yaralandığı, davacı ... şirketi tarafından davalıya yapılan ödemenin kusur durumunun değişmesi nedeniyle rücu koşulları bulunduğu belirtilerek davalı hakkında Ankara 6. İcra Müdürlüğünün 2019/14129 Esas sayılı dosyasında başlatılan takibe davalının haksız olarak itiraz ettiği belirtilerek itirazın iptali talebiyle eldeki davanın açıldığı, mahkemece itirazın iptali talebine konu takip dosyası getirtilip incelenmediği gibi trafik kazasında yaralanan davalı ...'nın davacı ... şirketine zorunlu mali sorumluluk sigortası ile sigortalı motosiklette yolcu olup kazada zarar gören konumunda olduğu müteselsil sorumluluğa ilişkin ilkelere uygun olarak değerlendirme yapılmadan karar verildiği anlaşılmıştır.
 
 ## Ankara BAM 26. HD 2024/344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012393500)
 
 Davacı vekili, 03.07.2020 tarihinde davalı ... idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracı ile seyir halinde iken direksiyon hakimiyetini kaybederek önce dava dışı kişi idaresindeki ... plakalı araca çarptığını, davacının ise idaresinde bulunan ... plakalı aracı ile önünde meydana gelen kaza nedeniyle duramadığını ve ... plakalı araca çarptığını, kazanın meydana gelmesinde davalı ...’un asli ve tek kusurlu olduğunu, davacının kusuru bulunmadığını, davalı sigorta şirketi tarafından davacıya ait araç için belirlenen hasar tutarının araçtaki hasarı karşılar nitelikte olmadığından dolayı Ankara 5.
 
@@ -150,6 +158,8 @@ Mahkemece, davanın kısmen kabul kısmen reddi ile, 151.375,34 TL maddi tazmina
 
 ## Sakarya BAM 7. HD 2024/297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007690600)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirketçe ... adına ... plakalı aracın KTK zorunlu mali sorumluluk poliçe'si 21.02.2014-21.02.2015 arası dönemi kapsayacak şekilde tanzim edildiğini, sigortalı aracın 28.02.2014 tarihinde karıştığı kaza sebebi ile Gebze 6. İş Mahkemesi 2016/141 E. Sayılı davanın açıldığı. davalı şirkete 425 oranında kusur izafe edildiği; sigorta şirketinin zarar gören şahsa bu ilam sebebi ile ödeme yaptığı, TTK ve halefiyet ilkesine göre Gebze 4.
 
 …
@@ -170,6 +180,8 @@ Dosya arasına alınan 15/11/2021 tarihli aldırılan bilirkişi raporunda özet
 Davacının malvarlığındaki eksilme ödeme tarihinde gerçekleştiğine ve istem de bu şekilde olduğuna göre bu paraya ödeme günüden itibaren faiz yürütülmesi gerekir. (4.HD.16.10.2001, E.2001/5565 K.2001/9575,11.HD.01.02.2010 E.2008/10498 K.2010/1096, 11.HD.04.03.2004 E. 2004/1464 K. 2004/2062) asıl alacak 32.359,64 TL, faiz oranı %9,00, faiz başlangıç tarihi 17.05.2019, faiz bitiş tarihi 27.08.2019, faiz gün 102, faiz 813,87, toplam 33.173,51 TL olduğu yönünde görüş bildirildiği görülmüştür.
 
 ## Ankara BAM 26. HD 2024/275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009273200)
 
 Davacılar vekili, 15.10.2017 tarihinde davalı ... şirketine 03.01.2017 başlangıç tarihli zorunlu mali sorumluluk sigortası ile sigortalı davacıların murisi olan ...'ın 1/2 oranında sahibi ve sürücüsü olduğu ... plakalı araç ile neden olduğu tek taraflı kazada ...'in vefat ettiğinin, vefat sebebi ile müteveffanın annesi ve babası olan davacıların desteklerini kaybettiklerini, her ne kadar müteveffa söz konusu kazada kusurlu olarak tespit edilmiş ise de sürücünün kusurunun 3. kişi konumundaki destekten yoksun kalan davacılara tazminat ödemesini engellemeyeceğinin Yargıtay Hukuk Genel Kurulunun emsal ilamı ile hüküm altına alındığını ve bu hususta Yargıtay içtihatlarının mevcut olduğunu, bu durum karşısında vefat edenin anne ve babası olan davacıların tazminat talep etme haklarının bulunduğunu belirterek, belirsiz alacak davası olarak açtıkları davada fazlaya dair hakları saklı kalmak kaydıyla her bir davacı için 500,00'er TL destekten yoksun kalma tazminatının olay tarihinden itibaren işleyecek faizi ile birlikte davalı ... şirketinden tahsiline karar verilmesini istemiş, yargılama sırasında davacı ... yönünden talebini 76.406,58 TL'ye, davacı ... yönünden talebini 144.941,93 TL'ye
 artırmıştır.
@@ -192,6 +204,8 @@ bulunmadığı, davanın destekten yoksun kalma tazminatı talebine ilişkin old
 Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007562300)
 
 Davacı vekili dava dilekçesinde özetle; 03.02.2018 tarihinde, davalı sigorta şirketine ZMMS poliçesi ile sigortalı ... sevk ve idaresinde olan ... plakalı araç ile davacı sevk ve idaresindeki ... plakalı aracın çarpışması sonucu davacının ağır şekilde yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 50,00 TL geçici iş göremezlik, 100,00 TL daimi iş göremezlik tazminatı olmak üzere toplam 150,00 TL'nin temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile sürekli iş göremezlik tazminat talebini 23.467,31 TL’ye, geçici iş göremezlik tazminat talebini 3.264,55 TL TL’ye yükseltmiştir.
 

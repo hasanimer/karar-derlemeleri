@@ -36,6 +36,8 @@ Taraf vekilleri ile davalı ...’ın istinaf isteminin KABULÜNE, kararın 6100
 
 ## İstanbul BAM 40. HD 2025/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128724000)
+
 Hükme esas alınan bilirkişiler tarafından, Bakırköy 5'inci Sulh Hukuk Mahkemesinin 2018/41 Değişik İş sayılı dosyasında bulunan 27/2/2018 tarihli bilirkişi raporu ile Maddi Hasarlı Trafik Kazası Tespit Tutanağı içeriği ile 5684 sayılı Sigortacılık Kanunu'nun 22'nci maddesinin 17'nci fıkrası uyarınca maddi hasarla sonuçlanan trafik kazaları için kanıt niteliğini taşıyan sigorta ekspertiz raporu da incelenerek düzenlenen 20/8/2020 tarihli raporda, KDV dahil parça ve işçilik bedelinden, orijinal parça değişiminden dolayı kıymet kazanma tenzili ve hasarlı parçaların hurda değerinin mahsubundan sonra, zarar miktarı göre, davaya konu trafik kazası nedeniyle 15.800 TL tutarında zarara uğradığı saptanan davaya konu otomobilde oluşan değer kaybının ise 1.324 TL olduğu bildirilmiş; böylece, davacıya ait otomobilde oluşan hasarın onarım bedelinin, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişiler kurulu raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı sonucuna
 varılmıştır. Ancak, HMK'nin 107'nci maddesi kapsamında belirsiz alacak davası niteliğinde açılan eldeki davada, 25/11/2020 günü sunulan bedel belirleme dilekçesinde yer verilen talep sonucunun zamanaşımına uğramadığının anlaşılması karşısında, davanın kabulüne hükmolunması gerekirken, kısmen kabulüne karar verilmesinde isabet görülmemiştir. Öte yandan, davacı vekili dava dilekçesinde hükmolunacak tazminata olay tarihinden itibaren faiz uygulanmasını talep etmiş ise de, dosyaya eklenen hasar dosyası içeriğinde yer alan davacı vekilinin zararın giderilmesine ilişkin 30/3/2018 tarihli dilekçesinin davalı ...
 
@@ -44,6 +46,8 @@ AŞ'ye hangi tarihte ulaştığı belli olmadığından, KTK'nin 99'uncu maddesi
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:I-Davacı ... vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2025/486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128738000)
 
 ATK Trafik İhtisas Dairesinin 15/1/2021 gün ve 274 sayılı raporunda, olay mahallinde karşıya geçiş eylemini gerideki kavşak giriş ve çıkışı üzerinden ya da kaza tarihi itibarıyla bulunuyorsa ön ilerideki yaya geçidi üzerinden gerçekleştirmesi gerekirken, can güvenliğini tehlikeye atacak biçimde karşıya geçmeye çalışan, yaklaşan araçların hız ve yakınlığını gerekli ve yeterli kontrolleri yapmayan, ilk geçiş hakkını güvenli biçimde duramayacak kadar yaklaşan motosiklete vermeyen davacı yaya ...'ın %80; olay mahalli yolda yönetimindeki motosikletle seyir halinde iken hızını, aracın teknik özelliği, hava ve yol durumu ile mahallin diğer koşullarına göre ayarlamayan, yolun solundan kaplamaya giren yayaya karşı ikazla birlikte etkin fren ve uygun direksiyon tedbirine başvurmayan dava dışı sürücü ...'in %20 oranında kusurlu olduğu belirtilmiş, böylece, yaya davacı ile dava dışı motosiklet sürücüsünün kaza sırasındaki konumları ve davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranlarının, yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna
 uygun olarak saptandığı sonucuna varılmış; 2918 sayılı Karayolları Trafik Kanunu'nun (KTK) 90'ıncı maddesinde yer alan "bu Kanun çerçevesinde hazırlanan genel şartlarda öngörülen usul ve esaslara tabidir" bölümündeki "bu Kanun çerçevesinde hazırlanan genel şartlarda" ibaresinin, Anayasa Mahkemesinin 7/7/2020 gün ve 2019/40 (E) - 2020/40 (K) sayılı kararıyla;
@@ -54,6 +58,8 @@ iskonto edilmesi esasına dayanan progressive rant yöntemi kullanılarak, Kanun
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## Erzurum BAM 3. HD 2025/471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151549400)
 
 Davalı vekili cevap dilekçesinde özetle; davaya bakmaya müvekkil şirketin yargı çevresinde bulunduğu İstanbul Anadolu Ticaret Mahkemesinin yetkili olduğu, bu nedenle yetkisizlikle reddine karar verilmesi gerektiğini, müvekkili şirket tarafından ödeme yapılacak iken iş bu ödemeyi beklemeden kötü niyetle olarak huzurdaki davanın açıldığını, sigortalı araç sürücüsünün müteveffanın ölümünde herhangi bir kusurunun bulunmadığını, haksız olarak açılan davanın reddini talep etmiştir.
 
@@ -75,6 +81,8 @@ Davacı vekilinin istinaf isteminin kısmen KABULÜ ile, yerel mahkeme kararın�
 
 ## Ankara BAM 26. HD 2025/447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135271400)
+
 Davacı vekili, 15.09.2020 tarihinde davalı sigorta şirketine sigortalı, davalı ... İlaç Sanayi ve Tic. AŞ'nin uzun süreli kiralayanı, dava dışı ...
 
 …
@@ -91,6 +99,8 @@ Davacı tarafından, aracın onarımda kaldığı sürede 5 günlük ulaşım gi
 Kaza 15.09.2020 tarihinde meydana gelmiş olup 18.09.2020 ila 25.09.2020 tarihleri arasında ikame araç sunulan davacının araçtan mahrum kaldığı 3 gün için 06.12.2021 tarihli ek raporda belirlenen 840,00TL ulaşım gideri (mahrumiyet bedeli) zararının tahsiline karar verilmesi gerekirken 1.680,00TL'nin tahsiline karar verilmiş olması isabetli görülmemiştir.
 
 ## İstanbul BAM 8. HD 2025/360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128484600)
 
 İstinaf nedenleri; ...'nın sorumluluğunun poliçedeki teminat limiti ve kusur oranı ile sınırlı olduğu, kaza tarihi itibariyle teminat limitinin 310.000,00-TL olduğu, Genel Şartlar sonrası bakıcı gideri ve maluliyet tazminatının tek teminat olduğu ve müvekkil kurum tarafından maluliyet tazminatı olarak ferileriyle birlikte davacı tarafa ödendiği, bakıcı gideri tazminatından müvekkili kurumun sorumluluğunun bulunmadığı, sorumluluğun SGK'ya ait olduğu, bakıcı gideri tazminatının brüt ücret üzerinden hesaplanması için bakıcı tutulduğunun ve SGK priminin yatırıldığının belgelenmesi gerektiği, eldeki dosyada bakıcı tutulduğu ve SGK priminin yatırıldığının belgelendirilmediği; SGK tarafından davacıya ödenmiş veya ödenecek rücuya tabi tazminat miktarının tespit edilerek müvekkil kurum tarafından ödenecek tazminattan düşülmesi gerekirken bunun yapılmamış olmasının hatalı olduğu; temerrüt tarihinin hatalı belirlendiği ve yasal faiz oranına hükmedilmesi gerektiği, hususlarına ilişkindir. Dava, trafik kazasına bağlı cismani zarar nedeniyle bakıcı gideri tazminat istemine ilişkindir.
 Zorunlu Mali Mesuliyet Sigorta Poliçesi Genel Şartları A.1 maddesinde “Sigortacı, poliçede tanımlanan motorlu aracın işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı, 2918 sayılı Karayolları Trafik Kanunu'na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder” şeklinde düzenlenmiştir.
@@ -141,6 +151,8 @@ Davalı .... Sigorta A.Ş. vekili cevap dilekçesinde özetle; davalı sigorta �
 
 ## İstanbul BAM 40. HD 2025/333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134329900)
+
 A.Ş. aleyhine açılan 8.000 TL talepli manevi tazminat davasının reddine, B)Karşı davacı ... tarafından karşı davalılar ...Şti., ... ve ... A.Ş. aleyhine açılan ve 5.000 TL araç hasar tazminatı, 5.000 TL değer kaybı tazminatı ve 5.000 TL araç mahrumiyet bedeli talebini içeren maddi tazminat davasının kısmen kabulü ile; a) 4.389,31 TL araç hasar tazminatının karşı davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine b) 500 TL değer kaybı tazminatının karşı davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine c)300 TL araç mahrumiyet tazminatının karşı davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine, karar verilmiştir.Davalı ...
 AŞ vekili, davacının işbu davayı ikame etmeden önce sigorta şirketine başvuru yapmadığından davanın dava şartından reddi gerektiğini, bilirkişi raporundan gerekli hususlar değerlendirilmeden eksik inceleme yapıldığını, bilirkişi raporuna yapılan itirazların mahkemece değerlendirilmediğini, kusur oranının hatalı hesaplandığını belirterek istinaf kanun yoluna başvurmuştur.6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:2918 sayılı Karayolları Trafik Kanunu'nun 97. maddesinde 6704 sayılı Kanun'un 5. maddesiyle değişiklik yapılarak, zarar görenin, dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerektiği düzenlenmiş, aynı değişiklikle sigorta kuruluşunun başvuru tarihinden itibaren en geç 15 gün içinde başvuruyu yazılı olarak cevaplamaması veya verilen cevabın talebi karşılamadığına ilişkin uyuşmazlık olması hâlinde, zarar gören dava açabileceği veya 5684 sayılı Kanun çerçevesinde tahkime başvurabileceği belirtilmiştir.
 6704 sayılı Kanun'un 26/04/2016 tarih, 29695 sayılı Resmi Gazete'de yayımlanması ile yayım tarihi olan 26/04/2016 tarihinden itibaren KTK'nın 97. maddesinde yapılan değişiklik yürürlüğe girmiştir. Sigorta kuruluşuna yazılı başvuru halinde eklenmesi gereken belgelere madde metninde açıkça yer verilmemiş;
@@ -154,6 +166,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... AŞ vekilinin i
 
 ## İzmir BAM 11. HD 2025/299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126643100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, Bodrum 4. Asliye Hukuk Mahkemesinin 2021/112 esas sayılı dosyasındaki dava değerinin 292.128,00-TL olduğu, davacı tarafça vekiline 28.898,96-TL ödendiği, ilgili makbuzun sunulduğu, vekalet ücretinin avukatlık asgari ücret tarifesinin 3. kısmı doğrultusunda dava değeri üzerinden hesaplandığı, Bodrum 4.
 
 …
@@ -163,6 +177,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... AŞ vekilinin i
 Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.1. maddesine göre sigorta sözleşmesinin konusuna ilişkin olarak sigortalının kendisine tazminat talebinde bulunulduğunu öğrendiği ya da zarar görenin doğrudan doğruya sigortacıya başvurduğu anda riziko gerçekleşmiş sayılacağı, B.3.3. maddesi gereğince sigorta tazminatının rizikonun gerçekleşmesini müteakip ve rizikoyla ilgili belgelerin sigortacıya verilmesinden sonra sigortacının edimine ilişkin araştırmaları bitince ve her hâlde rizikonun gerçekleştiğine ilişkin bildirimin yapılmasından kırkbeş gün sonra muaccel olacağı ve B.3.4. maddesi gereğince dava açılması halinde sigortacının dava sonucuna göre yargılama giderlerini ve avukatlık ücretlerini genel hükümler çerçevesinde ödemekle yükümlü olduğu ifade edilmiştir. Genel şartlardan anlaşılacağı üzere, poliçe genel şartlarında avukatlık vekalet ücreti için açıkça " dava sonucuna göre " denilmiş olması da dikkate alındığında avukatlık ücreti yönünden rizo için belierlenen muacceliyetten ari olarak, davalı ... şirketinin genel hükümler çerçevesinde ödeme yapmakla yükümlü olduğu anlaşılmaktadır.
 
 ## Adana BAM 9. HD 2025/262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118987000)
 
 Davalı vekili cevap dileçesinde özetle; dava dışı ... idaresindeki ... Plakalı aracın sigortalı araç ... plakalı araca çarparak hasarlanmasına sebebiyet verdiğini, sigortalı araç sürücüsünün meydana gelen kazada tam ve ağır kusurlu olduğunu, meydana gelen hasar nedeni ile karşı taraf araç sürücüsünün hasar tazminatının karşılandığını ve ödenen fatura tutarları miktarınında Mersin 3.
 
@@ -181,6 +197,8 @@ Davacı yan; Mersin 3.
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı; Zorunlu Mali Sorumluluk Sigortası Genel Şartları’nın B.4.a maddesinde “tam kusur”dan değil, “kasıt” veya “ağır kusur”dan söz edilmekte olduğu, ağır kusur kavramının kasta yakın bir kusurun varlığını ifade ettiği kabul edildiği, düzenlenen ATK raporu uyarınca trafik ışıklarını ihlal etmesi nedeniyle tam kusurlu sayılabileceği, ağır kusur veyahut kasıt olarak değerlendirilemeyeceği göz önünde bulundurularak rücu şartlanın oluşmadığı davanın menfi tespit davası olarak açıldığı yargılama sırasında davacı tarafından 01/11/2018 tarihinde toplam 37.640,38.TL ödeme yapıldığı, davanın istirdata dönüştüğü dolayısıyla ilk derce mahkemesi tarafından alacak hükmü kurulmasında usul ve yasaya aykırılık bulunmadığı, davalı vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## İstanbul BAM 9. HD 2025/193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116160300)
 
 Sigortası Genel Şartlarının A.5 maddesinde sayılan teminat dışında kalan hallerden olması gerekmektedir.İlkeler yukarıda anlatılan şekilde olmakla birlikte sigortalı rizikonun gerçekleştiğine dair doğru ihbar mükellefiyetini kasten yerine getirmez veya iyi niyet kurallarına açıkça aykırı şekilde sigorta teminatı dışında kalan bir hususu sanki bu oluşan riziko teminat içinde kalmış gibi ihbar edildiği somut delillerle kanıtlanırsa, ispat külfeti yer değiştirip sigortalıya geçer (HGK 10.12.1997 gün ve 1997/11-772-1043; HGK 16.12.1998 gün ve 1998/11-872-905; HGK 22.12.2010 gün ve 2010/17-655-688 sayılı ilâmları).Taraflar arasındaki Kasko Sigortası Sözleşmesi eki sayılan Kara Araçları ... Sigortası Genel Şartlarının B.1 Rizikonun Gerçekleşmesi Halinde Sigortalı ve/veya Sigorta Ettirenin Yükümlülükleri 1.4.
 Bendinde "Zorunlu haller dışında, rizikonun gerçekleştiği yer veya şeylerde bir değişiklik yapmamak, "B.3.3.3.Tazminat Hakkının Eksilmesi ve Düşmesi "Sigortalı ve/veya sigorta ettiren rizikonun gerçekleşmesi halinde yükümlülüklerini yerine getirmez ve bunun sonucu zarar miktarında bir artış olursa, sigortacının ödeyeceği tazminattan sigortalı ve/veya sigorta ettirenin kusurunun ağırlığına göre indirim yapılır. Sigorta ettiren ve/veya sigortalı rizikonun gerçekleşmesine kasten sebebiyet verir veya zarar miktarını. kasten arttırıcı eylemlerde bulunurlarsa, sigortalının bu poliçeden doğan hakları düşer. " şeklinde düzenlenmiştir.Dosya kapsamında davaya konu edilen trafik kazasına ait kaza tespit tutanağı, kaza anına ilişkin görüntü kaydı, fotoğraf, görgü tanığı bulunmamaktadır. Bu haliyle davacının Kara Araçları ...

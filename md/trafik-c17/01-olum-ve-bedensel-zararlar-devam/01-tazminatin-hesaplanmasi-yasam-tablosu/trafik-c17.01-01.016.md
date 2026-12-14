@@ -42,6 +42,8 @@ Davalı ... vekilinin istinaf itirazları yerinde görülmediğinden 6100 Sayıl
 
 ## İstanbul BAM 9. HD 2023/1721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951165000)
+
 Dava yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -54,6 +56,8 @@ Sayılı kararı gereğince davacının geliri asgari ücretten kabul edilerek, 
 A- Davalı vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2023/1715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945375700)
 
 Davalı ... vekili, cevap dilekçesinde özetle;
 Kaza tarihinin 11.12.2015 olduğunu, davanın zamanaşımı süresi içinde açılmadığını, kazanın dava dilekçesinde açıklandığı şekilde olmadığını, davalının kullandığı aracın seyir halinde olmayıp kavşakta durduğunu, duran aracın hareket etmeye başlaması ve en fazla 3-4 metre düşük hızda ilerlemesi ile birlikte davacı ile karşılaştıklarını, davacının kavşağa varmadan 5 metre önceki bölümden geçmesi gerekirken tam kavşağın içerisine, yayaların bulunmaması gereken bölüme girdiğini, davalının davacıya "seyir halinde çarpma" şeklinde ifade edilemeyecek biçimde çok yumuşak bir şekilde tams ettiğini, davacının sadece elleri ile aracın kaputuna dokunarak yere düştüğünü, bu hususu içeren cd kayıtlarının Kayseri 14 Asliye Ceza Mahkemesi'nin 2016/118 Esas sayılı dosyası içinde olduğunu, davalının kaza sonrası davacıyı kendi aracına bindirerek hastaneye götürdüğünü, davacının aynı bacağının olaydan 6 ay önce de kırıldığını ve bu sebeple malul olduğunu, dolayısı ile davacıdaki zarar ile davalının eylemi arasındaki illiyet bağının zayıf ve yok denebilecek kadar az olduğunu, kazanın oluşunda kusurun davacıya ait olduğunu, ceza dosyasındaki kusur raporunu ve oranını kabul etmediklerini, talep edilen
@@ -71,6 +75,8 @@ Hâkim, manevi tazminatın tutarını belirlerken, saldırı oluşturan eylem ve
 1-) Davacılar ve davalı ...'nin istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/1712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953824600)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -110,6 +116,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile; ilk derece mahkemesi karar�
 
 ## İstanbul BAM 8. HD 2023/1664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946057600)
+
 Dava; trafik kazası neticesinde meydana gelen bedensel zarara dayanılarak açılmış maddi tazminat isteğine ilişkindir.
 
 …
@@ -125,6 +133,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Davacı vekilinin istinaf başvur
 
 ## İstanbul BAM 8. HD 2023/1555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945535400)
+
 Asıl ve ıslahla açılan davanın kabulüne, davacı ... için 85.751,95-TL, davacı ... için 42.875,98-TL olmak üzere toplam 128.627,93-TL destekten yoksun kalma tazminatının, 16/12/2019 tarihinden itibaren işleyecek reskont faizi ile birlikte davalıdan tahsili ile davacılara verilmesine karar verilmiş, verilen karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur. Davalı vekilinin istinaf sebepleri;
 Sigortalı araç sürücüsünün %100 kusurlu olduğu iddialarının doğru olmadığı, mahkeme tarafından hiçbir inceleme yapılmaksızın ceza dosyasındaki evraklar üzerinden karar verilmesinin hatalı olduğu, davada zorunlu mali sorumluluk sigortası genel şartları ve eki olan “TRH 2010 tablosu” ve 1,8 teknik faiz uygulanması gerektiği, müvekkili tarafından davacıların hak etmiş oldukları tazminatın hesaplandığı ve kendilerine ödeme yapıldığı, yapılan ödeme ile müvekkilinin bir sorumluluğu kalmamasına rağmen aleyhe hüküm kurulmasının hatalı olduğu, mahkeme tarafından bakiye poliçe limitinin yanlış hesaplandığı, kaza tarihi itibarı ile Hazine Müsteşarlığınca belirlenmiş olan ZMMS poliçe limitleri ölüm halinde 360.000,00 TL olup davacılara yapılan 244.983,60 TL'lik ödeme çıkarıldığında bakiye poliçe limiti 115.016,40 TL kalmasına rağmen 145.016,40 TL tutarındaki bakiye teminat limiti olduğu kabul edilerek garameten hesaplama yapıldığı, kabul anlamına gelmemesi kaydıyla bir hesaplama yapılacak ise de kalan bakiye teminatı olan 115.016,40 TL üzerinden hesaplama yapılması gerekirken fazla hesaplama yapılmasının hatalı olduğu, mahkemece aleyhe bir karar verilmesi halinde dahi davacının araçta yolcu
 olduğu açıkça ortada olduğundan hatır taşıması indirimi yapılmamasının hatalı olduğu, davacılar lehine faize hükmedilmesinin hukuka aykırı olduğu, faize hükmedilecek ise bunun faiz yasal faiz olması gerektiği hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan ölüm nedeniyle destekten yoksun kalma maddi tazminatı istemine ilişkindir.
@@ -139,6 +149,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 13. Asliye Ticaret Mahk
 
 ## İstanbul BAM 8. HD 2023/1547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943159100)
+
 Derneği' nin emsal ücret yazı cevabı doğrultusunda yapılan hesaplamaya göre davacının maluliyet tazminatının 67.514,98 olduğunun tespit edildiği, davacının kask takmamış olması nedeniyle hesaplanan tazminattan müterafık kusur indirimi yapılması talep edilmiş ise de İstanbul 11. Asliye Ceza Mahkemesinin 2016/228 esas sayılı dava dosyasının incelenmesinde; davacının, olay sırasında kask taktığını beyan ettiği, sanık ... müdafiinin kaskın kazadan sonra da sağlam olması nedeniyle kaza sırasında kaskın takılmamış olduğunu ileri sürdüğü, kaza tutanağı ve dosya kapsamından, kaza mahalinde bulunan kaskın kaza sırasında takılı olmadığına ilişkin bir veri bulunmadığından; müterafık kusur indirimi yapılmadığı, davacının toplam 67.514,98-TL maddi tazminat talep etme hakkı bulunduğu, davalı ...nın, ... Yönetmeliği'nin 9/1-b maddesi uyarınca oluşan zarardan sorumlu olduğu anlaşılmakla, davanın kısmen kabulüne, davadan önce davalıya başvuruda bulunularak davalının temerrüde düşürüldüğüne ilişkin belge sunulmadığından, faiz başlangıcının dava tarihi olarak kabul edilmesine karar verilmiştir." gerekçesi ile;
 Davanın kısmen kabulü ile, 67.514,98-TL nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, verilen karara karşı davalı vekili ile dava ihbar olunan vekili tarafından istinaf yasa yoluna başvurulmuştur. Davalı ... vekilinin istinaf sebepleri; Kaza tarihi 06.12.2015 olup, 01.06.2015 tarihinde yürürlüğe giren trafik sigortası genel şartları gereğince, dava açmadan önce ilgili sigorta kuruluşuna başvuru yapılması gerekirken başvuru yapılmadan açılan davanın, dava şartı yokluğundan reddi gerekirken kabulüne karar verilmesinin hatalı olduğu, davacının daimi maluliyet durumunun tespiti adına ATK 3.
 
@@ -150,6 +162,8 @@ Müvekkili kusursuz olmasına ve bu husus ceza mahkemesince alınan raporla sabi
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 18. Asliye Ticaret Mahkemesi'nin 28/02/2020 tarih ve 2016/123 Esas 2020/163 Karar sayılı kararının HMK'nın 353/1-a/6.maddesi hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/1515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970473400)
 
 Davalı ... ... Sigorta Şirketi vekili cevap dilekçesinde; kazaya karışan ... plakalı aracın, müvekkili şirket tarafından kaza tarihini kapsar şekilde Zorunlu Mali Mesuliyet Sigortası ile sigortalandığını, zamanaşımı itirazlarının bulunduğunu, müvekkili şirket tarafından ...
 
@@ -170,6 +184,8 @@ O halde, mahkemece aktüerya bilirkişisinden ek rapor veya başka bir bilirkiş
 Davalı Sigorta vekilinin istinaf taleplerinin HMK'nın 353/1-a-6 maddesi gereğince KABULÜ ile; Ankara 7. Asliye Ticaret Mahkemesi'nin 30/09/2021 tarihli, 2018/782 Esas - 2021/603 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/1510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043751700)
 
 Hukuk Dairesinin 2022/6135 E. ve 2022/10604 K., 2021/16078 E. ve 2022/10550 K., 2021/13398 E. ve 2022/10498 K.,Yargıtay 17. Hukuk Dairesinin 2020/2598 E. ve 2021/34 K., 2019/3713 E. ve 2020/2420 K. sayılı kararları). İlk Derece Mahkemesince hükme esas alınan aktüerya bilirkişi raporunun davacı için %19 olarak belirlenen maluliyet oranı, kaza tarihindeki yaşı, Sendika tarafından bildirilen net aylık ücret kazancı esas alınarak TRH 2010 yaşam tablosuna ve progresif rant formulüne göre düzenlendiği, SGK tarafından yapılan ödeme de düşülerek, kusur oranlarına göre tazminatın belirlendiği anlaşıldığına göre usul, yasa, Yargıtay içtihatları ile belirlenmiş hesaplama yöntemine göre tazminat hesabı içeren aktüerya raporunun hükme esas alınmasında bir isabetsizlik bulunmadığından bu hususa değinen istinaf itirazlarının tümünün reddi gerekmiştir. Davalının müterafik kusura yönelik istinaf itirazının, yukarıda davalı ... vekilinin istinaf itirazı üzerine yapılan açıklama doğrultusunda reddine karar verilmiştir.
 6098 sayılı Türk Borçlar Kanununun (TBK) 61'inci maddesi ile KTK'nin 88'inci maddesinin 1'inci fıkrası uyarınca, bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunların müteselsil olarak sorumlu tutulmaları, TBK'nin 162'nci ve devamı maddeleri gereğince, müteselsil borçlulardan her birinin alacaklıya karşı borcun tamamından sorumlu olması karşısında, davalı sigorta şirketinin dış ilişkide tazminat alacaklısı davalıya karşı teminat limiti içinde kalan tazminattan ve vekâlet ücreti ile yargılama giderinden sorumlu tutulmasının yerinde olduğu kabul edilmiştir. Davalı vekilinin yargılama giderinde müteselsil sorumluluğuna ilişkin hüküm yerinde olmakla istinaf itirazının reddi gerekmiştir. -Davacı vekilinin istinaf itirazı yönünden; Kazanın oluş şekli, kusur durumu, davacının yaralanması, maluliyet oranı ve iyileşme süresi, tarafların sosyal ve ekonomik durumları ve İlk Derece Mahkemesi kararının gerekçesi birlikte değerlendirildiğinde, TBK'nin 56/1. maddesi kapsamında davacı lehine verilen manevi tazminat miktarı, manevi tazminat müessesinin amacına ve hakkaniyete uygundur.

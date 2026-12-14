@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Gaziantep BAM 17. HD 2022/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739643800)
+
 Davalı .... Hesabı vekili cevap dilekçesi ile özetle; davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ Davacı tarafından söz konusu ....firması ile davalı şirket arasında organ
 Maddesi uyarınca davalı şirketin sorumluluğunu gerektirmediği zira her iki şirketin farklı tüzel kişilikleri olduğu ve kaza tarihinde davaya konu aracın davalı şirket tarafından işletildiğine ilişkin bir delil bulunmadığı sadece HTS etiketinin davalı şirket tarafından alınması hususunun tek başına aracın davalı şirket nam ve hesabına işletildiği ve 2918 Sayılı yasanın 85. Maddesi uyarınca sorumluluğuna hükmedilmesi için yeterli nitelikte olmadığı anlaşıldığından davacı tarafın istinaf itirazı yerinde görülmemiştir.
 
 ## İstanbul BAM 45. HD 2022/221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737074900)
 
 Bir alacak için İhtiyati haciz isteyen kişinin o alacağın alacaklı sıfatına sahip olması gerekir. Yani ancak alacağın alacaklısı İhtiyati haciz isteyebilir. Bu durum hakimin maddi hukuku araştırması gerektiği sonucunu beraberinde getirmektedir. Hakim, ibraz edilen delilerden İhtiyati haciz isteyen kişinin alacaklı sıfatına sahip olduğuna kanaat getirirse İhtiyati hacze İlişkin şart gerçekleşmiş demektir (İİK m.258/1). Alacaklı, alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeye mecburdur. İbraz edilen ispat vasıtası, iddia edilen hakkın varlığını ispatlamaya elverişli olmalıdır. Diğer yandan, alacaklının, alacağının varlığını ve muaccel olduğunu tam ve kesin şekilde ispat etmesi aranmamaktadır. Diğer hukuki himaye tedbirlerinde olduğu gibi İhtiyati hacizde de amaç, davaya ilişkin bir yargılamadan farklı olarak maddi hukuka dayanan hak bakımından nihai bir karar verip uyuşmazlığı sona erdirmek değildir. Bireylere etkin hukuki himaye sağlamaktır. Talep edilen alacağın ise vadesinin gelmiş olması gerekir ( İİK m.257/1).
 Alacağın muaccel olduğu an, ya tarafların anlaşması veya bir ihbar yada kanun hükmü veya hukuki ilişkinin mahiyeti ile belirlenir. Muacceliyet ile temerrüdü karıştırmamak gerekir. Muaccel bir borcun borçlusu alacaklının ihtarıyla mütemerrüt olur. Diğer yandan alacağın rehinle temin edilmemiş olması gerekir. Vadesi gelmemiş alacaklarda ihtiyati haciz kararı verilmesinin şartları İİK 257/2. fıkrada sınırlı şekilde sayılmıştır. Somut olayda, davacı şirket çalışanlarının içinde bulunduğu ... plakalı aracın karıştığı trafik kazasında, çalışanların yaralanması neticesinde sağlık sigorta poliçesi kapsamında ödenen tedavi giderlerini temlik alan davacı şirketin, tedavi giderlerini kazaya sebebiyet verdiği iddia olunan ... plakalı çekici ve ... plakalı dorsenin sürücüsü, işleteni ve ZMM sigortacısı olan davalılardan rücuen tazmini istemiyle eldeki davayı açtığı anlaşılmıştır.
@@ -73,6 +77,8 @@ Davalı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 ma
 
 ## Ankara BAM 35. HD 2022/99 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812474100)
+
 Davacılar vekili 28/11/2019 tarihli duruşmadaki beyanında; müvekkilleri yönünden tazminata işletilecek faiz taleplerinin dava tarihinden itibaren olduğunu, dava dilekçesinde talep ettikleri kaza tarihinden olması yönündeki taleplerinden vazgeçtiklerini, talepleri gibi işletilecek faize dava tarihinden itibaren hüküm kurulmasını talep etmiştir.
 
 Davalı ... ...
@@ -101,6 +107,8 @@ Bu halde Somut uyuşmazlıkta; davacı meydana gelen trafik kazası sebebiyle a�
 
 ## Adana BAM 3. HD 2021/2115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709693700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kısmen kabulü ile; tahsilde tekerrür olmamak kaydıyla İskenderun 5. İcra Dairesinin .....
 
 …
@@ -114,6 +122,8 @@ Dava, trafik kazasından kaynaklanan destekten yoksun kalma zararı nedeniyle ö
 Dosyadaki bilgi ve belgelere göre davalının kazaya karışan dava konusu ..... plaka sayılı aracın kaza tarihi itibarı ile davalı şirket adına kayıtlı olduğu, kaza tarihinden önce yasal prosedüre uymaksızın harici olarak satıp teslim ettiği yönündeki savunması hukuki sorumluluğunu kaldırmayacağı, dava konusu aracın kaza tarihi itibarı ile şirket adına kayıtlı olduğu, KTK 20/d maddesi gereğince söz konusu harici satışın geçersiz olduğu, dosyamız davalısının işleten sıfatının son bulduğunun ve kazaya karışan aracın resmi senetle devredildiği hususunun kanıtlamadığı, davalının 2918 sayılı Karayolları Trafik Kanunun 85. maddesi gereğince araç maliki, işleten sıfatıyla sorumlu olduğu anlaşıldığı anlaşıldığından davalının bu yöndeki istinaf başvurusunun reddi gerekmiştir.
 
 ## Ankara BAM 26. HD 2021/2104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717020200)
 
 Davacılar vekili dava dilekçesinde; 23/12/2015 tarihinde, davalı ...’in sevk ve idaresindeki, davalı ...’ın işleteni olduğu ve davalı .... tarafından ZMMS ile sigortalı çekici ve römork ile, ...’in sürücüsü olduğu aracın karıştığı kazada, müvekkillerinin yakını olan ...’in vefat ettiğini ve müvekkili ...’e ait aracın hasar gördüğünü kaza tespit tutanağında ...’ın kusursuz olduğu belirtilmiş ise de, kusur tespitini kabul etmediklerini, ...’ın ehliyetsiz oluşunun başlı başına kusur olduğunu, müvekkillerinin maddi ve manevi zararlarından davalıların sorumlu olduğunu belirterek, müvekkili ... için fazlaya ilişkin haklarını saklı tutarak 10.000,00 TL destekten yoksun kalma nedeniyle tazminat ve 1.000,00 TL cenaze gideri giderinin, müvekkili ... için araç hasarı, çekme gideri ve park yeri ücreti olarak 1.000,00 TL’nin dava tarihinden itibaren işleyecek olan yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline, müvekkilleri ... için 40.000,00 TL, diğer müvekkilleri için 20.000,00’er TL manevi tazminatın kaza tarihinden itibaren işleyecek olan yasal faizi ile davalılar ..., ... ve ...’dan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -147,6 +157,8 @@ Davalı sigorta şirketinin istinaf başvurusunun şimdilik incelenmesine yer ol
 
 ## Kayseri BAM 6. HD 2021/1357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680134400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi Tarafından; "...Sigorta Tahkim Komisyonu’nun 2017/21650 E.– 2017/43306 K. sayılı kararı, karara karşı Sigorta Tahkim Komisyonu'na yapılan itirazın, İtiraz Hakem Heyeti Kararı ile reddedilmesiyle kesinleşmiştir. Söz konusu karara göre, davacı ... için hesaplanan 63.512,00 TL,...(çocuk)... için hesaplanan 7.334,00 TL, ... için hesaplanan 9.075,00 TL, ...( anne) ... için hesaplanan 10.380,00 TL destekten yoksun kalma tazminatı olmak üzere toplamda 90.301,00 TL'nin 25/03/2015 tarihinden itibaren işleyecek yasal faizi, yargılama gideri ve vekalet ücreti ile...
 
 …
@@ -158,6 +170,8 @@ Ancak KTK'nun 95. maddesi hükmü uyarınca bu dava ZMSS şirketi tarafından sa
 Kararın kaldırılmasına ilişkin dairemizce verilen kararın niteliğine göre davacının istinaf sebeplerinin şimdilik incelenmesine yer olmadığına …
 
 ## İstanbul BAM 9. HD 2021/1199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668721800)
 
 Dava, destekten yoksun kalma tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -190,6 +204,8 @@ Araç sürücüsünün ehliyetsiz olması nedeniyle davalı ... KTK'nın 95. Mad
 Yukarıda 2 nolu bentte açıklanan nedenlerle davalı ... ... A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2021/985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670318100)
 
 Aynı Kanunun 85/1'inci maddesinde; bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yararlanmasına yahut bir şeyin zarara uğramasına sebep olursa, araç işletenin bu zarardan sorumlu olacağı belirtilmiş, anılan Kanununun 85'inci maddesinin son fıkrasında maddesinde ise,“ işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur.” hükmüne yer verilmiş, dava konusu rizikonun gerçekleştiği ve kasko poliçesinin akdedildiği tarihte yürürlükte bulunan Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının A-1'inci maddesinde sigortanın kapsamı, “sigortacı bu poliçede tanımlanan motorlu aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermesinden dolayı 2918 sayılı Karayolları Trafik Kanunu’na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder” biçiminde ifade edilmiştir.
 

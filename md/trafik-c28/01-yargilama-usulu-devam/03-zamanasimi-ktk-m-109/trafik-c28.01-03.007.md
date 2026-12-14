@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2010/2555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792942200)
+
 Davacılar vekili asıl ve birleşen davada, davalı tarafa ait araç sürücüsünün kusurlu hareketi sonucu meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak her bir davacı için 1.000 er TL destek, 5.000 er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen (davalı ... şirketi sadece maddi tazminattan sorumlu olarak) tahsiline karar verilmesini talep etmiştir.Davacılar vekili ıslah ile maddi tazminat talebi miktarını bilirkişi raporu doğrultusunda davacı baba ... için 5.727,18 TL, anne ... için 4.768,01 TL ye yükseltmiştir.
 
 Davalı ... şirketi vekili, davanın reddini savunmuştur.
@@ -37,6 +39,8 @@ Somut olayda, trafik kazası 29.7.2003 tarihinde meydana gelmiş, davacı davas�
 SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... vekilinin tüm, davalı ... şirketi vekilinin ise sair temyiz itirazlarının reddine , 2 numaralı bentte açıklanan nedenlerle davalı ... şirketi vekilinin temyiz itirazlarının kabulü hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/2102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793230600)
 
 Davacı vekili, müvekkilinin kasko sigortacısı olduğu aracın, davalıların murisine çarptığı ve murisin hayatını kaybettiğini bu kazada sigortalı aracın da zarar gördüğünü ve hasar bedelinin müvekkilince sigortalıya ödendiğini, ileri sürerek, 3.210,12 TL’nin davalı mirasçılardan rücuan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 17. HD 2009/7421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868328900)
+
 Davacı vekili dava dilekçesinde, davalıların işleteni, sürücüsü ve trafik sigortacısı oldukları aracın müvekkili şirkete kasko sigortalı araçta hasara neden olduğunu ve hasar bedelinin sigortalılarına ödendiğini ileri sürerek, 4.132,00.TL. tazminatın ödeme tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, bilahare davalı ... hakkındaki davayı takip etmeyeceklerini bildirmiştir.
 
 Davalı ... vekili, kaza tarihinden dava tarihine kadar iki yıllık zamanaşımı süresinin dolduğunu belirterek zamanaşımı itirazında bulunmuş, esas yönünden de dava dilekçesinde belirtilen araca dair poliçenin bulunmadığını savunarak davanın reddini istemiş, davalı ..., 5.7.2007 tarihli oturumda, davayı kabul etmediğini, olayda kusurunun olmadığını ve aracın sigortalı olduğunu savunmuştur.
@@ -67,6 +73,8 @@ Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davalı ..
 SONUÇ; Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ...'in yerinde görülmeyen bütün temyiz itirazlarının reddi ile aleyhindeki hükmün ONANMASINA …
 
 ## Yargıtay 17. HD 2009/6558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870879700)
 
 Davacı vekili dava dilekçesinde, davalıların malik, sürücü, Zorunlu Mali Sorumluluk ve İhtiyari Mali Sorumluluk Sigortacısı oldukları aracın, müvekkili idareye ait bariyerlere ve işaret levhasına tam kusurlu çarpması sonucu hasar meydana geldiğini belirterek, 8.236.73 YTL’nın, kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan (davalı ... şirketleri poliçe limiti ile sınırlı sorumlu olarak) müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -88,6 +96,8 @@ Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içer
 
 ## Yargıtay 4. HD 2009/5196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16882000)
+
 Dava, ayıplı malın yol açtığı trafik kazası nedeniyle desteğin ölümünden dolayı uğranılan zararın ödetîlmesi istemine ilişkindir.
 
 …
@@ -100,6 +110,8 @@ Ayıplı mallarda zamanaşımı süresi 4077 sayılı Yasa'nın 4. maddesinde d�
 Sonuç: Temyiz olunan kararın yukarıda gösterilen nedenlerle (BOZULMASINA) ve peşin alınan harcın istek halinde geri verilmesine 08.04.2009 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2009/3103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868942200)
 
 Davacı vekili dava dilekçesinde, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu araçta yolcu olan müvekkilinin meydana gelen kaza sonucunda yaralandığının ileri sürerek, 1.000,00 YTL maddi ve 10.000,00 YTL manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiş, ıslah dilekçesi ile maddi tazminat talebini 8.637,00 YTL olarak ıslah etmiştir.
 
@@ -119,6 +131,8 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... vekili v
 
 ## Yargıtay 19. HD 2009/2352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884488100)
+
 Dava, zorunlu mali mesuliyet sigortası kapsamında davacı yanca ödenen sigorta tazminatı alacağının iflas masasına rücuen kaydı istemine ilişkindir.
 
 Mahkemece yapılan yargılamaya, toplanan delillere ve alınan bilirkişi raporlarına göre 4.473,81 TL.nin masaya kaydına karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -128,6 +142,8 @@ Mahkemece yapılan yargılamaya, toplanan delillere ve alınan bilirkişi raporl
 SONUÇ: Temyiz olunan hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 17. HD 2008/5666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870345300)
 
 Davacı vekili dava dilekçesinde, müvekkili şirkete kasko sigortalı araç seyir halindeyken, davalının sahibi olduğu hayvanın aniden yola çıkması sonucu meydana gelen trafik kazasında ağır hasara uğrayarak pert olduğunu belirterek, sigortalısına ödediği 18.500.00 YTL tazminattan, aracın 8.100.00 YTL sovtaj bedelinin mahsubu ile davalının %75 kusur oranına isabet eden 7.800.00 YTL'nin, ödeme tarihinden işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -147,6 +163,8 @@ ilamının (1) ve (2) nolu bendlerinin kaldırılmasına …
 
 ## Yargıtay 17. HD 2008/5069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870884900)
+
 Davacı vekili, 2004/80 Esas sayılı dosyada dava dilekçesiyle, karşı yönden gelen ... ...'in sevk ve idaresindeki ... plakalı aracın, davacı şirkete kasko sigortalı ... ...'nun sevk ve idaresindeki ... plakalı araca çarparak hasara neden olduğunu, davalı tarafın kusurlu olduğunu ve hasar bedelinin sigortalılarına ödendiğini açıklayarak, 15.725.00-YTL'nın, ödeme tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... şirketi vekili, zamanaşımı itirazı ile birlikte faizin başlangıç tarihini kabul etmediklerini, poliçe limiti ile sorumlu olduklarını, davanın reddini savunmuştur.
@@ -160,6 +178,8 @@ Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna göre, birleşti
 Açıklanan hukuksal durum ve ilkeler ışığında somut olay değerlendirildiğinde; birleştirilen davada davalıların murisi ... ...'in neden olduğu olay esnasında kendisinin de öldüğü ve davacıya sigortalı aracın hasarlanmasıyla sonuçlanan trafik kazasının, aynı zamanda TCK'nun 455. maddesi çerçevesinde cezayı gerektiren bir eylem niteliğinde bulunması, bu eylemle ilgili ceza davasının anılan hükmünde öngörülen cezanın süresi ve türü itibariyle aynı kanunun 102.maddesi uyarınca 7.5 yıllık zamanaşımı süresine tabi olması, 2918 Sayılı KTK'nun 109/2 maddesi uyarınca bu sürenin görülmekte olan maddi tazminat davası için de geçerli bulunması, davanın kaza tarihinden itibaren 7.5 yıl geçmeden açılmış olması karşısında zamanaşımının gerçekleşmediği anlaşılmaktadır.
 
 ## Yargıtay 17. HD 2008/3518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876536900)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta, meydana gelen 7.561.95 YTL hasar bedelinin sigortalıya ödendiğini, davalı sürücünün olayda %75 oranında kusurlu bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik kaydıyla kusura isabet eden 5.671.46 YTL'nın davalı ... poliçe limitiyle sınırlı olmak üzere ödeme tarihinden işleyecek reeskont faizi ile davalılardan müşterek ve müteselsilen tahsilini talep etmiş; 10.11.2006 tarihli ıslah dilekçesi ile talebini 1.890.48 YTL artırarak 7.561.94 YTL'nın davalılardan tahsilini istemiştir.
 
@@ -179,6 +199,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının ka
 
 ## Yargıtay 19. HD 2007/7289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892884900)
+
 Davalı vekili, Ankara Asliye Ticaret Mahkemesinin yetkili olduğunu belirterek iş bölümü ilk itirazında bulunmuş ve davanın zamanaşımı nedeniyle reddi gerektiğini savunmuştur.
 
 Mahkemece, davanın zamanaşımı nedeniyle reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -191,6 +213,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına 
 
 ## Yargıtay 17. HD 2007/3477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871839700)
+
 Davacı vekili müvekkili şirkete kasko sigortalı araçta meydana gelen 4.129.00YTL hasar bedelinin sigortalıya ödendiğini, davalı sürücünün olayda %25 oranında kusurlu olduğunu belirterek davalının kusur oranına isabet eden 1.032.25YTL'nin fazlaya ilişkin haklar saklı kalmak kaydıyla ödeme tarihinden işleyecek yasal faizi ile birlikte davalı ... şirketi poliçe limiti ile sınırlı olmak üzere davalılardan müşterek ve müteselsilen tahsilini talep etmiş, 11.10.2005 tarihli ıslah dilekçesi ile Adli Tıp Kurumu Başkanlığından alınan raporda davalı sürücünün %75 oranında kusurlu olduğu tesbit edildiğinden müddeabihi 2.285.17YTL daha artırarak toplam 3.317.42YTL tazminatın ödeme tarihinden işleyecek yasal faizi ile davalılardan tahsilini istemiştir.
 
 Davalı ... Sigorta AŞ. vekili davalı aracın trafik sigortası poliçesi ile müvekkili şirketçe sigortalandığını poliçe limitinin 2.000YTL olduğunu, davalının kusuru oranında sorumlu olduklarını, davadan önce temerrüde düşürülmediklerinden faizin dava tarihinden istenebileceğini, kaza tarihi ile ıslah dilekçesinin verildiği tarihe kadar 2 senelik zamanaşımı süresi geçtiğinden ıslah edilen 2.285.17YTL'lik tazminatın zamanaşımından reddinin gerektiğini, davacı tarafça dava dilekçesinde kusur yönünden fazlaya ilişkin talep hakkının saklı tutulmadığını, adli tıp raporunda belirlenen hasar miktarının talebi aştığını taleple bağlı kalınarak tazminatın belirlenmesini istemiştir.
@@ -202,6 +226,8 @@ Mahkemece toplanan deliller, benimsenen bilirkişi raporuna göre davanın kısm
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına, kazada ceza zamanaşımı süresinin uygulanmasını gerektirir derecede yaralanma bulunduğunun kanıtlanamamasına, ıslah dilekçesinin verildiği 11.10.2005 tarihi ile 1.1.2003 olay tarihi arasında 2918 sayılı KTK'nun 109/1. maddesinde yazılı 2 yıllık zamanaşımı süresinin dolmasına bu hususun davalı ... Sigorta AŞ. vekili tarafından ileri sürülmesine göre davacı ... AŞ.
 
 ## Yargıtay 17. HD 2007/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16006700)
 
 Davacı vekili 11.03.2003 tarihli dava dilekçesi ile müvekkili şirkete kasko sigortalı ... plakalı araç üzerine davalı Vakıflar Genel Müdürlüğüne ait lojman balkonunun çökmesi nedeni ile hasara uğradığını belirterek sigortalıya ödenen 2,603,000,000.-TL hasar tazminatının 26.12.2000 ödeme tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsilini talep etmiş, dava dosyaları birleştirilmiştir.
 
@@ -216,6 +242,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı Vakıflar Bölge Müdürlüğü 
 
 ## Yargıtay 17. HD 2007/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870472600)
+
 Davacı vekili,davalıların işleteni,sürücüsü ve sigortacısı oldukları aracın müvekkili şirkete kasko sigortalı araca çarparak hasar oluşturduğunu,davalı sürücünün kusurlu olduğunu,hasar bedelinin sigortalılarına ödenmiş olması nedeniyle,% 75 kusur oranına tekabül eden 1.875.000.000.TL.nin ödeme tarihinden itibaren reeskont faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ...Ltd.Şti. vekili,olay tarihinden önce aracı satmış olduklarını savunarak davanın reddini istemiştir.
@@ -229,6 +257,8 @@ Karayolları Trafik Kanunun 109. maddesinde trafik kazasından kaynaklanan maddi
 SONUÇ:Açıklanan gerekçelerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün bu davalı yönünden BOZULMASINA ve peşin alınan harcın istek halinde temyiz edene geri verilmesine 26.4.2007 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2006/12234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16194000)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araca davalıların işleteni ve zorunlu mali sorumluluk sigortacısı oldukları aracın kusurlu olarak çarpması sonucu meydana gelen hasarın davacı tarafından karşılandığını ileri sürerek, müvekkili tarafından ödenen 661,36 YTL.nin davalılardan rücuan tahsiline karar verilmesini talep etmiştir.
 

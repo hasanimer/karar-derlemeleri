@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2019/217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472161000)
+
 Genel Şartların A.5 /6 maddesinde kaza nedeniyle mağdurun tedavisine başlanmasından itibaren, sürekli sakatlık raporu alınana kadar geçen tedavi süresinde ortaya çıkan bakıcı gideri zararının tedavi gideri kapsamında değerlendirilmesi gerektiği ve tedavi giderlerinden SGK'nın sorumlu olması nedeniyle, geçici iş göremezlik döneminde oluşan bakıcı gideri zararından sigorta şirketinin sorumlu olamayacağı görüşünden hareketle, buna yöne ilişen itirazın kabulüne, diğer itirazların reddine, uyuşmazlık hakem heyeti kararının kaldırılmasına, başvurunun kısmen kabulü ile 80.912,00-TL'nin 18/05/2017 tarihinden işletilecek yasal faizi ile birlikte davalıdan alınarak başvurana ödenmesine karar verilmiştir.Karara karşı, davalı ... şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; kaza tespit tutanağına göre davacının tam, sigortalı araç sürücüsünün ise kusursuz olduğunun anlaşıldığı bu durumda vekil edeni şirketin sorumluluğuna gidilmesinin doğru olmadığı, sorumlulukları yoluna gidilecek olur ise de, zarar kapsamının ve maluliyet durumunun 01/06/2015 tarihinde yürürlüğe giren Genel Şartlara göre belirlenmesi gerektiği, ayrıca geçici iş göremezlik dönem zararının da
 poliçe genel şartlarına göre, teminat dışı olduğu halde yazılı biçim ve şekilde karar verilmesinin hatalı bulunduğu hususlarına yöneliktir.Dava, trafik kazasından kaynaklanan maddi tazminat isteğine ilişkindir.Dosya kapsamına göre, Sigorta Tahkim Komisyonunca, Necmettin Erbakan Üniversitesi Meram Tıp Fakültesi Adli Tıp Ana Bilim Dalı Öğretim üyeleri tarafından 20/04/2017 günlü rapor ve bu rapordaki belirlemeler dikkate alınarak, PMF yaşam tablosu esas alınıp progresif rant esasına göre gelirin %10 artırım, %10 iskontoya tabi tutularak teknik faiz 0 uygulanmak suretiyle düzenlenen hesap bilirkişisi raporuna istinaden karar verilmiştir.Dosyadaki bilgi ve belgelerle davaya konu kazanın 08/12/2016 tarihinde meydana geldiği ve davalı sigortanın sorumluluğunun dayanağı teşkil eden policenin başlangıç tarihinin de 08/07/2016 olduğu anlaşılmaktadır.14/05/2015 tarihli 29355 sayılı resmi gazetede yayınlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları 01/06/2015 tarihi itibarıyla yürürlüğe girmiş bulunmaktadır.Sürekli sakatlık teminatı ilgili genel şartların A.5/c maddesinde düzenlenmiş yine genel şartlara ek olarak çıkarılan cetvel Ek:3'te sürekli sakatlık
 tazminatı hesaplamasının ne şekilde yapılacağı, belirtilmiştir.
@@ -33,6 +35,8 @@ Kaza tarihinin ve poliçe düzenlenme tarihinin 01/06/2015 tarihinden sonra olma
 Davalı ...vekilince yapılan istinaf başvurusunun KABULÜ ile; Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 24/01/2018 gün ve 2017/İ.5438-2018/İHK.610 sayılı kararının yukarıda açıklanan nedenle HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2019/3 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465229100)
 
 Davalı vekili cevap dilekçesinde özetle; 03.03.2015 tarihinde meydana gelen trafik kazasına karışan ... plaka sayılı aracın vekil edeni şirket nezdinde Zorunlu Koltuk Ferdi Kaza Sigorta Poliçesi ile sigortalı bulunduğunu, sorumluluklarının kapsamını bu sigorta koluna ilişkin genel şartlardaki düzenlemelerin belirlediğini, bakıcı gideri zararının teminat kapsamı içerisinde olmadığını ileri sürerek davanın reddine karar verilmesini savunmuştur.
 
@@ -50,6 +54,8 @@ Görülmekte olan davada taraflar arasında 03.03.2015 tarihinde meydana gelen t
 
 ## İstanbul BAM 8. HD 2018/1312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450233100)
+
 Davalı sigorta şirketi vekili cevabında özetle; 25/08/2014 tarihinde meydana gelen trafik kazasına karışan ... plakalı aracın vekil edeni şirket nezdinde, Zorunlu Taşımacılık Mali Sorumluluk Sigorta poliçesi ile sigortalı bulunduğunu, davacının kaza nedeniyle malul kaldığına dayanarak Ankara 6.Asliye Ticaret Mahkemesine açtığı dava sonucunda kendisine poliçe limiti olan 268.000,00-TL'nin beden gücü zararı olarak ödendiğini, bakıcı giderinin tedavi gideri kapsamında olması nedeniyle ve 6111 sayılı yasayla değişik KTK hükümleri uyarınca, tedavi giderlerinden SGK'nın sorumlu olduğu, bu itibarla vekil edeni şirketin tedavi giderleri bakımından sorumluluğu olmadığını, olsa bile bu sorumluluğunun öncelikle Zorunlu Koltuk Ferdi Kaza Sigorta Poliçesinden tazmin edilmesini ileri sürerek davanın reddine karar verilmesini savunmuştur.
 
 Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; davalı sigorta şirketi nezdinde Zorunlu Taşımacılık Sigorta Poliçesi ile sigortalı bulunan ... plaka sayılı aracın 25/08/2014 tarihinde karıştığı trafik kazasında davacının yaralanarak %100 oranında beden gücü kaybına uğradığı, davacının sigortalı araç içerisinde yolcu olarak bulunması nedeniyle kusursuz olduğu, uzman bilirkişi tarafından düzenlenen hesap raporuna göre bakıcı gideri zararının 408.461,00-TL olduğunun belirlendiği, ancak sigorta şirketinin sorumluluğunun poliçe limiti olan 268.000,00-TL ile sınırlı bulunduğu, bakıcı gideri zararı, tedavi gideri zararı kapsamında ise de, 6111 sayılı yasa ile değişik 2918 sayılı yasanın 98.maddesi uyarınca bakıcı gideri zararından SGK'nın sorumlu tutulamayacağı ve Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta Genel Şartlarına göre, davalı sigorta şirketinin tüm diğer sigorta kollarından önce zararı ödemekle sorumlu olduğu görüşünden hareketle, davanın kabulü ile 268.000,00-TL bakıcı gideri tazminatının 05/12/2016 tarihinden işletilecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş, sigorta şirketinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine itirazı üzerine,
@@ -60,6 +66,8 @@ itiraz reddedilmiş, itiraz hakem heyeti kararına karşı davalı sigorta şirk
 Usul ve esas yönünden hukuka uygun olan 10/04/2017 gün ve 2017/İ.643-2017/İHK.1191 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik olarak davalı...Sigorta A.Ş vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402501600)
 
 Davacı vekili dava dilekçesi ile, davacı ...'ın 24/10/2012 tarihinde ... plâkalı araçta yolcu olarak bulunurken, araç sürücüsünün kusuru nedeniyle meydana gelen kaza sonucu yaralandığını ve sakat kaldığını, Sakarya Eğitim ve Araştırma Hastanesinin 21/01/2013 tarihli Özürlü Sağlık Kurulu Raporu ile davacıdaki malûliyetin %99 olarak belirlendiğini, Ferizli Asliye Hukuk Mahkemesinin 2013/82 Esas, 2015/24 Karar sayılı dosyası ile malûliyet tazminatı talebi ile dava açıldığını, bu dosyada bakıcı giderine ilişkin talepte bulunulmadığını, Ferizli Asliye Hukuk Mahkemesi dosyası kapsamında İstanbul Adli Tıp Kurumu 3.
 
@@ -81,6 +89,8 @@ Kaza tarihi itibarıyla yürürlükte bulunan 15/08/2003 tarih 25197 sayılı Re
 
 ## İstanbul BAM 9. HD 2018/270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395789400)
+
 Başvuru sahibince, olay tarihi olan 17/12/2008 tarihinde, davalı sigorta şirketi tarafından düzenlenen 17184234 sayılı Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk sigortası poliçesi kapsamında sorumluluğu temin edilen ... plakalı aracın karıştığı trafik kazasında karşı aracın sürücüsü ...'ın yaralanıp maluliyete uğraması nedeniyle 125.000,00 TL.bakıcı giderleri zararının davalı sigorta şirketince giderilmesi talep edilmiştir.
 
 …
@@ -88,6 +98,8 @@ Başvuru sahibince, olay tarihi olan 17/12/2008 tarihinde, davalı sigorta şirk
 İstinaf istemine konu ve başlıkta yazılı ilk derece mahkemesi kararının HMK.353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392923100)
 
 Davacı vekili dava dilekçesinde özetle; vekil edeninin sevk ve idaresindeki ... plaka sayılı araca davalılardan ...
 

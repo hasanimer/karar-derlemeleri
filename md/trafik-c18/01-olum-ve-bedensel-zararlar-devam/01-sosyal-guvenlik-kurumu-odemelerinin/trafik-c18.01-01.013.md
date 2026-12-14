@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/25 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724669900)
+
 Davacıya bağlanan aylıkların peşin sermaye değerlerinin tamamının maddi tazminat hesabından düşülmesi ve PMF-1931yaşam tablosu dikkate alınarak hesaplamalardaki yanlışların düzeltilmesine yönelik hesap bilirkişisine ve ayrıca kusur durumuna ilişkin Ceza Mahkemesi dosyasından alınan Adli Tıp Kurumu İstanbul Trafik İhtisas Dairesince düzenlenen 15/01/2016 tarihli rapora itibar edilerek her iki tarafında eşit kusurlu olduğu yönündeki kusur bilirkişisine yapmış oldukları itirazlar karşılanmadan karar verildiğini, defin masrafları da soyut olarak beyan edildiği belgelendirilmediği halde, Yargıtay içtihatları doğrultusunda en fazla 3.500 civarında bedele hükmedilmesi gerekirken 6.005 TL olarak karar verilmesinin de doğru olmadığını, müteveffanın gözlerinin görmemesi ve kulağının duymaması, beyin damarının tıkalı olması, hatta alzheimer hastası olduğu gibi hususlar göz önüne alınmadan kusur tespiti yapılması ve yerel mahkemenin bu kusur tespitine göre tazminata hükmetmesinin hatalı olduğunu, kaza tarihinde 78 yaşında olan birisi için destekten yoksun kalma tazminatı adı altında maddi tazminat hesaplaması yapılmasının hatalı olduğunu aynı nedenle belirlenen manevi tazminatın yüksek ve
 haksız olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından; 14.03.2014 tarihinde sürücü ...'ın sevk ve idaresindeki ... plakalı özel halk otobüsüyle, kendisine göre yolun sağ tarafından karşıdan karşıya geçmekte olan yaya ...'a aracı ile çarpması sonucu meydana gelen ölümlü trafik kazası nedeniyle, davalı sürücü ve işletenden, davacı ... için destekten yoksun kalma tazminatı, defin masrafı ve davacılar yönünden manevi tazminat talep edildiği anlaşılmaktadır.
 
@@ -30,6 +32,8 @@ haksız olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, ölümlü
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekili ile davalılar ... ve ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/1993 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714151100)
 
 Her dört raporda da müvekkilleri ...'ın olayda tali kusurlu bulunmuş olduğunu ve bahse konu raporların hepsi birbirine tetabuk edip aralarında herhangi bir çelişki bulunmadığını, işbu raporlardaki bilirkişi görüşlerinin tamamının aksini göstermesine rağmen mahkemenin kararında söz konusu zarardan ve zararın tazmininden müvekkillerinin asli kusurlu diğer davalı ile müşterek ve müteselsilen sorumlu tutarak hatalı bir karar verilmiş olduğunu, zararın tazmininden davalı müvekkillerinin kusuru oranında sorumlu olması gerektiğini belirterek istinaf talep etmiştir. Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 Dosya kapsamından, 30.05.2014 günü saat 23.55 sıralarında davalı sürücü ...sevk ve idaresindeki ...plakalı kamyonet ile Silivri istikametinden D-100 karayolunu takiben Büyükçekmece istikametine seyir halinde iken olay mahalline geldiğinde arka sağ tekerlek lastiğinin patlaması nedeniyle sağ şeritte durup aracının gerisine kırmızı yansıtıcı üçgen reflektörü koyduktan sonra müteveffa ...'ın yaya olarak gelip lastik değişimine yardım etmek için sürücü ile birlikte vasıta arkasında açık şekilde bulunan bagaj içerisinde anahtar aradıkları sırada kamyonetin gerisinden aynı istikamette sağ şeritten seyreden davalı sürücü ...sevk ve idaresindeki ... plakalı otomobil ile üçgen reflektöre çarpıp akabinde müteveffa yaya ...'a ve aracın arka kısımlarına çarpması neticesinde ölümlü ve maddi hasarlı trafik kazası meydana geldiği anlaşılmıştır.Kaza nedeniyle savcılık aşamasında alınan ATK raporunda davalı ...'ın kusurlu olduğu, davalı ...'nun ve müteveffanın tali kusurlu olduğu, İTÜ öğretim görevlileri tarafından Ceza Mahkemesine tanzim edilen 25/08/2016 havale tarihli bilirkişi raporunda davalı sürücü ... 'nun asli kusurlu olduğu, davalı sürücü ...'ın ve maktul yaya ...'ın tali kusurlu olduğu
@@ -43,6 +47,8 @@ Hukuk Dairesinin yerleşmiş içtihatlarına göre ;Anne veya babadan birisinin 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-a-Davalıların davacı ... aleyhine istinaf başvurularının HMK 352/1-b maddesi uyarınca REDDİNE, b-Davalıların davacı ... dışında kalan diğer davacılar aleyhine yapmış oldukları istinaf başvurusunun HMK 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/1716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696814600)
 
 Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -81,6 +87,8 @@ yapmaması kendi ihtiyarinde olan bir davranış olup davacının böyle bir ba�
 Yukarıda açıklanan nedenlerle, davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/1023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663431800)
 
 Talep olması halinde hesaplanan tazminata temerrüt tarihinden itibaren faiz uygulanabileceğinden dosya kapsamına göre dava tarihinden itibaren faiz uygulanmasında usul ve yasaya aykırılık bulunmadığından faize hükmedilmesinin faizin ruhuna aykırı olduğuna; SGK'ya yazılan yazı cevabına göre trafik kazası nedeniyle geçici iş göremezliğin ödendiği ancak olayın iş kazası ve meslek hastalığı olmadığından rücuya tabi işlem yapılmadığı, kaza ile ilgili herhangi bir gelir bağlanmadığının bildirilmiş olmasına göre rücu tabii peşin sermaye değerinin düşülmesi gerektiğine;
 Davacının kazanın olduğu tarihte maaş alıyor olmasının trafik kazasına bağlı yaralanması nedeniyle maddi tazminat talep etmesine engel nitelikte kabul edilemeyeceğinden maddi zararın varlığının kabulü ve çalışmasının devam ettiği aktif devre ile çalışmanın sona erdiği pasif devre için tazminat hesaplanmasına yapılan istinaf itirazları yerinde değildir.İlk Derece Mahkemesince hükme esas alınan aktüerya bilirkişi raporunda tazminat hesaplamasında pasif dönemde de davacının 14 yıllık zarar süresinin bilinen yaklaşık ilk 4 yıllık işlemiş pasif dönemden sonraki 10 yıl 1 aylık bilinmeyen pasif dönem zararı Yargıtay'ın yerleşik içtihatları doğrultusunda en son net gelirin asgari ücretin (AGİ'siz) altında olamayacağı kabul edilerek 2016 yılı asgari geçim indirimsiz asgari ücret esas alınarak %10 arttırım %10 indirim formülüne göre hesap yapıldığı belirtilmiştir. Rapora itiraz üzerine alınan ek raporda davacının pasif döneminde olması ve pasif döneminde çalışmaya devam etmekte oluşu nedeniyle bakiye ömrü sonuna kadar aktif, pasif dönemi ayrılmaksızın sürekli-kısmi iş göremezlik hesabı yapıldığı anlaşılmaktadır.
@@ -132,6 +140,8 @@ TL., davacı ... yönünden 60.540,44 TL. olduğu tespit ve görüşü bildirilm
 
 ## İstanbul BAM 9. HD 2021/565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645105000)
+
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -165,6 +175,8 @@ Dava, trafik kazasından kaynaklanan cismini zarar nedeniyle tazminat istemine i
 Geçici iş göremezlik zararlarının, TBK'nun 54. maddesi kapsamındaki zararlardan olması ve araç işletenin sorumluluğunda bulunması, kaza tarihinde yasanın 92. maddesinde açıkça sigorta teminat dışında sayılmaması nedeniyle geçici iş göremezlik zararları davalının sorumluluğundadır. Genel Şartlarda sigorta primine esas alınan bu zararların SGK sorumluluğunda olduğu belirtilmiş ise de, 2918 Sayılı Yasanın 98. maddesine aykırı şekilde SGK'nın sorumluluğunda olduğunun düzenlenmesi, davalının geçici iş göremezlik zararlarından sorumlu olmadığı sonucunu doğurmaz. Genel şartlar ile sorumluluğu kanun ile belirlenen SGK'nın, aktarılan prim sebebiyle geçici iş göremezlik ödemesinden de sorumlu olacağına ilişkin düzenleme, SGK yönünden bağlayıcı olmadığından, zarar görene karşı da ileri sürülemez. Bu nedenle davalının geçici iş göremezlik tazminatından sorumlu olmadığına ilişkin istinaf sebepleri de yerinde görülmemiştir.
 
 ## İstanbul BAM 40. HD 2021/365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671075200)
 
 Bilirkişi raporunun yapılan incelemesinde, raporun, HMK'nın 279.maddesinde aranılan koşullar ile kaza tarihinde yürürlükte bulunan ZMSS Genel Şartları hükümlerine uygun olarak düzenlendiği, kusur oranlarının, olayın oluş şekli (davacıların desteğinin sürücüsü olduğu traktörün arka lambaları yanmaksızın aniden yola çıkması nedeniyle dava dışı araçla çarpışması), trafik kazası tespit tutanağı ve ATK raporuyla uyumlu olduğu; destekten yoksun kalma tazminatı hesaplama yönteminde herhangi bir hatanın bulunmadığı, raporun, denetim ve hüküm kurmaya elverişli olduğu kanısına varılmıştır. Bu nedenle davalı vekilinin kusur ve tazminat hesaplama raporlarına yönelik istinaf iddia ve itirazları yerinde görülmemiştir. Ayrıca dava öncesinde davacı tarafça, davalı ...'na 13/12/2016 tarihinde başvuru yapılması, bu başvurunun davalı ...'na 19/12/2016 tarihinde tebliğ edilmesi ve davaya konu olayın trafik kazası olması nedeniyle davacılara SGK tarafından rücuya tabi bir ödemenin yapılmasının mümkün olmamasına göre, davalı vekilinin bu yönlere ilişkin istinaf iddia ve itirazlarında da isabet bulunmamaktadır.
 Davalı vekilinin faizin türüne yönelik istinaf iddia ve itirazına gelince, davacıların desteği (sürücü) ...'in sevk ve idaresindeki ZMSS poliçesi bulunmayan traktör ticari bir araç olmadığına göre, Mahkemece, yasal faize hükmedilmesi gerekirken avans faize hükmedilmesi doğru olmamıştır. Bir başka deyişle davalı vekilinin bu yöne ilişkin istinaf iddia ve itirazı yerinde görülmüştür.

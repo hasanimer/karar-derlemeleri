@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998350200)
+
 İhtisas Kurulu’nun 02/03/2016 tarih ve 4149 sayılı mütalaasında, mevcut belgelere göre ...'in 09/07/2011 tarihinde geçirmiş olduğu trafik kazası nedeniyle yüz sınırları dahilindeki izlerin muayyen bir mesafeden bakıldığında belirgin dikkat sarfetmeden görülebildiği cihetiyle yüzde sabit iz niteliğinde olduğunun mütalaa olunduğu, buna göre ...'in trafik kazası sebebiyle 11/10/2008 tarih ve 27021 sayılı Resmi Gazetede yayımlanan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri kapsamında maluliyetine neden olacak düzeyde araz bırakmadığından malüliyet tayinine mahal olmadığı, iyileşme süresinin (iş göremezlik süresi) olay tarihinden itibaren 2 haftaya kadar uzayabileceği yönünde görüş belirtilmiştir. Trafik kazası nedeniyle açılan tazminat davalarında maluliyete ilişkin alınacak raporların nasıl düzenleneceğine ilişkin ne Karayolları Trafik Kanununda ne de Türk Borçlar Kanununda düzenleme yapılmamış, Yargıtay 4. Hukuk Dairesinin içtihatları ile kaza tarihine göre dönemsel olarak uygulanması gereken Yönetmelikler açıklanmıştır.
 Buna göre maluliyete ilişkin alınacak raporların, 11/10/2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik'i, 01/09/2013 tarihi ile 01/06/2015 tarihleri arasında sonrada Maluliyet Tespiti İşlemleri Yönetmelik'i, 01/06/2015 tarihi ile 20/02/2019 tarihleri arasında Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine, 20/02/2019 tarihinden sonrada Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir. (Yargıtay 4.Hukuk Dairesinin 2021/12907 E. ve 2022/6237 K., 2021/12288 E. ve 2022/6235 K., 2021/11515 E. ve 2022/5238 K. sayılı kararları). Somut uyuşmazlıkta Adli Tıp Kurumu 2.
 
@@ -34,6 +36,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İzmir BAM 11. HD 2024/126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997375200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, kazada ... plakalı motorsiklet sürücüsü ...'in yaralandığı, Ege Üniversitesi adli sağlık kurulunun 03.04.2019 gün 731 sayılı raporunda, davacının sakatlık oranı % 19 ve iyileşme süresi (280 ) gün olarak belirlendiği, davacının geçici iş göremez kaldığı dönemde toplam zararının 10,127,01 TL olduğu, sürekli iş göremezlik zararının 131.138,06 TL hesap edildiği, geçici ve kalıcı iş göremezlikten kaynaklanan zararının toplamda 10,127,01 TL + 131,138,06 TL = 141.265,07 TL olduğu, davacının talep arttırım dilekçesi de nazara alınarak; mahkemenin asıl dosyası bakımından, davacı ... tarafından davalılar ...
 
 …
@@ -45,6 +49,8 @@ Açıklamalar ışığında somut olaya bakıldığında; İlk derece mahkemesin
 Karşıyaka Asliye Ticaret Mahkemesinin 22.01.2021 tarih 2018/428 Esas 2021/13 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/94 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987544700)
 
 Davacı vekili dava dilekçesinde; 30/06/2016 tarihinde, Zorunlu Mali Sorumluluk (Trafik) sigortası bulunmayan aracın sürücüsünün, aldığı alkolün ve hızının etkisi ile neden olduğu kazada, yol kenarında yaya olarak bulunan davacının yaralandığını, müvekkilinin bedensel zararlarından davalı ...'nın sorumlu olduğunu ileri sürerek; fazlaya ilişkin haklarını saklı tutarak 3.000,00 TL sürekli ve geçici iş göremezlik tazminatının kaza tarihinden itibaren işleyecek ticari temerrüt faizi ile davalıdan tahsilini istemiştir.
 
@@ -65,6 +71,8 @@ Bu durumda ilk derece mahkemesinin verdiği karar ile istinaf eden davalı lehin
 
 ## İstanbul BAM 8. HD 2024/64 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991983900)
+
 Bu durumda mahkemece, davacı tarafın yargılama sırasında ileri sürdüğü hususlar ve itirazlar doğrultusunda ATK İhtisas Genel Kurulundan; kaza tarihinde yürürlükte bulunan "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği" hükümleri doğrultusunda, davacıda var olduğu ileri sürülen bedensel zararların, görmüş olduğu tüm tedavilere ilişkin belgeler ile davacı hakkında verilmiş ve dosyada mevcut tüm raporlar değerlendirilerek, 23/06/2012 tarihinde meydana gelen trafik kazasından kaynaklanıp kaynaklanmadığı, kaynaklanıyor ise, trafik kazasına bağlı tedavinin ne zaman sonuçlandığı, kalıcı bir sakatlığın olup olmadığı, ATK 3.
 Adli Tıp İhtisas Kurulunca verilen rapordan sonra gelişen ve değişen bir durumun bulunup bulunmadığı, varsa kalıcı beden gücü kaybı oranı ile iyileşme süresinin ne olduğu konularında açık, denetime imkan verecek nitelikte rapor alınmadan, davacının kaza sonucunda maluliyetinin oluşmadığı görüşünden hareketle karar verilmiş olması isabetsizdir.3-Bundan ayrı mahkemece; davacıya, geçici iş göremez olduğu dönemde SGK'ca ödeme yapıldığı, bu nedenle de yapılan bu ödemenin belirlenen maddi tazminat miktarından düşülmesi gerektiği düşüncesinden hareket edilmiş ise de; SGK'ya ait 20/03/2014 günlü cevabi yazıda, davacıya yapılan bu ödemenin rücua tabi bir ödeme niteliğinde bulunup bulunmadığı veya kazanın trafik iş kazası olup olmadığı konusunda bir açıklama yapılmamış, aksine yapılan ödeme miktarı yanına (hastalık kodu) yazılmıştır. Bu durumda mahkemece;
 SGK'ca davacıya yapılan ödemenin belirlenen geçici iş göremezlik dönem zararından düşülebilmesi için gerekli araştırma ve inceleme yapılmadan, diğer bir ifadeyle yapılan bu ödemenin iş kazası kolunda yapılmış rücua tabi bir ödeme niteliğinde olup olmadığı, kazanın bir iş kazası niteliğinde bulunup bulunmadığı, açıkça SGK'dan sorulup belirlenmeden, rücua tabi bir ödeme imiş gibi belirlenen tazminattan düşülmesi de doğru olmamıştır.
@@ -76,6 +84,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul Anadolu 3. Asliye Ticar
 …
 
 ## İstanbul BAM 9. HD 2024/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990393600)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -90,6 +100,8 @@ göre de %29.,2 olarak bulunmuştur. Tıbbi iyileşme süresinin 4 ay olarak kab
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/32 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989055700)
 
 Davacı vekili, 03/10/2019 tarihinde dava dışı sürücünün idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı olan ... plakalı araç ile dava dışı ...’nin idaresindeki ... plakalı aracın çarpışması sonucunda meydana gelen kazada ... plakalı takside yolcu olarak bulunan davacının yaralandığını, kazada ... plakalı araç sürücüsünün kusurlu olduğunu, davacı hakkında Hacettepe Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığınca 06/05/2020 tarihli raporun düzenlendiğini, 30/04/1971 doğumlu olan davacının PMF yaşam tablosuna göre tahmini yaşam süresinin 24 yılın üzerinde olup bakiye ömrü düşünüldüğünde davacının hayatını idame ettirmesinde normal insanlardan fazla güç-efor sarf edeceğini, davalı sigorta şirketine yapılan başvurudan sonuç alınamadığını ileri sürerek 6100 sayılı HMK’nın 107. maddesi uyarınca fazlaya ilişkin hakları saklı kalmak kaydıyla 200,00 TL bakıcı gideri, 300,00 TL geçici iş göremezlik ve 9.500,00 TL sürekli iş göremezlik tazminatı olmak üzere 10.000.00 TL tazminatın temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında sürekli iş göremezlik tazminatı
 talebini 116.672,68 TL’ye, geçici iş göremezlik tazminatı talebini 8.406,06 TL’ye, bakıcı gideri talebi 5.116,80 TL’ye yükseltmiştir.
@@ -118,6 +130,8 @@ Davalı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi karar�
 
 ## Gaziantep BAM 3. HD 2024/19 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986886900)
+
 Davacı vekili dava dilekçesinde özetle; 28/06/2017 tarihinde, davacının yolcu olarak bulunduğu davalı ... şirketince ZMMS poliçesi ile sigortalı bulunan ..... plakalı minibüs ile .... plakalı plakalı aracın çarpışması sonucu davacının yaralandığını, bu nedenle şimdilik, ...... TL sürekli iş göremezlik tazminatı, ...... TL bakıcı gideri, .....
 
 …
@@ -141,6 +155,8 @@ Sosyal Güvenlik Kurumundan gelen yazı cevabına göre, davacıya trafik kazas�
 İncelenen kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b,1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/18 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994890600)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -170,6 +186,8 @@ Davalı... Sigorta AŞ vekili tarafından sunulan cevap dilekçesinden özetle; 
 Davalı sigorta şirketi aracın trafik sigortacısı olup kaza tarihi itibari ile 360.000,00 TL sağlık teminatı, 360.000,00 TL sakatlık teminatı limitleri ile ayrı ayrı sorumludur. (YARGITAY 4. Hukuk Dairesi ESAS NO : 2021/14907 KARAR NO : 2021/2758 ) Yine yerleşik Yargıtay içtihatları gereği geçici işgöremezlik tazminatı ile bakıcı ve zorunlu tedavi giderleri sağlık teminatı kapsamında olduğundan davalı sigorta şirketinin 360.000,00 TL sürekli iş göremezlik tazminatı, 5.487,06TL Geçici iş göremezlik tazminatı, 5.116,80TL Bakıcı gideri, 2.000,00TL Kaçınılmaz tedavi gideri olmak üzere toplam 372.603,86 TL tazminattan sorumluluğu bulunmaktadır.
 
 ## İstanbul BAM 8. HD 2023/2262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984103800)
 
 2918 sayılı Karayolları Trafik Kanununun 6110 Sayılı yasayla yeniden düzenlenen 98’inci maddesine göre yasaya aykırı olduğu, mahkeme tarafından kabul edilen protez gideri poliçe teminatı dışında olup bu bedellerin ilgili yasa uyarınca SGK tarafından karşılanması gerektiği, geçici iş göremezlik tazminatı teminat kapsamı dışında olduğu halde müvekkili şirket aleyhine geçici iş göremezlik tazminatına hükmedilmesinin hukuka aykırı olduğu, hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı ile protez gideri, birleşen dava ise; protez gideri istemine ilişkindir. Dosyanın incelenmesinde; ilk derece mahkemesince sürekli iş göremezlik tazminatı istemiyle ilgili dairemizin kaldırma kararı öncesi verdiği kararda;
 "136.056,44-TL sürekli iş göremezlik tazminatının 02/01/2015 tarihinden itibaren işleyecek adi temerrüt faiziyle birlikte davalıdan tahsiline" hükmettiği, davacı vekilinin istinafı üzerine dairemizce 11/11/2021 tarih ve 2020/280 esas 2021/1725 karar sayılı kararı ile; bilirkişi tarafından hesaplanan geçici iş göremezlik zararına hükmedilmemesi ve protez gideri yönünden kararın kaldırıldığı, yeniden yapılan yargılama sonucunda ilk derece mahkemesince "sigorta şirketi yönünden sürekli iş göremezlik tazminatının ödendiği" gerekçesi ile talebin reddine karar verildiği anlaşılmıştır. Davacı vekilinin de kabulünde olduğu üzere mahkemece hükmedilen sürekli iş göremezlik tazminatının kararın icraya konması üzerine davalı sigorta şirketi tarafından ödendiği, bu nedenle mahkemece sürekli iş göremezlik tazminatı yönünden karar verilmesine yer olmadığına dair karar verilmesi gerekirken, davanın reddine karar verilmiş olması ve buna göre de vekalet ücreti ile yargılama giderine hükmedilmesi yerinde bulunmamıştır.

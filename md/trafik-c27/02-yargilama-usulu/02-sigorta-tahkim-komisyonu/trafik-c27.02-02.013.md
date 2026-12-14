@@ -42,6 +42,8 @@ Davacılar vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESAS
 
 ## Ankara BAM 26. HD 2025/319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131099500)
+
 Davacı vekili, 30.07.2012 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı otobüs ile ... plakalı aracın çarpışması sonucunda meydana gelen kazada otobüstü yolcu olan davacının yaralandığını, kazada her iki sürücünün de kusurlu olduğunu, davacının 04.01.2019 tarihli engelli raporu uyarınca %14 oranında sürekli engelli kaldığını ve sürekli tedavi görmek zorunda kaldığını, birçok masraf yaptığını, hastane masrafları, ulaşım giderlerini karşılayamaz hale geldiğini, davalı sigorta şirketine yapılan başvurudan sonuç alınamadığını, aracın Zorunlu Karayolu Taşımacılık Mali Mesuliyet Sigortacısı ... Sigorta AŞ aleyhinde Sigorta Tahkim Komisyonuna 2019 E.57022-57023 sayı ile başvuru yapıldığını ve ...
 
 …
@@ -66,6 +68,8 @@ Davalı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi karar�
 
 ## İstanbul BAM 8. HD 2025/233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115305800)
+
 Sigorta A.Ş. aleyhine, dosyamıza konu trafik kazasından kaynaklanan maddi tazminat talebinde bulunduğu, Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti'nin ... esas sayılı dosyası ile başvuruyu esastan incelediği, bilirkişi raporu doğrultusunda başvuranın %100 kusurlu olması nedeniyle başvurunun esastan reddine karar verdiği, davacı vekilinin karara itirazını inceleyen İtiraz Hakem Heyeti'nin 31/05/2021 tarihli kararı ile itirazın reddine karar verdiği, davacının daha öncesinde Sigorta Tahkim Komisyonu ve Uyuşmazlık Hakem Heyeti tarafından esastan karara bağlanan uyuşmazlıkla ilgili dava açamayacağı, kesin hüküm dava şartının bulunmadığı" gerekçesi ile; "Davacının davasının kesin hüküm dava şartı yokluğundan REDDİNE" karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur.
 Davacı vekilinin istinaf nedenleri; ilk derece mahkemesince karara dayanak yapılan Sigorta Tahkim Komisyonu kararında, kazanın meydana gelmesindeki kusur oranlarının doğru hesaplanmadığı, dosya içerisindeki bilgi ve belgelerin Sigorta Tahkim Komisyonunun sınırlarını aşar nitelikte keşif yapılması, tanık dinlenilmesi...vs gibi delillerin toplanmasını gerektirdiğinden verilen kararın hukuk hakiminin inceleme yapmasını engellemeyeceği hususuna ilişkindir. Dava, trafik kazasına bağlı cismani zarar nedeniyle tazminat istemine ilişkindir. Bilindiği gibi kesin hüküm, ilişkin olduğu konuda uyuşmazlığı ortadan kaldırır. Bu yüzdendir ki açılan bir dava hakkında kesin hüküm bulunmaması bir yargılama koşulu olup, mahkemece re'sen gözetilmesini gerektirir.(HMK.m.303) Tarafları, dava konusu ve dava sebebi aynı olan kesinleşmiş karar, sonradan açılan dava için kesin hüküm teşkil eder. Gerek maddi, gerek şekli anlamda kesin hüküm dava şartlarından olmakla hâkim tarafından kendiliğinden gözetilir ve varlığı saptandığı takdirde kesin hükmün varlığı nedeniyle davanın reddi gerekir.
 Bir kararın kesin hüküm oluşturup oluşturmayacağının değerlendirilmesi için de, evvelce verilen kararın usulüne uygun şekilde kesinleştirilmiş olması zorunludur.
@@ -78,6 +82,8 @@ Her iki taraf hakkında da temyiz süresi ancak bu tebliğ tarihinden itibaren i
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun kabulü ile kararın HMK'nın 353/1-a/4.madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2025/210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128233400)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
@@ -92,6 +98,8 @@ Sigorta Anonim Şirketi aleyhine (ZMS sigortacısı) 27/03/2020 tarihinde ... pl
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## Ankara BAM 26. HD 2025/200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125067000)
 
 Davacılar vekili, 14.02.2008 tarihinde dava dışı sürücü ... idaresinde olup davalı ... şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı motosiklet ile seyir halinde iken yaya ...’e çarpması sonucunda vefat ettiğini, müteveffanın eşi ve çocukları olan davacıların destekten yoksun kaldığını, kazanın meydana gelmesinde davacıların ve müteveffanın kusuru bulunmadığını, davalı ... şirketine yapılan başvurudan ve arabuluculuk aşamasından sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107.
 
@@ -108,6 +116,8 @@ Mahkemece, davanın trafik kazasından kaynaklanan ölüm nedeniyle destekten yo
 Somut olayda 14.02.2008 tarihinde meydana gelen trafik kazasında vefat eden ...'in eş ve çocukları olan davacılar tarafından davalı ... aleyhine destekten yoksun kalma tazminatı talebiyle dava açıldığı, davacı ... vekili tarafından davalı ... aleyhine destekten yoksun kalma tazminatı talebiyle Sigorta Tahkim Komisyonu'na yapılan başvuru sonucunda verilen 14.10.2019 tarihli ve K-2019/83221 Karar sayılı Uyuşmazlık Hakem Kararı ile başvurunun zamanaşımı nedeniyle reddine karar verildiği anlaşılmakla öncelikle bu başvuruya ilişkin tahkim dosyasının getirtilmesi, kararın kesinleşip kesinleşmediğinin belirlenmesi, Sigorta Tahkim Komisyonu'nun 14.10.2019 tarihli ve K-2019/83221 sayılı kararının tarafları, konusu ve hukuki sebebine göre dava şartı niteliğindeki kesin hüküm yönünden değerlendirilmesi ve varılacak sonuç çerçevesinde karar verilmesi gerekirken bu yönde herhangi bir inceleme ve değerlendirme yapılmadan karar verilmiş olması doğru görülmemiştir.
 
 ## Ankara BAM 26. HD 2025/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125074500)
 
 Davacı vekili, 25.04.2012 tarihinde davacının idaresindeki ... plakalı araç ile seyir halinde iken ters yönden gelen aracın sol yan dikiz aynasına çarpması sonucunda dikiz aynasından kopan camların gözüne gelerek yaralanmasına neden olduğunu, kaza nedeniyle davacının sağ ve sol gözünde görme kaybı oluştuğunu, yaralanmaya sebep olan araç ve sürücüsünün olay yerini terk etmesi ve davacının gözünden yaralanması nedeniyle tam bir tespit yapamadığını, olayla ilgili Ankara Cumhuriyet Başsavcılığının 2012/121086 sayılı soruşturması bulunduğunu, kazanın meydana gelmesinde davacının kusuru bulunmadığını, davacının esnaf olup kalıcı görme bozukluğu nedeniyle işlerini yapamadığını ve hayatını idame ettirmekte zorlandığını, 03.10.2018 tarihinde Sigorta Tahkim Komisyonuna müracaat edildiğini, ancak 19.03.2019 tarihli kararla yargılama konusu olduğu gerekçesiyle talebin reddedildiğini, bunun üzerine Ankara 14.
 
@@ -129,6 +139,8 @@ Davacı vekili ile davalı vekilinin istinaf başvurularının kabulü ile; ilk 
 
 ## İstanbul BAM 40. HD 2025/197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129003700)
+
 Yalova Cumhuriyet Başsavcılığının 2017/1725 soruşturma numaralı dosyasında müvekkili davacı ile dava dışı araç sürücüsünün edimsiz uzlaşma sağlamasını, müvekkilinin sigorta şirketinden alacağının sona erdirmeyeceğini, CMK'nin 255'inci maddesi uyarınca bir suçtan dolayı iki veya daha fazla kişinin ceza sorumluluğu söz konusuysa uzlaşmadan ancak uzlaşan kişinin yararlanabileceğini belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir. HMK'nin 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir. Davanın açılmasının usul hukuku bakımından ortaya çıkardığı sonuçlardan biri de davanın görülmekte olmasıdır. Aynı konuda, aynı taraflar arasında, aynı dava sebebine dayanarak daha önce bir dava açılmış ve bu dava görülmekte (derdest) ise aynı konunun (uyuşmazlığın) yeni bir dava konusu yapılma olanağı bulunmamaktadır. Çünkü aynı konuda iki dava açılmasında davacının hukuken korunmaya değer bir çıkarı bulunmamaktadır.
 Dava şartlarını düzenleyen HMK'nin 114'üncü maddesinin 1'inci fıkrasının (ı) bendinde "Aynı davanın, daha önceden açılmış ve hâlen görülmekte olmaması" biçiminde ifade edilen derdestlik dava şartlarındandır. Buna göre önceden açılmış bir dava devam etmekte iken aynı konuda yeniden dava açılamaz. Buna rağmen açılırsa yeni dava usulden reddedilir. Derdestlikten söz edilebilmesi için, daha önce açılmış olan davanın tarafları ile konusunun ve dava sebebinin aynı olması gerekmektedir. Öte yandan dava konusu uyuşmazlığın, daha önce kesin bir hüküm ile çözümlenmemiş olması da dava şartlarındandır. Aynı konuda, aynı taraflar arasında, aynı dava sebebine dayanarak daha önce dava açılmış ve verilen hüküm kesinleşmiş ise, artık o dava konusu hakkında kesin hüküm vardır. Aynı dava (uyuşmazlık) yeni bir dava konusu yapılamaz; yapılırsa, mahkemenin kesin hüküm varlığını kendiliğinden gözeterek davayı esasa girmeden (usulden) reddetmesi gerekir.
 
@@ -141,6 +153,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekilinin ist
 
 ## İstanbul BAM 9. HD 2025/66 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115802400)
+
 Başvuruya konu aracın 17/12/2021 tarihinde başvurucu tarafından mülkiyetinin devredilmesi neticesinde başvurucunun değer kaybı bedeli talep etme hakkını hıfzettiğine dair dosya kapsamında bilgi ve belge bulunmadığı ve bunun neticesinde başvurucunun dava ehliyeti bulunmadığı anlaşılarak HMK'nın 114.maddesi gereğince dava şartı eksikliğinden talebin usulden reddine ..." karar verilmiştir.Eldeki davada dava dilekçesinde, söz konusu kaza nedeniyle meydana gelen reel değer kaybı bedelinin tahsili amacıyla taraflarınca 08/04/2022 tarihinde Sigorta Tahkim Komisyonuna 2022.E.124382 sayılı dosyasıyla başvuru yapıldığını, İlgili dosyada taraflarına tebliğ edilen 2022.E.124382 28/09/2022 tarih ve K-2022/253746 sayılı Uyuşmazlık Hakem Kararında; davacının hukuki yararının bulunmamasından hareketle hukuka aykırı olarak usulden reddine karar verildiğini, akabinde taraflarınca tekrar STK 2022.E.364494 sayılı dosyasıyla Sigorta Tahkim Komisyonu'na başvuru yapıldığını, ancak yine davacının hukuki yararının bulunmamasından hareketle 2022.E.364494 26/05/2023, K-2023/144692 sayılı Uyuşmazlık Hakem Kararında hukuka aykırı olarak usulden reddine karar verildiğini beyan ederek, taraflar arasındaki reel
 değer kaybı bedeline ilişkin uyuşmazlık sebebi ile talep edebilecekleri miktarın bilirkişi marifeti ile tespit edilmesinden sonra fazlaya ilişkin hakları saklı kalmak kaydıyla davanın kabulüne, şimdilik 10,00 TL reel değer kaybı bedelinin poliçe limitleri dahilinde davalı sigorta şirketinden temerrüt tarihinden itibaren avans faizi ile birlikte tazminine karar verilmesi talep edilmiştir.Somut uyuşmazlıkta Uyuşmazlık Hakem Heyetinin 03/10/2022 açılış tarih, 2022.E.364494, 26/05/2023 karar tarih, K-2023/144692 sayılı kararı ile eldeki uyuşmazlıkta 22/10/2021 tarihinde ... plakalı aracın davacıya ait ... plaka araca çarpması nedeniyle değer kaybı talep edildiği, eldeki davada da aynı kaza aynı vakıalara dayanıldığı, taraflarının ve konusunun aynı olduğu, davacının Uyuşmazlık Hakem Heyetinin 03/10/2022 açılış tarih, 2022.E.364494, 26/05/2023 karar tarih, K-2023/144692 sayılı kararına karşı itiraz yoluna başvurmadığından kararın kesinleştiği, bu durumda uyuşmazlığın taraflarının ve konusunun aynı olmasına ve şekli anlamda kesinleşen hükmün HMK'nın 303/1. maddesi gereğince de maddi anlamda kesin hüküm oluşturduğunun anlaşılmasına göre İlk Derece Mahkemesince davanın kesin hüküm nedeniyle
 usulden reddine karar verilmesinde isabetsizlik bulunmamaktadır.Bu nedenlerle; davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilmiştir.
@@ -148,6 +162,8 @@ usulden reddine karar verilmesinde isabetsizlik bulunmamaktadır.Bu nedenlerle; 
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/28 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107028000)
 
 Sigorta Tahkim Komisyonu kararına esas alınan bilirkişi raporunda kusur oranlarının doğru hesaplanmadığı, dosya kapsamında yer alan bilgi ve belgeler Sigorta Tahkim Komisyonunun sınırlarını aşan şekilde kapsamlı inceleme gerektirdiği için söz konusu kararın verildiği, dolayısıyla verilen kararın mahkemece inceleme yapılmasını engeller nitelikte olmadığı, kesin hüküm sayılamayacağı hususlarına ilişkindir.İlk derece mahkemesince 10.07.2024 tarihli karar ile, davacı vekili tarafından süresinde istinaf harç ve masrafları yatırılmadığından davacı vekilinin istinaf isteminin vazgeçilmiş sayılmasına karar verilmiş, karara karşı davacı vekilince eski hale getirme talebinde bulunulmuş ve istinaf kanun yoluna başvurulmuştur.Davacı vekili 22.07.2024 tarihli dilekçesi ile; hakkında Gaziantep Barosu tarafından 14.06.2024 tarihinde tedbiren işten yasaklama kararı verildiğini, karara binaen 24.06.2024 tarihinde UYAP sistemine giriş ve sair vekillik işlemlerinin engellendiğini, karara karşı yaptığı itiraz neticesinde TBB Disiplin Kurulu'nun 19.07.2024 tarihli kararı ile tedbiren işten yasaklama kararının kaldırıldığını ve bu kararın kendisine 22.07.2024 tarihinde tebliğ edildiğini, bu tarihten
 sonra UYAP sistemine erişiminin sağlandığını, tedbiren işten yasaklandığı süre içerisinde vekil olarak müvekkili lehine herhangi bir işlem yapamadığını ve eksik istinaf harçlarını yatıramadığını, müvekkilinin hak kaybına uğradığını, UYAP sistemine erişiminin sağlanması üzerine eksik harçların tamamlandığını belirterek eski hale getirme talebinin kabulü ile istinaf başvurusunun değerlendirme kararına karşı istinaf istemlerinin kabulüne karar verilmesini talep etmiştir.Dava, trafik kazasına bağlı cismani zarar nedeniyle geçici ve sürekli iş göremezlik, bakıcı gideri ve tedavi gideri talebine ilişkindir.(1) Davacı vekilinin eski hale getirme talebine yönelik yapılan incelemede;Eski hale getirme talebi 6100 sayılı HMK'nın 95 ila 101 . madde hükümlerinde düzenlenmiş olup, 100/1. maddesinde "İlk derece mahkemeleri veya bölge adliye mahkemelerinde eski hale getirme talebi, ön sorunlar hakkındaki usule;
@@ -157,6 +173,8 @@ sonra UYAP sistemine erişiminin sağlandığını, tedbiren işten yasaklandı�
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin 10.07.2024 tarihli ek kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/2290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108835700)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -170,6 +188,8 @@ Anılan raporda, desteğin evlilik yaşı hayatın olağan akışına uygun olma
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Taraf vekillerinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/2138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100327800)
 
 KTK'nın 109. maddesinde de açıklandığı üzere zaman aşımının açıkça zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten itibaren başlayacağının belirtildiği, uzamış ceza zamanaşımı süresinin dava konusu kaza nedeniyle 8 yıl kabul edildiği, dava konusu kazanın 02/05/2013 tarihinde meydana geldiği, zaman aşımının dava konusu kazaya bağlı tedavinin bitmesinden itibaren başlayacağının ilk derece mahkemesi tarafından gözetilmediği, Uyuşmazlık Hakem Heyeti'nin 06/12/2021– 2021.E.261802 ve 07/06/2022– K-2022/135766 numaralı kararının zamanaşımını kestiği, ilk derece mahkemesi tarafından yeterli incelemenin yapılmadığı ve zaman aşımını kesen unsurların araştırılmadığı hususlarına ilişkindir.Görülmekte olan dava; trafik kazasına bağlı cismani zarar sebebiyle geçici ve sürekli iş göremezlik, bakıcı gideri ile tedavi gideri tazminatı istemine ilişkindir.2918 sayılı KTK'nın 109.maddesinde haksız fiil niteliğindeki trafik kazalarından doğan tazminat taleplerinin, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağı, davanın, cezayı gerektiren bir fiilden doğması ve ceza
 kanununun bu fiil için daha uzun bir zamanaşımı süresi öngörmüş olması halinde, bu sürenin maddi tazminat talepleri içinde geçerli olacağı hüküm altına alınmıştır.Yine maddi ve manevi tazminat istemlerinin bağlı olduğu zamanaşımı süreleri 6098 sayılı Türk Borçlar Kanunu'nun 72. (mülga 818 sayılı Borçlar Kanunu'nun 60.) maddesinde de düzenlenmiştir.6098 Sayılı TBK'nın 72/1. maddesinde "Tazminat istemi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yılın ve her halde fiilin işlendiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar. Ancak, tazminat ceza kanunlarının daha uzun bir zamanaşımı öngördüğü cezayı gerektiren bir fiilden doğmuşsa, bu zamanaşımı uygulanır" denilerek mülga 818 sayılı BK'nın 60. maddesinde olduğu gibi üç türlü zamanaşımı süresi öngörülmüştür.6098 Sayılı TBK'nın 72/1. (BK'nın 60/1.) maddesi, özellikle zamanaşımının başlangıç anını belirleyen bir düzenlemedir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2025/23 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109818300)
+
 Davacılar vekili dava dilekçesinde,12/02/2018 tarihinde davalı sigorta şirketi nezdinde trafik sigortalı aracın sürücüsünün araçla seyri sırasında direksiyon hakimiyetini kaybetmesiyle meydana gelen tek taraflı kazada araçta yolcu olan ...'in hayatını kaybettiğini,davalı tarafından ölenin desteğinden yoksun kalan davacılara ödenen tazminatın yetersiz olduğunu ileri sürerek, davacı eş ... için 2.500,00 TL, oğulları ... için 100,00 TL, ... ve ... için 500,00'er TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek ticari temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini davacı ... için 113.094,66 TL, davacı ... için 1.750,14 TL, davacı ... için 12.109,40-TL olarak artırmıştır.
 
 Davalı vekili cevap dilekçesinde, davanın reddini talep etmiştir.
@@ -44,6 +46,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1.
 
 ## Adana BAM 3. HD 2024/2237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068760500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kısmen kabulü ile, 12.120,80 TL'nin 28/03/2020 tarihi itibariyle işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, fazlaya ilişkin istemin reddine karar verildiği görüldü.
 
 …
@@ -57,6 +61,8 @@ Dava dışı ... ... plakalı otomobil otomobil sürücüsü 2918 sayılı KTK.'
 ''8-Davalı lehine vekalet ücreti takdirine yer olmadığına,'' şeklinde DÜZELTİLMESİNE …
 
 ## Sakarya BAM 3. HD 2024/2030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093007200)
 
 Davalı vekilinin cevap dilekçesinde; dava konusu trafik kazası nedeniyle araçta değer kaybı bedelinin davalı tarafça ödendiğinden mükerrer taleplerin reddini, davacı tarafça davalıya başvuru yapılmaksızın tahkim yoluna gidildiğini, değer kaybının bilirkişi aracılığıyla tespitinin gerektiğini belirterek davanın reddini talep etmiştir.
 
@@ -100,6 +106,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b
 
 ## Ankara BAM 26. HD 2024/1630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105615200)
+
 Davacı vekili, 22.01.2019 tarihinde davacı şirkete ait ... plakalı aracın ... Sınır Kapısı yönüne seyir halinde iken, davalı şirketin yasal yükümlülükleri yerine getirmeksizin, kaza önleyici levha ve ışıklandırma ile yön levhaları koymaksızın yol üzerinde çalışmalar yapması nedeniyle kaza yaptığını ve yoldan çıkarak ... Gümrük Kapısı İnşaatı alanına girip beton direğe çarptığını, inşaat alanında bulunan 3 metre derinlikteki çukura düştüğünü, kaza nedeniyle aracın pert hale geldiğini, davalılar ...
 
 …
@@ -121,6 +129,8 @@ Davacı vekilinin ve davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri 
 
 ## Ankara BAM 26. HD 2024/1542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101274500)
+
 Dava, trafik kazasından kaynaklanan hasar bedeli, değer kaybı ve kazanç kaybı bedeli istemine ilişkindir.
 
 Davacı vekili, 20.01.2020 tarihinde davalı sigorta şirketine ihtiyari mali sorumluluk sigortası ile sigortalı, davalı ...'a ait ve idaresinde bulunan ... plakalı aracın davacıya ait ... plakalı araca çarpması sonucu davacı aracının maddi hasara uğradığını, davalının zorunlu mali sorumluluk sigortacısı tarafından poliçe limiti ile sınırlı olarak yapılan 41.000TL ödemenin mahsubu ile bakiye hasar bedelinin, araç değer kaybı ve kazanç kaybının davalılardan tahsilini talep etmiş, mahkemece davanın kısmen kabulüne karar verilmiştir.
@@ -130,6 +140,8 @@ taşıtın seyir sefer yaptığı kendi şeridi önüne çıkarak kazayı meydan
 durduğunu, o esnada Mamak- Pursaklar istikameti en sol şeritten gelen aracın kendisine çarptığını beyan ettiği anlaşılmakla mahkemece kazanın meydana gelmesinde davalının %100 oranında kusurlu olduğu kabulü ile hüküm kurulmasında isabetsizlik görülmemiştir.
 
 ## Ankara BAM 26. HD 2024/1461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096844600)
 
 Davacı vekili, 4.05.2020 tarihinde davacı adına kayıtlı ... plakalı aracın dava dışı sürücü ... idaresinde seyir halinde iken üzerinde ... yazan rögar kapağına çarpması neticesinde direksiyon hakimiyetini kaybetmesi nedeniyle meydana gelen trafik kazasında aracın zarar gördüğünü, ...' ye müracaatları üzerine kazanın meydana geldiği bölgede Karayolları Genel Müdürlüğü adına çalışma yapan yüklenici firma ... Taah. İnş.
 
@@ -151,10 +163,14 @@ olayın sonucuna etkisi nedeniyle, 2918 sayılı Karayolları Trafik Kanunu’nu
 
 ## İstanbul BAM 3. HD 2024/1272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020099400)
+
 Sigorta A.Ş. tarafından iş bu kaza sebebiyle oluşan hasar bedelinin ödendiği, teknik kanaate göre; sigorta kapsamında meydana gelen hasar sonrasına onarımın layığı ile yapılmaması sebebiyle araçtaki hasarın arttığı kanaatine varıldığı, taraflar arasında akdedilen poliçede söz konusu hasarın ek sözleşme ile sigorta güvencesine alınmadığı, onarımı yapan servisin ayrı bir tüzel kişilik olduğu, hasarın onarımında sunulan hizmetin gerektiği veçhi ile sunulmaması sebebinden kaynaklandığı, sigorta eksperinin araç hasarı konusunda yeterli olarak bilgilendirilmediği ve ayrı bir tüzel kişiliğin hizmet kusuru sebebiyle verdiği zarardan davalı sigorta şirketine sorumluluk yüklenemeyeceği, diğer davalı şubelerin ise tüzel kişiliğinin bulunmadığı, tüzel kişiliği bulunmayan şubelere karşı dava yöneltilemeyeceği, davacının aracında meydana gelen hasar bedeli, değer kaybı ve faturalandırılan giderlerin bilirkişi raporuyla belirlendiği, davalılar tarafından yapılan sair itirazların yersiz olduğu, davacının uçak biletine ilişkin giderin ispata muhtaç kaldığı kanaatine varılmakla davanın kısmen kabulüne dair aşağıdaki şekilde hüküm tesis edilmiştir." gerekçeleriyle 1-Davanın kısmen kabulü ile
 197.747,40 TL araç onarım bedeli, 50.000,00 TL değer kaybı, 33.663,65 TL gider bedeli olmak üzere toplam 281.411,05 TL'nin dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalı ... A.Ş.'den alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine, 2-Davanın davalılar ... A.Ş. Milas şubesi ve ... A.Ş. İstanbul Anadolu Şubesi yönünden pasif husumet yokluğundan reddine, 3-Davanın ... Sigorta A.Ş. Yönünden reddine, karar verilmiştir. Karara karşı davalı ... A.Ş. tarafça istinaf kanun yoluna başvurulmuştur. Davalı ...
 
 ## Ankara BAM 35. HD 2024/954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046818000)
 
 Mahkemece yapılan yargılama sonunda, meydana gelen tek taraflı trafik kazasında davacı taraf sürücüsü ...’ün kusursuz olduğu, olay yerindeki üst yapı veya asfaltlama çalışmasından sorumlu olan ilgili kurum veya kuruluşun %100 oranında kusurlu olduğu, alınan bilirkişi raporuna göre dava konusu aracın hasar bedelinin 59.773,80TL olduğu, aracın onarımının 4 iş gününde yapılabileceği, bu süre içerisinde ikame araç bedeli olarak 700,00TL talep edilebileceği, değer kaybı zararının 8.000,00.-TL olacağının tespit edildiği, hasar ve ikame araç bedeli yönünden bu miktarlara asıl davanın ıslah edildiği, değer kaybı yönünden ise ek dava açıldığı, TBK'nın 61. maddesi kapsamında davalıların zarardan birlikte sorumlu oldukları gerekçesiyle, “Asıl ve birleşen Davanın KABULÜ ile; 59.773,80-TL onarım bedeli, 700,00-TL İkame araç bedeli, 8.000,00-TL değer kaybı olmak üzere toplam 68.473,80-TL tazminat kaza tarihi olan 23/03/2021 tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan alınarak davacıya verilmesine” karar verilmiş, karara karşı davalılar vekilleri tarafından ayrı ayrı istinaf kanun yoluna başvuru yapılmıştır.
 

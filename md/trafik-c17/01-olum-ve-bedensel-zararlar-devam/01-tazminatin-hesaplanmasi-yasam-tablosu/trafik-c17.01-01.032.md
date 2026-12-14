@@ -45,6 +45,8 @@ Davalı ... vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 mad
 
 ## İstanbul BAM 9. HD 2022/405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739745700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -74,6 +76,8 @@ Bu nedenle mahkemece kusura ilişkin rapor alınmamasının iş bu davanın sonu
 
 ## İstanbul BAM 9. HD 2022/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737891600)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -88,6 +92,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... vekili ile 
 
 ## İstanbul BAM 9. HD 2022/326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739487700)
+
 Aktüer bilirkişi raporunda geçici ve sürekli iş göremezlik tazminatı hesaplanmış ve ıslah da buna göre yapılmıştır. Mahkemece de sürekli ve geçici maluliyete göre yapılan aktüer raporundaki tazminata hükmedilmiştir. Oysa dava dilekçesinde bulunmayan talebin ıslah yoluyla eklenmesi olanağı yoktur. Mahkemece bilirkişinin sürekli maluliyete ilişkin tazminat hesabı esas alınarak hüküm kurulması, ıslah dilekçesi ile talep edilen geçici maluliyet tazminatı talebi konusunda esasa ilişkin karar verilmesine yer olmadığına karar verilmesi gerektiğinden ..." gerekçesiyle kararın kaldırılmasına karar verilmiştir. Dosya kapsamından, 16/04/2012 tarihinde meydana gelen tek taraflı trafik kazasında dava dışı ...'nın idaresindeki araçta yolcu olan davacının yaralanması ve ... plakalı aracın ZMM poliçesi bulunmaması nedeniyle davalı ...' ndan maddi tazminat talep edildiği anlaşılmaktadır. İlk Derece Mahkemesince; Dairemiz kararı doğrultusunda (Hatır taşıması ve müterafik kusur olup olmadığı hususunda) aktüerya raporu alınarak istinafa konu karar verilmiştir. İlk Derece Mahkemesince;
 " ... sürekli iş göremezlik dönemine ait bakiye maddi zararının 21.572,86-TL olarak hesaplandığı, ... davacının bakiye sürekli iş göremezlik tazminat miktarı olan 21.572,86 TL'den takdiren % 20 oranında indirim yapılmış ..." gerekçesiyle hüküm kurulmuş ise de; Dosyada 11/01/2017 tarihli aktüer rapor bulunmakta olup, bu raporda geçici ve daimi iş görmezlik birlikte hesaplanmış, toplamından davalının yaptığı ödemenin güncellenmiş değeri düşülmüş ve önceki hükme esas 23.068,20 TL hesaplama yapılmıştır. Sonuç olarak; Davacı istinafında bahsi geçen, 2020 asgari ücret verileri baz alınarak yapılan hesaplama da görülmemiştir. Ayrıca mahkemece verilen ilk karar davacı tarafça istinaf edilmemiş, davalı tarafça istinaf edildiğinden yeniden aktüerya raporu alınmıştır. Bu durumda ilk rapor tarihindeki veriler bakımından davalı yararına usulü kazanılmış hak oluştuğu da değerlendirildiğinde, Davacı vekilinin 2021 yılı asgari ücret verilerine göre hesaplaması gerektiğine yönelik istinaf talebi yerinde görülmemiştir.
 
@@ -96,6 +102,8 @@ Aktüer bilirkişi raporunda geçici ve sürekli iş göremezlik tazminatı hesa
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin istinaf başvurusunun reddine, davalı vekilinin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735878600)
 
 23.01.2013 tarihli Ümraniye Eğitim ve Araştırma Hastanesi tarafından tanzim edilmiş sağlık raporundaki %18 özür oranı kabul edilerek 44.687,35-TL'nin davadan önce müvekkiline ödeme yapıldığı belirtildiğine ve davadan önceki ödeme sırasında bu hususa itirazları bulunmadığına göre %18 özür oranının müvekkili lehine usuli kazanılmış hak teşkil ettiğini, davalı ... şirketinin bu maluliyet oranı ile bağlı olduğu kabul edilerek bu yönde hesaplama yapılması ve müvekkilinin karşılanmamış zararının belirlenmesi gerekirken maddi tazminat taleplerinin reddine karar verilmesinin doğru olmadığını, 23.01.2013 tarihli sağlık kurulu raporu ile 22.06.2015 tarihli ATK raporu arasında açık çelişki oluşmasına rağmen bu çelişinin giderilmesi taleplerinin reddedildiğini, akabinde müvekkiilinin İstanbul Eğitim ve Araştırma Hastanesi'nden 25.12.2015 tarihli rapor aldığını, raporda %17 maluliyeti bulunduğu yönünde tespit yapıldığını, akabinde mahkemece ATK Genel Kurulu'ndan alınan raporda, eski ATK raporuna benzer şekilde hatalı değerlendirme yapıldığını, aktüerya raporunda müvekkiline davadan önce yapılan yetersiz ödemenin hukuka aykırı bir şekilde geçici iş göremezlik zararından tenzil edildiğini,
 kazadan önce varlığı bilinmeyen tümörün zararlı etkilerinin, kaza nedeniyle müvekkilinin kolunun kırılması ile ortaya çıktığını, aradaki illiyet bağının göz ardı edildiğini, kaza olmasaydı müvekkilinin kolundaki gizli tümörün nüksetmeyeceğini, yerel mahkemece hükmedilen manevi tazminatın az olduğunu belirterek kararın kaldırılmasını istemiştir. 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince, İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Somut olayda, meydana gelen çift taraflı trafik kazasında ... plakalı ticari taksinin sürücüsü olan davacının sol el bileğinde kırık oluşacak şekilde yaralandığı, kaza nedeniyle oluşan kırık nedeniyle davacının öncesinde sol el bileğinden mevcut olan tümörün otaya çıktığı, davacının ameliyat edilerek el bileğine platin takıldığı ve sabitleme (artrodezi) işlemi yapıldığı anlaşılmıştır.
@@ -131,6 +139,8 @@ Davalı ... Sigorta AŞ. vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kan
 
 ## İstanbul BAM 8. HD 2022/281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735580400)
+
 2918 sayılı KTK'nun 97.maddesinde 6704 sayılı Yasa'nın 5.maddesi ile yapılan değişiklik sonucunda, dava açmadan önce sigorta şirketine başvuruda bulunulmuş olması, dava şartı haline getirilmiş ise de, bunun tamamlanabilir dava şartı niteliğinde olduğu, dava şartının yerine getirilmesi için davacıya süre verilmeden ve sonucu beklenilmeden, davanın dava şartı yokluğundan reddine karar verilmesinin hatalı olduğuna işaret edilmek suretiyle, ilk derece mahkemesince verilen 29/05/2017 günlü kararın HMK'nun 353/1-a/4 ve 353/1-a/6 madde hükümleri kapsamında kaldırılmasına karar verilmiştir.
 Mahkemece yapılan yargılama sonucunda; istinaf ilamı doğrultusunda, davacı tarafa süre verildiği, davacının sigorta şirketine 19/06/2016 tarihinde başvuruda bulunduğu, kaldırma kararında belirtilen dava şartı noksanlığının bu şekilde giderildiği açıklandıktan sonra; davacının yaralanması ile sonuçlanan trafik kazasının oluşumunda sigortalı araç sürücünün tam kusurlu olduğu, Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik hükümlerine göre düzenlenen rapordan da anlaşılacağı üzere davacının özür oranının %4 olduğu, iyileşme süresinin 6 ay bulunduğu benimsenmek suretiyle, TRH-2010 Yaşam Tablosu ve progresif rant yöntemi gözetilerek düzenlenen 26/04/2021 günlü kök ve 02/07/2021 günlü ek aktüer bilirkişi raporu doğrultusunda; "- Davanın kısmen kabul kısmen reddi ile, 69.271,75 TL maddi tazminatın 13/01/2017 dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, (davalı sigorta şirketinin poliçe limiti ile sorumlu tutulmasına)," karar verilmiştir. Karara karşı davalı sigorta şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.
 
@@ -142,6 +152,8 @@ Mahkemenin dosya kapsamına uygun gerekçesi ve takdirine, yerinde yapılan keş
 HÜKÜM: Gerekçe uyarınca; 1-Yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı sigorta şirketi vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737726700)
 
 Dava ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

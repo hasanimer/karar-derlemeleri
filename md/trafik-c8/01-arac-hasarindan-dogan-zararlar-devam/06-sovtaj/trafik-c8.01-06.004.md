@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2012/6315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807599200)
+
 Davacı vekili, davalı şirkete kasko sigortalı müvekkiline ait aracın tek taraflı trafik kazasında hasarlandığını, araçta yüklü olan akaryakıtın bir kısmının kaza mahalline aktığını belirterek 20.000 TL araç bedeli, 9.101 TL emtia bedeli, 699 TL çekici ücreti olmak üzere toplam 29.800 TL.nin olay tarihinden işleyecek reeskont faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı vekili istiap haddinin aşılması nedeniyle kazanın meydana geldiğini, bu durumun teminat kapsamında olmadığını, emtia davacıya ait olmadığından poliçe hükmüne göre teminat içinde bulunmadığını, hasar miktarının fahiş olduğunu, temerrüde düşürülmediklerini belirterek davanın reddini savunmuştur.
@@ -42,6 +44,8 @@ itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek
 
 ## Yargıtay 17. HD 2012/6308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807598100)
+
 Davacı vekili, davalı ... şirketine kaskolu müvekkiline ait araca diğer davalının yönetimindeki aracın çarpması sonucu hasarlandığını, davalı ...'nin kazada tamamen kusurlu olduğunu, aracın sigorta bedelinin 60.000 TL olup davalı ... şirketince 30.000 TL ödendiğini, müvekkilinin hasarlı aracını 7.000 TL karşılığında 3.kişiye sattığını belirterek şimdilik bakiye 23.000 TL.nın kaza tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
 Davalı ... AŞ. vekili, davanın zamanaşımına uğradığını, olay tarihinden itibaren 2 yıl içinde açılmadığını, davacının zararının karşılandığı, diğer davalı ... hakkında 1.Asliye Hukuk Mahkemesinde 2007/194 Esas sayılı dosyasında rücuen tazminat davası açıldığını belirterek davanın reddini savunmuştur.
@@ -57,6 +61,8 @@ Bu durumda mahkemece davalı ... hakkındaki davanın zamanaşımına uğramadı
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddi ile davalı ... AŞ.hakkında açılan dava yönünden davanın reddine dair davacı aleyhinde verilen hükmün ONANMASINA …
 
 ## Yargıtay 17. HD 2012/5522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787633400)
 
 Davalı ... vekili davacı aracının müvekkiline ait tamirhanede davacının talimatları doğrultusunda yapılarak davacıya teslim edildiğini, davacının tamir masrafını ödememesi nedeniyle Ankara 11.İcra Müdürlüğünün 2010/1045 sayılı dosyasında icra takibi yapıldığını, davacı borçlunun borca itiraz etmesi nedeniyle takibin durduğunu, mahkemenin 2010/375 Esas sayılı dosyasında itirazın iptali için dava açtıklarını, davacının müvekkiline ödemediği tamir masrafını müvekkilinden istemisinin hukuki mantığının anlaşılamadığını belirterek davanın reddini savunmuştur.
 
@@ -76,6 +82,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı ve birleşen dosy
 
 ## Yargıtay 17. HD 2012/5380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788218500)
+
 Davacı vekili, müvekkiline ait araca, davalıların malik ve sürücüsü olduğu aracın tam kusurlu çarpması sonucu hasarlandığını belirterek 34.700.00 TL’ndan, trafik sigortasından tahsil edilen 14.000.00 TL'nın mahsubu ile kalan 20.700.00 TL'nın faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalılar vekilleri, kusur oranına ve tazminat miktarına itiraz ederek davanın reddini savunmuştur.
@@ -91,6 +99,8 @@ Bu durumda mahkemece, trafik sigortası hasar dosyası da getirtildikten sonra �
 SONUÇ:Yukarıda açıklanan nedenle davalılar vekillerinin temyiz itirazlarının kabulü ile hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/2200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787788300)
 
 Davacı vekili, müvekkiline ait ticari kamyona, davalıya ait aracın tam kusurlu çarpması sonucu hasarlandığını belirterek 11.789.00 TL hasar bedelinden, davalının sigorta şirketlerinden karşılanan 8.000.00 TL'nın mahsubu ile kalan 3.789.00 TL hasar bedeli, 2.100.00 TL kazanç kaybı ve 300.00 TL çekici ücreti olmak üzere toplam 6.189.00 TL'nın faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -108,6 +118,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davalı vekil
 
 ## Yargıtay 17. HD 2011/8049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792544000)
+
 Davacı vekili, müvekkili şirkete ... sigortalı aracın pert olması nedeniyle 27.300 TL araç bedelinin sigortalıya ödendiğini, davalı tarafın olayda 6/8 oranında kusurlu olduğunu 6.750 TL sovtaj bedeli ve davalı aracının trafik sigortasından alınan 5.750 TL.nin mahsubu ile kusur oranına isabet eden bakiye 9.600 TL.nin ödeme tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
 Davalı ... İşletmeleri Genel Müdürlüğü vekili kusuru, hasarı kabul etmediğini belirterek davanın reddini savunmuştur.
@@ -124,6 +136,8 @@ kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/5116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793056500)
+
 Davacı vekili, davalı şirkete kasko sigortalı müvekkiline ait aracın tek taraflı trafik kazasında hasarlandığını, ekspertiz raporunda 28.856 TL tutarında hasar tesbit edildiğini, müvekkilince aracın olay yerinden servise çektirilmesi için 500 TL ödendiğini, davalının ihbara rağmen hasar bedelini ödememesi nedeniyle toplam 29.356 TL asıl alacak üzerinden Adıyaman 2. İcra müdürlüğünün 2006/1435 sayılı dosyasında icra takibi yapıldığını, davalının ödeme emrinin tebliğinden sonra icra dosyasına 11.000 TL asıl alacak ve ferilerini ödediğini, bakiye kısma itiraz ettiğini belirterek itirazın iptali ile takibin devamına ve inkar tazminatına karar verilmesini talep etmiştir.
 
 Davalı vekili, davacıya ait aracın öncesinde de pert olacak şekilde hasarlandığını, davacının aracı müvekkili şirketten hasarlı olarak satın alan 3. kişiden satın aldığını, davaya konu kaza nedeniyle de aracın pertinin uygun görüldüğünü ancak önceki kaza nedeniyle piyasa rayicinin düştüğünü müvekkili tarafından bu hususlar gözetilerek aracın piyasa rayicinin ve sovtaj bedelinin tesbit edildiğini, araç davacıda kaldığından bakiye 11.000 TL'nin ödenerek sorumluluklarının yerine getirildiğini, davacının talebinin fahiş olduğunu, alacak likit olmadığından inkar tazminatına karar verilemeyeceğini belirterek davanın reddini savunmuştur.
@@ -139,6 +153,8 @@ Bu durumda mahkemece İTÜ veya Karayolları Genel Müdürlüğü fen heyetinden
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı ... vekilinin tüm, davalı ...Ş vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalı ...Ş vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve aşağıda dökümü yazılı 111 …
 
 ## Yargıtay 17. HD 2010/2111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793232900)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı davalıya ait aracın çalınması nedeniyle 22.950 TL araç bedelinin sigortalıya ödendiğini, daha sonra aracın bulunması üzerine sovtaj ve devir işlemleri yapılmak istendiğinde araç üzerinde haciz şerhleri bulunması nedeniyle işlemlerin yapılamadığını, ihtara rağmen davalının bu takyidatları kaldırmadığını belirterek 8.500 TL sovtaj bedelinin ödeme tarihinden işleyecek ticari avans faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -158,6 +174,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı ... Sigorta AŞ vekilinin temyi
 
 ## Yargıtay 17. HD 2008/4727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870598100)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araca, davalıların maliki ve sürücüsü oldukları aracın çarparak hasara neden olduğunu ileri sürerek, sigortalısına ödenen 5.000 YTL tazminatın, ödeme tarihinden işleyecek yasal faiziyle birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı ... vekili cevap dilekçesiyle, davaya İzmir Mahkemelerinde bakılması gerektiğini, kusur ve hasara itirazları olmadığını, zarardan aracın trafik sigortasını yeniletmeyen diğer davalının sorumlu olduğunu, davanın reddini savunmuştur.
@@ -173,6 +191,8 @@ Hükme esas alınan bilirkişi raporunda, aracının tamirinin ekonomik olmadı�
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2008/2817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870885700)
 
 Davacı vekili, davalı ... İnş. ve Beton San. Tic.
 

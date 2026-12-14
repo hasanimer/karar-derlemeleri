@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2022/130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731714200)
+
 Nitekim otomobilde yolcu olarak bulunan ... adındaki kişi kollukta alınan anlatımında, davacının sürücü ...'e "bu kadar içme dedim, içtin" dediğini, şahısların alkollü olduklarını beyan etmiş, kolluk tarafından düzenlenen "Ölümlü/Yaralanmalı Trafik Kazası Tespit Tutanağı" içeriğinde sürücünün 0,42 promil oranında alkollü olduğu saptanmıştır. Böylece davacının alkollü olduğunu bildiği sürücünün idaresindeki araca bindiğinin anlaşılması karşısında, birlikte kusur nedeniyle sürekli iş göremezlik tazminatından %20 oranında indirim yapılması gerektiğinin gözetilmemesi yerinde olmamıştır. Diğer yandan takdiri indirim sebebi niteliğindeki hatır taşıması bulunduğu gerekçesiyle reddine karar verilen maddi tazminat talebi bakımından davacı aleyhine vekâlet ücretine hükmolunması da yerinde değildir. Davacı vekili tarafından 28/9/2021 tarihli dilekçe ile sulh protokolü uyarınca maddi tazminat taleplerinde ve maddi tazminata ilişkin istinaf talebinden feragat ettiklerini bildirmiştir.
 Bu itibarla davacı vekilinin hakkın özünden feragat etmediği de gözetilerek, dilekçe ekinde sunduğu "Sulh Protokolü, İbraname, Feragatname ve Makbuz" başlıklı belgeye göre hakkın özünden feragat edip etmediği sorularak, oluşacak sonuca göre karar verilmesinde zorunluluk bulunmaktadır.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin, ilk derece mahkemesinin davacı lehine hükmolunan geçici iş göremezlik tazminatına ilişkin kararına yönelik istinaf dilekçesinin HMK'nin 352/1-b maddesi gereğince reddine, 2-Davacı vekili ve davalı vekilinin istinaf başvurularının kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2022/43 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726879300)
 
 Dava, ölümlü, yaralamalı trafik kazası nedeniyle sigorta şirketi tarafından ödenen bedelin rücuen tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -44,6 +48,8 @@ Bu durumda HMK'nın 281. maddesi çerçevesinde rapordaki değerlendirme bakım�
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694043800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi( sürekli ve geçici maluliyet) tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -63,6 +69,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2021/1582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695129900)
+
 Aynı şekilde, ceza hâkiminin kusurun değerlendirilmesine ve zararın belirlenmesine ilişkin kararı da, hukuk hâkimini bağlamaz. Hukuk Mahkemesi, Ceza Mahkemesinde kesinleşen maddi olgu ile bağlı ise de, maddi olguya göre belirlenen kusur oranı hukuk hakimi için bağlayıcı değildir.( Bknz. Yargıtay 17. HD, 06.04.2017 tarih, 2014/21760 E., 2017/3751 K.)Somut olayda; davacı taraf, kazanın meydana gelmesinde davalı tarafın aracın hızını yol, trafik ve hava şartlarına göre ayarlamadığından kusurlu olduğunu ve alkollü olduğunu ileri sürmüş, davalı sigorta şirketi ise kazada davacının KTK m.68/1-b-3 kuralını ihlal ettiğini ve kusurlu olduğunu, kazada müvekkili şirket sigortalısının bir kusuru olmadığını savunmuş, yerel mahkemece hükme esas alınan Prof Dr.
 Mühendis ... ve aktüer bilirkişi ... tarafından hazırlanan 15/03/2019 tarihli raporda; fren mesafesine göre sürücünün aşırı hızla seyretmemesi durumunda kazayı önleme imkanı bulunduğundan ... plakalı aracın sürücüsü davalı ... %60 kusurlu olduğu, davacı ... %40 kusurlu olduğu belirtilmiştir.Dosya kapsamında, kaza tespit tutanağında, sürücü ... aracın hızını yol, yük, görük, hava ve trafik şartlarına göre ayarlamadığından KTK 52/1-b maddesi gereğince kusurlu; yaya ... ışıklı işret ve yetkili kişilerin bulunmadığı geçitlerde ve kavşaklarda yaklaşan aracın uzaklığını göz önüne almadan geçiş yaptığından KTK 68/1-b.3 maddesi gereğince kusurlu olduğu belirtilmiş; ceza dosyasında alınan ATK Trafik İhtisas Dairesince düzenlenen 03/11/2017 tarihli raporda,sürücü ... meskun mahalde, gece vakti araç hızını ayarlamayıp alkollü olarak yayaya 36 m. frenli vaziyette orta şeritte çarpmasıyla tali kusurlu olduğu; yaya ... ise karşıya geçmek için yola girmeden önce geçiş hakkına haiz aracın geçişini beklemeden kontrolsüzce yola girdiğinden asli kusurlu olduğu belirtilmiştir.Bu nedenlerle; ceza dosyasında alındığı anlaşılan ATK raporu ile eldeki dosyada alınan 15/03/2019 tarihli rapor arasında kusur
 durumuna ilişkin açık çelişki giderilmeden, yazılı şekilde karar verilmesi doğru görülmemiştir.
@@ -76,6 +84,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekili ve davalı sigorta ş
 
 ## İstanbul BAM 9. HD 2021/1453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687102400)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -88,6 +98,8 @@ Davalı tarafından süresinde verilen cevap dilekçesi ile hatır taşıması i
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı ... vekilinin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2021/1341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698955400)
 
 Davalılar ... ve ... vekili, Asliye Hukuk Mahkemelerinin görevli olduğunu, müvekkillerinin kusurlu olmadığını, iddianın yazılı delillerle ispatının gerektiğini, davacının kendi kusuru nedeni ile uğradığı zarardan müvekkillerinin sorumlu olmadığını, maddi zarara ilişkin açıklama yapılmadığını, belirsiz alacak davası veya kısmi dava açılamayacağını, manevi tazminat isteminin çok fazla olduğunu savunarak davanın reddini istemiştir.
 
@@ -103,6 +115,8 @@ Somut olayda davalı sürücünün % 75, davacı sürücünün % 25 kusuruyla ge
 Davalılar ... ve ... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2021/1063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675377700)
 
 Mahkeme tarafından verilen kararın usul ve yasaya aykırı olduğunu, harcın tebliğ tarihinden itibaren bir haftalık süre içerisinde yatırılmasına ilişkin sürenin sona erme tarihinin 7 Eylül 2018 olduğunu, Mahkeme tarafından verilen 29/08/2018 tarihli karar ile harç yatırma haklarının engellenmiş bulunduğunu, kaldı ki istinaf dilekçesi verilirken yatırılmış olan harcın, en azından trafik kazasında ağır yaralanan malul kalan davacılardan ...'in istinaf başvurusu açısından kabul edilmesi gerekirken bu harcın yatarılmış olmasının dahi Mahkeme tarafından yeterli görülmeyerek istinaf haklarının engellendiğini, bu nedenle ek kararın usul ve yasaya aykırı olduğunu belirtmiştir. Davalı ... vekili bu karara karşı istinaf başvuru dilekçesinde; İstanbul BAM 9.
 Hukuk Dairesinin ilamında, davalı ... bakımından harçların tamamlanmasın karar verilerek dosyanın geri çevrildiğini ancak Mahkemenin ek kararında her iki davalı hakkında istinaf kanun yoluna başvuru isteğinden vazgeçildiğine dair karar verilmesinin usul ve yasaya aykırı olduğunu, bu itibarla aralarında zorunlu dava arkadaşlığı bulunmayan müvekkili davalı ... bakımından, harç yatırıldığı dikkate alınarak istinaf incelemesi yapılması gerektiğini belirtmiştir. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: İlk Derece Mahkemesinin yukarıda belirtilen 29/08/2018 tarihli ara kararında, davanın tüm taraflar yönünden istinaf kanun yoluna başvuru isteğinden vazgeçmiş sayılmasına karar verilesi doğru olmamıştır. Çünkü davacılar vekili süresinde istinaf harçlarını yatırmıştır. Ayrıca davacılar vekiline, harcın yatırılması için çıkarılan davetiyenin adli tatil süresi içerisinde tebliğ edilmesine rağmen HMK'nın 104.maddesine aykırı davranılarak 29/08/2018 tarihinde ek karar ile, istinaf kanun yoluna başvurmaktan vazgeçmiş sayılmasına karar verilmesi de doğru değildir.
@@ -145,6 +159,8 @@ hükmedilen manevi tazminat tutarının, somut olay ile bağdaşan, 6098 sayıl�
 Yukarıda açıklanan nedenlerle, davalı ... vekilinin istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649091800)
 
 Ağır Ceza Mahkemesinde görülen 2015/315 Esas sayılı ceza yargılamasına ilişkin dava dosyası ile tüm dosya kapsamı yeniden değerlendirilerek;
 " ...davacıların oğlu müteveffa ...'nın 30/05/2015 tarihinde yolcu olarak bulunduğu ve ... tarafından kullanılan ... plakalı motosikletin tek taraflı olarak yapmış olduğu trafik kazası neticesinde vefat ettiği, kazanın sürücü ...'ın %100 kusuru ile gerçekleştiği ancak alınan ATK raporu ve teknik bilirkişi raporunda da tespit edildiği üzere, müteveffanın kask takmamasının kendi ölümü üzerinde etkili olduğu ve motosikletin tek yolcu kapasitesine sahip olmasına rağmen iki kişi binmesinin ve sürücü ile birlikte alkol almış olmaları karşısında alkollü olduğunu bilmesine rağmen motosiklete binmiş olmasının kendi ölümü açısından müterafik kusur teşkil ettiği, ayrıca motosiklet sürücüsü ... ile arkadaş oldukları, birlikte alkol aldıkları ve müteveffanın motosiklette herhangi bir ücret alınmaksızın hatır için taşındığı anlaşılmakla, aktüerya bilirkişi raporunda tespit edilen davacıların talep edebilecekleri tazminat miktarlarından öncelikle %20 oranında müterafik kusur indirimi ve kalan miktarlar üzerinden %20 oranında hatır taşıması indirimi yapılarak davanın kısmen kabulü ile davacı ... yönünden 22.539,04 TL, davacı ... yönünden 23.770,43 TL tazminatın 18/09/2015 tarihinden itibaren

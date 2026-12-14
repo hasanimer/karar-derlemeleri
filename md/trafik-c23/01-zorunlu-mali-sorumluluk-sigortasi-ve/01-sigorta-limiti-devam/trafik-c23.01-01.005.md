@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2021/585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674406200)
+
 Ticaret Limited Şirketi'nin işleteni ve davalı ...'un sürücüsü olduğu ... plakalı araç ile bir kısım davacıların desteği (davacılar ... ile ...'nın oğlu, davacı ...'nın eşi, davacılar ... ile ...'nın babaları, diğer davacıların kardeşi) ...'nın sürücüsü olduğu ... plakalı aracın kaza yapması neticesinde, davacıların desteği ...'nın vefat ettiği; işbu davada davacılar ..., ... ve ...'nın destekten yoksun kalma tazminatı ve manevi tazminat, diğer davacıların ise manevi tazminat talebinde bulundukları, Mahkemece yapılan yargılama neticesinde yukarıda belirtildiği şekilde karar verildiği anlaşılmıştır.
 İlk Derece Mahkemesince karara dayanak yapılan 09/10/2017 tarihli bilirkişi ek raporunda; müteveffanın bulunduğu yerin emniyet şeridi olduğu; zorunlu hallerde emniyet şeridinde araçların duraklama yapmasının mümkün olduğu, müteveffanın aracın arkasında olduğu, davalı sürücünün emniyet şeridinde seyir etmesinin yasak olduğu; emniyet şeridinde bulunan müteveffaya çarpan davalı sürücünün, kazanın meydana gelmesinde tam kusurlu olduğu ve müteveffanın kusurunun bulunmadığı; kaza tarihinde ZMSS poliçesi limitinin 268.000,00 TL olduğu, davalı ... yönünden bu limit kapsamında sınırlı sorumluluk bulunmasına göre, hesaplanan zararın limite oranlanması sonucu davacılara limitten isabet eden miktarların; davacı (eş) ... için 162.424,24 TL, davacı (çocuk) ... için 56.479,34 TL, davacı (çocuk) ... için 49.096,42 TL olduğu mütalaa edilmiştir.
 Bilirkişi raporunun yapılan incelemesinde, raporun, HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, kusur yönünden, trafik kazası tespit tutanağı, ceza mahkemesince alınan raporlar, ceza mahkemesince kabul edilen oluşa ve işbu dosyadaki diğer raporlarla uyumlu olduğu; tazminat hesaplamasının, avukat olan müteveffanın gerçek gelirinin tespiti bakımından Mahkemece yeterli derecede araştırılan dosyadaki bilgi ve belgelere uygun, denetim ve hüküm kurmaya elverişli olduğu kanısına varıldığından, davalı vekilinin bu yönlere ilişkin istinaf iddia ve itirazları yerinde görülmemiştir.
@@ -32,6 +34,8 @@ Davalı vekilinin, müteveffanın sağ olan anne ve babasına, poliçe limitinde
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2021/569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645732000)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -110,6 +114,8 @@ A.Ş. vekilinin istinaf talebinin kabulüne, ilk derece mahkemesi kararının ka
 (HMK'nın 355. maddesi gereğince istinaf sebepleri ile bağlı kalınarak yapılan inceleme sonunda, infazda tereddüt olmaması için yerel mahkeme kararının Dairemizce düzeltilen ve kaldırılan kısımları dışında kalan hüküm fıkrası aynen yazılmıştır.)
 
 ## İstanbul BAM 8. HD 2021/484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645046500)
 
 Davalı ...'ın istinaf sebepleri; aracın ZMM Sigortası olmasına ve sigortanın ödemesi gerekirken aleyhine hüküm kurulmasına ilişkindir. İstinaf edenlerin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede; Dava, trafik kazası nedeniyle değer kaybı istemine ilişkindir. Davacı vekili 10/12/2018 tarihli dilekçesi ile; davalı ... Sigorta A.Ş'nin sigorta limiti dahilinde ödeme yapması nedeniyle, sigorta şirketi ile ilgili davadan feragat ettiğini, diğer davalılarla ilgili davaya devam ettiğini belirtmiş, vekaletnamesinde feragate yetkisi olduğu anlaşılmıştır. Davalı ... Sigorta A.Ş vekili feragat dilekçesini kabul ettiklerini, vekalet ücreti yönünden talepleri olmadığını belirtmiştir. Davacı vekilinin ilk derece mahkemesi kararından sonra ve fakat istinaf aşamasında davalı ... Sigorta A.Ş. ile ilgili davadan feragat ettiği, davalının da feragat nedeniyle davanın reddi halinde yargılama giderleri ve vekalet ücreti talep etmediği anlaşılmış olmakla, HMK.nun 353/1-b/2 madde hükmü uyarınca ilk derece mahkemesi kararının davalı ... Sigorta A.Ş yönünden kaldırılarak HMK'nun 307.maddesi uyarınca; bu davalı ile ilgili davanın feragat nedeniyle reddine karar verilmesi gerekmiştir.
 Mahkeme kararı davalı ...'a 12/12/2018 tarihinde tebliğ edilmiş, istinaf dilekçesi 25/04/2019 tarihinde verilmiştir. HMK.nun 345/1. maddesine göre "İstinaf yoluna başvuru süresi iki haftadır. Bu süre, ilamın usulen taraflardan her birine tebliğiyle işlemeye başlar..." Davalı ...'a kararın tebliğ edildiği tarih ile istinaf dilekçesinin verildiği tarih dikkate alındığında, istinaf başvuru süresi olan 2 haftalık süre geçtikten sonra istinaf talebinde bulunulduğu anlaşılmakla, davalı ...'ın istinaf talebinin HMK.nun 345/1 ve 352. maddeleri gereğince usûl yönünden reddine karar verilmesi gerekmiştir. Davalı ...'a eksik istinaf harcı ve gideri yatırması için muhtıra çıkartılmış, adli yardım talebinde bulunmuş, ilk derece mahkemesince bu hususun Bölge Adliye Mahkemesince değerlendirilmesine, davalının istinaf talebinin değerlendirilmesine karar verdiği anlaşılmıştır.

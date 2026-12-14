@@ -66,6 +66,8 @@ Davalılar ... ve ... Şirketi vekilinin istinaf nedenleri yerinde görülmediğ
 
 ## İstanbul BAM 40. HD 2021/1752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716503600)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
 …

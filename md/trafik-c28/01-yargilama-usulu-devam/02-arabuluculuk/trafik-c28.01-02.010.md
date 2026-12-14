@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2024/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010911800)
+
 K A R A R Dava, tazminat talebine ilişkindir. İstanbul Anadolu 9.
 Asliye Ticaret Mahkemesince, "... davalıların sigorta şirketi ve davalı gerçek kişi olarak ayrıştırılması suretiyle verilen tefrik kararı üzerine davalı gerçek kişi aleyhindeki eldeki davanın, TTK'nun 4/1-a maddesi kapsamında sigorta hukukuna ilişkin olmaktan çıktığı, trafik kazasından kaynaklı tazminat davalarında sigorta şirketi ile diğer davalı arasındaki dava arkadaşlığına istinaden asliye ticaret mahkemeleri görevli olmakta ise de sigorta şirketi bakımından arabuluculuk dava şartının mevcut olmaması sebebiyle dosyanın tefriki üzerine davalı gerçek kişi bakımından davanın ticari niteliğinin son bulduğu, davalı tarafın sıfatı bakımından huzurdaki davanın bu haliyle 6102 sayılı TTK'nın 4. maddesinin a-f bentlerinde sayılan mutlak ticari davalardan olmadığı, uyuşmazlığın trafik kazasından kaynaklanan manevi tazminat talebine ilişkin olması sebebiyle her iki tarafın ticari işletmesinden kaynaklanan nispi ticari dava niteliğinin de bulunmadığı, davacı ile davalı gerçek kişiler arasındaki uyuşmazlığın haksız fiil niteliğinde olduğu ve davanın Asliye Hukuk Mahkemelerinde görülüp sonuçlandırılması gerektiği ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 30.
 Asliye Hukuk Mahkemesince, uyuşmazlığın zorunlu sigorta sözleşmesinden kaynaklandığı davanın ticari nitelikte olduğu gerekçesiyle görevsizlik kararı verilmiştir. Dava tarihi itibariyle yürürlükte bulunan, 6102 sayılı Türk Ticaret Kanununun 1483/1. maddesinde, sigortacıların diğer kanunlardaki hükümler saklı kalmak üzere faaliyet gösterdikleri dalların kapsamında bulunan zorunlu sigortaları yapmaktan kaçınamayacakları belirtilmiş; aynı Kanunun 4/1-a maddesinde, tarafların tacir olup olmadıklarına bakılmaksızın, TTK'da öngörülen hususlardan doğan hukuk davalarının ticari dava sayılacağı düzenlenmiştir. TTK'nın 5. maddesi ise aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemelerinin, tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevli olduğu hükmüne yer verilmiştir. 7155 Sayılı Kanunun 20. Maddesi ile 6102 Sayılı Türk Ticaret Kanunu'na eklenen 5/A maddesi ile "Bu Kanunun 4.
@@ -29,6 +31,8 @@ Maddesince ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar 
 Asliye Ticaret Mahkemesince sigorta şirketine yönelik dava elde tutularak 15/06/2023 tarihli ara karar ile davalı sürücüye yönelik davanın dosyadan tefrik edildiği ve 2023/267 sayılı esasa kaydedilerek karşı görevsizlik kararı verildiği, davacının ve davalının dosyada tacir olduğuna dair bir delil bulunmadığı, davacı ile davalı gerçek kişil arasındaki uyuşmazlığın haksız fiil niteliğinde olduğu anlaşıldığından uyuşmazlığın genel hükümler uyarınca Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Ankara BAM 4. HD 2024/930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038143800)
 
 Dava, taraflar arasındaki avukatlık sözleşmesinden kaynaklanan alacak istemine ilişkindir.
 
@@ -42,6 +46,8 @@ Davalının istinaf başvurusunun HMK’nın 353/1/b/1 maddesi gereğince ESASTA
 
 ## İstanbul BAM 40. HD 2024/835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040989900)
+
 Şirketi tacir olmakla birlikte tarafların yalnızca tacir olmasının haksız fiile ticari eylem niteliği kazandırmadığını, zarara sebebiyet veren fiilin ticari işletmenin faaliyetleriyle ilgili olmadığını, bu nedenle Yargıtay içtihatları doğrultusunda görevli olduğu düşünülen asliye hukuk mahkemelerinde dava açıldığını ve asliye hukukta görülmekte olan davalarda arabuluculuk zorunluluğu bulunmadığını, Yargıtay içtihatları görevli mahkemenin asliye hukuk mahkemeleri olduğunu belirtmiş olmasına rağmen görevsizlik kararı sonrası kararın kesinleşmesi beklendikten sonra dosyanın görevli mahkemeye tebliğini takiben arabuluculuk süreci başlatıldığını, içtihatlara aykırı bir karar verilmesinin hayatın olağan akışına aykırı bir durum olduğunu, verilen karara takiben ivedilikle arabuluculuk süreci başlatıldığını belirterek kararın kaldırılmasını talep etmiştir. HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan araç hasar tazminatı istemine ilişkindir. Somut uyuşmazlıkta, dava ilk olarak 24/05/2021 tarihinde İstanbul 9.
 Asliye Hukuk Mahkemesinde açılmış, mahkemece 07/02/2023 tarih ve 2021/155 (E) 2023/61 (K) sayılı kararla asliye ticaret mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir. Bu karara karşı davacı vekili tarafından istinaf başvurusunda bulunulması üzerine Dairemizce 2023/559 (E) 2023/1007 (K) sayılı kararla davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine karar verilmiş, akabinde dava dosyasının 24/07/2023 tarihinde tevzi edildiği mahkemece yukarıdaki esasa kaydedilerek yargılamaya devam olunmuştur.7155 sayılı Kanun ile 6102 sayılı Türk Ticaret Kanunu'na eklenen ve 01/01/2019 tarihinde yürürlüğe giren 5/A maddesi ile bu kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak düzenlenmiştir.
 
@@ -51,6 +57,8 @@ Somut uyuşmazlıkta; davacı tarafça arabulucuya başvurulmaksızın dava aç�
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İzmir BAM 11. HD 2024/769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017083400)
 
 Davalı ... Sigorta Şti. vekili, müvekkili şirketin poliçeden kaynaklanan sorumluluğunun azami teminat limiti ve sigortalı araç sürücüsünün kusur oranı ile sınırlı olduğunu, davacının başvurusu üzerine müvekkili şirket tarafından hasar dosyası açıldığını, 06.11.2019 tarihinde kusur durumuna göre 8.461,53 TL hasar ödemesi yapıldığını, müvekkili şirketin başkaca sorumluluğunun kalmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -64,6 +72,8 @@ Somut olayda, davalı ... Ltd. Şti.'nin işleteni, davalı ...'ın sürücüsü
 Şti.'nin bu yöndeki istinaf sebebi yerinde görülmemiştir.
 
 ## İzmir BAM 20. HD 2024/629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021236400)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın, davasını belirsiz alacak davası olarak açtığını, oysa dava açılmadan önce aracın onarımı tamamlanıp, ekspertiz raporu ve faturalar düzenlenmiş olduğundan artık dava değerinin bilinemeyeceğinden bahsedilemeyeceğini, bu nedenle belirsiz alacak davası açılamayacağını, kazaya sebep olan araçların kusur durumlarının tespitini talep ettiklerini, davacıya ait araçta meydana geldiği iddia edilen hasar onarım tutarının çok yüksek olduğunu, zarar görenin, makul tedbirler almak suretiyle kendi davranışı ile kaçınabilecek olduğu bir zararın tazminini zarar verenden talep edemeyeceğini, davacı tarafın inceleme yaptırmayarak müvekkili şirket tarafından hasarlı parça tedariklerinin yapılması ve daha uyguna onarımının yapılmasının önüne geçmiş olduğundan davacı tarafın zararın artmasına kendisinin neden olduğunu, davacıya ait aracın kaskosunun bulunup bulunmadığının ve var ise zararın kasko şirketi tarafından karşılanıp karşılanmadığının araştırılması gerektiğini, müvekkili şirketin sorumluluğunun, kaza tarihi itibari ile benzer hasarlardaki onarım uygulamasına göre, eşdeğer veya ömrünü tamamlamış araçlar mevzuatı kapsamındaki parça
 bedelleri ile sınırlı olduğunu, eğer KDV ödenmiş ise faturaların dosyaya sunulması gerektiğini, henüz sigorta şirketine başvuru yapmadan ekspertiz raporu alan davacı tarafın iyi niyetli olduğundan bahsedilemeyeceğini, ekspertiz ücretinin TTK md.
@@ -83,6 +93,8 @@ vekilinin bu yönlerdeki tüm istinaf itirazlarının esastan reddi gerekmiştir
 
 ## İstanbul BAM 8. HD 2024/432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011840300)
+
 Dava, trafik kazasından kaynaklanan araç hasarı nedeniyle tazminat istemine ilişkindir.
 
 …
@@ -95,6 +107,8 @@ isabetsizlik yok ise de; dava dilekçesinde belirsiz alacak ya da HMK'nın 107. 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 23/02/2021 tarih ve 2019/330 Esas-2021/179 Karar sayılı kararına karşı davalı sigorta şirketi vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010540800)
 
 Davacı vekili, 30.08.2020 tarihinde davalıların işleteni ve zorunlu mali mesuliyet sigortacısı olduğu aracın davalıya ait araca çarpması sonucu meydana gelen kazada davacının aracında hasar meydana geldiğini belirterek fazlaya ilişkin hakları saklı saklı kalmak kaydıyla şimdilik 100,00 TL değer kaybı ve 3.540,00 TL hasar bedelinin kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 16.09.2021 tarihli ıslah dilekçesi ile değer kaybı bedelini 6.000,00 TL olarak artırmıştır.
 
@@ -120,6 +134,8 @@ Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 3
 
 ## İzmir BAM 20. HD 2024/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995593300)
+
 Davalı vekili cevap dilekçesinde özetle;
 Uyuşmazlık konusu kazanın 22/07/2021 tarihinde meydana geldiği ve davacının zarar ve zarar sorumlusunu öğrendiği gözetildiğinde ileri sürülecek tüm talepler açısından hak düşürücü süreler ve zamanaşımı gerçekleştiğini, davacı tarafça yatırılmış olan harç eksik olup bakiye harcın tamamlattırılması aksi halde davanın reddine karar verilmesi gerektiğini, müvekkili şirketin merkezi İstanbul olmasına ve kazanın meydana geldiği yer Mersin olmasına rağmen davacı taraf davayı sigorta şirketinin bölge müdürlüğünün bulunduğu İzmir ilinde ikame etmesinden dolayı mahkememizin yetkili olmadığını, 2918 sayılı Karayolları Trafik Kanunu’nun 97. maddesinde düzenlenen sigortacıya başvuru şartı yerine getirilmeden dava yoluna başvuru yapıldığından bahisle dava şartının yerine getirilmediğini, kabul anlamına gelmemekle birlikte müvekkili şirketin sigortalı araç sürücüsünün kusuru oranında ve teminat limitleri dahilinde tazminattan sorulmu olduğunu, kusur durumunun Trafik İhtisas Dairesi tarafından tespit edilmediği gerektiğini, sigorta şirketinin talebi üzerine atanan sıra usulüyle atanan eksper tarafından hazırlanan ekspertiz raporuna 3 iş günü içerisinde itiraz etme ve yeni eksperden rapor
 alınmasını sağlama hakkına sahip olmasına rağmen davacı tarafından bu usullerin yerine getirilmediğini, ekspertiz ücretine ilişkin talebin mevzuata açıkça aykırı olduğunu, müvekkili şirketin anlaşmalı olduğu onarım merkezinde arabanın tamirinin yapılması sonucunda istontolu bedel üzerinden parça tedarik edileceğini, müvekkili şirketin bu hakkının gözetilmesi gerektiğini, parça ve işçilik fiyatlarına KDV dahil edilerek hesaplanacak hasar bedelinin kabulünün mümkün olmadığını beyan etmekle, müvekkil şirket hakkında açılan davanın dava şartlığı yokluğundan reddine, esasa girilmesi halinde davanın esastan reddine yargılama ücreti ve ücreti vekaletin davacı yana tahmiline karar verilmesini talep etmiştir.
@@ -143,6 +159,8 @@ Davacı vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 14/12/2023 tarihli 2023
 
 ## İstanbul BAM 9. HD 2023/2462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984488000)
+
 Eyleme uyan taksirle yaralama suçunun ceza davası zamanaşımı süresi 5237 sayılı Türk Ceza Kanunu'nun 66/1-e maddesine göre 8 yıl olduğundan açılan dava 8 yıllık dava zamanaşımı süresine tabidir.Somut uyuşmazlıkta yaralamalı trafik kazası 19.07.2011 tarihinde gerçekleşmiş, dava 23/10/2019 tarihinde açılmış, arabuluculuk başvurusu ise 18/07/2019 tarihi son tutanak ise 23/10/2019 olduğundan dava tarihi itibariyle 8 yıllık uzamış ceza zamanaşımı süresi dolmadığından zamanaşımına ilişkin istinaf talebi yerinde değildir.Kaza nedeniyle kaza tespit tutanağında, davalı sigorta şirketine sigortalı ... plakalı araç sürücüsüne KTK 53/1-b maddesi gereğince sola dönüş kuralına riayet etmediğinden kusurlu, davacı sigorta şirketine sigortalı ... plakalı aracın sürücüsüne ise KTK 52/1-a araçların hızın kavşaklara yaklaşırken azaltmadığından kusurlu olduğu tespit edilmiş ancak asli tali kusurdan sözedilmemiştir. Mahkemece aldırılan kusur raporunda aynı kural ihlallerinden her iki sürücüye de %50 şer oranında kusur belirlenmiştir.
 Bu durumda kaza tespit tutanağı ile Mahkemece aldırılan kusur raporunun birbiri ile örtüştüğü ve olayın oluşuna uygun düştüğü anlaşılmakla davacı vekilinin kusura yönelik istinaf itirazı yerinde görülmemiştir. 818 sayılı Borçlar Kanunu'nun 83/son maddesi (6098 sayılı TBK m. 99) hükmüne göre, yabancı para borcunun vadesinde ödenmemesi halinde alacaklı, bu borcun vade veya fiili ödeme günündeki rayice göre Türk parası olarak ödenmesini isteyebilir. Yabancı para cinsinden yapılan harcamalar, yabancı para alacağı olarak dava edilebilir ve ödeme günündeki kura göre işlem görür. Davacı alacağı, yabancı para cinsinden meydana gelmiş olup fiili ödeme tarihindeki döviz kuru üzerinden TL karşılığının tahsiline karar verilmesi gerekir.
 
@@ -155,6 +173,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekili ile davalı
 
 ## Kayseri BAM 3. HD 2023/2205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972924000)
+
 Yukarıda anlatılanlar ışığında ... Aş. ile davacı arasında düzenlenmiş olan “Sulh Protokolü, İbraname, Feragatname ve Makbuz” başlıklı belgenin ve yine davalı ... Aş.(... Aş.) arasında düzenlenmiş olan 30/04/2019 tarihli "İbraname, Feragat beyanı ve Sulh Anlaşması" başlıklı belgenin ibraname sayılması halinde, belgenin düzenlenmiş olduğu tarihten itibaren iki yıl geçtikten sonra ibraname geçerli hale gelecek ve iptali istenemeyecektir. Eğer ibranamenin düzenlenmesinden itibaren iki yıl geçirilmeksizin, ibranamede düzenlenen tazminat kalemleri yönünden dava açıldığı takdirde, 2918 sayılı KTK'nın 111.maddesi gereğince ibranamenin yetersiz olduğu ya da hesap edilen tazminat ile ibranamede kararlaştırılan bedel arasında fahiş fark olduğu takdirde, ibraname geçersiz sayılacak, ibraname gereğince davacı tarafa ödenen bedeller rapor tarihi itibariyle güncellenerek, hesaplanan tazminattan mahsup edilecektir.Somut olayda, davacı ile davalı ... AŞ arasında “Sulh Protokolü, İbraname, Feragatname ve Makbuz” başlıklı olarak düzenlenmiş belgenin tarihi belirli olmamakla birlikte bu ibranamenin Ankara 10.
 Asliye Ticaret Mahkemesi'nin 2019/24 Esas 2019/72 Karar sayılı dosyasına 07/02/2019 tarihinde bildirilmiş olduğu, Ankara 10. Asliye Ticaret Mahkemesi'nin 2019/24 Esas 2019/72 Karar sayılı davacı tarafça işgücü kaybı ve ekonomik geleceğin sarsılmasından kaynaklı olarak açılan davanın 18/01/2019 tarihinde açıldığı, davanın arabuluculuk şartı sağlanmadan açılmış olması nedeniyle 05/02/2019 tarihinde usulden reddine karar verildiği ve davalı sigorta tarafından davacıya 19/02/2019 tarihinde 40.000-TL asıl ve 4.740-TL dava vekalet ücreti olmak üzere toplam 44.740-TL'nin ödenmiş hususu değerlendirildiğinde, ibranamenin düzenlenmesinden itibaren iki yıl geçirilmeden eldeki davanın açıldığı; yine davalı ... AŞ ( ... AŞ) arasında 30/04/2019 tarihli "İbraname, Feragat beyanı ve Sulh Anlaşması"başlıklı belgenin düzenlenmesinden itibaren iki yıl geçmeden eldeki davanın açıldığı; aktüerye bilirkişisi tarafından davalı ... AŞ tarafından 19/02/2019 tarihinde yapılan 40.000-TL ve davalı ...
 
@@ -166,6 +186,8 @@ gerektiği anlaşılmakla; davalı sigorta vekillerinin iki yıllık hakdüşür
 1-) Davalılar ... AŞ, ... AŞ ve ... AŞ'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2023/1940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951561800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile davacı ... ... için 30.000,00 TL, Davacı ... ... için 30.000,00 TL olmak üzere toplam 60.000,00 TL maddi tazminatın dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacılara ödenmesine karar verildiği görüldü.
 

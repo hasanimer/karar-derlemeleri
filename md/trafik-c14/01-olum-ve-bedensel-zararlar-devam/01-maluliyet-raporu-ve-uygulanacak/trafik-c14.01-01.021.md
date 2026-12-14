@@ -102,6 +102,8 @@ Adana 1.Asliye Ticaret Mahkemesi’nin ... tarih ve ...Esas, ... Karar sayılı 
 
 ## İstanbul BAM 9. HD 2021/1293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670391600)
+
 Dava, ölümlü trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -158,6 +160,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 1. Asliye Ticaret Mah
 
 ## İstanbul BAM 8. HD 2021/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665180100)
+
 Dava, trafik kazasından kaynaklanan maddi tazminat isteğine ilişkindir.
 
 …
@@ -173,6 +177,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlık
 …
 
 ## İstanbul BAM 40. HD 2021/1072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679613600)
 
 6111 sayılı Kanunla getirilen düzenleme gereğince müvekkili kurumun davaya dahil edildiğini, dahili dava müessesesinin hukukta düzenlenmiş bir kurum olmaması nedeniyle, dahili dava yoluyla müvekkili kuruma husumet yöneltilmesinin mümkün olmadığını, karara dayanak yapılan bilirkişi raporunda müvekkili kurumun SUT kapsamında sorumlu olduğu tedavi gideri bedelinin 6.199,98 TL olduğu belirlenmiş ise de, bu tedavinin devam edip etmediği, tedavinin acil hal kapsamında olup olmadığının değerlendirilmediğini, yol ve para, medikal harcamalar, müvekkili kurum tarafından karşılanmadığı halde 398,00 TL yol masrafının da tedavi giderleri içerisinde müvekkili kuruma yükletilmesinin hatalı olduğunu belirtmiştir. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dosya kapsamından, 25/11/2013 tarihinde, davalı ...
 AŞ'nin ZMSS sigortacısı, davalı ...nün işleteni ve davalı ...'nin sürücüsü olduğu aracın davacıya çarpması nedeniyle meydana gelen trafik kazası neticesinde, davacının yaralandığı, davacı tarafça işbu davada güç kaybı tazminatı, tedavi gideri bedeli ve manevi tazminat talep edildiği ve Mahkemece yapılan yargılama neticesinde, yukarıda belirtildiği şekilde karar verildiği anlaşılmıştır. A-)Davalı İETT Genel Müdürlüğü vekili ile davalı ... vekilinin istinaf başvurusunun değerlendirilmesi: Mahkemece karara dayanak yapılan 25/02/2016 tarihli bilirkişi raporunda dava konusu kazanın meydana gelmesinde davacının %50 ve davalı sürücünün %50 oranında kusurlu oldukları mütalaa edilmiştir. Bilirkişi raporunun yapılan incelemesinde raporun HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, trafik kazası tespit tutanağındaki olgular ile ceza dosyasındaki 03/03/2015 tarihli ATK raporu ile birebir örtüştüğü; denetim ve hüküm kurmaya elverişli olduğu kanısına varıldığından, davalı ... vekili ile İETT Genel Müdürlüğü vekilinin bu yöne ilişkin iddia ve itirazları yerinde görülmemiştir.
@@ -209,6 +215,8 @@ Sayılı 17/07/2020 tarihli kararı ile iptal edilmiş olması ve bu kapsamda si
 Davalı ...Ş. vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/1014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669084800)
 
 02.02.2007 kaza tarihinde davacıların içerisinde yolcu olarak bulunduğu davalı ...'nin ZMMS sigortacısı olduğu ... plaka sayılı araç ile davalı ... A.Ş'nin ZMMS sigortacısı olduğu ... plaka sayılı aracın çarpışması sonucu meydana gelen kazada davacıların yaralanarak malul kaldığı ve elde ki davayı açtıkları anlaşılmıştır. 1)2918 sayılı KTK'nın 109. maddesinde haksız fiil niteliğindeki trafik kazalarından doğan tazminat taleplerinin zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağı, davanın cezayı gerektiren bir fiilden doğması ve ceza kanununun bu fiil için daha uzun bir zamanaşımı süresi öngörmüş olması halinde, bu sürenin maddi tazminat talepleri içinde geçerli olacağı hüküm altına alınmıştır. 6098 Sayılı TBK'nın 72/1. (BK'nın 60/1.) maddesi, özellikle zamanaşımının başlangıç anını belirleyen bir düzenlemedir. Bu düzenlemeye göre tazminat istemi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten itibaren iki yılın geçmesiyle zamanaşımına uğrar.
 Burada, uygulamada "kısa süreli zamanaşımı" olarak adlandırılan süre söz konusu olup, sürenin başlangıcı sübjektif bir koşula bağlanmıştır. Çünkü, sürenin başlaması zarar görenin zararı ve tazminat sorumlusu kişiyi öğrenmesi gibi sübjektif bir koşulun gerçekleşmesi ile mümkündür. Mutlak nitelikteki "uzun süreli zamanaşımı"nın başlangıç tarihi ise zarar verici eylemin gerçekleştiği tarihtir. Buna göre, tazminat istemi her halde eylemin gerçekleştiği tarihten itibaren on yılın geçmesi ile zamanaşımına uğrar. Burada on yıllık sürenin başlangıç anı, zarar verici eylemin gerçekleştiği tarih gibi objektif bir koşula bağlanmıştır. Olağan zamanaşımı süresi iki yıllık olan kısa zamanaşımı süresidir. Diğer bir anlatımla iki yıllık zamanaşımı süresi on yıllık süre ile sınırlıdır. Zarar ve zararın sorumlusu olan kişi öğrenildiği takdirde davanın kısa zamanaşımı süresi içerisinde açılması gerekir.

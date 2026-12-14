@@ -40,6 +40,8 @@ Davalı vekilinin istinaf talebinin KABULÜ İLE; ..... Asliye Ticaret Mahkemesi
 
 ## İstanbul BAM 9. HD 2025/79 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112063500)
+
 Dava yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -55,6 +57,8 @@ Sanık ... hakkında mağdur...'nun "taksirle yaralanmasına neden olmak" suçun
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekili ile davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/65 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117415000)
 
 Davacı vekili, 30.07.2021 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç ile davacıya ait ... plakalı aracın çarpışması sonucunda meydana gelen kazada davacıya ait aracın hasar gördüğünü, ekspertiz raporuna göre davacıya ait araçta 10.250,00 TL değer kaybı meydana geldiğini, davalı sigorta şirketine yapılan başvuruya istinaden 11.10.2021 tarihinde 1.224,40 TL kısmi ödeme yapıldığını, ödemenin zararı karşılamaktan uzak olduğunu, arabuluculuk aşamasından sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek bedel artırım hakkı saklı kalmak kaydıyla 10.000,00 TL maddi tazminatın kaza tarihinden itibaren avans faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -74,6 +78,8 @@ reddine karar vermek gerekmiştir.
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2025/64 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111338700)
 
 Davalı ...Ş. vekili cevap dilekçesinde özetle; davacının zararın giderilmesi amacıyla davalı şirkete başvuruda bulunmadığından davanın esasına girilmeksizin reddine karar verilmesi gerektiğini, müvekkili şirket nezdinde sigortalı aracın poliçesi, trafik sigortası genel şartlarında meydana gelen değişiklik sonrasında 16.01.2018 tarihinde tanzim edilmiş olduğundan somut olayda yeni genel şartların uygulanması gerektiğini, 01.06.2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları’nın uygulanması, Karayolları Trafik Kanunu’nun 95. maddesinde belirtilen tazminat yükümlülüğünün kaldırılması veya miktarının azaltılması sonucunu doğuran hallerin zarar görene karşı ileri sürülemeyeceği ilkesine aykırı olduğunu söylemenin de mümkün olmadığını, bu ilkenin uygulanabilmesi için her iki tarafın özgür iradesi ile poliçe düzenlendikten sonra zarar görenin aleyhine tazminatın kaldırılması yada azaltılmasını gerektirecek değişikliklerin yapılması durumunda geçerli olacağını, oysa 01.06.2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları, yürürlüğe girmesinden sonra
 düzenlenen poliçelerde geçerli olacağından, poliçenin düzenlendiği tarih itibarı ile Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası’nın kapsamının tüm taraflarca bilindiğini, sigortacı, işletenin sorumluluğunu poliçe ve genel şartlar kapsamında üstlendiğine göre, sonradan bir değişiklikten bahsetmenin mümkün olmadığını, davacının iddia ettiği kalıcı sakatlığının tespiti için rapor alınması halinde, hazırlanacak raporda trafik sigortası genel şartları gereği meslekte kazanma gücü kaybı oranının değil, özürlülük oranının dikkate alınması gerektiğini, kaza tarihinin ve poliçe düzenlenme tarihinin 01/06/2015 tarihinden sonra olması dikkate alındığında, açılan davada 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca değerlendirme yapılıp, sürekli maluliyet tazminatının buna göre belirlenmesi gerekirken yazılı olduğu şekilde karar verilmesinin usulsüz olduğunu, mahkemece sakatlık konusunda rapor alınması halinde, poliçe genel şartları gereği özürlülük ölçütü sınıflandırılması ve özürlülere verilecek sağlık kurulu raporları hakkındaki yönetmeliği uygun olarak düzenlenen bir rapor alınması
@@ -113,6 +119,8 @@ Davalı vekili savunmasında özetle: Aracın müvekkili sigorta şirketi bünye
 3.2.Gerek kaza tespit tutanağı, gerekse dosya kapsamında alınan raporlardan.. plakalı araç sürücüsü . .. KTK'nın sürücülere ait kusurlardan 56/1-a maddesine ve 84/7 maddesine yer alan “Şerit izleme ve değiştirme kurallarına uymamak ve şeride tecavüz etmek" kuralına aykırı davrandığı ve asli kusurlu olduğu; .. plakalı motosiklet sürücüsü .. ise KTK'nın sürücülere ait kusurlardan 52/1-a maddesi kapsamında yer alan şürücülere ait diğer kusurlardan “Araçların hızını kavşaklara yaklaşırken azalimamak” kuralını ihlal ettiğinden tali kusurlu olduğu anlaşılmıştır. Bu kapsamda... plakalı araç sürücüsü . .. . oranında,.... Plakalı motosiklet sürücüsü . .. oranında kusurlu olduğu kabul edilmiş, nitekim bu hususun daha önce istinafa ve temyize konu edilmediği anlaşılmıştır.
 
 ## Adana BAM 3. HD 2025/36 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104327000)
 
 Davacı vekili birleşen dava dosyasına sunduğu dava dilekçesinde özetle; davalı ... ile davacı arasında 21/10/2017 tarihinde trafik kazası meydana geldiğini, müvekkilinin iş bu kazada ağır şekilde yaralandığını ve malul kaldığını, müvekkiline atfedilecek bir kusur bulunmadığını, kazaya karışan ... plakalı otomobilin davalı ... ... adına kayıtlı olduğunu, davalının sorumluluğunun bulunduğunu belirterek şimdilik 50,00 TL maddi tazminat talebinde bulunmuş ve dosyanın aralarında hukuki ve fiili bağlantı olması sebebiyle ... Asliye Ticaret Mahkemesinin ... Esas sayılı dosyası ile birleştirilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -155,6 +163,8 @@ Somut olayda, dosyada bulunan kusur raporunda oransal bir kusur belirlemesi yap�
 
 ## Ankara BAM 21. HD 2025/22 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115104700)
+
 Davacı; araç kiralama işi yaptığını, davalı sigorta şirketi ile rent a car kasko poliçesi tanzim ettiklerini, kendisine ait olan sigortalı ... plakalı aracın, kiracı ... kullanımında iken 08/06/2020 tarihli trafik kazası sonucu hasarlandığını, trafik kazası sebebiyle eksperden gerçek zararının tespit edilmesini istediğini, eksperin, araçtaki hasarı 86.805,66-TL olarak belirlediğini, bu zarardan davalı sigorta şirketinin sorumlu olduğunu, ayrıca ekspere 450-TL ekspertiz ücreti ödediğini, davalı sigortanın, talebine rağmen hasar bedeli ve ekspertiz ücretini kendisine ödemediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 86.805,66-TL hasar tazminatı ile 450-TL ekspertiz ücreti olmak üzere toplam 87.255,66-TL'nin, temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -196,6 +206,8 @@ Somut olayda, mahkemece kusur raporu alınmamış ise de, davalı sigorta şirke
 
 ## Adana BAM 3. HD 2024/3207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101290400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece dava konusu kazanın desteğin ölümüyle sonuçlandığı, zarar gören 3.kişi konumundaki davacıların desteğinin zararın artmasından mütarafik kusurundan söz edilemeyeceği anlaşılmakla, belirlenen tazminattan herhangi bir indirim sebebi bulunmadığının mahkemece kabul edildiği, müterafik kusur indirimi yapılmasını gerektirir bir durumun mevcut olmadığı, davacıların destek zararlarının poliçe teminatı kapsamı ve sınırları yer aldığı gerekçesiyle davanın kabulü ile; davacı ... için 110.754,99 TL, ... için 191.594,21 TL olmak üzere toplam 302.349,20 TL destekten yoksun kalma tazminatının dava tarihi olan 18/11/2020 tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan alınarak davalılara ayrı ayrı ödenmesine karar verilmiştir.
 
 …
@@ -210,6 +222,8 @@ Olay tarihli kaza tespit tutanağı incelendiğinde; Yaya ...' nun 2918 sayılı
 Yine 137. maddenin B bendinin 2. fıkrasında, duraklanan ve parkedilen yerden çıkılırken, araçlarını ve araçlarının etrafını kontrol etmeleri, sakıncalı bir durum olmadığını gördükten sonra araçlarını çalıştırmaları, görüş alanları dışında kalan yerler varsa veya araçları kamyon, çekici, otobüs veya römork takılı bir arüç ise, tehlikesizce hareket edebilmeleri ve uyarılmaları için bir gözcü bulundurmaları mecburidir." kuralını ihlal ettiğinden asli kusurlu olduğu, Yaya ...' nun ise 2918 sayılı Karayolları "Trafik Kanununda yer alan yayaların uyacakları kurallar konulu 68. maddesinin C fıkrasında açıklanan "Yaya yollurmua, geçitlerde veya zorunlu hallerde taşıt yolu üzerinde bulunan yayaların, trafiği engelleyecek veya tehlikeye düşürecek şekilde davranışlarda bulunmaları veya buraları saygısızca kullanmaları yasaktır. " kuralını ihlal ettiğinden asli kusurlu olduğu, ... plakalı kamyon sürücüsü ... ve yaya ...' nun eşit oranda asli kusurlu oldukları belirtilmiştir.
 
 ## Adana BAM 3. HD 2024/3148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099504300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın reddine karar verilmiştir.
 

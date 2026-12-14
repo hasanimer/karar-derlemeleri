@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970060900)
+
 Davacı vekili dava dilekçesinde, plakası ve trafik sigortası tespit edilemeyen davacının yolcu olduğu araç ile 15.06.2017 tarihinde gerçekleşen trafik kazasında davacının yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydı ile 4.000,00 TL sürekli iş göremezlik, 500,00 TL geçici iş göremezlik, 500,00 TL bakıcı gideri olmak üzere toplam 5.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek temerrüt faizi ile birlikte tahsilini talep etmiş; 01.03.2021 tarihli ıslah dilekçesi ile talebini toplam 94.767,09 TL'ye artırmıştır.
 
 …
@@ -39,6 +41,8 @@ Yargıtay kararları ile TRH 2010 mortalite tablosu ve ayrıca propresif rant y�
 Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile ... kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/14731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904121000)
 
 Davacı vekili; 03/11/2016 tarihinde davacının kullanmakta olduğu beton mikserine davalıya trafik sigortalı aracın çarpması neticesinde yaralandığını, davalıya yapılan başvurunun sonuçsuz kaldığını beyanla, fazlaya ilişkin hakları saklı kalmak üzere 5.000,00 TL bakıcı giderinin dava tarihinden itibaren yasal faizi ile birlikte tahsiline karar verilmesini talep etmiş, ıslahla talebini 256.727,76 TL olarak belirlemiştir.
 
@@ -58,6 +62,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 4. HD 2022/10580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884865400)
+
 Yargıtay (Kapatılan) 17. Hukuk Dairesi’nin 16/11/2020 tarih 2019/1962 E.2020/7067 K. sayılı bozma ilamında; Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası Genel Şartları'nın A.3.3/3. maddesinde tedavi giderlerinin başka sigorta sözleşmeleri ile teminat altına alınmış olması durumunda, söz konusu giderlerin öncelikle bu sigortadan karşılanacağının belirtildiği, sıralı sorumluluk ilkeleri gereğince tedavi giderleri kapsamında olan bakıcı giderlerinin, öncelikle Zorunlu Karayolu Taşımacılık Sigortasından, limiti aşan kısım için Zorunlu Trafik Sigortasından, bu limiti aşan kısım için de Zorunlu Koltuk Ferdi Kaza Sigortasından karşılanması gerektiğinin kabul edilmesi gerektiği, Bölge Adliye Mahkemesince öncelikle kazaya karışan aracı Zorunlu Karayolu Taşımacılık Sigortasının ve Zorunlu Mali Mesuliyet Sigortası poliçesinin bulunup bulunmadığı, bulunması halinde bu poliçeler kapsamında davacıya bakıcı gideri olarak ödeme yapılıp yapılmadığı sorularak sonucuna göre bir karar verilmesi gerektiği, hususlarına değinilmiştir.
 
 …
@@ -65,6 +71,8 @@ Yargıtay (Kapatılan) 17. Hukuk Dairesi’nin 16/11/2020 tarih 2019/1962 E.2020
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan ve re’sen görülen nedenlerle temyiz olunan bölge adliye mahkemesi kararının HMK 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/9233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807553600)
 
 Davacı vekili; 02.05.2019 tarihinde ... plakalı aracın tek taraflı kazasında müvekkili ...’in ağır yaralandığını, Hacettepe Üniversitesi Adli Tıp Anabilim Dalı Başkanlığınca 22.06.2020 tarihinde tanzim edilen maluliyet raporuna göre müvekkilinin sürekli iş göremezlik oranının en az %96 olduğunu ve sürekli olarak başkasının bakımına muhtaç olduğunun tespit edildiğini, sigorta şirketine 08.07.2020 tarihinde başvuru yapıldığını ancak herhangi bir cevap verilmediğini belirterek fazlaya dair talep ve dava hakları saklı kalmak kaydıyla, sürekli iş göremezlik dolayısıyla 20.000,00TL, sürekli bakıcı ihtiyacı dolayısıyla 20.000,00TL ve Hacettepe Üniversitesi Adli Tıp Kurulu raporu için harcanan 1.140,00TL olmak üzere toplamda 41.140,00TL maddi tazminatın, davalının temerrüde düştüğü tarihten itibaren işlemiş yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah ile sürekli iş göremezlik zararı taleplerini “sakatlık ve ölüm teminatı” kapsamında 244.876,18TL’ye, sürekli bakıcı gideri tazminatı zararı taleplerini “sağlık giderleri teminatı” kapsamında 356.800,82TL’ye artırdıklarını beyan etmiştir.
 
@@ -81,6 +89,8 @@ Davalı tarafından düzenlenen poliçede, ölüm ve maluliyet halinde kişi ba�
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin ve davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüne, (3) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/7715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825601800)
 
 Davacı vekili; davalı şirkete sigortalı aracın çarpması sonucu davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 5000 TL tazminatın davalıdan tahsilini talep etmiş, talebini 49.110.39 TL' ye yükseltmiştir.
 
@@ -102,6 +112,8 @@ SONUÇ: Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 4. HD 2022/5381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801218900)
+
 Davacı vekili, 19/08/2018 tarihinde davalının trafik sigortacısı olduğu araç ile müvekkilinin yolcusu olarak bulunduğu aracın karıştığı trafik kazası neticesinde yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 2.500,00 TL sürekli iş göremezlik tazminatı ile 2.500,00 TL bakıcı giderine ilişkin tazminatının davalıdan tahsiline karar verilmesini talep etmiş,talebini sürekli iş göremezlik için 260.874,00 TL’ye, bakıcı gideri için ise 360.000,00 TL’ye yükseltmiştir.
 
 Davalı vekili, başvurunun reddini savunmuştur.
@@ -118,6 +130,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyizinin kabulü il
 
 ## Yargıtay 4. HD 2022/4532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795726900)
+
 Davacı vekilince iyileşme dönemi içerisinde kazanç kaybının bulunduğu ve bu dönemde davacının bakıma muhtaç olduğu ileri sürülerek geçici bakıcı giderine ve geçici iş göremezlik tazminatına da karar verilmesi talep edilmiş, İtiraz Hakem Heyetince geçici bakıcı gideri talebinin ve geçici iş göremezlik talebinin reddine karar verilmiştir. Varılan sonuç dosya kapsamına uygun değildir.
 
 …
@@ -129,6 +143,8 @@ Davacı vekilince iyileşme dönemi içerisinde kazanç kaybının bulunduğu ve
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/3315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784892100)
 
 Davacı vekili, 16/10/2017 günü davacının yolcu olduğu araca plakası tespit edilemeyen olay yerini terk eden aracın çarpması ile meydana gelen çift taraflı trafik kazasında davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 2.000,00 TL geçici maluliyet, 2.000,00 TL daimi maluliyet ve 1.000,00 TL geçici dönem bakıcı gideri tazminatı olmak üzere toplam 5.000,00 TL maddi tazminatın kaza tarihinden itibaren yasal faiziyle tahsilini istemiş; 03/12/2019 tarihli ıslah dilekçesi ile talebini toplam 173.121,71 TL’ye, 16/01/2020 tarihli ikinci ıslah dilekçesi ile talebini 185.130,78 TL’ye yükselmiştir.
 
@@ -144,6 +160,8 @@ SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekili il
 
 ## Yargıtay 4. HD 2022/3129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762763600)
+
 Davacı vekili, 18/10/2015 tarihinde davacı ...’nin yolcu konumunda olduğu tek taraflı trafik kazasında yaralandığını ve %10 oranında malul kaldığını, bu nedenlerle fazlaya ilişkin hakları saklı kalmak kaydı ile 4.980,00 TL sürekli iş göremezlik zararı ile 10,00 TL bakıcı giderinin temerrüt tarihinden itibaren yasal faizi ile tahsilini talep etmiş, ıslahla sürekli iş göremezlik talebini 67.847,31 TL’ye, bakıcı gideri talebini 2.547,00 TL’ye, toplam 70.394,31 TL’ye yükseltmiştir.
 
 Davalı vekili, başvurunun reddini savunmuştur.
@@ -157,6 +175,8 @@ Açıklanan nedenlerle; dosyada eksik kalan tedavi belgeleri de temin edildikten
 SONUÇ :Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının REDDİNE, (2),(3)ve(4)nolu bentlerde açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/6939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708189500)
 
 Davacı vekili; davalının trafik sigortacısı olduğu aracın yaya konumundaki davacıya çarpmasıyla oluşan kaza sonucunda davacının yaralanıp % 12,2 oranında malul kaldığını, davalı tarafından 17.01.2018'de yapılan ödemenin yetersiz olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.100,00 TL tazminatın 02.02.2018 tarihinden işleyecek faiziyle birlikte davalıdan tahsilini talep etmiş; 11.05.2018 tarihli ıslah dilekçesiyle maluliyet tazminatı taleplerini 53.812,22 TL'ye yükseltmiştir.
 
@@ -172,6 +192,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin diğ
 
 ## Yargıtay 21. HD 2020/2190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/584072100)
+
 Davalı vekili, davacının 5510 sayılı Kanun'un 56.maddesinin 2. Fıkrası çerçevesinde boşandığı eşiyle fiilen birlikte yaşadığının tespit edilmesi üzerine yersiz ödenen aylıkların iadesi için talepte bulunulduğunu beyanla, davanın reddini talep etmiştir.
 
 …
@@ -184,6 +206,8 @@ başvurmaları gerekmektedir. Söz konusu bir aylık süre içerisinde gelir tes
 Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı sebeplerden dolayı 6100 sayılı HMK’nun 373/2. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/7066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521508800)
 
 Davalı vekili, maluliyeti nedeniyle davacıya 09/04/2012 tarihinde 65.177,00 TL ve 03/10/2012 tarihinde 45.413,00 TL olmak üzere toplam 110.590,00 TL tazminat ödendiği herhangi bir sorumluluklarının kalmadığını belirterek davanın reddini savunmuştur.
 
@@ -200,6 +224,8 @@ Davacı tarafından eldeki bu davadan önce davalı sigorta şirketine başvurul
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/5818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523851100)
 
 Davacı vekili, davalıya ZMSS poliçesi ile sigortalı araçta yolcu olarak bulunan ...'in meydana gelen tek taraflı kazada yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 50,00 TL maluliyet nedeni ile 50,00 TL geçici iş göremezlik dönemindeki bakıcı gideri nedeni ile olmak üzere toplam 100,00 TL maddi tazminatın ihbar tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesi ile talebini yükseltmiştir.
 
@@ -221,6 +247,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin s
 
 ## Yargıtay 17. HD 2018/3911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422123000)
+
 Davacılar vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın, davacı küçük ...'a çarpmasıyla oluşan kazada davacının ağır biçimde yaralandığını, % 92 oranında maluliyete uğrayan davacının sürekli bakıma muhtaç hale geldiğini, davacı çocuğun uğradığı ağır bedensel zarar nedeniyle tüm davacıların manevi zarara da uğradığını belirterek fazlaya ilişkin hakları saklı kalmak ve davalı ... sadece maddi tazminattan sorumlu olmak kaydıyla davacı ... için 10.000,00 TL. ile diğer davacılar için 10.000,00'er TL. maddi tazminatın ve davacı ... için 50.000,00 TL. ile diğer davacılar için 10.000,00'er TL. manevi tazminatın dava tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiş; 13.01.2015 tarihli ıslah dilekçesiyle, maddi tazminat taleplerini davacı ... için 130.000,00 TL'ye ve diğer davacılar için 70.000,00'er TL'ye yükseltmiştir.
 
 Davalı ... ve ... vekili, davaya konu kazada davalıların kusuru olmadığını, yaşı küçük davacı çocuğun bakım ve gözetiminden sorumlu olan davacı anne babanın kusurlu olduğunu belirterek davanın reddini savunmuştur.
@@ -239,6 +267,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar vekili, da
 
 ## Yargıtay 17. HD 2018/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448036300)
+
 Davalı vekili, davanın reddini savunmuştur.
 
 Mahkemece, davanın kısmen kabulü ile, 80.000,00 TL tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
@@ -254,6 +284,8 @@ Eldeki dava ise, bakıcı giderine ilişkin olup, olay nedeniyle davalı tarafı
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/11187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390819900)
 
 Davacı vekili, 06/11/2010 tarihinde davalı ... sevk ve idaresinde bulunan, diğer davalı ...’a ait, trafik sigortasız ...
 
@@ -271,6 +303,8 @@ Bu durum, yukarıda açıklanan yasa maddelerine aykırılık teşkil ettiğinde
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... şirketi vekilinin temyiz itirazının kabulü ile, (2) numaralı bentte açıklanan nedenlerle davalı ... şirketi vekili ile davalı ... vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/9971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396385700)
 
 Davacı vekili; ...'un yolcu olarak içinde bulunduğu ... plakalı aracın,... plakalı araç ile 19.03.2011 tarihinde çarpışması sonucu yaralandığını, ... plakalı araç sürücüsünün %100 kusurlu olduğunu, sürücünün de vefat etmesi sebebiyle, ... C.Başsavcılığı tarafından kovuşturmaya yer olmadığına dair karar verildiğini,...plakalı aracın davalı şirkete trafik poliçesi ile sigortalı olduğunu, poliçe azami limitinin 200.000,00 TL olduğunu, ...'un kaza sonucu kafa travması nedeniyle %98 oranında sakat kaldığı ve 3. kişinin yardımına ihtiyaç duyduğunu, babası ...'un vasi olarak atandığını, davalı şirketin 186.500,00 TL maluliyet tazminatı ödediğini, bakıcı giderinin tedavi teminatı kapsamında bulunduğunu, fazlaya ilişkin haklarının saklı kalmak kaydı ile 1.000,00 TL miktarlı bakıcı giderinin davalıdan alınarak davacıya verilmesini talep etmiştir.
 

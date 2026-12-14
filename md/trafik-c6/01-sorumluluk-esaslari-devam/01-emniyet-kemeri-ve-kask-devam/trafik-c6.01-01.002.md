@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886274400)
+
 Dava; trafik kazası neticesinde meydana gelen bedensel zarara dayanılarak açılmış maddi tazminat isteğine ilişkindir.
 
 …
@@ -35,6 +37,8 @@ Ne var ki Borçlar Kanunu hükümleri uyarınca tazminatın saptanması için ö
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul 14. Asliye Ticaret Mahkemesi'nin 23/06/2021 tarih ve 2015/1267 Esas 2021/581 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun HMK'nun 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890172800)
 
 Davacı vekili dava dilekçesinde; 29.04.2020 tarihinde ... plakalı araç, ... plakalı araç ve ... plakalı araçlar arasında çok taraflı trafik kazası meydana geldiğini, meydana gelen kaza sonucu davacıya ait ... plakalı aracın hem hasar gördüğünü hem de değer kaybına uğradığını, davalı sigorta şirketine sigortalı ... plakalı aracın davacıya ait araca tam kusurlu olarak çarptığını, davacıya ait aracın da aldığı darbenin etkisiyle dava dışı ... plakalı araca çarptığını belirterek, davacının aracında meydana gelen değer kaybı için 500,00 TL ve hasar tutarı için de 18.861,57 TL olmak üzere toplam 19.361,57 TL’nin davalı sigorta şirketinden temerrüt tarihi olan 05.08.2020 tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
@@ -59,6 +63,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 sa
 
 ## İstanbul BAM 8. HD 2023/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882095400)
+
 İhtisas Kurulu ile bilirkişi Dr. ...'un görüşünü irdeleyen, aralarındaki çelişkiyi giderici, denetime elverişli, açıklayıcı nitelikte rapor alınarak hasıl olacak sonuca göre bakıcı gideri talebine yönelik değerlendirme yapılması, Ayrıca davacı ...'in kaza tarihinde 8 yaşında olup gelir getiren bir işte çalıştığı iddia ve ispat edilemediği için geçici iş göremezlik tazminatı verilemeyecek ise de, hayatını sürdürebilmek için yaşıtlarına göre, daha fazla güç ve çaba harcayacağı ve bu nedenle efor kaybı zararı bulunup bulunmadığı, dolayısıyla da iyileşme süresi olarak belirlenen 9 aylık dönem için efor kaybı tazminatı isteyip isteyemeyeceği hususunun değerlendirilmesi gerekirken, bu hususa ilişkin herhangi bir değerlendirme ve gerekçeye yer verilmeksizin eksik inceleme ve yetersiz araştırma ile yazılı şekilde karar verilmesi isabetli değildir. (2) Davalı ... San. Ve Tic. AŞ vekilinin istinaf nedenlerine yönelik yapılan incelemede; Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde söz konusu olan müterafik kusur, 6098 sayılı TBK 52. maddesinde düzenlenmiştir.
 Mağdurun kusurunun zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması söz konusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılmasını da gerektirebilir. Somut olayda; davacı ...'in kaza tarihi itibariyle 8 yaşında olduğu anlaşılmakla birlikte kaza tespit tutanağının tüm sayfalarının dosya arasında bulunmaması nedeniyle oturduğu yer belirlenememiştir. 2918 sayılı Karayolları Trafik Kanunu'nun 78. maddesinde "belirli sürücülerin ve yolcuların, araçların sürülmesi sırasında koruyucu tertibat kullanmaları zorunludur... kullanma ve yolların özelliği gözetilerek hangi tip araçlarda sürücülerinin ve yolcularının şehiriçi ve şehirlerarası yollarda hangi şartlarda hangi koruyucu tertibatı kullanacakları ve koruyucuların nitelikleri ve nicelikleri ile emniyet kemerlerinin hangi araçlarda hangi tarihten itibaren kullanılacağı yönetmelikte belirtilir" düzenlemesi yapılmıştır.
 
@@ -71,6 +77,8 @@ AŞ. vekilinin yerinde görülen istinaf taleplerinin kabulü ile ilk derece mah
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacılar vekili ile davalı ... San. Ve Tic. AŞ. vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888323100)
 
 Davacı vekili dava dilekçesinde özetle; ... plakalı aracın müvekkili nezdinde ...... Ltd. Şti adına 14/02/2013- 14/02/2014 tarihleri arasında genişletilmiş kasko poliçesi ile sigortalı olduğu halde 18/01/2014 tarihinde ... sevk ve idaresindeyken rögar kapağı üzerinde geçisi sırasında kapağın yerinden çıkması neticesi araçta maddi hasar oluştuğunu, bu durumun trafik kaza tespit tutanağında belirlendiğini, onarım için 11.955,23 TL ödeme yapıldığını, müvekkili şirketin yapılan ödeme nedeniyle bu kez sorumlu davalıdan rücuen tahsili için iş bu davayı açtığını, kaza nedeniyle sorumluluğun davalıya ait olduğunu, ticari iş niteliğinde bulunan davada rücuya ilişkin taleplerin ticaret mahkemesinde ileri sürülmesi gerektiğini açıklamış sonuç olarak davanın kabulu ile 8.966,42 TL'nin ödeme tarihinden itibaren işletilecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -112,6 +120,8 @@ Davalı tarafın müterafik kusur yönünden yaptığı itirazlar bakımından i
 
 ## İstanbul BAM 40. HD 2023/437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894775400)
+
 Dava, trafik kazasından kaynaklanan yaralanma nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -138,6 +148,8 @@ Somut olay değerlendirildiğinde davacının kaza sonucu yaralanması nedeniyle
 iş göremezlik zararından davalının %75 kusur oranına göre 8.993,16 TL geçici, 230.506,80 TL sürekli iş göremezlik tazminatından sorumlu olduğu, davacının kaza sırasında kask kullanmaması ve kaskının olmamasının yaralanmasına ve maluliyetine etkili olması nedeniyle %20 oranında müterafik kusur indirimi yapılarak 7.194,52 TL geçici, 184,405,44 TL sürekli iş göremezlik tazminatı belirlenmiş, geçici iş göremezlik tazminatı yönünden ıslah dilekçesinde talep edilen miktarla bağlı kalınarak 4.352,73 TL geçici, 184.405,44 TL sürekli iş göremezlik tazminatının davalıdan tahsiline dair kesinleşen yönler ve davalı lehine olan hususlar korunarak yeniden esas hakkında hüküm kurulmasına karar vermek gerekmiştir.
 
 ## İstanbul BAM 40. HD 2023/374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883433600)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 

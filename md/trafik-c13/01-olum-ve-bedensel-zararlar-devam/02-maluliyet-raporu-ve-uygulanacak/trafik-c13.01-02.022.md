@@ -41,6 +41,8 @@ oranının % 5(yüzde beş) olduğu, Bu tür bir yaralanmada bir takım fatura e
 
 ## İstanbul BAM 9. HD 2025/1467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168334700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -53,6 +55,8 @@ TBK'nın 54. maddesi ile KTK'nın 98. maddesi hükümleri birlikte değerlendiri
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2025/1455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158501000)
 
 Davacı vekili dava dilekçesinde; 14/08/2019 tarihinde davalılardan ...'in kullandığı, Mavi Köşe Lokanta Yemek Gıd. Tar. Ür.
 
@@ -71,6 +75,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 Öte yandan incelenen davalı araca ait zorunlu trafik poliçesine göre sigortacı tarafından kaza başına tedavi gideri 360.000,00 TL , şahıs başına bedeni zarar 360.0000,00 TL, kaza başına maddi 72.000,00 TL olarak teminat altına alınmış olduğu; buna göre belgelendirilen ilaç giderinin konusunda poliçenin tedavi giderine ilişkin teminatı kapsamında, koruyucu kıyafet giderinin ise kaza başına maddi hasar teminatı kapsamında davalı sigorta şirketinden poliçe limitleri ile tahsilinde bir hata bulunmamakta ise de , dolaylı zarar kapsamında yer alıp ZMMS Genel Şartları ve sigorta poliçesine göre sigorta şirketi tarafından teminat altına alınmayan çekici ücretinden davalı sigorta şirketinin zorumlu tutulması hatalı olmuştur. Bu nedenle davalı sigorta şirketinin istinaf talebinin anılan istinaf gerekçesi ile sınırlı olarak kabulü gerekmiştir.
 
 ## Ankara BAM 26. HD 2025/1420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183319300)
 
 Davacı vekili, 02.11.2017 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç ile davacının yolcu olarak bulunduğu ... plakalı aracın karıştığı kazada davacının ağır şekilde yaralandığını, ceza yargılamasında alınan Adli Tıp Kurumu Trafik İhtisas Dairesi raporunda sigortalı araç sürücüsünün tali kusurlu olduğunun belirtildiğini, geçici ve sürekli iş göremezlik tazminatı talebiyle davalı sigorta şirketine başvuru ve arabuluculuk aşamasından sonuç alınamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında geçici iş göremezlik tazminatı talebini 6.034,06 TL, sürekli iş göremezlik tazminatı talebini 42.757,45 TL olarak ıslah etmiştir.
 
@@ -92,6 +98,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddes
 
 ## Ankara BAM 35. HD 2025/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178657500)
+
 Davalı vekili cevap dilekçesinde; dava konusu taleplerin sigorta tazminatına ilişkin olduğundan Türk Ticaret Kanunu ve HMK hükümleri gereğince davanın İstanbul Anadolu Asliye Ticaret Mahkemelerinde görülmesi gerektiğini, dava konusu taleplerin kabulü anlamına gelmemek kaydıyla başvuran tarafın Karayolları Trafik Kanunu gereğince usulü yükümlülüğü olan başvuru şartını eksiksiz olarak yerine getirmeksizin dava açtığını, davanın usulden reddinin gerektiğini, başvurunun usule uygun yapılmadığını, müvekkili şirketin gerekli araştırma yapılmasının kasten engellendiğini, HMK'nın 114 ve devamı maddeleri uyarınca dava şartı noksanlığından huzurdaki başvurunun usulden reddini, Erişkinler İçin Engellik Değerlendirme Hakkında Yönetmelik hükümlerine uygun maluliyet oranını gösterir raporun dosyaya kazandırılması ve söz konusu raporların yönetmeliğe uygun şekilde tanzim edilip edilmediği hakkında HMK'nın 226. maddesi gereğince uzman bilirkişiler tarafından inceleme yapılmasını, davacı tarafından resmi belge sunulmaması durumunda gelirin asgari ücret üzerinden esas alınmasını, müvekkili tarafından hasar dosyası kapsamında, SGK'nın davacıya ödediği geçici iş göremezlik tutarının rücusu talebine
 ilişkin Kuruma 1.982,13-TL ödeme yapıldığını, kabul anlamına gelmemek üzere bakiye limitin ve zararın belirlenmesinde işbu ödemenin dikkate alınmasını, poliçe tanzim tarihi itibariyle geçici iş göremezlik, tedavi giderleri ve geçici bakıcı tazminatlarının poliçe kapsamında olmadığını, bu nedenlerle talebin reddini, davacının kaza tarihinde öğrenci olduğunu, geçici iş göremezlik zararının oluşmadığını, eldeki dava tarihi öncesinde müvekkili şirkete yapılan başvurunun usulsüz olduğunu, hüküm kurulması halinde faiz başlangıç tarihinin dava tarihi ve faiz türünün yasal faiz olması gerektiğini, müvekkili şirkete gerekli evrakların tümü ile başvuru yapılmamış olduğundan davacının usule uygun olarak başvuru yapmadığının kabul edilerek temerrüt tarihinin dava tarihi olarak alınması gerektiğini bildirerek, davanın reddini talep etmiştir.
 
@@ -109,6 +117,8 @@ Görme sistemi; E. Süreli göz sulanmasına neden olan lakrimal kanal tıkanmal
 
 ## Kayseri BAM 3. HD 2025/1370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166001500)
+
 İlk Derece Mahkemesi Kararının Özeti: ilk derece mahkemesince yapılan yargılama sonunda Davanın KISMEN KABULÜ ile davalının sorumluluğu teminat limiti ile sınırlı olmak üzere 137.036,77 TL kalıcı iş göremezlik tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, davacının fazlaya ilişkin davasının REDDİNE, karar verildiği görüldü.
 
 …
@@ -123,6 +133,8 @@ Davacının davalı ...na dava açılmadan önce ödeme hususunda başvuruda bul
 1-) Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/1360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176913700)
 
 Davacı ... vekili istinaf dilekçesinde; birleşen Ankara 2.
 
@@ -149,6 +161,8 @@ Dairemizin ...K. sayılı ilamında özetle; '' davaya konu trafik kazası .. ta
 
 ## Ankara BAM 35. HD 2025/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174743200)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait araç ile davalıya sigortalı araç arasında trafik kazası meydana geldiğini, kazanın davalıya sigortalı araç sürücüsünün kusuru ile meydana geldiğini, aracın pert olduğunu, sigorta şirketine yapılan başvuru neticesinde ödeme yapılmadığını, Sigorta Tahkim Komisyonu'na yapılan başvurunun görevsizlik nedeniyle reddedildiğini belirterek, şimdilik 50.000,00 TL pert bedelinin davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili cevap dilekçesinde; dava şartının noksan olduğunu, araç satıldıktan sonra hasar başvurusunun yapıldığını, araç üzerinde ekspertiz çalışması yapılamadığını, alacağın zaman aşımına uğradığını, sigortalı araç sürücüsünün kusursuz olduğunu bildirerek, davanın reddine karar verilmesini istemiştir.
@@ -166,6 +180,8 @@ Somut olayda, meydana gelen kaza sonrasında tutulan kaza tespit tutanağında k
 Davacı vekilinin istinaf başvurusunun KABULÜ ile, Ankara 12. Asliye Ticaret Mahkemesi tarafından verilen, 18/10/2023 tarihli, 2022/778 Esas – 2023/576 Karar sayılı kararın, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/1329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174212700)
 
 Davacı vekili dava dilekçesinde; 22.08.2022 tarihinde saat 17.00 sularında müvekkilinin içinde bulunduğu ve adına kayıtlı olan ... plakalı araç ile Tokat İli, Niksar İlçesi, Işıklı Köyü yolu üzerinde seyir halinde iken, karşı yan şirkete ait ... plakalı aracın çarpması neticesinde kaza meydana geldiğini, kazanın karşı yan işçisi olan şoför ...'ün kullandığı ... plakalı araçla şerit ihlali yaparak müvekkilinin içinde bulunduğu aracın şeridine girmesi nedeniyle gerçekleştiğini, kazada ... plakalı araç sürücüsüne asli ve tam kusur verildiğini, kazada müvekkilinin sağ kolundan, göğüs ve baş kısmından yaralandığını, kafa kemiğinde kırık olduğunun tespit edildiğini, müvekkilinin hiçbir kusuru olmaksızın yaşanılan kaza nedeni ile dayanılmaz acılar çektiğini, aylarca tedavi gördüğünü ve operasyon geçirdiğini, müvekkilinin kafasında mevcut kırıklar nedeni ile artık eski sağlığında olmayacağını belirterek, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla 200,00 TL maddi (100,00 TL'si geçici tedavi dönemi ve 100,00 TL'si sürekli iş göremezlikten kaynaklı), 100.000,00 TL manevi olmak üzere toplam 100.200,00 TL tazminatın tamamından davalı araç sahibi şirket ile davalı ...
 
@@ -191,6 +207,8 @@ Tic A.Ş.'ye ait ... plakalı aracın karıştığı trafik kazası neticesinde 
 Davacı vekili ile davalı ... Petrol Turizm Taşımacılık Tar. San. Tic A.Ş. vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/1304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179712700)
 
 Davacı vekili, 04.07.2016 tarihinde davalı ... Sigorta Anonim Şirketine zorunlu mali sorumluluk sigortası ile sigortalı, ... sevk ve idaresindeki ... plakalı traktörün, davacının yolcu olarak bulunduğu, davalı ... Sigorta Anonim Şirketine zorunlu mali sorumluluk sigortası ile sigortalı, ... sevk ve idaresindeki ... plakalı araca çarpması sonucu meydana gelen trafik kazası neticesinde davacı ...'ın ağır şekilde yaralandığını, davalı ...
 

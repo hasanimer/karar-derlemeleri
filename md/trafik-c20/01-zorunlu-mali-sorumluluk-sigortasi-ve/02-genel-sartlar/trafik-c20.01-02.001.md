@@ -77,6 +77,8 @@ ibaresinin ve 92. maddesinin (i) bendinin Anayasaya aykırı olduğuna ve iptali
 
 ## Yargıtay HGK 2024/137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038681700)
+
 Davacı vekili dava dilekçesinde; müvekkillerinin desteği sürücü ...'in aracıyla seyir hâlindeyken sürücü...’in idaresindeki çekiciye takılı yarı römorka 02.11.2015 tarihinde arkadan çarpması sonucu vefat ettiğini, olayda desteğin asli ve tam kusurlu olduğunu, üçüncü kişi konumunda bulunan destekten mahrum kalanlara destek/sürücünün kusurunun yansıtılamayacağını, davalı sigortaya yapılan başvuruya rağmen ödeme yapılmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla davacı eş ... ile oğlu ... için ayrı ayrı 1.000,00 TL destekten yoksun kalma tazminatının davalıya yapılan başvuru tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini talep etmiş; bedel artırım dilekçesi ile maddi tazminat talebini davacı ... için 88.966,38 TL'ye, davacı ... için ise 20.156,44 TL'ye artırmıştır.
 
 …
@@ -103,6 +105,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2024/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021983700)
+
 Davacılar vekili, müvekkillerinin ortak murisi ...'nin dava dışı Gümüş Group Ltd. Şti.'nde tır şoförü olarak çalışmakta iken 20.09.2006 tarihinde geçirdiği tek taraflı trafik kazasında vefat ettiğini, murisin kullandığı aracın Zorunlu Mali Mesuliyet Sigortası (ZMMS) ve ihtiyari maluliyet sigorta poliçesinin davalı ... tarafından düzenlenmiş olduğunu, kaza ile ilgili olarak daha önce işveren Gümüş Group Ltd.
 
 …
@@ -124,6 +128,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2022/1143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828831400)
+
 Davacı vekili dava dilekçesinde; müvekkili şirkete zorunlu mali sorumluluk sigortası ile sigortalı, davalının işleteni ve sürücüsü olan araçta yolcu olan dava dışı üçüncü kişinin tek taraflı trafik kazasında yaralandığını, kazanın davalı tarafın kusurundan kaynaklandığını, kazadan hemen sonra davalı sürücünün olay yerini terk etmesi nedeniyle alkol ve ehliyet durumunun belirlenemediğini, iş gücü kaybı ve tedavi gideri nedeniyle dava dışı üçüncü kişiye ödenen toplam 14.648,84TL’nin Trafik Sigortası Genel Şartları’nın B. 4. maddesi uyarınca rücuen tahsili amacıyla davalı taraf aleyhine başlatılan icra takibine haksız yere itiraz edildiğini ileri sürerek vaki itirazın iptali ile davalının icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -143,6 +149,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784796800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin idaresindeki motosiklet ile davalı tarafından sigortalı bulunan aracın karıştığı kaza sonucu müvekkilinin yaralandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 40TL geçici iş göremezlik, 40TL sürekli iş göremezlik, 10TL kaçınılmaz tedavi ve 10TL bakıcı gideri zararı olmak üzere toplam 100TL maddi tazminatın dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 06.06.2016 tarihli artırım dilekçesi ile talebini toplam 10.699,32TL'ye yükseltmiştir.
 
 …
@@ -158,6 +166,8 @@ Olay tarihinde yürürlükte bulunan 2918 sayılı Karayolları Trafik Kanunu’
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791392200)
 
 4\.
 
@@ -178,6 +188,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMA
 
 ## Yargıtay HGK 2021/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709857600)
+
 Davacı vekili dava dilekçesinde; müvekkiline trafik sigortalı, davalının işleteni olduğu aracın dava dışı sürücü idaresinde iken tam kusurlu ve tek taraflı yaptığı trafik kazası nedeniyle müvekkili şirketin araçta vefat eden yolcunun yakınlarına ödeme yaptığını, dava dışı sürücünün ehliyetsiz ve alkollü olarak araç kullanıp kazaya karıştığı tespit edildiğinden müvekkilinin ödenen bedel bakımından sigortalısına rücu şartlarının oluştuğunu ileri sürerek 138.761,23TL’nin ödeme tarihi olan 29.09.2010 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -195,6 +207,8 @@ Karayolları Trafik Kanunu’nun 3. maddesinde “Motorlu taşıt sürücüsü s
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2020/205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602260100)
 
 4\.
 
@@ -220,6 +234,8 @@ Açıklanan yasal düzenlemelerden de anlaşılacağı üzere, zorunlu trafik si
 Asıl ve birleşen dosyada davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2015/1338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115868000)
 
 Davalı vekili, kazada alkolün etkisi bulunmadığını savunmuştur.
 

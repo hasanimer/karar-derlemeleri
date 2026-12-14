@@ -75,6 +75,8 @@ Bu nedenle, ilk derece mahkemesince Adli Tıp Kurumu Trafik İhtisas Dairesi'nde
 
 ## Ankara BAM 35. HD 2025/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118234300)
+
 Davalı ...
 
 …
@@ -111,6 +113,8 @@ Davacı vekilinin istinaf isteminin KABULÜNE, kararın 6100 sayılı HMK'nun 35
 
 ## İstanbul BAM 9. HD 2024/2172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106640100)
+
 Derneği’nin yayınlamış olduğu 2018 Motorlu Araç Sigortalarında Uygulanacak Ekspertiz Ücret Tarifesi'ne aykırı olan söz konusu taleplerin reddi gerekirken kabulüne karar verilmesinin Poliçe Genel ve Özel Şartları ile usul ve yasaya aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur.Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dava, davacıya ait aracın, davalı ...'e ait davalı sigorta şirketi nezdinde ... poliçesi ile teminat altına alınmış bulunan ... plakalı araç ile 04/08/2019 tarihinde karışmış olduğu kaza sonucunda davacıya ait araçta meydana gelen hasar onarım bedeli, ekspertiz ücreti ve tercüme giderinin davalılardan tahsili istemidir. 6100 sayılı HMK'nın 323. madde gereğince geçici koruma tedbirlerinden olan delil tespiti için yapılan giderler yargılama giderlerinden olup HMK'nın 332. madde gereğince mahkemece resen hükmedilmesi gerekmektedir.
 Bu nedenle talep edilen ekspertiz ücretinin yargılama gideri olarak değerlendirilmesinde, yine yabancı dilde bulunan evrakların Türkçe'ye çevrilmesine ilişkin masraflarda yargılama gideri kapsamında olduğundan istinaf talebi yerinde görülmemiştir (Benzer yönde Yargıtay 17.
 
@@ -120,12 +124,16 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... A.Ş. vekilinin
 
 ## Ankara BAM 26. HD 2024/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111607800)
+
 Davacı yolcu konumunda olduğundan kazanın gerçekleşmesinde kusuru bulunmamakta ise de, araç sürücülerinin olaydaki kusur durumunun netleştirilmesi gerekmektedir. Zira davalı sigorta şirketi ve ..., araç işleteninin hukuki sorumluluğunu üstlendiğinden, motosiklet sürücüsünün kusurunun olmaması halinde davalı ..., karşı aracın sürücüsünün kusurunun olmaması halinde davalı sigorta şirketi tazminattan sorumlu tutulamaz.
 Olaya ilişkin KTT’da motosiklet ağır hasarlı olduğundan, kaza gerçekleşmeden önce stop lambasının yanıp yanmadığının tespit edilemediği, yaralılar hastaneye gönderildiğinden bilgi alınamadığı, davalı sigorta şirketine trafik sigortalı aracın sürücüsü ...’ın normal şeridinde ve hız limitleri içinde seyrettiği, aksine bilgi, belge bulunmadığı, motosikletin 1.5 mt lastik sürtünme izi olduğu, ...’ın aynı istikamette önünde seyreden motosiklete arkasından çarptığı, motorun arka ışıklarının yanmadığını son anda farkedip duramayarak bu araca çarptığını beyan ettiği, motosikletin, ... yönetimindeki aracın altında 292 mt kadar sürüklendiği, kazanın sağ şeritte meydana geldiği, ancak motosikletin kazadan önce ışık donanımının yanıp yanmadığı tam olarak tespit edilemediğinden kusur dağılımının yapılamadığı belirtilmiştir. Olay nedeniyle motosiklet sürücüsü ... vefat etmiştir.
 Aynı olayla ilgili olarak ceza mahkemesinde yapılan yargılamada dinlenen tanık ... kaza gerçekleşmeden önce müteveffa ...’ın motosiklet ile yanına geldiğinde aracın far ve ışıklarının yandığını gördüğünü ifade etmiş, tanık ...’da motosikleti olay günü sabah saatlerinde ...’a teslim ettiğinde farlarının çalışır vaziyette olduğunu belirtmiştir. Ceza davasında İstanbul ATK Trafik İhtisas Dairesinden alınan 10.08.2015 tarihli raporda, motosikletin arka ışık donanımı faal ise sürücü ...’ın olayda tamamen kusurlu olduğu, müteveffa ...’ın kusurunun bulunmadığı, ışık donanımı faal değilse sürücü ...’ın tali, ...’ın asli kusurlu olduğu, davacının kusurunun bulunmadığı şeklinde terditli görüş bildirilmiştir. Yine Cumhuriyet Savcılığında trafik ve makine mühendisi bilirkişilerce düzenlenen 30.10.2014 tarihli raporda motosiklet kaza sonucu pert olduğundan, ışık donanımının kazadan önce faal olup olmadığının tespit edilemediği belirtilmiştir. ... hakkında şüphe sanık lehine uygulanır ilkesi gereğince tali kusurlu olduğunun kabulü ile adli para cezası ile cezalandırılmasına karar verilmiştir.
 İş bu tazminata konu davada mahkemece sürücülerin kusur durumunun tespiti yönünden her hangi bir inceleme yapılmamış, bu hususta bilirkişi raporu alınmamış, davacının olayda kusuru bulunmadığından bahisle davalıların tazminattan müştereken ve müteselsilen sorumluluğuna karar verilmiştir. Eksik inceleme ile hüküm kurulamaz.
 
 ## İstanbul BAM 40. HD 2024/1687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112725100)
 
 Dava, trafik kazasından kaynaklanan hasar tazminatı ve değer kaybı tazminatı istemine ilişkindir.
 
@@ -140,6 +148,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 40. HD 2024/1654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099063600)
+
 Ticaret Limited Şirketi arasında akdedilen 10/6/2015 başlangıç, 30/4/2016 bitiş tarihleri arasında geçerli genişletilmiş kasko poliçesiyle sigortalanan ... plakalı özel otomobilin, 1/1/2016 günü saat 15.00 sularında Başakşehir İlçesinde yanarak hasar gördüğü konusunda uyuşmazlık bulunmamaktadır. Somut uyuşmazlıkta tartışılması gereken hukuki sorun, dava dışı sigortalıya ait yanarak hasar gören otomobili Türkiye'ye ithal eden ... ile otomobili imal eden ... Limitedin sorumlu tutulup tutulmayacağına ilişkindir. İstanbul Büyükşehir Belediyesi İtfaiye Daire Başkanlığı Avrupa Yakası İtfaiye Müdürlüğü tarafından düzenlenen yangın raporunda, yangının olay yerine varıldığında, ... plakalı aracın motor bölümünün elektrik aksamın da herhangi bir nedenle oluşan şerarelerin kablo izolelerini eriterek tutuşturması sonucu başladığı kanısına varıldığı belirtilmiş; davaya konu ... plakalı otomobilin davalı ... tarafından 5/4/2015 günü düzenleyen faturaya dayalı olarak 7/4/2018 tarihinde dava dışı sigortalı ... Limited Şirketi adına trafik siciline tescil edildiği anlaşılmıştır.
 Hükme esas alınan bilirkişiler tarafından düzenlenen raporda ise, 1/1/2016 yangın raporu ile 12/1/2016 tarihli ekspertiz raporu da değerlendirilerek, zarar gören davaya konu ...plakalı araçta 1/1/2016 günü çıkan ve kuvvetle muhtemel elektrik kaynaklı olan yangının, ancak üretim ve imalattan kaynaklı olarak meydana gelebileceği, dolayısıyla davaya konu aracın gizli ayıplı olarak nitelendirilmesi gerektiği bildirilmiş; ek raporda ise önceki raporda varılan sonuç yinelenerek, ... plakalı araçta çıkan yangının, kısa devre; zayıf, gevşek veya oksidasyon sebebiyle elektriksel noktalarında herhangi bir direnç artışından kaynaklandığı; henüz ekonomik ömrünün başında olan ve Trafik Sigortaları Bilgi Merkezi (TRAMER) kaydı bulunmayan araçta seyir halinde iken gerçekleşen yangının kullanıcıdan kaynaklanmasının mümkün olmadığı belirtilmiş; böylece, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de bilirkişiler kurulu raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı kabul edilmiştir.
 
@@ -148,6 +158,8 @@ Hükme esas alınan bilirkişiler tarafından düzenlenen raporda ise, 1/1/2016 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalılar ... ile ... vekillerinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi uyarınca ayrı ayrı esastan reddine …
 
 ## Ankara BAM 35. HD 2024/1597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100701800)
 
 Davacı vekili dava dilekçesinde; 05.02.2019 tarihinde, davacı şirkete ait araç sürücüsü ...’in sevk ve idaresinde olan araç ile seyri sırasında sol tarafında seyir halinde olan ... plakalı aracın ani ve trafik kurallarına uygun olmayan bir şekilde manevra yapması nedeni ile trafik kazasının meydana geldiğini, kazanın meydana gelmesinde davacıya atfedilebilecek herhangi bir kusur olmadığını, davacı şirkete ait otomobilin kaza neticesi hasar gördüğünü ve değer kaybına uğradığını, trafik kazasına sebebiyet veren ... plaka sayılı aracın kaza tarihi itibariyle ZMMS Sigorta poliçesinin dava dışı ... Sigorta A.Ş. tarafından düzenlendiğini, davayı açmadan önce ...
 
@@ -172,6 +184,8 @@ Somut olayda mahkemece hükme esas alınan raporda, TRAMER kayıtlarına göre a
 
 ## İstanbul BAM 17. HD 2024/1560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099052400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacı şirket nezdinde, Ticari Paket Sigortası kapsamında sigortalı olan dava dışı ...
 
 …
@@ -187,6 +201,8 @@ Sigortacı halefiyete dayanarak rücu davasını zarar sorumlusu aleyhine yönel
 Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## Ankara BAM 26. HD 2024/1412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094552600)
 
 Davacı vekili, 21.03.2021 tarihinde ...'ın idaresindeki ... plakalı aracın davacıya ait park halindeki ... plakalı araca çarpması nedeniyle davacı aracının hasar gördüğünü, kazanın meydana gelmesinde davalı araç sürücüsünün tam kusurlu olduğunu, kaza nedeniyle ... plakalı araçta değer kaybı oluştuğunu, aracın onarımının 14 gün sürdüğünü belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla, 150,00 TL değer kaybının olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile 350,00 TL araçtan mahrum kalma zararının olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ... 'dan tahsiline karar verilmesini talep etmiş, yargılama sırasında değer kaybı talebini 525,00 TL, mahrumiyet zarar talebini 2.100,00 TL olarak ıslah etmiştir.
 
@@ -209,6 +225,8 @@ dava konusu araçla benzer nitelikte yan kısımlarından hasar almış araçlar
 Davacı vekili ve davalı ... vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/1361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088685000)
 
 Davacı vekili dava dilekçesinde; 08/03/2020 tarihinde davalı sigorta şirketi tarafından ZMM sigorta poliçesi ile sigortalanan, davalı ... Sigorta A.Ş tarafından kasko sigortası ile sigorta edilen, sürücü ...'nın sevk ve idaresindeki aracın, davacıya ait araca arkadan çarparak olay yerinden kaçtığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla davacıya ait araçta meydana gelen zarara ilişkin 100,00-TL, araç değer kaybına ilişkin 10,00 TL alacağın 08/03/2020 tarihinden itibaren uygulanacak yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile maddi zarara ilişkin dava değerini 40.000,00TL olarak artırmıştır.
 

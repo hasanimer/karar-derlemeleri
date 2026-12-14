@@ -34,6 +34,8 @@ Araç mahrumiyet bedeli, aracın hasara uğraması durumunda makul onarım süre
 
 ## İzmir BAM 4. HD 2026/1159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208372300)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın müvekkili şirkete ait araç ile ilgili ZMMS düzenleyen.... şirketine dava açılmadan önce başvurması gerektiğini, bu itibarla dava şartı yokluğu nedeniyle davanın reddine aksi halde davanın sözü edilen sigorta şirketine ihbarını talep ettiğini, eldeki davanın belirsiz alacak davası olarak nitelendirilemeyeceği ve bu şekilde dava açmasında hukuki yararın bulunmadığını, kazanın meydana geliş şekline göre .... plakalı aracın müvekkili şirkete ait araca arkadan çarptığı ve dolayısıyla asıl kusurlu olanın davacıya ait araç sürücüsünün olduğunu bildirerek davanın reddini savunmuştur.
 
 …
@@ -116,6 +118,8 @@ Davalı ... Sigorta AŞ vekili ile davalı ... vekilinin tüm istinaf nedenleri 
 
 ## Sakarya BAM 3. HD 2026/844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204079800)
+
 Davacı vekili dava dilekçesinde; davacı adına kayıtlı bulunan 34 ... plakalı aracın 27/01/2023 tarihinde saat 11:30 sularında Kocaeli İli, Karamürsel İlçesi, Tepeköy mevkinde seyir halinde iken ... sevk ve idaresinde ki Atılım Lojistik Sanayi Ticaret Anonim Şirketi adına kayıtlı 16 ... plakalı araç ile beraber çift taraflı maddi hasarlı trafik kazasına karıştığını, davalılardan her birisinin müvekkilinin uğramış olduğu maddi kayıplardan müştereken ve müteselsilen sorumlu olduğunu, davalı Atılımcı Lojistik ile diğer davalı HDI Sigorta A.Ş.
 
 …
@@ -128,6 +132,8 @@ Motorlu araç zarar görmüş ise, aracın kullanılış amacına göre araçtan
 
 ## İstanbul BAM 3. HD 2026/368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192997900)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirketin müvekkili aleyhine İstanbul Anadolu .... İcra Müdürlüğü’ nün ...
 
 …
@@ -136,6 +142,8 @@ Araç 17.03.2023 tarihinde servis giriş yaptığına, araca teşhisin 24.04.202
 Hal böyleyken, davacının, davalıya ait aracın tamirinde kullanılacak yedek parçaların sipariş edilerek tedariklerinin sağlandığını, parçaların siparişinin verildiğini, geldikten sonra aracın onarılarak teslim edildiğini ileri sürdüğüne göre, arızanın onarılması için gerekli parça teminin bu kadar süre alıp alamayacağı, parçanın yurt içi veya dışında temin edilip edilmediği, parçanın normal temin süreci, davalının siparişi hangi tarihte verdiği ve parçaların geliş tarihi de dikkate alınarak üçlü bilirkişi heyetinden, makul tamir süresi konusunda rapor alınarak araç onarımı için gerekli makul tamir süresi ve serbest piyasa koşullarına göre ikame araç için ödenmesi gereken günlük kira bedelinin tespitiyle hasıl olacak sonuca göre karar verilmesi gerekirken hatalı değerlendirme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
 
 ## Ankara BAM 26. HD 2026/356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199356900)
 
 Davalı ... Sigorta Anonim Şirketi vekili, ... plakalı aracın davalı sigorta şirketi nezdinde 01.04.2018-01.04.2019 tarihleri arasında ihtiyari mali mesuliyet teminatını havi genişletilmiş kasko sigorta poliçesi ile sigortalı olduğunu, sigortalı araç sürücüsü ...'ün kazanın meydana geldiği anda 1.63 promil alkollü olması ve ehliyetinin bulunmaması sebebiyle davalı sigorta şirketinin sorumluluğunun bulunmadığını, kabul anlamına gelmemek kaydıyla davalı şirketin sorumluluğunun poliçe limiti olan 50.000,00TL ile sınırlı olduğunu belirterek davanın reddini savunmuştur.
 
@@ -153,6 +161,8 @@ Araç mahrumiyeti zararının tespiti için, aracın davaya konu trafik kazası 
 Davalı sigorta şirketlerine ... plakalı aracın zorunlu ve ihtiyari mali sorumluluk sigorta poliçelerinden kaynaklanan sorumlulukları nedeniyle husumet yöneltilmiş olup davalılar belirtilen poliçeler kapsamında sigortalı araç sürücüsünün kusurunun bulunması halinde sürücünün kusuru oranında sorumludur. Dava konusu trafik kazası sonucu davacının zararının meydana geldiğinin tespiti halinde davalılar poliçe teminat limitleri ile sınırlı olmak üzere kusur oranı ile sorumlu tutulmaları gerekirken mahkemece davalılara sigortalı araç sürücünün %80 kusurlu olduğu kabul edilmesine rağmen tazminatın tamamından sorumlu tutularak hüküm kurulması doğru görülmemiştir.
 
 ## İstanbul BAM 40. HD 2026/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200849700)
 
 Bu durumda, olayın meydana gelmesine neden olan kusur durumları dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının anlaşılması karşısında, HMK'nin 279. maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişi raporunun hükme esas alınmasında, davalının kusuru oranında sorumlu olduğundan verilen kararda hukuka aykırılık bulunmamaktadır.Hasar bedelinin belirlenmesi ve araç mahrumiyeti zararı tespiti için alınan bilirkişi raporunun sigortalı aracın hasarlı parçaları ve tamir süresi dikkate alınarak, konusunda uzman bilirkişi tarafından ayrıntılı, gerekçeli, denetime elverişli olarak hazırlandığı anlaşıldığına göre Mahkemece bu bilirkişi raporunun hükme esas alınmasında usul ve yasaya aykırılık bulunmadığından hasar ve araç mahrumiyeti zararı raporuna ilişkin istinaf itirazları yerinde değildir …
 
@@ -181,6 +191,8 @@ Davalı vekilinin istinaf talebinin KABULÜ İLE; ...Asliye Ticaret Mahkemesinin
 
 ## İstanbul BAM 3. HD 2025/3261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185023200)
+
 Mühendisi ile Makine Mühendisi bilirkişiler 13.02.2024 tarihli raporlarında özetle;
 " Davacının 14.12.2021 tarihinde satın almış olduğu ... plakalı ...marka 2 el otomobil hakkında davalının servis hizmeti verdiği, davalının 16.06.2022 tarihli fatura ile vermiş olduğu servis hizmetinin Satış Sonrası Hizmetler Yönetmeliği azami tamir süresini aşmış olması sebebiyle ayıplı hizmet olduğu, davacının ayıba bağlı olarak zararının 05.04.2022 ve 16.06.2022 tarihleri aralığında 73 gün araçtan mahrum kalmış olduğu, olay tarihindeki 73 günlük benzer segment araç kiralama bedeli toplamının 219.000,00 TL olduğu " yönünde görüş bildirmişler, ek raporlarında ise " Davalının 16.06.2022 tarihli fatura ile vermiş olduğu servis hizmetinin Satış Sonrası Hizmetler Yönetmeliği azami tamir süresini aşmış olması sebebiyle ayıplı hizmet olduğu, davacının ayıba bağlı olarak zararının 05.04.2022 ve 16.06.2022 tarihleri aralığında 73 gün araçtan mahrum kalmış olduğu, makul tamir süresinin 30 gün olduğu, davalı tarafça1 günlük araç tahsis edildiği, mahrumiyet süresinin 42 gün olduğu, Olay tarihindeki 42 günlük benzer segment araç kiralama bedeli toplamının 126.000,00 TL olduğunu" belirtmişlerdir.Buna göre, davalının makul tamir süresinin aşılması halinde davacının uğramış olduğu tüm zararları
 ödemekle yükümlü olduğu, bilirkişiler tarafından makul tamir süresinin ve aşıldığı sürenin belirlenmiş olduğu, davalının makul seriyi aşan sürede ikame araç verilmemesi ve aracın fiilen kullanılamaması nedeniyle zarara uğradığı ve kısım için emsal araç kira bedelini ödemekle yükümü olduğu, bu miktarı davacının zararı olup, kura mahrumiyeti zararının talep edilebileceği anlaşılmakla mahkemesince yazılı şekilde karar verilmesi isabetlidir. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davalının istinaf başvurusunun HMK 353/1-b.1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
@@ -200,6 +212,8 @@ Taraflar bu rapora da itiraz etmiş hem itirazların karşılanması hem de hang
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189465700)
 
 Davalı vekili cevap dilekçesinde özetle; davanın zaman aşımına uğradığını, hasar dosyasında yapılan incelemelerle davacıyla mutabık kalınarak ödeme yapıldığını bildirerek davanın reddini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2024/151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005855100)
+
 Dava trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -49,6 +51,8 @@ Oysa HMK'nın 176/2 maddesi gereğince; aynı davada, taraflar ancak bir kez ıs
 
 ## İstanbul BAM 8. HD 2024/53 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990937500)
+
 Davalılar vekillerinin istinaf nedenleri benzer olup; kusur durumunun hatalı belirlendiği, dosyada mevcut kusur raporları arasında çelişki olduğu gözetilmediği, konuya ilişkin tanık beyanlarının değerlendirme dışı bırakıldığı, ayrıca hüküm altına alınan maddi ve manevi tazminat miktarlarının fahiş bulunduğu ve davacıda oluşan maluliyetin kaza ile ilgili olup olmadığının da usulüne uygun şekilde belirlenmediğine yöneliktir. Dava, trafik kazası neticesinde meydana gelen, cismani zarara dayanılarak açılmış, maddi ve manevi tazminat isteğine ilişkindir. 1-29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2 madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığı davalarına ilişkin kararlar kesin olup, hüküm tarihi olan 2022 yılı itibariyle kesinlik sınırı 8.000,00-TL'ye çıkartılmıştır.
 Görülmekte olan davada davacı ... fazlaya ilişkin hakları saklı tutarak, 500,00-TL maddi tazminat isteğinde bulunmuş ve ıslah yoluyla maddi tazminata ilişkin talep miktarını toplam 6.243,73-TL'ye arttırmış ve mahkemece yapılan yargılama sonucunda da davacı ...'ın maddi tazminata ilişkin talebinin kabulüne karar verilmiştir. Bu durumda istinaf eden davalılar aleyhine hükmedilen maddi tazminat tutarı 6.243,73- TL olup, davalılar yönünden aleyhe hükmolunun maddi tazminat miktar itibariyle ilk derece mahkemesinin kararı kesin nitelikte olduğundan yasa yolu kapalı bulunmaktadır.HMK.m.346/1 hükmü uyarınca, miktar itibariyle ret kararının yerel mahkemesince verilmesi gerekli ise de; temyiz merciine de aynı yetkinin tanındığı 01/06/1990 gün ve 1989/03-1990/04 sayılı İçtihadı Birleştirme Kararı da gözetilmek suretiyle, maddi tazminata ilişkin olarak davalı ... vekili ve davalı İETT İşletmeleri Genel Müdürlüğü vekili tarafından yapılan istinaf başvurularının, maddi tazminat yönünden ilk derece mahkemesinin kararının kesin olması nedeniyle ayrı ayrı usulden reddine karar vermek gerekmiştir.
 
@@ -58,6 +62,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yuka
 
 ## İstanbul BAM 9. HD 2023/2462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984488000)
+
 Müvekkil şirketin üçüncü kişilerin uğramış olduğu bedeni zararlara ilişkin sorumluluğu; sigorta poliçesinde belirtilen azami limitlerle ve işletenin veya işletenin eylemlerinden sorumlu tutulduğu kişilerin kusuru oranı ile sınırlı olduğunu, tedavi giderlerinin tamamı, davadan önce yapılan Kanun değişikliği ile zorunlu trafik poliçesi kapsamından çıkarılmış, Karayolları Trafik Kanunu’nun 98. maddesi ile; trafik kazası sonucunda oluşan yaralanmalara ilişkin tedavi taleplerinin mağdurun SGK’lı olup olmaması önemsenmeksizin Sosyal Güvenlik Kurumundan talep edilmesi gerektiğini, davacının faiz istemi yasaya aykırı olup hiçbir hukuki temeli bulunmadığını, sigortalısının sorumlu olduğu yasal faizden sorumlu olacağı hususu tartışmasız olduğunu, davanın müvekkili şirket yönünden reddine,Mahkeme aksi kanaatte ise; dosyanın kusur tespiti için Adli Tıp Kurumu Trafik İhtisas Dairesi’ne gönderilmesine karar verilmesini talep etmiştir.Mahkemece yapılan yargılama sonucunda,"Tedavi giderleri toplamı 3.276,90 Euro'nun fiili ödeme tarihindeki kur değeri üzerinden TL karşılığının 02/06/2017 tarihinden itibaren bankaların Euro cinsinden bir yıllık mevduata uyguladığı en yüksek faiz oranı ile davalı
 SGK'dan alınarak davacıya ödenmesine, fazlaya ilişkin istemin reddine, Diğer davalı ...A.Ş yönünden davanın reddine" karar verilmiştir. Bu karara karşı davacı vekili ile davalı SGK vekili istinaf başvurusunda bulunmuştur.
 
@@ -66,6 +72,8 @@ SGK'dan alınarak davacıya ödenmesine, fazlaya ilişkin istemin reddine, Diğe
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekili ile davalı Sosyal Güvenlik Kurumu Başkanlığı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 4. HD 2023/2296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915312900)
 
 …
 
@@ -97,6 +105,8 @@ Ayrıca bilirkişi raporunda geçici iş görmezlik tazminatının 2.624,42 TL o
 
 ## İstanbul BAM 8. HD 2023/2175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982353700)
+
 Bu halde, davacı davalı sigorta şirketinden manevi tazminat talep etmediği halde, davalı sigorta şirketi yönünden manevi tazminat talebinin reddi ile davalı sigorta şirketi lehine red vekalet ücretine hükmedilmesi doğru olmamıştır.c-)Somut olayda; kaza tarihi (2015), kusur durumu ( %75 davalı kusuru), davacının yaralanmasının niteliği, maluliyeti ve iyileşme süresinin uzunluğu, somut olayın özellikleri, tarafların sosyal ve ekonomik durumları ve paranın alım gücü hep birlikte nazara alındığında, manevi tazminatın amacının, zarara uğrayan kişinin duyduğu manevi acıyı bir dereceye kadar yumuşatmak, bozulan manevi dengeyi onarıp düzeltmek, bir teselli, bir savunma ve ruhu tatmin etmek olduğu, Hakimin manevi tazminat miktarını tarafların kusur oranlarına, sosyal ve ekonomik durumlarına ve adalete uygun olarak takdir etmesi gerektiği, takdir edilecek miktarın, manevi tazminatın tutarını etkileyecek özel hal ve şartlar da göz önünde tutularak, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olması gerektiği gibi davacılar lehine anılan ilkeler de dikkate alınarak manevi tazminatın takdir edilmesi gerekirken mahkemece somut olaya uygun
 düşmeyecek şekilde manevi tazminatın davacı için bir miktar az takdir edilmesi de doğru görülmemiştir.4-Dahili davalı SGK'nın istinaf itirazlarının incelenmesinde;Dahili davalı kurum SGK harçtan muaf olmakla, yerel mahkemece dahili davalı SGK'nın harçtan sorumlu tutulmamış olduğu göz önüne alındığında dahili davalı SGK vekilinin bu husustaki istinaf itirazı yerinde değildir.Ancak;2918 sayılı Kanun’un 98.maddesinde değişiklik yapan 6111 sayılı Kanun’un 59. maddesi ve geçici 1. maddesi ile, trafik kazası sebebiyle kazazedelerin sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı ve yine bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin de Sosyal Güvenlik Kurumu tarafından karşılanacağı hükme bağlanmıştır. Buna göre;
 
@@ -123,6 +133,8 @@ Bu açıklamadan sonra somut olaya bakıldığında hem eldeki dava hem de Kumlu
 
 ## İstanbul BAM 9. HD 2023/2028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966058600)
+
 Dava maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -135,6 +147,8 @@ O halde Mahkemece önceki raporu düzenleyen bilirkişiden tüm dosya kapsamı, 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/1968 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960362600)
 
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Müvekkili ile araç satış işlemin ticari olarak yapan davalı arasında ... plakalı ... şasi nolu ... markalı araç için ... tarihinde Kartal 9.Noterliği ... yevmiye nolu satış sözleşmesi yapıldığını, 15.11.2020 tarihinde müvekkili tarafından aracın ayıplı olduğunun öğrenildiğini; Satış sözleşmesinden önce gözle görülür herhangibir ayıbı fark edilmeyen aracın, müvekkili aracı başka birine satmak istediğinde alıcının 5664'e mesaj atması ile aracın 15.05,2020 tarihli 1 adet kazaya karıştığı ve ERP-Çalınma 46.578,00TL hasar kaydı olduğunun ortaya çıktığını, müvekkilinin bu durumdan habersiz olduğunu: müvekkilinin aracı davalıdan satın almadan önce ekspertiz raporu aldığını, buna rağmen alınan ekspertiz raporunda bu hasarın ortaya çıkmadığını;ekspertiz. raporu ile anlaşılmayan ayıbın davalı tarafından gizlendiğini; gizli ayıptan davalının sorumlu olduğunu;
 Müvekkilinin satılanı alıkoyup ayıp oranında satış bedelinde indirim isteme hakkını kullanmak iİstediğini; araç satışı için tarafların 324.500,00TL bedel| üzerinden anlaştıklarını, ancak satış sözleşmesi üzerinde araç bedeli olarak 297.000,00TL yazıldığını, aynı gün dakika ara ile satıcı olan davalının talebi üzerine 27.000,00TL\*500,00TL\*297.000,00TL, olarak ödeme gerçekleştirildiğini, toplamda 324.000,00TL havale yapılarak ödemenin gerçekleştiğini; Sonuç olarak, fazlaya dair hakları saklı kalmak kaydıyla, tespit edilen ayıp oranında satıcıdn araç bedelinde indirim yapılarak, bedelin faizi ile birlikte iadesini; müvekkilinin ayıp nedeniyle yaptığı giderlerin, ayıplı ifanın neden olduğuzararların, müvekkili fiili zararları ile yoksun kalınan karın karşılanarak davalıdan tahsil edilmesini; yıpranmış araç satılması nedeniyle müvekkili lehine tazminata hükmedilmesini; davalının mal kaçırma ihtimaline binaen adına kayıtlı tüm malvarlığına tedbir konulmasını: yargılama giderleri ve vekalet ücretinin davalı üzerinde bırakılmasını talep etmektedir.

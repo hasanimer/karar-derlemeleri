@@ -49,6 +49,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## Ankara BAM 35. HD 2022/44 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812510000)
+
 Davacı vekili dava dilekçesinde; 21.09.2015 tarihinde sürücü ...’ın, sevk ve idaresinde bulunan araçla seyri sırasında aracının ön kısmı ile davacı sürücü idaresindeki motosiklet ile çarpışması sonucu maddi hasarlı ve yaralanmalı trafik kazası meydana geldiğini, kazanın meydana gelmesinde sürücü ...’ın tamamen kusurlu olduğunu, davacının ise kazanın meydana gelmesinde hiçbir kusurunun bulunmadığını, kazaya yol açan aracın davalı sigorta şirketi tarafından ZMM sigorta poliçesi ile sigortalandığını, kaza sonucu davacının ağır şekilde yaralandığı ve uzun süren bir tedavi süreci atlattığını belirterek davacının uğradığı maddi zararlar için fazlaya dair talep ve dava hakları saklı kalmak kaydıyla şimdilik sürekli iş göremezliği dolayısıyla 100,00 TL, geçici iş göremezliği dolayısıyla 100,00 TL, toplamda 200,00 TL maddi tazminatın davalının temerrüde düştüğü tarihten itibaren işlemiş yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -68,6 +70,8 @@ Dava konusu kazanın, 21.09.2015 günü sigortalı araç sürücüsü ...’ın,
 Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/2 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714667800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kaza tespit tutanağı esas alınarak kazanın oluşumunun belirlendiği, kaza tespit tutanağına göre davacının kendi şeridinde ilerlerken birden araç hakimiyetini kaybettiği ve karşı şeritten gelen davalıya sigortalı aracın ön kısmına çarptığı, taraf ifadelerinde ve kaza tespit tutanağında davalıya sigortalı araç sürücüsünün başka bir eyleminden bahsedilmediği, kaza tespit tutanağına göre kendi şeridinde kurallara uygun bir şekilde devam eden davalıya sigortalı araç sürücüsünün kusurlu olmadığına yönelik bilirkişi tespitinin dosya kapsamındaki delillere ve KTK hükümlerine uygun olduğu, raporun hükme esas alındığı, davalı sigorta şirketine sigortalı araç sürücüsünün kazanın oluşumunda kusuru olmadığından davalı sigorta şirketinin zarardan sorumluluğunun doğmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -133,6 +137,8 @@ Davalı ... Genel Müdürlüğü vekilinin yerel mahkeme kararına yönelik isti
 
 ## İstanbul BAM 9. HD 2021/2313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717412100)
+
 07.09.2016 tarihli bilirkişi heyet raporunda gerekçeli kararda hiç değinilmemiş olması ve bilirkişi raporları arasında çelişki giderilmeden hüküm kurulmasının açıkça hatalı olduğunu, ilk derece mahkemesi tarafından sözlü yargılamadan rücu edilerek, yeniden inceleme yapılmış olmasının açıkça HMK m.
 281'e aykırı düştüğünü, dosyada alınan iki bilirkişi raporu arasında çelişkinin giderilmesi gerektiğini, hem dava konusu kaza sonrası düzenlenen kaza tespit tutanağında hem de dosyada mübrez daha önce alınan bilirkişi raporunda davalı araç sürücüsüne KTK'nun 47/1-c maddesi (trafik işaaret levhaları, cihazları ve yer işaretlemeleri ile belirtilen veya gösterilen hususlara uymak zorundadırlar) bendini ihlal ettiğinden tali kusur verilmiş olmasına rağmen, işbu bilirkişi raporunda davalı araç sürücüsüne kusur atfedilmemesinin açıkça kabul edilebilir bir durum olmadığını, dava konusu kaza nedeniyle, kaza anında olay yerinde bulunan 3 tane kapama hunisine rağmen, farkında olmadan, davalı araç sürücüsü tarafından kapalı yola giriş yapmış olması nedeniyle davalı araç sürücüsünün KTK'nun 47/1-c maddesi uyarınca (trafik işaret levhaları, cihazları ve yer işaretlemeleri ile belirtilen veya gösterilen hususlara uymak zorundadırlar) kusuru bulunmadığını ancak bu itirazlarının dikkate alınmadan ve iki rapor arasındaki çelişki giderilmeden hüküm kurulmasının hatalı olduğunu belirterek istinaf yasa yoluna başvurmuştur.
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
@@ -167,6 +173,8 @@ Davacı vekilinin istinaf başvurusu yerinde görülmediğinden 6100 Sayılı HM
 
 ## İstanbul BAM 9. HD 2021/2212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717460600)
+
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin tahsili için yapılan takibe itiraz üzerine itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -182,6 +190,8 @@ Yine davaya konu kazanın meydana geldiği tarih itibariyle yürürlükte olan Z
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/2209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717603500)
 
 Dosya kapsamından, 26.12.2015 tarihinde davalı sigorta şirketine 04.06.2015 - 2016 tarihleri arasında ZMSS poliçesi ile sigortalı, müteveffa ...'nin sürücüsü olduğu ... plakalı aracın, tek taraflı yapmış olduğu trafik kazası sonucu sürücü ...'nin vefat ettiği, davacıların bu vefat nedeniyle destekten yoksun kalma tazminatı, cenaze ve defin gideri talebinde bulundukları anlaşılmaktadır. Kaza tespit tutanağında müteveffanın, 2918 sayılı KTK 'nın 52/1-b maddesinde belirtilen "araçların hızlarını, araçların teknik özelliğine, görüş, yol ve trafik durumunun gerektirdiği şartlara uydurmamak" kuralını ihlal ettiğinin belirtildiği, soruşturma sırasında alınan bilirkişi raporunda da aynı maddeye atıf yapılarak vefat eden sürücünün olayda asli ve tam kusurlu olduğu belirtilmiştir. İlk Derece Mahkemesince ayrıca kusur yönünden rapor alınmamıştır. Ancak kaza tespit tutanağı resmi makamlarca düzenlenmiş aksi sabit oluncaya kadar geçerli belge olduğundan, kazanın başka türlü meydana geldiği yönünde veri bulunmadığından kusur raporu alınmadığı yönündeki istinaf talebi yerinde görülmemiştir.
 Dava dilekçesinde ... adına da dava açıldığı halde gerekçeli kararın başlık kısmında gösterilmemesi ve yine gerekçeli kararda son paragrafta sürücü adının ... olarak yazılması maddi hatalı olmuşsa da bu maddi hatalar yeniden yargılamayı gerektirmediği gibi İlk Derece Mahkemesince tavzih yolu ile düzeltilebileceğinden sonuca etkili görülmemiştir. 2918 sayılı KTK'nın 91. maddesi uyarınca, aynı Kanunun 85. maddesinde belirtilen, bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olması durumunda, poliçe limiti dahilinde işletenin sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırılması zorunludur. TTK'nın 1425. maddesine göre sigorta poliçesi, tarafların haklarını, temerrüde ilişkin hükümler ile genel ve varsa özel şartları içerir. Yeni Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları 01.06.2015 tarihinde yürürlüğe girmiştir.

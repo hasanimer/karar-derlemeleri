@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/1994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185032700)
+
 Davalı tarafça yasal süre içerisinde cevap dilekçesi sunulmamış, yargılama aşamasında sunduğu beyan dilekçeleri ile, sigortalı araçtaki hasar miktarının perte ayrılmasını gerektirmediğini, onarım bedelinin ödendiğini bildirerek davanın reddine karar verilmesini talep etmiştir.İlk derece mahkemesince; dosya kapsamına alınan bilirkişi raporunda, davaya konu araca ilişkin düzenlenen kasko poliçesinde kazanç kaybı teminatı olmadığı, taraflarca imzalanan 01/06/2020 tarihli mutabakatname ile, aracın rayiç değerinin 82.500,00-TL, sovtaj değerinin 37.700,00-TL olarak kabulü ile, bakiye 44.800,00-TL’nin davacı sigortalıya ödeneceği konusunda anlaştıkları, davacı sigortalının aracı 37.700,00-TL değer üzerinden devrettiği, davalı sigorta şirketinin aracın onarım kabul ettiği ve onarım bedeli 12.300,00-TL’nin ödendiğine ilişkin beyanının yerinde görülmediği, davalı sigorta şirketi tarafından aracın ağır hasarlı olduğunun kabul edildiği, ödenmesi kararlaştırılan 44.800,00-TL’den davalının ödediği 12.300,00-TL’nin tenzilinden sonra kalan 32.500,00-TL tazminat tutarını davacı şirketin davalı sigorta şirketinden talep edebileceği kanaatine varıldığının bildirildiği, taraflar arasındaki
 mutabakatnameye davalı sigorta şirketi tarafından itirazda bulunulmadığı, bilirkişi raporunun hüküm kurmaya elverişli olduğu, somut olaya uygun denetime elverişli ve gerekçeli olması nedeni ile hükme esas alınan tarihli bilirkişi raporuna göre, romörk için ödenmesi gereken bakiye 32.500-TL yönünden davanın kabulüne, kazanç kaybı talebinin teminat kapsamında olmaması nedeniyle kazanç kaybı talebinin reddine, davacı tarafından davalı ...
 
@@ -33,6 +35,8 @@ ilişkindir.Dava, kasko poliçesinden kaynaklanan tazminat istemine ilişkindir.
 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu 12. Asliye Ticaret Mahkemesi'nin 23/05/2022 tarih ve 2020/832 Esas 2022/373 Karar sayılı kararının HMK'nın 353/1-a/4-6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2025/1989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182316800)
 
 Davalı vekilinin cevap dilekçesinden özetle; davanın zaman aşımı süresinin geçmiş olması ve belirsiz alacak davası olarak açılmasından dolayı düşmesinin gerektiğini, müvekkili şirket tarafından davacı hesabına 25/01/2023 tarihinde 1.489,55 TL değer kaybı bedelinin ödendiğini, müvekkili şirketin sorumluluğunun sigortalısının kusuru ve bakiye poliçe limiti ile sınırlı olduğunu, teminat kapsamında değerlendirilmesinin gerektiğini, davacının başkaca hak ve alacağının kalmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -54,6 +58,8 @@ Değer kaybı, aracın trafik kazası sonucu hasarlanıp, onarılmasından sonra
 1-)Davalı ... A.Ş.'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1964 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191807400)
 
 Davacı vekili dava dilekçesinde özetle; davacıya ait ... plakalı aracın davalı sigorta şirketi tarafından kasko sigorta poliçesi ile sigortalandığını, ... plakalı sigortalı aracın 19/12/2020 tarihinde karıştığı trafik kazasında meydana gelen hasarın kasko sigortacısı olan davalı tarafından ödenmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 10,00 TL'nin temerrüt tarihinden itibaren işleyecek avansı faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -83,6 +89,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Sakarya BAM 3. HD 2025/1913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177425900)
+
 Davacı vekili dava dilekçesinde; 19.09.2022 tarihinde davalılardan ...'nın idaresindeki 34... plakalı aracın davacının sürücüsü olduğu 41... plakalı araca çarpması sonucu maddi hasarlı trafik kazası oluştuğunu, kaza sonrası tutulan kaza tespit tutanağında davalı şirketler nezdinde sigortalı olan araç sürücüsünün %100 tam kusurlu olduğunu, kaza sonucu davacı adına kayıtlı 41... plakalı Volkswagen Tiguan araçta değer kaybı meydana geldiğini, kaza sonrası değer kaybı için Türkiye Sigorta A.Ş. ve Koru Sigorta A.Ş. şirketlerine başvurulduğunu, ancak bir sonuç alınmadığını, arabuluculuk görüşmelerinde anlaşmaya varılamadığını, sonuç ve istem olarak araçtaki değer kaybının davalılardan tahsili ile davacıya ödenmesine karar verilmesini talep etmiştir.
 
 Davalı Türkiye Sigorta A.Ş. vekili cevap dilekçesinde; 28/12/2022 tarihinde ZMMS sigortacısı olan davalı şirketin, davacı sigortacısı olan Eureko Sigorta A.Ş.'ye 100.000,00.- TL maddi hasar ödemesini rücuen gerçekleştirdiğini, kaza tarihi itibari ile sorumluluk limitlerinin tükendiğini, bu nedenle talep edilen değer kaybına ilişkin biç bir sorumluluğunun bulunmadığını, davanın reddine karar verilmesini talep etmiştir.
@@ -94,6 +102,8 @@ Dava, çift taraflı maddi hasarlı trafik kazasından kaynaklı değer kaybı t
 Somut olayda, 19.02.2022 tarihinde meydana gelen çift taraflı maddi hasarlı trafik kazası neticesinde davacı aracının ağır bir şekilde hasar gördüğü anlaşılmaktadır. Davacı tarafından eldeki dava 6100 sayılı HMK 107.maddesi hükümlerine göre belirsiz alacak davası yoluyla, 41... plakalı karşı aracın zorunlu trafik sigortacı ile işletenine ve 34... plakalı kendi aracının kasko sigortacına karşı birlikte yöneltilmiştir.
 
 ## Ankara BAM 21. HD 2025/1895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193489000)
 
 Davalı cevap dilekçesinde özetle; Karayolları Genel Müdürlüğü ile imzalanan uygulama sözleşmesi ve eklerine uygun olarak 2918 sayılı K.T.K.ile sair mevzuat tahtında eksiksiz bir şekilde yerine getirdiğini, uygulama sözleşmesine uygun olarak her 4 (dört) saatte bir otoyolda devriye faaliyeti yürüttüğünü, devriye ekiplerinin, devriye turları sırasında tespit ettikleri ya da otoyol çağrı merkezine bildirilen kazalara ve sair olaylara müdahale ederek olay yerinin güvenliğini sağlayıp yol yüzeyinin temizliğini gerçekleştirdiğini, kazanın meydana geldiği bölgede 14/06/2021 tarih ve öncesinde şirket tarafından görevlendirilen rutin bakım personelleri tarafından otoyolda temizlik faaliyetlerinin gerçekleştiğini savunarak davanın reddi ile alacağın %20'sinden az olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -118,6 +128,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince E
 
 ## Ankara BAM 21. HD 2025/1894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194316200)
+
 Davacı; 0001- 0210-5318-4598 numaralı Genişletilmiş Kasko Sigorta Poliçesi ile sigortalı ... plakalı aracın, 20/02/2022 tarihinde meydana gelen tek taraflı kazada hasara uğradığını, kaza tutanağına göre davalılardan ...'ın kasko sigortalı aracı kaydırarak demir korkuluk, durak levhası ve elektrikli scooter'a çarptırarak tamamen kusurlu olduğunu, olay günü kasko sigortalı aracın sürücüsü ...'in davalılardan ... Yapı şirketi tarafından işletilen ...
 
 …
@@ -133,6 +145,8 @@ Olayın; 20/02/2022 tarihinde saat 01:10 civarında, Ankara Çankaya ilçesi Gaz
 A)1-Davacı ile Davalı ... Yapı ... A.Ş.'nin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193538200)
 
 Davacı vekilinin, dosyaya sunduğu 14/09/2023 tarihli ıslah dilekçesi kapsamında; 176.885,47-TL hasar tazminatı ile 92.000,00 TL kazanç kaybı bedelinin avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ettiği anlaşılmıştır.
 
@@ -161,6 +175,8 @@ Davacı her ne kadar haksız fiil hükümleri uyarınca aracının 4 ay süreyle
 Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195788600)
 
 Davalı; öncelikle yetki itirazında bulunduklarını, davacı şirketin ancak gerçek zararı ödemekle yükümlü olduğunu, davacının zararının belirlenebilmesi için ekspertiz raporu alındığını, rapor doğrultusunda 06/12/2022 tarihinde davacı sigortalıya, 409.100,00 TL ödeme yapıldığını, dosyada bilirkişi raporu alınması gerektiğini, tarafından tüm yükümlülüklerin yerine getirildiğini, başkaca bir sorumluluğu bulunmadığını, ancak aksi kanaat durumunda ancak dava tarihinden yasal faize hükmedilmesi ve ıslah halinde ise ıslah edilen miktara ıslah sonrası faiz işletilmesi gerektiğini savunarak davanın reddini istemiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2018/2643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478319100)
+
 …
 
 : Dava, 16/06/2012 tarihli trafik kazası nedeniyle kazazedeye ödenen 21.523,00TL maddi tazminatın ödeme tarihinden itibaren işleyecek yasal faiziyle tahsili talepli rucüen tazminat davasıdır. Bakırköy 5.Asliye Ticaret Mahkemesi'nin 19/12/2016 tarihli 2014/19 E-2016/902 K sayılı kararı ile davanın kabulüne karar verdiği, davalı ... vekilinin istinaf dilekçesinde bilirkişi raporunun müvekkiline tebliğ edilmeden ve rapora karşı beyanlarının alınmadan karar verildiğini ileri sürdüğü ve esasa ilişkin istinaf taleplerini beyan ettiği görülmüştür. 6100 Sayılı HMK 280. Maddesinde "bilirkişi raporunun duruşma gününden önce birer örneğinin taraflara tebliğ edileceği " 281/1 maddesinde "Taraflar, bilirkişi raporunun, kendilerine tebliğ tarihinden itibaren iki hafta içinde, raporda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını ; belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilir" hükümleri düzenlenmiştir.
@@ -30,6 +32,8 @@ Dosyanın tetkikinde davalının HMK 27/1 ve 27/2-b maddesinde düzenlenen hukuk
 KARAR: 6100 sayılı HMK.'nın 353/1-a-4 maddesi gereğince davalı ... istinaf talebinin KABULÜNE, Bakırköy 5. Asliye Ticaret Mahkemesi'nin 19/12/2016 tarih ve 2014/19 E., 2016/902 K.sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403160400)
 
 Davalı vekili cevap süresiiçerinde yetki itirazında bulunmuş,yetkili mahkemenin İstanbul Anadolu Asliye Ticaret Mahkemesi olduğunu belirtmiş ayrıca davanın esastan reddini istemiştir.
 
@@ -45,6 +49,8 @@ Kazanın meydana geldiği yer Kocaeli İl sınırlarında yer alan Karamürsel �
 Davacı vekilinin istinaf talebinin kabulü ile, istinaf talebine konu Kocaeli 2. Asliye Ticaret Mahkemesi'nin 28/02/2018 tarih ve 2017/594 E., 2018/111 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401137900)
 
 Davacılar vekili dava dilekçesinde özetle; davalı sigorta şirketi nezdinde trafik sigortalı bulunan, vekil edenlerin eşi ve babası olan destek ...'ın sevk ve idaresindeki...plâka sayılı motosiklet ile dava dışı ...'nın sevk ve idaresindeki ... plâka sayılı aracın çarpışması sonucunda 11.06.2014 tarihinde meydana gelen çift taraflı trafik kazasında ...'ın hayatını kaybettiğini; meydana gelen kazaya ilişkin olarak görülen Kocaeli 2.
 

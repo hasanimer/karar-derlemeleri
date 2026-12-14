@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/1020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935594200)
+
 Davacı vekili; davalı şirketten Renault marka 2011 model aracı taşıt kredisi ile satın aldığını, aracı yaklaşık 8 ay kullandığını, aracın 13.000 km iken arka bagaj kapısında, ön tampon sağ kısmında ve sol dikiz aynasında boyanın kendiliğinden kalktığını farkettiğini, akabinde aracı satın aldığı yerin teknik servisine götürdüğünde aracın bu parçalarında boya olduğunun ve bu boyanın fabrika tarafından yapılan bir işlem olduğunun beyan edildiğini, bu nedenle davalının ayıplı mal satması sebebiyle aracının misliyle değiştirilmesini talep ettiğini, yetkili şirketin kanuni hiç bir mesuliyet almadığını belirterek Renault marka 2011 model aracın misli ile değiştirilmesine karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980450000)
+
 Davacı; davalı ... Türk A.Ş. tarafından ithal edilen 2013 model Mercedes A 180 marka aracı, diğer davalı ... Tic. ve San.
 
 …
@@ -54,6 +58,8 @@ Dairece verilen 16.03.2021 tarihli ve 2020/8186 E., 2021/2765 K. sayılı ilamla
 Temyiz olunan Mahkeme kararının 1086 sayılı Kanun'un 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985407500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -75,6 +81,8 @@ Davacı vekilinin ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazla
 
 ## Yargıtay 3. HD 2023/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980113500)
+
 Davacı, 28.11.2012 tarihinde Ford Focus marka aracı sıfır km olarak davalı...Otomotiv Ticaret ve Sanayi A.Ş.'den satın aldığını, seyir halinde iken aracın sağa çektiğini, klimadan koku ve sol arka lastikten sürtünme ile gıcırtı sesi geldiğini, motor arıza ışığının yandığını, direksiyonda eğrilik olduğunu, aracın kalkışlarda silkeleme yaptığını, klimanın soğutmadığını, direksiyondan ses geldiğini ve eğriliğin devam ettiği şikayeti ile servise gönderildiğini, aracın 121 gün serviste kaldığını, bu süre zarfında şirketin araç temin ettiğini, aracın yine aynı şikayetlerle iade edilip misli ile değiştirilmesi istendiğinde, davalı şirketçe: 2.000-3.000TL katılım yapıldığında misli ile değiştirilebileceğinin söylendiğini, aracın gizli ayıplı olduğunu ileri sürerek aracın misli ile değiştirilmesine karar verilmesini istemiştir.
 
 …
@@ -93,6 +101,8 @@ CL54384) aracın davalıya iadesi ile ayıpsız misli ile değiştirilmesine, in
 
 ## Yargıtay 4. HD 2022/14185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906925400)
+
 Davacı vekili; 11/03/2020 tarihinde davacıya ait araç ile davalı ....’ne zorunlu mali sorumluluk sigorta poliçesi ve davalı ....’ne kasko/ İMSS poliçesi ile sigortalı aracın karıştığı kaza sonucu davacının aracının hasarlandığını belirterek fazlaya dair talep hakkı saklı kalmak üzere 16.142,65 TL hasar tazminatının, 5.000,00 TL değer kaybı tazminatının ve 882,00 TL ekspertiz ücretinin 11/03/2020, diğer alacaklar için doğmuş oldukları tarihten itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş, Ak Sigorta A.Ş. yönünden değer kaybı nedeniyle talep edilen 5.000,00 TL değer kaybına ilişkin dava değerini 153.672,41 TL olarak ıslah etmiştir.
 
 Davalı .... vekili; teminat limitinin tamamı olan 41.000,00 TL’nin 29/06/2020 tarihinde davacı tarafa ödendiğini belirterek davanın reddini talep etmiştir.
@@ -107,6 +117,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 4. HD 2022/9035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802736700)
+
 Dava, trafik kazası sonucu oluşan hasar nedeniyle maddi tazminat istemine ilişkindir.
 
 Bir davada mahkemenin veya tarafların yapmış oldukları bir usul işlemi nedeniyle taraflardan biri lehine, dolayısıyla diğeri aleyhine doğan ve gözetilmesi zorunlu olan hakka, usulü kazanılmış hak denilir. Bu nedenle mahkeme kararının, Yargıtay ilgili hukuk dairesi tarafından bozulmasından ve yerel mahkemece bozmaya uyulmasından sonra mahkemece, hükmün Yargıtay bozma kararı dışında kalarak kesinleşmiş olan kısımları hakkında yeni bir karar verilemez.Her ne kadar mahkemece bozma ilamına uyulduğu belirtilmiş ise de, bozma ilamına aykırı davranılmıştır. Şöyle ki; mahkemenin 2014/488 esas ve 2015/376 karar sayılı ilk kararında 10.000 TL değer kaybı ve 5.000 TL aracı kullanamamaktan kaynaklanan zarar olmak üzere toplam 15.000 TL maddi tazminata hükmedilmiştir. Bu karar davacı tarafından temyiz edilmeyerek 10.000 TL değer kaybı yönünden kesinleşmiş ve davalılardan ... Hafriyat İnş. Taah. Tic. ve San. Ltd Şti lehine usuli kazanılmış hak oluşmuştur.
@@ -116,6 +128,8 @@ Bir davada mahkemenin veya tarafların yapmış oldukları bir usul işlemi nede
 SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle davalılardan ... Hafriyat İnş. Taah. Tic. ve San. Ltd. Şti. yararına BOZULMASINA …
 
 ## Yargıtay 5. HD 2022/8713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792229500)
 
 Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
 
@@ -128,6 +142,8 @@ Mahkeme bozma ilamı öncesi verilen kararda, dava konusu taşınmazın kamulaş
 Hükmün böylece DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2022/7668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817546000)
 
 Davacı, 2015 model Mercedes marka CLA 200 Urban tipi, ... şasi numaralı aracı 09/07/2015 tarihinde davalılardan ... Türk Tic. A.Ş.
 
@@ -146,6 +162,8 @@ Hal böyle olunca, bölge adliye mahkemesince, dava değerinin 7.000 TL üzerind
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan bölge adliye mahkemesi kararının (A) bendinin 4. fıkrasında yer alan "16.366,90 TL" rakam ve sözcüklerinin hükümden çıkartılarak yerine "1.362,00 TL" ifadesinin eklenmesine, Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nın 370/2. maddesi uayrınca düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 4. HD 2022/5913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795650400)
 
 Davacı vekili, müvekkiline ait araca davalının zorunlu trafik sigortacısı olduğu aracın tam kusurlu olarak çarpması sonucu müvekkilinin aracında değer kaybı meydana geldiğini beyanla, fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL değer kaybının temerrüt tarihinden işleyecek reeskont faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -172,6 +190,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığı’nın kanun yarar�
 
 ## Yargıtay 11. HD 2022/4024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790698900)
+
 Davacı vekili; müvekkilinin 29/03/2013 tarihinde davaya konu aracı ilk malikinden aldığını, ilk malikinin ise bu aracı 22/03/2013 tarihinde bayiden satın aldığını ve aracın halen garantisinin devam etmekte olduğunu, aracın alınmasından bir süre sonra araçta sürekli arızalar meydana çıktığını ve bu nedenle servise gitmek durumunda kaldıklarını, bu süreçte araçta dört kez kavrama değişimi yapıldığını, üç kez de şanzıman sökülüp takıldığını ve bir kez de şanzımanın değiştirildiğini, araçtaki sorunun tam olarak giderilemediğini, servis fişlerinde gösterilen arızaların çoğunun devam ettiğini ve araçtan istenen verimi bir türlü alamadıklarını ileri sürerek, aracın ayıpsız yenisiyle değiştirilmesini, mümkün değilse araç için ödenen bedelin ödeme tarihinden itibaren ticari faiziyle müvekkiline ödenmesini talep ve dava etmiştir.
 
 Davalı vekili; aracın 22/03/2013 tarihinde trafiğe çıktığını, 02/03/2015 tarihli son servis kaydına göre 77.042,00 km yol yaptığını, aracın hem otomatik, hem manuel olarak yönetildiğini, bu tip araçlarda devriyaj pedalının bulunmadığını, araçta koruma programının bulunduğunu, sisten ve şanzımanı koruma amaçlı olarak programın devreye girip sürüşü koruma amaçlı kesintiye uğratabildiğini, bu durumun da ikaz lambası ile sürücüye bildirildiğini, dava konusu araçta üretimden kaynaklanan bir ayıp bulunmadığını, giderilmeyen bir arızanın da olmadığını, davanın kötüniyetli olarak açıldığını savunarak, davanın reddini istemiştir.
@@ -189,6 +209,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 5. HD 2022/3715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741203100)
+
 Dava, kusurlu çatma (deniz kazası) sonucu teknede meydana gelen değer kaybının tazmini istemine ilişkindir.
 
 …
@@ -197,6 +219,8 @@ Bodrum 1. Asliye Hukuk (Asliye Ticaret Mahkemesi Sıfatıyla) Mahkemesi’nce, d
 Bu durumda, mahkemece, gerekirse yeni bir bilirkişi raporu almak suretiyle, raporlar arasındaki çelişkinin giderilmesi ve sonucuna göre bir karar verilmesi gerekirken, yazılı olduğu şekilde eksik incelemeye dayalı olarak karar verilmesi doğru olmamış ve davalılar yararına bozmayı gerektirmiştir.” gereğine değinilerek hükmün bozulmasına karar verilmiştir.
 
 ## Yargıtay 6. HD 2022/618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759239800)
 
 Davacı – karşı davalı yüklenici vekili asıl dava dilekçesinde özetle; davalı arsa sahipleri ile Bakırköy 16. Noterliği’nin 23.03.2010 tarih ve 10870 nolu arsa payı karşılığı inşaat sözleşmesi imzalandığını, söz konusu inşaatın bitirilerek bağımsız bölümlerin davalı arsa sahiplerine teslim edilmesine rağmen sözleşme uyarınca tarafına düşen 18 ve 19 nolu bağımsız bölümlerin tapusunun devredilmediğini iddia ederek tapu iptal ve tescil talebinde bulunmuştur.
 
@@ -211,6 +235,8 @@ Kararın temyiz edilmesi sonucunda az yukarıda belirtildiği üzere (kapatılan
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle karşı - birleşen 2013/413 Esas sayılı dava davacısı arsa sahibi ...’ün tüm, asıl davada davacı – karşı davalarda davalı yüklenici ile karşı davacı – birleşen 2014/17 Esas sayılı dava davalıları arsa sahipleri ... – ...’in diğer temyiz itirazlarının reddine, kararın 2. bent uyarınca karşı davacılar–birleşen 2014/17 Esas sayılı dava davalıları arsa sahipleri ...–... yararına, 3. bent uyarınca asıl davada davacı – karşı davalarda davalı yüklenici yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/13730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730709800)
 
 Davacı, davalı yetkili bayiiden 08.08.2008 tarihinde 2009 model ... marka bir araç satın aldığını, 2012 yılında aracın direksiyonunda seyir halinde iken sertleşme arızasının baş gösterdiğini, dört defa servise gittiği halde düzelmediğini, aracın bu haliyle ayıplı olduğunu ileri sürere aracın misli ile değişimine ve ikame araç bedelinin tahsiline karar verilmesini istemiştir.
 
@@ -228,6 +254,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların sair temyi
 
 ## Yargıtay 3. HD 2021/13399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727135900)
+
 Davacı; davalı şirketten 09/11/2013 tarihli fatura ile 116.000 TL bedel ile araç satın aldığını, arkadaşının aracın boyalı olabileceğini söylemesi üzerine aracı yetkili servise götürdüğünü, ancak serviste herhangi bir bilgi verilmediğini; özel serviste yapılan kontrolde ise, aracın sağ ön kapısı ve bagajında boya olduğunun tespit edildiğini, bu şekilde, aracın gizli ayıplı olduğunun ortaya çıktığını; gizli ayıbın davalıya ihbar edildiğini, olumlu yanıt alamadığını ileri sürerek; dava konusu aracın ayıpsız misli ile değiştirilmesini talep etmiştir.
 
 Davalı; ihbar süresinin geçtiğini, teslim anında ayıbın bulunduğuna yönelik iddianın doğru olmadığını, ayıbın davacının aracı satın aldıktan sonra gerçekleşme ihtimalinin göz önünde bulundurulması gerektiğini savunarak; davanın reddini istemiştir.
@@ -243,6 +271,8 @@ Davada; hükme esas alınan bilirkişi raporuna göre, aracın sağ ön kapısı
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının temyiz dilekçesinin miktar itibariyle REDDİNE, ikinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373 üncü maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2021/12527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734448500)
 
 Davacı; davalılardan ...den ikinci el olarak satın aldığı aracın seyir halinde iken arıza yaptığını, bu arızanın sebebinin supaplarındaki eğilme olduğunun tespit edildiğini ve aracın gizli ayıplı olduğunu ileri sürerek; aracın ayıpsız misli ile değişimini, olmadığı takdirde araç için ödenen bedelin ve motor söküm ücreti olarak kendisinden alınan 702,10TL' nin davalılardan tahsilini talep etmiştir.
 
@@ -264,6 +294,8 @@ inceleme ile anlaşılamayacak nitelikte ve hasarın onarım halinde ise yapıla
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 5. HD 2021/10816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688904000)
 
 Dava, tazminat istemine ilişkindir.
 

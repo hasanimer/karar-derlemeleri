@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/2134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100331600)
+
 Dava; trafik kazası sonucunda meydana gelen cismani zarara dayanılarak açılmış maddi tazminat istemine ilişkindir.
 
 …
@@ -33,6 +35,8 @@ hesaplama yapılmış ve Mahkemece de bu rapor doğrultusunda karar verilmiş is
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 4. Asliye Ticaret Mahkemesi'nin 06/07/2021 tarih ve 2018/197 Esas-2021/465 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun (1) nolu maddede açıklanan sebeplerle HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2024/2028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098786500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -49,6 +53,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıda
 
 ## İstanbul BAM 8. HD 2024/2000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099232300)
+
 Dava; trafik kazası neticesinde meydana gelen bedensel zarara dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkin olup; istinaf eden taraf vekillerinin istinaf yasa yoluna başvuru dilekçelerinde açıkça ileri sürülen sebeplerle sınırlı olarak yapılan inceleme sonucunda; 1-Bilindiği üzere, haksız bir fiil sonucu zarar oluştuğu iddiasıyla bir talepte bulunulması halinde, kazanın oluşumunda taraf kusurlarının ne olduğunun belirlenmesi esaslı unsur olup, sorumluluk belirlenecek duruma göre tespit edilmelidir.
 
 Görülmekte olan davada davacı taraf, kazanın oluşumunda davalı araç sürücüsünün asli kusurlu olduğunu ileri sürmüş, davalı taraf ise, kazanın oluşumunda araç sürücüsünün herhangi bir kural ihlali olmadığını, kazaya karşı araç sürücüsünün ve davacının hatalı fiil ve davranışlarının sebebiyet verdiğini savunmuştur. Hal böyle olunca da, trafik kazasının oluşumunda kaza taraflarının kusurlarının (ve oranlarının) ne olduğu hususunda yanlar arasında uyuşmazlık bulunmaktadır. Yargılama sırasında Adli Tıp Kurumu Trafik İhtisas Dairesi'nce düzenlendiği anlaşılan 24/04/2018 günlü raporda; kaza tespit tutanağı, adli dosya kapsamındaki bilgi ve belgeler, adli dosya ile birlikte gönderilen ceza dosyasındaki beyan ve tespitler, olay yeri fotoğrafları ve CD'de kayıtlı görülebilen görüntüler, dikkate alınarak, talep konusu kazanın oluşumunda müteveffa araç sürücüsü ...'in %75 oranında, davalı araç sürücüsünün ise %25 oranında kusurlu olduğu, davacı yolcu ...'in ise kusursuz bulunduğu sonucuna varıldığı ve mahkemece bu raporun hükme esas alındığı görülmüştür.
@@ -63,6 +69,8 @@ Nitekim, 2918 sayılı Karayolları Trafik Kanunu'nun 88/1 maddesinde trafik ola
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul 11. Asliye Ticaret Mahkemesi'nin 29/04/2021 tarih ve 2016/935 Esas - 2021/327 Karar sayılı kararına karşı davalılar ... ve ... vekili tarafından yapılan istinaf başvurusunun yukarıda (1) ve (2) nolu bentlerde gösterilen nedenlerle HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/1984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119866800)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -80,6 +88,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... Sigorta Şi
 
 ## İstanbul BAM 40. HD 2024/1983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113460600)
+
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -91,6 +101,8 @@ Sigorta AŞ vekilinin bu konulara yönelen istinaf nedeninin de yerinde olmadı�
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 40. HD 2024/1962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140334800)
 
 İhtisas Kurulunun görev alanına girdiğini, ATK 2. İhtisas Kurulundan alınan rapora itibar edilmemesi gerektiğini, hükmedilen manevi tazminat miktarının fahiş olduğunu, davacının müterafik kusuru göz önüne alınmadan hüküm kurulduğunu, davacının dava dilekçesinde 3.000 TL maddi, 3.000 TL iş gücü kaybından dolayı tazminat talep ettiğini, ıslah dilekçesiyle 3.000 TL maddi tazminat talebini dava türünü ve alacak kalemini değiştirmek suretiyle geçici iş gücü kaybına çevirmek istediğini, bu hususa muvafakatlerinin bulunmadığını, dava türünü ve alacak kalemini değiştirmesinin Yargıtay kararlarına göre 3.000 TL maddi tazminattan feragat ettiği anlamına geldiğini, dolayısıyla davacının ıslah talebinin reddedilmesi ve değiştirmek suretiyle vazgeçtiği kalemler üzerinde feragat hükümleri uygulanması gerektiğini belirterek kararının kaldırılarak davanın tümden reddine karar verilmesini talep etmiştir.HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:
 Asıl ve birleşen dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle geçici iş göremezlik ve sürekli iş göremezlik tazminatı ile manevi tazminat istemine ilişkindir.1-Kusura yönelik istinaf itirazlarının incelenmesi;
@@ -107,6 +119,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin, daval�
 
 ## Adana BAM 3. HD 2024/1857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068582200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın % 20 hatır taşıması indirimi yapılmak suretiyle kısmen kabulü ile; davacı ... için 453.747,58 TL, davacı ... için 346.252,41 TL destekten yoksun kalma tazminatının 09/11/2022 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacılara verilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
 
 …
@@ -120,6 +134,8 @@ Mahkemesince her ne kadar belirlenen tazminat miktarından müterafik kusur indi
 Yargıtay 4. Hukuk Dairesinin Yerleşik içtihatlarına göre aynı olayda müterafik kusur ve hatır taşıması nedenlerinin birlikte bulunması durumunda her iki nedenden kaynaklı olarak ayrı ayrı %20 oranında indirim yapılması gerekmektedir. Buna göre dosyada bulunan aktüer bilirkişi raporuna göre davacı ... için destek yoksun kalma tazminat miktarı 627.699,58 TL olarak belirlenmiş olup, bu tazminat miktarından %20 oranında hatır taşıması indirimi yapılması neticesinde davacı ...'nın 502.159,67 TL zararının olduğu görülmüştür. Belirlenen bu tazminat miktarından %20 oranında müterafik kusur indirimi yapılması durumunda ise; davacı ...'nın sonuç gerçek zararının 401.727,78 TL olduğu anlaşılmıştır.
 
 ## İstanbul BAM 40. HD 2024/1778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140144700)
 
 Davacının, davalı şirkete sigortalı araçta yolcu olarak bulunduğu ve sürücü ile arkadaş oldukları sabit olup davacının taşıma için arkadaşına ücret ödemesinin hayatın olağan akışına aykırı olduğu kabul edilmelidir. Bu durumun aksi ispat edilemediğinden davalı sigorta şirketinin süresinde yapılan hatır için taşıma savunmasına itibar edilerek TBK’nın 51 inci maddesi gereğince Dairemizin yerleşik uygulamasına göre %20 oranında hatır taşıması indirimi yapılmak suretiyle davalının sorumlu olduğu tazminat miktarının belirlenmesi gerekirken yazılı şekilde hüküm tesisi doğru görülmemiştir." gerekçesiyle davalı vekilinin temyiz itirazlarının kabulü ile Dairemiz kararının bozulmasına karar verilmiş, Dairemizce bozma ilamına uyularak yargılamaya devam olunmuştur. Dava, trafik kazasından kaynaklanan geçici ve sürekli işgöremezlik tazminatı istemine ilişkindir.
 Somut olayda, davalıya ZMMS poliçesi ile sigortalı bulunan dava dışı sürücü ... idaresindeki ... plaka sayılı aracın 05/02/2016 tarihinde karıştığı tek taraflı trafik kazası neticesinde araçta yolcu olarak bulunan davacının yaralandığı ve davacıda %35 oranında daimi iş gücü kaybı meydana geldiği, davacının iyileşme süresinin 9 aya kadar uzayabileceği, kazanın meydana gelmesinde dava dışı ... plaka sayılı araç sürücüsünün asli ve tam kusurlu olduğu anlaşılmıştır.Davalı vekilince yeni genel şartlarda öngörülen şekilde hesaplama yapılmadığı yönünde itirazda bulunulmuş ise de, raporda esasen %1,8 teknik faiz uygulanmak suretiyle yeni genel şartlar ile getirilen hesaplama yöntemi üzerinden tazminat hesabı yapılmıştır. Diğer yandan bilirkişi raporunda davacının bakiye ömrü TRH 2010 yaşam tablosuna göre 46 yıl üzerinden doğru bir şekilde tespit edilmiştir. Kazaya sebebiyet veren araca ilişkin ZMMS poliçesinin tanzim tarihi 06/07/2015; kaza tarihi ise 05/02/2016'dır. Yargıtay 4 ve 17. Hukuk Dairelerince verilen son kararlarda da vurgulandığı üzere;

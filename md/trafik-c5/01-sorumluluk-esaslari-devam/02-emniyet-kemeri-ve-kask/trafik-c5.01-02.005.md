@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2015/11937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/154553800)
+
 Davacılar vekili; müvekkillerinin desteği .....'nin davalı ......'nin kullandığı motosiklette yolcu olarak bulunduğu sırada davalı ...'ın kullandığı kamyonla çarpışması sonucu 29.06.2009 tarihinde meydana gelen kazada hayatını kaybettiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla; davacı anne ......için 300 TL, baba ...... için 200 TL, kardeş ....... için 500 TL destekten yoksun kalma tazminatı ile anne ve baba için ayrı ayrı 25.000 TL, kardeş için 30.000 TL manevi tazminatın davalı sigorta şirketi maddi tazminattan poliçe limiti ile sınırlı sorumlu olmak üzere kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı sigorta şirketi vekili; müvekkilinin poliçe limiti ve sigortalısının kusuru oranında temerrüt tarihinden itibaren zarardan sorumlu olacağını öne sürerek, davanın reddini savunmuştur.
@@ -39,6 +41,8 @@ Dosya kapsamından, davacıların desteği ......'nin kaza sırasında kask takm
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ..... vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalılar ..... vekilinin; (3) numaralı bentte açıklanan nedenlerle davalılar .....vekili ile davalı ......vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/8880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/125452700)
 
 Dava, araç kira sözleşmeleri gereğince faturaya dayalı alacağın tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -60,6 +64,8 @@ SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 17. HD 2015/3003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191692700)
+
 Davacı vekili, müvekkili ile dava dışı ... arasında noterde düzenlenen 22.6.2006 tarihli finansal kiralama sözleşmesi ile ... plakalı aracın uzun süreliğine kiralandığını, sözleşmeye göre kira süresi sonunda aracın sembolik bedelle müvekkiline devrinin yapılmasının kararlaştırıldığını, aracın davalı nezdinde 13.10.2011/2012 vadeli poliçe ile sigortalandığını, sözleşmenin müvekkilince yaptırıldığını, primleri de müvekkilinin ödediğini, kira sözleşmesinin 2009 yılında sona erdiğini ancak, resmi satışın gecikmeli olarak 15.8.2012 tarihinde yapıldığını, aracın 2006 yılından itibaren müvekkilinin uhdesinde bulunduğunu, satıştan sonra aracın plakasının değiştirildiğini, ... plakayı aldığını, 8.9.2012 tarihinde kazaya karıştığını ve pert olduğunu, ihbara rağmen davalının zararı karşılamadığını, davalının işleten değişikliğini ileri sürerek 11.9.2012 tarihinde zeyilname düzenlediğini öğrendiklerini, iptal zeylinin zamanında yapılmadığını, genel şartların c.5.maddesine göre mülkiyet değil menfaat değişikliği halinde sözleşmenin feshedilebileceğini, menfaat değişikliği bulunmadığını, araç üzerindeki menfaatin başından beri müvekkiline ait olduğunu belirterek şimdilik 10.000 TL'nın dava
 tarihinden işleyecek avans faiziyle davalıdan tahsilini talep etmiş; 18.4.2014 tarihli ıslah dilekçesi ile talebini 64.000 TL daha artırarak toplam 74.000 TL'nın tazminini istemiştir.
 
@@ -77,6 +83,8 @@ Somut olayda, davacı şirket tarafından davalıya kasko sigortalı araç 22.6.
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalı... vekilinin temyiz itirazının kabulü ile hükmün davalı lehine BOZULMASINA …
 
 ## Yargıtay 17. HD 2015/2608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190366100)
 
 Davacı vekili, davalı şirkete kasko sigortalı, müvekkiline ait aracın tek taraflı kazada ağır şekilde hasarlandığını, müvekkilinin kendi imkanları ile aracı tamir ettirdiğini ihbara rağmen davalının dava dışı sürücünün olay anında alkollü olduğunu ve kazanın alkolün etkisiyle meydana geldiğini ileri sürerek zararı karşılamadığını, sürücünün yasal sınırın altında alkollü olduğunu, kazanın hava ve yol şartlarının olumsuzluğu sebebiyle meydana geldiğini alkol ölçümünün sağlıklı olmadığını belirterek şimdilik 10.000,00 TL'nin kaza tarihinden işleyecek ticari faiziyle davalıdan tahsilini talep etmiş; 21.02.2014 tarihli ıslah dilekçesi ile talebini 58.456,00 TL daha artırarak toplam 68.456,00 TL'nin davalıdan tazminini istemiştir.
 
@@ -96,6 +104,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair tem
 
 ## Yargıtay 17. HD 2014/16932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373455300)
+
 Dava, kasko sigortası ile sigortalanmış olup trafik kazası nedeniyle pert olan ve ihale yoluyla satışa çıkarılan araç üzerinde takyidat ve hacizlerin bulunması sebebiyle satılamamasından kaynaklanan zararın tazmini istemine ilişkindir.
 
 …
@@ -103,6 +113,8 @@ Dava, kasko sigortası ile sigortalanmış olup trafik kazası nedeniyle pert ol
 Somut olayda davacı ... şirketi, davalının maliki olduğu ve kasko sigortası ile sigortalanmış bulunan aracın maddi hasarlı trafik kazasına karışmış olduğunu, kazada pert olan aracın şirket tarafından ihale yoluyla pert satışına çıkarılmış olup 10.200,00 TL bedel ile satılmış olmasına rağmen araç üzerinde takyidat ve hacizlerin bulunması sebebiyle satış işlemlerinin yapılamadığını ileri sürerek aracın satılamaması nedeniyle uğranılan 10.200,00 TL tutarındaki zararın davalıdan tahsilini talep etmektedir. Davacı ... şirketi olup uyuşmazlık kasko sigorta sözleşmesinden kaynaklanmaktadır. Bu durumda ticari dava niteliğinde olan davanın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 17. HD 2014/15333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106690900)
 
 Davacı vekili, davalıların işleteni ve sürücüsü oldukları iş makinesinin müvekkiline kasko sigortalı araca çarparak hasara sebebiyet verdiğini, müvekkilinin sigortalısına 49.738,00 TL hasar bedeli ödediğini ileri sürerek, 49.738,00 TL tazminatın ödeme tarihinden itibaren avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -122,6 +134,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı işleten K.. Asfalt Mak. Tic. 
 
 ## Yargıtay 17. HD 2014/11986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106646500)
+
 Davacı vekili, davalı şirkete kasko sigortalı, müvekkiline ait aracın tek taraflı trafik kazasında hasarlandığını, ihbara rağmen davalının zararı ödemediğini belirterek şimdilik 5.000 TL'nın ihbar tarihinden işleyecek avans faiziyle davalıdan tahsilini talep etmiş; 28.1.2014 tarihli ıslah dilekçesi ile talebini 11.000 TL daha artırarak toplam 16.000 TL'nın davalıdan tazminini istemiştir.
 
 Davalı vekili, sürücü değişikliği yapıldığını, sürücünün olay yerinden kaçtığını sürücü olduğu belirtilen kişinin de alkollü olduğunu, hasarın teminat dışında kaldığını belirterek davanın reddini savunmuştur.
@@ -139,6 +153,8 @@ Dava, kasko sigorta sözleşmesine dayanılarak, sigortalı tarafından kasko si
 SONUÇ: Yukarıda açıklanan nedenlerle davalı Z. Sigorta A.Ş vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/5464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106182600)
 
 Davacı vekili, müvekkilinin oto kiralama işi yaptığını, aracının davalı sigorta şirketine kaskolu olduğunu, müvekkilinin aracı davalı E.. Ö..'a kiraladığını ve teslim ettiğini, davalı İ.. B..'ın yönetiminde iken tek taraflı kazada pert olduğunu davalı sigortacının ihbara rağmen zararı ödemediğini, müvekkilinin aracını kiralayamaması sebebiyle kazanç kaybının da bulunduğunu belirterek 44.050 TL araç bedeli ile 13.700 TL kazanç kaybı toplamı 57.750 TL'nın dava tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
@@ -158,6 +174,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekili ile daval�
 
 ## Yargıtay 17. HD 2014/966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106094500)
+
 Davacı vekili, davalı şirkete kasko sigortası ve nakliyat sigortası ile sigortalı aracın tek taraflı kazada hasara uğradığını, davalının ihbara rağmen sigorta tazminatı ödemediğini, Üsküdar 6. İcra Müdürlüğünde takip başlatıldığını, ancak davalının haksız itirazı ile takibin durdurulduğunu ileri sürerek, 11.372,00 TL üzerinden takibin devamına karar verilmesini talep etmiştir.
 
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
@@ -171,6 +189,8 @@ Kara Taşıtları Kasko Sigortası Genel Şartları’nın A.5.10 maddesinde yaz
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle,davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106076600)
 
 Davacı vekili müvekkili adına kayıtlı aracın davalılardan İ.. K..’un maliki, E.. K..’un sevk ve idaresindeki aracın tam kusurlu olarak çarpması sonucu hasarlandığını belirtip, fazlaya ilişkin hakları saklı kalmak üzere 12.000,00 TL hasar, 2.000,00 TL değer kaybı, 1.000,00 TL araç mahrumiyeti tazminatı olmak üzere toplam 15.000,00 T’nin 17.07.2009 tarihinden reeskont faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiş, 15.12.2011 tarihli ıslah dilekçesiyle hasar talebini arttırarak 19.779,25 TL’ye yükseltmiştir.
 
@@ -189,6 +209,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazların
 
 ## Yargıtay 17. HD 2014/104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105990200)
+
 Davacı vekili, müvekkiline ait, davalıya kasko sigortalı çekici römorkunun, park edildiği yerden çalındığını, olayla ilgili Kadıköy Cumhuriyet Başsavcılığı'na müracaatın yapıldığını, römorkun bulunamadığını belirterek römorkun kasko bedeli 50.000,00 TL'nin başvuru tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, davanın zamanaşımına uğradığını, müvekkili şirketin temerrüde düşürülmediğini ileri sürerek davanın reddini savunmuştur.
@@ -201,6 +223,8 @@ Haksız eylemin özel bir türü olarak düzenlenen KTK.nun 109/2 maddesindeki y
 istemine konu tazminat taleplerinde uygulanacak dava zamanaşımı süresi 2 yıldır. Somut olayda, sigortalı aracın 2008 yılı Ağustos ayında çalındığının anlaşıldığı ve davacı şirket yetkilisi tarafından 11/08/2008 tarihinde Kadıköy Cumhuriyet Başsavcılığı'na şikayette bulunulduğu gözetildiğinde davanın açıldığı 15/12/2011 tarihi itibariyle iki yıllık zamanaşımı süresinin dolduğu anlaşılmakla davanın zamanaşımı nedeniyle reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması isabetli değildir.
 
 ## Yargıtay 17. HD 2013/16918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786378600)
 
 Davacı vekili, müvekkiline ait, davalıya kasko sigortalı aracın, müvekkilinin rızası dışında alındığını ve sürücü belgesi bulunmayan 3. kişi idaresinde iken meydana gelen tek taraflı kaza sonucu hasarlandığını, başvuruya rağmen davalı ... şirketinin ödeme yapmadığını belirterek hasar bedeli 16.500,00 TL’nin olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -216,6 +240,8 @@ Ceza Dairesi, 14/03/2013 tarih 2011/34719 Esas 2013/6536 Karar sayılı ilamınd
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/14942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785469400)
 
 Davacı vekili, davalı şirkete kasko sigortalı aracın trafik kazasında hasara uğradığını, davalının ihbara rağmen sigorta tazminatını ödemediğini ve hasarın mahkemece tespit edildiğini ileri sürerek, 16.836,02 TL. nın faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 

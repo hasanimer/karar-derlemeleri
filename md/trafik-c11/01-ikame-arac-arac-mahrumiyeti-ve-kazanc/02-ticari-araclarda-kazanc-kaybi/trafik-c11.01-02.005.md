@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2023/3310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968031700)
+
 Bu yönüyle değerlendirildiğinde davacı taraf kullanım tavsiyesine uygun olarak dava konusu aracın periyodik bakımlarını yaptırmamıştır." şeklinde istinaf sebepleri ileri sürülmüştür. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , ayıplı hizmet iddiasına dayalı tazminat talebine ilişkindir.Dosyadaki bilgi ve belgelere göre ; dava konusu aracın dosya kapsamımında yer alan iş emri ile yetkili servise teslim edildiği, davacı müşterinin onayı sonrası araçta onarım yapıldığı ve onarıma ilişkin faturanın düzenlendiği anlaşılmaktadır.Mahkemece yargılamada alınan bilirkişi raporunda özetle;Dava konusu araçta yapılan keşifte herhangi bir kaporta hasarının bulunmadığı ve bahse konu hasarın onarılmış olarak çalışır vazivette olduğunun tesnit edildiği, dava konusu aracın davacı tarafından gerekli bakımlarının serviste yaptırıldığı, buna karşın dava konu aracın davalı serviste yağ soğutucusu değiştirilmesi ve kısa kullanım mesafesi sonrasında motor aksamlarında oluşan hasarın davalı tarafından servis hizmetinin teknik usullere uygun yapılmadığı, gerekli dikkat ve özenin sağlanmamasından dolayı işçilik hizmetinden kaynaklı
 ayıplı servis hizmeti olarak değerlendirilebileceği, dava konusu servis hizmeti sonucu arıza nedeniyle oluşan maddi hasarın 9.272,76 TL olduğu, aracın motorunun değişmediği, sadece rektifiye revizyon işlemi gördüğü ve bu durumun 2.el piyasada civata vida ile sökülüp takılabilen ve yetkili servislerde yapılan motor parça değişikliklerinin değer kaybı olarak değerlendirilmediğinden, araçta değer kaybının bulunmadığı, arızalanma nedeniyle 2 adet fatura arasında 1 ay sürdüğü, bu sürenin arıza ile uyumlu olduğu, kazanç kaybı açısından muadil bir aracın 500 TL civarında kiralanabileceği, bu bedelin kazanç kaybı olarak değerlendirilebileceği görüşü bildirilmiştir.İtiraz üzerine alınan ek raporda ,aynı görüş tekrar edilmiştir.Dosyadaki bilgi ve belgelere ve bilirkişi raporuna göre ,davacı aracındaki hasar ile davalının kusurlu servis hizmeti arasında illiyet bağı bulunduğu anlaşılmaktadır.Yargıtay içtihatlarında ; değer kaybı 2. el piyasa şartlarındaki gerçek değer kaybı olarak tanımlanmaktadır.
 
@@ -30,6 +32,8 @@ Diğer taraftan; “kaza tarihi itibariyle serbest piyasadaki 2. El piyasa rayi�
 
 ## İstanbul BAM 8. HD 2023/2093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982517800)
+
 Sigortanın taraf gösterildiği, tahkim masraflarının yargılama gideri kapsamında olduğu ve tahkim masraflarından da davalı sigortanın sorumlu olduğu davalılardan ... her ne kadar İstanbul Anadolu Cumhuriyet Başsavcılığına yapmış olduğu şikayetinde davacılar tarafından daha önce tutulan kaza tespit tutanağından farklı bir tutanağın imzalatıldığını iddia etmiş ise de soruşturma sonucunda ...'ün soyut iddiası dışında delil bulunmadığından kovuşturmaya yer olmadığına dair karar verildiği,Sonuç olarak araçta meydana gelen 13.158,52 TL hasar bedelinden davalı sigorta tarafından yapılan 1080,56 TL lik ödemenin mahsubu sonucu 12.077,96 TL hasar bedelinden tüm davalıların sorumlu olduğu, davacının sigorta tahkim komisyonu kararı gereğince değer kaybı talebinde bulunamayacağı araçta oluşan 1700-TL kazanç kaybından davalı ... Sigortanın poliçe kapsamında sorumlu olmadığı ancak diğer davalıların sorumlu olduğu, davalılardan ... şirketi davacının ıslah dilekçesine karşı zamanaşımı definde bulunduğu ve kazanın meydana geldiği 27/05/2017 tarihile 17/06/2019 tarihi arasında KTK 109/1 maddesi uyarınca iki yıllık zamanaşımı süresinin dolduğu, bu nedenle davalı ...
 
 …
@@ -37,6 +41,8 @@ Sigortanın taraf gösterildiği, tahkim masraflarının yargılama gideri kapsa
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,I/Başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararına karşı davalı sigorta şirketi vekili, ... Tic. Ltd. Şti vekili ve davalı asil ... tarafından yapılan istinaf başvurularının yukarıda (1) nolu bentte açıklanan nedenlerle 6100 sayılı HMK.nun 353/(1)-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/2018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980613500)
 
 Davanın belirsiz alacak davası olarak açılamayacak olması nedeniyle davanın; hukuki yarar yokluğundan reddine karar verilmesi gerekirken kabulüne karar verilmesinin hatalı olduğu, mahkemenin davacının talep ettiği ticari temerrüt faizi ile alacağın müvekkili şirketten tahsiline ve davacının ıslah dilekçesine konu talebi bakımından dava tarihinden itibaren faiz işletilmesine karar vermesinin hukuka aykırı olduğu, dava tarihinde talep edilen tutarlara dava tarihinden, ıslahla artırılan tutarlara ise ıslah tarihinden itibaren faiz işletilmesine karar vermesi gerektiği, mahkemenin ıslahtan sonra ileri sürdükleri zamanaşımı def'ini dikkate almamasının hatalı olduğu, hükme esas alınan bilirkişi raporunun kazaya konu araç üzerinde herhangi bir inceleme yapılmaksızın düzenlendiği, kazanın münhasıran alkolün etkisiyle gerçekleşip gerçekleşmediği hususunun ehil bilirkişi tarafından araştırılmadığı, alanında uzman bilirkişi tarafından zararın poliçe kapsamı dışında kalıp kalmadığı, poliçe teminat limitleri ve müvekkil şirketin muafiyetlerinin raporda ve yerel mahkeme tarafından incelenmediği, denetime elverişsiz rapora göre oluşturulan hükmün usul ve yasaya aykırı olduğu, davacının müvekkili
 şirketle akdettiği sigorta sözleşmesi kapsamında düzenlenen poliçenin 4.2. maddesinin 3. başlığı altında bulunan faaliyet konusu klozu kapsamında sigortalı aracın taksi, dolmuş, yolcu nakil aracı, sağlık sektöründe kullanılması halinde, müvekkili şirketin %80 oranında hasardan muafiyeti bulunduğu, hasar dosyasından, davacının dosyaya sunduğu faturalardan ve davacının ikrarından aracın sağlık sektöründe "Hasta Nakil Aracı" olarak kullanıldığının anlaşıldığı, müvekkili şirketin hasar miktarından muafiyet oranı dikkate alınmadan verilen kararın usul ve yasaya aykırı olduğu hususlarına ilişkindir. Dava, kasko sigortalı araçta, trafik kazası sonucunda oluşan araç hasar bedelinin ve kazanç kaybının poliçe kapsamında tahsili istemine ilişkindir.
@@ -52,6 +58,8 @@ Karayolları Trafik Yönetmeliği'nin "Uyuşturucu ve Keyif Verici Maddeler ile 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/1934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982064200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı ... Sigorta nezdinde sigortalı araç sürücüsü davalı sürücüsü ...'in % 40 oranında tali, davalı ...
 
@@ -72,12 +80,16 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İstanbul BAM 37. HD 2023/1898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911489700)
+
 K A R A R Dava, trafik kazası sonucu meydana gelen değer kaybının tazmini talebine ilişkindir. İstanbul Anadolu 27. Asliye Hukuk Mahkemesince, "..Dosya kapsamından 20.10.2017 tarihinde, davalıya ait ... plakalı aracın sebebiyet verdiği trafik kazası neticesinde davacıya ait ... plakalı ticari araçta oluşan hasarın onarım süresinde aracın kullanılamamasından doğan kazanç kaybı-iş durması bedelinin, araçta oluşan maddi zarar kapsamında değer kaybının kusurlu araç sürücüsünden ve aracın malikinden müştereken ve müteselsilen tahsili talep edildiği, dava konusu alacağın her iki tarafın ticari işletmesi ile ilgili olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu 12. Asliye Ticaret Mahkemesince, "...6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmıştır.
 Her ne kadar iki taraf tacir de olsa aracın hususi bir araç olduğu, tarafların ticari işletmesiyle ilgili olmadığı buna göre, bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir. meydana gelen zarar sebebiyle olan taleplerini 6100 sayılı Hukuk Muhakemeleri Kanunu 2.
 Maddesinde düzenlenen "dava konusu değer ve miktara bakılmaksızın malvarlığına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça Asliye Hukuk Mahkemesi'nin görevli olduğu" hükmü gereğince davaya bakmakla görevli mahkemenin Asliye Hukuk Mahkemeleri görevli olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir.6102 sayılı Türk Ticaret Kanununun 4/I-a maddesinde, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın, bu kanunda öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı açıkça düzenlenmiştir.Somut olayda, davacı trafik kazası nedeniyle araçta oluşan değer kaybının tazmini için araç sürücüsü ile araç işletenine karşı birlikte dava açmıştır. Davalı araç sürücüsünün tacir olduğuna dair dosyada bilgi ve belge bulunmamakta ise de davacı ve diğer davalı tüzel kişi tacirdir.
 Uyuşmazlık tacirler arası haksız fiilden kaynaklanmakta olup zararın aynı olaydan kaynaklanması nedeniyle davalı gerçek kişi yönünden de özel mahkeme olan Asliye Ticaret Mahkemesinde davanın görülmesi gerekmektedir.
 
 ## İstanbul BAM 8. HD 2023/1731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954992700)
 
 Dava, trafik kazasından kaynaklanan araç hasarı, değer kaybı ve kazanç kaybı istemine ilişkindir.
 
@@ -94,6 +106,8 @@ Ancak, ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikes
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 14/11/2019 tarih ve 2017/305 Esas - 2019/1079Karar sayılı kararının HMK'nın 353/1-a/4 ve HMK'nın 353/1-a/6 madde hükümleri uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/1666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966610900)
 
 Dava, trafik kazası nedeniyle karşı aracın sürücüsü, işleteni ve zorunlu mali sorumluluk sigortacısından değer kaybı bedeli, ayrıca sürücü ve işletenden kazanç kaybı istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle, değer kaybı talebinin kabulüne, kazanç kaybı talebinin ise kısmen kabulüne karar verilmiştir.
 
@@ -129,6 +143,8 @@ Davalı ... vekili ve davacı vekilinin istinaf başvurusunun KABULÜ İLE; Anka
 
 ## İstanbul BAM 9. HD 2023/953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899867300)
+
 Dava, maddi hasarlı trafik kazası nedeniyle mahrum kalınan kazanç kaybı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -142,12 +158,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... San. A.Ş. ve
 
 ## İstanbul BAM 37. HD 2023/829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876338400)
+
 K A R A R Dava, itirazın iptaline ilişkindir. İstanbul Anadolu 30. Asliye Hukuk Mahkemesince, "... Dosya kapsamındaki belgelerden davaya konu trafik kazasına karışan araçların bir tanesinin davacıya bir tanesinin de davalı şirket adına kayıtlı olduğu görülmüştür. Somut davada davalı şirketin ticari şirket vasfına haiz olduğu tartışmasızdır. Yargılama esnasında İTO'ya yazılan müzekkereye gelen cevapta, davacı ... adına kayıtlı bulunan ticari işletmenin ticaret sicil bilgilerinin mahkememize bildirilmesi üzerine davacının da tacir olduğu anlaşılmıştır. Bu durumda somut olayda, davacının ve davalı şirketin tacir sıfatına haiz olduğu, davacı adına kayıtlı aracın karıştığı trafik kazası sonucunda davacının uğranılan kazanç kaybının tahsili için icra takibi başlatmış olduğu, davalı şirket adına kayıtlı aracın kazaya sebebiyet verdiği, davanın tarafların ticari işletmeleri bünyesindeki araçların kazaya karışması nedeniyle haksız fiile dayalı ticari dava niteliğinde olduğu anlaşılmakla; işbu ticari davalara bakmakla görevli mahkeme Asliye Ticaret Mahkemeleridir. (Aynı yönde İstanbul Bölge Adliye Mahkemesi 37.
 Hukuk Dairesi'nin 2019/1988 Esas ve 2020/244 Karar ile 2020/357 Esas ve 2020/1031 Karar sayılı ilamları). Tüm dosya kapsamı birlikte değerlendirildiğinde; işbu itirazın iptali davasında Asliye Ticaret Mahkemelerinin görevli olduğu anlaşıldığından; görev hususu dava şartı olup, dava şartlarının hakim tarafından yargılamanın her aşamasında resen incelenmesi gerektiğinden, 6100 sayılı HMK'nun 115/2 maddesi gereğince dava şartı noksanlığı nedeniyle davanın görev yönünden usulden reddine dair görevsizlik kararı verilmesi gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 12. Asliye Ticaret Mahkemesi ise, "... taraflar arasındaki uyuşmazlığın, ticari ilişkiden kaynaklanmadığı, davacı adına kayıtlı araç ile davalı şirket adına kayıtlı, diğer davalının sürücüsü olduğu aracın karıştığı maddi hasarlı trafik kazasından kaynaklandığı, bu haliyle uyuşmazlığın haksız fiile dayalı tazminat davası olduğu anlaşıldığından, davanın genel hükümler çerçevesinde Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir. Zira İstanbul Bölge Adliye Mahkemesi 37.
 Hukuk Dairesinin 2017/458 Esas, 2017/449 Karar sayılı yargı yeri belirlenmesine ilişkin kararı doğrultusunda uyuşmazlığın Asliye Hukuk Mahkemelerinin görev alanına girdiği anlaşılmakla, Yargıtay Hukuk Genel Kurulu'nun 2017/15-2141 Esas, 2019/442 Karar sayılı ilamı doğrultusunda doya üzerinden yapılan inceleme neticesinde 6100 sayılı HMK'nın 114/1-c ve 115/2 maddesine göre mahkememizin anlaşıldığından davanın görev yönünden reddine ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.Somut olayda uyuşmazlık trafik kazası nedeniyle davacının kazanç kaybı ve hasar bedelinden doğan zararın tahsilini talep etmektedir. 6102 sayılı Türk Ticaret Kanununun 4/I-a maddesinde, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın, bu kanunda öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı açıkça düzenlenmiştir.
 MAhkemece yapılan araştırma ve ilgili kurumlardan gönderilen müzekkere cevaplarına göre, davacıya ait aracın ticari nitelikte kamyonet olduğu, ticaret sicil kayıtlarına göre nakliye işi ile iştigal eden bir şirketin yönetici ve sahibi olduğu toplanan delillere göre davacının gerçek kişi tacir olduğu anlaşılmıştır. Dosya kapsamına göre uyuşmazlık tacirler arası haksız fiilden kaynaklanmakta olup, uyuşmazlığın her iki tarafın ticari işletmesini ilgilendirmesine göre davanın İstanbul Anadolu 12. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir. ( T.C.YARGITAY 17. Hukuk Dairesi ESAS NO:2021/2391-KARAR NO:2021/2537; T.C. YARGITAY 4. Hukuk Dairesi ESAS NO: 2017/1454 -KARAR NO :2019/5777; T.C. YARGITAY 20. Hukuk Dairesi ESAS NO: 2016/4999 -KARAR NO: 2018/1637)
 
 ## İstanbul BAM 8. HD 2023/640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886199300)
 
 Dava, trafik kazasından kaynaklanan hasar tazminatı, araçta oluşan değer kaybı ve kazanç kaybı istemine ilişkindir.
 

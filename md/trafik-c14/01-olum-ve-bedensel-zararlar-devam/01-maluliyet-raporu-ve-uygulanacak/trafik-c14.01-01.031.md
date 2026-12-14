@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2018/721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413933800)
+
 Davacı vekili dava dilekçesi ile; 14/03/2013 tarihinde ... plakalı araç sürücüsünün davacıya tam kusurlu bir şekilde çarparak ağır bir şekilde yaralanmasına neden olduğunu, müvekkilinin 43 yaşında olup şehirlerarası nakliyecilik yaptığını, olay nedeni ile çeşitli ameliyatlar geçirerek organ kaybı yaşadığını, halen tedavi görmekte olup malul kaldığını belirterek geçici ve kalıcı işgörmezlik tazminatı karşılığı olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 500,00-TL geçici iş göremezlik, 500,00-TL kalıcı iş göremezlik tazminatı olmak üzere toplam 1.000,00-TL tazminatın kazaya neden olan aracın ZMMS sigortacısı olan davalı ... şirketinden tahsilini talep etmiş, 21/12/2016 tarihli bedel artırım dilekçesi ile talebini 147.227,71-TL'ye yükseltmiştir.
 
 Davalı vekili cevap dilekçesi ile; kazanın şantiyede meydana gelmesi nedeniyle trafik sigortası kapsamına girmeyeceğini, kusur durumunun tespitinin gerektiğini, davacının gelirinin de ispata muhtaç olduğunu, maluliyet oranının bilirkişi raporu ile tespiti gerektiğini, faiz türünü kabul etmediklerini belirterek davanın reddini istemiştir.
@@ -34,6 +36,8 @@ Nihai zarar 163.586,34 TL'nin %10'u 16.358,634 TL'nin dava tarihi 15/01/2015 tar
 İstanbul 14. Asliye Ticaret Mahkemesi'nin 08/03/2017 tarih ve 2015/48 E., 2017/199 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479331300)
 
 Davacı vekili Sigorta Tahkim Komisyonu'na sunduğu dava dilekçesi ile; 21/07/2015 tarihinde davalı sigorta şirketi tarafından ZMSS poliçesi ile sigortalanan sürücü ...'ın yönetimindeki ... plaka sayılı araçla, ... plaka sayılı aracın çarpışması şeklinde gerçekleşen kazada,... plakalı araçta yolcu olarak bulunan davacının yaralandığını, trafik kazası tespit tutanağı ve kaza nedeniyle Mersin 16.
 
@@ -50,6 +54,8 @@ Bu durumda tahkim komisyonunca yukarıda belirtilen açıklamalar ışığında 
 Davalı ... Sigorta A. Ş. vekilinin istinaf talebinin KABULÜNE, istinaf talebine konu Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 12/04/2017 tarih ve 2016/İ.669-2017/İHK-1224 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400520100)
 
 Davalı ... Anonim Türk Sigorta Şirketi vekili cevap dilekçesinde; kazaya karışan aracın, müvekkili şirket nezdinde ihtiyari mali mesuliyet sigorta poliçesi ile sigortalı olduğunu, maddi tazminat taleplerinin öncelikle ZMM poliçesinden karşılanması gerektiğini, kaza tarihindeki ZMM poliçesi teminatı 150.000 TL olup, 150.000 TL üzerindeki miktarlarda müvekkili sigorta şirketinin sorumluluğunun doğacağını, davacının maluliyetinin kaza ile illiyetinin olup olmadığının ve var ise ne oranda olduğu hususlarında Adli Tıp Kurumundan rapor alınması gerektiğini, müvekikilinin temerrüdünün oluşmadığını belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -69,6 +75,8 @@ Dava, trafik kazasından kaynaklanan maluliyet nedeniyle geçici/sürekli iş g�
 
 ## İstanbul BAM 9. HD 2018/269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395758600)
+
 Dava, trafik kazası sonucu sürekli iş gücü kaybı, geçici iş gücü kaybı ile bakıcı gideri tazminatı istemine ilişkindir.
 
 Maluliyete ilişkin alınacak raporların, 11.10.2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü 11.10.2008 tarihi ile 01.09.2013 tarihleri arasında Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 tarihinden sonrada Maluliyet Tespiti İşlemleri Yönetmeliğine uygun olarak düzenlenmesi gerekir.
@@ -80,6 +88,8 @@ Oysa; dosyada ... Üniversitesi Meram Tıp Fakültesi Hastanesi Başhekimliği'n
 İstinaf istemine konu ve başlıkta yazılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının HMK.353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392959400)
 
 Davacı vekili, Sigorta Tahkim Komisyonu'na başvurusunda; davalı ... şirketi nezdinde Zorunlu Mali Sorumluluk sigorta poliçesi ile sigortalı ... plakalı aracın, sürücü ....'ın sevk ve idaresinde iken, direksiyon hakimiyetini kaybetmesi sonucunda meydana gelen trafik kazasında, sigortalı araçta yolcu olarak bulunan müvekkilinin yaralanarak, geçici ve sürekli iş göremezlik kaybına uğradığını, ayrıca bakıcı giderine maruz kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 40.500,00 TL tutarındaki sürekli maluliyet tazminatı ile 500,00 TL geçici iş göremezlik tazminatı, 500,00 TL bakıcı gideri ve 500,00 TL geçici bakıcı gideri olmak üzere toplam 42.000,00 Tl tazminatın, temerrüt tarihinden itibaren avans faizi ile birlikte davalı ... şirketinden tahsiline karar verilmesini talep etmiştir.
 
@@ -101,6 +111,8 @@ Maluliyete ilişkin alınacak raporların,11.10.2008 tarihinden önce Sosyal Sig
 İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 2017/2040 D.İş E. - 2017/2040 D.İş.K. sayılı kararı ile saklanmasına karar verilen, Sigorta Tahkim Komisyonu/İtiraz Hakem Heyeti'nin 06/04/2017 tarih 2017/İHK-1125 karar sayılı kararının, H.M.K.'nın 353/1(a)6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392933000)
 
 Davalı vekili cevap dilekçesi ile; 2918 sayılı KTK'nın, 6704 sayılı Kanunun 5. maddesi ile değişik 97. maddesi gereğince dava açılmadan önce sigorta şirketine başvuru yapılması gerektiğini, bunun dava şartı olduğunu, davacı vekilince dava açmadan önce Güvence Hesabına başvuru yapıldığını, başvuru üzerine hasar dosyası açıldığını ancak davacı tarafça resmi veya özel bir sağlık kuruluşundan alınmış malûliyet raporunun sunulmaması nedeniyle bu eksikliğin giderilmesinin davacı vekilinden talep edildiğini, davacı vekilinin başvuru için gerekli malûliyet raporunu temin edip sunmak yerine talebinin reddedildiği gerekçesiyle dava açmış olduğunu, bu anlamda KTK 97. maddesine göre sigorta şirketine başvuru şartının yerine getirilmemesi nedeniyle davanın, davanın dava şartı yokluğundan reddine karar verilmesi gerektiğini, esas yönünden de açılan davanın reddi gerektiğini belirtmiştir.
 
@@ -134,6 +146,8 @@ kabul edilmesi halinde kendi yol bölümünde güvenli bir şekilde önlem alabi
 Karayolları Trafik Kanunun 85 maddesi “Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar.” Aynı yasanın 88. Maddesinde ise “Bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulur.” düzenlemesi ile motorlu araçların işletilmesi neticesi üçüncü kişinin zarar görmesi durumunda o aracın işleteni, aracın sürücüsü ve varsa teşebbüs sahibinin müştereken ve müteselsilen sorumlu olduğu ayrıca birden fazla kişinin zararı tazminat ile yükümlü olması durumunda zarar görene karşı müteselsil sorumlu oldukları belirtmiştir. Bu haliyle Karayolları Trafik Kanunu, trafik kazaları neticesi doğacak zarar sorumluluğunda müteselsillik esasını benimsemiştir.
 
 ## İstanbul BAM 8. HD 2018/3 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392795600)
 
 Dava, trafik kazasından kaynaklanan kalıcı iş görmezlik tazminatı isteğine ilişkindir.
 

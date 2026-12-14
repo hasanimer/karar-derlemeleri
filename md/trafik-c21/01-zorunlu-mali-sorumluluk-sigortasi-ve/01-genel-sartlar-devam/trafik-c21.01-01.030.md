@@ -106,6 +106,8 @@ Yukarıda açıklanan nedenlerle, davalı vekilinin istinaf başvurusunun 6100 S
 
 ## İstanbul BAM 9. HD 2021/2169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713684100)
+
 Dava, maddi hasarlı trafik kazası nedeniyle değer kaybı tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -122,6 +124,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... A.Ş. vekilin
 
 ## İstanbul BAM 8. HD 2021/2143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718395900)
+
 Dava, trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkindir.
 
 …
@@ -132,6 +136,8 @@ Dosya içerisindeki bilgi ve belgelere, 24/05/2013 olan kaza tarihi itibariyle u
 HÜKÜM: Gerekçe uyarınca, 1-)Usul ve yasaya uygun olan İstanbul 7. Asliye Ticaret Mahkemesinin 24/05/2019 tarih 2015/554 E. - 2019/346 K. sayılı kararına yönelik davalı ... vekilinin istinaf başvurusunun HMK'nun 353/1-b/1 madde hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/2131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717584800)
 
 Dava ve birleşen dava, ölümlü ve yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

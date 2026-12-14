@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038118800)
+
 Dava, trafik kazasına bağlı araç hasarı nedeniyle değer kaybı tazminatı istemine ilişkindir.
 
 …
@@ -36,6 +38,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Bakırköy 6. Asliye Ticaret Mahk
 
 ## İstanbul BAM 9. HD 2024/815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038119800)
+
 Dava, menfi tespit ve istirdat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -47,6 +51,8 @@ Hukuk Dairesi içtihatlarına göre değer kaybının belirlenmesi hususunda ara
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040639600)
 
 Davalı ... Sigorta A.Ş. vekili cevap dilekçesinde özetle; gerçek hasar bedelinin müvekkili tarafından davacıya ödendiğini, kazanç kaybı, değer kaybı ve yediemin ücreti gibi dolaylı zararların poliçe teminatı kapsamında olmadığını, aracın çekilmesi hizmeti için gerekli ön şartın yerine getirilmediğini, müvekkilinin diğer davalılarla müteselsil sorumluluğunu gerektirecek bir hukuki sebep bulunmadığını, müvekkilinin temerrüte düşmediğini, avans faizi talep edilemeyeceğini bildirerek davanın reddini istemiştir.
 
@@ -79,6 +85,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince es
 
 ## İstanbul BAM 9. HD 2024/399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009364200)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -93,6 +101,8 @@ Bilirkişi ek raporunun gerekçeli ve denetime elverişli olduğu, kaza tarihi o
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sigorta A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010540800)
 
 Davacı vekili, 30.08.2020 tarihinde davalıların işleteni ve zorunlu mali mesuliyet sigortacısı olduğu aracın davalıya ait araca çarpması sonucu meydana gelen kazada davacının aracında hasar meydana geldiğini belirterek fazlaya ilişkin hakları saklı saklı kalmak kaydıyla şimdilik 100,00 TL değer kaybı ve 3.540,00 TL hasar bedelinin kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 16.09.2021 tarihli ıslah dilekçesi ile değer kaybı bedelini 6.000,00 TL olarak artırmıştır.
 
@@ -136,6 +146,8 @@ Davalı ... Ltd. Şti. vekilinin ve davalı ...'nun ilk derece mahkemesi kararı
 
 ## Ankara BAM 35. HD 2024/92 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993165700)
+
 Davacı vekili dava dilekçesinde; davacıya ait ... plaka sayılı araç ile davalı sigorta şirketlerine sigortalı ... ve ... plaka sayılı araçların 13/01/2020 tarihinde neden oldukları trafik kazası sonucu davacıya ait araçta hasar oluştuğunu, bu hasar nedeniyle araçta değer kaybı meydana geldiğini, ayrıca aracın tamiri için geçen süre içerisinde araçtan yararlanamadıkları için zararları oluştuğunu belirterek, hasar bedeli için 44.604,00 TL, değer kaybı için 10.000,00 TL ve araç mahrumiyeti nedeniyle 5.000,00 TL'den oluşan toplam 59.604,00 TL'nin kazaya karışan araçlar için ZMMS poliçesi düzenleyen davalı şirketlerden müteselsilen tahsiline karar verilmesini istemiş, ıslah dilekçesi ile değer kaybı talebini 22.500TL’ye yükseltmiştir.
 
 Davalı ... Sigorta vekili cevap dilekçesinde, kendilerinin ... plaka sayılı araç için trafik sigorta poliçesi düzenlediklerini, kendilerine sigortalı araç sürücüsünün olayda kusurunun bulunmadığını, alacağın zaman aşımına uğradığını, Ankara Mahkemelerinin yetkisiz olup İstanbul ...
@@ -158,6 +170,8 @@ Davalılar vekillerinin istinaf talebinin kabulü ile Ankara 9. Asliye Ticaret M
 
 ## İstanbul BAM 9. HD 2024/79 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991179400)
+
 Kaza tarihine göre Yeni Genel Şartlar yürürlükte olmakla birlikte, Anayasa Mahkemesinin iptal kararı gereğince Yeni Genel Şartların " Ek 1. Değer Kaybı Hesaplaması" başlıklı kısmında açıklanan hesaplama yöntemi kullanılamayacaktır. Bilirkişi raporunda Yargıtay 17. Hukuk Dairesi içtihatlarına göre değer kaybının değerlendirmiş olduğundan hesaplama yöntemine ilişkin istinaf yerinde değildir. Ancak değer kaybının kaza tarihi itibariyle hesaplanması gerekmekte olup kaza nedeni ile hasarlanan aracın kaza tarihi itibariyle rayiç değerinin hesaplanması gerekmektedir. Mahkemece hükme esas alınan bilirkişi raporunda aracın rayiç değerinin 2019 yılına göre hesaplanması doğru olmamıştır. Dosya kapsamında dava dilekçesi ve alınan bilirkişi raporları davalı ...'ya usulüne uygun tebliğ edilmiş olup davalı tarafça cevap dilekçesi sunulmamış, bilirkişi raporun tebliğinden itibaren iki haftalık süre içerisinde rapora itiraz edilmemiştir.
 Bu haliyle HMK'nın 357/1 maddesi çerçevesinde davalı tarafça bilirkişi raporuna süresinde itiraz edilmediğinden rapordaki değerlendirme davacı taraf için usulü kazanılmış hak oluşturmakta olup, kusur, hasar ve tazminat miktarına yönelik istinaf itirazı değerlendirilmeye alınmamıştır. ..." gerekçesiyle kararın kaldırılmasına karar verilmiştir. İlk Derece Mahkemesince; Dairemiz kararı doğrultusunda bilirkişiden ek rapor alınarak karar verilmiştir. Mahkemece hükme esas alınan bilirkişi ek raporunun Dairemiz kararı kapsamında davacıya ait aracın değerinin piyasa araştırması, ekspertiz rapor içeriği nazara alınarak yapıldığı, ayrıntılı, gerekçeli, denetime elverişli ve dosya kapsamına uygun olduğu, mahkemece hükme esas alınmasında usul ve yasaya aykırılık bulunmadığı anlaşıldığından bilirkişi raporuna yönelik istinaf itirazlarının yerinde olmadığı kanaatine varılmıştır.
 
@@ -166,6 +180,8 @@ Bu haliyle HMK'nın 357/1 maddesi çerçevesinde davalı tarafça bilirkişi rap
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ile davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/34 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987644700)
 
 Davacı vekili dava dilekçesinde; 08/08/2019 tarihinde, davalı ...'ın kullanımında olup, diğer davalıya ait ve davalı sigorta şirketine kasko poliçesiyle sigortalı olan yolcu otobüsünün müvekkiline ait araca kusuru ile çarparak hasar oluşmasına neden olduğunu, müvekkilinin, davalıya ait aracın ZMMS poliçesi kapsamında, ... Sigorta Şirketine müracaat ettiğini, ekspertiz tarafından tanzim edilen raporda araçta hasar bedelinin KDV dahil 84.885,18 TL olarak tespit edildiğini, ilgili servis yetkilileri ile yapılan görüşmeden aracın parça ve işçilikten iskonto temin edilerek KDV dahil 55.000 TL’ye yapılacağına ilişkin teklif alındığını; müvekkilinin aracının kaza nedeniyle ağır hasar alarak kullanılmaz hale geldiğini ve müvekkilinin aracını araç satış sözleşmesi ile 61.500,00 TL’ye sattığını, ...
 
@@ -184,6 +200,8 @@ Hukuk Dairesi içtihatlarına uygun olarak yapılmış olması karşısında de�
 
 ## İstanbul BAM 9. HD 2023/2484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986852500)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -195,6 +213,8 @@ O halde İlk Derece Mahkemesince yapılması gereken; raporları düzenleyen bil
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalılar ... ile ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/2356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984439400)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -208,6 +228,8 @@ Bu durumda delil tespiti dosyasında hazırlanan bilirkişi raporunda ÖTV indir
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/2151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989302600)
 
 Davalı vekili cevap dilekçesinde özetle; davaya konu kazaya karışan ... plaka sayılı aracın davalı şirket nezdinde 47941096 numaralı Zorunlu Trafik Sigorta Poliçesi ile 21.12.2018-2019 tarihleri arasında sigortalı olduğunu, davalı sigorta şirketi sigortalısının kusuru oranında ve ancak gerçek hasarı ödemekle yükümlü olduğunu, itirazları saklı kalmak üzere davalı şirket hasar aşamasında, 19.09.2019 tarihinde 8.000,00-TL maddi hasar tazminatı ve 24.10.2019 tarihinde 2.512,73 TL değer kaybı taminatı ödeme yapmış olup herhangi bir sorumluluğu kalmadığını belirterek davanın öncelikle usulden reddine, aksi halde davanın esastan reddine, her halde yargılama gideri ile vekâlet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
@@ -228,6 +250,8 @@ Davalı vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 24/06/2021 tarihli 2019
 
 ## İstanbul BAM 9. HD 2023/2038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966171300)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -240,6 +264,8 @@ Bu nedenle faizin haksız fiil tarihinden itibaren işletilmesi gerektiğine ili
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/1706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961065100)
 
 Bu yükümlülüğe uygun davranma, bilirkişinin, somut maddî sorunla ilgili olarak objektif bir biçimde oy ve görüşünü beyan edebilmesinin asgarî şartını teşkil eder. Çünkü, objektiflik ve tarafsızlık çok yakın bir ilişki içerisindedir; biri mevcut olmadan, diğerinin mevcudiyeti düşünülemez.
 Bu maddede yer alan düzenlemeyle, bilirkişinin tarafsızlığını ve objektifliğini sağlamaya yönelik kurumlar arasında yer alan bilirkişilik görevini yapmaktan yasaklı olma ile bilirkişinin reddi kurumları hüküm altına alınmış ve bu suretle bilirkişi pozisyon itibarıyla hâkimin konumuna yaklaştırılmıştır” denilmekte olduğunu, Dolayısıyla bilirkişilik müessesinin tarafsızlık ilkesi bakımından hakimlerin tabi olduğu kurallara tabi olduğunu, bilirkişilerin görevleri sırasında taraflara cevap vermekten ziyade teknik ve bilimsel açıklama yapmak mecburiyetinde olduklarını, Özetle 10.03.2016 tarihli raporu düzenleyen Makina Mühendisi bilirkişi ...'un açıkça tarafsızlık ilkesine aykırı davrandığını, Bunun yanısıra aynı bilirkişinin mahkemece kendisine verilen araçtaki şikayet nedeni ile meydana gelecek değer kaybı hesaplamasında da uyuşmazlıkla ilgisi olmayan bir yaklaşımla bir değer kaybı hesabı yapmış olduğunu, bu noktada esasen kendisine verilen görevin arka kelebek camda su sızdırma şikayeti nedeniyle dava konusu araçta meydana gelebilecek değer kaybının belirlenmesinden ibaret olduğunu, Öncelikle araçta su sızdırma şikayeti sebebiyle meydana gelecek değer kaybının ancak ve ancak su

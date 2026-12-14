@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195231200)
+
 Davacı vekili dava dilekçesinde; davacı şirkete ait çekicinin 17.02.2008 başlangıç ve 17.02.2009 bitiş tarihli ihtiyari mali mesuliyet sigorta poliçesi ile; ... plakalı dorsenin ise 14.02.2008 başlangıç ve 14.02.2009 bitiş tarihli ihtiyari mali mesuliyet sigorta poliçesi ile davalı tarafından sigortalandığını, sigortalı aracın 05.08.2008 tarihinde karıştığı kaza nedeniyle, karşı araç sürücüsünün davacıya, davacıya ait aracın zorunlu mali sorumluluk sigortacısına ve sürücüsüne karşı açtığı davada, Düzce 2. Asliye Hukuk Mahkemesinin 2016/542 E. ve 2018/64. K.
 
 …
@@ -43,6 +45,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararı
 
 ## İstanbul BAM 8. HD 2026/104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192161900)
+
 İstinaf nedenleri; ilk derece mahkemesince verilen davanın kabulüne ilişkin karar, miktar itibariyle kesin olmadığı halde kararın kesin olarak verilmesinin hatalı olduğu, ayrıca yetki itirazlarının mahkemece değerlendirilmediği gibi vekil edenine ait araç kiralık bir araç olması nedeniyle müvekkilinin işleten sıfatı bulunmadığına ve somut olayda 2918 sayılı KTK'nın 86.maddesi gereğince işleten sorumluluğunu kesen haller mevcut olduğuna ilişkin itirazları üzerinde hiç durulmadan karar verilmiş olmasının da isabetsiz bulunduğu; kabule göre de, hükme esas alınan bilirkişi raporunun hüküm vermeye elverişli olmadığının da karar yerinde gözetilmediği, tüm bu nedenlerle ilk derece mahkemesince verilen kararın kaldırılarak, müvekkili aleyhine açılan davanın reddine karar verilmesi gerektiğine yöneliktir.Dava; ... sigorta poliçesi kapsamında sigortalıya yapılan ödemenin, zarar sorumlularından rücuen tahsili isteğine ilişkindir.Her ne kadar mahkemece yapılan yargılama neticesinde verilen davanın kabulüne ilişkin kararın miktar itibariyle kesin olduğu sonucuna varılmış ise de; davalı tarafın sorumluluğu yoluna gidilen tazminat miktarının 59.860,00-TL olduğu ve karar tarihinin de 16/07/2025
 bulunduğu yani 04/06/2025 tarihinde yürürlüğe giren 7550 sayılı Yasanın 20.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ek-1 maddesi ikinci fıkrasında yapılan değişiklik dikkate alındığında kesinlik sınırının dava tarihi olan 2023 yılı itibariyle belirlenmesi gerektiği ve buna göre kesinlik sınırı 17.830,00-TL olduğu konusunda tereddüt bulunmadığından, diğer bir ifadeyle kabule ilişkin karar kesin nitelikli olmadığından, davalının istinaf başvurusunun incelenmesi gerektiği sonucuna varılarak, esasa ilişkin istinaf incelemesine geçilmiştir.Dosya kapsamından ... plaka sayılı araçla, ... plaka sayılı aracın çarpışması neticesinde meydana gelen 06/03/2021 günlü trafik kazasında, davacı sigorta şirketi nezdinde ... sigortalı bulunan ... plaka sayılı aracın hasarlandığı, davacı sigortacı tarafından bu nedenle sigortalısı ...
 
@@ -54,6 +58,8 @@ Ancak, trafik kaydına rağmen işletenliğin 3. kişi üzerinde bulunmasını e
 5/İstanbul 14. Asliye Ticaret Mahkemesi'nin 16/07/2025 tarih, 2023/499 Esas, 2025/594 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2026/101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191860900)
 
 Davalı vekili cevap dilekçesinde; müvekkili şirketin huzurdaki işbu davanın tarafı olamayacağını, davacının davayı aracı idaresinde bulunan kişiye yöneltmek yerine müvekkiline yönelttiğini, davanın husumet yönünden reddi gerektiğini, davaya konu Ankara 3.
 
@@ -122,12 +128,16 @@ Davalılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar n
 
 ## İstanbul BAM 37. HD 2025/2811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177556800)
+
 Büyükçekmece2. Asliye Hukuk Mahkemesince, "...her iki tarafın tacir olması, dava konusunun her iki ticari işletmenin maliki oldukları araçlar arasında meydana gelen trafik kazası sebebiyle davacı şirkete ait araçta meydana gelen zararın tazmini yönünden başlatılan icra takip dosyasındaki alacağa yönelik itirazın iptali ile icra inkar tazminatına hükmedilmesi talebine ilişkin olması hususu gözönünde bulundurulduğunda uyuşmazlığın T.T.K'nda düzenlenen mutlak ticari davalardan sayıldığı ve iş bu uyuşmazlığın Ticaret Mahkemesinde görülmesi gerektiği anlaşılmakla, aşağıdaki şekilde davanın usulden reddi ile mahkememizin görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir.Bakırköy 5. Asliye Ticaret Mahkemesi ise, "...Taraflar arasındaki uyuşmazlık mutlak ve nisbi ticari nitelikte olmadığından işbu dava açısından Ticaret Mahkemelerinin görevli olduğundan bahsedilemeyecektir.
 Davacı taraf, halefiyet gereği sigortalısı yerine geçtiğinden ve mutlak ticari dava olmadığı gibi dava dışı sigortalının tacir olmaması nedeniyle nisbi ticari dava da bulunmamaktadır...." gerekçesiyle görevsizlik yönünde karar vermiştir.Dava halefiyete dayalı olarak açıldığına göre davacının selefi olan dava dışı sigortalı taraf davalı aleyhine hangi mahkemede dava açacak ise o mahkemede dava açması gerekmektedir (Yargıtay İçtihadı Birleştirme Genel Kurulunun 22.03.1944 tarih ve 37 E. -9 K. 3).
 
 Eldeki dava, davacı ... tarafından halefiyete dayalı olarak açılan rücuen tazminat davası olup sigortalı araç gerçek kişi şahsa ait hususi kullanıma mahsus otomobil olduğuna ve bu aracın da ticari işletme unsuru olduğuna dair bir bilgi ve belge bulunmadığına göre, ticari nitelikte olsun olmasın davalı araç ile karıştığı trafik kazasından kaynaklı uyuşmazlığın genel görevli mahkeme olan asliye hukuk mahkemesinde görülmesi gerekmektedir …
 
 ## Sakarya BAM 3. HD 2025/2406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185271700)
 
 Davalı vekili cevap dilekçesinde; kazalı aracın davalı şirket bünyesinde kaza tarihini kapsayan geçerli zorunlu mali mesuliyet sigorta poliçesinin bulunmadığını, 41...199 plakalı aracın müvekkili şirkette 19.09.2017 - 2018 tarihleri arasında geçerli olmak üzere 167869797 numaralı Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigorta Poliçesi ile sigortalı olduğunu, Gebze 4.
 
@@ -143,6 +153,8 @@ Bu bakımdan olay tarihini kapsayan zorunlu mali sorumluluk sigortası poliçesi
 
 ## İstanbul BAM 9. HD 2025/2259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185037600)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirket nezdinde ... numaralı ... Sigortta Trafik Sigorta Poliçesi ile sigortalı bulunan, davalıya ait... çekici, ... dorse plakalı çekici cinsi araç ile park halinde bulunan... plakalı ve ... plakalı araç arasında trafik kazası meydana geldiğini, olaydan sonra olay yerini terkettiğini, gerçekleşen kaza sebebiyle ... plakalı araçta meydana gelen hasara yönelik olarak müvekkili şirket tarafından 25.794,81 TL hasar tazminatı ödendiğini, ... araçta meydana gelen değer kaybı tazminatına yönelik olarak 22.252,14 TL değer kaybı tazminatı ödendiğini, hasar nedeniyle zarar görene ödenen tazminatın rücuen tazmin için davalı aleyhine Bakırköy 7. İcra Müdürlüğü...
 
 …
@@ -155,6 +167,8 @@ Davacı taraf HMK'nın 16. maddesi gereğince seçimlik hakkını kullanarak kaz
 Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/3. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/2196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187405300)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilince ZMMS kapsamında sigortalanan ... sevk ve idaresindeki... plakalı araç 04/05/2012 tarihinde trafik kazasına karıştığını, kaza neticesinde araçta yolcu olarak seyahat etmekte olan davalının eşi ...'ün vefat ettiğini, bu kaza neticesinde davalı tarafından İstanbul 11. Asliye Ticaret Mahkemesi'nde 2013/205 Esas sayılı dava açıldığını ve davalı uğradığı zararları müvekkili şirketten talep ettiğini, gerek işbu dava açılmadan önce davalı tarafın müvekkili şirkete başvurması üzerine gerekse açılan dava neticesinde müvekkili şirketçe davalı taraf vekiline toplamda 68.812,24-TL ödeme yapıldığını, davacı tarafından yapılan ödeme neticesinde İstanbul 11. Asliye Ticaret Mahkemesi'nde 2013/205 Esas sayılı dosyadan feragat edildiğini, müvekkili şirketçe, Yargıtay 17.
 
@@ -172,6 +186,8 @@ Asliye Hukuk Mahkemesinin 2019/723 Esas sayılı dosyasından 25/12/2019 tarihin
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/2170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185563700)
 
 Davalılar süresinde cevap dilekçesi sunmamıştır.
 
@@ -194,6 +210,8 @@ Bu nedenle İlk Derece Mahkemesince, davacının yolcu olması da gözetilerek d
 Davacı vekili, davalı ...Ş vekili, davalı ... San. ve Tic. Ltd. Şti. vekili vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2025/1865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175745700) ⚠ Bedesten künyesindeki karar tarihi (02.10.2025) metindeki hüküm tarihiyle (23.10.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili cevap dilekçesinde özetle;; davacı tarafından ...'ın sevk ve iradesindeki ... plakalı araç ile 06.09.2022 tarihinde meydana gelen kaza sonucunda ...'ın vefat etmesi nedeniyle ödenen miktarın rücuen tazmini için başlatılan .... Genel İcra Müdürlüğünün 2023/12122 E.sayılı dosyasına yapılan itirazın iptali nedeniyle dava açıldığını, işbu davanın haksız olduğunu ve reddi gerektiğini, ...'ın sevk ve idaresinde ... plakalı araç ile 06.09.2022 tarihinde meydana gelen kaza sonucunda ...' ın vefat ettiğini, söz konusu kazaya ilişkin olarak ...
 

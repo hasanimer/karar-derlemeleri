@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/1911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185875000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, kaza tespit tutanağında davacı motosiklet sürücüsünün 2918 sayılı KTK'nın 56/1-a (şerit izleme ve değiştirme kurallarına uymama) ve 48/5 (Alkollü olarak araç kullanmak) maddelerini ihlal ettiğinden asli kusurlu, .... plakalı motosiklet sürücüsü ....'ın ise 39/2 (sürücü belgesi sınıfına göre sürmeye yetkili olmadığı aracı kullanmak) maddesini ihlal ettiğinden tali kusurlu olduğu şeklinde tutanak düzenlendiği; Ankara Trafik İhtisas Dairesi Başkanlığı'nın 08.02.2023 tarihli raporuna göre, davacının şerit ihlali ile karşı yol bölümüne girmesi neticesinde kazanın meydana gelmesinde kusurlu olduğu, dava dışı sürücü .....'ın davacı sürücünün şerit ihlali yaparak seyir şeridine girmesi neticesinde dahil olduğu olayda kusurunun bulunmadığı yönünde görüş bildirildiği;
 Ege Üniversitesi Tıp Fakültesi Adli Sağlık Kurulu tarafından düzenlenen 30.11.2022 tarihli raporda davacının %34,2 oranında sürekli iş göremezliğinin oluştuğu, iyileşme süresinin 9 ay olduğu, 2 ay boyunca başka birinin yardımına muhtaç olduğu; ancak davacının kazanın meydana gelmesinde %100 oranında kusurlu olduğu, düzenlenen raporun kaza tespit tutanağı ile uyumlu olduğu, davacının kendi kusuru neticesi meydana kaza sonucu oluşan sürekli ve geçici iş göremezlik zararları, tedavi amaçlı yol gideri ve bakıcı giderin için ....ndan talepte bulunamayacağı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -36,6 +38,8 @@ Dava konusu kazaya ilişkin olarak düzenlenen trafik kazası tespit tutanağın
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173829900)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkili ...'ın sigortalı olarak, diğer müvekkili ... Sağlık Hizmetleri A.Ş'nin sigorta ettiren olarak ...Sigorta A.Ş. ile Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Poliçesi imzaladığını, 04/08/2011 ve 11/11/2011 tarihlerinde gerçekleştirilen iki ameliyat nedeniyle dava dışı hastalar tarafından müvekkillerine karşı davalar açıldığını, davaların Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Poliçesi düzenleyen davalı şirkete ve dava dışı ... Sigorta A.Ş.'ye ihbar edildiğini, mahkemece verilen kararların alacaklılar tarafından icra takibine konulduğunu, ...
 
@@ -58,6 +62,8 @@ Dosyanın incelenmesinde; davacılar ile dava dışı ... Sigorta A.Ş. arasınd
 
 ## İstanbul BAM 40. HD 2025/1837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185122700)
+
 Davacı vekili dava dilekçesinde özetle; davalı ...
 
 …
@@ -74,6 +80,8 @@ sırasındaki konumları ve sürücülerinin davranışları irdelenerek, olayı
 Davacı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi uyarınca esastan reddine …
 
 ## Kayseri BAM 3. HD 2025/1763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176761200)
 
 Davalı ... A.Ş.
 
@@ -95,6 +103,8 @@ Kabule göre; davalı sigorta şirketinin nezdinde ... plaka sayılı aracın ZM
 
 ## İstanbul BAM 8. HD 2025/1748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183426600)
+
 Davacı vekili asıl dava dilekçesinde özetle; ... plakalı aracın müvekkili şirket nezdinde Kasko Sigorta Poliçesi ile sigortalı olduğunu, 03/11/2016 tarihinde ...plakalı aracın park halindeki müvekkili şirkete sigortalı araca çarptığını, kaza tespit tutanağına göre park halindeki araca çarpan ...plakalı aracın kazanın meydana gelmesinde %100 kusurlu olduğunu, davalı sigorta şirketinin kazaya sebep olan aracın trafik sigortacısı ve diğer davalı ... şirketinin ise maliki olduğunu, sigortalısı tarafından araçta meydana gelen hasarın ödenmesi için başvuruda bulunulması üzerine tespit edilen 11.162,00 TL'lik hasar miktarının ödendiğini, yapılan bu ödeme ile TTK m.
 
 …
@@ -108,6 +118,8 @@ Tur A.Ş ile arasında uzun dönem araç kiralama sözleşmesi imzalandığı, b
 
 ## Sakarya BAM 3. HD 2025/1697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171032300)
+
 Davalı ...
 
 …
@@ -117,6 +129,8 @@ Dava, trafik kazası nedeniyle değer kaybı ve ikame araç bedeli istemine ili�
 Dosya içeriğinden, 25.04.2023 tarihinde davalıların malik, sürücü ve zorunlu trafik sigortacısı oldukları araç seyir halinde iken davacıya ait park halinde bulunan aracın sol ön kısımlarına çarpması sonucunda davaya konu trafik kazası meydana geldiği, dava dilekçesinde davanın belirsiz alacak davası niteliğinde olduğu belirtilerek araç değer kaybı ve ikame araç bedeli talebiyle açıldığı anlaşılmaktadır.
 
 ## Ankara BAM 26. HD 2025/1671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187897900)
 
 Davacı vekili dava dilekçesinde; 23.04.2018 tarihinde davacı şirketin zorunlu mali sorumluluk sigortacısı olduğu davalıya ait aracın araç sürücüsünün alkollü iken kazaya sebebiyet verdiğini, karşı araçtaki yolcu ...'ın yaralandığını, davalı şirketin poliçe teminatı kapsamında 69.991,00-TL ödeme yaptığını, dava dilekçesinin ekinde sundukları belgeye göre sürücünün 2.32 promil alkollü olduğunu, "Karayolları Motorlu Araçlar Zorunlu Mali Sigortası Genel Şartları"nın B.4 maddesinde sigortalının alkollü olarak kazaya sebebiyet vermiş olmasının rücu sebebi olarak düzenlendiğini, davalıya rücu şartlarının oluştuğunu, davalı hakkında Ankara 30.
 
@@ -137,6 +151,8 @@ Bu çerçevede ZMMS Genel Şartlarının yasal dayanağı, 2918 Sayılı Kanun o
 Davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/1649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187725400)
 
 Davacı vekili, 18.11.2017 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ... sevk ve idaresindeki ... plakalı aracın, dava dışı ... sevk ve idaresindeki ... plakala araca çarpması sonucu meydana gelen trafik kazası neticesinde ... plakalı araçta yolcu olarak bulunan davacının yaralandığını ve malul kaldığını, kazanın meydana gelmesinde sigortalı araç sürücüsünün kusurlu olduğunu, davacıya atfedilecek herhangi bir kusurun bulunmadığını, davadan önce davalı sigorta şirketine yaptıkları başvuru neticesinde, davacı asile bilgileri haricinde sigorta şirketi tarafından bir miktar tazminat ödemesi yapıldığı bilgisine eriştiklerini, ancak yapılan ödeme miktarının davacının zararını karşılamaktan uzak olduğunu belirterek HMK'nın 107. maddesi gereğince belirsiz alacak davası olarak 200,00 TL bakıcı gideri, 300,00 TL geçici iş göremezlik ve 29.500,00 TL sürekli iş göremezlik tazminatı olmak üzere toplam 30.000,00 TL maddi tazminatın, temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında bakıcı gideri talebini 5.725,62 TL, geçici iş göremezlik tazminatı talebini
 12.798,76 TL, sürekli iş göremezlik tazminatı talebini 272.575,44 TL olarak artırmıştır.
@@ -162,6 +178,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-a-6 maddesi gereğince ka
 
 ## Ankara BAM 26. HD 2025/1645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187678100)
+
 Davacı vekili, 23.10.2016 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ... sevk ve idaresindeki ... plakalı aracın direksiyon hâkimiyetini kaybederek yolun karşı şeridinde seyir hâlinde bulunan dava dışı ... sevk ve idaresindeki ... plakalı araca çarpması sonucu meydana gelen trafik kazasında ... plakalı araçta yolcu olarak bulunan davacı ...'un ağır şekilde yaralanarak sürekli bakıma muhtaç hâle geldiğini, kazanın meydana gelmesinde davacının herhangi bir kusurunun bulunmadığını, davalı sigorta şirketine yaptıkları başvuru 23.03.2022 tarihinde tebliğ edilmesine rağmen, davalı tarafından herhangi bir ödeme yapılmadığı gibi, arabuluculuk görüşmelerinden de sonuç alamadıklarını belirterek HMK'nın 107.maddesi gereğince belirsiz alacak davası olarak 150.000,00TL bakıcı gideri tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan poliçe teminat limiti ile sorumlu olmak üzere tahsilini istemiş, yargılama sırasında talebini 310.000,00TL'ye artırmıştır.
 
 Davalı vekili, davacı tarafından Sigorta Tahkim Komisyona yapılan 2017/45452 sayılı başvuru neticesinde verilen karar gereğince teminat limitinin tamamının icra dosyasına ödenmekle sürekli sakatlık teminatının tükendiğini, sürekli bakıcı giderinin sakatlık teminatı kapsamında olduğunu, sigortalı aracın hususi araç olması nedeniyle avans faizi talep edilemeyeceği gibi, kaza tarihinden itibaren faiz talep edilmesinin de hukuka aykırı olduğunu belirterek davanın reddini savunmuştur.
@@ -181,6 +199,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddes
 
 ## İstanbul BAM 14. HD 2025/1611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182087300)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkilinin sigorta aracılık hizmetlerini yerine getiren şirket olduğunu, bu kapsamda davalı şirkete ait ... plaka sayılı aracın EURO Sigorta A.Ş.'ye 3917700 numaralı poliçesiyle... plaka sayılı aracın ...Sigorta A.Ş.'ye 00010210-05032176 numaralı poliçesiyle, ... plaka sayılı aracın ... Sigorta A.Ş.'ye 3401.02803191.0000 numaralı poliçesiyle, ... plaka sayılı aracın ...
 
 …
@@ -193,6 +213,8 @@ hakkında İstanbul Anadolu 20. İcra Müdürlüğünün ...Esas sayılı dosyas
 HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 43. HD 2025/1593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186012000)
 
 Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (Trafik Sigortası), Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası, Tüpgaz Zorunlu Mali Sorumluluk Sigortası, Tehlikeli Maddeler ve Tehlikeli Atık Zorunlu Mali Sorumluluk Sigortası, ... Çalışanları Zorunlu Ferdi Kaza Sigortası olarak sayılmıştır. Sigortacılık Kanunu'nun 13 ve 14. maddesine göre; Zorunlu sigortalar,13. madde (1) Cumhurbaşkanı, kamu yararı açısından gerekli gördüğü hallerde zorunlu sigortalar ihdas edebilir.
 Sigorta şirketleri, 20. maddenin ikinci fıkrasının (b) bendi ile üçüncü fıkrası hükümleri saklı kalmak kaydıyla faaliyet gösterdiği sigorta branşlarının kapsamında bulunan zorunlu sigortaları yapmaktan kaçınamaz.(2) Müsteşarlık, zorunlu sigortaya konu teşkil eden menfaat üzerinde yapacakları iş ve işlemler nedeniyle, ilgili kurum ve kuruluşların görüşlerini alarak zorunlu sigorta denetimi yapabilecekleri belirlemeye yetkilidir.(3) Bir faaliyetin icrası ya da bir şeyin kullanılması için izin veya ruhsat vermeye veya bunları denetlemeye yetkili merciler ile ikinci fıkra uyarınca belirlenen kurum ve kuruluşlar; yürütecekleri iş ve işlemlerde, yapılması zorunlu sigortaların geçerli teminat tutarları dâhilinde yaptırılıp yaptırılmadığını araştırmakla yükümlüdür. Bu kurum ve kuruluşlar ile izin veya ruhsat vermeye ve denetlemeye yetkili mercilerce, geçerli teminat tutarında sigorta yapılmamış olduğunun tespiti halinde işlem yapılmaz. Geçerli teminat alınana kadar sigortalının zorunlu sigortaya konu teşkil eden faaliyeti yetkili merciler tarafından durdurulur....

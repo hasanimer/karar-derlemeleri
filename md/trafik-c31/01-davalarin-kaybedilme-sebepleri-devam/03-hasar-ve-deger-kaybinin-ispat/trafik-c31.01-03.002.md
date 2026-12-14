@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2021/3716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697723300)
+
 Davacı vekili; davacıya ait aracın davalı nezdinde kasko poliçesiyle sigortalı olduğunu, araç sürücüsünün kazadan hemen sonraki muayenesi ile 19,9 mg/dl alkollü olduğunun tespit edildiğini ve bu miktarın yasal sınırın çok altında olduğunu, zararın teminat dışı kalmasına yol açacak neden bulunmadığı halde davalının zararı karşılamadığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 65.490,00 TL'nin kaza tarihinden işleyecek ticari faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı vekili; aracın alkollü sevki nedeniyle zararın teminat dışı olduğunu belirterek davanın reddini savunmuştur.
@@ -42,6 +44,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların
 
 ## Yargıtay 4. HD 2021/1631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693512200)
+
 Davacı vekili, müvekkiline ait aracın kendi sevk ve idaresinde iken direksiyon hakimiyetini kaybetmesi sonucu hasarlandığını, davalı kasko sigortasından hasar bedeli talep edilmesine karşın hasarın teminat dışında kaldığından ödeme yapılmadığını belirterek, fazlaya dair hakları saklı kalmak kaydıyla 40.000,00 TL hasar bedelinin ve 1.121,00 TL ekspertiz ücretinin temerrüt tarihinden işleyecek avans faizi ile tahsilini talep etmiştir.
 
 …
@@ -57,6 +61,8 @@ Hakem Heyetince hasar ve kazanın uyumsuz olduğu kabul edilerek davanın reddin
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586129100)
 
 Davacı vekili Sigorta Tahkim Komisyonuna sunmuş olduğu dilekçe ile, davacı ...'ün sevk ve idaresindeki ... plâkalı aracın 24/08/2014 tarihinde karşı yönden ve ters şeritten gelen bir kamyonun hatalı seyri nedeniyle savrulduğunu, kaza yaptığını, kaza sonucu yaralanmış olduğunu, kaza sonrasında hemen ambûlansla hastaneye götürüldüğünü, bu nedenle kaza tespit tutanağının hatalı olarak düzenlendiğini ve davacının tek taraflı kaza yapmış gibi gösterildiğini, kazaya neden olan kamyonun tespit edilemediğini, davacının malûliyeti nedeniyle uğramış olduğu zararın tazmini için Güvence Hesabına yapılan başvurunun reddedildiğini belirterek şimdilik 9.000,00-TL malûliyet ve geçici işgöremezlik zararının davalı ... Hesabından tahsilini talep etmiş, 25/07/2016 tarihli ıslah dilekçesi ile tazminat talebini 65.219,00-TL'ye yükseltmiştir.
 
@@ -75,6 +81,8 @@ SONUÇ: Yukarıda 1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz
 
 ## Yargıtay 17. HD 2019/4811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508668300)
+
 Davacılar vekili başvuru dilekçesinde, 20.09.2013 tarihinde davacıların murisi ... idaresindeki tescilsiz motosiklet ile tek taraflı trafik kazası geçirerek vefat ettiğini, murisin eşi ve çocukları olan davacıların murisin vefatı ile desteğinden yoksun kaldığını beyanla davacılar için 41.000,00 TL destekten yoksun kalma tazminatının davalıdan 12.08.2015 tarihinden itibaren işleyecek yasal faiziyle birlikte tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, kazaya karışan motosikletin trafik sigortası yaptırma zorunluluğu bulunup bulunmadığının tespit edilmesi gerektiğini ve alacaklı borçlu sıfatı birleştiğini beyanla davanın reddini savunmuştur.
@@ -90,6 +98,8 @@ Bu durumda itiraz hakem heyeti tarafından; trafik sigortası bulunmayan araç n
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz isteminin kesinlik nedeniyle REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/11227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465107700)
 
 Davacı vekili, davalıların işleteni ve trafik sigortacısı olduğu aracın karıştığı kazada, araçta yolcu olarak bulunan davacının ağır biçimde yaralandığını, yaralanma nedeniyle oluşan maddi zarardan her iki davalının da sorumlu olduğunu, davalı ... şirketinin kazaya karışan her iki aracın da trafik sigortacısı olduğunu belirterek fazlaya ilişkin hakları saklı kalmak ve davalı ... şirketi sadece maddi tazminattan sorumlu olmak kaydıyla 1.000,00 TL. maddi ve 25.000,00 TL. manevi tazminatın kaza tarihinden işleyecek avans faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiş; 19.06.2015 tarihli ıslah dilekçesiyle, maddi tazminat taleplerini 82.197,32 TL'ye yükseltmiştir.
 
@@ -110,6 +120,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı .... İnş. L
 
 ## Yargıtay 17. HD 2018/3955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422119800)
+
 Davalı vekilinin mahkememize vermiş olduğu cevap dilekçesinde özetle; Açılan davanın yerinde olmadığını, aracı oğlunun aldığından haberi olmadığını, ayrıca oğlunun sorunlu bir kişilik olduğu, oğlunun müvekkili, müvekkilinin eşi, oğlunun eşi ile aralarında bir çok soruşturma bulunduğunu, ayrıca madde bağımlısı olduğunu, bir çok davası olduğunu, bütün bu olaylar ışığında bu şahsın rızaya dayalı olarak aracı babasından aldığını kabul etmenin mümkün olmayacağını, …
 
 …
@@ -129,6 +141,8 @@ SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin sai
 
 ## Yargıtay 17. HD 2013/5288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604647900)
+
 Davacı vekili, davalının, yol yapım çalışması sırasında gerekli ikaz ve uyarıcı işaret levhaları yerleştirmemesi, parke taşlarını yol üzerinde gelişigüzel, tedbir almadan bırakması nedeniyle, müvekkilinin aracı ile bu yolda seyrederken perke taşlarına ve daha sonrada sulama kanalı üzerinde bulunan köprü duvarına çarpması sonucu aracının hasarlandığını, kaza tutanağında, yolun yapım ve bakımından sorumlu yüklenicinin asli kusurlu olduğunun belirlendiğini, tesbit raporuna göre 15.466,72 TL hasar ve 3.500 TL değer kaybı oluştuğunu belirterek şimdilik 10.000 TL'nin kaza tarihinden işleyecek faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, müvekkilinin gerekli işaretlemeleri yaptığını, tedbirlerini aldığını, olayda kusurunun bulunmadığını, davacının alkollü ve hızlı araç kullanması sebebiyle kazanın meydana geldiğini, parke taşlarının yol kenarına düzenli dizildiğini kusuru, kaza tesbit tutanağını ve yokluklarında yapılan tesbiti tesbit bilirkişi raporunu hasar miktarını kabul etmediğini belirterek davanın reddini savunmuştur.
@@ -142,6 +156,8 @@ Bu durumda mahkemece, İTÜ veya Karayolları Genel Müdürlüğü Fen Heyetinde
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davacı ... vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/2215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548899600)
 
 Davacı vekili, müvekkilinin maliki olduğu davalı ... şirketine kasko sigortalı aracın, trafik kazası sonucu hasarlandığını belirtip fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL hasar bedelinin 25.04.2011 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş, 07.06.2012 tarihli ıslah dilekçesi ile talebini 17.247,00 TL’ye yükseltmiştir.
 
@@ -162,6 +178,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2012/7284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787001700)
+
 Davacı vekili, davalı ... şirketine trafik sigortalı olup davalı ... Tic. Şirketine ait çekicinin diğer davalı sürücünün kusuru ile vuku bulan trafik kazasında hasarlanan müvekkili sigorta şirketine kasko sigortalı aracın malikine ödedikleri 6.123 TL hasar bedelinin ödeme tarihinden itibaren tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, kazanın kaza tespit tutanağında tarif edildiği şekli ile meydana gelmediğini belirterek davanın reddini savunmuştur.
@@ -180,6 +198,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2012/5522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787633400)
+
 Davalı ... vekili davacı aracının müvekkiline ait tamirhanede davacının talimatları doğrultusunda yapılarak davacıya teslim edildiğini, davacının tamir masrafını ödememesi nedeniyle Ankara 11.İcra Müdürlüğünün 2010/1045 sayılı dosyasında icra takibi yapıldığını, davacı borçlunun borca itiraz etmesi nedeniyle takibin durduğunu, mahkemenin 2010/375 Esas sayılı dosyasında itirazın iptali için dava açtıklarını, davacının müvekkiline ödemediği tamir masrafını müvekkilinden istemisinin hukuki mantığının anlaşılamadığını belirterek davanın reddini savunmuştur.
 
 …
@@ -197,6 +217,8 @@ Bu durumda mahkemece, araçlar arasında 24.10.2009 tarihinde saat 11.00'de traf
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı ve birleşen dosya davalısı ... (...) vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle asıl davanın davacısı ... (...) vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/10636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794091900)
 
 Davacı vekili, müvekkiline ait araca, davalıların malik/sürücü ve trafik sigortacısı oldukları aracın çarpması sonucu hasarlandığını, başvuruya rağmen davalı sigortanın ödeme yapmadığını belirterek, hasar bedeli ve değer kaybı olmak üzere toplam 3.000.00 TL’nın, kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202123700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -55,6 +57,8 @@ Davalı ... Sigorta ile davalılar ... ve ... Ltd. Şti. vekilinin istinaf başv
 
 ## İstanbul BAM 8. HD 2026/379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197932400)
+
 Davacı vekili dava dilekçesinde özetle, 28.04.2016 tarihinde, davacının ... plakalı motorsiklet ile seyir sırasında plakasını alamadığı kırmızı renkli çekici (TIR) aracın çarpması neticesinde direksiyon hakimiyetini kaybederek soldaki bankete çarpması ve sürüklenmesi neticesinde yaralandığını, müvekkili davacının sakatlanması ile oluşan maddi zararının karşılanması amacıyla doğrudan ...
 
 …
@@ -87,6 +91,8 @@ olan davalı şirketin diğer davalı sürücünün işleten olduğunu usulünce
 
 ## Adana BAM 3. HD 2026/337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191444700)
+
 Davalı ... sunduğu cevap dilekçesinde özetle: davacının açtığı işbu dava ile sürücüsü bulunduğu ... plakalı aracın karıştığı kazada, yaralandığını, kusurun tamamen kendisinde olduğunu, geçici ve sürekli sakatlığa maruz kaldığını ileri sürerek madde ve manevi tazminat talep ettiğini, davacının mezkur kazada yaralanması geçici ve sürekli sakatlığı maruz kalacak derecede olmadığı Adli Tıp Kurumu İhtisas Kurulundan alınacak raporla ortaya çıkacağını, bu nedenle Adli Tıp İhtisas Kurulundan rapor alınmasını talep ettiğini, kusurun tamamen kendisine ait olduğu iddiası da yerinde olmadığını, kullandığı araç tır aracı olup çekici ve römorktan ibaret olduğunu, kaza mahalii şehir içi olup 30 metre geriden sağ dönüş sinyali verdiğini, aracın özelliği gereği ve fabrika girişine dönmesi için aracını durma derecesinde yavaş seyrettiği, aksi takdirde dönüş yapamayacağının bilinmesi gerektiğini, oldukça yavaşlayarak fabrika içine girmeye çalıştığı sırada davacının dikkatsizce sağından geçmeye çalışması kusurun davacıda olduğunun açık kanıtı olduğunu, yine sürücülüğünü yaptığı aracın özelliği gereği sağ ani dönüş yapmasının fiziken mümkün olmadığını, aracının sağ dönüş yapacağını göre göre hızını
 azaltmadan sağından geçmeye çalışan davacının kusursuz olduğunun kabul edilemeyeceğini, bu nedenle de yerinde keşif yapılarak kusur tespiti yapılmasını, tanıklarının keşif mahallinde dinlenilmesini beyan ederek davanın reddini talep etmiştir.
 
@@ -105,6 +111,8 @@ Davacı tarafından yapılan; 54,40 TL başvuru harcı 2.820,00 TL bilirkişi ü
 
 ## İstanbul BAM 9. HD 2026/232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192018100)
+
 Mahkemece; öncelikle davacının trafik akışına ilişkin olarak kusursuz olduğu, davalı sürücünün kazanın meydana gelmesinde tam kusurlu olduğu kabul edilerek daha sonra belirlenen tazminattan davacının emniyet kemeri takmaması nedeniyle dairemizin yerleşik uygulamasına göre %20 oranda müterafik kusur indirimi yapılması gerekirken davalının zarardan %90 kusuruna göre hesap yapan bilirkişi raporuna göre karar verilmesi doğru görülmemiştir." yönünde karar verilmiştir (Aynı yönde Yargıtay 17. Hukuk Dairesinin 2019/1444 E. ve 2020/3593 K. sayılı kararı).Somut olayda 12/04/2014 tarihinde gerçekleşen tek taraflı trafik kazasında davalı ...'a ait dava dışı ...'un sevk ve idaresinde bulunan ... plakalı araçta davacı yolcu olarak bulunmaktadır.Mahkemece alınan kusur raporunda davacı işçi ...’ın, davalı traktöründe tehlikeli şartlarda yolculuk etmesi nedeniyle % 30 oranında kusur verilmiştir. Davacı yolcu olup, yolcu taşımaya uygun olmayan traktöre binmesi zararın oluşumunu arttırdığından müterafik kusurludur. Yargıtay 4 ve kapatılan 17. Hukuk Dairesinin yerleşik uygulamalarında müterafik kusur oranı % 20 olarak kabul edilmektedir.
 Bu durumda kusur bilirkişisi tarafından müteveffa için belirlenen %30 kusurun müterafik kusur olduğu çekişmesizdir.Ne var ki Yargıtay 4. Hukuk Dairesinin yerleşik içtihatları gereği %20 müterafik kusur yerine %30 kusur indirimi yapılması doğru olmamıştır. Yine mahkemece hükme esas alınan bilirkişi heyet raporunda meydana gelen trafik kazasında 2918 sayılı KTK hükümlerine göre değerlendirme yapılması gerekirken iş kazası gibi değerlendirme yapılarak kusur oranının belirlenmesi de doğru olmamıştır.Kazaya kusuru ile sebebiyet veren davalıların kusuru kendi arasındaki rücu ilişkisinde önem arz etmektedir. Yolcu olan davacı için sonuca etkili olmadığından davalıların %100 kusur oranı üzerinden tazminat hesabı yapılıp %20 müterafik kusur indirimi yapılması gerekmektedir. Bu nedenle davalıların kusura ilişkin istinafları sonuca etkili olmadığından yerinde görülmemiştir.
 
@@ -117,6 +125,8 @@ Davacı vekili, davalı Güvence Hesabı vekili, davalı ... vekilinin yukarıda
 
 ## İstanbul BAM 9. HD 2026/209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193830500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -125,6 +135,8 @@ Ancak Mahkemece hüküm altına alınan kalemlerin talep arttırım dilekçesine
 ettikleri anlaşılmıştır.Dairemizin kaldırma kararından önce yapılan yargılamada, hükme esas alınan aktüerya raporunun istinaf talep eden davacılara HMK 281. maddesi gereğince ihtarat içeren tebligat ile tebliğ edildiği halde davacıların süresi içerisinde rapora itiraz etmediği, talep arttırım dilekçesi verdiği ve "...
 
 ## Ankara BAM 35. HD 2026/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197261300)
 
 Mahkemece yapılan ilk yargılamada asıl davanın kabulüne, davacı ... yönünden 23.741,44-TL sürekli iş göremezlik tazminatı, 4.351,52-TL geçici işgöremezlik tazminatı ve 414,16-TL bakıcı gideri olmak üzere toplam 28.507,12-TL alacağın dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, birleşen davanın kısmen kabulü ile; davacı ... yönünden 98.167,67-TL sürekli iş göremezlik tazminatının dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, davacının dava konusu geçici işgöremezlik tazminatı talebinin reddine karar verilmiş, karar asıl ve birleşen davada davacılar vekili ve asıl ve birleşen davada davalı sigorta vekili tarafından ayrı ayrı istinaf edilmiş, Dairemizin 2022/892 Esas - 2023/791 Karar nolu 24/05/2023 tarihli ilamı ile kararın ‘hükme esas alınan ...’a ilişkin HÜTF tarafından tanzim edilmiş 25.11.2020 tarihli maluliyet raporunun davalı vekiline usulüne uygun şekilde tebliğ edilerek ve iki haftalık beyan süresinin dolması beklenerek, akabinde kaza neticesi küçük ...’ın femur şaft kırığı ve sağ iliak kanat üzerinde abrazyonu meydana geldiği, küçük davacının kaza anındaki
 yaşı ve yaralanmasının niteliği gözönüne alınarak ve mahkemece alınan maluliyet raporunda da belirtildiği üzere hastada mevcut şikayetlere yönelik Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları ve Göz Hastalıkları Anabilim Dallarından bu şikayetlerinin kaza ile illiyetini belirten tıbbi evrak getirtilerek önceki maluliyet raporunu tanzim eden HÜTF’den kaza tarihinde yürürlükte olan Yönetmelik hükümlerine göre düzenlenecek ek rapor alınarak, bu davacının kaza sonucu yaralanmasına bağlı maluliyeti oluşup oluşmadığı, oluşmuş ise kaza ile illiyeti olup olmadığı ve süresinin netlikle belirlenmesi, aktüer bilirkişiden yerleşik Yargıtay uygulamaları gereğince hesaplamada TRH 2010 Yaşam Tablosu uygulanarak, işleyecek/bilinmeyen dönem hesabının "progresif rant yöntemi" ile belirlenmesi ve sonucuna göre karar verilmesi, ayrıca hükmedilecek tazminata yasal faiz işletilmesi’ gerektiği gerekçesiyle, kaldırılmasına karar verilmiş, kaldırma kararından sonra mahkemece yeniden yapılan yargılamada asıl davanın değer artırım ve ıslah talebi gözetilerek kabulü ile (davacı ... yönünden) dava konusu 177.123,17-TL sürekli işgöremezlik tazminatı, 4.351,52-TL geçici işgöremezlik tazminatı ve 414,16-TL bakıcı
@@ -139,6 +151,8 @@ Somut olayda, birleşen Ankara 11.Asliye Ticaret Mahkemesi’nin 2017/844 Esas n
 yapılmamış olması sonuca etkili görülmemiştir.
 
 ## İstanbul BAM 40. HD 2026/199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200850100)
 
 Davalı vekili cevap dilekçesinde özetle;zamanaşımı def'inde ve eksik belge ile başvuru itirazında bulunduklarını belirterek davanın reddini savunmuştur.İlk derece mahkemesince; davanın kabulü ile;
 3.446,78 TL geçici iş göremezlik tazminatı ile 78.037,19 TL sürekli iş göremezlik tazminatı toplamı 81.483,97 TL'nin 26/01/2016 tarihinden itibaren işleyen yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, karar verilmiştir.Bu karara karşı istinaf kanun yoluna başvuran davalı vekili: müvekkili şirket tarafından istenilen evrakların tamamlanmadan doğrudan başvuru şartı yerine getirilmeden dava açıldığını, müvekkili şirketin sorumluluğunun poliçe limiti ile sınırlı olacağını, geçici maluliyetten kaynaklı maddi tazminat taleplerinin ve buna bağlı olan diğer masrafların müvekkili şirketin herhangi bir sorumluluğu kalmadığını, geçici iş göremezlik tazminatının tedavi teminatı içerisinde değerlendirilmesi gerektiğini, maluliyet tazminatı belirlenirken bilinen ücret, belirlenebilir ücret yoksa asgari ücretin baz alınacağını, emniyet kemeri kullanılmaması nedeniyle müterafik kusur indirimi yapılması gerektiğini, hatır taşıması olduğundan zarar miktarında indirim yapılmasını talep ettiklerini, müvekkili şirketin dava tarihinden itibaren ve yasal faizle sorumlu tutulabileceğini belirtmiştir.6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf

@@ -36,12 +36,16 @@ Yukarıda belirlenen müterafik kusur ve hatır taşıması indiriminin, tespit 
 
 ## İstanbul BAM 8. HD 2018/1219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445706600)
+
 Davalılar, davanın reddine karar verilmesini savunmuşlardır.
 
 Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, ...plaka sayılı motosiklet ile ... plaka sayılı aracın çarpışması sonucunda, 17/07/2017 tarihinde meydana gelen trafik kazasında motosiklette yolcu olarak bulunan davacıların desteği ...'un hayatını kaybettiği, her ne kadar davalı taraf destek ...'un sigortalı motosikletin sürücüsü olduğunu ileri sürmüş iseler de, Çivril Cumhuriyet Başsavcılığınca düzenlenen 2017/1303 nolu iddianameden de anlaşılacağı üzere motosiklet sürücüsünün ... olduğu ve tam kusurlu bulunduğu benimsenmek suretiyle; hükme esas alınan hesap bilirkişi raporundan da anlaşılacağı üzere davacı ...'un nihai ve gerçek zararının 56.685,53-TL, davacı ...'un nihai ve gerçek zararının da 38.292,68-TL bulunduğunun belirlendiği, ancak müteveffanın olay anında kask takmaması ve hatır için taşındığının anlaşılmış olması nedeniyle belirlenen tazminatlardan %25 müterafik kusur ile %15 hatır taşıması indirimi yapılması gerektiği, bu durumda ...'un destekten yoksun kalma tazminat miktarının 22.975,61-TL,...'un destekten yoksun kalma tazminat miktarının da 34.011,32-TL olduğu sonucunda varılarak, ...
 Sigorta A.Ş.'ye yönelik davanın reddine, ...Sigorta A.Ş.'ye yönelik davanın kabulü ile ... için 22.975,61-TL, ... için de 34.011,32-TL destek tazminatının davalı sigorta şirketinden tahsiline karar verilmiş, davalı ... Sigorta A.Ş.vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine itirazı üzerine itiraz reddedilmiş, itiraz hakem heyeti kararına karşı davalı .. Sigorta A.Ş.vekili tarafından istinaf yasa yoluna başvurulmuştur.
 
 ## İstanbul BAM 8. HD 2018/940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479338800)
 
 Davacılar vekili dilekçesi ile; müvekkillerinin murisi ...'ın 15/06/2014 tarihinde davalı ...'ın sevk ve idaresindeki araç ile seyir halindeyken meydana gelen kaza neticesinde vefat ettiğini, tutulan tutanakta davalı ...ın kazanın meydana gelmesine neden olduğunun tespit edildiğini, diğer davalı sigorta şirketinin müvekkiline 70.556,56-TL tazminat ödediğini, ancak yapılan ödemenin zararın tam karşılığı olmadığını, müvekkillerinin babalarını kaybetmekten dolayı acı çektiklerini bu acıyı bir nebze azaltmak için manevi tazminata da hükmedilmesi gerekitğini belirterek, fazlaya ilişkinhakları saklı kalmak kaydıyla şimdilik davacı ... için 5.000,00-TL destekten yoksun kalma tazminatı ile tüm davacılar için ayrı ayrı 20.000,00-TL manevi tazminatın (sigorta şirketinin sadece maddi tazminattan sorumlu olmak üzere) davalılardan tahsiline karar verilmesini talep etmiş, 21/04/2016 tarihli oslah dilekçesi ile maddi tazminata ilişkin talebini 28.359,56-TL'ye yükseltmiştir.
 
@@ -56,6 +60,8 @@ Bu nedenle davacı tarafın istinaf talebinin kabulü ile, vekâlet ücretine il
 Bakırköy 4. Asliye Ticaret Mahkemesi'nin 06/03/2017 tarih ve 2014/1083 E.- 2017/246 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402524400)
 
 Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince 11/09/2015 tarihinde davalı ... şirketi nezdinde trafik sigortalı bulunan ... plaka sayılı aracın sürücüsünün kusuru neticesinde meydana gelen trafik kazasında araç içinde yolcu olarak bulunan davacının yaralanarak %11 oranında malul kaldığı benimsenmek suretiyle hükme esas alınan hesap bilirkişi raporu doğrultusunda davanın kabulü ile 59.227,38 TL maddi tazminatın temerrüt tarihi olan 04/01/2016 tarihinden işleyecek yasal faizi ile davalı ... şirketinden tahsiline karar verilmiş, davalı ... şirketinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine itirazı üzerine itiraz hakem heyetince davalı ... şirketinin hesap bilirkişisi kendilerine tebliğ edilmediğini, maluliyet raporunun yetersiz olduğuna ve vekalet ücretinin hatalı belirlendiğine ilişkin itirazları yerinde görülmemiş ve buna karşılık hatır taşıması indirimi yapılması gerektiğine ilişkin itirazında haklı olduğu sonucuna varılarak bu yöndeki itirazın kabülü ile belirlenen tazminat miktarından %10 oranında hatır taşıması indirimi yapılması gerektiği gerekçesiyle Uyuşmazlık Hakem Heyetinin kararının kaldırılmasına ve başvuru sahibinin talebinin kısmen kabulü ile 55.305 TL
 maddi tazminatın 04/01/2016 tarihinden işleyecek yasal faizi ile birlikte davalı ... şirketinden tahsiline karar verilmiş; itiraz hakem heyeti kararına karşı davalı ... şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.

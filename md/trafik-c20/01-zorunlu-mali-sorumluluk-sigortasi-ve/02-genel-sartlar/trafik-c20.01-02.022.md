@@ -176,6 +176,8 @@ Somut olayda kaza tarihi .. olup, bu tarih .. tarihinde yürürlüğe giren .. M
 
 ## İstanbul BAM 9. HD 2026/917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204135100)
+
 Davacı vekili dava dilekçesi özetle; müvekkili tarafından... numaralı ... poliçesi ile sigortalı olan ... plakalı aracın, 13/05/2020 tarihinde dava dışı 3. şahsa ait ... plakalı araca çarparak hasarlanmasına sebebiyet vermesi nedeniyle 3.şahsa 36.767,01-TL hasar tazminatı ödendiğini, sigortalı araç sürücüsünün firar etmesi nedeniyle ödenen tazminatın davalıdan tahsili talebiyle İstanbul .... İcra Müdürlü -ğü'nün ... E. sayılı dosyası üzerinden ilamsız icra takibi başlatıldığını, davalının haksız itirazı üzerine durduğunu belirterek, itirazın iptali ile takibin devamına, %20'den az olmamak üzere davacı lehine icra inkar tazminatına karar verilmesini talep ve dava etmiştir.Davalı taraf cevap dilekçesi vermemiştir.Mahkemece yapılan yargılama sonucunda, "davanın reddine" karar verilmiştir.
 
 …

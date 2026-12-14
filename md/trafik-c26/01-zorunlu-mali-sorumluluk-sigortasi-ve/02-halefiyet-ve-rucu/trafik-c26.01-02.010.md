@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208361200)
+
 Davacı vekili, 24.08.2021 tarihinde davacı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın, Büyükşehir Belediyesi asfalt çalışması sırasında damperini açık unutarak nizamiye girişindeki levha ve kulübeye zarar verdiğini, aracın malikinin davalı şirket olmayıp dava dışı ... Tur. AŞ ile davalı arasında yıllardır süregelen kira sözleşmesinin taraflarınca haricen öğrenildiğini ve işleten sıfatının bu kapsamda davalı şirkete ait olup kazanın meydana gelmesinde sürücünün %100 oranında kusurlu olduğunu, yapılan eksper sonucunda 46.920,00 TL hasar ödendiğini, halefiyet ilkesi gereğince üçüncü kişiye ödenen tutarın rücu edilebileceğini, sürücünün damperi açık unutarak ağır kusurlu olduğunu, davalı hakkında Ankara 8.
 
 …
@@ -84,6 +86,8 @@ Davalı .. Sigorta A.Ş. vekilinin dava dilekçesine cevap dilekçesinde özetle
 
 ## Ankara BAM 35. HD 2026/476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201225500)
+
 Davacı vekili yargılamanın devamı sırasında HMK’nın 107/2. maddesi uyarınca, başlangıçta müvekkili ... için 10.000,00TL olarak belirttikleri yardımcı kişi / bakıcı giderine ilişkin taleplerini 500.000,00 TL olarak artırılmasına, fazlaya ilişkin ve başkaca sorumlulara karşı her türlü talep ve dava hakları saklı kalmak kaydıyla; 500.000,00TL yardımcı kişi / bakıcı gideri tazminatının kaza tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalıdan tahsili ile müvekkiline ödenmesine karar verilmesini istemiştir.
 
 Davalı vekili cevap dilekçesinde; davacının talep hakkının zamanaşımına uğradığını, tazminat miktarına itiraz edilebilecek sürenin yasada düzenlendiğini, yasada belirtilen 2 yıllık sürenin hak düşürücü süre olması nedeniyle mahkemece re’sen dikkate alınması gerektiğini, davacıya 23.12.2016 tarihinde ödeme yapıldığını, davacının iki yıllık hak düşürücü süre içinde itiraz etmediğini, bu sebeple müvekkili şirketten herhangi bir hak talep edilemeyeceğini ileri sürerek, davanın reddine karar verilmesini talep etmiştir.
@@ -108,6 +112,8 @@ Davalı Sigorta Şirketi vekilinin istinaf başvurusunun KABULÜ İLE; Ankara 3.
 
 ## İstanbul BAM 40. HD 2026/432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206572000)
+
 Davacı vekili dava dilekçesinde özetle; 22/07/2024 tarihinde dava dışı ...'ın borçlu...Kiralamanın maliki olduğu ... plakalı araç ile seyir halindeyken geri manevra yaparak kırmızı ışıkta duraklamakta olan ... plakalı araca çarpması, ardından ön tarafa doğru ilerleyerek yine kırmızı ışıkta duraklamakta olan ... ve ... plakalı araçlara arkadan çarpması neticesinde maddi hasarlı trafik kazası meydana geldiğini, işbu kazanın meydana gelmesinde ... plakalı araç sürücüsü dava dışı sürücü ...'ın asli ve tam kusurlu addedildiğini, kazaya sebebiyet veren aracın müvekkili sigorta şirketi nezdinde zorunlu trafik sigortasının bulunduğunu, trafik sigortası kapsamında müvekkili ...
 
 …
@@ -130,6 +136,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararı
 
 ## İstanbul BAM 9. HD 2026/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195584300)
+
 Buna göre, davacı işleten yönünden rücu hakkı kendi yükümlülüğünü tam olarak yerine getirdiği (hak sahiplerine ödemenin yapıldığı) tarihte doğmakta olup zamanaşımı da bu tarihte işlemeye başlayacaktır. TBK 154. maddesi zamanaşımının kesilmesi durumlarını belirtmiş, ikinci maddede gibi alacaklı dava veya defi yoluyla mahkemeye veya hakeme başvurmuşsa, icra takibinde bulunmuşsa zamanaşımının kesileceğini hüküm altına almıştır. TBK'nın 156. maddesine göre zamanaşımının kesilmesi ile yeni bir süre işlemeye başlar. Bu durumda davacı sigorta şirketi tarafından ödeme tarihinden itibaren iki yıllık süre içinde icra takibi başlatıldığına göre zamanaşımı süresi dolmamıştır.KTK'nın 109/3.maddesinde düzenlenen ceza (uzamış) zamanaşımı, sadece KTK'nın 109/2. maddesi gereğince motorlu araç kazalarından doğan maddi zararların haksız fiil sorumlularından tazmini talebi ile açılan davalar için öngörülmüştür.
 Oysa eldeki dava, haksız fiil faili aleyhine açılan bir tazminat davası olmayıp ... poliçesine dayalı olarak işleten tarafından sigorta şirketi aleyhine açılmış olduğundan KTK'nın 109/3. maddesindeki zamanaşımı hükmünün olaya uygulanması olanağı bulunmamaktadır.Bu nedenle, her ne kadar İlk Derece Mahkemesince somut olaya zamanaşımı bakımından uygulanması gereken 2918 sayılı KTK'nın 109/4. maddesi yerine KTK 109/3 maddesine göre değerlendirme yapılarak zamanaşımı nedeniyle davanın reddine karar verilmiş olması doğru olmamıştır..." gerekçesiyle kararın kaldırılmasına karar verilmiştir.Somut olayda, davacı işleten tarafından Sosyal Güvenlik Kurumu tarafından Bakırköy 31. İş Mahkemesinde 2013/222 Esas numaralı dosyası ile tahsiline karar verilen ilamın ... tarafından Bakırköy 15. icra Müdürlüğünün ... sayılı dosyası ile ilamlı icra takibi başlatıldığını ve tüm alacak miktarı faiz ve fer'ileri ile birlikte 115.626,10 TL olarak 16.12.2013 tarihinde ödeme yapıldığı, davalı aleyhine 16/04/2015 tarihinde 9. İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi başlatmıştır.Rücu davaları; gerçek zararının giderilmesi amacına yönelik olup, zenginleşmeye bir vesile teşkil etmemelidir.
 
@@ -142,6 +150,8 @@ Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkeme
 
 ## İstanbul BAM 9. HD 2026/321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195626000)
+
 Kaza tarihine göre sigortalı araç sürücüsünün ehliyetsiz olması nedeniyle rücu koşulu oluştuğundan sonradan ehliyet alınması rücu hakkını ortadan kaldırmayacaktır. ...Somut olayda davacı sigorta şirketi, karşı aracın onarım ve tamir masrafları için 3. kişiye yaptığı ödemenin, sigortalı araç sürücüsünün ehliyetnameye sahip olmaması nedeniyle rücuen tahsilini talep etmiş olmasına, İlk Derece Mahkemesince hükme esas alınan kusur-hasar bilirkişi raporunda kaza tespit tutanağı, kaza mahalli, araçların çarpma noktası değerlendirilerek, kaza görüntüleri de izlenerek ehliyetsiz olan sigortalı araç sürücüsü ...'ın, 2918 sayılı KTK'nın 36, 53/b-3, 57/a, 57/b-1, 57/b-5 84/h ile Karayolları Trafik Yönetmeliği'nin 157/a-8 maddesinde belirtilen kurallara uymaması nedeniyle asli ve %75 oranında kusurlu olduğunun tespit edilmiş olmasına göre (kaza tespit tutanağında da aynı kuralları ihlalden kusurlu olduğu) kusura; Hasara uğrayan ...
 (...) plakalı aracın fotoğrafları, çarpma noktasına göre hasarlı parçaları (hasarının ön sol köşe kısımlarından olduğu, çarpışmanın şiddeti ile aracın savrulduğu ve hava yastıklarının açılmış olduğu, şase ve mekanik kısımlarından da hasarının olduğu görüldüğü) açıklanarak onarımı yapan firma tarafından düzenlenen fatura incelenerek ve kaza ile uyumu da denetlenerek, aracın hasarlı parçaları dikkate alınarak konusunda uzman bilirkişi tarafından ayrıntılı, gerekçeli, denetime elverişli olarak hazırlandığı anlaşıldığına hasara ilişkin istinaf başvurusu yerinde görülmemiştir. İlk Derece Mahkemesince rücu edilecek maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir isabetsizlik bulunmamaktadır.Davacı tarafından talep edilen alacak likit (muayyen, belirli) olmayıp, gerçek zararın ve varsa miktarının tespitinin saptanması, yargılama ve bilirkişi incelemesi yaptırılmasını gerektirmektedir. Bu nedenle, icra inkar tazminatı talebinin reddine karar verilmesinde isabetsizlik bulunmamaktadır.Ödeme emrinde ve dava dilekçesinde avans faizi talep edilmiştir.Kazaya sebebiyet veren... plakalı aracın maliki olan davalı sigortalı tacirdir.
 
@@ -150,6 +160,8 @@ Kaza tarihine göre sigortalı araç sürücüsünün ehliyetsiz olması nedeniy
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2026/204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202778400)
 
 Davacı vekili dava dilekçesinde özetle; Çorum İl Jandarma Komutanlığı emrinde görevli ... ve Uzm. ...'ın ve ...’in 30/04/2015 tarihinde Sungurlu Cumhuriyet Başsavcılığı'nın talebi üzerine Balıkesir L Tipi Kapalı Cezaevinde bulunan bir hükümlüyü teşhis hususunda görevlendirildiklerini, teşhis işlemi sonrası dönüş yolunda .... AŞ'ye ait ... plakalı otobüsün yaptığı kazada yaralandıklarını, adı geçen personellere 2330 sayılı Nakdi Tazminat Komisyonu Kanunu'na göre toplam 7.893 TL nakdi tazminat ödendiğini, müştereken ve müteselsilen davalıların sorumlu olduğunu, zarar görene ödenen 7.893 TL'nin davalılardan faizi ile birlikte müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -191,6 +203,8 @@ Davalı sürücü, 2918 sayılı KTK’nin 95/2. maddesi uyarınca davacı sigor
 Bu durumda, incelenen mahkeme kararı hukuka uygun olduğun ve ileri sürülen istinaf sebepleri yerinde bulunmadığından istinaf başvurularının esastan reddine karar vermek gerekmiştir.
 
 ## Ankara BAM 21. HD 2026/116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195603400)
 
 Davacı vekili dava dilekçesinde özetle; ... plaka sayılı aracın ... adına kayıtlı olup, davacı şirket nezdinde kasko sigortası yapıldığını, 02/10/2020 tarihinde Ankara-Niğde Otoyolu üzerinde ...'nin sevk ve idaresinde bulunan ... plaka sayılı aracın Ankara içine yaklaşık 22 km. kala sol şerit üzerinde daha önceden ölen ve sol şeritte duran hayvana (köpeğe) çarparak yolun sağ tarafında bulunan emniyet şeridinde durması neticesinde tek taraflı maddi hasarlı trafik kazası meydana geldiğini, kaza nedeniyle sigortalı araçta meydana gelen hasarın davacı tarafça ödendiğini ve davacının sigortalının haklarına halef olduğunu, kaza tutanağından anlaşılacağı üzere kazanın oluşumunda, yolun yapım ve bakımından sorumlu kurum kuruluşun (davalı ...
 

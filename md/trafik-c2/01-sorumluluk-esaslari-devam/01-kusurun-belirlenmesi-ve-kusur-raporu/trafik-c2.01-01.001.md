@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858621900)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin murisi ...’nun kullandığı aracın davalıların sürücüsü, işleteni ve zorunlu malî sorumluluk sigortacısı olduğu araca çarpması şeklinde gerçekleşen 27.11.2000 tarihli trafik kazasında müvekkillerinin murisinin hayatını kaybettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak şartıyla, asıl davada; her bir davacı için ayrı ayrı 250TL maddi, davacı ... için 8.000TL, diğer davacılar için ayrı ayrı 3.500TL manevi tazminat ile 4.000TL araç hasar bedeli, birleştirilen davada ise davacılar ... için 44.000TL, ... için 9.000TL ve ... için 2.000TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Davalılar ... ile...Turkey Arıtma İnş. San. ve Tic. A.Ş. vekillerinin temyi
 
 ## Yargıtay HGK 2021/1220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717207600)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait, davalıya kasko sigortalı aracın karıştığı trafik kazası sonucu hasarlandığını, başvuruya rağmen davalı ... şirketince ödeme yapılmadığını ileri sürerek fazlaya ilişkin haklar saklı kalmak kaydıyla 8.000TL hasar bedelinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -55,6 +59,8 @@ Eş söyleyiş ile; somut olayda ispat yükünü yer değiştirecek bir durum bu
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686745900)
 
 Davacı vekili dava dilekçesinde; davalıların işleteni ve sürücüsü olduğu aracın müvekkilinin aracına çarptığını, kazanın tamamen davalı sürücünün kusurundan kaynaklandığını, müvekkilinin aracında oluşan 11.912TL hasar bedelinin kasko sigortasınca karşılandığını, 02.01.2012 tarihinde trafiğe çıkan aracın 31.08.2012 tarihinde yaşanan kaza sebebiyle değer kaybına uğradığını ileri sürerek 10.000TL değer kaybının olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -74,6 +80,8 @@ Ancak mahkemece teknik incelemeyi içeren bilirkişi raporuna neden itibar edilm
 Davalılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2020/850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638473500)
 
 Davacı vekili 21.08.2009 harç tarihli dava dilekçesinde; müvekkilinin sevk ve idaresindeki motosiklet ile davalının işleteni/sürücüsü olduğu aracın çarpışması sonucu kalça ve bacak kısmından yaralandığını, kazanın davalının kusurundan kaynaklandığını, kazadan önce bir otelde bar kaptanı olarak çalışan müvekkilinin tedavi süresi boyunca çalışamadığını ve yapılan ameliyatlara rağmen yürüyememesi nedeniyle işini kaybettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00TL manevi tazminat ve 1.500,00TL tamir bedeli ile 8.000,00TL gelir kaybı olmak üzere toplam 9.500,00TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -100,6 +108,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2019/755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520427600)
+
 Davalılar vekilleri, davanın reddini savunmuştur.
 
 Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna göre davanın kısmen kabulü ile, davacı eş ve çocuklar için 5.000'er TL, davacı anne baba için 2.000'er TL, davacı kardeşler için 1.000'er TL manevi tazminat ile, davacı eş için 189.643,49 TL, davacı ... için 1.603,16 TL, Davacı ... için 6.328,91 TL, davacı baba ... için 19.958,59 TL, davacı anne ... için 24.281,64 TL maddi tazminatın davalılardan tahsiline karar verilmiş; hüküm, davalılar ... ve Altuntaş Ltd.Şti. vekili ve davalı ...Ş. vekili tarafından temyiz edilmiştir.
@@ -117,6 +127,8 @@ Yargısal uygulamada; ceza davası açılan hâllerde, ceza davasında alınan k
 SONUÇ: Davalılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512379500)
 
 Davalı vekili, kazanın münhasıran alkolün etkisiyle meydana geldiğini ve hasarın teminat dışı kaldığını belirterek davanın reddini savunmuştur.
 
@@ -138,6 +150,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2019/26 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498621600)
+
 Davalı vekili, davalının gemi bloğu taşıma işinin özel bir taşıma olduğundan Toplu Ulaşım Hizmetleri Müdürlüğünden gerekli izinlerin alındığını, ilgili birimlere gerekli bildirmlerin yapıldığını, olay günü araca eskort eşlik ettiğini, eskort görevlisinin trafik güvenliği açısından yolu kestiğini ve karşıdan gelen......plakalı araç sürücüsünü uyurmasına rağmen, araç sürücüsünün uyarıları dikkate almayarak yoluna devam ettiğ ve taşınan yükün uç kısmına çarptığını, olayda davalıya yükletilecek kusurun bulunmadığından haksız açılan davanın reddi gerektiğini savunmuştur.
 
 Mahkemece; tüm dosya kapsamından davalı şirkete ait aracın gemi bloğu gibi özel bir yükün taşınması için gerekli izin alınmış olmakla birlikte özel işaret, sinyal ve uyarıcı cihazlarla yeterli tedbir almadığından bahisle davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
@@ -157,6 +171,8 @@ Kaza tespit tutanağında Billur Sokak’tan Tersaneler istikametine gitmekte ol
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3’üncü maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429’uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2015/1495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115623400)
 
 Davalı S.. J..
 

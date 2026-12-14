@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2024/1149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078287500)
+
 Davacı vekili, 30.09.2013 tarihinde davacı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı olan ... plakalı aracın ehliyetsiz olan dava dışı sürücü ...’ın idaresinde iken meydana gelen kazada, araçta yolcu olarak bulunan ...’ün yaralandığını, adı geçenin Konya Eğitim ve Araştırma Hastanesinden almış olduğu 22.05.2014 tarihli Engelli Sağlık Kurulu raporu uyarınca yaptığı başvuru üzerine 27.08.2014 tarihinde 39.279,00 TL tazminat ödendiğini ve ödenen tazminatın rücuen davalıdan tahsili için Konya 1. Asliye Hukuk Mahkemesinin 2015/463 Esas, 2016/453 Karar sayılı davasının açıldığını, icranın devam ettiğini, zarar gören ... tarafından maluliyet oranının daha yüksek olduğu ve tazminatın düşük olduğu gerekçesiyle İstanbul 18.
 
 …
@@ -42,6 +44,8 @@ Davacı vekili ve davalı vekilinin istinaf başvurusunun kabulü ile; ilk derec
 
 ## İstanbul BAM 40. HD 2024/1106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064476200)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: Davalı ... Sigorta AŞ'ye Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı dava dışı ...'na ait ... plakalı otomobilin karıştığı trafik kazasında, davacı ... 'in yaralandığı konusunda uyuşmazlık bulunmamaktadır. Somut olayda tartışılması gereken hukuki sorun, davalı ... Sigorta AŞ tarafından davacılara ödenen tazminatların yetersiz olup olmadığına ilişkindir.
 Hükme esas alınan aktüerya hesap uzmanı bilirkişi tarafından düzenlenen raporda ise; davalı sigorta şirketi tarafından henüz dava açılmadan önce bedensel yaralanmadan kaynaklanan maddi tazminata ilişkin paranın ödendiği tarihteki veriler kullanılarak hesaplanan davacının geçici ve sürekli sakatlığından kaynaklanan maddi zararının toplam tutarının, sigorta şirketinin ödediği tarih itibarıyla 56.886,81 TL olduğu; ödeme tarihindeki sürekli sakatlıktan kaynaklanan maddi zararı %80 oranında karşılanan davacıya yapılan sürekli sakatlık tazminatı ödemesinin yetersiz olduğu kanısına varıldığı; gelirinin asgari ücret düzeyinde olduğu kabul edilen ve olası yaşam süresi TRH 2010 Yaşam Tablosuna göre belirlenen davacının sürekli sakatlıktan kaynaklanan zararının, işleyecek (bilinmeyen) devre bakımından her yıl için gelirin %10 artırılıp %10 iskonto edilmesi esasına dayanan progressive rant yöntemi kullanılarak hesaplandığı, böylece davacının geçici iş göremezlikten ve sürekli sakatlıktan kaynaklanan zararının Kanuna ve Yargıtay'ın süreklilik gösterilen kararlarına uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut
 olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan aktüerya uzmanı bilirkişinin raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı kabul edilmiş;
@@ -58,6 +62,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ v
 
 ## İstanbul BAM 9. HD 2024/1098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052798600)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -72,6 +78,8 @@ Davalı trafik sigortacısı, sadece doğrudan zararlardan sorumlu olup dolaylı
 A- Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2024/1089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075859100)
 
 Davacı sigorta şirketi vekili, 16/10/2017 tarihinde davalı şirkete ait olup davacı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın dava dışı sürücü ... idaresinde iken yaya ...’na çarparak ölümüne sebebiyet verdiğini, müteveffanın bir kısım mirasçıları tarafından Ankara Batı Asliye Ticaret Mahkemesinde 2019/204 Esas sayılı dosyası ile maddi ve manevi tazminat davası açıldığını, yargılamanın devamı sırasında 06.09.2019 tarihli ibraname ve sulh protokolünün imzalandığını ve protokol uyarınca davacı sigorta şirket tarafından davacılara zorunlu mali sorumluluk sigortası kapsamında 28.000,00 TL destekten yoksun kalma tazminatı, 3.360,00-TL vekalet ücreti, 100,00-TL. yargılama gideri ve 2.700,00-TL icra vekalet ücreti olmak üzere toplam 34.160,00-TL ödeme yapıldığını, ceza soruşturmasında alınan bilirkişi raporunda davalı şirkete ait aracı kullanan sürücü ...'in olayda alt düzeyde tali kusurlu olduğunun belirtildiğini, kazanın akabinde emniyet güçlerini beklemeden olay yerinden ayrıldığının sabit olduğunu, Genel Şartlar’ın B-4-f maddesi uyarınca sigorta ettirene rücu hakkının bulunduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla,
 kazada vefat eden ... mirasçılarına zorunlu mali sorumluluk sigortası kapsamında destekten yoksun kalma tazminatı ve fer’ileri olarak ödenen toplam 34.160,00 TL’nin ödeme tarihlerinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
@@ -98,6 +106,8 @@ Davacı vekilinin istinaf başvurularının kabulü ile; ilk derece mahkemesi ka
 
 ## İstanbul BAM 9. HD 2024/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048941800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -114,6 +124,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A-Davalı vekilinin istina
 
 ## Kayseri BAM 3. HD 2024/1047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042375600)
+
 01/06/2015 tarihinde yeni Genel Şartların yürürlüğe girmesiyle birlikte, 01/06/2015 tarihinden sonra meydana gelen ve 01/06/2015 tarihinden sonra düzenlenmiş olan poliçelerde PMF 1931 yaşam tablosu ve %10 artırım %10 iskonto yönteminden vazgeçilerek poliçelerin eki niteliğindeki genel şartlar gereğince tazminat hesabında TRH - 2010 yaşam tablosu ve 1,8 Teknik Faiz yöntemi kullanılmaya başlanıldı. Anayasa Mahkemesi’nin 17/07/2020 tarih 2019/40 Esas 2020/40 Karar sayılı kararıyla 2918 sayılı KTK’nın 90. ve 92. maddelerinde “genel şartlara” atıf yapan cümlelerin iptaline karar verilmiş ve bu karar 09/10/2020 tarihli Resmi Gazetede yayımlanarak yürürlüğe girmiş olmasıyla birlikte, Yargıtay 17. Hukuk Dairesince zarar görenlerin cismani zarar ve destekten yoksun kalma tazminatı alacağının hesaplanmasında TRH 2010 ve %10 artırım %10 iskonto yöntemi benimsenmiş olup TRH 2010 yaşam tablosunun uygulamasından vazgeçilmemiştir. (Yargıtay 17.HD.’nin 2019/5206 E. 2020/8874 K.
 22/12/2020 tarihli ilamı)Somut olayda, davacının cismani zarardan doğan tazminatında hükme esas alınan aktüerya bilirkişisi raporunda TRH 2010 yaşam tablosu ve %10 artırım %10 iskonto yöntemi esas alınmak suretiyle hesaplanmış olduğu anlaşılmakla;19/06/2021 tarihinde 31516 sayılı RG'de aynı gün yürürlüğe giren 7327 kanun numaralı "İCRA VE İFLAS KANUNU İLE BAZI KANUNULARDA DEĞİŞİKLİK YAPILMASINA DAİR KANUN'un;
 
@@ -125,6 +137,8 @@ görülmesi için dosyanın kararı veren mahkemeye iadesi gerektiği sonuç ve 
 1-) Davalının istinaf başvurusunun KABULÜ İLE; 6100 sayılı HMK'nın 353/1-a/6. maddesi gereğince Kayseri 2. Asliye Ticaret Mahkemesinin 2021/345 Esas, 2023/265 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2024/940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042378500)
 
 Dava, trafik kazasından kaynaklanan yaralanma nedeniyle geçici ve sürekli iş göremezlik tazminatı ile bakıcı gideri tazminatı istemine ilişkindir.
 
@@ -160,6 +174,8 @@ Dava; trafik kazası nedeniyle cismani zarardan kaynaklanan maddi tazminat istem
 Haksız fiilden doğan tazminat alacaklarında kural olarak sigorta şirketi dışındaki için faiz başlangıcı olay tarihidir. Sigorta şirketi yönünden 2918 sayılı KTK 99/1 maddesi ve Karayolları Zorunlu Mali Mesuliyet Sigortası Genel Şartları B.2 maddesi gereği, sigorta şirketine usulüne uygun başvuru yapılıp 8 iş günü içinde ödeme yapılmazsa temerrüt tarihinden, doğrudan dava açılmışsa dava tarihinden itibaren faiz işletilmesi gerekmektedir. Hükmedilen maddi tazminatın tamamı için işleten ve sürücü yönünden olay tarihi, davadan evvel müracaat edilmemiş ise sigorta şirketi yönünden dava tarihinden itibaren faiz yürütülmesi gerekmekte olup mahkemenin bu husustaki takdirinde isabetsizlik bulunmadığından davalı ......Ltd .Şti ve Allianz Sigorta A.Ş vekilinin istinaf isteminin reddi gerekmiştir.
 
 ## İstanbul BAM 9. HD 2024/841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040611500)
 
 Bu nedenle iptal kararı gereğince tazminat hesaplarında Zorunlu Mali Sorumluluk Sigortası Genel Şartları ve Ekleri uygulanmayacağından bu yöne değinen istinaf talebi yerinde görülmemiştir. Yargıtay 17. Hukuk Dairesi genel şartlar değişikliğinden önce ve halen yürürlükte bulunan KTK'nın 98.maddesinin kapsamının belirlenmesi bakımından vermiş olduğu 27/03/2014 tarih, 2013/ 4616 E. ve 2014/4465 K. sayılı kararında; "2918 sayılı Yasa'nın 98. maddesi kapsamında kalan tedavi giderlerinden Sosyal Güvenlik Kurumu, yasa kapsamı dışında kalan bakıcı veya tedaviye bağlı sair giderlerden varsa trafik şirketi yoksa ... ve her iki halde de diğer haksız fiil sorumlularının (işleten ve sürücü gibi) sorumlulukları devam edecektir" yönünde; 14/10/2014 tarih, 2014/ 16455 E. ve 2014/13330 K. sayılı kararında ise "Geçici iş göremezlik zararı bedeni zarar teminatı ile Zorunlu Mali Sorumluluk Sigorta poliçesi kapsamında olup, 6111 sayılı yasa uyarınca tedavi gideri kapsamında değerlendirilemez" yönünde karar vermiştir. Bu nedenle davalı vekilinin geçici iş göremezlik tazminatının teminat dışı olduğuna ilişkin istinaf talebi yerinde görülmemiştir. (Benzer yönde Yargıtay 4.
 Hukuk Dairesinin 2021/5305 E. ve 2021/7685 K. sayılı kararı) Mahkemece alınan 04/04/2021 tarihli aktüer rapor davalı vekiline 19/04/2021 tarihinde tebliğ edilmiş, davalı vekili itiraz ve beyan dilekçesini 12/05/2021 tarihinde dosyaya ibraz etmiştir. 6100 sayılı HMK'nın 281. maddesinde tarafların, bilirkişi raporunun, kendilerine tebliği tarihinden itibaren iki hafta içinde, raporda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını, belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilecekleri düzenlenmiştir. Bu düzenleme gereğince usulüne uygun biçimde raporun tebliği üzerine, rapora itiraz hakkı bulunan tarafların bu haklarını kullanmamış olması halinde karşı taraf lehine usuli kazanılmış hak oluşacaktır.

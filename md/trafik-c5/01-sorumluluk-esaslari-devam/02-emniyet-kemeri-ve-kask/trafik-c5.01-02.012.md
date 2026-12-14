@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/89 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190705100)
+
 Davalı Sultanbeyli Belediyesi cevap dilekçesini özetle;Dava konusu trafik kazasına neden olan aracın müvekkil kuruma ait olmadığını, söz konusu aracın sahibi ... Şti adına olduğunu,
 
 ...
@@ -36,6 +38,8 @@ Poliçesi kapsamında maddi ve manevi tazminattan sorumlu olduğunu belirterek; 
 Davacılar vekili, davalı ... A.Ş. vekili, davalı .... Şti. vekili, davalı Sultanbeyli Belediye Başkanlığı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2026/37 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187738300)
 
 Davalı Ulaşımpark Ulaştırma Hizmetleri Tic.
 
@@ -65,6 +69,8 @@ Davacı vekili ile davalı ...Limited Şirketi vekilinin yukarıda esas ve karar
 
 ## İstanbul BAM 9. HD 2025/2193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188455200)
+
 Mahkemece yapılan yargılama sonucunda; "Asıl davada; Davacı ölü ... ...'ın davalılar aleyhine açtığı ve mirasçıları tarafından yürütülen maluliyet ile ilgili maddi tazminata ilişkin davanın kısmen kabulüne; Birleşen Bakırköy 4.Asliye Ticaret Mahkemesi'nin 2021/77 Esas sayılı dosyasında; Davacı ... ...'ın açtığı maddi ve manevi tazminat davasının ilk ıslah edilmiş hali ile kısmen kabul kısmen reddine; Birleşen Bakırköy 6.Asliye Ticaret Mahkemesi'nin 2021/958 Esas sayılı dosyasında; Davacı ... ... ...'ın açtığı maddi ve manevi tazminat davasının ıslah edilmiş hali ile kısmen kabul kısmen reddine ..." karar verilmiştir. Bu karara karşı davalılardan ..., ... vekili ve ...
 
 …
@@ -91,6 +97,8 @@ Dava, kasko sigorta poliçesinden kaynaklanan tazminat istemine ilişkindir.
 Kabule göre de; davacı ile davalı arasında kasko sigorta poliçesi kapsamında zararın talep edilmiş olmasına, trafik kazasından dolayı buna yönelik uyuşmazlık da olmadığı biçimde davacı tarafın tam kusuru da olsa ortaya çıkan zararının kasko sigorta poliçesi kapsamında kalmasına, ancak davalı tarafın olay yerinden terk ve alkollü araç sürmek nedeniyle teminat dışı halin bulunduğu itirazında bulunmuş olması nedeniyle bu yönde herhangi bir inceleme, araştırma ve gerekçelendirme yapılmadan karar verilmesi hatalı olmakla, taraf iddia ve savunmalarına göre tüm delilleri toplanıp iddiaları üzerinde durulup karar yerinde tartışılarak, bu kapsamda araç üzerinde banka alacağından dolayı rehin bulunduğu itirazı üzerinde de durularak sonucuna göre karar verilmesi gerekirken, görevsiz mahkemece esas yönünden de somut olayda önemi olmayan davacının tamamen kusurlu olduğundan bahisle davanın reddine karar verilmesi usul ve yasaya da aykırı olduğundan eleştiri konusu yapılmakla yetinilmesi gerekmiştir.
 
 ## İstanbul BAM 9. HD 2025/2135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183454300)
 
 Dava; maddi hasarlı trafik kazası nedeniyle bakiye değer kaybının tahsiline dair maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -121,6 +129,8 @@ Kasko Poliçesi ihtiyari teminat limitinin aşıldığı itirazı bakımından y
 
 ## Kayseri BAM 3. HD 2025/1989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182316800)
+
 Davalı vekilinin cevap dilekçesinden özetle; davanın zaman aşımı süresinin geçmiş olması ve belirsiz alacak davası olarak açılmasından dolayı düşmesinin gerektiğini, müvekkili şirket tarafından davacı hesabına 25/01/2023 tarihinde 1.489,55 TL değer kaybı bedelinin ödendiğini, müvekkili şirketin sorumluluğunun sigortalısının kusuru ve bakiye poliçe limiti ile sınırlı olduğunu, teminat kapsamında değerlendirilmesinin gerektiğini, davacının başkaca hak ve alacağının kalmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -142,6 +152,8 @@ Değer kaybı, aracın trafik kazası sonucu hasarlanıp, onarılmasından sonra
 
 ## İstanbul BAM 9. HD 2025/1975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183454400)
+
 Sigorta şirketine yasal koşullar dahilinde başvuru yapılmış olup davanın bu yönüyle reddedildiği gerekçesi hukuka aykırı olduğunu, dava şartı arabuluculuk İMMS kapsamında zorunlu dava şartı değildir.yukarıda verilen Yargıtay kararından görüleceği üzere dava öncesinde ZMMS poliçesi kapsamında dahi arabuluculuk dava şartı olarak kabul edilmediğini, halbuki mevcut uyuşmazlık konusu İMM kapsamında kalıp dava şartı arabuluculuk yokluğundan davanın usulden reddi kararı hukuken mümkün olmadığını, bu karardan çıkarılacak diğer bir sonuç ise davalı sigorta şirketinin rizikodan haberdar olması durumu olduğunu, işbu dava konusu uyuşmazlık da aynı şekilde davalı sigorta şirketine bildirildiğini ve bu hususta herhangi bir ödeme yapılmadığından işbu dava ikame edildiğini, yani sigorta şirketinin haberdar olduğu bir hususta bizzat ödeme yapmadıkları halde bir kez daha arabuluculuk yoluna başvurulmuş olması hiçbir hak ve menfaat sağlamayacağını, manevi tazminat davaları genel itibariyle dava şartı arabuluculuk kapsamında bulunmadığını belirterek istinaf yasa yoluna başvurmuştur.
 HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonucunda:Dava, yaralamalı trafik kazası nedeniyle ...plakalı aracın İMMS poliçesini düzenleyen davalı sigorta şirketinden manevi tazminat istemine dayanmaktadır. Hukuk uyuşmazlıklarının arabuluculuk yöntemi ile çözülmesi ihtiyari olmakla birlikte, 6325 sayılı Kanun'a, 06/12/2018 tarihli ve 7155 sayılı Kanun ile 18/A maddesi eklenerek, mahkemelerin iş yükünün azaltılması için bazı tür uyuşmazlıklar için mahkemeye başvurmadan önce bir dava şartı olarak “zorunlu arabuluculuk” şartı getirilmiştir. Bu minvalde olmak üzere 7155 sayılı Kanun ile 6102 sayılı Türk Ticaret Kanunu'na eklenen ve 01/01/2019 tarihinde yürürlüğe giren 5/A maddesi ile bu kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak düzenlenmiştir.
 
@@ -153,6 +165,8 @@ KTK'nın 97. maddesi ile getirilen bu başvuru koşulu HMK’nın dava şartlar�
 Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1964 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191807400)
 
 Davacı vekili dava dilekçesinde özetle; davacıya ait ... plakalı aracın davalı sigorta şirketi tarafından kasko sigorta poliçesi ile sigortalandığını, ... plakalı sigortalı aracın 19/12/2020 tarihinde karıştığı trafik kazasında meydana gelen hasarın kasko sigortacısı olan davalı tarafından ödenmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 10,00 TL'nin temerrüt tarihinden itibaren işleyecek avansı faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesini talep ve dava etmiştir.
 

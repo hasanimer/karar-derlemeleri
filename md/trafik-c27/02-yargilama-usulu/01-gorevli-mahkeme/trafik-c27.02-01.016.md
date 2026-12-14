@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765008400)
+
 İlk Derece Mahkemesince görev itirazının reddine ilişkin kararın yerinde olmadığını, davacı şirketin dava dışı kazalı için özel sağlık sigortası kapsamında sarf ettiğini, iddia ettiği tedavi giderlerinin müvekkil kurumdan talep edileceğini, kabulü durumunda dosyada düzenlenen bilirkişi hesap raporu denetime elverişli olmadığını, SUT hükümleri açısından bir inceleme ve hesaplama yapılmadığını, bu raporun hükme esas alınamayacağını, 5502 sayılı Yasanın 36. maddesi ve 492 sayılı Yasanın 13/j maddesi uyarınca, müvekkil kurum harçtan muaf olduğunu, davacı yararına hüküm altına alınan avukatlık ücreti ve yargılama giderleri hatalı hesaplanmış olduğunu belirterek istinaf yasa yoluna başvurmuştur.Dava, trafik kazası nedeniyle davacı sigorta şirketi tarafından dava dışı sigortalısının tedavi giderleri için yaptığı ödemelerin davalıdan tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 Dosya kapsamına göre, dava dışı ... ve ... davacı sigorta şirketi nezdinde, 05/03/2014-15 tarihleri arasını kapsar şekilde Sağlık Sigorta Poliçesi ile sigortalı oldukları, 12/07/2015 tarihinde gerçekleşen trafik kazasında yaralandıkları, tedavi giderlerini poliçe kapsamında ödemesini yapan davacı sigorta şirketinin rücu için eldeki davayı açtığı anlaşılmıştır. Trafik kazası nedeniyle sağlık hizmet sunucularınca verilen tedavi hizmet bedellerinin tamamının Sosyal Güvenlik Kurumu tarafından karşılanması esasının getirilmesi amacıyla, 25.02.2011 tarihinde yürürlüğe giren 6111 sayılı kanunun 59. maddesi ile 2918 sayılı Karayolları Trafik Kanunu'nun 98. maddesi değiştirilmiş, anılan değişiklik ile, trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmi ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesinin olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanacağı kararlaştırılmıştır.
 
@@ -29,6 +31,8 @@ Dosya kapsamına göre, dava dışı ... ve ... davacı sigorta şirketi nezdind
 Mahkemelerin görevi, 6100 sayılı Hukuk Muhakemeleri Kanununun 1. maddesinde belirtildiği gibi ancak kanunla düzenlenir ve kamu düzenindendir. Taraflar arasındaki uyuşmazlıkta görevli mahkeme Asliye Hukuk Mahkemesi olduğu nedenle davalı vekilinin göreve ilişkin itirazı yerinde görülmemiştir. Danıştay Onuncu Dairesinin 2010/6584 Esas sayılı dosyasından verdiği karar gereği, 05.11.2011 tarih ve 28106 sayılı Resmî Gazete'de yayımlanan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ'de yer alan trafik kazası tedavi giderlerine yönelik Sağlık Uygulama Tebliği'ne ilişkin uygulamanın yürütmesi durdurulmuş olup, SGK'nın sorumlu olduğu tedavi giderlerinin belirlenmesinde SUT hükümlerinin uygulanması söz konusu olmayacaktır (Yargıtay 17. Hukuk Dairesi'nin 2019/5486 Esas 2020/8961 Karar sayılı kararı). Kabul edilen dava değeri üzerinden davacı yararına hüküm altına alınan avukatlık ücreti ve yargılama giderlerinde hata bulunmadığından bu yöndeki istinaf talebi yerinde değildir.
 
 ## İstanbul BAM 9. HD 2022/717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752611300)
 
 Davacı vekili dava dilekçesinde özetle; davalı sürücünün park ettiği aracın kendi kendine geri geri gelerek davacının yaralanmasına neden olduğunu, davalının olayda asli kusurlu olduğunu, davacının kalıcı sakatlığı nedeniyle günlük yaşamında zorlandığını, davalıların tedavi ve iyileşme giderlerinden sorumlu olduğunu, kazayı yapan ... plakalı kamyonetin kaza tarihi itibariyle geçerli ... numaralı trafik sigortası ile davalı sigorta şirketine sigortalı bulunduğunu belirtmiş, HMKnun 107.maddesi gereğince fazlaya ilişkin hakları saklı kalmak üzere şimdilik 1.000,00 TL maddi ve 10.000,00 TL manevi tazminat davasının kabulünü talep etmiştir.
 
@@ -44,6 +48,8 @@ Yasa’nın 85/3'ncü maddesinin açık hükmü karşısında mekanik sistemin b
 “Görevsizlik veya yetkisizlik kararından sonra davaya bir başka mahkemede devam edilmesi halinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik veya yetkisizlik kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkum eder.” hükmünü içermektedir.Yukarıdaki düzenleme hiç kuşkusuz adli yargı yerinde görülecek davalarda ve adli mahkemeler arasındaki görevsizlik kararlarında uygulanmalıdır. Açıklanan maddede “davaya bir başka mahkemede devam edilmesi" hali düzenlenmiştir.Somut uyuşmazlıkta, İstanbul Anadolu 2. Asliye Hukuk Mahkemesi 2013/368 Esas sayılı dosyasında görülmekte olan davada verilen görevsizlik kararı üzerine, davaya bakan görevli ve yetkili İstanbul Anadolu 6. Asliye Ticaret Mahkemesince, İstanbul Anadolu 2.
 
 ## Ankara BAM 35. HD 2022/396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829161200)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinden ... ...'ün kızı, diğerlerinin kardeşi olan ...'ün, 04/02/2018 tarihinde sürücü davalı ...'ın sevk ve idaresindeki, üzerinde... ibareleri olan davalı ... adına kayıtlı ... plaka sayılı otobüs içerisinde seyir halinde iken, araç sürücüsünün direksiyon hakimiyetini kaybetmesi sonucunda meydana gelen trafik kazasında vefat ettiğini, ...'ün destek verdiği kişiler olarak geriye davacı babası ... ve annesi ...'ün kaldığını, müteveffanın vefat etmeden önce ... Fizyoterapi ve Rehabilitasyon Bölümü 1. sınıf öğrencisi olduğunu, müvekkillerinin destekten yoksun kalma tazminatının, Zorunlu Mali Sorumluluk Poliçesinde bulunan teminattan karşılanması için davalı ... ... Sigorta AŞ.'ye başvuruda bulunulduğunu, sigorta şirketinin ödeme yapmadığını, müteveffa ile davacı kız kardeşi ...'ün yolcu taşıma biletini davalılardan ...
 
@@ -66,6 +72,8 @@ Davalı ... Sigorta AŞ. vekili ile davalılar ... ve ... Kooperatifi vekilinin 
 
 ## İstanbul BAM 8. HD 2022/296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736568400)
+
 Makine Mühendisinden oluşan heyetin sunmuş olduğu raporda müteveffanın yüzde 60 oranında kusurlu olduğu belirtilmiş, raporlar arasındaki çelişki ve itirazlar tamamen giderilmeden müteveffanın yüzde 70 oranında kusurlu olduğuna ilişkin rapora itibar edilerek hüküm kurulmasının hukuka aykırı olduğu, yine hukukçu bilirkişi atanması ile ilgili taleplerinin kabul edilmemesinin de hatalı olduğu, hususlarına ilişkindir. Davalı ... vekilinin istinaf nedenleri; Davacılar tarafından usule aykırı olarak görevli olmayan yerde Bakırköy 2. Asliye Ticaret Mahkemesinde açılan bu dava hakkında görevsizlik kararı verilmesi gerekirken görevsiz mahkemede yargılamaya devamla hüküm kurulmasının hatalı olduğu, mahkemece toplam 35.000,00 TL manevi tazminata hükmedilmesine ve reddolunan kısımlar 200.000. - 35.000. — 165.000,00 TL üzerinden vekalet ücretine hükmedilmesi gerekirken 4.200.-TL olarak eksik hükmetmesinin hatalı olduğu, ölen asli kusurlu olmasına rağmen aleyhine maddi ve manevi tazminata hükmedilmesinin mağduriyetine sebep olacağı, hususlarına ilişkindir. İstinaf edenlerin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;
 Dava, trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir. 05/05/2013 tarihinde davalı ...'ın sevk ve idaresindeki diğer davalının maliki olduğu, davalı sigorta şirketinin trafik sigortası ile sigortalı ... plakalı araç ile ...'e çarparak ölümüne sebebiyet verdiği, meydana gelen olayla ilgili olarak davacıların destekten yoksun kalma tazminatı ve manevi tazminat istemi ile kusurlu olduğunu ileri sürdükleri aracın sürücü, maliki ve sigortacı aleyhine bu davayı açtıkları anlaşılmıştır.
 
@@ -74,6 +82,8 @@ Dava, trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazmi
 HÜKÜM/ Gerekçe uyarınca; 1-)Usul ve yasaya uygun olan Bakırköy 2. Asliye Ticaret Mahkemesi'nin 12/09/2019 tarih ve 2015/304 Esas 2019/899 karar sayılı kararına yönelik davacılar vekili ile davalı ... vekilinin istinaf başvurularının HMK'nın 353/1-b/1 maddesi hükmü uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736866600)
 
 Dosya kapsamından 22.04.2013 tarihinde davalı sürücü ...'nın sevk ve idaresindeki ... plaka sayılı otobüsle, davalı ...'na ait öğrenci servisi olarak kullanılan sürücü ...'ın sevk ve idaresindeki belediye otobüsünden inip bu otobüsün önünden karşıya geçmeye çalışan davacı yaya ...'e çarpması neticesi yaralanmalı trafik kazası meydana geldiği anlaşılmıştır. Mahkemece ... Esas sayılı dosya üzerinden yapılan yargılamada 02/06/2021 tarihli celse 3 nolu ara kararı ile manevi tazminat davalarının HMK'nın 167. maddesi gereğince ayrılmasına karar verilmiştir. Aynı kazaya ilişkin İstanbul Anadolu 59.
 Asliye Ceza Mahkemesi 2014/364 esas sayılı dava dosyasında alınan 30.06.2014 tarihli bilirkişi raporunda, davalı sürücü ...’nın tali kusurlu olduğu, davacı yaya ...'ın asli kusurlu olduğu, baba ...'in asli kusurun oluşmasında üstlenmiş olduğunun belirtildiği, ATK Trafik İhtisas Dairesi'nden alınan 01.12.2014 tarihli raporda; davalı sürücü ...’nın tali kusurlu olduğu, yaya ...'in ise davranış faktörlerinin asli etken olduğunun belirtildiği, Karayolları Bilirkişi heyetinden alınan 20.05.2015 tarihli raporda; davalı sürücü ...’nın üst düzeyde tali kusurlu, sürücü ...'ın alt düzeyde tali kusurlu, ...'nın tali kusurlu, davacı yaya ...'in ise davranışının asli derecede etkili olduğunun belirtildiği, yapılan yargılama sonucunda sanıklar ..., ...,..., ... ve ... hakkında taksirle yaralama suçundan cezalandırılmalarına karar verildiği, hükmün açıklanmasının geri bırakılmasına karar verildiği görülmektedir.
@@ -87,6 +97,8 @@ Bu durumda İlk Derece Mahkemesince taleple bağlı kalınarak 2014/592 Esas say
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Taraf vekillerinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2022/262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727113300)
 
 K A R A R Dava, trafik kazası nedeniyle maddi manevi tazminat talebine ilişkindir. Şile Asliye Hukuk Mahkemesince , davanın zorunlu mali sorumluluk sigortasından kaynaklandığı, zorunlu sigortaların ticaret kanununda düzenlendiği, davanın ticari nitelikte olduğu gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 11. Asliye Ticaret ise "...Davanın açılış tarihinin 29.07.2011 olduğu, 6102 sayılı Türk Ticaret Kanunu'nun 01.07.2012 tarihinde yürürlüğe girdiği, 6102 sayılı Türk Ticaret Kanunu'nun 5/3 maddesi gereği Asliye Hukuk mahkemeleri ile Asliye Ticaret mahkemeleri arasındaki ilişki işbölümü olmaktan çıkarak görev ilişkisi haline gelmiş olduğu, ancak aynı kanunun geçici 9. maddesi gereğince göreve ilişkin hükümlerin kanunun yürürlüğe girdiği tarihten önce açılmış davalara uygulanmayacağı, bu davaların açıldıkları tarihte yürürlükte bulunan Kanun hükümlerine tabi olduğu anlaşılmaktadır...." gerekçesiyle karşı görevsizlik kararı verilmiştir. Dava tarihinde yürürlükte bulunan 6762 sayılı Kanunun 5. maddesinde "...aksine hüküm olmadıkça, dava olunan şeyin değerine göre asliye hukuk veya sulh hukuk mahkemesi ticari davalara dahi bakmakla vazifelidir.
 Şu kadar ki; bir yerde ticaret mahkemesi varsa, asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu Kanunun 4. maddesi hükmünce ticari sayılan davalarla hususi hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere ticaret mahkemesinde bakılır. İkinci fıkrada yazılı hallerde, münhasıran iki tarafın arzularına tabi olmayan işler hariç olmak üzere, bir davanın ticari veya hukuki mahiyeti itibariyle mahkemenin iş sahasına girip girmediği yalnız iptidai itiraz şeklinde taraflarca dermeyan olunabilir. İtiraz varit görüldüğü takdirde dosya ilgili mahkemeye gönderilir; bu mahkeme davaya bakmaya mecburdur; ancak, davanın mahiyetine göre tatbiki gerekli usul ve kanun hükümlerini tatbik eder. Ticari bir davanın hukuk mahkemesi, ticari olmayan bir davanın ticaret mahkemesi tarafından görülmesi hükmün bozulması için yalnız başına kafi bir sebep teşkil etmez.
@@ -119,6 +131,8 @@ Asliye Ticaret Mahkemesinin ... esas sayılı dava dosyasıyla birleştirilmişt
 Antalya 1. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 27/12/2019 tarihli kararının birleşen dava dosyası yönünden 6100 Sayılı HMK.'nun 353/1 inci fıkrasının (a-4) bendi gereğince ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2022/141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717861900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, HMK'nın 114/i ve HMK 115 maddesi uyarınca dava şartı yokluğundan davanın usulden reddine karar verilmiştir.
 
@@ -153,6 +167,8 @@ Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Gaziantep BAM 17. HD 2021/2063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712549600)
 
 İlk derece mahkemesince, davaya bakma görevinin Gaziantep 1. Asliye Ticaret Mahkemesine ait olmadığı değerlendirilmekle dava dilekçesinin görev yönünden reddi ile, mahkemenin görevsizliğine karar verilmiştir.
 

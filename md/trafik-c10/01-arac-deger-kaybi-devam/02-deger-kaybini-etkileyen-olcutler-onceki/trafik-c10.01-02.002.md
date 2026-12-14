@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2016/969 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171373800)
+
 Davacılar vekili, 17/10/2010 günü ...'nın sahibi olduğu ve ...'nın kullandığı ........ plakalı traktörün müvekkillerinin içinde bulunduğu ....... plakalı araca çarptığını, kazada %100 oranında kusurlu olan tarafın sürücü ... olduğunu, müvekkili ...'a ait araçta meydana gelen 3.000 TL değer kaybı ile müvekkili ... için 15.000 TL ve ... için 7.000 TL olmak üzere toplam 22.000 TL manevi tazminatın hüküm altına alınmasını talep etmiştir.
 
 Davalı vekili, kazanın oluşumunda davacı ...'in müterafik kusuru olduğunu, meydana gelen tüm maddi zararların davalı müvekkiline ait aracın trafik sigortası tarafından karşılandığını ve davacının anılan kaza nedeniyle sigorta şirketini tüm maddi zararlarından ötürü ibra ettiğini, müvekkili ...'nın ekonomik ve sosyal durumu nazara alınarak uygun manevi tazminat takdir edilmesi gerektiğini savunmuştur.
@@ -38,6 +40,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle, taraf vekillerinin sair
 
 ## Yargıtay 17. HD 2015/13516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401560300)
+
 Davacı vekili, davalının sevk ve idaresinde bulunan ... plaka sayılı aracın ters yola girmek suretiyle müvekkiline ait ... plaka sayılı araca çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, araç hasarının sigorta şirketince karşılandığını, kaza nedeniyle müvekkilinin aracında 6.000 TL değer kaybı oluştuğunu, 6.000 TL maddi tazminatın kaza tarihinden itibaren faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, davacı tarafın iddiasının afaki olduğunu, bir yıl öncesine kadar yolun çift şerit olduğunu, yol şu an tek yön olsa da halen fiilen çift şerit olarak kullanıldığını, eski model olan aracın mevcut kaza nedeniyle 6.000 TL değer kaybına uğramasının mümkün olmadığını, araçta meydana gelen hasarın sigorta şirketi tarafından karşılandığını, ZMSS şirketine davanın ihbar edilmesi gerektiğini beyanla davanın reddini savunmuştur.
@@ -52,6 +56,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin s
 
 ## Yargıtay 17. HD 2015/10755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/127734600)
+
 Davacı vekili, müvekkiline ait ..... plaka sayılı harcın davalının kendisine ait .... plaka sayılı aracı ile trafik kurallarına aykırı bir şekilde önüne çıkması nedeniyle maddi hasarlı trafik kazası meydana geldiğini, müvekkilinin aracının ağır hasara uğradığını öne sürerek aracında meydana gelen değer kaybı ile aracını iki ay boyunca kullanamaması nedeniyle kiraladığı ikame araç bedelinin olan fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 3.000.00 TL.nin davalıdan tahsilini talep etmiş, yargılama sırasında davasını ıslah ederek talebini toplam 13.400.00 TL' ye çıkarmıştır.
 
 Davalı olayda kusuru bulunmadığını, araç hasarının kasko sigorta tarafından karşılandığını, ikame araç bedelinin kendisinden istenemeyeceğini savunarak davanın reddini istemiştir.
@@ -65,6 +71,8 @@ Bu durumda mahkemece, konusunda uzman kişilerden seçilecek bilirkişi kurulund
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2015/4863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190365800)
 
 Davacı vekili, davalı taraf aracının sebebiyet verdiği kazada müvekkiline ait aracın hasarlandığını, davalı sürücünün %100 kusurlu olduğunu, tespit raporuna göre müvekkilinin aracında 10.329 TL hasar, 3.500 TL değer kaybı, 1.350 TL kazanç kaybı (15 gün x 90 TL) oluştuğunu, davalıların ihtara rağmen zararı karşılamadığını, davalılar aleyhinde tespit raporunda belirlenen zarar miktarına ilaveten ihtarname gideri, tespit masrafı ve tespit vekalet ücreti, işlemiş faiz toplamı 17.048,05 TL asıl alacağın ferileriyle birlikte tahsili için icra takibi yapıldığını, itiraz üzerine takibin durduğunu belirterek davalıların itirazının iptali ile takibin devamına, (davalı sigortacı kazanç kaybı dışındaki zararlardan poliçe limitiyle sınırlı sorumlu olmak üzere) karar verilmesini talep etmiştir.
 
@@ -84,6 +92,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair te
 
 ## Yargıtay 17. HD 2013/15442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785995200)
+
 Davacı maliki olduğu aracın davalılardan ...’in maliki, ...’in sevk ve idaresindeki aracın çarpması sonucu hasarlandığını belirtip fazlaya dair hakları saklı kalmak üzere hasar nedeniyle araçta meydana gelen 3.000,00 TL değer kaybı tazminatının 29.03.2013 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalılar dava konusu araçta değer kaybı olmadığını,, aksine araçtaki parçaların yenileriyle değiştirilmesi sonucu araçta değer artışı meydana geldiğini ve aracın 2011 yılında iki adet kaza geçirmiş olduğunu belirterek davanın reddini savunmuştur.
@@ -99,6 +109,8 @@ Bu durumda mahkemece kusur ve davacı aracında meydana gelen değer kaybının 
 SONUÇ: Yukarıda açıklanan nedenlerle davalılar ... ve ...’in temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/12885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785357600)
 
 Davacı vekili, davalı taraf aracının müvekkiline ait araca çarparak hasarladığını, araçta 12.477,99 TL tutarında hasar meydana geldiğini, davalı sürücünün olayda tamamen kusurlu olduğunu, aracın kaza tarihinden 6 aya önce sıfır km olarak satın alındığını, kaza nedeniyle değer kaybı oluştuğunu belirterek şimdilik 8.000 TL değer kaybı zararının kaza tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
@@ -120,6 +132,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekili ile daval�
 
 ## Yargıtay 13. HD 2013/10234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565492200)
+
 Davacı, 14.6.2011 tarihinde ... AŞ. den 2011 model ... 1.6 TDCI aracı satın aldığını, bir kaç gün sonra aracın, bagaj ve stop kapağında ayarsızlık ile sağ arka camında boya akıntısı fark ettiğini, aracını yetkili servise götürdüğünü, bir açıklama yapılmadığını, 20.7.2011 tarihinde tesbit yaptırdığını, alınan rapor ile "0 km olarak satın alınan dava konusu araçtaki boya kusurunun imalattan kaynaklanan bir hatadan oluştuğu, dış etken veya kullanıcı kaynaklı olmadığı" gizli ayıplı olduğunun belirtildiğini, fazlaya ilişkin her türlü hakkı saklı kalmak kaydıyla, satış sözleşmesinin feshi ile aracın bedeli ve tüm vergi, kasko, vs giderleriyle beraber dava tarihinden itibaren değişken oranlarda avans faizi ile tahsiline, bu olmadığı takdirde ücretsiz yenisi ile değişimine karar verilmesini istemiştir.
 
 Davalı davanın reddini dilemiştir.
@@ -135,6 +149,8 @@ düzeltme talebinin kabulü ile 27.12.2012 tarihli, esas ve karar sayılı onama
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı ... nin karar düzeltme talebinin kabulü ile dairenin 27.12.2012 tarihli, 2012/22146-30157 esas ve karar sayılı onama ilamının kaldırılarak, kararın yukarıda açıklanan gerekçe ile BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/8062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614305400)
 
 Davacı vekili, davalının sürücüsü ve işleteni olduğu aracın 16.10.2011 tarihinde müvekkiline ait araca çarpması sonucunda müvekkiline ait aracın hasara uğradığını, davalının kırmızı ışık ihlali yaptığı için tam kusurlu olduğunu, müvekkiline ait ve kaza tarihinde 1 yaşında olan aracın piyasa değerinin düştüğünü belirterek, araçta meydana gelen değer kaybı için 6.000,00 TL tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -172,6 +188,8 @@ Kabule göre de davacının davaya konu kaza nedeni ile araç onarım bedeli ve 
 
 ## Adana BAM 3. HD 2026/1248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203670600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın reddine karar verilmiştir.
 
 …
@@ -193,6 +211,8 @@ Yine değer kaybı zararının da aracın kaza tarihindeki rayiç değeri esas a
 Adana 1. Asliye Ticaret Mahkemesinin 23/05/2024 tarih ve 2023/... Esas, 2024/... Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 4. HD 2026/1159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208372300)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın müvekkili şirkete ait araç ile ilgili ZMMS düzenleyen.... şirketine dava açılmadan önce başvurması gerektiğini, bu itibarla dava şartı yokluğu nedeniyle davanın reddine aksi halde davanın sözü edilen sigorta şirketine ihbarını talep ettiğini, eldeki davanın belirsiz alacak davası olarak nitelendirilemeyeceği ve bu şekilde dava açmasında hukuki yararın bulunmadığını, kazanın meydana geliş şekline göre .... plakalı aracın müvekkili şirkete ait araca arkadan çarptığı ve dolayısıyla asıl kusurlu olanın davacıya ait araç sürücüsünün olduğunu bildirerek davanın reddini savunmuştur.
 

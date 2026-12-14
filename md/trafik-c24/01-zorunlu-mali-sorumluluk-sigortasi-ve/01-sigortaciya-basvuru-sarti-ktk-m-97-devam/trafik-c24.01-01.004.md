@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2022/1317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805860400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından; "...Maddi tazminat davasının kabulü ile; 9.306,85-TL geçici iş göremezlik tazminatı ile 230.377,60-TL kalıcı iş göremezlik tazminatı olmak üzere toplam 239.684,45-TL tazminat bedelinin davalı ... ile ...’dan olay tarihi olan 14/11/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte, davalı...
 
 …
@@ -42,6 +44,8 @@ Bu itibarla dosya kapsamında bilgi ve belgelerden davacının 24/01/2018 tarihi
 
 ## İstanbul BAM 8. HD 2022/1198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808659200)
+
 İlk derece mahkemesince yapılan yargılama sonunda;-Davacının davalı ... aleyhine açtığı davanın kısmen kabulüne, davacının maliki olduğu ... plakalı aracın 12/11/2016 tarihinde davalıların malik, sürücü ve ZMMS sigortacısı olduğu ... plakalı aracın çarpması sonucu hasara uğraması nedeniyle tespit ve takdir olunan 4.317,55 TL değer kaybı + 1.380,00 TL araçtan mahrumiyete ilişkin toplam 5.697,55 TL maddi tazminatın adı geçen davalıdan tahsil edilerek davacıya ödenmesine, -Hüküm altına alınan tazminat tutarına kaza tarihi olan 12/11/2016 tarihinden itibaren yasal faiz işletilmesine, fazlaya ilişkin talebin reddine, - Davalı ... A.Ş aleyhine açtığı davanın HMK 114/1-d ve 115/2 md gereğince pasif husumet ehliyeti yokluğu nedeniyle davanın usulden reddine, -Davalı ... A.Ş aleyhine açılan davanın HMK 114/2 ve 115/2 md gereğince özel dava şartı yokluğundan reddine karar verilmiş, verilen karara karşı davacı vekili tarafından yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. Davacı vekilinin istinaf başvuru sebepleri;
 Davalı şirketin iddialarına dayanak yapmış olduğu 28.06.2013 tarihli Kontrat Teslim ve Tesellüm Belgesine göre, dava konusu davalı şirket adına kayıtlı olan ... plakalı aracın dava dışı şahıs/şirkete teslim tarihi 28.06.2013 olup, aracın geri dönüş (iade) tarihi olarak da 27.06.2016 tarihinin belirtildiği, aracın davaya konu kazanın olduğu 12.11.2016 tarihinden önce davalı şirkete iade edildiği, işleten sıfatının değiştiğinin usulüne uygun ispat edilemediği, bu nedenle bu husustaki kararın hatalı olduğu, bilirkişi raporu ile belirlenen 5.000 TL değer kaybına hükmedilmesi gerekirken bunun yapılmamış olmasının ve hatalı hesaplamalar içeren bilirkişi raporuna dayanılarak eksik kazanç kaybının tahsiline karar verilmesinin usul ve yasaya aykırı olduğu, kaza sonrası aracını teslim ettiği yetkili servis tarafından davalı sigortacının kazadan haberdar edildiği, bu nedenle sigortacıya başvuru koşulunun gerçekleşmesi nedeniyle, sigortacı aleyhine açılan davanın reddine karar verilmesinin hatalı olduğu, hususlarına ilişkindir.
 
@@ -57,12 +61,16 @@ HÜKÜM; Gerekçe uyarınca;1-)Bakırköy 3. Asliye Ticaret Mahkemesi'nin 18/12/
 
 ## İstanbul BAM 8. HD 2022/1194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808422800)
+
 Ancak dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı, dava şartı yokluğu sebebiyle usulden reddeder.Somut davada davacı tarafça, davanın açılmasından önce davalı sigorta şirketine herhangi bir başvuru yapılmadığı tarafların kabulündedir.Bu durumda ilk derece mahkemesince; KTK'nın 97.maddesi kapsamında davacı tarafa, davalı sigorta şirketine başvurmak suretiyle dava koşuluna ilişkin bu eksikliği gidermesi için kesin süre verilmesi, sigorta şirketince 15 gün içinde cevap verilmemesi veya verilen cevabın talebi karşılamaması halinde bu yöndeki dava şartının yerine getirildiği kabul edilerek davanın esasına girip deliller toplanıp değerlendirilerek ortaya çıkacak sonuca göre bir karar verilmesi, kesin süre içinde başvuruya ilişkin dava şartının yerine getirilmemesi halinde ise bu kez dava şartı yokluğundan davanın usulden reddine karar verilmesi gerekir.İlk derece mahkemesince, davalı sigorta şirketine karşı açılan dava yönünden tamamlanabilecek dava şartının yerine getirilmesi için davacı tarafa kesin süre verilmeksizin istinaf incelemesine konu kararın verilmesi hatalı olmuştur.
 Bu nedenle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-a/6.maddesi uyarınca istinaf eden vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılarak dosyanın gereği için mahkemesine geri gönderilmesine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
 K A R A R/ Gerekçe uyarınca,1/Davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle kabulü ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6.maddesi hükmü uyarınca kaldırılmasına …
 
 ## Adana BAM 3. HD 2022/1079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761264600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kabulüne, 582,15 TL geçici iş göremezlikten kaynaklanan, 24.768,60 TL kalıcı iş göremezlikten kaynaklanan olmak üzere 25.350,75 TL tazminatın 3.000,00 TL'sinin dava tarihinden itibaren, 22.350,75 TL'sinin ıslah tarihi olan 13.01.2021 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
 
@@ -75,6 +83,8 @@ Sigorta şirketine başvuru zorunluluğunu getiren 2918 sayılı kanunun 90. Mad
 Adana 1.Asliye Ticaret Mahkemesinin ... tarih ve ... Esas, ... Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779993800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davacı tarafından değer kaybı bedeline ilişkin başvurunun davalı tarafa 01.10.2018 tarihinde yapıldığı ancak davalı tarafından başvuruya herhangi bir şekilde olumlu ya da olumsuz bir yanıt verilmediği, davacı tarafça KTK 97. maddesinde ön görülen dava şartının yerine getirildiği ve davalının 12.10.2018 tarihinde temerrüde düştüğü, değer kaybı yönünden birden fazla bilirkişi raporu sunulmuş ise de davalı tarafın ZMMS sigortacısı olması nedeniyle sorumluluğun Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigortası Genel Şartları ekinde yer alan EK 1 Değer Kaybı Hesaplama Formülüne göre değerlendirilmesi gerektiği, kazanın oluşumunda davacı tarafın kusursuz olduğu, davalıya sigortalı araç sürücüsünün tam ve asli kusurlu olduğu, kaza öncesi tarihte davacı aracının kısmi ve ağır hasar kaydının bulunmadığı ancak kaza nedeniyle araçta değer kaybı meydana geldiği ve davacının değer kaybı zararının giderilmediği, hüküm kurmaya elverişli 13.01.2020 tarihli raporda Ek-1 değer kaybı hesaplama formülüne göre belirlenen değer kaybı miktarının esas alındığı gerekçesiyle davanın kısmen kabulü ile 11.610,25 TL
@@ -91,6 +101,8 @@ Mahkemece trafik uzmanından alınan 05.03.2019 tarihli bilirkişi raporunda, da
 Davacı vekilinin katılma yolu ile istinaf başvurusunun KABULÜ ile İzmir 3.Asliye Ticaret Mahkemesinin 25.02.2020 tarih, 2018/1285 E. - 2020/177 K. sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2022/974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776933700)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
@@ -127,6 +139,8 @@ Davalı ... Sigorta A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf ba�
 
 ## Bursa BAM 13. HD 2022/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809961300)
+
 Davacı vekili dilekçesinde, davalı ... nezdinde ve şahsına kayıtlı diğer davalı ...Ş adına poliçe ile sigortalı olan ... plakalı araca Bursa ili, Nilüfer ilçesinde 10/06/2018 tarihinde meydana gelen kaza sonucunda maddi hasar verdiğini, kazanın meydana gelmesinde Bursa 1.
 
 …
@@ -144,6 +158,8 @@ AŞ vekilinin bu yoldaki istinaf sebebi yerinde değildir.
 
 ## İstanbul BAM 9. HD 2022/833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763602900)
+
 KTK'nın 97. maddesi ile getirilen bu başvuru koşulu HMK’nın “dava şartlarını” düzenleyen 114/2. maddesinde yer alan "Diğer kanunlarda yer alan dava şartlarına ilişkin hükümler saklıdır." hükmü kapsamında özel bir dava şartıdır. Somut uyuşmazlıkta davacı tarafça 13/10/2016 tarihinde davalı sigorta şirketine yazılı müracaat ile başvuru koşulu yerine getirilmiş olmakla davalı sigorta şirketinin başvuru şartına ilişkin istinaf itirazı yerinde değildir. Davalı vekilinin müterafik kusur indirimi yapılması gerektiği yönündeki istinaf itirazının incelenmesinde; Otopsi raporunda ölüm sebepleri içinde parçalı kafatası belirlemesi de bulunduğunu ve kaza tespit raporuna göre kask olmadığı da belirtilmiştir. Bu nedenle yaralanan bölgenin kafa bölgesi olması nazara alındığında desteğin kask takmamasının zarara etkili olduğu değerlendirildiğinde hesaplanan tazminattan Yargıtay 17.Hukuk Dairesinin yerleşmiş içtihatları da göz önüne alınarak %20 oranında müterafik kusur indirimi yapılmamış olması doğru olmamıştır.
 Araç sepetli motosiklet olup iki yolcu belirlemesi yapıldığından her ne kadar kazanın meydana gelmesi ile istiap haddi arasında bağlantı olduğuna ilişkin bir rapor tanzim edilmemiş ise de sonuç olarak birden fazla müterafik kusur indirimi olsa dahi sadece %20 oranında müterafik kusur indirimi yapılacağından bu yöndeki etsik inceleme sonuca etkili görülmemiştir. KTK'nın 99.maddesine göre, ZMSS Genel Şartları ile belirlenen belgeler ile birlikte sigorta kuruluşuna başvuru tarihinden itibaren 8 iş günü içinde sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır. Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalının temerrüt faizinden sorumlu olduğunun kabulü gerekir. Somut olayda; davacı tarafça dosyaya sunulan, davalı sigorta şirketine başvuru dilekçesi tebliğ belgesine göre, davalıya 03.10.2016 tarihinde başvuruda bulunulmuş olup bu tarihten sonraki 8. işgününün sonu olan 13.10.2016 itibariyle davalı sigorta şirketi temerrüde düşmüştür. Mahkemece bu tarihten daha sonraki 19/10/2016 tarihi temerrüt tarihi olarak alınmıştır.
 
@@ -152,6 +168,8 @@ Araç sepetli motosiklet olup iki yolcu belirlemesi yapıldığından her ne kad
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761671800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

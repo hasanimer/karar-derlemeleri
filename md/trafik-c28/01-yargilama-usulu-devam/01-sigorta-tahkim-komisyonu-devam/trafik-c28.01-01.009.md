@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2018/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401131900)
+
 Dava trafik kazası sonucu meydana gelen kalıcı beden gücü kaybı zararının giderilmesi isteğine ilişkindir.
 
 …
@@ -34,12 +36,16 @@ Davalı Güvence Hesabı vekilinin istinaf isteğinin açıklanan nedenle KABUL�
 
 ## İstanbul BAM 8. HD 2018/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401013400)
+
 Davalı ... şirketi vekili cevabında; uyuşmazlık konusu kazaya karışan aracın davalı şirket nezdinde Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta Poliçesi ile sigortalı bulunduğunu, ancak kazanın şehirler arası taşıma yapıldığı sırada değil; il içi yolcu taşımacılığı sırasında meydana geldiği, bu nedenle davacının talebinin teminat dışı kaldığı belirtilerek davanın reddine karar verilmesini savunmuştur.
 
 Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; kazaya sebebiyet veren aracın iki il arasında ticari yolcu taşımacılığı yapmadığı; sigortalı aracın Biga ilçesi ile Çanakkale İli arasında yolcu taşımacılığı yaptığı sırada meydana gelen rizikonun Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası teminatı dışında kaldığı, bu nedenle oluşan zarardan davalı ... şirketinin sorumlu olmadığı, görüşünden hareketle başvurunun reddine karar verilmiş; davacı vekilinin sigorta tahkim komisyonu itiraz hakem heyetine itirazı üzerine; itiraz hakem heyetince davalı ... şirketi nezdinde Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta Poliçesi kapsamında sigortalı olduğu belirlenen ... plâka sayılı aracın 23.02.2014 tarihinde karıştığı trafik kazasında araç içinde yolcu olarak bulunan ve davacının eşi olan ..hayatını kaybettiği, olayın taşıma faaliyeti sırasında meydana gelmesi nedeniyle davalı ... şirketinin destekten yoksun kalma tazminatı bakımından sorumlu bulunduğu görüşünden hareketle itirazın kabûlüne, itiraza konu uyuşmazlık hakem heyeti kararının kaldırılmasına ve başvuru sahibi ...'nın talebinin kabûlü ile 166.574,35-TL destekten yoksun kalma tazminatının davalı ...
 şirketinden tahsiline karar verilmiş, karara karşı davalı ... şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.
 
 ## İstanbul BAM 9. HD 2018/343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565066200)
 
 Dava trafik kazasından kaynaklanan bakiye destekten yoksun kalma tazminatı ile cenaze ve defin gideri istemine ilişkindir.
 
@@ -51,6 +57,8 @@ Bu nedenle, ölen yayanın kusuru var ise, zararın belirlenmesinde gözönünde
 
 ## İstanbul BAM 8. HD 2018/338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574550400)
+
 Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; davacıların 3.kişi sıfatıyla dava açtıkları, desteklerinin kusurunun kendilerine yansıtılamayacağı, kaza sonrasında davalı ... şirketine yapılan başvuru üzerine 09/10/2012 tarihinde davacı ...'a 4.202,00-TL destekten yoksun kalma tazminatı ödendiği hususları kabul edilerek, bilirkişi raporu doğrultusunda davacıların taleplerinin ıslah edilmiş şekli ile kabulüne, davacı eş ... için belirlenen 160.475,04-TL, davacı ... için belirlenen 41.258,53-TL ve davacı baba ... için belirlenen 18.166,42-TL olmak üzere toplam 220.797,99-TL destekten yoksun kalma tazminatının davalı ... şirketinden tahsiline karar verilmiş, karara karşı davalı ... şirketi vekilince yapılan itiraz üzerine itiraz hakem heyetince davalı ... şirket vekilinin itirazının esas yönünden reddi ile vekalet ücreti yönünden kabulüne karar verilmiş, karara karşı davalı ... şirketi vekilince süresi içerisinde istinaf yoluna başvurulmuştur.
 Davalı ... şirketi vekilinin istinaf sebepleri; sigorta şirketinin sorumluluğunun sigortalısının kusur oranında olduğu, sigortalı araç sürücüsünün tali, müteveffanın asli kusurlu olmasına rağmen tüm zararın sigorta şirketinden tahsiline karar verilmesinin hatalı olduğu, davacı ...'a 09/10/2012 tarihinde ödeme yapılıp kendisinden ibraname alınmasına rağmen 2918 sayılı KTK 11.maddeside belirtilen süre geçtikten sonra açılan davanın hak düşürücü süre nedeniyle reddi gerekirken kabulüne karar verilmesinin doğru olmadığı, 01/06/2015 tarihinde yürürlüğü giren ZMMS Genel Şartları gereğince hesaplama yapılması gerekirken bu genel şartlara aykırı olarak hesaplama yapılmasını hatalı olduğu hususlarına ilişkindir. Dava, trafik kazası nedeniyle destekten yoksun kalma tazminatı talebine ilişkin bulunmaktadır. 1) 5684 sayılı Sigortacılık Kanunun 30/12. maddesi gereği, sigorta tahkim komisyonlarının 40.000,00-TL'yi geçmeyen kararları kesindir.
 Kesin olan kararların istinaf istemleri hakkında mahkemece (somut olayda tahkim komisyonunca) bir karar verilebileceği gibi, 01.06.1990 gün ve 1989/03-1990/04 İçtihadı Birleştirme Kararı uyarınca İstinaf Mahkemesi'nce de istinaf isteğinin miktar nedeniyle reddine karar verilebilir.
@@ -60,6 +68,8 @@ Kesin olan kararların istinaf istemleri hakkında mahkemece (somut olayda tahki
 HÜKÜM: Gerekçe uyarınca; 1-Davalı ... A. Ş. vekilince, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 13/01/2017 tarih ve 2016/İ.3362-2017/İHK-136 sayılı kararına karşı davacı ... yönünden yapılan istinaf talebinin yukarıda (1) nolu bentte gösterilen nedenlerle 5684 sayılı yasanın 30/12 ve HMK. 346/1 ve 352. maddeleri gereğince usulden REDDİNE, davacılar ... ve ... yönünden yapılan istinaf talebinin yukarıda (2) nolu bentte gösterilen nedenlerle HMK 353/1-b(1) maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400725900)
 
 Davacılar vekili Sigorta Tahkim Komisyonuna sunmuş olduğu dava dilekçesi ile; 11/08/2015 tarihinde meydana gelen tek taraflı kazada...plakalı çekicinin devrilmesi sonucu davacıların murisi ...'in vefat ettiğini, davalı ... şirketine yapılan başvurunun reddedildiğini, davacıların 3.kişi sıfatıyla destekten yoksun kalma tazminatı talep etme haklarının bulunduğunu belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik davacı ... için 39.500,00-TL, davacı ... .için 501,00-TL olmak üzere toplam 40.001,00-TL tazminatın davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 05/05/2016 tarihli ıslah dilekçesi ile talebini davacı ... için 214,684,99-TL'ye, davacı ... için 2.397,36-TL'ye yükseltmiştir.
 
@@ -73,6 +83,8 @@ Davacılar vekilince, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 21/09/201
 
 ## İstanbul BAM 9. HD 2018/136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564913800)
+
 Karayolları Trafik Kanunu'nun 90 ve 92. maddesine yapılan değişikliklerin 26/04/2016 tarihinde yürürlüğe girdiğini, kaza tarihinin ve başvuru tarihlerinin bundan önce olduğunu, dolayısıyla yapılan değişikliklerin bu olaya uygulanamaycağını, taleplerinin teminat kapsamında olduğunu iddia etmiştir. Dosya kapsamından, davacıların murisi desteği ...'in sevk ve idaresindeki tescilsiz motosiklet ile dava dışı ...'in sevk ve idaresindeki ... plakalı araçların kaza yapması sonucu, davacıların murisi-desteği ...'in vefat ettiği ve meydana gelen olayda müteveffa ...'in asli kusurlu olduğu anlaşılmıştır.
 01/06/2015 tarihinde yürürlüğe giren ZMSS Genel Şartları A.6-c maddesine göre, "İlgililerin, sigortalının sorumluluk riski kapsamında olmayan tazminat talepleri" ve A.6.d maddesine göre, "Destekten yoksun kalan hak sahibinin sigortalının sorumluluk riski kapsamında olmayan destek tazminatı talepleri ile, destekten yoksun kalan hak sahibinin, sigortalının sorumluluk riski kapsamında olmakla beraber, destek şahsı kusuruna denk gelen destek tazminatı talepleri, teminat dışında kalan hallerden sayılmıştır." Ancak, 01/06/2015 tarihinde yürürlüğe giren ZMSS Poliçesi Genel Şartları hükümleri, 6704 sayılı yasa ile değişik 2918 sayılı KTK'nın 92. maddesinin 26/04/2016 tarihinde yürürlüğe girmesi ile uygulanabilir hale gelmiştir. Davacıların desteği ...'in vefatı ile sonuçlanan kaza ise, 30/07/2015 tarihinde gerçekleşmiştir. Buna göre, davacıların destekten yoksun kalma tazminat talepleri ZMSS poliçesi teminatı kapsamında kalmaktadır.
 2918 Sayılı Karayolları Trafik Kanunu'nun 91. maddesinde; motorlu araçların trafik sigortası yatırmalarının zorunlu olduğu, Güvence Hesabı Yönetmeliği'nin 9. maddesinde trafik sigortası bulunmayan araçların neden olduğu bedensel zararlar için Güvence Hesabı'na başvurulabileceği öngörülmüştür.
@@ -84,12 +96,16 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere; 1- H.MK.'nın 353/1-a-6 
 
 ## İstanbul BAM 8. HD 2018/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479323700)
+
 Davacı tarafça 20/11/2015 tarihinde meydana gelen trafik kazası sonucu yaralanması nedeniyle sürekli, geçici iş göremezlik zararı ve bakıcı gideri talebiyle davalı sigorta şirketi aleyhine Sigorta Tahkim Komisyonu nezdinde dava açılmıştır.Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; talebin kısmen kabulüne, 17.763,73-TL tazminatın davalı sigorta şirketinden tahsiline karar verilmiş, karara karşı davalı sigorta şirketi vekili tarafından İtiraz Hakem Heyetine itiraz başvurusunda bulunulmuştur.Sigorta Tahkim Komisyonunca, Uyuşmazlık Hakem Heyeti kararının davalı tarafa 19/10/2017 tarihinde tebliğ edildiği, itiraz başvurusunun ise 5684 S. K.'nun 30/12. maddesinde öngörülen 10 günlük süre geçtikten sonra 02/11/2017 tarihinde yapıldığı gerekçesiyle davalı vekilinin itiraz başvurusunun değerlendirmeye alınmamasına karar verilmiştir. Davalı vekilince; Sigorta Tahkim Komisyonu nezdinde davalı .. Sigorta A.
 Ş. hakkında dava açılması üzerine dosyaya vekâletname sunup davayı takip ettikleri, 7201 Sayılı Tebligat Kanunu 11. maddesi, 1136 Sayılı Avukatlık Kanununun 41. maddesi ve HMK 73, 81, 82, 83. maddeleri gereğince vekille takip edilen işlerde tebligatın vekile yapılması gerekmesine rağmen, davalı asil sigorta şirketine tebligat yapıldığı, yapılan tebligatın geçersiz olduğu, bu nedenle itirazları hakkında İtiraz Hakem Heyetince değerlendirme yapılması gerekmekte iken, itirazın değerlendirmeye alınmayacağına ilişkin verilen kararın hatalı olduğu iddiasıyla istinaf yoluna başvurulmuştur.Dosyanın incelenmesinden, davacı tarafça dava açılması üzerine Av. ... tarafından davalı ... Sigort A. Ş. vekili olarak dosyaya vekâletname sunulduğu ve cevap verildiği ancak Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince 06/10/2017 tarihinde verilen kararın, karar başlığında davalı vekilinin isminin bulunmadığı anlaşılmıştır.
 7201 Sayılı Tebligat Kanunu 11/1. maddesine göre, vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılacak olup, asile yapılacak tebligat geçersizdir.Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti kararının asile mi vekile mi yapıldığı hususunda, dosyadaki tebligat parçaları, UYAP üzerinden yapılan araştırma ve Sigorta Tahkim Komisyonuna yazılan müzekkereye verilen cevaplar değerlendirildiğinde, kararın 19/10/2017 tarihinde Şişli Posta Dağıtım Merkezinde tebliğ edildiği anlaşılmıştır.Davalı ... Sigorta A. Ş.'nin adresi ... Şişli/İstanbul, davalı vekili Av. ...i'nin adresi ise, ... Etiler, Beşiktaş/İstanbul'dur.Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti kararının Şişli adresinde tebliğ edildiği, bu adresin davalı .. Sigorta A.
 Ş.'nin adresi olduğu, dosyada davalı sigorta şirketinin vekili olmasına rağmen vekile tebligat yapılmadığı anlaşılmakla, yapılan tebligat geçersiz bulunmaktadır.Bu nedenle davalı sigorta şirketi vekilinin Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti kararına karşı yapmış olduğu itiraz başvurusunun değerlendirilerek karar verilmesi yerine, başvurunun süre geçtikten sonra yapıldığı gerekçesiyle değerlendirmeye alınmaması hatalı olup, dosyanın davalı sigorta şirketi vekilinin itirazı değerlendirilmek üzere dosyanın Sigorta Tahkim Komisyonuna geri gönderilmesine karar verilmesi gerekmektedir.
 
 ## İstanbul BAM 8. HD 2018/42 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392860000)
 
 Davacılar vekili Sigorta Tahkim Komisyonuna sunmuş olduğu dilekçe ile, 28/12/2015 tarihinde murisleri ... sevk ve idaresindeki ... plâkalı araç ile .... sevk ve idaresindeki ... plâkalı aracın çarpışması şeklinde meydana gelen kazada ... ...'nin vefat ettiğini, davalı ...Ş'nin .... plâkalı aracın ZMSS poliçesini düzenleyen sigorta şirketi olduğunu, murislerinin ölümü nedeniyle davacıların onun desteğinden yoksun kaldıklarını, davacıların üçüncü kişi sıfatıyla davalı ... şirketinden destekten yoksun kalma tazminatı talep haklarının bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik davacı eş ... için 40.000,00-TL, davacı çocuk ... için 500,00-TL, davacı çocuk ... için 500,00-TL olmak üzere toplam 41.000,00-TL destekten yoksun kalma tazminatı ile 1.000,00-TL defin ve cenaze gideri olmak üzere toplam 42.000,00-TL tazminatın davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 17/12/2016 tarihli ıslah dilekçesi ile destekten yoksun kalma tazminatı taleplerini davacı eş ... için 132.156,24-TL, davacı çocuk ... için 4.483,00-TL, davacı çocuk .... için 22.175,47-TL olmak üzere toplam 158.732,54-TL'ye, defin ve cenaze gideri talebini 5.000,00-TL'ye
 yükseltmiştir.

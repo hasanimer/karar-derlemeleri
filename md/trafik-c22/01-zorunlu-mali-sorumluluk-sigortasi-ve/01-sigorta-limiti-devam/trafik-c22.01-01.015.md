@@ -159,6 +159,8 @@ Somut dosyada ilk derece mahkemesince davalı sigorta şirketinin poliçe limiti
 
 ## Ankara BAM 35. HD 2026/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209560000)
+
 Davacılar vekili asıl dava dilekçesinde; 21.09.2017 tarihinde meydana gelen trafik kazasında müvekkili ...'ın yaralandığını, kazaya sebebiyet veren ... plakalı aracın trafik sigortasının davalı şirketçe yapıldığını, 04.07.2018 tarihinde sigorta şirketine bütün eklerle birlikte başvurulmasına rağmen sigorta şirketince geri dönüş yapılmadığını belirterek, fazlaya dair hakları saklı kalmak kaydıyla ... için 1.000 TL maddi tazminatın tüm davalılardan tahsiline, ... için 150.000 TL manevi tazminatın, ... için ise 50.000 TL manevi tazminatın sigorta şirketi dışındaki diğer davalılardan tahsiline karar verilmesini talep etmiş, 25/06/2024 tarihli talep artırım dilekçesi ile, davacı ... yönünden kalıcı iş göremezlik zararı talebini 6.843.084,19 TL'ye, bakıcı giderlerine ilişkin talebini 3.555,00-TL'ye artırmış, 12/12/2024 tarihli dilekçesinde, efor tazminatı taleplerinden feragat ettiklerini, asıl davanın konularından olan tedavi giderleri taleplerine ilişkin herhangi bir bedel artırım talebinde bulunmadıklarını beyan etmiştir.
 
 Davalı sigorta şirketi vekili asıl davaya cevap dilekçesinde; davacı tarafın başvurusu üzerine 13.09.2018 tarihinde 330.000,00TL maddi tazminatın ibraname karşılığında davacı vekiline ödendiğini, ... plakalı aracın 12.09.2017/2018 tarihlerini kapsar trafik sigorta poliçesinin davalı şirketçe tanzim edildiğini, poliçe ile azami teminatın şahıs başına 330.000 TL olarak belirlendiğini, yapılan ödeme ile poliçe teminat limitinin tükendiğini, kusur ve maluliyet tespiti yapılması gerektiğini belirterek, davanın reddini savunmuştur.
@@ -168,6 +170,8 @@ Davalı sigorta şirketi vekili asıl davaya cevap dilekçesinde; davacı taraf�
 Davalı ... Sigorta AŞ'nin poliçe limitiyle sınırlı olarak sorumlu olmasına göre; hükmolunan tazminatın sigorta bedelini geçmesi halinde KTK’nın 96.maddesi ve Sigorta Genel Şartlarının B.2 maddesi 5. fıkrası gereğince, trafik sigortacısı hükmedilen miktara ilişkin yargılama giderleri ve vekalet ücretinin tamamından değil, sadece poliçe limitinin tazminat miktarına oranına göre sorumludur. Bu hususun gözetilmemesi isabetsiz olup, davalı sigorta şirketinin bu yöndeki istinaf sebepleri yerinde bulunmuştur.
 
 ## Ankara BAM 26. HD 2026/754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208830800)
 
 Davalı ... Sigorta AŞ vekili, cevap dilekçesinde; Dava konusu trafik kazasına karışan aracın davalı şirkete Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet (Trafik) Poliçesi ile sigortalı olduğunu ve sorumluluklarının da sigortalı araç sürücüsünün kusuru oranında 100.000,00 TL poliçe limiti ile sınırlı olduğu, ... no'lu dosya kapsamında alınan ekspertiz raporu neticesinde davacı ...'e 09.11.2022 tarihinde 100.000,00 TL hasar tazminatının ödendiğini ve sorumluluklarının kalmadığını savunarak davanın reddini istemiştir.
 

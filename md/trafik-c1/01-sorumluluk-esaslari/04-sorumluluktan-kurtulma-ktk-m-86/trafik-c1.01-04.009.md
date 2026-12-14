@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748884300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, ... plaka sayılı araç sürücüsünün %75 oranında kusurlu olduğu, ... plakalı araç sürücünün %25 oranında kusurlu olduğu, ... plaka sayılı araç sürücüsünün kusurlu olmadığı gerekçesiyle halefiyet ilkesi gereğince davanın kısmen kabulüne, davalıların İstanbul ... İcra Dairesi'nin ...
 
 …
@@ -67,6 +69,8 @@ Davacılar vekili ile davalı ... Sigorta A.Ş.vekilinin istinaf talebinin HMK.n
 
 ## İstanbul BAM 40. HD 2021/2044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722434500)
+
 Aynı yasanın 86. maddesinde ise bu Kanun’un 85. maddesinde düzenlenen sorumluluktan kurtulma ve sorumluluğu azaltma koşullarına yer verilmiştir. Araç işleteni, kendisinin veya eylemlerinden sorumlu tutulduğu kişilerin kusuru bulunmaksızın ve araçtaki bozukluk kazayı etkilemiş olmaksızın kazanın bir mücbir sebepten veya zarar görenin veya üçüncü kişinin ağır kusurundan ileri geldiğini ispat ederse sorumluluktan kurtulabilecektir. Yine aynı yasanın 91. maddesinde, işletenlerin, bu Kanunun 85 inci maddesinin birinci fıkrasından kaynaklanan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunlu oldukları düzenlenmiştir. Bunlara göre davalı işletenin ve dolayısıyla trafik sigortacısının sorumluluğunun doğabilmesi için kazanın gerçekleşmesinde sigorta araç sürücüsünün az da kusurunun bulunması şarttır. Dosya içerisindeki bilgi ve belgeler kapsamında dava dışı araç sürücüsünün, davaya konu kaza nedeniyle yargılandığı Bakırköy 33.
 ASCM'nin 2011/1231 Esas - 2013/245 Karar sayılı ceza davasında kusuru bulunmadığından bahisle beraat ettiği, kararın kesinleştiği, hükme esas alınan 22/02/0213 tarihli bilirkişi raporunda, D100 Karayolu tek yönlü fiziki ayıraçlarla bölünmüş kuzey yan yolda yaya üst geçidini tercih etmeksizin, refüj bariyerlerini aşarak karşıya geçmeye çalışan müteveffanın, tam kusurlu olduğu kanaatinde bulunulduğu, eldeki dava dosyası üzerinden ATK'dan alınan 01/08/2016 tarihli raporda da zemin asfalt, D100 Karayolu Kuzey Yan Yolda yüzey ıslak, hava yağmurlu, vakit gece, olay yerine 20 m mesafede yaya üst geçidi olduğu halde demir bariyerle bölünmüş tek yönlü yoldan karşıya geçmeye çalışan müteveffanın tam kusurlu olduğu, araç sürücüsünün ise kusursuz olduğu kanaatinde bulunulduğu, gerekçeli ve denetime elverişli olan bilirkişi raporlarının oluş, usul ve yasaya uygun düştüğü ve davacı tarafça da kusur durumuna ilişkin mevcut delil durumunun aksine bir ispat ortaya konulamadığı karşısında, davacı vekilinin, davalı işleteninin de sorumlu tutulması gerektiğine yönelik istinaf başvurusunda isabet bulunmamaktadır.
 
@@ -76,6 +80,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; A)1-6100 sayılı Hukuk Muh
 
 ## İstanbul BAM 8. HD 2021/1966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714072800)
+
 Mahkemece hükme esas alınan uzlaşma tutanağında müvekkilinin tazminat hakkından vazgeçtiğine ilişkin herhangi bir madde yazılmadığı, CMK'nın 253 üncü maddesinde "Uzlaşma teklifinde bulunulması halinde, kişiye uzlaşmanın mahiyeti ve uzlaşmayı kabul veya reddetmesinin hukukî sonuçları anlatılır." dendiğini, müvekkiline uzlaşmanın sonuçları ve mahiyetinin anlatılmadığı, bilgilendirilmediği, avukatla kendini temsil etmemiş bir kısım tedavi giderleri ve bir nebze manevi acısının giderilmesi karşılığında şikayetinden vazgeçtiği, maddi tazminat hakkından feragat etmediği, hükme esas alınan tutanak incelendiğinde görüleceği üzere müvekkilinin tazminat hakkından feragat ettiğine ilişkin hiç bir şekilde beyanda bulunmadığı, sadece şüpheli hakkındaki şikayetinden vazgeçtiği, yerleşik yargıtay içtihatları gereği zarar gören ceza yasalarına göre sorumluluğu bulunan kusurlu sürücü ile uzlaşırken, kendisine motorlu araç işleteni ve sigorta şirketinin de sorumluluktan kurtulacağı, onlara da tazminat davası açamayacağı tereddüte mahal vermeksizin açıkça ve ayrıntılı olarak anlatılmalı, bu hususta yazılı beyanı alınıp imzalatılması gerektiği, ancak hükme esas alınan bu tutanakta müvekkiline sigorta
 şirketine veya sürücüye karşı maddi tazminat davası açamayacağının anlatılmadığı, hiçbir hukuki bilgisi olmayan müvekkilinin imzalamış olduğu tutanak sonucu sigorta şirketine tazminat davası açamayacağını anlamasının imkansız olduğu, tutanakta şüphelinin, müvekkilinin sadece tedavi giderini karşılayacağından ödeme yaptığını açıkça beyan ettiği, davalı şirketinin hiçbir aşamada mahkemenin gerekçesine uyan bir savunması yokken bilirkişi raporlarına ve ıslah dilekçelerine itiraz dahi etmemişken mahkemenin vermiş olduğu bu kararın hatalı olduğu hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazası nedeniyle efor kaybı (sürekli iş göremezlik) ve geçici iş göremezlik zararı ile yol masrafı ve tedavi giderleri istemine ilişkindir.
 
@@ -84,6 +90,8 @@ Mahkemece hükme esas alınan uzlaşma tutanağında müvekkilinin tazminat hakk
 HÜKÜM :Gerekçe uyarınca; 1-)Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.nun 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2020/4014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619052000)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemlerine ilişkindir.
 
@@ -95,6 +103,8 @@ Davacılar vekilinin istinaf başvuru dilekçesinde ileri sürdüğü, reddine k
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacılar vekilinin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2020/3739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608140300)
 
 Yargıtay Hukuk Genel Kurulunun 30.11.2005 gün ve 2005/4-648 E.-2005/691 K. sayılı ilamında da aynı esaslar benimsenmiştir. Davacı üzerinde doğan zararın niteliği de belirlenmelidir. Davacının destekten yoksun kalma tazminatı talebine dayanak olarak gösterdiği zarar, murisin ölümü sonucunda meydana gelmekle birlikte muris üzerinde doğan bir zarardan ayrı ve salt onun desteğinden yoksun kalınması olgusuna dayalı, mirasçılık sıfatıyla bağlı olmaksızın uğranılabilen bir zarardır. Böyle bir zararın murisin kendisinin sahip olacağı hakla bir ilişkisi olmadığı gibi doğrudan murisin zararıyla bağlı ve onunla sınırlı bir zarar da değildir. Murisin ölümü zararı doğuran olay olmakla birlikte, zarar doğrudan üçüncü kişi durumundaki destekten yoksun kalanlar üzerinde oluşmuştur. Buradaki zarar, mirasçıların salt bu sıfatla devraldıkları murislerinin uğradığı ve ondan intikal eden bir zarar da değildir. Talep edilen destek zararı, ölenin değil, üçüncü kişilerin üzerinde doğan dolaylı ve yansıma yolu ile meydana gelen zarardır.
 Burada üzerinde durulması gereken en önemli husus ise, araç sürücüsünün kazanın meydana gelmesinde tam veya kısmi kusurlu olmasının, üçüncü kişi durumunda bulunan desteğinden yoksun kalanlara karşı ileri sürülüp sürülemeyeceğidir. 2918 sayılı Karayolları Trafik Kanunu’nun (KTK) 85. maddesi, işleten ve araç işleticisinin bağlı bulunduğu teşebbüs sahibinin hukuki sorumluluğunu düzenlemiştir. Motorlu araçların işletilme tehlikesine karşı zarar gören üçüncü şahısları korumak amacıyla getirilmiş bulunan bu düzenleme ile öngörülen sorumluluğunun bir kusur sorumluluğu olmayıp, sebep sorumluluğu olduğu ve araç işletenin sorumluluğunun, sebep sorumluluğunun ikinci türü olan tehlike sorumluluğu olduğu hususu bilimsel ve yargısal içtihatlarla kabul edilmektedir (Eren, F.: Borçlar Hukuku Genel Hükümler, 14. b, s.670; Kılıçoğlu,A.: Borçlar Hukuku Genişletilmiş 17. B, Ankara 2013, s.366 vd).
@@ -108,6 +118,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Bakırköy 7. Asliye Ticaret Mahkemesinin 09/07/2
 
 ## İstanbul BAM 8. HD 2020/3560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601498800)
+
 Dava, trafik kazası sonucunda meydana gelen ölüm olayına bağlı olarak açılmış destekten yoksun kalma tazminatı isteğine ilişkindir.
 
 …
@@ -120,6 +132,8 @@ Ne var ki sigortacı (somut olayda ...) işletene düşen hukuki sorumluluğu ü
 HÜKÜM: Gerekçe uyarınca; 1-Usûl ve yasaya uygun İstanbul 12. Asliye Ticaret Mahkemesi'nin 22/05/2018 tarih ve 2015/924 E. - 2018/479 K. sayılı kararına karşı davacılar vekili tarafından yapılan istinaf başvurusunun yukarıda (2) sayılı bentte gösterilen nedenlerle, davalı vekili tarafından yapılan istinaf başvurusunun ise yukarıda (1) sayılı bentte açıklanan nedenlerle HMK 353/1-b/1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/3404 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586260000)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -140,6 +154,8 @@ Bu hususa değinen istinaf talebi yerindedir. Davalı ... aleyhine maddi ve mane
 KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davacı vekilinin, davalı ... vekilinin, davalı ... vekilinin, davalı ... Sigorta A.Ş. vekilinin, davalı ... vekilinin, davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/1675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555751200)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece; gerek yüklemeyi gerekse taşıma işini gerçekleştiren davalı şirketin kazada % 100 kusurlu olduğu; bu nedenle talep edilebilecek zararın tamamından sorumlu olduğunu; söz konusu zararın iş makinasında orjinali dışında yapılan boya işlemi olduğu; bu boya işleminden dolayı iş makinasındaki değer kaybının % 1 mertebesinde oluşacağı ve bunu 7.426,90 TL olduğu; bunun dışında makinada bir hasarın bulunmadığı, fonksiyon ve işlemesi yönünden bir zararın söz konusu olmadığı; davacı tarafın, varma noktasına ulaşan makina sebebiyle davalıya, o makinayı ulaştırmasından dolayı her hangi bir navlun ücreti ödemediğinden; makinanın tesliminde bulunmak üzere varış noktasına gitmek için harcadığı bilet parasını isteyemeyeceği; kazadan sonra iş makinasını davalının varış noktasına taşıttığı; davacı tarafın dava dışı alıcıya tanımış bulunduğu uzatılmış garanti ve yedek parça garantisinin verilmesinin gerekmediği; zira iş makinasında bunları gerektirecek bir hasarın oluşmadığı, bunları kendi iradesiyle ve gerekmediği halde verdiğinden davalıdan isteyemeyeceği gerekçesiyle davanın kısmen kabulü ile 7.426,90 -TL'nin 17/06/2014 tarihinden itibaren avans faizi işletilerek davalıdan tahsiline, fazla

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/1607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174700700)
+
 Davacı vekili dava dilekçesinde özetle; 07/01/2023 tarihinde, müvekkilinin maliki olduğu ... plaka sayılı araç ile davalıların işleteni olduğu, dava dışı araç sürücüsü ...'nun sevk ve idaresindeki, ... plaka sayılı aracın çarpışması sonucu maddi hasarlı trafik kazasının meydana geldiğini, müvekkilinin aracında meydana gelen hasarın karşılanması için karşı aracın trafik sigortacısı, dava dışı ... Sigorta A.Ş. aleyhine, Sigorta Tahkim Komisyonu nezdinde yapılan başvuru sonucu, ... plakalı araç sürücüsü dava dışı ...'nun, asli kusurlu bulunduğunu, tahkim komisyonunca, araç onarım bedeli, araç değer kaybı ve ikame araç bedeline yönelik talebin kısmen kabul edildiğini, müvekkilinin bakiye zararının karşılanmadığını bu nedenle, 96.626,96-TL bakiye araç hasarı bedeli ve 48.024,45-TL bakiye araç değer kaybının tahsili için davalılar aleyhine İstanbul 29. İcra Müdürlüğü'nün ...
 
 …
@@ -63,6 +65,8 @@ Somut olayda, davalı idarenin işleten sıfatıyla zarardan sorumlu olduğu anl
 
 ## Ankara BAM 35. HD 2025/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174743200)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait araç ile davalıya sigortalı araç arasında trafik kazası meydana geldiğini, kazanın davalıya sigortalı araç sürücüsünün kusuru ile meydana geldiğini, aracın pert olduğunu, sigorta şirketine yapılan başvuru neticesinde ödeme yapılmadığını, Sigorta Tahkim Komisyonu'na yapılan başvurunun görevsizlik nedeniyle reddedildiğini belirterek, şimdilik 50.000,00 TL pert bedelinin davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili cevap dilekçesinde; dava şartının noksan olduğunu, araç satıldıktan sonra hasar başvurusunun yapıldığını, araç üzerinde ekspertiz çalışması yapılamadığını, alacağın zaman aşımına uğradığını, sigortalı araç sürücüsünün kusursuz olduğunu bildirerek, davanın reddine karar verilmesini istemiştir.
@@ -81,6 +85,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, Ankara 12. Asliye Ticaret M
 
 ## İstanbul BAM 40. HD 2025/1322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175238800)
+
 Davacı vekili dava dilekçesinde özetle: Davalı sürücü ...'un sevk ve idaresindeki, davalı ... Genel Müdürlüğü adına tescilli, davalı ...Sigorta Şirketi tarafından ZMMS poliçesi kapsamında sigortalı ... plakalı araç ile müvekkili ...'ın yönetimindeki... plakalı aracın karıştığı kazada davacının ağır şekilde yaralandığını, davalı sürücü ...'un %100 kusurlu olduğunu, davalı sigorta şirketi tarafından bir süre sonra taraflarına kısmi bir ödeme yapıldığını belirterek, şimdilik 2.000 TL maddi tazminatındavalılardan müştereken ve müteselsilen; 100.000 TL manevi tazminatın kaza tarihinden itibaren işletilecek ticari avans faizi ile birlikte davalılar ...
 
 …
@@ -93,6 +99,8 @@ Aynı maddenin 2. fıkrası uyarınca ağır bedensel zarar veya ölüm hâlinde
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A-Davalı ... Genel Müdürlüğü vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 35. HD 2025/1216 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172214700)
 
 Davacı vekili dava dilekçesinde; 11.12.2020 tarihinde ... sevk ve idaresindeki ...'ın maliki olduğu ve ... Sigorta A.Ş.'ye kasko sigortası ile sigortalı ... plakalı aracın davacının sevk ve idaresindeki ... plakalı araçla çarpıştığını, kazanın oluşumunda ... plakalı araç sürücüsünün %100 kusurlu olduğunu, davacının en az %59 oranında sakat kaldığının İnönü Üniversitesi Tıp Fakültesi Turgut Özel Tıp Merkezi Adli Tıp Anabilim Dalı Başkanlığının maluliyet raporunda görüldüğünü, ... plakalı aracın ZMMS poliçesi sigortacısı olan davalı ...
 
@@ -113,6 +121,8 @@ Kaza başı limitini tüketen davalı sigortacının, 2918 sayılı Karayolları
 
 ## İstanbul BAM 8. HD 2025/1106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158315200)
+
 Şti. yönünden olay tarihi 13.10.2015 tarihinden itibaren işleyecek avans faizi ile birlikte tahsilde tekerrür olmamak kaydı ile davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesine,Manevi tazminat yönünden; davanın KISMEN KABULÜ ile, 20.000,00-TL manevi tazminatın kaza tarihi olan 13.10.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı .... Şti. dan alınarak davacıya ödenmesine fazlaya ilişkin manevi tazminat talebinin reddine, karar verilmiştir.Karara karşı davacı vekili ve davalı ... Sigorta A.Ş vekili tarafından istinaf yasa yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; mahkemece manevi tazminata ilişkin verilen kısmen kabul kısmen ret kararının kaldırılarak, davanın talep edildiği gibi tam kabulüne karar verilmesi gerektiğine yöneliktir.Davalı ...
 Sigorta A.Ş vekilinin istinaf nedenleri ise; müvekkil şirket tarafından davacıya yapılan ödemenin davacı taraf ile yapılan sulh sözleşmesi kapsamında yapıldığı, davacı tarafından yapılan ödemenin dava dışı tahsilat olduğunun ileri sürülmüş olmasında davacının kötü niyetli olduğu, mahkemece davanın maddi tazminat yönünden feragat nedeniyle reddine karar verilmesi gerekirken, işin esasına girilmiş olmasının usul ve yasaya aykırı olduğu, müteselsil sorumlularından biri hakkındaki davadan feragat edilmesi halinde diğer davalının da sorumluluktan kurtulacağı, dolayısıyla diğer davalı yönünden de kararın kaldırılması gerektiği; maddi tazminata ilişkin yapılan hesaplamada müvekkil şirketin kalan teminatının hatalı tespit edildiği, kabule göre de hükmedilen faiz cinsinin yasal faiz olması gerektiği bu nedenlerle mahkemece verilen kararın kaldırılarak davanın reddine karar verilmesi gerektiğine yöneliktir.Dava; trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.(1)Müteselsil sorumluluğa ilişkin hukuki sonuçlar BK'nun 61, 62, 106, 155, 162, 163, 166, 168. maddelerinde düzenlenmiştir.
 Borçlar Kanunu hükümleri uyarınca müteselsil sorumluluğun bazı hukuki sonuçları vardır.Müteselsil borçlulardan her biri, alacaklıya karşı borcun tamamından sorumludur. (BK 162/1).
@@ -122,6 +132,8 @@ Borçlar Kanunu hükümleri uyarınca müteselsil sorumluluğun bazı hukuki son
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/İstanbul 10. Asliye Ticaret Mahkemesi'nin 25/12/2024 tarih ve 2015/1301 Esas - 2024/903 Karar sayılı kararına karşı davacı vekili ile davalı ... Sigorta AŞ vekilinin istinaf başvurusunun KABULÜNE, a/İstinaf yasa yoluna başvuran davacı vekili ile davalı ... Sigorta AŞ tarafından yatırılan istinaf karar ve ilam harcının talep halinde taraflara iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran taraflar tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul 10. Asliye Ticaret Mahkemesi'nin 25/12/2024 tarih ve 2015/1301 Esas - 2024/903 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149836300)
 
 Dairemize hitaben sunduğu 16/03/2023 günlü dilekçe ile de; Sağlık Bakanlığı Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi'ne ait 02/03/2023 günlü ekteki Sağlık Kurulu raporundan da anlaşılacağı üzere müvekkilinin eldeki davaya konu kaza tarihine çok yakın bir tarihte (26/08/2017) fiil ve ceza ehliyetine sahip bulunmadığının tespit edildiğini, her ne kadar Sulh Hukuk Mahkemesi'nce müvekkilinin rapor tarihi itibariyle kısıtlanmasına gerek olmadığı kabul edilmiş ise de, bu durum geçmişteki fiil ehliyeti yokluğunu ortadan kaldırmayacağından son sunulan rapor doğrultusunda davanın müvekkili yönünden reddine karar verilmesini talep etmiştir.
 Dava; trafik kazası neticesinde meydana gelen araç hasarına dayanarak açılmış, maddi tazminat isteğine ilişkindir.Davacı yabancı şirkete ait ... plaka sayılı araçla, davalı ...'nın maliki olduğu ... plaka sayılı aracın karıştığı 17/07/2017 günlü çift taraflı trafik kazasında ... plaka sayılı aracın hasarlandığı, aynı zamanda iş bu aracın sürücüsünün ve eşinin de yaralandığı, kazaya sebebiyet veren araç sürücüsünün ... plaka sayılı aracı sevk ve idare eden davalı ... olduğu ve talep konusu olayla ilgili olarak Gökçeada Asliye Ceza Mahkemesi nezdinde görülerek yasa yolu denetiminden de geçmek suretiyle 04/04/2022 tarihinde kesinleşen 2017/218 Esas-2021/71 Karar sayılı ceza yargılamasına ilişkin dava neticesinde, ... plaka sayılı araç sürücüsü olan sanık ...'in tam kusurlu olduğu kabul edilerek cezalandırılması cihetine gidildiği ve ... plaka sayılı araçta kaza anında araç sürücüsünden başka ... isimli çocuğun bulunduğu ve bu kişinin araç malikinin oğlu olduğu dosya kapsamından ve UYAP sorgusundan anlaşılmakta olup; somut olayda kazaya sebebiyet veren araç maliki davalı, fiil ehliyetine sahip olmadığını ve aracının bu durumdan yararlanılarak bilgisi ve rızası dışında alındığını ileri
@@ -172,12 +184,16 @@ Davacıların istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 13. HD 2025/308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130555400)
+
 TBK'nun 225/1 fıkrası uyarınca ağır kusurlu olan satıcının, satılandaki ayıbın kendisine süresinde bildirilmemiş olduğunu ileri sürerek sorumluluktan kurtulamayacağı, davalının, bilgisi dahilinde ve arızanın giderilmesi için yaptırılan motor değişimini davacıya satış sırasında bildirmediği, bu durumun davacının bilgisi dahilinde olduğunu ispat eder delil sunamadığı, dinlenen davalı tanığının davacının araçtaki motor değişiminden haberdar olduğuna dair bir beyanı bulunmadığı, bu nedenle davalının, davacı tarafından muayene ve ihbar külfetinin yerine getirilmediği savunmasına dayanarak sorumluluktan kurtulamayacağı, davacının seçimlik haklarından TBK'nun 227/1-(2) bendinde düzenlenen semende indirime yönelik seçimlik hakkını kullandığı, makine mühendisi bilirkişi tarafından araçta motor değişimi yapılmış olmasının, aracın motor değişimini gerektirecek düzeyde ciddi bir arızaya maruz kaldığı kanaati oluşturacağını ve aracın ikinci el satış değerinde 50.000,00-TL değer kaybı oluşturacağını belirttiği, nitekim davacının davalıdan 11/07/2016 tarihinde 262.500,00-TL bedelle satın aldığı aracı, henüz bir yıl dolmadan19/04/2017 tarihinde 200.000,00--TL değerle satmış olduğu, mahkemece
 davanın kabulüne karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, davalının muayene ve ihbar külfetinin yerine getirilmediğine, davalının sorumlu olduğu kabul edilse dahi araç düşük bedelle satın alındığı için semende indirim talep edilemeyeceğine yönelik istinaf sebeplerinin yerinde olmadığı anlaşılmıştır. Sonuç itibariyle; ilk derece mahkemesi hüküm ve gerekçesinde usul ve yasaya aykırı bir yön bulunmadığı gibi kamu düzenine aykırılık da tespit edilmediğinden, davalının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116947600)
 
 Davacı vekili dava dilekçesinde, ZMMS poliçesi ile davalı sigorta şirketi tarafından sigortalı ... plakalı aracın 28/07/2020 tarihinde kural ihlali neticesinde kusurlu olarak ölümlü/yaralamalı trafik kazası sonucu araç sahibi ...'nın öldüğünü, eşi davacı ...'nın ise %51 oranında sürekli engelli kaldığını, Sigorta Tahkim Komisyonu'na başvurulduğunu, hakem heyetinin 2022E.33940 sayılı dosyası ile uyuşmazlığın incelenerek karara bağlandığını, ancak itiraz hakem heyeti incelemesinin süresinde bitirilemediği gerekçesiyle dosyadan el çekip adli yargıya tevdii ettiğini, bunun üzerine davalıya 07/10/2022 tarihinde tekrar başvuruda bulunulduğunu, ancak yine ödeme yapılmadığını ileri sürerek şimdilik 10,00 TL geçici iş göremezlik, 10,00 TL sürekli iş göremezlik, 10,00 TL bakıcı gideri ve 10,00 TL tedavi giderinin kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

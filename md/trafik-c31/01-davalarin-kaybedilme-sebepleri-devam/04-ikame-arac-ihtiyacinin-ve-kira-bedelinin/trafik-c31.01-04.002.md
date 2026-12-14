@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157966800)
+
 Davacı tarafça, araca konulan mazot içinde standart değerlerin üstünde su bulunması nedeniyle motor değişimi yapılması sonucu aracın kullanılamaması sebebiyle araç kiralamak zorunda kaldığı, yaşanılan süreç nedeniyle manevi zarara uğradığı, araçtan yoksun kalınan süreye ilişkin kasko maliyeti oluştuğu, araçta değer kaybı oluştuğu iddiasıyla eldeki dava açılmıştır.Mahkemece dosya kapsamına alınan bilirkişi raporunda, aracın çalışamaz durumu gelmesi, daha sonra bu konuda yapılan tespitler ve resmi işler ile araçta yapılan onarım nedeni ile davacının araç kiralamak zorunda kalacağı, bu nedenle talep edilen araç kiralama bedeli ile ilgili belge olmasa da onarımın tamamlanması için gerekli 6 günlük süre içinde günlük 250,00 TL dan davacının araç mahrumiyet zararının 1.500 TL olacağı belirtilmiştir.Dava dilekçesi ekinde dosyaya sunulan araç kiralamasına ilişkin faturanın tarihi 04.02.2019 olup, söz konusu faturada araç kiralama bedeli 1.566,06 TL olarak gösterilmiş ise de bu faturanın davalıya karşı ileri sürülebilmesi mümkün değildir.Davacının aracı kullanamadığı süre için araç mahrumiyet zararı talep etmesi mümkün olup, bu yöndeki zararın varlığının kabul edilmesi için somut bir
 belgeye gerek yoktur. Bu kapsamda hasarın meydana geldiği tarih itibariyle tespit edilen günlük araç kiralama bedelinin makul olduğu gözetildiğinde mahkemece 1.500 TL araç mahrumiyet zararına hükmedilmesinde isabetsizlik olmayıp, tarafların bu hususa ilişkin istinaf sebepleri yerinde görülmemiştir. 6098 sayılı Türk Borçlar Kanunu'nun 58. maddesi uyarınca, manevi tazminata hükmedilebilmesi için kişilik hakkının hukuka aykırı bir şekilde zarara uğraması gerekir. Kişilik haklarının zarar görmediği hallerde, eylem hukuka aykırı olsa dahi manevi tazminata hükmedilmesi olanaklı değildir. Somut olayda, araca konulan mazotun ayıplı olması nedeniyle aracın kullanılamaması ve araçta motor değişimi yapılması nedeniyle davacının kişilik haklarının zarar gördüğü kabul edilemez.
 
@@ -29,6 +31,8 @@ belgeye gerek yoktur. Bu kapsamda hasarın meydana geldiği tarih itibariyle tes
 KARAR:Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2025/446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119806300)
 
 Davalı ... vekili cevap dilekçesinde özetle; davacıların idarenin kusuru nedeniyle zarara uğradıklarını iddia ettiklerinden davanın öncelikle görev yönünden reddinin gerektiğini, belediyeye ait araç sürücüsünün kaza tarihinde müvekkili şirketin işçisi olmadığından husumet yönünden reddinin gerektiğini, bu nedenle davanın ...ye ihbar edilmesini, usul ve yasaya aykırı açılan davanın reddini talep etmiştir.
 
@@ -51,6 +55,8 @@ Davalı .... vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereği
 
 ## İstanbul BAM 8. HD 2025/371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128486500)
+
 Dava, trafik kazasına bağlı cismani zarar nedeniyle tazminat istemine ilişkindir.
 
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; özellikle bilirkişi heyeti tarafından düzenlendiği anlaşılan 25/03/2021 tarihli kusura ilişkin raporun, kazanın oluş şekline, dosya kapsamına uygun, kaza tespit tutanağı ile uyumlu, denetime ve hüküm vermeye elverişli olmasına göre hükme esas alınmasında usul ve yasaya aykırılık bulunmamasına, maluliyet tespiti bakımından 27/05/2020 tarihli raporun kaza tarihi itibariyle yürürlülükte bulunan Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliğe göre tespit yapılmış bulunmasına, Sağlık Bilimleri Üniversitesi İstanbul Eğitim ve Araştırma Hastanesi tarafından düzenlenen raporun hangi kriterler esas alınarak düzenlendiği belli olmadığından ve bu suretle esasen iki rapor arasında çelişkiden söz edilemeyeceğinden, maluliyete ilişkin 27/05/2020 tarihli raporun hükme esas alınmasının doğru olmasına, dosyada mübrez araç ruhsat kaydı, araç kiralama sözleşmesi, vergi kayıtları, beyannameler, faturalar, aracın teslim kayıtları ve tüm dosya kapsamından kazaya karışan ... plakalı
@@ -59,6 +65,8 @@ aracın davalı adına kayıtlı olduğu, ancak aracın dava dışı ... San AŞ
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine …
 
 ## İstanbul BAM 13. HD 2024/1549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072816600)
 
 Dava; davacı tarafından satın alınan aracın ayıplı olduğu iddiasına dayalı olup, satış bedelinin, ilave donanım masraflarının, bakım ve onarım masraflarının ve aracın kullanılamadığı süre boyunca ikame araç kiralama için yapılan masrafların davalılardan tahsili istemine ilişkindir.
 
@@ -74,6 +82,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; A-Davacının istinaf başvurusunun 61
 
 ## İzmir BAM 11. HD 2024/1153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039160100)
+
 Dava, trafik kazası nedeni ile davacının aracında oluşan değer kaybı ve mahrumiyet zararının işletenin hukuki sorumluluğu ve ZMMS kapsamında tahsili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın araç maliki yönünden husumet nedeniyle reddine, diğer davalı yönünden kabulüne, karar verilmiştir.
 
 …
@@ -82,6 +92,8 @@ Toplanan tüm deliller ile hukuki ve maddi vakıalar karşısında; ilk derece m
 artırım dilekçesindeki talebini ile sınırlı olarak poliçe limiti dahilinde hüküm altına alınmasına, zararın poliçe kapsamı dışında kaldığının davalı sigorta şirketi tarafından ispat edilememesine, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, aşağıda belirtilen hususlar dışındaki sair istinaf itirazlarının reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 8. HD 2023/1379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939186400)
 
 Dosyaya sunulan sigorta şirketi tarafından alınan bilirkişi raporunda; davalı şirkete karşı rücu davası açma konusunda dava şartının oluşmadığı görüşünün bildirilmesi üzerine bilirkişi heyeti oluşturularak rapor alındığı, bilirkişi heyeti 05/11/2018 tarihli raporunda; olayın davacı tarafın ileri sürdüğü gibi meydana gelmesinin mümkün olduğu, onarım masrafının KDV hariç 27.667,00-TL olduğunun belirtildiği, onarım bedeline itirazlar üzerine mahkemece yeni bir bilirkişiden rapor alındığı, bilirkişi tarafından verilen 15/01/2019 tarihli raporda; araçtaki toplam hasar tutarının KDV hariç 29.915,69-TL (KDV dahil 35.300,51-TL olabileceği, aracı kullanamamaktan doğan zararın 1.200,00-TL olduğu yönünde görüş açıklandığı, mahkemece raporlar arasındaki çelişkinin giderilmesi için ATK Trafik İhtisas dairesinden rapor alınmasına karar verildiği, ATK Trafik İhtisas Dairesi tarafından düzenlenen 12/09/2019 tarihli raporda; kazanın davacı veya davalı tarafından iddia edilen şekilde meydana gelip gelmediğinin belirlenmesinin mümkün olmadığı, gerçek hasar bedelinin 30.240,80-TL, araç yoksunluğu bedelinin 630,00-TL olduğu yönünde görüş açıklandığı, ilk derece mahkemesi tarafından ise, davalı ...
 şirketinin olayın davacı sigortalının iddia ettiği gibi gerçekleşmediğini ispat edemediği görüşünden hareketle davalının meydana gelen sonuçtan sorumlu olacağı, hasar ve ikame araç bedeline ilişkin ise gerek alınan ekspertiz raporu ile uygunluk göstermesi gerekse de piyasa koşullarını gözetmesi nedeniyle 15/01/2019 tarihli bilirkişi raporunun hükme esas alınması gerektiği sonucuna varılarak karar verildiği anlaşılmıştır.HMK'nın 281.maddesinde tarafların bilirkişi raporunda eksik gördükleri hususların bilirkişiye tamamlattırılmasını, belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilecekleri, mahkeme bilirkişi raporundaki eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulmasını sağlamak için bilirkişiden ek rapor alabileceği, ayrıca gerçeğin ortaya çıkması için gerekli görürse yeni görevlendireceği bilirkişi aracılığıyla tekrar inceleme yaptırabileceği, HMK'nın 282.maddesinde hakimin bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerledireceği düzenlenmiştir.
@@ -94,6 +106,8 @@ Somut olaya gelince, her ne kadar ilk derece mahkemesi tarafından meydana gelen
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 17/12/2019 tarih ve 2017/830 Esas 2019/1192 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/2 maddesi gereğince KISMEN KABULÜNE, a/İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran taraflar tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2-)İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 17/12/2019 tarih ve 2017/830 Esas - 2019/1192 Karar sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2023/1160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915695500)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasındaki ticari ilişkinin müvekkili şirkete ait emtianın yurtdışında bulunan üçüncü …
 
@@ -110,6 +124,8 @@ Dava; nakliye tedarikçi sözleşmesine dayalı itirazın iptali istemine ilişk
 Eldeki davada; taraflar arasında taşıma ilişkisinden kaynaklanan cari hesap bulunduğu, taralar arasındaki uyuşmazlığın, davalının 81.318,91 TL tutarlı faturanın 31.335,48 TL lik kısmına itiraz etmesi olduğu,mahkemece; taraflar arasında akdedilen nakliye tedarikçi sözleşmesi, mail yazışmaları ve bilirkişi raporları birlikte değerlendirildiğinde, takip dayanağı faturanın davalı şirket kayıtlarında yer almadığı, her iki tarafın defterlerinde kayıtlı olduğu üzere 21/09/2018 tarihli 31.335,48 TL bedelli faturanın davalı tarafından sözleşmeye dayalı ve fiyat farkı olarak kesildiği, davacı tarafından yeni bir fatura düzenlenerek fiyat farkının iptal edildiği, taraflar arasındaki sözleşme uyarınca davalının ikame araç temininden doğan fiyat farkını davacıdan talep etmesinin mümkün olduğu, ancak tarafların fiyat farkı konusunda anlaşamadıkları için 31.335,48 TL bedelli fatura düzenlendiği, davacının talep edebileceği fiyat farkının 1.000 Euro yani 7.642,80 TL olduğu, farklı bir tutar uygulanması halinde davacının sebepsiz zenginleşeceği kanaatiyle davanın kısmen kabulüne şeklinde karar verilmişse de verilen kararın yanılgılı kanaatle verildiği anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2023/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883941400)
 
 Davalı vekili cevap dilekçesinde özetle; bağımsız eksper tarafından aracın diagnos cihazına bağlatılmış ve aracın ilk olarak 79.859 km'de arıza uyarısı verdiği ilerleyen kilometrelerde de arıza uyarıları vermeye devam ettiği, ancak araç kullanıma devam edilerek 80.918 km'de araç bloğunu patlatmış olduğu şeklinde tespitlerde bulunulduğunu, davacının ilk ikaz sonrası 1.000 km'yi aşan bir mesafede ve yineleyen ikazlara rağmen aracın kullanılmasının sürücünün ağır ihmalini ortaya koyduğunu, sigortalının arızayı en başından itibaren bilmesine rağmen aracı servise götürmeyip, gerekli bildirimi arızanın ortaya çıkışında hemen müvekkiline yapmaması nedeniyle rizikonun gerçekleşmesine kasten sebebiyet verdiğini, zarar miktarını kasten artırıcı eylemlerde bulunduğunu, müvekkilinin zarardan sorumlu tutulamayacağını, sigortalının genel şartlara aykırı davrandığını, ikaz lambalarının davaya konu olaydaki gibi bir durumda yanmaması halinde sorumluluğun müvekkiline değil, aracın ayıplı olması sonucunu doğuracağı için ihbar olunana yüklenmesi gerektiğini bildirerek davanın reddini istemiştir.
 
@@ -131,6 +147,8 @@ Hal böyle olunca, mahkemece yargılama aşamasında alınan bilirkişi kök ve 
 
 ## İstanbul BAM 8. HD 2023/195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862671100)
+
 Sigorta A.Ş'ye yönelik destekten yoksun kalma tazminatına ilişkin taleplerinden feragat ettikleri, sigorta şirketi dışında kalan diğer gerçek kişi davalılar yönünden, herhangi bir feragat bulunmamakta ise de; davacıların feragatname tarihindeki nihai ve gerçek maddi zararlarının %39 fazlasıyla sigorta şirketi tarafından ödenmiş olması karşısında, sigorta şirketi dışında kalan davalılar bakımından da davanın konusuz kaldığının hesap bilirkişisi raporuyla tespit edildiği, davacıların tedavi giderine ilişkin olarak düzenlenen 28/07/2017 günlü ek hesap bilirkişi raporundan da anlaşılacağı üzere, 90.000,00-TL'lik faturalı ödemenin kusura isabet eden bölümünün davalılardan tahsilinin istenebileceği, ayrıca araç hasarına, ikame araç bedeline, ilişkin zarar bakımından da yine kusura isabet eden 4.062,92-TL'nin davalı tarafça karşılanması gerektiğinin, 06/04/2015 tarihli bilirkişi raporuyla belirlendiği, kusur durumu, ekonomik koşullar, tarafların sosyo-ekonomik durumları, olayın ağırlığı, olay tarihi gözetildiğinde, davacıların manevi tazminata ilişkin taleplerinin kısmen kabulüne karar verilmesinin uygun olacağı, davalı tarafa ait aracın ticari amaçla işletilen minibüs olması nedeniyle,
 avans faizine hükmedilmesi gerektiği benimsenerek;- Davacılar ... ve ...'ın davalı sigorta şirketi yönünden açmış oldukları maddi tazminat (destekten yoksun kalma) davasının feragat nedeniyle reddine, -Davacılar ... ve ...'ın, davalılar ... ve ... yönünden açmış oldukları maddi tazminat (destekten yoksun kalma) davası hakkında, talebin yargılama sırasında diğer davalı ...
 
@@ -140,11 +158,15 @@ GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca, 1-Bakırköy 1. Asliye Ticaret Mah
 
 ## İstanbul BAM 3. HD 2022/2429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812924600)
+
 İkame araç zararı:
 Araç kiralama ve filo şirketlerinden fatura karşılığı yapılan araç kiralama giderlerinin tahsili nedeniyle uğranılan zarardır." şeklinde tanımlandığı, buna göre her iki zarar tanımının birbirinden farklı olduğu, davacı tarafından talep edilen zarar tanımı ile bilirkişi tarafından hesaplaması yapılan ve yerel mahkemece hatalı şekilde kabul edilen zarar tanımının birbirinden farklı olduğu, hal böyle olunca “taleple bağlılık ilkesi gereği” bilirkişi tarafından yapılan ikame araç zararı hesaplamasının hiçbir surette dikkate alınmaması gerektiği, ancak yerel mahkeme tarafından itirazları değerlendirilmediği gibi, davacının talebi olmayan bir alacağın da kabulüne karar verildiği, davacının ikame araç zararı şeklinde bir talebinin bulunmadığı, Mahkeme kararında TBK 66 hükmüne dayanılarak Müvekkili Şirket'in kazadan ve sonuçlarından sorumlu olduğuna dair değerlendirme yapılmasının hatalı olduğu, öncelikle davasını ispat etmek külfetinin davacı üzerinde olduğu, fakat davacının iddiasını ispata yarayan hiçbir somut delil sunmadığı, hatta hükme esas alınan bilirkişi raporunda dahi kazanın oluşuna dair dosyada hiçbir belge/ tutanak vs olmadığı, kusura dair hiçbir değerlendirme yapılamadığı,
 tahminen bir rapor tanzim edildiğinin ifade edildiği, bu sebeplerle kararın usul ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir. HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , adam çalıştıranın sorumluluğu kapsamında maddi tazminat talebine ilişkindir. Dosya kapsamından; 22.12.2017 tarihinde, davalı ... A.Ş.'nin sorumluluk alanında bulunan Süleymanpaşa/Tekirdağ limanında, davalıya ait vinçlerden birinin taşıdığı konteynerin davacının sahibi olduğu ... plakalı çekici yarı römork aracın üzerine düştüğü, davacıya ait araca zarar verdiği anlaşılmaktadır. Dosyadaki belgelere göre ,davalı icra takibi sebebiyle davacıya 02.07.2018 tarihinde hasara ilişkin 99.060,36 TL ödeme yapmıştır. Davalı şirketin sorumluğun yönünden; TBK.nun 66 (BK.nun 55.) maddesinde yer alan "Adam çalıştıranın sorumluluğu" kapsamında sorumlu olup olmadığının irdelenmesi gerekir.
 
 ## İstanbul BAM 40. HD 2021/1934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714228500)
 
 Ancak kaza nedeniyle aracın pert olması durumunda ikame araç bedeli olarak sadece yeni bir araç satın alınması için gereken kabul edilebilir/makul süre için ispat edilebilecek tazminat istenebileceği nazara alındığında, davacı tarafça aracın pert olduğuna veya hasar durumuna ilişkin somut hiçbir delil sunmadığı, dolayısıyla bu zarar kalemi bakımından davasının reddi gerektiği sonucuna varılmış, Mahkemece bu konuda hüküm kurulmamış olması nedeniyle Dairemizce bu yönde karar verilmesi gerekmiştir. Diğer yandan; Dava konusu olayla ilgili ceza yargılamasının yapıldığı Beykoz 2. Asliye Ceza Mahkemesinin 2008/1087 Esas sayılı dosyasına ibraz edilen 16/02/2012 tarihli bilirkişi kurulu raporunda; davalı sürücü ...'in kazanın meydana gelmesinde asli kusurlu, davacı sürücü ...'un ise tali derecede kusurlu olduğu mütalaa edilmiş ve bu rapor esas alınarak verilen karar kesinleşmiştir. Eldeki dosyada da aldırılan bilirkişi raporu doğrultusunda, davalı sürücünün %75, davacı sürüsünün %25 oranında kusurlu oldukları kabul edilerek karar verilmiştir. Ceza mahkemesinde alınan bilirkişi raporu ile Mahkemece alınan rapor arasında çelişki bulunmadığı ve dosya içeriğine uygun olduğu değerlendirilmiştir.
 Bu nedenle, davacılar vekilinin kusura yönelik istinaf itirazı yerinde değildir.
@@ -155,6 +177,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacılar vekilinin i
 
 ## İstanbul BAM 43. HD 2021/1496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722301600)
+
 6102 Sayılı Türk Ticaret Kanunu 'nun 21.maddesi uyarınca, bir fatura alan kişi aldığı tarihten itibaren sekiz gün içinde, faturanın içeriği hakkında bir itirazda bulunmamışsa bu içeriği kabul etmiş sayılacağı hükmü gözetildiğinde, süresi içinde fatura içeriğine itiraz edildiği davalı tarafça ileri sürülmediğinden fatura içeriği dava konusu ... ve ... plakalı araçlara ilişkin hasar bedelleri ve yine ... plakalı araç için yapılan ikame araç giderinin davalı tarafça kabul edilmiş sayılacağından dava konusu faturaya karşılık icra takibinden sonra düzenlenen ve davacı tarafça kabul edilmeyen iade faturasına itibar edilemez.
 
 …
@@ -162,6 +186,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacılar vekilinin i
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Taraf vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690391600)
 
 Alınan ilk bilirkişi raporunda BK.52 çerçevesinde davacının müterafik kusuruna değinilmiş; taraf itirazları sonrasında 2.11.2015 tarihli 2.rapor alınmış ve yine bir kısım itiraz üzerine 8.12.2016 tarihli ek rapor alınmış gerekçeli ve yeterli incelemeye dayalı 2.rapor ve ek rapor hükme esas alınmıştır. Alınan ilk raporda davacının ortak kusurundan söz edilse de; yanlar arasındaki e-posta yazışmaları davalının farklı renkteki ön göğüs parçasının orjinali ile ne zaman değişeceği bilgisini vermek yerine doğrudan servis hizmetini iptal etmesi nedeniyle davacının müterafik kususundan bahsedilemeyeceği anlaşılmıştır. Davacı yan kazadan hemen sonra araç kiraladığını gösterir fatura sunmuş ancak bu faturanın içeriği bilirkişilerce doğrulanamadığı gibi; sigorta şirketince ikame araç sağlanıp sağlanmadığı hususu da da dosyaya yansımamıştır. Böyle olmakla beraber; kazalı aracın yasal onarım periyodu dışında davalı yanın sorumlu olacağı dönemler arasında hayatın olağan akışı başka aracın kullanılmasını zorunlu kılacağından bilirkişi raporundaki hesaplamaya itibar edilerek davacının 7.030.TL zararı olacağı sonucuna varılmıştır.
 Davacı yan hesaplamada baz alınan günlük tutarı itiraz etmiş ise de; bilirkişi raporunda ibraz edilen kiralamada sözleşmenin değerlendirilebilir bir belge olmadığını, araç bilgisine ulaşılamadığını açıkça belirttiğinden ancak ortalama değer dikkate alınarak yapılacak hesaplamanın doğru olacağı sonucuna varılarak günlük 150.TL den yapılan hesap hükme esas alınmıştır. Davalının aracın arıza değil hasar ile gelmesi nedeniyle yönetmeliğin uygulanamayacağı iddiası; garantiye tabi satış söz konusu olduğundan dikkate alınmamıştır. Davacının kazadan sonra derhal araç kiralaması tüm döneme ilişkin kira bedelinin davalıdan tahsilini zorunlu kılmadığından 15 günlük onarım süresi dışında 37 gün için hesap yapılmış, sürenin başlangıcı davalıya aracın onarım için teslim tarihi gözetilerek (15.8.2013) değerlendiilmiştir. Tüm bu gerekçelerle davacının davasının kısmen kabulüne" karar verilmiştir. Davacı vekili istinaf dilekçesinde;
@@ -176,12 +202,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun B
 
 ## İstanbul BAM 40. HD 2020/4456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625464400)
+
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, TTK'nın 1472. maddesi kapsamında davacı tarafından sigortalısına ödenen tazminatın halefiyet yoluyla tahsili amacıyla yapılan icra takibine vaki itirazın iptali istemine ilişkindir. Dosyadaki uzun süreli araç kiralama sözleşmesi, fatura, araç teslim formu ve bilirkşişi raporuna göre; kazaya karışan davalıya ait ... plakalı aracın, dava dışı ...AŞ.'ye uzun süreli kiralandığı ve kazanın bu kiralama dönemi içerisinde gerçekleştiği anlaşılmaktadır. Bu durumda Karayolları Trafik Kanunu'nun 85. maddesine göre davalının işleten sıfatı bulunmadığından, İlk Derece Mahkemesince husumet yokluğundan davanın reddine karar verilmesi isabetli olduğundan, davacı vekilinin bu yöne ilişkin istinaf iddia ve itirazı yerinde değildir. Ancak işbu davanın açılmadan önceki süreçte, davalı tarafça husumete yönelik hiçbir itiraz ve iddia dile getirilmemiştir. İcra dosyasına verilen itiraz dilekçesinde de bu hususa yönelik hiçbir itirazda bulunulmamıştır.
 HMK'nın 327. maddesinde, "Bir kişi davada sıfatı olmadığı halde, davacıyı, davalı sıfatı kendisine aitmiş gibi yanıltıp kendisine karşı dava açılmasına sebebiyet verirse, davanın sıfat yokluğu nedeniyle reddi halinde, davalı yararına yargılama giderlerine hükmedilemez." şeklinde düzenleme getirilmiştir. Somut uyuşmazlıkta, yukarıda da belirtildiği üzere, davalı taraf, dava öncesinde bu yönde hiçbir itirazda bulunmadığından, işbu davanın açılmasında davacıyı yanıltmıştır. Dolayısıyla, Mahkemece, davalı lehine vekalet ücreti ve yargılama giderlerine hükmedilmemesi gerekirken, davalı lehine vekalet ücreti ve yargılama giderine hükmedilmesi doğru olmadığından, davacı vekilinin bu yöne ilişkin istinaf iddia ve itirazı yerinde görülmüştür. Bu bağlamda; davacı vekilinin istinaf başvurusunun kabulüne, HMK'nın 353/1-b/2. maddesi gereğince, İlk Derece Mahkemesi kararının düzeltilerek esas hakkında yeniden hüküm kurulmasına karar verilmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davacı vekilinin istinaf başvurusunun KABULÜ ileYukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2020/3982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618455100)
 
 Dava, değer kaybı ve araç mahrumiyeti zararının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali isteğine ilişkindir.
 
@@ -192,6 +222,8 @@ Bu durumda mahkemece, araç mahrumiyeti zararı konusunda hesap yapmaya ehil, ko
 HÜKÜM: Gerekçe uyarınca; 1-Davalı ... vekili ile davalı ...'un istinaf başvurularının yukarıda açıklanan nedenlerle KABULÜ ile, Bakırköy 3. Asliye Ticaret Mahkemesi'nin 16/04/2018 tarih ve 2015/971E. - 2018/451 K. sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577253200)
 
 Dava, rücuen tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

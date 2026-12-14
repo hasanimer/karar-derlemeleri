@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/1122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157615800)
+
 Üye.... tarafından düzenlenen raporda da; kazanın meydana gelmesinde araç sürücüsü ...'ın asli ve %75 oranında, müteveffa yaya ...' ın tali ve %25 oranında kusurlu olduğu, kazanın alkole bağlı olarak meydana geldiğinin söylenemeyeceği, kazanın münhasıran alkole bağlı olarak meydana gelmediği kanaatine varıldığının bildirildiği, nöroloji uzmanından alınan ek raporda da; kazanın münhasıran alkole bağlı olarak meydana gelmemiş olduğunun bildirildiği, nöroloji uzmanı ile trafik bilirkişilerinden aldırılan raporda, kazanın münhasıran alkolün etkisi ile meydana gelmediğinin tespit edildiği, meydana gelen zararın poliçe teminatı kapsamında kaldığı, davacının poliçe kapsamında ödemiş olduğu zarar için sigortalısına rücu hakkının bulunmadığı gerekçesi ile;'Davanın reddine" karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; davalının maliki olduğu, müvekkili şirkete zorunlu trafik sigortalı aracın 17.06.2016 tarihinde yaya ...'a çarparak ölümüne neden olduğunu ve araç sürücüsünün kaza mahallini terk ettiğini, ceza yargılamasında sigortalı araç sürücüsünün ehliyetsiz olduğu, alkol aldığı ve olay yerini terkettiğinin tespit
 edildiği, eldeki davanın olay yerini terk nedenine dayanmasına rağmen mahkemece bu hususta inceleme ve değerlendirme yapılmadığı, olay yerinin terk edilmesinin tek başına rücu sebebi olduğu, ispat yükü kendisine düşen davalı tarafça zorunlu sebeplerle kaza mahallinden ayrıldığının ispatlanamadığı, ceza dosyası kapsamı itibariyle sürücünün aşırı alkollü ve ehliyetsiz olduğunun anlaşılmasına rağmen kazanın münhasıran alkolün etkisi ile meydana gelmediği gerekçesi ile davanın reddine karar verilmesinin hatalı olduğu hususlarına ilişkindir.Dava, zorunlu trafik sigortası kapsamında hak sahibine ödenen tazminatın, sigortalıdan rücuen tahsiline yönelik itirazın iptali istemine ilişkindir. (1)Davaya dayanak İstanbul ...
 
@@ -36,6 +38,8 @@ nedenine dayalı olarak kendi akidine rücu edemeyecektir.Ancak 01.06.2015 tarih
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 11. Asliye Ticaret Mahkemesi'nin 27/09/2021 tarih ve 2019/125 Esas 2021/688 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157997600)
 
 Davalı vekili, davacı tarafın ibraname ile davalı sigorta şirketi ve sigortalısından taleplerinden feragat ettiğini, başvuru sahibine 14.11.2019 tarihinde 16.941,00 TL tazminat ödemesinin ibraname karşılığında yapıldığını ve davalı sigorta şirketinin sorumluluğunun son bulduğunu, 2918 sayılı Kanun’un 111. maddesi uyarınca davacının tazminat talep etmesinin mümkün olmadığını, ayrıca davacı tarafça Sigorta Tahkim Komisyonuna başvuruda bulunulduğunu ve Ankara 13.
 
@@ -57,6 +61,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi karar�
 
 ## Adana BAM 3. HD 2025/813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128777900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile; 11.039,80 TL hasar tazminatı ile 3.000,00 TL değer kaybı tazminatı olmak üzere toplam 14.039,80 TL alacağın dava tarihinden itibaren (09/07/2021) işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verildiği görüldü.
 
 …
@@ -72,6 +78,8 @@ Davalı vekili davacının iddia ettiği kazanın gerçekleşme biçiminin iddia
 Belirsiz alacak davalarında zamanaşımı ilk dava tarihi itibariyle kesilir. Davacının sonradan yaptığı ıslah ya da harç ikmali yönünden zamanaşımı söz konusu olmaz. Dava, zamanaşımı süresi içinde açıldığından değer kaybı talebi yönünden davalı vekilinin ıslah tarihi itibariyle zamanaşımının dolduğu yönündeki istinafı yerinde değildir.
 
 ## İstanbul BAM 9. HD 2025/809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148578100)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -107,6 +115,8 @@ Davacı vekili istinaf dilekçesinde özetle; kaza ve ıslah tarihinden ayrı ay
 
 ## İstanbul BAM 9. HD 2025/642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140568800)
+
 Buna göre maluliyete ilişkin alınacak raporların, 11/10/2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik'i, 01/09/2013 tarihi ile 01/06/2015 tarihleri arasında sonrada Maluliyet Tespiti İşlemleri Yönetmelik'i, 01/06/2015 tarihi ile 20/02/2019 tarihleri arasında Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine, 20/02/2019 tarihinden sonrada Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir. (Yargıtay 4. Hukuk Dairesinin 2024/3323 E. - 2024/5474 K., 2021/12907 E. ve 2022/6237 K., 2021/12288 E. ve 2022/6235 K., 2021/11515 E. ve 2022/5238 K. sayılı kararları). Maluliyet raporunun ATK 2. İhtisas Kurulundan alınmasına engel bir yasal düzenleme bulunmamasına göre bu yöne ilişkin istinaf yerinde değildir.6098 sayılı TBK'nun 50.maddesine göre "Zarar gören, zararını ve zarar verenin kusurunu ispat yükü altındadır.
 Uğranılan zararın miktarı tam olarak ispat edilemiyorsa, hakim olayların olağan akışını ve zarar görenin aldığı önlemleri gözönünde tutarak, zararın miktarını hakkaniyete uygun olarak belirler."Dava yaramalı trafik kazası nedeniyle sürekli maluliyet tazminat istemine dayanmakta olup TBK'nın 50.maddesi gereğince tazminatın belirlenmesi için öncelikle davacının kalıcı maluliyeti bulunup bulunmadığının belirlenmesi için maluliyet raporu alınması zorunludur.Yargılama sırasında mahkemece 28/03/2019 tarihli müzekkere ile davacının maluliyetinin tespiti amacıyla ATK'ya gönderilmesine karar verildiği, ATK 2.
 
@@ -119,6 +129,8 @@ Dava dilekçesi içeriğinde geçici iş göremezlik tazminatına ilişkin bir a
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137094800)
 
 Davacılar vekili 05.10.2022 tarihinde verdiği talep açıklama dilekçesinde; kazadan kaynaklı maddi tazminat talebinin (dava dilekçesi 500 TL) fazlaya ilişkin hakları saklı tutularak 250 TL tedavi gideri ile kaza nedeni ile oluşan maluliyetten kaynaklı çalışma gücünde azalma / efor kaybı yönünden 250 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile taraflarına verilmesini talep etmiştir. davacılar vekili 13.12.2022 tarihli duruşmada ise, 05.12.2022 tarihli dilekçelerinde taleplerinin sehven eksik açıklandığını beyan ederek 250,00.-TL tedavi gideri, 100,00.-TL geçici işgöremezlik tazminatı ve 150,00.-TL sürekli işgöremezlik tazminatı talep ettiklerini beyan etmiştir.
 
@@ -139,6 +151,8 @@ Dava trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 Açıklanan ilkeler ışığında somut olay incelenecek olursa, kaza 13/09/2020 tarihinde gerçekleşmiş, davaya konu trafik kazasında yaralanma meydana geldiğinden suç teşkil eden fiil kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 89. maddesi ve 66. maddesinde öngörülen 8 yıllık dava zamanaşımı süresi dikkate alındığında dava ve ıslah tarihinde zamanaşımı süresinin dolmadığı anlaşılmakla, zamanaşımına ilişkin istinaf sebeplerine itibar edilememiştir.
 
 ## Ankara BAM 26. HD 2025/98 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120182300)
 
 Davacılar vekili, 18.08.2016 tarihinde davalı ... şirketine zorunlu mali sorumluluk sigortası ile sigortalı, ... Seyahat Turizm’e ait ... plakalı otobüsünün tek taraflı olarak yaptığı kazada otobüste yolcu olarak bulunan davacıların oğulları ... ...’in vefat ettiğini, müteveffanın ... Üniversitesi Hukuk Fakültesi 2.
 

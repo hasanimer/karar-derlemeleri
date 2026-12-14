@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/1685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187483900)
+
 Davacı vekili 13/07/2021 tarihli talep artırım dilekçesi ile, dava değerini 35.290,86 TL'ye arttırarak toplam 35.290,86 TL'nin ödeme tarihinden itibaren işleyecek ticari temerrüt faizi ile birlikte tahsilini talep etmiştir.
 
 …
@@ -44,6 +46,8 @@ esasları çerçevesinde Sosyal Güvenlik Kurumu tarafından karşılanır. (Ek 
 
 ## İstanbul BAM 8. HD 2025/1587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173902400)
+
 Davacılar vekili dava dilekçesinde özetle; davalı ... nezdinde ZMM sigortalı bulunan ... isimli şahsa ait, ...'in sevk ve idaresindeki ... plaka sayılı aracın, 21/07/2019 tarihinde saat 23:50 sularında evinin önünde beklemekte olan ve müvekkillerinin oğlu bulunan ...'e çarpması neticesinde meydana gelen trafik kazasında 04/06/2014 doğumlu olan küçük ...'un hayatını kaybettiğini, kazanın oluşumunda sigortalı araç sürücüsü ...'in tam kusurlu olduğunu, eldeki dava açılmadan önce davalı ... şirketine 26/09/2019 tarihinde başvuru yapılmış olmakla birlikte sigortacı tarafından teklif edilen tazminat miktarı üzerinde anlaşamadıkları için eldeki davanın açılmak zorunda kalındığını beyanla, fazlaya ilişkin haklar saklı kalma kaydıyla ...'in ölümüyle desteğinden yoksun kalan davacı anne ve babanın her biri için ayrı ayrı 1.000,00-TL maddi tazminatın olay tarihinden işletilecek yasal faiziyle birlikte davalı ... şirketinden tahsiline karar verilmesini istemiş, 02/02/2022 günlü ıslah dilekçesi ile de; maddi tazminata ilişkin istek miktarını davacı anne ... bakımından 192.174,28-TL'ye, davacı baba ... bakımından da 158.912,70-TL olmak üzere toplam 351.056,98-TL'ye çıkarttıklarını
 açıklamıştır.Davalı ... vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini savunmuştur.Mahkemece iddia, savunma, toplanan deliller, bilirkişi raporu ve tüm dosya kapsamı değerlendirilerek; davacıların oğlu ...'in hayatını kaybetmesiyle sonuçlanan talep konusu kazanın oluşumunda sigortalı araç sürücüsü dava dışı ...'in %85 oranında, müteveffa küçüğün ise %15 oranında kusurlu olduğu ve küçük ...'un ölümüyle desteğinden yoksun kalan anne ve babasının talep edebileceği maddi tazminat miktarlarının ne bulunduğu hususunun yargılama sırasında temin edilen bilirkişi raporlarıyla belirlendiği ve söz konusu raporların hüküm kurmaya elverişli olduğu şeklindeki özet gerekçeyle;-DAVANIN KABULÜNE, -158.912,70 TL'nin 04/10/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı baba ...'e ödenmesine, -192.174,28 TL'nin 04/10/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı anne ...'e ödenmesine karar verilmiştir.Karara karşı davalı ... vekili ve davacılar vekili tarafından ayrı ayrı istinaf yasa yoluna başvurulmuştur.Davalı ... vekilinin istinaf nedenleri; davacılar tarafından talep olunan zarar, poliçenin
 teminatı kapsamı dışında olduğundan müvekkili sigorta şirketinin sorumluluğu yoluna gidilemeyeceği, ayrıca tazminat hesaplamasının TRH 2010 Yaşam Tablosu ve 1,8 teknik faiz uygulamasıyla yapılması gerektiği ve dahi SGK tarafından davacılara yapılmış ödeme olup olmadığı araştırılmadan sonuca varılamayacağı gibi hiç kimse kendi kusurundan yararlanamayacak olduğundan müterafik kusur durumunun ayrıca değerlendirilmesi ve faiz başlangıcının da dava tarihi olması gerektiği halde bu hususlar üzerinde durulmadan karar verilmiş olmasının hatalı bulunduğuna ilişkindir.
@@ -59,6 +63,8 @@ Davalı sigortacı tarafından dosyaya ibraz edilen bilgi ve belgelerden, davac�
 Asliye Ticaret Mahkemesi'nin 15/03/2022 tarih ve 2021/244 Esas - 2022/226 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/1556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177928300)
 
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -77,6 +83,8 @@ A- Davalılar ... Sigorta A.Ş. vekili ve... vekilinin istinaf başvurusunun red
 
 ## İstanbul BAM 9. HD 2025/1468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168341800)
+
 Dava, yaralamalı trafik kazası nedeni ile maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -92,6 +100,8 @@ E cetveline göre %7,1 oranında meslekte kazanma gücünden kaybetmiş sayılac
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2025/1254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180660600)
 
 Davacı vekili dava dilekçesinde özetle: 07/11/2017 tarihinde ... ... Turizm İnşaat Nakliyat Petrol Taahhüt San. ve Tic Ltd. Şti'nin maliki olduğu ... plakalı aracın davalı ...'ın idaresinde iken oluşan tek taraflı trafik kazası sonrasında davacıların desteği ... ...'ın vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla, davalılardan ...
 
@@ -111,6 +121,8 @@ Davacılar vekilinin, davalı ... ... Turizm İnşaat Nakliyat Petrol Taahhüt S
 
 ## İstanbul BAM 40. HD 2025/1115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163303600)
+
 Davacı vekili dava dilekçesinde özetle; davalı kurum tarafından müvekkiline 23/02/2017 tarihli, ... E takip kart numaralı ve ... varide sayılı ödeme emrinin gönderildiğini, davalı kurumun aynı alacak konusunda ... Sigorta AŞ'ye ödeme emri gönderdiğini, ...
 
 …
@@ -126,6 +138,8 @@ Maddenin gönderme yaptığı 5510 sayılı Kanunun 89'uncu maddesinin 2. fıkra
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekili ile davalı vekilinin istinaf başvurularının HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2025/1081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157628000)
 
 Dosya kapsamında davacının yaralanması nedeni ile geçici iş göremezlik veya rücuya tabi bir ödeme olup olmadığının SGK'dan araştırılmadan karar verilmesi de doğru olmamıştır.Kabule göre de; mahkemece davalılar ..., ... ve ... A.Ş yönünden hükmedilen maddi tazminat miktarının içerisinde davacının feragat ettiği karşı aracın kusuru ile sorumlu olduğu miktarın bulunmadığı nedenle bu yöne ilişkin istinaf başvurusu yerinde değildir. ..." gerekçesiyle kararın kaldırılmasına karar verilmiştir.Daire kararımız ile gelir, tazminat hesabı, müterafik kusur, hatır indirimi, faize yönelik istinnaf taleplerinin esastan değerlendirildiği anlaşıldığından aynı yöne ilişkin istinaf talebi değerlendirilmemiştir.Mahkemece Daire kararımızda belirtilmesine rağmen davalı... ve ... yönünden tarafik kazası kusur sorumluluğu yönünden değerlendirme yapılarak maddi tazminat talebi yönünden karar verilmesi doğru olmamıştır. Dosya kapsamına alınan Pendik Cumhuriyet Savcılığı 2011/13408 Sor.
 Sayılı soruşturma dosyasının incelenmesinde ; davalılar ... ve ... emniyette alınan ifadelerinde davaya konu trafik kazasına karışan ... plakalı araç sürücüsünün davacı olduğunu beyan etmiş iseler de, davacının ilgili soruşturma dosyasında şüpheli yada sanık olarak yer almadığı, bu yönde hakkında bir işlem yapılmadığı nedenle davalılardan maddi tazminat talep etmesinde yasal dayanak bulunmamaktadır. TBK'nın "manevi tazminat" başlıklı 56/1.maddesi ve 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı çerçevesinde, somut uyuşmazlıkta olay tarihi, kazanın oluş şekli, kusur durumu, davacının yaralanmasının mahiyeti ve iyileşme süresi, ile tarafların dosyaya yansıyan ekonomik ve sosyal durumları, yukarıda açıklanan ilkelerle birlikte dikkate alındığında mahkemece belirlenen manevi tazminat miktarların, manevi tazminat müessesinin amacına ve hakkaniyete uygun, yeterli ve makul olduğu kanaatine varıldığından manevi tazminata ilişkin istinaf itirazı yerinde görülmemiştir.Davacı, maddi tazminat kapsamında yapacağı estetik tedavi giderlerine ilişkin zararlarını talep etmiştir.

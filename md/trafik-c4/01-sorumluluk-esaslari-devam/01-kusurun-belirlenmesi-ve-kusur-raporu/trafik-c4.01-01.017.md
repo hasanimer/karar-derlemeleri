@@ -40,6 +40,8 @@ Olaya ilişkin kaza sonrası düzenlenen Trafik Kaza Tespit Tutanağında; Yaya 
 
 ## İstanbul BAM 8. HD 2019/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472127700)
+
 Bundan ayrı; 24/12/2008 tarihinde meydana gelen ve davacıların yaralanmasıyla sonuçlanan trafik kazasında yolcu konumunda bulunan davacıların kazanın oluşumunda kusursuz olduğu açıktır. Olay tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanununun 141-142 maddeleri ile 2918 sayılı KTK'nın 88. madde hükümlerine göre sigortacı dahil ( poliçedeki sınırı aşmamak kaydıyla) zarar sorumlularının tamamı teselsül hükümleri uyarınca tam tazminatla yükümlüdürler. Kusursuz davacılar bu durumda isterse zarar sorumlularının tamamına veya birkaçına ya da sadece birine karşı dava açarak zararın tamamının giderilmesini isteyebilir. Kusur durumu zarar sorumlularının kendi iç ilişkilerini ilgilendiren bir durum olup, rücuda dikkate alınabilecek husustur. Bu nedenle Tahkim Yargılaması sırasında sigortalı araç sürücüsünün kusur oranının ne olduğuna dair bir rapor alınmadan karar verilmesinde de bir yanılgı tespit edilememiştir.
 
 …
@@ -56,6 +58,8 @@ Müteselsil sorumluluk kanundan doğan bir sorumluluk türüdür. Müteselsil so
 
 ## İstanbul BAM 8. HD 2018/1525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457058300)
+
 Davalı vekili cevabında; davacının taleplerinin ZMM sigorta poliçesi teminat dışı kaldığını belirterek davanın reddini talep etmiştir.
 
 …
@@ -71,6 +75,8 @@ Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlar�
 2/- Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 22/06/2017 tarih ve 2017/İ.1866-2017/İHK-2239 sayılı kararının HMK 353/1-b/2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392965400)
 
 Davalı vekili cevap dilekçesi ile; sorumluluklarının poliçe limiti ile sınırlı olduğunu, haksız fiil tarihinden itibaren faiz talep edilemeyeceğini, plakası tespit edilemeyen araçların sebebiyet verdiği trafik kazalarında ilgili aracın varlığının somut delillerle ispatlanması gerektiğini, kazaya sebebiyet veren aracın ve davacının kusur oranlarının tespit edilmesi gerektiğini belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -89,6 +95,8 @@ Davacı tarafından öncelikle maddi vakıanın ispatı ve kazaya neden olan ara
 Kocaeli 1. Asliye Ticaret Mahkemesi'nin 2014/1003 E.-2016/1273 K. sayılı kararının, HMK.'nın 353/1(a)6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/4 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392800000)
 
 Davalı ... şirketi vekil cevabında; davanın reddine karar verilmesini savunmuş, 07/12/2016 günlü dilekçe ile de, davacının tüm maddi zararının varılan mutabakat sonucunda karşılandığını açıklamıştır.
 

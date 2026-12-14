@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884144500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -38,6 +40,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin istin
 
 ## İstanbul BAM 40. HD 2023/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886408600)
+
 Somut olayda; davaya konu trafik kazası, davacı ...'in yaralanması ve bir kısım dava dışı kişilerin vefat etmesi şeklinde gerçekleştiğine göre, zamanaşımı süresi, ilk derece mahkemesince de belirtildiği üzere, kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 66/1-d maddesi uyarınca 15 yıldır. Bununla birlikte 25/03/2020 tarihinde kabul edilen 7226 sayılı Yasanın Geçici 1. maddesi uyarınca maddi hukuk, usul hukuku ve takip hukukuna ilişkin süreler durdurulmuştur. Bu maddeye göre dava açma, icra takibi başlatma, başvuru, şikayet, itiraz, ihtar, bildirim, ibraz ve zamanaşımı süreleri, hak düşürücü süreler ve zorunlu idari başvuru süreleri de dahil olmak üzere bir hakkın doğumu, kullanımı veya sona ermesine ilişkin tüm süreler; İdari Yargılama Usulü Kanunu, Ceza Muhakemesi Kanunu ve Hukuk Muhakemeleri Kanunu ile usul hükmü içeren diğer kanunlarda taraflar bakımından belirlenen süreler ve bu kapsamda hakim tarafından tayin edilen süreler ile arabuluculuk ve uzlaştırma kurumlarındaki süreler 13/03/2020 (bu tarih dahil) tarihinden 30/04/2020 (dahil) tarihine kadar durdurulmasına karar verilmiştir.
 Bu süreler, durma süresinin sona erdiği günü takip eden günden itibaren işlemeye başlar. Durma süresinin başladığı tarih itibarıyla, bitimine on beş gün ve daha az kalmış olan süreler, durma süresinin sona erdiği günü takip eden günden başlamak üzere on beş gün uzamış sayılır. Ayrıca sözü geçen yasanın geçici birinci maddesinin ikinci fıkrasında istisnai durumlar sayılmıştır. Bu durma süresi, bilahare, 30/04/2020 Tarih ve 31114 Sayılı Resmi Gazete’de yayınlanan 2480 Sayılı Cumhurbaşkanlığı Kararı ile 01/05/2020 tarihinden itibaren 15/06/2020 tarihine kadar uzatılmıştır. Somut olayda, davaya konu trafik kazası 17/07/2006 tarihinde meydana gelmiş ve zamanaşımı süresi, arabuluculuğa başvurma durumu hariç 17/07/2021 tarihinde doluyor ise de; az yukarıda alıntılanan 7226 sayılı geçici 1. maddesi uyarınca kaza tarihinden itibaren işleyen zamanaşımı süresi 13/03/2020 tarihinden 15/06/2020 tarihine kadar durmuş olup; kaldığı yerden işlemeye yeniden başlayan zamanaşımı süresi 19/10/2021 tarihinde dolacaktır.
 
@@ -46,6 +50,8 @@ Bu süreler, durma süresinin sona erdiği günü takip eden günden itibaren i�
 KARAR:Yukarıda açıklanan gerekçe ile;1-Davacı vekilinin istinaf başvurusunun kabulüne,2-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-a/6. maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2023/419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876826300)
 
 İlk derece mahkemesince yapılan yargılama sonucunda: kazanın 04/01/2006 tarihinde gerçekleştiği, görülmekte olan dava ve birleşen davanın ise 13/02/2015 tarihinde açıldığı, 2918 sayılı KTK'nın 101/1 maddesi uyarınca zamanaşımı süresinin 2 yıl ve her halde 10 yıl ve ayrıca, kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 66/1-e maddesi uyarınca uzamış zamanaşımı süresinin 8 yıl olduğu, zamanaşımı süresinin dolmasından sonra davaların açıldığının anlaşıldığı görüşünden hareketle asıl ve birleşen davanın zamanaşımı nedeniyle reddine karar verilmiştir. 16/03/2017 günlü bu karara karşı davacılar vekili tarafından istinaf yasa yoluna başvurulması üzerine, Dairemizce yapılan istinaf incelemesi neticesinde özetle; "Dava konusu olayda trafik kazası 04/01/2006 tarihinde meydana gelmiş, görülmekte olan davalar ise 13/02/2015 tarihinde açılmıştır. Bu durumda 2918 sayılı KTK'nın 109.maddesinde düzenlenen 10 yıllık genel zamanaşımı süresinin somut olayda dolmamış olduğu, belirgin bulunduğundan ilk gözetilmesi gereken husus; 2918 sayılı KTK'nın 109.maddesinde düzenlenen 2 yıllık kısa zaman aşımı süresinin geçirilip geçirilmediği hususudur.
 Az yukarıda açıklamalardan da anlaşılacağı üzere kısa zamanaşımı süresinin başlangıç tarihi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihtir." Somut olayda, davacılar; Güvence Hesabı yönetmeliğinin 9.maddesi gereğince zarar sorumlusunun Güvence Hesabı olduğunu, tüm araştırmalara rağmen kazaya karışan aracın ve sürücüsünün tespit edilemediği ve TCK'nın 66/1-e maddesinde belirtilen dava zamanaşımı süresinin dolmuş olduğundan bahisle, Ünye Cumhuriyet Başsavcılığında verilen 09/01/2014 gün ve 2006/503-2014/87 sayılı Kovuşturmaya Yer Olmadığına dair kararla öğrendiklerinin kabulü gerekmektedir.
@@ -56,6 +62,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukar
 
 ## İstanbul BAM 8. HD 2023/391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875271800)
+
 Sigortacılık Kanunu'nda İtiraz Hakem Heyeti kararlarının mahkeme kararları gibi kesin hüküm teşkil edeceğine ilişkin herhangi bir hüküm bulunmadığı, 5684 sayılı Sigortacılık Kanunu'nun 30/12.maddesinde ise hakemin vermiş olduğu kararların mahkeme kararları gibi ilam niteliğinde sayılmasına, kesin hüküm oluşturmasına ilişkin bir hükme yer verilmediği, bu sebeple yerel mahkemenin, söz konusu tahkim kararının kesin hüküm teşkil edeceği yönünde ki kararında isabet bulunmadığı, müvekkili ...'ın 23/04/2012 tarihli kaza sonucu malul kalması sebebiyle açılmış olan davada, yerel mahkemece delillerin değerlendirilmediği, gerekli incelemenin yapılmadığı, haksız şekilde davanın reddedildiği, davalının kesin hüküm itirazlarına ilişkin beyanda bulunmak için süre talep etmelerine rağmen, mahkemece bu taleplerinin değerlendirilmediği, Sigorta Tahkim Komisyonu Uyuşmazlık Hakemince taleplerinin zamanaşımından reddine karar verilmesinin usul ve yasaya aykırı olduğu, zira somut olayda uygulanması gereken zamanaşımı süresinin 8 yıllık ceza zamanaşımı süresi olduğu ve söz konusu süreninde geçmediği, hal böyle olunca da, ilk derece mahkemesince delillerin toplanarak istemlerinin kabulüne karar verilmesi
 gerekirken, davanın kesin hüküm nedeniyle reddine karar verilmesinin usul ve yasaya aykırı olduğu, hususlarına ilişkindir. Görülmekte olan dava; trafik kazasına bağlı cismani zarar nedeniyle daimi maluliyet tazminatı istemine ilişkindir. Taraflar arasındaki uyuşmazlık; tahkim kararlarının, genel mahkemelerde görülen davalar bakımından kesin hüküm niteliği taşıyıp taşımadığı ve taşımakta ise kesin hüküm neden ve şartlarının somut olayda gerçekleşip gerçekleşmediğine ilişkindir. Bilindiği gibi kesin hüküm, ilişkin olduğu konuda uyuşmazlığı ortadan kaldırır.
 
@@ -63,6 +71,8 @@ Bu yüzdendir ki açılan bir dava hakkında kesin hüküm bulunmaması bir yarg
 2019/100459 K. sayılı kararla zamanaşımı nedeniyle, -Sigorta Tahkim Komisyonu nezdinde itiraz yolu açık olmak üzer- reddine karar verildiği, Sigorta Tahkim Komisyonu'nun 13/01/2021 tarihli cevabi yazısına göre, hakem kararının taraflara bildirildiği ancak itiraz yoluna başvuruda bulunulmayarak kesinleştiği, davacının sigorta tahkim komisyonunca verilen kararın kesinleşmesinden sonra aynı konuda, aynı dava nedenlerine dayanarak, aynı davalıya karşı artık genel yargı yoluna başvuramayacağının açık bulunması karşısında, yerel mahkemece yazılı biçim ve şekilde davanın reddine karar verilmiş olmasında usul ve yasaya aykırı bir yön tespit edilemediğinden, davacı vekilinin istinaf itirazının HMK'nın 353/1-b/1.maddesi hüküm gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 8. HD 2023/277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864638800)
 
 Sigorta'nın zamanaşımı defi bakımından yapılan değerlendirmede; somut olaya uygulanması gereken 2918 sayılı yasanın 109.maddesi gereğince zamanaşımı süresi 2 yıl olarak ön görülmüş, ancak eylemin suç oluşturması nedeniyle uzamış zamanaşımı süresi uygulanması gerektiğinden, 5237 sayılı TCK'nın 89. ve 66.maddeleri gereğince uzamış zamanaşımı süresi 8 ıldır. Somut olayda kaza 11/07/2005 tarihinde meydana gelmiş olup, dava ise 09/07/2015 tarihinde açılmıştır. Zamanaşımı süresinin başlangıcı bakımından Adli Tıp Kurumu'ndan alınan 09/10/2017 tarihli raporda tespit edildiği üzere davacının tedavisinde gelişen bir durum söz konusu olmayıp iş gücü kaybının ise olaydan 9 ay sonrasından itibaren başlayacağı dikkate alındığından, davacının iş gücü kaybının, dolayısıyla zararın olaydan 9 ay sonrası olan 11/04/2006 tarihi itibariyle kesin olarak belirlenebilir hale geldiği anlaşılmaktadır. Bu durumda somut olayda uygulanması gereken zamanaşımı süresi 11/04/2014 tarihi itibariyle dolmuş olup, davanın zamanaşımı süresi dolduktan sonra açıldığı, davalılar ... ve ...
 Sigorta tarafından yasal süresinde zamanaşımı definin ileri sürüldüğü anlaşılmakla, davalılar ... ve ... sigorta aleyhine açılan davanın zamanaşımı nedeniyle reddine karar verilmiştir. Davalı ... aleyhine açılan dava bakımından yapılan değerlendirmede ise; tüm dosya kapsamına göre; davalı ... adına kayıtlı bulunan, davalı ... Sigorta tarafından zorunlu mali sorumluluk sigortası ile sigortalanmış olan ... plaka sayılı aracın davalı sürücü ...'nun sevk ve idaresinde iken, 11/07/2005 tarihinde dava dışı sürücünün kullandığı araçla çarpışması sonucunda meydana gelen trafik kazasında davacının yaralandığı, kazanın oluşumunda davalı ...'nun %15 oranında, dava dışı sürücü ...'ın ise %85 oranında kusurlu olduğunun tespit edildiği, Adli Tıp Kurumu 3.
@@ -72,6 +82,8 @@ Sigorta tarafından yasal süresinde zamanaşımı definin ileri sürüldüğü 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## İzmir BAM 20. HD 2023/229 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884346900)
 
 Davacı vekili dava dilekçesinde özetle; 30/04/2007 tarihinde davalı ... sevk ve idaresindeki ... plakalı aracı ile aşırı süratli seyretmekte iken, önce park halindeki araçlara çarptığını ardından da yaya geçidinden geçmekte olan müvekkiline yaya geçidinin orta refüje yakın yerinde çarptığını ve 7 metre ileriye fırlattığını, meydana gelen bu kazada müvekkilinin hayati tehlike geçirecek derecede ağır yaralandığını, ayağında bacağında, kolunda, yüzünde ve çeşitli yerlerinde kırıklar meydana geldiğini, yüzünde ve vücudunun çeşitli bölgelerinde tedavi ile giderilemeyen sabit iz oluştuğunu, organlarında işlev kaybı meydana geldiğini, müvekkilinin tedavilerinin halen devam ettiğini, müvekkilinin kaza sonrası Dokuz Eylül Üniversitesi Hastanesinde ameliyat olduğunu, 6 ay kadar çift değnek ile sonrasında 2 sene boyunca düşük ayak ateli ile yaşadığını, müvekkilinin %47 engellilik durumunun tespit edildiğini, İzmir 12.
 
@@ -95,6 +107,8 @@ Mahkemenin gerekçeli kararında zamanaşımı defi red gerekçesi olarak belirt
 
 ## İstanbul BAM 40. HD 2023/225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875464300)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
 …
@@ -107,6 +121,8 @@ Kazanın meydana geldiği 21/11/2003 tarihinden, davanın açıldığı 05/07/20
 B- Davalı vekilinin istinaf başvurusunun kabulü ile yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2023/132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863622000)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -123,6 +139,8 @@ Hukuk Dairesinin 15/066/2022 tarih, 2021/11367 E. ve 2022/8878 K. sayılı karar
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile davalılar ... Sigorta A.Ş. ve ... Tic.A.Ş. vekillerinin ayrı ayrı istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/51 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857302000)
 
 Davacı vekili, 09.07.2010 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın ile davacının yolcu olarak bulunduğu ... plakalı araca çarptığını, meydana gelen kaza sonucu davacının yaralandığını, Dokuz Eylül Üniversitesi Adli Tıp Anabilim Dalı Başkanlığından tanzim edilen 14.12.2018 tarihli raporda sürekli iş göremezlik oranının % 13,2, geçici iş göremezlik süresinin 180 gün ve 30 gün süre ile bakıma ihtiyaç duyacak durumda olduğunun tespit edildiğini, davalı sigorta şirketine yapılan başvuruya ilişkin dilekçe ve eklerinin 27.10.2021 tarihinde teslim edildiğini, ancak davalının cevap vermediğini,19.07.2021 tarihinde arabulucuya başvuru yapıldığını, 10.03.2020 tarihinde anlaşamama tutanağının düzenlendiğini, belirterek HMK.nın 107. maddesi gereğince fazlaya ilişkin hakları saklı kalmak üzere 100,00-TL geçici iş görmezlik ve 100,00-TL kalıcı iş görmezlik ile 100,00-TL bakıcı giderinin temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -145,6 +163,8 @@ Açıklanan nedenlerle davacının 09.07.2010 tarihinde meydana gelen trafik kaz
 Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2022/2443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849751900)
 
 Davacı vekili dava dilekçesinde özetle, 09.05.2007 tarihinde davalıya zorunlu mali sorumluluk sigorta poliçesi ile sigortalı dava dışı ...’nın sevk ve idaresindeki ... plakalı aracı ile davacının sevk ve idaresindeki ... plakalı araca çarpması sonucu davacının yaralandığını, malul kaldığını, davalı ... şirketince davadan önce 26.05.2015 tarihinde 15.794,61 TL ödenmesine rağmen ödemenin yetersiz olduğunu belirterek, HMK’nun 107. maddesi gereğince fazlaya ilişkin hakları saklı tutularak şimdilik 100,00 TL geçici, 1.900,00 TL sürekli işgöremezlik tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 03.02.2020 tarihli bedel arttırım dilekçesi ile sürekli işgöremezlik talebini 16.603,31 TL’ye, geçici işgöremezlik talebini 989,52 TL’ye yükseltmiştir.
 

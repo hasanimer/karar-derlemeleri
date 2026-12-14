@@ -97,6 +97,8 @@ Davalılar ... ve...'ın istinaf başvurularının 6100 sayılı HMK'nın 353/1-
 
 ## İzmir BAM 4. HD 2026/1220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208976300)
+
 Davalı ... ile ... vekili cevap dilekçesi ile özetle; müvekkili ...'nın kusuru bulunmadığını, olayda maktülün illiyet bağını kesecek nitelikte ağır kusurlu olduğunu, kabul anlamına gelmemek üzere talep edilen maddi ve manevi tazminat miktarlarının fahiş olduğunu belirterek, davacının haksız, mesnetsiz ve hukuka aykırı tüm iddia ve talepler ile davanın reddine karar verilmesini istemiştir.
 
 …

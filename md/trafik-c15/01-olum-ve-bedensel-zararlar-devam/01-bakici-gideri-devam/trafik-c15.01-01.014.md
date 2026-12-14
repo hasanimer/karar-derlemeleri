@@ -44,6 +44,8 @@ Antalya 1. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 27/12/2019
 
 ## İstanbul BAM 9. HD 2022/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731872400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -57,6 +59,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin istin
 
 ## İstanbul BAM 8. HD 2022/73 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724576700)
+
 Diğer davalılar ise cevaplarında özetle; davanın reddine karar verilmesini savunmuşlardır. Mahkemece, iddia, savunma, toplanan deliller, bilirkişi raporları ve tüm dosya kapsamı gözetilerek; davacılardan ...'ın yaralanması ile sonuçlanan trafik kazasının oluşumunda, davalı araç sürücüsü ...'un tam kusurlu olduğu, ...'ın yaralanmasına bağlı olarak %19,2 oranında meslekte kazanma gücünü kaybettiği, iyileşme süresinin de 9 ay bulunduğu, maluliyetine bağlı maddi zararının 107.671,03-TL, bakıcı gideri zararının da 11.780,10-TL olduğu, ancak davacılar vekili tarafından mahkemeye sunulan 22/11/2018 havale tarihli dilekçe ile ... Sigota A.Ş ile vardıkları sulh sözleşmesi nedeniyle maddi tazminata ilişkin taleplerinden feragat ettikleri, bu durumda maddi tazminata ilişkin talebin reddi gerektiği, buna karşılık ülkenin ekonomik koşulları, tarafların sosyo ekonomik durumları, paranın alım gücü, tarafların kusur durumu, olay tarihi, yaralanmanın derecesi, aile birlikteliği gözetildiğinde, davacıların manevi tazminata ilişkin taleplerinin kısmen kabulünün uygun olacağı benimsenmek suretiyle;
 "1-Açılan davanın KISMEN KABUL KISMEN REDDİ İLE 2-Maddi tazminat yönünden açılan davanın feragat nedeniyle REDDİNE, 3-Manevi tazminat yönünden açılan davanın davacı ... yönünden 40.000,00 TL, davacı eş ... yönünden 10.000,00 TL, çocuklar ... ve ... yönünden ayrı ayrı 2.500,00 TL olmak üzere toplam 55.000,00 TL manevi tazminatın dava tarihinden işleyecek yasal faizi ile davalı ... ve ... Sigorta A.Ş'den müştereken ve müteselsilen tahsili ile davacıya VERİLMESİNE, fazlaya ilişkin talebin REDDİNE," karar verilmiştir. Karara karşı davacılar vekili ve davalı ... Sigorta A.Ş vekili tarafından istinaf yasa yoluna başvurulmuştur. Davacılar vekilinin istinaf nedenleri; aynı kazada yaralanan başka bir kişinin açmış olduğu manevi tazminat talepli dava nedeniyle Bakırköy 2. Asliye Ticaret Mahkemesinde görülerek sonuçlandırılan 2015/1040 E., 2017/1280 K.sayılı ilamla hüküm altına alınan manevi tazminat miktarları da gözetildiğinde, vekil edenleri yararına takdir edilen manevi tazminat miktarlarının son derece yetersiz olduğu, ayrıca ...
 
@@ -68,6 +72,8 @@ Sigorta A.Ş ye yönelik olarak maddi tazminata ilişkin feragat nedeniyle lehin
 HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacılar vekili ile davalı ... Sigorta A.Ş. vekili tarafından yapılan istinaf başvurularının HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/62 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718880900) ⚠ Bedesten künyesindeki karar tarihi (13.01.2022) metindeki hüküm tarihiyle (14.01.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı .... vekili, trafik kazası nedeniyle davada ortak yetkili mahkemenin Manisa mahkemeleri olduğunu, müvekkilinin kazada asli kusurlu olmadığını, maddi gerçeği yansıtmayan kaza tespit tutanaklarını kabul etmediklerini, kusurun ispat edilmesi gerektiğini, kusur ve maluliyet durumu hakkında ATK 'dan rapor alınması gerektiğini, manevi tazminat şartlarının oluşmadığını talep edilen tazminat miktarının fahiş olduğunu savunarak davanın reddini istemiştir.
 
@@ -83,6 +89,8 @@ Davalı .... vekili, trafik kazası nedeniyle davada ortak yetkili mahkemenin Ma
 İzmir 4.Asliye Ticaret Mahkemesinin 26.12.2018 tarih 2018/180 Esas 2018/1428 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2022/16 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808059200)
 
 Davacı vekili dava dilekçesinde; 07/07/2016 tarihinde davalı şirkete ZMMS poliçesi ile sigortalı aracın, müvekkilinin kullandığı motosiklete çarpması sonucu çift taraflı trafik kazası meydana geldiğini, kaza nedeniyle müvekkilinin vücut bütünlüğünü yitirecek şekilde yaralandığını, kazanın oluşumunda davalı şirkete sigortalı aracın sürücüsünün kusurlu olduğunu ve zararlarından davalının sorumlu olduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydı ile geçici iş göremezlik tazminatı olarak 100,00 TL, sürekli iş göremezlik tazminatı olarak 3.800,00 TL, bakıcı gideri tazminatı olarak 100,00 TL olmak üzere toplam 4.000,00 TL maddi tazminatın 07/07/2016 olan kaza tarihinden itibaren işleyecek avans faiz ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -108,6 +116,8 @@ düşürülerek davanın açılmış olduğundan 2918 Sayılı Yasa'nın 99. mad
 Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2022/12 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715269600)
 
 6098 Sayılı TBK'nın 54. maddesinde çalışma gücünün azalmasından veya yitirilmesinden doğan kayıplar ile kazanç kaybı, bedensel zararlar kapsamında sayılmış olup, geçici iş görmezlik zararlarının da bu kapsamda olmasına, sürücü ve işletenin, zarar görenin geçici iş görmezlik zararlarından sorumlu olması nedeniyle, aracın sigortalı olması halinde 2918 Sayılı Yasanın 90. maddesi gereğince, sigortanın sorumluluğu da TBK hükümlerine göre belirleneceğinden ve geçici iş göremezlik zararları da 2918 Sayılı Kanunun 92. maddesinde sigorta teminatı dışında tutulmadığından, davacının geçici iş göremezlik tazminatını, davalı sigorta şirketinden talep edebilmesine, her ne kadar davalı tarafından ZMSS yeni genel şartları ve 6111 Sayılı Yasa ile değişiklik yapılan 2918 Sayılı Yasanın 98. maddesi gereğince geçici iş görmezlik zararlarının tedavi giderleri kapsamında olduğundan bahisle, SGK'nın sorumluluğunda olduğu iddia edilmiş ise de, genel şartlara atıf yapan kanuni düzenleme Anayasa Mahkemesi'nce iptal edildiği gibi, geçici iş göremezlik zararı tedavi gideri olmayıp, 2918 Sayılı Yasanın 98. maddesinde geçici iş göremezlik zararlarının SGK'nın sorumluluğunda olduğuna ilişkin düzenlemenin de yer
 almamasına göre mahkeme kararının usul ve yasaya uygun bulunduğu anlaşılmış olup, davalı sigortanın bu yöndeki istinafının yerinde olmadığı görülmüştür.Yargıtay yerleşik uygulamalarına göre, haksız eylemden zarar gören kişinin bedensel zarar uğradığının ispatlanması yeterli olup, bakıcı giderlerinin ödediğine ilişkin belgelerin sunulması gerekmeyip, bakıcı gideri talebi yönünden kaza tarihinde yürürlükte olan brüt ücret tutarı (tamamı) üzerinden hesaplama yapılır. Bakıcı gideri kaza tarihindeki net asgari ücreti üzerinden yapılamayacağından, davalı sigorta şirketinin bakıcı giderlerinin Agisiz net asgari ücret üzerinden yapılması gerektiği yönündeki istinafının yerinde olmadığı tespit edilmiştir. (Yargıtay 17.HD.’nin 22/10/2020 tarihli ve 2020/1566 E. 2020/6103 K. sayılı ilamı)

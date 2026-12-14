@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2026/445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197862300)
+
 Davalı ... cevap dilekçesinde özetle; davacı yanın Tramer'de kendilerinin kusursuz olduğundan bahisle tazminat talep ettiğini, aracın sürücüsü olarak meydana gelen kazada herhangi bir kusurunun olmadığını, davada delil olarak sunulan kaza tespit tutanağı tutulurken iradesinin fesada uğradığını ve davacı yana ait aracın sürücüsü tarafından söz konusu tutanak tek taraflı olarak tanzim edilerek kendisine imzalattırıldığını, dava konusu kaza incelendiğinde kazanın kontrollü kavşakta olduğunu, davacı tarafa ait aracın ön tarafının sürücüsü olduğu aracın yan tarafına çarpması suretiyle ... kavşak içerisinde meydana geldiğini, sağ ön kapı ve sağ ön çamurlukta ciddi hasara sebep olduğu dikkate alındığında KTK'nın 52/a maddesi kapsamında kusurlu olduğunu, KTK'nın 57/b-6 maddesinde "... kavşağa gelen sürücüler ... kavşak içindeki araçlara geçiş hakkını vermek zorundadırlar" hükmü gereği geçiş üstünlüğü ve yol hakkının sürücüsü olduğu araçta olduğunu, kendisine verilen %100 kusuru kabul etmediklerini, kaza sonrasında olayın etkisi altında yaşamış olduğu şok neticesinde kaza tespit tutanağının tek taraflı olarak davacı yan araç sürücüsü tarafından, kendi lehine olacak şekilde tanzim edildiğini
 ve kendisine imzalatıldığını, söz konusu kazaya ilişkin sunulan fotoğraflardan da gördürüleceği üzere talebe konu aracın ön taraflından hafif şekilde hasar söz konu olduğunu, araçta değer kaybına yol açmayan ön tamponda hasar ve sol ön far hasar gördüğünü, söz konusu değer kaybı taleplerinin davalı olarak gösterilen ...
 
@@ -40,6 +42,8 @@ Dosyanın incelenmesinde kaza tarihindeki ZMMS poliçe teminat limitinin 50.000,
 Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca dava dosyasının tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra istinaf incelemesine gönderilmesine veya mahkememiz arşivine kaldırılmasına …
 
 ## Sakarya BAM 7. HD 2026/444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199689200)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın her ne kadar zararlandırıcı vakıanın oluşumunda davalı şirkete kusur atfetmekte ise de zararın meydana geldiği iddia edilen otoyolda davalı şirket tarafından alınması gerekli tüm önlemlerin alındığını, bu önlemler kapsamında, yol çevresi tel çitlerle çevrilerek hayvanların yola çıkması engellendiğini ve davalı şirketin trafik devriye ekipleri tarafından 7 gün 24 saat esası ile otoyolun kontrol edildiğini, ayrıca, 7 gün ve 24 saat esası ile otoyol kesintisiz şekilde kamera sistemi ile izlendiğini, bahsi geçen önlemler kapsamında bir sorun tespit edilmesi halinde ilgili devriye ekiplerine bilgi verilerek derhal müdahale etmelerinin sağlandığını, gerekli tüm önlemleri, hukuka uygun şekilde alan ve herhangi bir zararın meydana gelmemesi için ciddi bir emek gösteren davalı şirkete kusur atfedilmesinin, hukuk ve hakkaniyet kurallarına aykırı olduğunu, nitekim söz konusu vakıanın meydana geldiği otoyolda hayvanların toprağı kazmak suretiyle çitleri aşarak otoyola çıkmalarının, şehir içinden toplanılan başı boş köpeklerin otoyol kenarlarına bırakılmaları gibi durumlarda, ani kazaların meydana gelmesinin kaçınılmaz olduğunu, davalı
 şirketin üzerine düşen yükümlülüklerin tam ve eksiksiz olarak yerine getirdiğini, kaza tespit tutanağı ile soyut ve dayanaksız şekilde araç sürücüsünün kazanın oluşumunda kural ihlalinin bulunmadığının ifade edildiğini, ayrıca araç sürücüsünün kusurunun bulunup bulunmadığına ilişkin hiçbir değerlendirmenin yapılmadığını, adeta matbu şekilde sürücünün kusursuz olduğunun kanaatine ulaşıldığını ancak iddia olunan kazaya ilişkinin, araç sürücüsünün hızının olaya etkisinin, hayvanın sürücünün görüş alanı içinde bulunup bulunmadığının, fren izinin bulunup bulunmadığının, sürücünün uymakla yükümlü olduğu kurallara riayet edip etmediğinin, kazayı engellemek veya zararı azaltmak adına gerekli manevraları yapıp yapmadığının vb. hususların tespit edilmediğini, dava konusu trafik kazası bakımından davalı şirketin herhangi bir kusurunun bulunmadığını, 6098 sayılı Türk Borçlar Kanununun 49. maddesinde aynen;
@@ -82,6 +86,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 9. HD 2026/276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195752100)
+
 Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.Hakimin bu takdir hakkını kullanırken, tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli, davacının uğradığı zararın kapsamı, davalının sorumluluğunun niteliği, kusur oranları ve özellikle caydırıcı bir etki doğuracak düzeyde olması gerektiği de göz önünde tutularak, meydana gelen trafik kazası sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla olay tarihindeki paranın alım gücüne uygun düşen tutarlara hükmetmesi gerekmektedir(Yargıtay HGK'nun 23/06/2004 tarih, 13/291-370 E.-K. sayılı kararı).Somut uyuşmazlıkta olay tarihi, kazanın oluş şekli, kusur durumu ile tarafların dosyaya yansıyan ekonomik ve sosyal durumları, manevi tazminatın belirlenmesine hakim olan ilkeler ile İlk Derece Mahkemesi kararının gerekçesi birlikte değerlendirildiğinde, manevi tazminat miktarının yerinde ve yeterli olduğu anlaşılmakla tarafların bu yöndeki istinaf talepleri yerinde görülmemiştir.
 
 Karayolları Trafik Kanunu'nun 96/1. maddesinde "zarar görenlerin tazminat alacakları, sigorta sözleşmesinde öngörülen sigorta tutarından fazla ise zarar görenlerden her birinin sigortacıya karşı yöneltebileceği tazminat talebi, sigorta tutarının tazminat alacakları toplamına olan oranına göre indirime tabi tutulur" düzenlemesine; aynı maddenin 2. fıkrasında ise "başka tazminat taleplerinin bulunduğunu bilmeksizin zarar görenlerin birine veya birkaçına kendilerine düşecek olandan daha fazla ödemede bulunan iyiniyetli sigortacı, yaptığı ödeme çerçevesinde, diğer zarar görenlere karşı da borcundan kurtulmuş sayılır" düzenlemesine yer verilmiştir.KTK'nun 96. maddesindeki hükme göre, garameten ödeme ilkesi; bir rizikonun gerçekleşmesi ile zarar görenlerin birden fazla olması ve tazminat alacaklarının da sigorta sözleşmesinde öngörülen sigorta bedelinden fazla olduğu hallerde, zarar görenlerden her birinin sigortacıya karşı yöneltebileceği tazminat miktarı isteminden, sigorta bedelinin tazminat alacaklıları toplamına olan oranına göre indirim yapılmasını ifade etmektedir.Burada amaç, zarar görenlerin birden fazla olması halinde, sigortacının poliçede gösterilen limitle sorumlu olacağı da
@@ -113,6 +119,8 @@ Bu durumda, incelenen mahkeme kararı hukuka uygun olduğun ve ileri sürülen i
 
 ## Sakarya BAM 3. HD 2026/37 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187738300)
+
 Davalı Ulaşımpark Ulaştırma Hizmetleri Tic.
 
 …
@@ -141,6 +149,8 @@ Davacı vekili ile davalı ...Limited Şirketi vekilinin yukarıda esas ve karar
 
 ## İstanbul BAM 37. HD 2025/3540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187263100)
+
 Dava, itirazın iptali talebine ilişkindir.
 
 İstanbul Anadolu 17.Asliye Hukuk Mahkemesince,"...zorunlu mali sorumluluk sigortasının aşan kısmı için talepte bulunmaktadır. Sigorta hukuku 6102 sayılı Türk Ticaret Kanunu'nun 6. kitabında 1401 ve devamı maddelerinde, zorunlu sorumluluk sigortası ise 1483 ve devamı maddelerinde düzenlenmiştir.Bu durumda Türk Ticaret Kanunu'nda düzenlenen hususlardan olması nedeniyle TTK'nun 4/1-a ve 5/1 maddeleri gereği dava ticari dava olup asliye ticaret mahkemesi görev alanı içinde bulunmakta olup mahkemece görevsizlik kararı verilmesi, Buna göre dava tarihi dikkate alındığında taraflar arasındaki uyuşmazlık konusunun Asliye Ticaret Mahkemesinde çözümlenmesi gerektiği,..." gerekçesiyle görevsizlik kararı verilmiştir.
@@ -149,6 +159,8 @@ Buna göre, bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tara
 Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur" şeklinde vurgulanmaktadır.Somut olayda,davacı sigorta şirketi sigortalına ödemiş olduğu hasar bedelini halefiyet ilkesine dayalı olarak kazanın oluşumunda kusurlu olan davalı gerçek kişiden rücuan tahsili talebinde bulunmuş olup, davacı sigorta şirketinin halefi olduğu sigortalı ile davalı gerçek kişinin tacir olduğuna ilişkin dosya yansıyan herhangi bir bilginin bulunmadığı, uyuşmazlığı mutlak ticari davalardan da olmadığı anlaşılmakla davanın genel hükümler uyarınca Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir …
 
 ## İstanbul BAM 37. HD 2025/2842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178530200)
 
 Bakırköy 10. Asliye Hukuk Mahkemesince, "...Ticari iş karinesinin düzenlendiği TTK’nın 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmez. TTK, Kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez. Dava, Asliye Ticaret Mahkemesinin görev alanına girmektedir...." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 4.
 Asliye Ticaret Mahkemesi ise, "...bu hali ile davacı ve davalı arasında sigorta ilişkisi bulunmadığı, dava dışı sigortalının tacir olmadığı bu sebeple uyuşmazlığın haksız fiile dayalı olduğundan genel hükümlere göre davaya bakma görevinin Asliye Hukuk Mahkemesine ait olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir.Davacı sigorta şirketi tarafından kasko sözleşmesinden kaynaklı halefiyete dayalı olarak açılan dava, trafik kazası nedeniyle sigortalısına ödenen tazminatın, kazaya sebebiyet verdiği iddia olunan araç işleteni ve zorunlu mali mesuliyet sigortacısından tahsili (itirazın iptali) istemine ilişkindir.Müteselsilen sorumlu tutulmaları istenen araç işleteni ve sigorta şirketi olan davalılar arasında ihtiyari dava arkadaşlığı bulunduğu hususu tartışmasızdır. Davanın hukuki sebebi haksız fiildir. Davalılardan biri sigorta şirketi olduğundan ve sigorta hukuku da TTK da düzenlendiğinden ötürü her iki davalıya karşı birlikte görülüp sonuçlandırılması gereken davada görevli mahkeme asliye ticaret mahkemesidir.
@@ -167,6 +179,8 @@ Kabule göre de; davacı ile davalı arasında kasko sigorta poliçesi kapsamın
 
 ## İstanbul BAM 9. HD 2025/2135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183454300)
+
 Dava; maddi hasarlı trafik kazası nedeniyle bakiye değer kaybının tahsiline dair maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -181,6 +195,8 @@ Maddi zararlar teminatı: Hak sahibinin bu Genel ŞArtlarda tanımlanan ve zarar
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 13. HD 2025/2113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181711000)
 
 Dava, tazminat istemine ilişkindir.
 

@@ -9,7 +9,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "araclar"))
-from bedesten_eslestir import baslik_denetle, baslik_metni  # noqa: E402
+from bedesten_eslestir import baslik_denetle, baslik_metni, daire_basta  # noqa: E402
 
 BAM_FARKLI = ("T.C.\nİZMİR\nBÖLGE ADLİYE MAHKEMESİ\n6. HUKUK DAİRESİ\n\nT Ü R K M İ L L E T İ A D I N A\n"
               "İ S T İ N A F K A R A R I\n\nDOSYA NO : 2022/1385\nKARAR NO : 2022/2065\n\nİNCELENEN KARARIN\n"
@@ -70,6 +70,21 @@ def main():
         if gel != bek:
             hata += 1
             print(f"HATA: {ad}: beklenen {bek!r}, gelen {gel!r}")
+    daire = {"anahtar": "bam|istanbul-bam-8hd|k2025/974"}
+    basliklar = (
+        ("T.C. İstanbul BAM 8. Hukuk Dairesi", True),
+        ("İSTANBUL BAM 8.HUKUK DAİRESİ", True),
+        ("İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi", True),
+        ("T.C. İzmir BAM 8. Hukuk Dairesi", False),
+        ("T.C. İstanbul BAM 18. Hukuk Dairesi", False),
+        ("T.C. İstanbul BAM 8. Ceza Dairesi", False),
+        ("T.C. Ankara BAM 4. Hukuk Dairesi İstanbul BAM 8. Hukuk Dairesi", False),
+        ("Atıf: İstanbul BAM 8. Hukuk Dairesi", False),
+    )
+    for baslik, bek in basliklar:
+        if daire_basta(daire, baslik_metni(baslik)) != bek:
+            hata += 1
+            print(f"HATA: daire denetimi: {baslik}")
     # kaldirilan.jsonl: geri alınan bağlantılar eklenmez, geçersiz satır reddedilir
     import json
     import tempfile
@@ -144,7 +159,7 @@ def main():
         print("HATA: uyarılı bağlantı satırı ayikla ile çıkmadı")
     if hata:
         sys.exit(f"test_bedesten.py: {hata} hata")
-    print(f"test_bedesten.py: {len(DURUMLAR)} başlık + 3 kaldırma + {len(HUKUM)} hüküm tarihi + bağlantı satırı denetimleri geçti")
+    print(f"test_bedesten.py: {len(DURUMLAR)} başlık + {len(basliklar)} daire + 3 kaldırma + {len(HUKUM)} hüküm tarihi + bağlantı satırı denetimleri geçti")
 
 
 HUKUM = [

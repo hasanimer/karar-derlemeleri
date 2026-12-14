@@ -91,6 +91,8 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 40. HD 2021/380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665681100)
+
 Adli Tıp İhtisas Kurulunun 24/05/2017 tarihli raporunda, %8.1 oranında meslekte kazanma gücünden kaybetmiş sayılacağı ve iyileşme (iş göremezlik) süresinin kaza tarihinden itibaren 9 aya kadar uzayabileceğinin mütalaa edildiği; işbu davada, davacı ...'in, kendi yaralanması nedeniyle maddi (geçici ve sürekli iş göremezlik ile tedavi giderleri) ve diğer davacılarla birlikte manevi tazminat talep ettikleri ve Mahkemece, yapılan yargılama sonucunda yukarıda belirtildiği şekilde karar verildiği anlaşılmıştır.
 25.02.2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 13.02.2011 tarihli 6111 Sayılı Kanun'un 59.maddesi ile 2918 Sayılı Karayolları Trafik Kanunu’nun 98. maddesi değiştirilmiş, buna göre "trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanacağı", Kanun'un geçici 1. maddesi ile de "Bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı, sözkonusu sağlık hizmet bedelleri için bu Kanun'un 59. maddesine göre belirlenen tutarın %20'sinden fazla olmamak üzere belirlenecek tutarın üç yıl süreyle ayrıca aktarılmasıyla anılan dönem için ilgili sigorta şirketleri ve Güvence Hesabının yükümlülüklerinin sona ereceği," öngörülmüştür.
 2918 sayılı Karayolları Trafik Kanunu’nun 91. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları A-1. maddesinde, sigortacının poliçede belirtilen aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı 2918 sayılı Karayolları Trafik Kanunu’na göre işletene düşen hukuki sorumluluğu zorunlu sigorta limitlerine kadar temin edeceği düzenlenmiştir. Karayolları Trafik Kanunu’na göre zorunlu mali sorumluluk sigortası yaptırmak zorunludur. Sigorta şirketi, motorlu aracın işletilmesinden kaynaklanan kaza nedeniyle zarar görenlerin tedavisi için ödenen giderleri zorunlu olarak teminat altına alır.
@@ -101,6 +103,8 @@ Somut uyuşmazlıkta, trafik kazası neticesinde yaralanan 20/12/1949 doğumlu .
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-)Davacılar vekilinin istinaf başvurusunun kabulü ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2021/260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640922900)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
@@ -115,6 +119,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-a)Davalılar ... ve ... v
 
 ## İstanbul BAM 8. HD 2021/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629212600)
+
 31/10/2015 tarihinde meydana gelen trafik kazasında davalı ... şirketine ZMMS ile sigortalı kamyonet sürücüsünün % 100 kusurlu olduğu, davacının yolcu olduğu ve kusurunun bulunmadığı davalı ... şirketinin sigortalısının kusuru nispetinde sorumluluğunun bulunduğu, alınan ATK raporuna göre davacının kalıcı maluliyetinin bulunmayıp iyileşme süresinin 9 aya kadar uzayabileceği belirtilmiş olup buna göre yaptırılan denetime açık bilirkişi incelemesi sonucunda sabit olduğu üzere 25.184,00-TL maddi tazminata hükmetmek gerekmiş davalı ... dava tarihinden önce temerrüde düşürülmediğinden bu tarihten itibaren yasal faiz istenebileceği anlaşılmakla davanın kabulüne karar vermek gerekmiş aşağıdaki şekilde hüküm kurulmuştur." gerekçesiyle "1-Davanın KABULÜNE,25.184,00-TL geçici iş göremezlik ve bakıcı giderlerine ilişkin maddi tazminatın dava tarihi olan 28/09/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden poliçe teminat limitleri dahilinde tahsiline" karar verilmiştir. İlk derece mahkemesi tarafından verilen karara karışı davalı ... vekili tarafından süresi içinde istinaf başvurusunda bulunulmuştur. Davalı ... vekilinin istinaf nedenleri:
 Davacının davadan önce sigorta şirketine başvurmaması nedeniyle davanın usulden reddinin gerektiğine, mahkemece bakıcı giderine hükmedilmesinin hukuka aykırılık oluşturduğuna, davacının öğrenci olduğu halde asgari geçim indirimi dahil edilen asgari ücret üzerinden hesaplama yapılmasının doğru bulunmadığına, mahkemece sürekli sakatlık yönünden davanın reddine karar verilmesi gerekirken bu konuda bir hüküm kurulmadığına ilişkindir. İstinaf edenin sıfat ve istinaf neden ve kapsamıyla sınırlı olarak yapılan incelemede: Dava, trafik kazasından kaynaklanan sürekli sakatlık, geçici iş göremezlik ve bakıcı gideri tazminatı talebine ilişkindir. 1- 2918 sayılı KTK'nun 14/04/2016 tarih ve 6704 sayılı kanunun 5. maddesi ile değişik 97. maddesinde; "Zarar görenin, zorunlu mali sorumluluk sigortasında öngörülen sınırlar içinde dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerekir.
 
@@ -126,6 +132,8 @@ Somut davada davacı tarafça, davanın açılmasından önce davalı ... şirke
 HÜKÜM: Gerekçe uyarınca; 1-Davalı ... vekilinin istinaf başvurusunun yukarıda 1 nolu bentte açıklanan nedenle kısmen REDDİNE, 2 ve 3 nolu bentlerde açıklanan nedenlerle kısmen KABULÜ ile İSTANBUL 7. ASLİYE TİCARET MAHKEMESİNİN 06/11/2018 gün ve 2016/936 E. - 2018/1123 K. sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2021/231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629173500)
 
 Dava, trafik kazasından kaynaklanan ve sürücü, işleten ve ZMM sigortacısına karşı açılmış maddi ve manevi tazminat isteğine ilişkindir.
 
@@ -145,6 +153,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Davalı ... Anonim Şirketi vekili ile davalılar
 
 ## İstanbul BAM 16. HD 2021/191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629976600)
+
 …
 
 : Dava, trafik kazası nedeniyle maddi ve manevi tazminat talebine ilişkindir. 18/06/2011 günü meydana gelen trafik kazasında davacı ... ile davacı ...'nun karşıdan karşıya geçmek istediği sırada davalılardan ...'nin sevk ve idaresindeki aracın adı geçen davacılara çarptığı, kaza sonunda davacı ...'ün %25 oranında meslekten kazanma gücünden kaybettiği ve iyileşme süresinin 6 aya kadar uzayabileceği, dava konusu kazanın meydana gelmesinde davalı ...'nin %90 oranında, davacı yayalar ... ve ...'nun ise %10 oranında kusurlu oldukları anlaşılmıştır. Davacıların istinafı, davalı ... şirketinin sorumluluğunun 102.459,85 TL iken 79.315,00 TL ile sınırlı olduğu yolundaki kabulün hatalı olduğuna ilişkindir.
@@ -156,6 +166,8 @@ Davacı ...'nun yaralanmasından dolayı davacı ... yararına hükmedilecek man
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacılar vekili ile Davalılar ... ve ... vekilinin istinaf taleplerinin kısmen kabulü, kısmen reddine, 2-İstanbul Anadolu 1.Asliye Ticaret Mahkemesi'nin 07.12.2016 tarih 2014/1425 Esas – 2016/998 Karar sayılı kararının kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2021/157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626579900)
 
 150\. maddesi beşinci ve davamı bentlerinde, ''..(5) İşlemden kaldırıldığı tarihten başlayarak üç ay içinde yenilenmeyen davalar, sürenin dolduğu gün itibarıyla açılmamış sayılır ve mahkemece kendiliğinden karar verilerek kayıt kapatılır.(6) İşlemden kaldırılmasına karar verilmiş ve sonradan yenilenmiş olan dava, ilk yenilenmeden sonra bir defadan fazla takipsiz bırakılamaz. Aksi halde dava açılmamış sayılır.(7) Hangi sebeple olursa olsun açılmamış sayılan davadaki talep dahi vaki olmamış sayılır...'' hükmüne haiz olup davacının taleplerine dayanak yaptığı davada, davanın açılmamış sayılmasına karar verilmiş olup, HMK'nın 150/7. maddesi hükmü gereği açılmamış sayılan davadaki talep dahi vaki olmamış sayılacağına göre Ankara 14. Asliye Ticaret Mahkemesinin 2015/1485 esas sayılı dosyasında alınan bilirkişi raporunun da hiçbir hükmü ve geçerliliğinin bulunmaması, davacı vekilinin kusur raporu alınması talebinin olmaması bu hususta mahkememizin 27/11/2018 tarihli celsesinde imzalı beyanının olduğu ve davacının sigorta poliçesi gereğince sigortalısına yaptığı sürekli ve geçici iş göremezlik tazminat bedeli iadesi talebini ispat edemediği anlaşılmakla aşağıdaki şekilde hüküm kurulmuştur.
 " gerekçesiyle "1-HMK 150/7. maddesi ve HMK 190, 191. maddeleri dikkate alınarak davanın reddine," karar verilmiştir. İlk derece mahkemesi tarafından verilen karara karşı davacı vekili tarafından süresi içinde istinaf başvurusu yapılmıştır. Davacı vekilinin istinaf nedenleri: Davanın reddine karar verilmesinin hukuka aykırı olduğuna ilişkindir. İstinaf edenin sıfat ve istinaf neden ve kapsamıyla sınırlı olarak yapılan incelemede: Dava, davacı sigorta şirketine trafik sigortalı aracın neden olduğu trafik kazası sonucu davalıya davacı tarafından ödenen tazminatın sebepsiz zenginleşme nedeni ile tahsili istemine ilişkindir. Eldeki davaya konu ödeme, davalının geçirdiği trafik kazası nedeniyle yaptığı başvuru üzerine açılan hasar dosyası kapsamında %12 oranında maluliyeti bulunduğuna ilişkin sunulan rapor gereğinc,e davalıya ZMM sigortası kapsamında 28/09/2015 tarihinde yapılan bir ödemedir.

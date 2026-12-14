@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/2123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714093800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -38,6 +40,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin isti
 
 ## İstanbul BAM 9. HD 2021/2029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704531700)
+
 Dava, davacının aracında meydana gelen kaza sonucu oluşan onarım bedelinin davalılardan müştereken ve müteselsilen tahsili istemine ilişkindir.
 
 …
@@ -50,6 +54,8 @@ HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı o
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/4. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703849900)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -67,11 +73,15 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2021/1597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698485300)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat talebine ilişkindir. Mahkemece yapılan yargılama sonunda "' 1-Davacılar tarafından davalılar aleyhine açılan maddi tazminat davasının HMK 150. Maddesi gereğince AÇILMAMIŞ SAYILMASINA, 2-Davacılar tarafından davalılar ... ile ... LTD ŞTİ. aleyhine açmış olduğu manevi tazminat istemli davanın KISMEN KABULÜNE, davacılardan ... için 25.000-TL, ... için 25.000-TL, ... için 12.500-TL, ... için 12.500-TL, ... için 7.500-TL olmak üzere toplam 82.500-TL manevi tazminatın olay tarihi olan 05/05/2012 tarihinden itibaren işleyecek yasal faiziyle birlikte iş bu davalılardan müştereken ve müteselsilen tahsiliyle davacılara verilmesine, fazlaya ilişkin manevi tazminat isteminin reddine'', karar verilmiş olup, verilen karara karşı davalı ... vekili ile davalı ... Ltd. Şti. vekili tarafından istinaf başvurusunda bulunulmuştur. İstinaf dilekçesi verilirken, istinaf kanun yoluna başvuru harcı ve tebliğ giderleri de dahil olmak üzere tüm giderler ödenir.
 Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. Bu karara karşı istinaf yoluna başvurulması halinde, 346 ncı maddenin ikinci fıkra hükmü kıyas yoluyla uygulanır. (HMK. m.344). Dosya kapsamında yapılan ön incelemede; Davalı ... Ltd. Şti. vekili tarafından istinaf başvurusunda bulunulurken 162,10-TL istinaf kanun yoluna başvurma harcı ile 59,30 TL maktu karar ve ilam harcının yatırıldığı; istinaf eden davalı ... vekili tarafından ise 162,10-TL istinaf kanun yoluna başvurma harcı yerine 292,10-TL temyiz yoluna başvurma harcı ile 59,30-TL maktu temyiz karar harcı yatırıldığı, dolayısıyla her iki davalı bakımından istinaf karar ve ilam harçlarının eksik alındığı anlaşılmıştır. Bu durumda yerel mahkemece, istinaf talebinde bulunan davalı ... Ltd.
 Şti. vekiline, eksik yatırıldığı anlaşılan 1.349,59-TL nispi istinaf karar ilam harcını yatırması; davalı ... vekiline ise fazladan yatırıldığı anlaşılan 130,00-TL başvurma harcı da gözetilmek suretiyle eksik yatırıldığı tespit edilen 1.219,59-TL nispi istinaf karar ve ilam harcını yatırması için HMK.m.344 uyarınca ayrı ayrı muhtıra çıkarılması, sonucuna göre işlem yapılması ve ondan sonra istinaf incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için dosyanın mahkemesine geri çevrilmesi gerekmiştir.
 
 ## İstanbul BAM 9. HD 2021/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684963800)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -112,6 +122,8 @@ Davacılar vekilinin istinaf talebinin HMK’nun 353/1-a-4 maddesi gereğince KA
 
 ## İstanbul BAM 8. HD 2021/1057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669991200)
+
 Kusur ve hasar bedeli ve değer kaybı zararının ne olduğunun tespiti, uzmanlık gerektirdiğinden bilirkişi incelemesi de kural olarak gereklidir. Mahkemece bu gereklilik görülerek 18/04/2018 tarihli ilk celsede, "uyuşmazlık teknik çözümü gerektirdiğinden dava konusu olayla ilgili kusur tespiti, hasar bedeli ve tazminat miktarının belirlenmesi için davacı aracının modeli, markası, kaza tarihindeki yaşı, kilometresi gibi hususlar gözönünde bulundurularak kaza tarihi itibariyle serbest piyasadaki 2. el piyasa rayiç değeri (hasarsız haliyle) ile aracın hasarı onarıldıktan sonraki haline göre serbest piyasadaki 2. el piyasa değeri arasındaki fark (aradaki farkın değer kaybı olarak kabul edilmesi) hususlarında ayrıntılı, gerekçeli, denetime elverişli rapor için dosyanın bilirkişiye verilmesine, bilirkişi için 800 TL ücretin davacı vekili tarafından 2 haftalık sürede yatırılmasına, kesin sürede yatırmazsa bilirkişi delilinden vazgeçmiş kabul edileceği açıklanmış ve bu konuda gerekli ihtaratın yapıldığı bildirilmiş ise de, aynı günlü oturumda belirlenen 10, 11, 12, 13 nolu ara kararlarının yerine getirilmesinden sonra, dosyanın bilirkişiye tevdiine karar verilmiştir.
 6100 sayılı HMK'nın 94.maddesi uyarınca, kesin süreye ilişkin ara kararlarının hiçbir duraksamaya yer vermeyecek şekilde açık olması, taraflara yüklenen yükümlülüklerin, yapılması gereken işlemlerin neler olduğunun ve her bir iş için yatırılacak ücretin hiçbir şüpheye yer vermeyecek şekilde açıklanması gerekir. Ayrıca, verilecek sürenin amaca uygun, yeterli ve elverişli olması; davaların uzamasını ve uzatılmak istenmesini engellemek amacıyla getirilen kesin süre kuralının amacına uygun olarak kullanılması ve davanın reddi için bir araç sayılmaması gerekir. (Yargıtay 17.Hukuk Dairesinin 31/05/2017 gün 2016/13614 E.-2017/6158 karar sayılı emsal içtihadı) Dosya kapsamından, davacının, davacısı aynı olan bir dosyaları daha bulunduğu için bilirkişi ücretinin sehven 24/05/018 tarihinde İstanbul 15.Asliye Ticaret Mahkemesinin 2017/973 esas sayılı dosyasına yapıldığı, bilirkişi ücretinin sehven başka bir dosyaya yatırılması nedeniyle kesin süreye uyulmadığı anlaşılmaktadır.
 
@@ -120,6 +132,8 @@ Kaldı ki, kesin mehilli ara kararında, kesin mehilin ne zaman başlayacağı k
 HÜKÜM: Gerekçe uyarınca; 1-Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 8. Asliye Ticaret Mahkemesinin 22/10/2018 tarih ve 2017/973 E., 2018/969 K. sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649882800)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -134,6 +148,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davacı vekilinin istina
 
 ## İstanbul BAM 8. HD 2020/3875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614616100)
+
 Usul hükümleri ile normatif bir değer kazanan bu zaman aralıklarına süre denilmektedir. Böylece usul işlemlerinin yapılması zamansal olarak tarafların ya da mahkemenin arzularına, inisiyatifine bırakılmamış olmaktadır. Yargıtay 17. Hukuk Dairesi Esas No: 2016/13658, Karar No: 2017/6153 ve 31/05/2017 tarihli kararında " Mahkemece; bilirkişi ücreti yatırılması için davacı vekiline kesin süre verilerek verilen kesin süre içerisinde bilirkişi ücreti yatırılmadığı takdirde bu delile dayanmaktan vazgeçmiş sayılacağı ihtar edilmiş, ihtara rağmen davacı vekili tarafından bilirkişi ücretinin yatırılmadığı, teknik inceleme yapılamadığı için dava konusu hasar, kusur ve kazanç kaybı talepleri ile ilgili herhangi bir sonuca varılamadığı anlaşılmakla ispatlanamayan davanın reddine karar verilmiş kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün onanmasına" karar verilmiştir. Bu içtihatlar ve mahkememiz değerlendirmesi sonucu aşağıdaki şekilde karar vermek" gerekçesi ile; İspat olunamayan davanın reddine, karar verilmiştir. Davacı vekili tarafından istinaf yoluna başvurulmuştur.
 Davacı vekili istinaf dilekçesinde; mahkemece belirlenen bilirkişi ücretinin 2 haftalık süreden sonra yatırıldığını, bu durumun yargılamasının gecikmesine sebebiyet vermediğini, dosyadaki kazaya ve hasara ait belgeler gözönünde tutulduğunda davacının zararının belirlenebilir olduğunu, bu nedenle davanın reddine karar verilmesinin hatalı olduğunu belirterek istinaf yoluna başvurmuştur.İstinaf edenlerin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede; 26/06/2017 kaza tarihinde davalı şirkete sigortalı ... Plakalı aracın temlik eden dava dışı ...' ya ait ... plakalı araca çarparak hasarlanmasına sebebiyet verdiği anlaşılmıştır.
 
@@ -143,6 +159,8 @@ Bu hükümler dikkate alındığında kusur oranının, hasar miktarının ve de
 HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve başlıkta yazılı bulunan mahkeme kararına yönelik davacı istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/3525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597569100)
 
 HMK'nun 357/1. maddesi uyarınca, Bölge Adliye Mahkemesince re'sen göz önünde tutulacaklar dışında, İlk Derece Mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemez, yeni delillere dayanılamaz.Davacı tarafından istinaf aşamasında, istinafa cevap dilekçesi ekinde delil olarak ödeyeni belli olmayan ... ait 04/10/2013 tarihli 1.490,00 TL bedelli tahsilat makbuzu fotokopisi ile ödeyeni "..." yazılı ... ait 03/10/2013 tarihli 3.443,00 TL bedelli tahsilat makbuzu fotokopisi sunulmuştur. Bu haliyle HMK'nın 357/1 maddesi çerçevesinde davacı tarafından yargılama sırasında dava dilekçesine ekli delil listesinde bu delillere dayanılmadığı ve yargılama aşamasında da sunulmadığından bu durum davalı taraf için usulü kazanılmış hak oluşturmakta olup bu hususa ilişkin beyanları değerlendirilmeye alınmamıştır. Dosya kapsamında; tespit dosyasında bulunan tescil belgesine göre, ... plaka nolu araç dava dışı ... San. Tic. Ltd. Şti. adına kayıtlı olup, davacı tarafından bahsi geçen araçta oluştuğu ileri sürülen hasar ve değer kaybının kendilerince ödendiği iddia edilmiş olmakla beraber, ödeme olgusu davacı tarafından ispat edilememiştir.
 Mahkemece davanın reddine karar verilmesi gerekirken, davanın kabulüne karar verilmiş olması doğru olmamıştır.Bu nedenle; HMK'nın 353/1-b/2. maddesi gereğince, davalı vekilinin istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararı düzeltilerek aşağıda yazılı olduğu şekilde esas hakkında yeniden hüküm kurulmasına karar verilmiştir.

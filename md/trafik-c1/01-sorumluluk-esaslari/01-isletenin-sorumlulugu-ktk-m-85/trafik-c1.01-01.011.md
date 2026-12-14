@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2007/11299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855130200)
+
 Dava konusu zarara yal açan aracın trafikte davalılardan ...adına kayıtlı olduğu, diğer davalı .....,’ın ise ticari plaka sahibi olduğu anlaşılmaktadır. Zarara yol açan araca ait 7.3.2002 başlangıç ve 1.1.2003 bitiş tarihli Karayolları Zorunlu ve Koruyucu Sigorta Poliçesi Zeylnamesinin davalı ....., adına düzenlendiği ve poliçenin kaza tarihini de kapsadığı görülmektedir. Karayolları Trafik Kanununun 3. maddesi işleteni “Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatı ile sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehni gibi hallerde kiracı,ariyet veya rehin alan kişidir. Ancak ilgili tarafından başkaca bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiği ve araç üzerinde fiili tasarrufta bulunduğu ispat edilirse bu kimse işleten sayılır” biçiminde tarif etmiştir. Anılan davalılar arasında “ticari plaka kiralama sözleşmesi protokolü” tanzim edilmiş ise de bu sözleşme noterlikçe tanzim edilen resmi bir sözleşme hüviyetinde olmadığından hükme gerekçe yapılması doğru değildir.
 Açıklanan sigorta sözleşmesi davalı ......, adına olup 2918 sayılı yasanın 3. maddesinde tarifi yapılan “aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işleten” kişi konumunda olduğu anlaşılmaktadır. Şu durumda davalı .....,ın da “işleten” sıfatını taşıdığı kabul edilerek zarardan sorumlu tutulması gerektiği halde yazılı gerekçe ile bu davalı yönünden davanın reddedilmiş olması usul ve yasaya aykırı olup hükmün bozulması gerekmiştir.
 
 SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2007/3081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872589700)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 5.000.00-YTL hasar bedelinin sigortalıya ödendiğini belirterek bu meblağın ödeme tarihinden işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini istemiş, daha sonra duruşmalardaki beyanında davalı aracın trafik sigortasından 2.750.00-YTL tahsil edildiğinden bakiye 2.250.00-YTL yönünden davaya devam ettiklerini beyan etmiştir.
 
@@ -47,6 +51,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle dava dışı ... Kirala
 
 ## Yargıtay 17. HD 2007/2891 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871639000)
+
 Davacı vekili davalılardan ...'e ait ...'in sevk ve idaresindeki ... plakalı araçla müvekkili idareye ait ... plakalı araca çarptığını belirterek hasar, değer kaybı, çekici, otopark ve tespit gideri olmak üzere bakiye 3.027.784.379TL'sı tazminatın 29.8.2001 kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... vekili, müvekkilinin ... plakalı ticari otonun plaka sahibi olup bu plakayı diğer davalı ...'e kiraladığını ve aracı haricen sattığını, Borçlar Kanunun 55.maddesi gereğince sorumluluğu bulunmadığını, işletenin davalı ... olduğunu, tazminat miktarını kabul etmediklerini belirterek davanın reddini savunmuştur.
@@ -62,6 +68,8 @@ Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içer
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz talebinden feragat dilekçesinin REDDİNE, (2) ve (3) nolu bentlerde açıklanan nedenlerle davacı ve davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 21. HD 2007/2765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78431500)
 
 Davacı murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -83,6 +91,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2007/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78189100)
+
 Davacı, iş kazası sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
 …
@@ -98,6 +108,8 @@ Hükme dayanarak alınan 7.7.2005 tarihli kusur raporun da araç sürücüsü i�
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2007/855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870512500)
 
 Davacı vekili, müvekkili tarafından kasko sigortası yapılan aracın tamir için bırakıldığı davalı şirkete ait işyerinde (serviste) çıkan yangın sonunda yandığını 11.8.2003 tarihinde 22.550.000.000.TL'nin sigortalısına ödendiğini ödenen tazminatın ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -117,6 +129,8 @@ SONUÇ:yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 21. HD 2006/6306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77037000)
+
 Davacı iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
 …
@@ -128,6 +142,8 @@ Gerek davacının SSK tarafından yapılan tahkikat sırasında kurum müfettiş
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2006/2289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872243200)
 
 Davacı vekili, davalılardan ...plakalı aracına çarptığını belirterek 5.115.00YTL'sı hasar tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -144,6 +160,8 @@ Mahkemece iddia, savunma toplanan deliller benimsenen bilirkişi raporu gereğin
 SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile usul ve kanuna uygun bulunmayan hükmün temyiz eden davalı yararına BOZULMASINA ve peşin alınan harcın istek halinde temyiz edene geri verilmesine 20.3.2006 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2004/7139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16367200)
 
 Davacı vekili; müvekkiline ait, davalı D.... Sigorta AŞ. tarafından sigortalı olan 06 .. 304 plakalı aracına, davalı İmam'a ait olup, davalı ...'ın sevk ve idaresinde iken, diğer davalı .....
 
@@ -319,6 +337,8 @@ Somut uyuşmazlıkta; ... plakalı araç sürücüsü davalı ... aleyhine haks�
 Davalılar ... ve ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2026/1567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207245800)
 
 Davalı ... Sigorta A.Ş vekili dilekçesinde; yetki itirazlarının kabul edilerek dosyanın yetkili mahkemeye gönderilmesini, mahkeme aksi kanaatteyse usule yönelik cevapları dikkate alınarak davanın esastan ve usulden reddine, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasını talep etmiştir.
 

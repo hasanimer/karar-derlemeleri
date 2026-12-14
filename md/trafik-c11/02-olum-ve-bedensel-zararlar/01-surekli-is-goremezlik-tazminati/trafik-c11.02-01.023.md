@@ -87,6 +87,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ İLE; Ankara 12. Asliye Ticaret 
 
 ## İstanbul BAM 40. HD 2021/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665919900)
+
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Mahkemece karara dayanak yapılan 23/11/2017 tarihli tazminat bilirkişi raporunun yapılan incelemesinde; tazminat hesaplamasında, davacının, 2014 yılı nisan ayındaki kazancının 1.789,74 TL olarak esas alındığı görülmüştür. Ancak bilirkişi raporunda da belirtilen SGK ve davacının kaza öncesinde çalıştığı dava dışı ... AŞ.'nin dosyadaki belgelerinin yapılan incelemesinde, 2014 yılı ... ayında davacının brüt maaşının 1.789,74 TL, eline geçen net ücretin ise 1.272,04 TL olduğu tespit edilmiştir. Bir başka deyişle bilirkişi raporunda, tazminat hesaplamasına esas alınan 1.789,74 TL davacının net kazancı değil brüt kazancıdır.
 Bu durumda, 2014 yılı ... ayındaki davacının net kazancı olan 1.272,04 TL'nin, aynı tarihteki net asgari ücrete oranlanması suretiyle bulunacak kat sayı üzerinden davacının talep edebileceği maluliyet tazminatı hesaplanması gerekirken, 1.789,74 TL brüt ücretin kaza tarihindeki net asgari ücrete oranlaması sonucunda tazminat hesaplanması ve Mahkemece de bu yöndeki raporun dikkate alınarak karar verilmiş olması doğru olmadığından, davalı ... vekilinin bu yöne ilişkin istinaf iddia ve itirazı yerinde görülmüştür. 2918 sayılı KTK'nın hükümlerine göre, trafik kaydı "işletenin" kesin olarak gösteren bir karine değilse de, onun kim olduğunu belirleyen güçlü bir kanıt niteliğindedir. Ancak, trafik kaydına rağmen işletenliğin 3. kişi üzerinde bulunmasını engelleyen bir kanun hükmü yoktur. Aynı Kanun'un 3. maddesinde, "İşleten: Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehin gibi hallerde kiracı, ariyet veya rehin alan kişidir.
 Ancak, ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiği ve araç üzerinde fiili tasarrufu bulunduğu ispat edilirse, bu kimse işleten sayılır." şeklinde tanımlanmıştır.
@@ -99,6 +101,8 @@ Gerek doktrinde, gerekse Yargıtayın uygulamalarında, kiracının işleten sı
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili, davalı ... vekili ve davalı ... AŞ. vekilinin istinaf başvurularının kabulü ile, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2021/155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626584800)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat isteğine ilişkindir.
 
@@ -113,6 +117,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Yukarıdaki başlıkta yazılı bulunan ilk derec
 
 ## İstanbul BAM 40. HD 2020/4440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629587100)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -122,6 +128,8 @@ Sigorta AŞ tarafından ödenen 100.000,00 TL maluliyet tazminatı, 5.000,00 TL 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin, yukarıda esas ve karar numarası yazılı ilk derece mahkemesi kararına yönelik istinaf başvurusunun HMK'nin 353/1-b/1'inci maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/4020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618328600)
 
 Yasa’nın bu hükmünden yararlanmak için ibra belgesinin iptalinin açıkça ve ayrıca istenmesine gerek olmayıp, dava sırasında bu husus ileri sürülebileceği gibi yapıldığı tarihten itibaren 2 yıl içinde hükümlerinin kabul edilmediğine ilişkin bir irade açıklaması da yeterlidir. Yargıtay 17. Hukuk Dairesinin 2019/1232 Esas ve 2020/713 Karar sayılı ilamında da açıklandığı üzere "2918 sayılı Karayolları Trafik Kanunu'nun 111. maddesi uyarınca, tazminat miktarlarına ilişkin olup da yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar, yapıldıkları tarihten itibaren 2 yıl içinde iptal edilebilirler. Yasa'nın bu hükmünden yararlanmak için ibra belgesinin iptalinin açıkça ve ayrıca istenmesine gerek olmayıp, dava sırasında bu husus ileri sürülebileceği gibi, yapıldığı tarihten itibaren 2 yıl içinde hükümlerinin kabul edilmediğine ilişkin bir irade açıklaması da yeterlidir. Yasada belirtilen 2 yıllık süre hak düşürücü süre olup, mahkemece re'sen dikkate alınmalıdır." yönünde karar verilmiştir. Somut uyuşmazlıkta kazada yaralanan davacı ...'e davalı tarafından maluliyeti nedeniyle 01/09/2010 tarihinde ödeme yapıldığı tarafların kabulündedir.
 Eldeki dava ise 14/01/2016 tarihinde açılmıştır. Davalı vekili istinaf dilekçesinde ibranameden bahsetmiş ise de dosyada bulunan hasar dosyası ekinde ibranameye rastlanmamıştır.
@@ -134,6 +142,8 @@ Destekten yoksun kalanlardan bir kısmının davacı olup diğer kısmının dav
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı .... vekili istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/4016 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617469400)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -151,6 +161,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıd
 
 ## İstanbul BAM 40. HD 2020/3898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624199900)
+
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazası sebebiyle oluşan daimi maluliyetten kaynaklı maddi tazminat talebine ilişkindir. Davacı, kendi kullandığı araç ile dava dışı sürücünün kullandığı araç arasında meydana gelen kazada yaralandığını ileri sürerek, kendi kullandığı aracın işleteninden ve yine kendi kullandığı aracın ZMS sigortacısından tazminat isteminde bulunmaktadır. Dava dilekçesinde davalı işletene karşı talebin dayanağının, işleten ile davacı arasındaki işçi iş veren ilişkisi mi yoksa sadece işletenlik sıfatı mı olduğu konusunda açıklık yoktur. İstinaf başvuru dilekçesinde de "araç sahibinden kaza nedeniyle tazminat istendiği, sigorta şirketinin de rizikoyu teminat altına aldığı için zorunlu olarak davalı gösterildiği" beyan edilmiştir. Dosya içeriğinde işçi-işveren ilişkisine dair belge veya sunulmuş delil de bulunmamaktadır.
 Mahkemenin görevinin doğru bir şekilde belirlenebilmesi için öncelikle davacı ile davalı gerçek kişi arasında -iddia ediliyor ise- hizmet akti ilişkisinin İş Kanunu'ndan mı yoksa Türk Borçlar Kanunu'ndan mı kaynaklandığı ve yine davacının hangi hukuki sebebe dayandığının (hizmet akti ilişkisi/araç işleteninin sorumluluğu) belirlenmesi gerekir. Bu bağlamda; davacı tarafça hizmet akti nedeniyle talepte bulunulduğu bildirildiğinde, bu kez 4857 sayılı Kanun'un 4/ı maddesindeki İş Kanunu'nun uygulanmayacağı istisna kapsamında olup olmadığı tespit edilip anılan kanunun uygulanamayacağı bir hizmet ilişkisi varsa -TBK'nın hizmet aktine ilişkin hükümler uygulanacağından- davalı tarafta ZMS sigortacısı da yer aldığından uyuşmazlıkta ticaret mahkemesi görevli olduğundan davaya devamla esas hakkında karar verilmesi gerekir. Hizmet ilişkisinin niteliği itibarıyla İş Kanunu hükümlerinin uygulanmasının gerektiği belirlendiğinde de, yazılı olduğu üzere, davanın görev dava şartı nedeniyle reddine karar verilmelidir.
 Davacı tarafın, davalı araç sahibinden talebinin sadece işletenlik sıfatına dayanması durumunda da -yine yukarıda açıklanan nedenlerle- davada ticaret mahkemesinin görevli olduğu kabul edilerek yargılamaya devam edilmesi gerekir.
@@ -161,6 +173,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2020/3837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628825700)
+
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, 5684 sayılı Sigortacılık Kanunu'nun 14. ve TBK'nın 54. maddeleri kapsamında yaralamalı trafik kazasından kaynaklanan güç kaybı tazminatı istemine ilişkindir. Davalı vekilinin istinaf başvurusundaki birinci iddia ve itirazı, yetkisizlik kararı verilmesi nedeniyle ayrı bir vekalet ücreti verilmemesinin hatalı olduğuna ilişkindir. HMK'nın 331/2. maddesi gereğince görevsizlik, yetkisizlik veya gönderme kararından sonra davaya başka bir mahkemede devam edilmesi halinde yargılama giderlerine o mahkeme hükmeder. Aynı Kanun'un 20. maddesine göre görevsizlik kararı uyuşmazlığı nihai yönden çözen kararlardan olmayıp dava dosyasının görevli mahkemeye gönderilmesini, uyuşmazlığın asıl görevli mahkemede görülmesini sağlayan kararlardandır. Buna göre, nihai karar ile birlikte tarafların haklılık durumlarına göre mahkemece tek vekalet ücretine hükmedilmesi gerekmektedir.
 Bu itibarla İlk Derece Mahkemesince, yetkisizlik kararı nedeniyle davalı yararına ayrıca vekalet ücretine hükmolunmamasında isabetsizlik bulunmadığından, davalı vekilinin bu yöne ilişkin iddia ve itirazı yerinde değildir. Davalı vekilinin bir diğer istinaf itirazı ise güç kaybı tazminatı hesaplamasının kaza tarihinden itibaren yapılmasının hatalı olduğuna ilişkindir. Karara dayanak yapılan 02/10/2017 tarihli bilirkişi raporunda, davacı ...'nin kaza tarihinde güç kaybına uğrayacağı kabul edilerek güç kaybı tazminatı hesaplanmıştır. Davacı, kaza nedeniyle yüzde 7,2 oranında kalıcı maluliyete uğramış olup kaza tarihinde 17 yaş 3 ay 21 günlüktür. Yargısal uygulamalarda kabul edildiği üzere; çalışma yaşına gelmemiş küçükler yönünden, bedensel zarar sonucu oluşan maluliyet nedeni ile evde ya da dışarıda aileye yardımcı olma, eğitim alma, yeme, içme, oyun oynama vb. gibi tüm yaşamsal faaliyetlerin sürdürülmesinde emsallerine göre sarfetmesi gereken fazla çaba veya güç (efor) bir ekonomik değer olarak görülmeli ve bu nedenle bir zarar oluştuğu kabul edilmelidir.
 
@@ -169,6 +183,8 @@ Bu itibarla İlk Derece Mahkemesince, yetkisizlik kararı nedeniyle davalı yara
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/3789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605608200)
 
 Mahkeme tarafından yapılan yargılamada; "davanın kısmen kabulüne, davacının sürekli iş görememezlik tazminatı talebinin reddine, 7.448,84-TL geçici iş görememezlik tazminatı ve 9.332,76-TL bakıcı gideri olmak üzere toplam 16.781,60-TL maddi tazminatın davalı ... yönünden poliçe teminat limiti dahilinde dava tarihi olan 10/12/2013 tarihinden diğer davalılar yönünden ise kaza tarihi olan 26/06/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, 1.000-TL tedavi giderine ilişkin maddi tazminatın kaza tarihi olan 26/06/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... ve ... den müştereken ve müteselsilen tahsiline, Manevi tazminat yönünden dava konusuz kaldığından bu konuda hüküm kurulmasına yer olmadığına, " karar verilmiştir. Bu karara davalı ... vekili tarafından istinaf yasa yoluna başvurulmuştur. Davalı ... vekili istinaf başvuru dilekçesinde:
 Davacının geçici iş göremezlik ve bakıcı giderine ilişkin bir talebi bulunmamasına rağmen, taleple bağlılık ilkesine aykırı şekilde dava konusu olmayan tazminat kalemlerine ilişkin kurulan hükmün usul ve yasaya aykırı olduğunu, bilirkişi raporunda davacı tarafından bakıcı ödemelerine ilişkin hiçbir makbuz ve evrak ibraz edilmemesine rağmen soyut ve farazi değerlendirmeler esas alınarak 6111 Sayılı Kanuna göre sigorta şirketi sorumluluğunda bulunmayan bakıcı gideri hesaplaması yapılması hukukun genel kaidelerine ve Yargıtay içtihatlarına aykırı olduğunu, dava konusu kazanın meydana gelmesinde sigortalı aracın sürücüsünün %100 oranında kusurlu olduğu kabul edilerek kurulan hüküm usul ve yasaya aykırı olduğunu beyan ederek yerel mahkeme kararının kaldırılmasını talep etmiştir. Dava, yaralamalı trafik kazası nedeniyle tedavi gideri, sürekli iş göremezlik tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından, 26/06/2013 tarihinde davalı ...

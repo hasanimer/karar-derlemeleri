@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2021/346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638345100)
+
 Davalı sigorta vekili, sigortalı araç sürücüsünün kusuru oranında ve teminat limiti ile sınırlı sorumlu olabileceğini, maluliyet raporunun alınması gerektiğini, belirlenebilir bir ücret yoksa asgari ücretin esas alınması gerektiğini, davadan önce müvekkili şirkete başvuru olmadığından temerrüdünden bahsedilemeyeceğini, araçların ticari araç olmaması nedeniyle haksız fiilden kaynaklanan davada ancak yasal faizle sorumlu tutulabileceğini savunarak davanın reddini istemiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:
@@ -47,6 +49,8 @@ Bu durumda, istinaf kanun yoluna başvuranların dilekçesinde yer verdiği itir
 
 ## İstanbul BAM 40. HD 2021/152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665943100)
+
 HMK 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava ve uyuşmazlık, 5684 sayılı Sigortacılık Kanunu'nun 14. ve TBK'nın 53. maddesi kapsamında ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir. Dosya kapsamından, 09/01/2016 tarihinde, zorunlu karayolu taşımacılık mali sorumluluk sigortası bulunmayan yolcu otobüsünün tek taraflı kaza yapması neticesinde araçta yolcu olarak bulunan davacıların desteği (mirasbırakanı)'nin vefat etmesi nedeniyle davacıların, işbu davada destekten yoksun kalma tazminatı talebinde bulundukları ve Mahkemece, yukarıda belirtilen gerekçe ile davanın reddine karar verildiği anlaşılmıştır. İstinafa konu uyuşmazlık rizikonun zorunlu karayolu taşımacılık mali sorumluluk sigortası kapsamında kalıp kalmadığı noktasında toplanmaktadır.
 Kaza tarihinde yürürlükte bulunan 4925 sayılı Karayolu Taşıma Kanunu'nun 17. maddesi, şehirlerarası ve uluslararası yolcu taşımacılarının, kalkış noktasından varış noktasına kadar meydana gelecek kazalar sonucu yolcunun ölümü ve yaralanmasından dolayı sorumlu olacağını, 18. maddesi ise, bu zararların teminat altına alınması için zorunlu karayolu taşımacılık mali sorumluluk sigortasının yaptırılması gerektiğini hüküm altına almıştır. Ayrıca bu Kanun'a dayanılarak çıkarılan Karayolu Taşıma Yönetmeliği'nin 64. maddesi gereğince yolcu taşımacılığı yapan taşıyıcıların zorunlu karayolu taşımacılık mali sorumluluk sigortası yaptırma zorunluluğunun bulunduğu belirtilmiştir. Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası Genel Şartları’nın A.1. maddesinde de; bu sigorta ile sigortacı, poliçede belirtilen motorlu taşıtta seyahat eden yolcuların, duraklamalar da dahil olmak üzere, kalkış noktasından varış noktasına kadar geçecek süre içinde meydana gelebilecek bir kaza sonucu bedeni zarara uğraması halinde, sigortalının 10/07/2003 tarih ve 4925 sayılı Karayolu Taşıma Kanunu’ndan doğan sorumluluğunu, poliçede yazılı sigorta tutarlarına karar temin edeceği açıklanmıştır.
 
@@ -56,6 +60,8 @@ Buna göre, somut olayda, 4925 sayılı Karayolu Taşıma Kanunu kapsamında kal
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-)Davacılar vekilinin istinaf başvurusunun kabulü ile, İlk Derece Mahkemesi kararının HMK'nın 353/1-b/2 maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2021/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632293900)
 
 Dava, maddi hasarlı trafik kazası nedeniyle değer kaybı bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -71,6 +77,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davacı vekilinin isti
 
 ## İstanbul BAM 40. HD 2020/4245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626689300)
+
 Yerel Mahkemece maddi meselenin takdirinde hata yapıldığını ve hükme esas alınamayacak nitelikte olan bilirkişi raporunun dikkate alınarak eksik inceleme ile hüküm kurulduğunu, davaya konu talebin, 01/06/2015 tarihinde yürürlüğe giren ZMSS Genel Şartlarının A.6.B bendi gereğince teminat dışı bırakıldığından davanın reddine karar verilmesi gerekirken kabulüne karar verilmesinin hatalı olduğunu belirtmiştir. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, TBK'nın 53/3. maddesi gereğince ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir. Dosya kapsamından, 27/09/2015 tarihinde, davacıların desteği ...'in sürücüsü ve davalının ZMS sigortacısı olduğu motosikletin, tek taraflı kaza yapması neticesinde vefat etmesi nedeniyle, müteveffanın anne ve babası olan davacıların destekten yoksun kalma tazminatı talepli işbu davayı açtıkları ve Mahkemece, yukarıda belirtildiği şekilde davanın kabulüne karar verildiği anlaşılmıştır.
 01/06/2015 tarihinde yürürlüğe giren Zorunlu Mali Sorumluluk Sigortası Genel Şartları ile, hak sahibinin kusuruna denk gelen tazminat talepleri ile, ilgililerin, sigortalının sorumluluk riski kapsamında olmayan tazminat talepleri teminat dışında bırakılmış ise de, Genel Şartlar hükümlerinin, kanunlara ve yerleşik yargı kararlarına aykırı olamayacağı, 26/04/2016 tarihinde yürürlüğe giren 6704 sayılı Kanun ile değişiklikten önce, Karayolları Trafik Kanunu'nda teminat dışı bırakılmayan bir hususun, Genel Şartlar ile teminat kapsamı dışına çıkartılmasının mümkün olmadığı, kanunun emredici hükümlerine aykırılık olması halinde, Genel Şartlar'a göre değil, kanunun emredici hükümlerine göre karar verilmesi gerekmektedir.
 
@@ -80,6 +88,8 @@ Ayrıca 26.04.2016 tarihinde yürürlüğe ğiren 6704 sayılı Kanun'un 4. madd
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin, istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/3764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608826400)
 
 Dava, ölümlü trafik kazasından kaynaklanan manevi tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 
@@ -93,6 +103,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2020/3739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608140300)
+
 Davacının araç kaza yaptığında yanındaki eşi vefat ettiğinden destekten yoksunluk sebebiyle anne ve babaya ilişkin taleplerini davalı şirket kabul ettiği halde davacı eş yönünden talep görmemiş, bu nedenle müvekkilim davacı eş için fazlaya ilişkin haklar saklı kalmak üzere 5.000.TL lik destekten yoksunluk tazminatını talep etmiştir. Davalı davanın reddini istemiştir. TBK'53.maddesine göre ölüm halinde ölenin desteğinden yoksun kişilerin bu sebeple uğradığı kayıpları haksız fiil sorumlularından talep edebileceği anlaşılmıştır. Olayın 19.10.2013 tarihinde sürücü davacı ...'ın sevk ve idaresindeki ... plakalı aracın seyahat halinde iken sürücünün direksiyon hakimiyetini kaybetmesi ve şarampole yuvarlanması neticesinde, araç içinde yolcu konumunda bulunan ...'ın vefat ettiği, ölümlü ve maddi hasarlı trafik kazasının meydana geldiği anlaşılmıştır. Bilirkişi raporu hükme esas alınmış, raporda Akçadağ Asliye Ceza Mahkemesi 2013/261 E.sayılı dosyası için 21.05.2014 tarihinde trafik bilirkişisi ... tarafından hazırlanan raporda;
 
 …
@@ -100,6 +112,8 @@ Davacının araç kaza yaptığında yanındaki eşi vefat ettiğinden destekten
 HÜKÜM: Gerekçe uyarınca; 1-Bakırköy 7. Asliye Ticaret Mahkemesinin 09/07/2018 tarih ve 2016/706 E.- 2018/655 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin HMK m.353/1-b/2 hükmü gereğince KABULÜNE, 2- Davalı tarafından yatırılan 2.671,26 TL nispi istinaf karar ve ilam harcının talep halinde İADESİNE, 3- İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine YER OLMADIĞINA, 4- İstinaf aşamasında davalı tarafından yapılan 98,10 TL istinaf başvuru harcı ile 35,00 TL posta gideri olmak üzere toplam 133,10 TL yargılama giderinin davacıdan alınıp davalıya verilmesine, 5-Bakırköy 7. Asliye Ticaret Mahkemesinin 09/07/2018 tarih ve 2016/706 E.- 2018/655 K. sayılı kararının HMK m.353/1-b/2 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2020/891 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585969700)
 
 HMK'nin 279'uncu maddesine uygun düzenlenen, dosya kapsamına uygun somut olgu ve ölçütler ile 2918 sayılı Karayolları Trafik Kanunu ve anılan kanuna bağlı yönetmelikte gösterilen kurallara dayanan bilirkişi raporunun hükme esas alınmasında hukuka aykırılık bulunmamaktadır. 6098 sayılı Türk Borçlar Kanununun (TBK) 74'üncü maddesine göre; hâkim, zarar verenin kusurunun olup olmadığı, ayırt etme gücünün bulunup bulunmadığı hakkında karar verirken, ceza hukukunun sorumlulukla ilgili hükümleriyle bağlı olmadığı gibi, ceza hâkimi tarafından verilen beraat kararıyla da bağlı değildir. Aynı şekilde, ceza hâkiminin kusurun değerlendirilmesine ve zararın belirlenmesine ilişkin kararı da, hukuk hâkimini bağlamaz. Bu itibarla HMK'nin 165/1'inci maddesinde öngörülen bekletici soruna ilişkin koşullar gerçekleşmediğinden İlk Derece Mahkemesinin, davalı ... hakkındaki İstanbul Anadolu 39. Asliye Ceza Mahkemesinin 2013/2088 (E) sayılı dava dosyasını bekletici sorun yapmamasında hukuka aykırılık bulunmamaktadır.
 Açıklanan sebeplerle davalı ... vekilinin Asliye Ceza Mahkemesinde görülmekte olan davanın bekletici sorun yapılması gerektiğine, mevzuata aykırı park edilen dorsenin sahiplerinin davaya dahil edilmesi gerektiğine ilişkin istinaf nedenleri yerinde görülmemiştir. 6098 sayılı Türk Borçlar Kanununun 56'ncı maddesinin 1'inci fıkrası uyarınca; hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir. Aynı maddenin 2'inci fıkrasına göre; ağır bedensel zarar veya ölüm hâlinde, zarar görenin veya ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir. Hâkim, davacının manevi tazminat talebini haklı bulursa, davalıyı davacıya manevi tazminat olarak bir miktar para ödemeye mahkûm edecektir. Hükmedilecek bu para zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek, tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir.
@@ -109,6 +123,8 @@ Açıklanan sebeplerle davalı ... vekilinin Asliye Ceza Mahkemesinde görülmek
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılardan ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapılan istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586257100)
 
 Dava, ölümlü trafik kazasından kaynaklı maddi ve manevi tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 
@@ -123,6 +139,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Taraf vekillerinin istin
 
 ## İstanbul BAM 40. HD 2020/437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585970400)
+
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, TBK'nın 53/3. maddesi kapsamında ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir. Dosya kapsamından, davacıların desteği ...'ın sürücüsü ve davalı ...'nin ZMSS sigortacısı olduğu ... plakalı araç ile dava dışı ... plakalı çekici ve ... plakalı dorsenin 09/12/2014 tarihinde kaza yapması neticesinde davacıların desteği ...'ın vefat ettiği, kazanın meydana gelmesinde davalı nezdinde sigortalı bulunan araç sürücüsü ...'ın kusurlu olduğu, bu olay nedeniyle müteveffa ...'ın eşi davacı ... ile oğlu davacı ...'ın destekten yoksun kaldıkları iddiasıyla işbu davayı açtıkları ve Mahkemece, yukarıda belirtildiği şekilde davanın kabulüne karar verildiği anlaşılmıştır. Davalı vekilinin istinaf iddia ve itirazı, müteveffanın anne ve babasının sağ olup olmadığının araştırılması ve sağ olması halinde anne ve babaya pay ayrılması gerektiğine ilişkindir. UYAP'tan alınan nüfus kayıtlarının yapılan incelmesinde, trafik kazası nedeniyle vefat eden ...'ın, babası ... ve annesi ...'ın sağ oldukları tespit edilmiştir. Yargıtay 17.
 Hukuk Dairesinin 17/06/2019 tarihli ve 2016/15677 Esas - 2019/7635 Karar sayılı kararında belirtildiği üzere; eş ve çocuklar ile ana ve babanın pay alacağı durumlarda desteğe iki pay, eşe iki pay çocukların her birine birer pay, ana ve babaya birer pay ayrılarak desteğin gelirinin tamamının dağıtılması gerekmektedir. Somut uyuşmazlıkta, davacı eş ... ve davacı çocuk ... ile birlikte müteveffanın anne ve babası sağ olduğundan ve İlk Derece Mahkemesince karara dayanak yapılan bilirkişi raporunda, müteveffanın sağ olan anne ve babasına pay ayrılmadığından davalı vekilinin bu yöndeki istinaf iddia ve itirazı yerinde görülmüştür. Bu minvalde, Dairemizce, HMK'nın 356. maddesi gereğince istinaf incelmesinin duruşmalı yapılmasına karar verilmiş ve ek rapor alınması yoluna gidilmiştir.
 
@@ -131,6 +149,8 @@ Hukuk Dairesinin 17/06/2019 tarihli ve 2016/15677 Esas - 2019/7635 Karar sayıl�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin istinaf başvurusunun ESASTAN KABULÜ ile, Bursa 2.Asliye Ticaret Mahkemesinin 2015/1545 Esas - 2017/760 Karar sayılı kararının HMK'nın 353/1-b/2.maddesi uyarınca düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2019/4051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564785000)
 
 Dava, ölümlü trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 

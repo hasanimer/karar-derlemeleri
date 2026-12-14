@@ -86,6 +86,8 @@ Somut olayda; davacının sigortalısına ait bira emtiasının davalı fiili ta
 
 ## Ankara BAM 26. HD 2026/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208830800)
+
 Davalı ... Sigorta AŞ vekili, cevap dilekçesinde; Dava konusu trafik kazasına karışan aracın davalı şirkete Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet (Trafik) Poliçesi ile sigortalı olduğunu ve sorumluluklarının da sigortalı araç sürücüsünün kusuru oranında 100.000,00 TL poliçe limiti ile sınırlı olduğu, ... no'lu dosya kapsamında alınan ekspertiz raporu neticesinde davacı ...'e 09.11.2022 tarihinde 100.000,00 TL hasar tazminatının ödendiğini ve sorumluluklarının kalmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -98,6 +100,8 @@ Nitekim Yargıtay 4. Hukuk Dairesi 2024/8713 E.2025/15295 K.Sayılı 12/11/2025 
 Davacının aracında oluşan hasar bedeli için, davalı sigorta şirketi ancak Zorunlu Mali Mesuliyet Sigorta poliçesinin teminat limitleri dahilinde sorumlu olup, teminat limitinin iki katı tutarı olan 240.000,00 TL'ye karar verilmesi hatalıdır. İtiraz Hakem Heyeti kararının bu gerekçe ile bozulmasına karar verilmiştir. " denilerek, 2918 Sayılı Yasa kapsamında, karşı araca verilen zararlarda, teminatın iki katı uygulanmayacağına hükmetmiştir.
 
 ## Ankara BAM 26. HD 2026/750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208262400)
 
 Davacı vekili dava dilekçesinde; 24.09.2021 tarihinde davacının kendisine ait ...
 
@@ -122,6 +126,8 @@ Davalılar tarafından hasara ilişkin rapora da itiraz edilmiş ise de, alınan
 Davalı ... Sigorta AŞ vekili ve davalı ... vekilinin istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2026/748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206505000)
 
 Davacı vekili; ... tarihinde davalı şirket nezdinde sigortalı olan aracın sürücüsü ...nin ...'nin sevk ve idaresindeki ... plakalı araç kaza tespit tutanağında belirtili olan Kayseri İli ... İlçesi ... Mah. ...
 
@@ -148,6 +154,8 @@ Dava, trafik kazasından kaynaklı araç değer kaybı ve araç mahrumiyet bedel
 1-)Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208270800)
 
 Davacı vekili, 24.08.2023 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ... plakalı aracın, davacı adına kayıtlı ... plakalı araca çarpması sonucu meydana gelen trafik kazası neticesinde, davacının aracında değer kaybı meydana geldiğini, kazanın meydana gelmesinde davacı sürücüye atfedilecek herhangi bir kusurun bulunmadığını, davadan önce davalı sigorta şirketine yaptıkları başvurunun 25.12.2023 tarihinde tebliğ edilmesine rağmen, davacıya herhangi bir ödeme yapılmadığını, arabuluculuk görüşmelerinden de sonuç alamadıklarını belirterek HMK'nın 107.maddesi gereğince belirsiz alacak davası olarak 100,00TL maddi tazminatın temerrüt tarihinden itibaren işleyecek ticari temerrüt faiziyle birlikte davalı sigorta şirketinden tahsilini istemiş, yargılama sırasında değer kaybı talebini 47.000,00 TL olarak artırmıştır.
 
@@ -201,15 +209,21 @@ HMK'nin 85/1-b maddesi uyarınca olası yargılama giderini karşılayacak değe
 
 ## İstanbul BAM 8. HD 2026/501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201244300)
+
 Dosyada yapılan incelemede; İlk derece mahkemesince yapılan yargılama neticesinde, davanın kabulü ile 14.01.2022 tarihinde meydana gelen trafik kazası sebebiyle, davacının malik olduğu... plakalı araçta oluşan hasar bedelinin 12.813,94-TL olduğunun tespitine ve bu hususun Sigorta Bilgi ve Gözetim Merkezine bildirilerek düzeltilmesine karar verilmiş olup, davalı vekilinin istinaf başvurusuna konu değerin ise 12.813,94-TL olduğu anlaşılmıştır.29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2.madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalarda ilk derece mahkemesince verilen karar kesin olup, 04/06/2025 tarihinde yürürlüğe giren 7550 sayılı Yasanın 20.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ek-1 maddesi ikinci fıkrasında yapılan değişiklik dikkate alındığında dava tarihi olan 2025 yılı itibariyle kesinlik sınırı 40.000,00-TL'ye çıkartılmıştır.
 HMK.nun 346/1 madde hükmü uyarınca, miktar itibariyle ret kararının mahkemesince verilmesi gerekli ise de; temyiz merciine de aynı yetkinin tanındığı 01/06/1990 gün ve 1989/03-1990/04 sayılı İçtihadı Birleştirme Kararı da gözetilmek suretiyle, davalı vekilinin istinaf dilekçesinin ve isteminin HMK.nun 346/1 ve 352. maddeleri gereğince; ilk derece mahkemesinin kararının kesin olması nedeniyle, reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
 ## İstanbul BAM 46. HD 2026/412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197360900)
+
 550 TLmahrumiyet, 6.193,95 TL araç onarım bedeli ve 9.546,19-TL takip öncesi işlemiş faiz olmak üzere toplam 16.290,14-TL alacağın tahsili talebinin yerinde sonucuna varılmış, davanın kabulüne karar verilmiş, karara karşı davalı taraf istinaf yasa yoluna başvurmuştur. İstinaf incelemesi, HMK'nın 355.maddesi uyarınca, ileri sürülen istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır.Davalı son istinaf başvurusunda yine; aracın km tespiti için gerekli teknik ekipmana sahip olmadığını, davacı şirketin ekspertiz hizmeti yapan şirket olduğu, şirketçe işbu aracın ekspertizi yapılırken aracın kilometresi düşürüldüğü halde orjinalmiş gibi gösterildiğininden bahisle kusur verildiği halde, araç kilometresinin dava dışı....ŞTİ. tarafından düşürülmüş olduğu, davalı şirketin kusurunun bulunmadığını iddia etmiştir. Ancak benzer taleplerle açılan İstanbul 8 Asliye Ticaret Mahkemesinin 2014/308 E. Ve 2015/650 sayılı kararı, Yargıtay 13. Hukuk Dairesinin 26.06.2018 tarih 2015/38962 E ve 2018/7292 K sayılı ilamı ile onanmıştır.
 Bu dosyanın kararı incelendiğinde; davacının aracı satın almadan önce diğer davalı ..A.Ş. nezdinde inceleme yaptırtıp, 22/09/2006 tarihli ekspertiz raporu aldığı, ekspertiz raporunda aracın 115.522 km olduğu ve ayrıca sol çamurluk ve arka tamponun boyalı, sağ amortisörün patlak ve fren balatalarının değişmesi gerektiğinin belirtildiği, sonrasında yine davalı ekspertiz şirketine tamir ödeme yapıldığı sonucuna varılarak tüm onarımlar dikkate alınmış ve 10.693,95 TL onarım bedeli +1.050,00 TL araç mahrumiyet bedeli +1.500,00 TL değer kaybı) olmak üzere toplam 13.243,95 TL olması gerektiği sonucuna varılmış, ayrıca davacının ihtarına karşı tanzim olunan 13/02/2007 tarihli cevabi ihtar davalı ... yönünden temerrüt kabul edilerek karar verilmiştir. Hüküm altına alınmayan bakiye zarar yönünden kesinleşmiş dosyada alınan bilirkişi raporuna göre karar verilmiş olmasında usul ve yasaya aykırı bir yön bulunmadığından davalının tüm istinaf isteminin reddine karar vermek gerekmiştir.
 
 ## Ankara BAM 26. HD 2026/411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200717400)
 
 Davacı vekili dava dilekçesinde; 04.05.2023 tarihinde davalı sigorta şirketine zorunlu mali mesuliyet sigortası ile sigortalı olan aracın, davacıya ait araca çarparak maddi hasar verdiğini, ekspertiz raporuna göre davacının aracında 186.901,69 TL hasar ve 100.000,00 TL değer kaybı meydana geldiğini, ayrıca ekspertiz ücreti de ödediğini, zararlarından davalının sorumlu olduğunu, belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL değer kaybı tazminatı, 100,00 TL hasar tazminatı olmak üzere toplam 200,00 TL tazminat bedelinin kaza tarihinden itibaren işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili, 900,00 TL ekspertiz ücreti de dahil olmak üzere yargılama giderleri ve yasal vekalet ücretinin davalılar üzerinde bırakılmasına karar verilmesini istemiş, 11.01.2024 tarihli ıslah dilekçesi ile de hasar bedeline ilişkin talebini toplamda 120.000,00 TL olarak artırmıştır …
 
@@ -231,6 +245,8 @@ piyasa koşullarında değer kaybı meydana gelip gelmeyeceği hususunda denetim
 Davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2026/367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200503000)
 
 Davalı Ray Sigorta Anonim Şirketi vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacının halefiyet için dava ehliyeti olduğunu ispatlaması gerektiğini, sigortalının kusur ve sorumluluğunun araştırılması ve davalının sorumluluğunun ispatlanması gerektiğini, davacının talebinin fahiş olduğunu, sigortanın ancak gerçek zararı ödemekle yükümlü olduğunu, davalının temerrüdünün söz konusu olmadığını beyan ederek davanın reddine, karar verilmesini talep etmiştir.
 

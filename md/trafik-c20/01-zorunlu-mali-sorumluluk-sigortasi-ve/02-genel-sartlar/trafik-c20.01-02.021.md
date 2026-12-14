@@ -169,6 +169,8 @@ Davalı .... A.Ş. zarara neden olan davalı ...'e ait aracın trafik sigortacı
 
 ## İzmir BAM 4. HD 2026/1159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208372300)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın müvekkili şirkete ait araç ile ilgili ZMMS düzenleyen.... şirketine dava açılmadan önce başvurması gerektiğini, bu itibarla dava şartı yokluğu nedeniyle davanın reddine aksi halde davanın sözü edilen sigorta şirketine ihbarını talep ettiğini, eldeki davanın belirsiz alacak davası olarak nitelendirilemeyeceği ve bu şekilde dava açmasında hukuki yararın bulunmadığını, kazanın meydana geliş şekline göre .... plakalı aracın müvekkili şirkete ait araca arkadan çarptığı ve dolayısıyla asıl kusurlu olanın davacıya ait araç sürücüsünün olduğunu bildirerek davanın reddini savunmuştur.
 
 …

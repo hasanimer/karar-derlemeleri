@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/11917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118156900)
+
 Davacı vekili dava dilekçesinde; davalı ... şirketine trafik sigortası poliçesi ile sigortalı bulunan aracın karıştığı kazada müvekkilinin yaralandığını ve kalıcı şekilde sakatlandığını, müvekkilinin kazanın oluşumunda herhangi bir kusurunun bulunmadığını, davalı ... tarafından daha önce yapılan başvuruya istinaden hasar dosyası açıldığını ancak müvekkilinin zararının tamamen karşılanmadığını, müvekkilinin aylık gelirinin asgari ücretin üzerinde olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla meslekte kazanma gücü kaybı zararı için 1.000,00 TL'nin olay tarihinden itibaren avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Davalı ... vekili cevap dilekçesinde; davanın zamanaşımı yönünden reddin
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/11685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117918500)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -58,6 +62,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2023/7768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040133100)
+
 Davacı vekili dava dilekçesinde; 29.08.2008 tarihinde davalıya trafik sigortalı aracın, davacı idaresindeki motosiklet ile karıştığı çift taraflı trafik kazası sonucu davacının 05.10.2017 tarihli maluliyet raporuna göre %29.2 oranında malul kaldığını, 270 gün geçici iş göremezlik ve 135 gün bakıcı ihtiyacı oluştuğunu, karşı aracın asli kusurlu olduğunu, 24.02.2014 tarihinde %75 kusur ve %16 maluliyet oranı üzerinden 36.610,35 TL tazminatın davalı tarafından ödendiğini, ancak artan maluliyet nedeniyle yapılan ödemenin eksik olduğunu, maluliyet oranındaki artışın 05.10.2017 tarihli raporun alınması ile öğrenildiğini, davalıya yapılan başvurunun reddedildiğini belirterek açılan belirsiz alacak davasında 250,00 TL sürekli iş göremezlik, 1.250,00 TL geçici iş göremezlik tazminatı, 1.250,000 TL bakıcı gideri, 1.000,00 TL yol harcaması ve 1.250,00 TL adli rapor ücreti olmak üzere toplam 5.000,00 TL nin temerrüt faiziyle birlikte davalıdan tahsilini talep etmiş;
 20.11.2018 tarihli ıslah dilekçesi ile hesaplanan tazminatın poliçe limitinden yüksek olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 66.585,00 TL sürekli iş göremezlik, 1.706,00 TL geçici iş göremezlik, 3.599,00 TL geçici bakıcı gideri, 1.000,00 TL yol gideri olmak üzere talebini toplam 72.890,00 TL'ye artırmıştır.
 
@@ -75,6 +81,8 @@ bozulmasını gerektirecek nitelikte görülmemiştir.
 Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/7686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045104600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -96,6 +104,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 4. HD 2023/1294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982304100)
+
 Davacılar vekili dava dilekçesinde, davalı ... nezdinde zorunlu trafik sigortalı olan ve davalılardan ...'a ait bulunan ... plaka sayılı aracın, vekil edeni ...'ın sevk ve idaresindeki ... plaka sayılı araca çarpması neticesinde meydana gelen 24/04/2007 günlü trafik kazasında vekil edeni ...'ın yaralanarak malul kaldığını, davalı ... şirketine yapılan başvuru sonucu kendisine 08.12.2009 tarihinde 6.501,54 TL ödeme yapıldığını ancak bu ödemenin uğranılan zararı karşılamada yetersiz kaldığını, bu nedenle 14.03.2014 tarihinde sigorta şirketine 2.kez başvurulduğunu, ancak bu başvurudan sonuç alınamadığını belirterek davacı ... için 70.000,00 TL maddi tazminatın tüm davalılardan müştereken ve müteselsilen, ayrıca ... için 50.000,00 TL, ... 'ın yaralanmasından duydukları elem ve ızdırap nedeniyle de davacı eş ... için 10.000,00 TL ve davacı çocuklar ... ve ... için de ayrı ayrı 5.000,00'er TL manevi tazminatın davalı ...'tan tahsiline karar verilmesini istemişlerdir.
 
 …
@@ -113,6 +123,8 @@ Değerlendirme bölümünde açıklanan sebeplerle, davacılar vekilinin tüm te
 
 ## Yargıtay 4. HD 2022/15463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923051900)
+
 Davacı vekili; 07.03.2009 tarihinde davacının yolcu olduğu araç ile davalıya trafik sigortalı aracın karıştığı çift taraflı kazada davacının yaralanarak malul kaldığını, davalı tarafa yapılan başvuru üzerine talebin zamanaşımı nedeniyle reddedildiğini, davacının farklı tarihlerde tedavisine devam ettiğini, maluliyetini kesin ve net olarak 23.06.2017 tarihinde öğrendiğini beyanla, fazlaya ilişkin hakları saklı kalmak üzere 40.000,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş, yargılamada talebini 149.307,00 TL'ye artırmıştır.
 
 Davalı vekili, zamanaşımı def'inde bulunarak davanın reddini savunmuştur.
@@ -129,6 +141,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 4. HD 2022/14447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968813500)
+
 Davacı vekili; gerçekleşen kazada davacının yaralandığını ve malul kaldığını, aracın sürücüsü tespit edilemediğinden ve araç plakasının sahte olmasından dolayı zarardan davalı ...'nın sorumlu olduğunu açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 5.000,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
 
 Davalı vekili, zamanaşımının dolduğunu ileri sürerek davanın reddini savunmuştur.
@@ -142,6 +156,8 @@ Davalı vekili, zamanaşımının dolduğunu ileri sürerek davanın reddini sav
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile ... kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/8878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804221300)
 
 Davacı vekili 31/08/2008 tarihinde meydana gelen kazada davalının ... si olduğu aracın müvekkilinin sevk ve idaresindeki motosikletle çarpışması sonucu müvekkilinin yaralandığını, sigorta şirketince %1 ve %4 lük engelli sağlık kurulu raporları uyarınca ödeme yapıldığını, müvekkilinin maluliyetinin %10.3'e yükseldiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL sürekli işgöremezlik tazminatının temerrüt tarihinden işleyecek avans faizi ile davalıdan tahsilini talep etmiş, ıslah ile talebini 82.270,00 TL' ye yükseltmiştir.
 
@@ -157,6 +173,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 4. HD 2022/3449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765124000)
+
 Davacı vekili; davalının trafik sigortacısı olduğu aracın yaya konumundaki davacıya çarpmasıyla oluşan kaza sonucunda davacının yaralanıp % 7,2 oranında malul kaldığını, alınacak bilirkişi raporuyla tazminatın hesabından sonra eksik harcın tamamlanacağını (100,00 TL dava değeri üzerinden harç yatırılıp) belirterek hesaplanacak tazminatın yasal faiziyle birlikte davalıdan tahsilini talep etmiş; 13/12/2018 tarihli dilekçeyle toplam taleplerini 48.975,74 TL'ye yükseltmiştir.
 
 Davalı vekili; davaya konu alacağın zamanaşımına uğradığını, maluliyeti kabul etmediklerini belirterek davanın reddini savunmuştur.
@@ -171,6 +189,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin diğ
 
 ## Yargıtay 4. HD 2021/11053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733050500)
+
 Davacı vekili;davalı ... nezdinde ... poliçesi ile sigortalı bulunan, davacının içerisinde yolcu olarak bulunduğu aracın 18/06/2009 tarihinde karıştığı tek taraflı trafik kazasında, müvekkilinin yaralandığını ve malul kaldığını, maluliyeti nedeniyle tazminat ödenmesi talebiyle yapmış oldukları başvurunun sonuçsuz kaldığını , beyanla fazlaya ilişkin haklarını saklı tutarak şimdilik 41.000 TL sürekli iş göremezlik,geçici iş göremezlik ve geçici bakıcı gideri tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -181,6 +201,8 @@ Baltalimanı Kemik Hastalıkları Eğitim ve Araştırma Hastanesi tarafından d
 Dosya içerisindeki bilgi ve belgelere, İtiraz Hakem Heyeti kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 17. HD 2021/1433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661133300)
 
 Mahkemece, iddia, savunma ve toplanan delillere göre, yaralamalı ve maddi hasarlı trafik kazasında zararı meydana getiren eylem suç oluşturduğundan olayın, 5237 sayılı TCK'nın 66/1-e maddesine göre 8 yıllık uzamış ceza zamanaşımına tabi olduğu, davalı tarafın da yasal süre içinde zaman aşımı def'inde bulunduğu gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiş; hüküm, davacı vekili tarafından istinaf edilmiştir.
 
@@ -196,6 +218,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2020/8479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704538000)
+
 Davacı vekili, davacının 05/09/2004 tarihinde ... ve ... plakalı araçların karıştığı trafik kazasında ... plakalı aracın içinde yolcu konumundayken yaralandığını, kaza neticesinde davacının % 5 oranında daimi maluliyetinin oluştuğunu, sakatlık tazminatının ödenmesi için davalı şirkete başvurulduğunu ancak davalı şirketin hukuka aykırı bir gerekçe ile talebi 15/05/2012 tarihinde reddettiğini, davalının yolcu konumunda üçüncü kişi olan davacının zararını gidermesinin gerektiğini, davacının kalıcı olarak kazanma gücünü kaybettiğini ayrıca davacının zararının poliçe teminatları dahilinde olduğunu iddia ederek; fazlaya ilişkin talep ve dava haklarının saklı kalması kaydı ile şimdilik 750,00 TL maddi tazminatın (daimi maluliyet tazminatının) haksız fiil tarihi olan 05/09/2004 tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, 18.11.2015 tarihli ıslah dilekçesi ile talebini 17.281,92 TL'ye yükseltmiştir.
 
 Davalı vekili davanın reddini savunmuştur.
@@ -208,6 +232,8 @@ Dairemiz’in 26/12/2018 gün ve 2016/3176-2018/12829 sayılı ilamında; davaya
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme itirazının kabulüyle Dairemizin 26.12.2018 gün ve 2016/3176- 2018/12829 sayılı bozma kararının kaldırılarak yerel mahkeme kararının ONANMASINA …
 
 ## Yargıtay 17. HD 2020/5946 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624455500)
 
 Davacılar vekili; davacıların oğlu ...'ın 21.05.2009 tarihinde meydana gelen trafik kazası sonucu yolcu olarak bulunduğu araçta hayatını kaybettiğini, karşı araç sürücüsü ...'e karşı Erzincan 2. Asliye Hukuk Mahkemesinin 2010/64 esasında açılan davanın kısmen kabulü ile sonuçlanarak ... yönünden 500,00 TL cenaze, 5.846,79 TL destekten yoksun kalma, 7.000,00 TL manevi tazminata, ... yönünden ise 500,00 TL cenaze, 7.000,00 TL destekten yoksun kalma, 7.000,00 TL manevi tazminata hükmedildiğini belirterek karşı araç maliki ...'nin kazaya sebebiyet veren aracın işleteni, diğer davalının ise zorunlu sigortacısı olduğunu ileri sürerek değinilen ilam ile tekerrüre düşülmemesi koşuluyla toplam 13.876,79 TL maddi, 14.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -231,6 +257,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin, 
 
 ## Yargıtay 11. HD 2020/4200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607600000)
+
 Davacılar vekili, müvekkili ...'nun, hamileliğinin 16. ve 24. haftalarında ihbar olunan doktordan tıbbi yardım aldığını, daha sonraki takiplerinin ise başka bir hastahanede yapıldığını ve 25.09.2009 tarihinde küçük ...’ın dünyaya geldiğini, doğumdan kısa bir süre sonra ...’ın Down Sendromu olarak bilenen hastalıktan muzdarip olduğunun tespit edildiğini, oysa, hamileliğin ihbar olunan doktor tarafından takip edildiği dönemde yapılması gereken bazı rütin testlerle doğacak olan çocukta bu hastalığın mevcut olup olmadığının tespitinin mümkün olduğunu, bu tip durumlarda ise ebeveynlere hamileliği kürtaj yaptırmak suretiyle sona erdirme hakkı tanındığını, ihbar olunan doktorun ihmali ve bilgi verme ve aydınlatma yükümlülüğüne aykırı davranışı sebebiyle bu haktan mahrum kaldıklarını, küçük çocuğun bu hastalık sebebiyle bir çok sağlık problemi yaşadığını ve ebeveynleri olan diğer davacıların da maddi ve manevi olarak zarara uğradığını, ihbar olunan doktorun mesleki faaliyetlerinden kaynaklanan zararları tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesiyle teminat alan davalının söz konusu zararlardan sorumlu olduğunu ileri sürerek, müvekkili ... için 75.000,00 TL, ...
 için 75.000,00 TL, ... için 75.000,00 TL. olmak üzere toplam 225.000,00 TL. manevi tazminat ve fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.000,00 TL maddi tazminatın fiilin gerçekleşmesinden itibaren işleyecek olan yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -250,6 +278,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin re
 …
 
 ## Yargıtay 17. HD 2020/2702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583543200)
 
 Davacı vekili, asıl ve birleştirilen davalarda, trafik sigortası bulunmayan, davalıların maliki ve davalılardan ...'nin sürücüsü olduğu aracın karıştığı kazada ölenin hak sahiplerine tazminat ödediğini, ödenenin rücuan tahsili amacıyla davalılar aleyhine icra takibi başlatıldığını, davalıların takibe itirazı ile takibin durduğunu açıklayıp itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 

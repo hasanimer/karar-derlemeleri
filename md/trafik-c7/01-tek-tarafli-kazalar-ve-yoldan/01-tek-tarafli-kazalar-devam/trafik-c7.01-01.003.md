@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/1829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844935600)
+
 Tüm dosya kapsamı, toplanan deliller, soruşturma dosyası ve alınan bilirkişi raporları birlikte değerlendirildiğinde: Davacı desteğinin 20/09/2016 tarihli tek taraflı trafik kazası neticesinde vefat ettiği, kazanın ve poliçe başlangıç tarihinin 01/06/2015 tarihinden sonra olduğu, müteveffanın %100 kusuru ile kazaya sebebiyet verdiği, yeni Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları göre destekten yoksun kalanların desteğin kusuruna denk gelen tazminat taleplerinin teminat dışı olduğu bu nedenle davacının destekten yoksun kalma tazminatı taleplerinin yerinde olmadığı anlaşılmış açılan davanın reddine hükmedilmiştir." gerekçesi ile; Davanın REDDİNE karar verilmiş, verilen karar davacı vekili tarafından istinaf edilmiştir.
 Davacı vekilinin istinaf başvuru sebepleri; müvekkili ...'in uyuşmazlıkta, ölenin değil 3.kişi olarak kendi üzerinde doğan, dolaylı ve yansıma yolu ile oluşan zararının giderimini talep ettiği, destekten yoksun kalma tazminatının bu niteliği, yüksek mahkemenin kararlarında vurgulandığı ve doktrin tarafından da kabul gördüğü, müteveffanın kendi kusuru ile hayatını kaybetmesinin söz konusu olmadığı, zira, kazaya karışan aracı kendisinin değil ...'in kullandığı, ...'in ise taleplerini poliçe kapsamı dışında bırakacak bir kusuru (alkol kullanımı vs.) bulunmadığı, bu bağlamda, müteveffanın sürücünün kusurunu bilerek araçta yolculuk etmesinden ve dolayısıyla müterafik kusurlu olduğundan bahsedilemeyeceği, karşı tarafın iddialarını kabul anlamına gelmemekle birlikte, müteveffanın asli kusurlu olması yani kendi kusuruyla ölümüne sebep olması halinde dahi, müvekkilin tazminat hakkının ortadan kalkmadığını, zira destekten yoksun kalma tazminatı isteme hakkı, ölenden intikal etmeyen doğrudan doğruya destek görenlerin kişiliklerinde doğan, asli ve bağımsız bir hak olduğunu, davanın kabulü gerekirken reddine karar verilmesinin hukuka aykırı olduğu hususlarına ilişkindir.
 İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;
@@ -31,6 +33,8 @@ Davacı vekilinin istinaf başvuru sebepleri; müvekkili ...'in uyuşmazlıkta, 
 K A R AR/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2022/1805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827665700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk derece mahkemesince yapılan yargılama sonucunda; davanın kısmen kabul kısmen reddi ile 293.998,24 TL kalıcı maluliyet tazminatının dava tarihi olan 24/09/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, davacının fazlaya ilişkin talebinin reddine dair karar verildiği görülmüştür.
 
@@ -47,6 +51,8 @@ Söz konusu belirlemenin ise Adli Tıp Kurumu veya Üniversite Hastanelerinin Ad
 1-) Davalı ... A.Ş'nin istinaf başvurusunun KISMEN KABULÜ İLE; 6100 sayılı HMK'nın 353/1-a/6. maddesi gereğince Kayseri 1. Asliye Ticaret Mahkemesi'nin 2020/618 Esas 2021/827 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/1764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842561800)
 
 Sağlık giderleri teminatı Sosyal Güvenlik Kurumunun sorumluluğunda olup ilgili teminat dolayısıyla sigorta şirketinin ve ...nın sorumluluğu 2918 sayılı Karayolları Trafik Kanununun 98 inci maddesi hükmü gereğince sona ermiştir." şeklindeki hükmünün ikinci cümlesi ile geçici iş göremezlikten kaynaklanan tazminatlar sigorta güvencesi dışına çıkarıldığından davalı sigorta şirketinin geçici iş göremezlik tazminatı nedeniyle oluşan zarardan sorumlu olmadığı görülmektedir. Bu nedenlerle davacının daimi iş göremezlikten kaynaklanan herhangi bir zararı olmadığından ve geçici iş göremezlikten kaynaklanan zarar ise davalı sigorta şirketinin sorumluluğunda kalmadığından davanın reddine karar vermek gerektiği" gerekçesi ile davanın reddine karar verilmiş, davacı vekili tarafından süresinde istinaf kanun yoluna başvurulmuştur. Davacı vekilinin istinaf başvuru sebepleri; yargılama sırasında müvekkilinin maluliyet oranının tespiti için dosyanın İstanbul Adli Tıp Kurumu 2.
 
@@ -81,6 +87,8 @@ Davalı ... Sigorta A.Ş. vekilinin istinaf talebinin 6100 Sayılı HMK'nın 353
 
 ## İzmir BAM 6. HD 2022/1559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750244600)
+
 Dava, tazminat istemine ilişkindir.
 
 …
@@ -110,6 +118,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 8. HD 2022/1474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822791900)
+
 Sigorta ve SGK'nun sorumluluğu olmadığı şeklinde hüküm kurulduğu halde, söz konusu bu davalılar lehine vekalet ücreti takdir edilmesinin isabetsiz bulunduğu, ayrıca müvekkilinin poliçe gereğince sigortalılarına ödediği avukatlık ücretlerinden de davalılar sorumlu olduğu halde bu yöndeki talebin reddedilmesinin hatalı olduğu ve talepler arasında bulunan tedavi giderlerine ilişkin harcamalar nedeniyle SGK'nun sorumlu olduğunun dikkate alınmadığı, bu yönleriyle ilk derece mahkemesince verilen kararın hatalı olduğu hususuna yöneliktir. İstinaf edenlerin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme sonucunda; Dava; trafik kazası sonucunda zarara uğrayan yabancı uyruklu kişilere aralarında düzenlenen sigorta poliçeleri kapsamında, ödeme yapan davacı sigortacının, zararın meydana gelmesinde sorumluluğu bulunduğunu ve yasal olarak bu yöndeki zararları gidermekle yükümlü olduğunu ileri sürdüğü kişilerden yaptığı ödemenin rücuan tahsili isteğine ilişkindir.Dosya kapsamından; davalı ... Tic.
 Ltd Şirketi'nin maliki/ işleteni bulunduğu, davalı ...'nun sevk ve idaresindeki ... plaka sayılı yolcu otobüsünün, Seydişehir istikametinden Akseki istikametine seyri sırasında, D-695 Devlet Karayolu üzerinde sürücünün direksiyon hakimiyetini kaybetmesi neticesinde meydana gelen 12/11/2009 günlü tek taraflı trafik kazasında araç içinde yolcu olarak bulunan birden çok kişinin yaralandığı, yaralanan yolcuların ağırlıklı bölümünün turistlik amaçla Türkiye'de bulunan Alman vatandaşları oldukları, kazadan sonra ülkelerine dönen kazazedelere davacı sigorta şirketi tarafından manevi tazminat, tedavi gideri, avukatlık ücreti, diğer maddi giderler ve ev desteği adı altında yabancı para cinsinden çeşitli ödemeler yapıldığı ve bu ödemelerin zarar sorumlusu olduğu ileri sürülen davalılardan rücuan tahsili amacıyla eldeki davanın açıldığı anlaşılmaktadır. Her ne kadar zarar, zarar gören açısından hangi para birimine göre doğmuşsa o para biriminin tazminat olarak talep edilmesine yasal olarak herhangi bir engel mevcut değil ise de;
 
@@ -118,6 +128,8 @@ Ltd Şirketi'nin maliki/ işleteni bulunduğu, davalı ...'nun sevk ve idaresind
 HÜKÜM/ Gerekçe uyarınca;1-Taraf vekillerinin istinaf başvurularının yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 15. Asliye Ticaret Mahkemesi'nin 11/04/2019 tarih ve 2017/994 Esas - 2019/405 Karar sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2022/1289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786739500)
 
 Ayrıca bu Kanuna dayanılarak çıkarılan Karayolu Taşıma Yönetmeliği'nin 64. maddesi gereği yolcu taşımacılığı yapan taşıyıcıların Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası yaptırma zorunluluğunun bulunduğu belirtilmiştir.Anılan Kanun'un 19/son ve Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası genel şartlarının B.8. maddeleri hükümlerine göre meydana gelen zarar öncelikle taşımacının sorumluluk sigortasından (bulunmaması halinde ...) karşılanır. Ancak meydana gelen zararın bu sigorta tazminatlarının üzerinde bulunması halinde teminatların üzerinde kalan kısmı için, sırasıyla zorunlu mali sorumluluk sigortasına ve varsa ihtiyari mali sorumluluk sigortasına başvurulur. (Yargıtay 17 HD 2012/17899 Esas - 2014/6690 Karar sayılı kararı; Yargıtay 11.HD 2012/14734 E. : 2012/17369 K. sayılı kararı;aynı daire 2016/20012 E.
 2019/394 K. ve benzer nitelikteki kararları) İşbu yapılan açıklamalara göre kaza tarihinde yürürlükte bulunan ZTMSS’sı genel şartlarının B:8 maddesine göre yapılması zorunlu olan mali sorumluluk sigortasının yapılmamış olması durumunda öncelikle ...nın sorumluluğu söz konusu olacak, limit aşımı durumunda trafik sigortasının ve varsa ihtiyari mali sorumluluk sigortası sorumlu olacaktır.Somut olayda, kazaya karışan taşımacılık sigortası bulunmayan dava dışı ...'un sevk ve idaresindeki 18 yolcu kapasiteli otobüs olarak geçen ... plaka sayılı dava dışı ...
@@ -128,6 +140,8 @@ Talimat yoluyla dinlenen ve aksi ispat edilene kadar doğruyu söyledikleri ası
 
 ## İstanbul BAM 8. HD 2022/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802424200)
+
 100.yıl caddesini takiben Otogar Edirne istikametinde seyri sırasında sürücüsünün direksiyon hakimiyetini kaybederek yol kenarındaki su kanalını aşıp, istinat duvarına çıkması neticesinde tek taraflı trafik kazasına karıştığı, davacının; kaza nedeniyle aracında oluşan hasarın bedelini tahsil için davalı aleyhine eldeki davayı açtığı, anlaşılmıştır. Davaya konu zararlandırıcı eylem 25/10/2015 tarihinde meydana gelmiş, dava ise 02/04/2015 tarihinde açılmıştır. Yargıtay 17. Hukuk Dairesi'nin 12/06/2017 tarih ve 2015/611 E., 2017/6702 K. sayılı ilâmında ve yine Yargıtay 17. Hukuk Dairesi'nin 20116/13768E-2017/6670K sayılı ile, 17/11/2015 tarih 2015/1305 E., 2015/12318 K. sayılı ilâmında da belirtildiği şekilde; 07.11.2013 tarihinde kabul edilen, 28.11.2013 tarihli 28835 sayılı Resmi Gazete'de yayımlanan ve yayımı tarihinden altı ay sonra yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un "Amaç" başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra, "Kapsam" başlıklı 2.maddesinde: "Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik işlemleri kapsar" hükmüne yer verilmiş; Yasa'nın 3.maddesinin (1.) bendinin (1) alt bendinde:
 "Tüketici işlemi, mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlemi"; aynı maddenin (k) alt bendinde ise: "Tüketici, ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi" ifade eder şeklinde tanımlanmıştır. Yine aynı maddenin (d) alt bendinde: "Hizmet, bir ücret veya menfaat karşılığında yapılan ya da yapılması taahhüt edilen mal sağlama dışındaki her türlü tüketici işleminin konusunu ifade eder" düzenlemesine yer verilmiştir. Bir hukuki işlemin, 6502 sayılı yasa kapsamında kaldığının kabul edilebilmesi için, yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında, mal veya hizmet satışının, başka bir ifade ile bir tüketici işleminin olması gerekir.
 
@@ -137,6 +151,8 @@ K A R A R/ Gerekçe uyarınca; 1/Davalı vekili tarafından yapılan istinaf ba�
 
 ## İstanbul BAM 9. HD 2022/1040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779832900)
+
 Hükme esas alınan ek hesap bilirkişi raporunda hesaplanan tazminat tutarından ödenen tutar düşülürken, ilk rapor tarihine kadar (18/10/2016) faiz işletildiğini ancak son rapor tarihine kadar (20/06/2019) faiz işletilmesi gerektiğinin gözetilmediğini, davanın reddine karar verilmesi gerektiğini belirterek istinaf yasa yoluna başvurmuştur. Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Mahkemece ilk verilen hükmün istinaf edilmesi üzerine Dairemizin 31/01/2019 tarih, 2017/1629 Esas ve 2019/93 Karar sayılı kararı ile " ... 02/08/2014 tarihinde dava dışı sürücü ... sevk ve idaresindeki ... plakalı traktörün karıştığı tek taraflı trafik kazası neticesinde davacılar murisi ...’in vefat ettiği, davacı tarafça, bakiye destekten yoksun kalma tazminatı talep edildiği anlaşılmaktadır. Mahkemece alınan bilirkişi raporunda:
 Dava konusu kazanın meydana gelmesinde traktör sürücüsü ...’nın % 100 oranında tam kusurlu olduğu, davacılar murisi yolcu ...’e yüklenebilecek bir kusurun bulunmadığı belirtilmiştir. Davacı tarafın müracaatı üzerine davalı tarafça, dava tarihinden önce 15/10/2014 tarihinde 99.413,00 TL ödeme yapılmış ve karşılığında ibraname alınmıştır. Mahkemece hükme esas alınan 18/10/2016 tarihli raporda, rapor tarihindeki verilere göre hesaplama yapılmış ve davalının ödediği miktar güncellenerek, hesaplanan tazminattan mahsup edilmiştir.
 
@@ -145,6 +161,8 @@ Dava konusu kazanın meydana gelmesinde traktör sürücüsü ...’nın % 100 o
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2022/758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765127600)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı, araç hasar tazminatı ve defin ve cenaze masrafları istemine ilişkindir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2018/437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400518800)
+
 Davalı sigorta şirketi cevabında, davacıların yakınları olan sürücünün kendi kusuru ile vefat ettiğini, Motorlu Kara Taşıtları İhtiyari Mali Sorumluluk Sigortası Genel Şartları 3.a ve 3.b maddeleri gereğince taleplerin teminat dışı olduğunu, manevi tazminat tutarlarının fahiş olduğunu belirterek talebin reddini istemiştir.
 
 …
@@ -35,6 +37,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. maddesi gereğinc
 
 ## İstanbul BAM 8. HD 2018/321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400464100)
+
 Davalı Güvence Hesabı vekili cevabında özetle; davacıların desteği olan sürücünün tam kusuru neticesinde 11/11/2015 tarihinde meydana gelen tek taraflı trafik kazasında hayatını kaybettiği, bu durumda; 01/06/2015 tarihinde yürürlüğe giren ZMM sigortası genel şartları uyarınca, davacıların taleplerinin teminat dışı olduğunu ileri sürerek davanı reddine karar verilmesini savunmuştur.
 
 …
@@ -46,6 +50,8 @@ Davalı Güvence Hesabı vekili cevabında özetle; davacıların desteği olan 
 İstinaf istemine konu Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 22.01.2017 gün ve 2016/İ.3351 - 2017/İHK-246 sayılı kararının KALDIRILMASINA;
 
 ## İstanbul BAM 9. HD 2018/201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395787800)
 
 Davalı vekili cevap dilekçesinde özetle; davacılar murisinin ehliyetsiz araç kullanarak kendi ölümüne sebep olması nedeniyle, davanın kabulü halinde, ehliyetsiz araç kullanma nedeniyle davalılara rücu edileceğini, bu şekilde alacaklı ve borçlu sıfatının birleşeceğini, murisin kazanın meydana gelmesinde tam kusurlu olması nedeniyle mirasçılarının tazminat talep etme haklarının bulunmadığını, davacıların 3. kişi olarak kabul edilemeyeceğini, zararın teminat kapsamı dışında olduğunu, davanın kabulü halinde, müvekkili şirketin dava tarihinden itibaren yasal faizle sorumlu olacağını belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -60,6 +66,8 @@ Dava; trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine 
 2918 sayılı Karayolları Trafik Kanunu’nun 91/1. Maddesinde, “İşletenlerin, bu Kanun'un 85/1 maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur”, 85/1. maddesinde, “Bir motorlu aracın işletil mesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar., 85/son maddesinde ise, "işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur.” hükümlerine yer verilmiştir.
 
 ## İstanbul BAM 9. HD 2018/32 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392939200)
 
 Davacılar vekili, Sigorta Tahkim Komisyonuna başvurusunda; 15/08/2016 tarihinde, karşı taraf sigorta şirketi tarafından Zorunlu Mali Mesuliyet Sigortası ile sigortalı ... plakalı kamyonet, müvekkillerinin murisi ...'in sevk ve idaresinde iken meydana gelen tek taraflı trafik kazası sonucunda, ...in vefat ettiğini, müvekkillerinin, müteveffanın desteğinden yoksun kaldıklarını belirterek, fazlaya ait alacak ile munzam zarar ve manevi tazminattan doğan alacakları saklı kalmak kaydıyla şimdilik; müteveffanın geride kalan eşi ... için 41.000,00 TL, çocuğu, ... için 100,00 TL, annesi.... için 100,00 TL, babası .... için 100,00 TL olmak üzere toplamda 41.300,00 TL destekten yoksun kalma tazminatı ile, 700,00 TL defin ve cenaze gideri olmak üzere genel toplamda 42.000,00 TL tazminatın, temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte sigorta şirketinden tahsiline karar verilmesini talep etmiştir.
 

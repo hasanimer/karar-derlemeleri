@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2023/587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886699100)
+
 TTK 882 maddeye göre taşıyıcının ödeyeceği tazminat tutarının nakliye sürecinde hasar gören/kaybolan/değerini kaybeden malın brüt ağırlığının her bir kg için 8,33 özel çekme hakkını karşılayan tutar ile sınırlı olduğu, somut olayda araç sürücüsü 2 nolu davalının asli kusurlu olduğu, trafik kazasına bağlı zararın 1 nolu davalının tazmin etmesi gerekmekte ise de dava dışı gönderici .... AŞ tarafından dava dışı sigortalısı konumundaki akdi taşıyıcı ...'e maddi hasarlı trafik kazasına bağlı olduğu öne sürülen zararla ilgili herhangi bir hasar tespiti yapılmadan keşide edilen yansıtma faturasından hareketle taşıyıcının sorumluluğunu ya da mesuliyet sınırının belirlemeye yönelik herhangi bir veriye dayanmadan dava dışı sigortalı konumundaki akdi taşıyıcıya yansıtma faturasına bağlanan miktarda tazminat ödemesi gerektiğini söyleyebilmek ya da araç sürücüsünün haksız fiili nedeniyle sebep olduğu zararın somut olaya bağlı zararının miktarının TTK öngörülen şekilde belirleyebilmenin mümkün görülmediği ifade edilmiştir. Ek bilirkişi raporunda da benzer ifadelere yer verilmiştir. Taşıma işlerinde zamanaşımı TTK'nın 855. maddesinde düzenlenmiştir.
 Maddenin birinci fıkrasında, bu kitap yükümlerine tabi taşımalarda yolcunun bir kaza sonucu ölmesi veya bedensel bütünlüğü zedeleyen bir zarara uğraması halinde istem haklarının on yılda, diğer zararlarda ise bir yılda zamanaşımına uğrayacağı; ikinci fıkrasında ise bu sürenin, eşya taşınmasında eşyanın gönderilene teslimi, yolcu taşımasında yolcunun varma yerine ulaşma tarihinden başlayacağı, eşyanın tamamen zayi olmuş veya yolcunun gideceği yere ulaşamamış olması halinde zamanaşımı süresinin eşyanın teslimi veya yolcunun ulaşması gereken tarihten itibaren işlemeye başlayacağı; üçüncü fıkrada ise rücu haklarına ilişkin zamanaşımının rücu alacaklısının zararı ve rücu borçlusunu öğrendiği tarihten itibaren üç ay içinde rücu borçlusuna bildirimde bulunmuş olması şartı ile rücu alacaklısına karşı mahkeme kararının kesinleştiği günden kesinleşmiş mahkeme kararının bulunmadığı hallerde ise rücu alacaklısının borcu ifa ettiği tarihten itibaren işlemeye başlayacağı hüküm altına alınmıştır.
 
@@ -33,6 +35,8 @@ Davacının aksine iddiaları ve davalı sürücü hakkında TTK'nın 855/5 hük
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Gaziantep BAM 3. HD 2023/390 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970243800)
 
 Davacı vekili dava dilekçesinde özetle; ........... plakalı aracın müvekkili ............ Sigorta A.Ş. tarafından kasko sigorta poliçesi ile sigortalanmış olduğunu, ............ tarihinde sürücü ............ idaresindeki ........... plakalı aracın müvekkili şirket tarafından sigortalanan .......... plakalı araca çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, bu kazanın oluşumunda davalı sürücü .............'in kusurlu olduğunun kaza tespit tutanağı ile sabit olduğunu, davalı sürücü idaresindeki ........... plakalı aracın diğer davalı .......... Sigorta A.Ş. tarafından zorunu trafik poliçesi ile sigortalanmış olduğunu, TTK'daki halefiyet kuralı gereğince davalılara rücu şartı gerçekleştiğinden ..........
 
@@ -54,6 +58,8 @@ Davalı ........... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nu
 
 ## Ankara BAM 35. HD 2023/273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872742300)
+
 Davacı ... vekili 2018/536 Esas sayılı dava dosyasındaki dava dilekçesinde; 26/10/2013 tarihinde davalı ...'un malik sıfatıyla sorumluluğunun bulunduğu ... plakalı traktör ile... plakalı motosiklet sürücüsü ... ve motosikletin arkasında yolcu olarak bulunan ...'in yaralanarak maluliyete uğradığını, trafik kaza tespit tutanağında kazanın meydana gelmesinde, ... plakalı traktör sürücüsünün kusurlu olduğunun tespit edildiğini, kaza tarihinde davalı adına kayıtlı olan traktörün Zorunlu Trafik Sigortası bulunmadığından, müvekkil şirketin Sigortacılık Kanunu'nun 14. maddesi ve ...
 
 …
@@ -66,6 +72,8 @@ Somut olayda, asıl ve birleşen dosyada davacı ... zorunlu trafik sigortası b
 
 ## İstanbul BAM 40. HD 2023/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863770300)
+
 İlk Derece Mahkemecesince karara dayanak yapılan 27/05/2020 tarihli bilirkişi raporunda; kazanın meydana gelmesinde, ... plakalı araç sürücüsünün %100 oranında kusurlu olduğu, olaya ait trafik kazası tespit tutanağındaki tespitler dikkate alındığında ... plakalı araçta meydana gelen hasar ile uyumlu olduğu, hasar durumunun kazanın oluş şekline ve alınan darbelere uygun olduğu, söz konusu aracın toplam hasar tutarının 64.700 TL olabileceği mütalaa edilmiştir. Bilirkişi raporunun yapılan incelenmesinde; raporun, HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, dosya kapsamına uygun, denetim ve hüküm kurmaya elverişli ve yeterli olduğu kanısına varılmıştır.
 Yukarıda belirtilen yasal düzenleme, açıklamalar, tespitler ve dosyadaki bilgi ve belgeler ile İlk Derece Mahkemesi kararının gerekçesi bir bütün olarak değerlendirildiğinde; somut olayda ZMS sigortacısı davacının, ZMS sigortalısı olan davalıya rücu edebilme koşullarının gerçekleştiği, dolayısıyla Mahkemece bu doğrultuda verilen kararın usul ve yasaya uygun olduğu kanısına varıldığından, davalı vekilinin istinaf başvurusundaki iddia ve itirazlar yerinde görülmemiştir.Yukarıdaki açıklamalar çerçevesinde, Dairemizce aşağıdaki şekilde karar oluşturulmuştur.
 
@@ -73,10 +81,14 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 37. HD 2023/108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851739100)
+
 Maddesinde sayılan hallerde zarardan sorumlu olan gerçek kişi sürücü ya da işleten davalıya rücu ettiğinden taraflar arasındaki ilişkinin borçlar kanunundan düzenlenen haksız fiil çerçevesinde değerlendirilerek TTK:4/1 anlamında her iki tarafın tacir olması ve her iki tarafın ticari işletmesiyle ilgili olması gereken şartları beraberce karşılamadığından nispi ticari dava olmadığı, mutlak ticari davalardan da olmadığı gözetilerek, (Yargıtay 4. HD 2021/17896 E. 2021/4942 K. 16.09.2021 tarihli BAM kesin kararları arasındaki uyuşmazlığın giderilmesi istemine dair içtihat uyarınca) mahkememizce bu davaya bakma görevi bulunmadığı anlaşılmış olup, davanın 6100 Sayılı H.M.K'nun 114/1-c ve 115/2 maddeleri gereğince dava şartı yokluğundan usulden reddi ile mahkememizin görevsizliğine, görevli Mahkemenin İstanbul Nöbetçi Asliye Hukuk Mahkemesi olduğuna karar vermek gerekmiş ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. Yargıtay 4. Hukuk Dairesi 2021/17896 esas- 2021/4942 karar sayılı kararında ''...
 Dava tarihi itibariyle yürürlükte bulunan 6102 sayılı Türk Ticaret Kanunu'nun 4/1-a maddesi gereği her iki tarafın ticari işletmesi ile ilgili olup olmadığına bakılmaksızın Türk Ticaret Kanunu'nda düzenlenen hususlar ticari davalardır. TTK 5/1 maddesi gereği ticari davalara bakmakla görevli mahkeme Asliye ticaret mahkemeleridir. 6102 sayılı Türk Ticaret Kanunu'nun yürürlüğe girdiği 01.07.2012 tarihinden itibaren yasanın 5/3 maddesi gereği asliye hukuk mahkemeleri ile asliye ticaret mahkemeleri arasındaki ilişki işbölümü olmaktan çıkmış görev ilişkisi haline gelmiştir. Hukuk Muhakemeleri Kanunu'nun 1. maddesi gereği göreve ilişkin kurallar kamu düzeni ile ilgili olup mahkemece kendiliğinden dikkate alınması gerekmektedir. Uyuşmazlığın giderilmesine konu somut olaylarda, davacı ... zorunlu trafik sigortası bulunmayan araçların neden olduğu trafik kazalarında zarar gören üçüncü kişilere ödediği tazminatı Yönetmeliğin 16. maddesinde sayılan hallerde zarardan sorumlu olan gerçek kişi sürücü ya da işleten davalıya rücu etmektedir. TTK nun 4/1 maddesinde belirtilen her iki tarafın ticari işletmesi ile ilgili nispi dava söz konusu değildir.
 
 ## Ankara BAM 21. HD 2023/80 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872912500)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirket nezdinde kasko poliçesi ile sigortalı aracın, 24.07.2020 tarihinde davalıların işleteni ve sürücüsü olduğu araç ile çarpışması sonucu maddi hasarlı trafik kazasının meydana geldiğini, davalıların davaya konu kazanın oluşumundan ve zarardan tamamen sorumlu olduklarını, bu olay sonrasında sigortalı aracın tam hasarlı sayılması nedeniyle 165.000,00 TL hasar bedeli tespit edildiğini, tam hasar bedelinden eksik prim farkı olan 171,06 TL'nin düşülmesi sonucu kalan 164.828,94 TL'nin müvekkili şirket tarafından sigortalı araç sahibine ödendiğini, davalı tarafa ait aracın ... Sigorta A.Ş. tarafından sigortalı olduğunu, müvekkili şirket tarafından ödenen hasar tazminatından sovtaj bedeli olan 66.000,00 TL düşüldükten sonra bakiye alacağın trafik poliçesi limitleri dahilinde 41.000,00 TL'sinin ...
 
@@ -93,6 +105,8 @@ Somut olayda; davacı ... A.Ş'nin TTK'nın 1472. Maddesi uyarınca halefi oldu�
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/43 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859242300)
 
 Davacı vekili dava dilekçesinde özetle; 13/02/2011 tarihinde meydana gelen trafik kazasında, davacı ...'ın sakatlanarak kısmi kalıcı şekilde iş göremez duruma geldiğini, davacının tedavi giderlerinin 6111 sayılı kanun kapsamında SGK tarafından karşılandığını, yerleşik yargısal kararlara göre davacının SGK tarafından karşılanmayan kaçınılmaz tedavi giderlerinin Adli Tıp Uzmanı tarafından tespitinin gerektiğini, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 4.000,00 TL kurum tarafından karşılanmayan ve fatura edilmeyen tedavi giderlerinin davalının ret tarihi olan 05/03/2018 tarihinden itibaren ticari temerrüt (avans) faizi ile birlikte davalı sigorta şirketinden müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -113,6 +127,8 @@ Dava, trafik kazasından kaynaklanan ve SGK tarafından karşılanmayan tedavi g
 2918 sayılı Karayolları Trafik Yasası’nın 88. maddesinde zarar verenlerin birden fazla olması halinde “Bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulur.” düzenlemesi yapılmış, kaza tarihinde yürürlükte olan 818 sayılı BK'nın 50. maddesinde; "Birden ziyade kimseler birlikte bir zarar ika ettikleri takdirde müşevvik ile asıl fail ve fer'an methali olanlar, tefrik edilmeksizin müteselsilen mesul olurlar. Hakim, bunların birbiri aleyhinde rücu hakları olup olmadığını takdir ve icabında bu rücuun şumulünün derecesini tayin eyler. Yataklık eden kimse, vakı olan kardan hisse almadıkça yahut iştirakiyle bir zarara sebebiyet vermedikçe mesul olmaz" denilmiş, aynı Kanun'un 51/1. maddesinde; "Müteaddit kimseler muhtelif sebeplere (haksız muamele, akit, kanun) binaen mesul oldukları takdirde haklarında, birlikte bir zarar vukuuna sebebiyet veren kimseler hakkındaki hükümlere göre muamele olunur." (6098 sayılı TBK md.61) düzenlemesi ile birden çok kişinin aynı zarardan aynı sebeple ya da çeşitli sebeplerden dolayı sorumlu olabileceği vurgulanmıştır.
 
 ## Ankara BAM 26. HD 2022/2378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845825900)
 
 Davacı vekili dava dilekçesinde özetle; davacıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı, davalılardan .... Ltd. Şti. adına kayıtlı ...’nin sevk ve idaresindeki ...plakalı araçla 30/01/2015 tarihinde dava dışı ... plakalı araca çarpması sonucu oluşan maddi hasarlı trafik kazası sonucu davacı tarafından dava dışı ... plakalı araç sahibine 05.05.2015 tarihinde 20.000,00 TL ödeme yapıldığını, kaza anından davalı sürücü ...’nin 1,95 promil alkollü olduğunu, davalılara 12.08.2015 tarihinde rücüu yazısı gönderilmesine rağmen ödeme yapmadıklarını bunun üzerine alacağın tahsili için Ankara 31.
 
@@ -150,6 +166,8 @@ Hükme esas alınan 15.11.2019 tarihli aktüerya raporunda davacının 9 aylık 
 
 ## Gaziantep BAM 17. HD 2022/2089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847437800)
+
 Davacı vekili dava dilekçesinde özetle; ......'ye ait olup, sürücüsünün ..... olduğu ..... plakalı aracın yaptığı kaza sonucu malul kalan .....' ya ...... Asliye Hukuk Mah. ..... Esas ve .....
 
 …
@@ -167,6 +185,8 @@ Bu durumda uyuşmazlığın genel mahkeme olan asliye hukuk mahkemesinde görül
 Davalı ..... vekilinin istinaf başvurusunun KABULÜ ile; Gaziantep ..... Mahkemesi'nin ..... Tarih ..... E., ..... K . Sayılı kararının HMK'nın 353/1-a,3 maddeleri uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2022/2089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823301900)
 
 Davalı ... Turizm İnşaat ve Ticaret A.Ş. vekili cevap dilekçesinde; davalı ... şirketinin muris ...’in işvereni olduğunu, iş kazasının meydana gelmesi neticesinde bir tazmin borcunun doğması için kazanın; işverenin kusurlu davranışı sonucu meydana gelmesi, bu kaza sonucunda bir zarar doğması ve uygun nedensellik bağı olması gerektiğini, bu unsurların varlığından hareketle, bir olayın iş kazası olarak nitelendirilmesinin işverenin her durumda kazadan sorumlu tutulması sonucunu doğurmayacağını, davalı şirket tarafından...Turizm Tic.
 
@@ -186,6 +206,8 @@ Bu anlamda, meydana gelen trafik kazası, davacılar yönünden trafik iş kazas
 Davalı ... Sigorta A.Ş. vekili ile davalı ... Turizm İnş. Tic. A.Ş. vekilinin istinaf başvurusunun ayrı ayrı KABULÜ İLE; ilk derece mahkemesi kararının HMK.nın 353/1.a.3 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2022/1915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824877600)
 
 1.1.Rizikonun gerçekleştiğini öğrendiği tarihten itibaren en geç beş iş günü içinde sigortacıya bildirimde bulunmak, 1.2.Sigortalı değilmişcesine gerekli kurtarma ve koruma önlemlerini almak ve bu amaçla sigortacı tarafından verilen talimata elinden geldiği kadar uymak, 1.3.Aracın çalınması halinde, durumu öğrenir öğrenmez derhal yetkili makamlara bildirimde bulunmak, 1.4.Zorunlu haller dışında, rizikonun gerçekleştiği yer veya şeylerde bir değişiklik yapmamak, 1.5.Sigortacının isteği üzerine rizikonun gerçekleşmesi nedenlerini ayrıntılı şekilde belirlemeye, zarar miktarıyla delilleri saptamaya ve rücu hakkının kullanılmasına yararlı, sigortalı ve sigorta ettiren için sağlanması mümkün gerekli bilgi ve belgeleri gecikmeksizin sigortacıya vermek, 1.6.Tazminat yükümlülüğü ve miktarı ile rücu haklarının saptanması için sigortacının veya yetkili kıldığı temsilcilerinin sigorta kapsamında yer alan şeylerde ve bunlarla ilgili belgeler üzerinde yapacakları araştırma ve incelemelere izin vermek, 1.7.Üçüncü kişilerin haksız veya kusurlu fiili sonucu meydana gelen kazalar varsa tanıkların kimlikleri ile adreslerini en yakın yetkili makama bildirmek ve mümkün olan hallerde bir görgü tutanağı
 sağlamak." şeklinde düzenlemeye yer verilmiştir. Yukarıdaki düzenlemeler çerçevesinde dosyanın yapılan incelemesinde; dava konusu trafik kazasının 09/05/2018 tarihinde gerçekleştiği, davalı ...'ne ise 02/06/2018'de başvurulduğu; hasar dosyasındaki kasko ekspertiz raporuna göre, kasko sigortacısı davalı tarafından görevlendirilen ekspere gerekli bilgi ve belgelerin davacı tarafça verilmediği, bu nedenle, tespitin yapılamadığı anlaşılmıştır. Davalı ... vekili cevap dilekçesinde, bu hususları ve yukarıda alıntılanan yasal düzenlemeleri ileri sürerek, davacının tazminat talebinin teminat dışı olduğunu belirtmiştir. Ancak, Mahkemece, yukarıda belirtilen yasal düzenlemeler ve davalı tarafça ileri sürülen itirazlar konusunda gerekli araştırma yapılmadığı gibi herhangi bir değerlendirmede de bulunulmamıştır. Bir başka deyişle, eksik inceleme soncunda hüküm verilmiştir. Bu nedenle, davalı vekilinin, istinaf başvurusundaki iddia ve itirazlar kabule şayan görülmüştür.

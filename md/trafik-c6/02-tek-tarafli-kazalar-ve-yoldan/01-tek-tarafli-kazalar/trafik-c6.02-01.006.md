@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160512600)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 29/04/2022 tarih ve 2019/524 Esas - 2022/353 Karar sayılı kararında; "Mahkememizce İstanbul ...İcra Dairesi'nin ... sayılı takip dosyası celp edilmiş, dosyanın incelenmesi sonucunda, davacının davalı aleyhine takip başlattığı, davalının yasal süresi içerisinde ödeme emrine itiraz ederek takibin durduğu görülmüştür. Mahkememizce davacı şirkete müzekkere yazılarak oluşturulan hasar dosyası ve Nakliye Abonman Sigorta Poliçesi celp edilmiş, gönderilen iki klasör hasar dosyası incelenerek dosyaya konulmuştur.
 
 …
@@ -88,6 +90,8 @@ Yukarıdaki açıklamalar ile somut olay değerlendirildiğinde; davacıya ait .
 
 ## Kayseri BAM 6. HD 2025/1039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144026000)
+
 DAVALI ... ANONİM ŞİRKETİ VEKİLİNİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
 …
@@ -110,6 +114,8 @@ Bu durumda ilk derece mahkemesince öncelikle davalı sigorta şirketi tarafınd
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'NİN istinafa konu edilen 31/01/2025 tarih ve 2024/77 E - 2025/104 K sayılı kararın KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2025/993 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149949500)
 
 Davacılar vekili dava dilekçesinde; 04.09.2014 tarihinde davalı ...'in sevk ve idaresinde bulunan ... plakalı aracı ile, Karasu-Kocaali istikametinde seyir halinde olduğu sırada, Kuyumculu mahallesi Balıklar Köprüsü mevkiinde müteveffa ...'ye ön alt klima radyatör kısmıyla çarparak ve sağ ön teker kısmı ile ezerek sürüklemesi sonucunda ölümüne neden olduğu, meydana gelen trafik kazası sonucunda Karasu Cumhuriyet Başsavcılığı tarafından taksirle ölüme neden olma" suçundan dolayı iddianame düzenlendiğini ve Karasu Asliye Ceza Mahkemesi'nin 2014/888 Esas 2015/415 Karar sayılı dosyası ile kamu davası görüldüğünü, kazaya karışan ... plakalı aracın kaza tarihi itibariyle geçerli karayolları motorlu araçlar zorunlu mali sorumluluk sigortası ... numaralı poliçe ile davalı sigorta şirketi tarafından yapıldığını, kazaya karışan aracın tam ve tek kusurlu olması ve davalı şirket tarafından geçerli poliçe ile sigortalı olması nedenleriyle destekten yoksun kalma maddi tazminatı taleplerinde işbu davalıya da husumet yönettiklerini, davacıların, müteveffanın desteğinden yoksun kaldığını, kaza tarihinde müvekkil ...
 
@@ -141,6 +147,8 @@ Somut olayda; davacının yolcu olduğu aracın karıştığı tek taraflı traf
 
 ## İstanbul BAM 8. HD 2025/859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150859300)
+
 Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Yeni Genel Şartları 01.06.2015 tarihinde yürürlüğe girmiştir. Genel şartların C.10. maddesi ile 12/8/2003 tarihli ve 25197 sayılı Resmî Gazete'de yayımlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları yürürlükten kaldırılmıştır. Yeni genel şartların C.11. maddesine göre; yeni genel şartlar, genel şartların yürürlük tarihi olan 01.06.2015 tarihinden sonra akdedilmiş sözleşmelere uygulanacaktır. Bunun doğal sonucu olarak artık eski genel şartların yeni genel şartların yürürlük tarihinden sonra düzenlenen poliçelerde uygulanma imkanı bulunmamaktadır. Sigortacılık Kanunu 11. madde hükmüne göre ise, sigorta sözleşmesinin ana muhtevası müsteşarlıkca onaylanan ve sigorta şirketlerince aynı şekilde uygulanacak olan genel şartlara uygun olarak düzenlenir.
 KTK.93.md.iptali için Anaya Mahkemesine açılan dava ret edilmiştir.01.06.2015 tarihinde yürürlüğe giren Karayolları Motorlu araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın amacı A.1 maddesinde "Karayolları Trafik Kanunu uyarınca motorlu araç işletenlerine yüklenen hukuki sorumluluk için düzenlenen Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasına yönelik ilgililerinin hak ve yükümlülüklerine ilişkin usul ve esasların düzenlenmesidir" şeklinde belirlenmiştir. Sigortanın kapsamı ise genel şartlar A.3. maddesinde "sigortacı, poliçede tanımlanan motorlu aracın işletilmesi sırasında, üçüncü şahısların ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı, 2918 sayılı Karayolları Trafik Kanununa göre sigortalıya düşen hukuki sorumluluk çerçevesinde Genel Şartlarda içeriği belirlenmiş tazminatlara ilişkin talepleri, kaza tarihi itibariyle geçerli zorunlu sigorta limitleri dahilinde karşılamakla yükümlüdür.Sigortanın kapsamı üçüncü şahısların, sigortalının Karayolları Trafik Kanunu çerçevesindeki sorumluluk riski kapsamında, sigortalıdan talep edebilecekleri tazminat talepleri ile sınırlıdır" şeklinde düzenlenmiştir.
 
@@ -152,6 +160,8 @@ Sigortalının hukuki sorumluluğu olmayan veya sigortalının sorumluluk riski 
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/İstanbul Anadolu 13. Asliye Ticaret Mahkemesi'nin 06/04/2022 tarih ve 2020/925 Esas 2022/359 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun KABULÜNE,a/İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,d/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına,2/İstanbul Anadolu 13. Asliye Ticaret Mahkemesi'nin 06/04/2022 tarih ve 2020/925 Esas- 2022/359 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA a/Davacı ... tarafından açılan maddi tazminat talebinin REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150749500)
 
 16.07.2015 tarihinde davacıya ait ... plaka sayılı araçta meydana gelen tek taraflı trafik kazasına davadışı ... isimli şahsın vefat ettiği, zarar gören 3. şahsa yapılan tazminat ödemelerinin ZMMS poliçesi kapsamında davalı ... şirketinden rücuen tahsili istemine ilişkindir.Dosya kapsamından, davacının ... plaka sayılı aracın işleteni olduğu, davalı ...'nin 17/02/2007 - 2008 tarihleri arasındaki dönem için bu aracın davalı ... şirketine ait ZMMS poliçesinin bulunduğu, aracın 16.07.2015 tarihinde tek taraflı trafik kazası neticesinde vefat eden ...'ın mirasçılarının davacı işletene karşı Niğde 2. Asliye Hukuk Mahkemesinin 2015/303 Esas-2017/151 Karar sayılı dosyası neticesinde, Niğde .... İcra Müdürlüğü'nün ... Esas sayılı dosya üzerinden başlatılan takip dosyasında, davalı ... şirketinin sadece asıl alacak üzerinden 106.965 TL ödeme yaptığı, faiz ve diğer ferileri olan 37.210 TL'lik ücretin davacı ... Akaryakıt Şirketi tarafından 14/11/2018 tarihinde ödendiği, davacı tarafından kaza tarihinden hemen sonra Adana ... Noterliğinin 26/08/2015 tarih ... yevmiye sayılı ihtarname gönderilerek davalı ... şirketinin kazadan haberdar edilmiştir. Niğde 2.
 Asliye Hukuk Mahkemesinin 2015/303 Esas-2017/151 Karar sayılı dosyasının davalı ... Şirketine ihbar edilmediği, zarar görenler tarafından KTK 97. Madde kapsamında bir başvuru yapılmamıştır. ZMMS Genel Şartları C-8 maddesine göre ve 2918 sayılı KTK'nın 109/4. maddesinde "Motorlu araç kazalarında tazminat yükümlülerinin birbirlerine karşı rücu hakları, kendi yükümlülüklerini tam olarak yerine getirdikleri ve rücu edilecek kimseyi öğrendikleri günden başlayarak iki yılda zamanaşımına uğrar" hükmü yer almaktadır. Yine 6102 sayılı TTK'nın 1420. maddesinde "Sigorta sözleşmesinden doğan bütün istemler, alacağın muaccel olduğu tarihten başlayarak iki yıl ve 1482. madde hükmü saklı kalmak üzere, sigorta tazminatına ve sigorta bedeline ilişkin istemler her hâlde rizikonun gerçekleştiği tarihten itibaren altı yıl geçmekle zamanaşımına uğrar" hükmü yer almaktadır. Davacı işleten, dava dışı davacılar için Niğde ... İcra Müdürlüğü'nün ... Esas sayılı 14/11/2018 tarihinde ödeme yapmıştır.

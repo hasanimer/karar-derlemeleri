@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2024/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003720300)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: 2918 sayılı Karayolları Trafik Kanunun 85/1. maddesine göre "Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar. " maddenin son fıkrasına göre ise "işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur." İşletenin bu sorumluluğu bir tehlike sorumluluğudur. Davalı ... San. Tic. Ltd. Şirketi'nin ... plakalı aracın maliki olduğuna göre, işleten olarak kaza anında bu aracı kullanan sürücünün kusurundan dolayı doğan zarardan davacıya karşı müteselsilen sorumludur. Bu nedenle Mahkemece davalı ... San. Tic. Ltd. Şirketi yönünden davanın kabulüne karar verilmesinde bir isabetsizlik yoktur.
 Ayrıca, İlk Derece Mahkemesince hükme esas alınan aktüerya bilirkişi raporunun davacı için belirlenen maluliyet oranı, kaza tarihindeki yaşı, geliri esas alınarak, kusur oranlarına göre tazminatın belirlendiği anlaşıldığına göre usul, yasa, Yargıtay içtihatları ile belirlenmiş hesaplama yöntemine göre tazminat hesabı içeren aktüerya raporunun hükme esas alınmasında bir isabetsizlik bulunmamaktadır. Son olarak, KTK'de manevi tazminat konusunda özel bir düzenleme yapılmadığından trafik kazası nedeniyle oluşan cismani zarar nedeniyle manevi tazminat talep edilmesi halinde 6098 sayılı Türk Borçlar Kanunu'nda (TBK) manevi tazminata ilişkin hükümler uygulanacaktır.
 
@@ -31,6 +33,8 @@ Manevi tazminat takdir edilirken, tarafların sosyal ve ekonomik durumları ile 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... San. Tic. Ltd. Şti. vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2024/65 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992378300)
 
 Dava, trafik kazası neticesinde meydana gelen, ölüm olayına dayanılarak açılmış, destekten yoksun kalma tazminatına ilişkindir.
 
@@ -45,6 +49,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-İstanbul Anadolu 4. Asliye Ticare
 
 ## İstanbul BAM 40. HD 2024/55 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002597700)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik sigortası bulunmayan aracın sebebiyet verdiği trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik tazminatı ile bakıcı gideri tazminatı istemine ilişkindir.Dava tarihi itibariyle 2918 sayılı Karayolları Trafik Kanunu'nun (KTK) 97. maddesinde yapılan değişiklik yürürlükte olup davalı tarafça dava tarihinden önce davalı sigorta şirketine başvurulduğu ve bir miktar ödeme yapıldığı hususunda taraflar arasında bir ihtilaf bulunmamaktadır. Ancak davalı vekilince ek tazminat talebi için başvuru yapılmadığı ve eksik belge nedeniyle işlem yapılamadığı belirtilmektedir. Davacı tarafça başvuru şartının yerine getirildiği sabit olup, eksik belge ile müraacat yapılmış olsa dahi başvuru koşulunun yerine geldiğinin kabulü gerekeceğinden bu yöndeki istinaf itirazının reddi gerekmiştir. Sigorta şirketleri KTK'nin 98. madde dışında kalan sağlık gideri teminatı kapsamındaki geçici bakıcı gideri tazminatından poliçe limiti ile sorumludur.
 Kazanın meydana geldiği tarih itibariyle yürürlükte bulunan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları ve Yargıtay uygulamalarına göre, bakıcı gideri, tedavi giderleri kapsamında olup, trafik sigortasının "tedavi giderleri" klozundan ödenmesi gereken bir tazminattır. Dolayısıyla davalı vekilinin geçici bakıcı gideri tazminat talebinin "sakatlanma teminatı" kapsamında olması gerektiği yönündeki istinaf itirazı yerinde değildir. 111/2. maddesi uyarınca, tazminat miktarlarına ilişkin olup da, yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten başlayarak iki yıl içinde iptal edilebilir.Yasa’nın bu hükmünden yararlanmak için ibra belgesinin iptalinin açıkça ve ayrıca istenmesine gerek olmayıp, dava sırasında bu husus ileri sürülebileceği gibi, yapıldığı tarihten itibaren iki yıl içinde hükümlerinin kabul edilmediğine ilişkin bir irade açıklaması da yeterlidir. Somut olayda, davalı tarafından davacıya davadan önce 29/01/2019 tarihinde ödeme yapılmış, ibraname imzalanmıştır.
 
@@ -56,6 +62,8 @@ Kaza tarihi itibariyle davalı ...nın KTK'nin 93. maddesine göre kişi başı 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 26. HD 2024/53 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992464800)
 
 Davacılar vekili dava dilekçesinde özetle; 10.05.2015 tarihinde, davalı ...’ın sevk ve idaresindeki, davalı ... adına kayıtlı, davalı ...
 
@@ -72,6 +80,8 @@ Bunun için ödeme tarihi verileri dikkate alınarak gerçek zarar hesabı yapı
 
 ## İstanbul BAM 40. HD 2024/25 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998789200)
+
 Karayolları Genel Müdürlüğünde görevli makine mühendislerinden oluşturulan bilirkişiler kurulu tarafından düzenlenen raporda ise, emniyet şeridine geçmeden önce bu şerit üzerinde kendisi gibi bulunabilecek araçların olabileceğini düşünerek hareket etmesi ve şerit değiştirmelerde olduğu gibi şerit üzerinde olan araçlar ile arasında güvenli bir mesafe oluşturduktan sonra manevraya başlaması gereken ve böylece KTK'nin 47'nci maddesinin "c" bendine aykırı davranan davalı sürücü ... meydana gelen trafik kazasında %15, yönetimindeki motosiklet ile emniyet şeridinde seyrederek ileriye yeteri kadar dikkatini vermeyen ve emniyet şeridine yönelen otomobile karşı hızını azaltmak suretiyle önlem alamayan, görüş alanı içerisinde bulunan araca karşı yeterli dikkat ve özeni göstermeyen, böylece KTK'nin 84'üncü maddesinin "h" bendine aykırı davranan davacı sürücü ...'nin ise %85 oranında kusurlu olduğu bildirilmiş, böylece davalı sürücü ...'ın yönetimindeki otomobil ile davacı sürücü ... yönetimindeki motosikletin kaza sırasındaki konumları ve sürücülerinin davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranlarının, yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında
 bulunan nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının; dava dilekçesinde davacı ... kuyumculuk sektöründe faaliyet gösterdiğini ileri süren davacılar vekilinin adı geçen davacının gelirine ilişkin üçüncü kişileri bağlayıcı, objektif nitelik taşıyan kanıt sunmadığı gibi İstanbul Kuyumcular Odası tarafından gönderilen 27/5/2014 tarihli yazıda ise ücretlerin işçi ve işveren arasında özel anlaşma ve koşullara göre belirlendiğini, ancak her koşulda 1/1/2014 - 30/6/2014 tarihlerinde uygulanması gereken asgari ücretin aylık 1.071 TL olduğunun bildirilmesi hükme esas alınan aktüerya uzmanı bilirkişi raporunda ise davacının gelirinin en az asgari ücret düzeyinde olduğu kabul edilerek hesaplama yapılması, böylece davacı ...'nin sürekli iş göremezlikten kaynaklanan zararının Kanuna ve Yargıtay'ın süreklilik gösterilen kararlarına uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan kusura ilişkin bilirkişi raporu ile aktüerya uzmanı bilirkişinin raporunun hükme esas
 alınmasında hukuka aykırılık bulunmadığı kabul edilmiş; dava dilekçesinde davalı sıfatıyla ...
@@ -81,6 +91,8 @@ alınmasında hukuka aykırılık bulunmadığı kabul edilmiş; dava dilekçesi
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:I-Davacı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin, maddi tazminata ilişkin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 9. HD 2024/18 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993594300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat ve bakıcı gideri bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -96,6 +108,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 9. HD 2024/16 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994601800)
+
 KTK'nın 109. maddesinin 2.fıkrasındaki “cezayı gerektiren fiil” ifadesi ile fiili tarif ettiği zamanaşımı yönünden yukarıda da açıklandığı gibi soruşturma veya kovuşturma yapılması koşullarının aranmadığı sonucunu doğurmaktadır. Buna göre eylem için kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 66/1-d maddesinde öngörülen 15 yıllık ceza zamanaşımı süresi dikkate alındığında dava tarihinde zamanaşımı süresinin dolmadığı " gerekçesiyle kararın kaldırılmasına karar verilmiştir. Dairemiz kararında davanın zamanaşımı süresinin dolmadığı açıklanmış olduğuna göre, zamanaşımına ilişkin itiraz da yerinde değildir. 2918 sayılı Karayolları Trafik Kanunu’nun 91. maddesi gereğince aynı Kanun’un 85. maddesinde belirtilen, bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olması durumunda, poliçe limiti dahilinde işletenin sorumluluklarının karşılanmasını sağlamak üzere, mali sorumluluk sigortası yaptırılması zorunludur.
 Zorunlu mali sorumluluk sigortasının yaptırılmaması durumunda Sigortacılık Kanunu'nun 14. maddesi gereğince, zorunlu mali sorumluluk sigortasının kaza tarihindeki limitleri dahilinde işletenin üçüncü kişilere karşı sorumluluğunu ... karşılayacaktır. Davacıların desteği olan müteveffanın ister kendi kusuru, ister bir başkasının kusuru ile olsun, salt vefat etmiş olması, destekten yoksun kalanlar üzerinde doğrudan zarar doğurup, desteğin kusurunun olması, davacıların hakkına halel getirir bir unsur olarak kabul edilemez. Dolayısıyla destekten yoksunluk zararından kaynaklanan hakkın, sigortacıdan talep edilmesi mümkündür. Bu çerçevede, kaza tarihi itibariyle, ZMSS poliçesi bulunmayan araç nedeniyle, 5684 sayılı Sigortacılık Kanunu'nun 14.maddesine göre, ZMSS poliçesinin kaza tarihindeki limiti dahilinde ...'nın sorumluluğu bulunmaktadır. Yargıtay 4. Hukuk Dairesinin 2021/8413 E. - 2022/2584 K. sayılı kararı'nda açıklandığı üzere; Davacıların uğradığı zarara bağlı olarak talep ettikleri hak, salt miras yoluyla geçen bir hak olmayıp bilimsel ve yargısal içtihatlarda kabul edildiği üzere destekten yoksun kalanın şahsında doğrudan doğruya doğan, asli ve bağımsız bir talep hakkıdır.
 
@@ -108,6 +122,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 9. HD 2023/2514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986806000)
+
 Genel şartların ek-3 başlıklı maddelerinde, gerek destekten yoksun kalma tazminatı hesaplaması ve gerekse sürekli sakatlık tazminatı hesaplaması sırasında;
 TRH 2010 yaşam tablosunun dikkate alınacağını, hesaplamalarda iskonto oranının (teknik faizin) 1,8 olarak kabul edileceğini, hesaplamalarda yaralanan kişinin vergilendirilmiş gelirinin belgelenmiş olması halinde dikkate alınabileceğini, belge sunulamaması durumunda ise asgari ücretin dikkate alınacağını, yine tazminat hesaplanırken “ devre başı ödemeli belirli süreli rant” formülünün uygulanacağını nihayetinde hesaplamaya ilişkin standartların hazine müsteşarlığı tarafından belirleneceğinin düzenlendiğini, bilirkişinin raporunda; zarar gören, asgari ücretin üzerinde bir gelir elde ettiğini ispatlayamadığı için gelirinin tazminat hesap raporunun hazırlandığı tarih itibarıyla geçerli asgari ücret olacağının göz ardı etmiş, asgari ücretin iki katı üzerinden hesaplama yaparak davacının talep edebileceği sürekli iş göremezlik tazminatının 250.000,00 TL olabileceğini tespit ettiğini, davacının daimi maluliyet durumunun tespiti adına Adli Tıp Kurumu 2.İhtisas Dairesinden maluliyete ilişkin sağlık raporu alınması gerektiğini, İlk derece mahkemesi kararına esas alınan maluliyet raporunun ise Cumhuriyet Üniversitesi Sağlık hizmetleri Araştırma ve Uygulama Hastanesinden alınmış olduğunu buna
 ilişkin itirazlarının da değerlendirilmediğini, bilirkişi raporlarında davacının kendi can güvenliği için gerekli güvenlik tedbirlerini alıp almadığı ve müterafik kusur durumunun tespiti yapılmadığını, İlk Derece Mahkemesi kararına esas bilirkişi kusur raporunda kusur oranlarının hatalı olduğunu, sigortalı araç sürücüsüne atfedilen kusur oranı fahiş olup kabulünün mümkün olmadığını, kusur oranlarının ATK tarafından yapılması gerekirken alanında uzman olmayan bilirkişiler tarafından belirlenen kusur oranlarının hükme esas alınmasının usul ve esas yönünden hukuka aykırı olduğunu, davalı traktör sürücüsü ...'ın şerit ihlali yaptığı şeklindeki iddialar ve bilirkişi raporlarının gerçeklikten uzak olduğunu, olayda traktörün yanından geçen ve kazaya karışmayan ...'nin, ceza dosyasında tanık olarak dinlendiğini, traktörün kendi şeridinde olduğunu ve şerit ihlali yapmadığını ifade ettiğini, dosya kapsamında da açık olduğu üzere davalı sürücünün herhangi bir kural ihlali yapmadığını, dolayısıyla bu poliçeden dolayı sorumluluğun sigortalının kusuru oranında olduğundan davanın reddi gerektiğini, huzurdaki dosyada gerçekleştirilen tek uzmanla kusur belirleme uygulaması, 2659 Sayılı Adli Tıp
@@ -118,6 +134,8 @@ Kurumu Kanununun ilgili maddelerini ilga eden 15.07.2018 tarih, 4 sayılı Bakan
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/2513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986864100)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -131,6 +149,8 @@ Bilirkişi, güncel verilere, PMF yaşam tablosu ve progresif rant tekniğine g�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/2235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972730900)
 
 Karayolları Trafik Yönetmeliği’nin sürücülerin ve yolcuların koruyucu tertibat kullanma mecburiyeti başlıklı 150. maddesinde “M1, M1G, N1, N1G, N2 ve N3 sınıfı araçlarda 150 cm’den kısa ve 36 kg’ın altındaki çocukların taşınması sırasında çocukların ağırlığına uygun bu Yönetmeliğin ekinde yer alan (1) sayılı cetvelde yer alan çocuk bağlama sistemlerinin kullanılması zorunludur. Ancak 135 cm’den uzun çocuklar çocuk bağlama sistemleri yerine ön koltukta oturmamak şartıyla diğer koltuklardaki emniyet kemerlerini kullanabilirler.” şeklinde düzenleme bulunmaktadır.Dosya içerisindeki belge ve bilgiler ile davacının kaza tarihinde 4 yaşında olduğu dikkate alındığında, araç içerisinde yolculuk yaparken yönetmelik maddesinde açıklandığı üzere özel donanımlı tertibatla taşınıp taşınmadığı araştırılarak sonucuna göre değerlendirme yapılması gerekirken emniyet kemeri ile ilgili değerlendirme yapılarak karar verilmesi hatalı olmuştur. Mahkemece son olarak alınan ATK 2.
 Adli Tıp İhtisas Kurulu tarafından düzenlenen 12/10/2021 tarihli raporda; ...'nin 14/08/2019 tarihinde geçirdiği trafik kazasına bağlı yaralanması sebebiyle Erişkinler için Engellilik Değerlendirmesi Hakkındaki Yönetmelik hükümlerine göre, kişinin tüm vücut engellilik oranının %47 olduğu, iyileşme (iş göremezlik) süresinin olay tarihinden itibaren 12 aya kadar uzayabileceği, küçüğün 24 ay sonra yeniden değerlendirilmek üzere kurumumuza gönderilmesi gerektiği" bildirilmiştir.İlk Derece Mahkemesince hükme esas alınan maluliyet raporunda, küçüğün maluliyet ve iş göremezlik süresinin değerlendirilmesi bakımından 24 ay sonra yeniden kuruma gönderilmesi gerektiği belirtildiğinden belirtilen sürenin geçmesi ile davacının yeniden muayenesi sağlanarak ek maluliyet raporu alınarak karar verilmesi gerekirken 24 aylık süre beklenmeden ve kontrol muayenesi yapılmadan eksik inceleme ile karar verilmesi doğru olmamıştır. Yargıtay 4. Hukuk Dairesi'nin yerleşmiş içtihatlarına göre 18 yaşından küçük olup aktif çalışması bulunmayan çocuk yararına geçici iş göremezlik tazminatı hükmedilemez.

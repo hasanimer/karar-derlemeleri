@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/1432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953673800)
+
 Davacı vekili dava dilekçesinde özetle; davalılardan ....
 
 …
@@ -37,6 +39,8 @@ Dava; kasko sigorta poliçesinden kaynaklanan rücuen alacağın tahsili için b
 Yargılama aşamasında 3 makine mühendisi bilirkişi kurulundan alınan 23.07.2020 tarihli bilirkişi raporunda özetle,davalı şirkete ait çekici ve yarı römorkun sürücüsü olan diğer davalı ...’in aracının yakıtının biteceğini anladığında kontrol etmek üzere araçtan inmeden önce hemen emniyet şeridine yerleşmesi, uygun mesafe geride işaretleme yapması, arızayı giderdikten sonra yoluna devam etmesi gerekirken seyir şeridinde duraklama yaparak sebebiyet verilen olayda 2918 sayılı Karayolları Trafik Kanununun 47/d, 59 ve 84/k .m. gereğince park etme veya duraklama ve her durumda gerekli tedbirleri almaması nedeni ile kazanın oluşumunda % 70 , davacının kasko sigortalı araç sürücüsünün ise; hızını hava ve görüş durumuna ayarlamaması, dikkatsiz ve süratli seyir halinde olması nedeni ile önceki araca arkadan çarpması nedeni ile 2918 sayılı KTK’nın 47/d. ve 52/b.m. gereğince % 30 oranında kusurlu olduğu belirtilmiştir.
 
 ## Ankara BAM 21. HD 2023/1299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949104700)
 
 Davalı vekili yasal süreden sonra sunduğu cevap dilekçesinde özetle; yolların bakım ve onarım sorumluluğunun müvekkiline ait olmadığını, davada asıl sorumlunun Ankara Büyükşehir Belediyesi Başkanlığı olduğunu, kazaya yol açtığı iddia edilen rögar kapağının müvekkiline aidiyetinin ispatının önem arz ettiğini bildirerek davanın reddini istemiştir.
 
@@ -55,6 +59,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 9. HD 2023/1180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914034400)
+
 Çıkmazı köşesindeki bina duvarına çarpması sonucu araçta yolcu olarak bulunan davacıların murisi 'i...n vefat ettiği trafik kazası meydana gelmesi nedeniyle tazminat talep edildiği anlaşılmaktadır. Mahkemece alınan Adli Tıp Kurumu Trafik İhtisas Dairesinin 13/08/2018 tarihli kusur raporu ile; davalı sürücü ...'nin %40 oranında kusurlu olduğunu, ... plakalı minibüsün işleteni davalı ...'nin %40 oranında kusurlu, ... plakalı minibüsün trafikteki denetiminden sorumlu kurum yada kuruluşun hizmet kusurunun kazanın meydana gelmesinde %20 oranında etken olduğu tespit edilmiştir. Yine ceza yargılaması sırasında da aynı doğrultuda rapor alınmıştır. 2918 sayılı Karayolları Trafik Kanunu’nun 91/1. maddesine göre işletenlerin, bu Kanun'un 85/1. maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur.
 Aynı Kanun'un 85/1. maddesinde ise bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olacağı düzenlenmiştir. Kaza tarihinde yürürlükte olan 6098 sayılı Türk Borçlar Kanunu'nda haksız fiil halinde müteselsil sorumluların dış ilişkisi 61.maddede düzenlenerek birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanacağı kabul edilmiş, müteselsil sorumlar arasındaki iç ilişkisi ise 62.maddede düzenlenmiştir. Müteselsil sorumluluğa ilişkin TBK'nın 162/1.maddesine göre ise müteselsil borçlulardan her biri, alacaklıya karşı borcun tamamından sorumludur. Aynı Kanun'un 163.maddesine göre borç tamamen ifa edilinceye kadar alacaklıya karşı bütün borçluların sorumluluğu devam eder.
 Alacaklı, borçluların birinden, bir kısmından veya hepsinden alacağını talep etme ve dava açma hakkına sahiptir. Yargıtay 17. Hukuk Dairesi'nin 13/06/2017 tarih, 2016/11886 E. ve 2017/6732 K.
@@ -67,6 +73,8 @@ Somut uyuşmazlıkta yukarıda belirtilen yasal düzenlemeler gereğince trafik 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Sigorta Şirketi vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/1063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911196000)
 
 Metro Projesi ihale makamı olan (İdare) İBB Başkanlığı Anadolu Yakası Raylı Sistem Müdürlüğü’ne ve/veya Kontrolör Şirket’e (Mühendis) yazılacak yazı ile “ Dava konusu olay yerinde, kaza tarihinde herhangi bir çalışma yapılıp yapılmadığı ve bu çalışma sırasında trafik uyarı levhalarının, uyarıcı işaretlerinin olup olmadığının ve ayrıca güvenlik tedbirlerinin alınıp alınmadığı hususlarının yazı ile sorulmasını talep ettikleri halde mahkemece sorulmadığını, o bölgenin güvenliği ile sorumlu, söz konusu kazanın yaşandığı yere bizzat trafik tabelası yerleştiren iş güvenlik uzmanlarını tanık olarak dinlenmesini istediklerini ancak tanıklarının dinlenmediğini, duruşmada ara kararı vermesine rağmen Sultanbeyli Vergi Dairesi'ne müzekkere yazılmadığını söz konusu kazanç kaybı kaleminin bilirkişinin dayandığı gazete haberine göre hesaplanıp karara çıktığını, bilirkişinin dosya kapsamında sadece polis tutanağını temel aldığını, herhangi bir inceleme yapmaksızın dosya kapsamındaki kusur oranlarını aynen kullandığını, dava konusu olay araç sürücüsünün yağmurlu havada bariz şekilde süratli olması, hatalı ve hızlı araç kullanımı ile daralan yolu işaret eden levhalar ve beton blokları görmemekten
 kaynaklandığını, tüm bu nedenlerle de araç sürücüsüne sadece %25 gibi çok düşük oranda kusur atfedilmiş olmasının kabul edilemeyeceğini, Kamu yararı da içeren işbu metro inşaatı, İdare tarafından ve tarafsız kontrolör (Mühendis) tarafından da sürekli kontrol edildiğini ve önlem alınmadan herhangi bir çalışma yapılmasına zaten İBB ve Kontrolör yetkilileri de izin vermediğini, bilirkişi ön raporunda açıkça ifade edilmiş olduğu üzere aracın onarım faturasının olmadığını, onarım faturasının dosyada hiç olmadığı gibi mahkeme tarafından bu faturanın talep de edilmediğini, bilirkişinin kazanç kaybının 400 TL olduğunu da bir internet sitesindeki habere dayandırdığını, hali hazırda sadece bu olgu bilirkişi mesleğinin gerektirdikleri ile uyuşmadığını, ticari bir aracın 14 gün tamircide kalmış olması, ticari aracın 14 gün süre ile hiç işe çıkmamış olmasının hayatın normal akışına ters olduğunu belirterek istinaf yasa yoluna başvurmuştur.Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve
@@ -82,6 +90,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar vekilinin isti
 
 ## İstanbul BAM 9. HD 2023/1055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911733200)
+
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -94,6 +104,8 @@ Mahkemece hükme esas alınan kök ve ek rapor bilirkişi heyetince de aynı tes
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Genel Müdürlüğü vekili ile davalı ... Tic. A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965286600)
 
 Davacı vekili, 08.10.2018 tarihinde davacı şirkete ait ... plakalı aracın kiralama sözleşmesi ile dava dışı ... tarafından kullanıldığı sırada davalı şirketin yüklenicisi olduğu Devlet Su İşleri Hamzadere Barajı sulama çalışması için yol üzerinde kazı yapması nedeniyle trafik kazası meydana geldiğini ve araçta 29.500,87 TL hasar oluştuğunu, 1.180,00 TL kurtarma ve çekici ücreti ödendiğini, bu giderlerden davalının sorumlu olduğunu ve borçlu davalı aleyhine Ankara 32. İcra Müdürlüğünün 2018/13923 Esas sayılı dosyası ile takip başlatıldığını, davalının itirazı nedeniyle takibin durduğunu, itirazın haksız ve kötüniyetli olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla, davalının Ankara 32. İcra Müdürlüğünün 2018/13923 Esas sayılı dosyasına vaki itirazının iptali ile takibin devamına, icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -118,6 +130,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddes
 
 ## İstanbul BAM 9. HD 2023/647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887224800)
+
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -134,6 +148,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... vekilinin i
 
 ## İstanbul BAM 8. HD 2023/479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880709300)
+
 Aktüerya bilirkişi raporunda davacının yaşam sürelerinin PMF yaşam tablosuna göre hesaplanması gerekirken TRH-2010 kadın-erkek hayat tablosuna göre hesaplama yapılmasının hatalı olduğu, davacının kullanmakta olduğu ve kullanacağı protezlerin bedeli SGK tarafından ücretsiz karşılanmakta iken raporda bu denli fahiş tutarda protez bedeli hesabı yapılmasının haksız ve hukuka aykırı olduğu, hizmet kusuru ve davacının tedavi, bakıcı ve protez giderlerine ilişkin taleplerinin sigorta poliçesi teminatı kapsamı dışında olduğu, aksi tespitlerin yapıldığı bilirkişi raporunun bu yönüyle hatalı olduğu, davacı tarafından müvekkili şirkete usulüne uygun bir başvuru yapılmadığı, davanın usulden reddi gerekirken kabulünün hatalı olduğu, hükme esas alınan maluliyet raporunda yer alan arazlar ile somut olay arasında illiyet bağı olmadığı, alınan raporun kaza tarihinde geçerli yönetmeliğe göre hazırlanmadığı, mahkemece hükmedilen harç, yargılama giderleri ve vekalet ücretinin hatalı olduğu, hususlarına ilişkindir. Davalı ... Ticaret Limited Şirketi vekilinin istinaf başvuru sebepleri;
 Davada kusur tespiti hususundaki çelişkiler giderilmeden karar verildiği, protez bedelinin hesaplanmasında ve bu husustaki belirlemelerde hata bulunduğu, bir davada ancak bir defa ıslah yoluna başvurulabileceğinin gözetilmemesi suretiyle usul ve yasaya aykırı olarak karar verildiği, mahkemenin maddi tazminatın kabulü ile kararlaştırdığı ilam vekalet ücretlerinin değerlendirilmesinde maddi hata yaptığı, aynı gerekçe ile hesaplanan karar ve ilam harcının da eksik ve yanlış hesap edildiği, hususlarına ilişkindir. Asıl ve birleşen dava; trafik kazasına bağlı cismani zarar nedeniyle maddi (sürekli iş göremezlik tazminatı, bakıcı gideri, tedavi gideri ve protez masrafları) tazminat istemine ilişkindir. Dosyada yapılan incelemede; 22/04/2013 kaza tarihinde davacı ...'in; davalı sürücü ...'ın sevk ve idaresindeki, ...
 
@@ -142,6 +158,8 @@ Davada kusur tespiti hususundaki çelişkiler giderilmeden karar verildiği, pro
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalılar vekilleri tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911609300)
 
 Davacılar vekili, 27/09/2015 tarihinde davalılardan ... Sigorta AŞ’ne Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı, ... adına kayıtlı, ...'ün sevk ve idaresindeki ... plakalı araçla seyir halinde iken dava dışı ... plakalı araca arkadan çarparak yaya kaldırımına çıkması sonucu yaya kaldırımındaki davacıların annesi ... ...'a çarparak ölümüne neden olduğunu, müteveffanın; kızları ..., ... ve ...’ün iki çocuğu ile birlikte yaşadığını, davacı kızların geçimlerini ve torunlarının bakımını müteveffanın sağladığını, müteveffa ...'nın hasta kızı ...'in ve ... ile onun çocuklarının geçimini teminen günlük 130-150-TL karşılığında evlerde ve ofislerde temizliğe gittiğini, Ankara Batı 3.
 
@@ -159,6 +177,8 @@ Dava trafik kazasından kaynaklanan maddi(destekten yoksun kalma tazmintı) ve m
 Asliye Ceza Mahkemesi 2015/1638 Esas. dosyasına sunulmuş olan 14.12.2015 tarihli bilirkişi raporundaki tespit, fotoğraf ve krokiler incelendiğinde söz konusu yol kesiminde işaretlemenin muntazam yapıldığı, olayın meydana geldiği kavşak öncesinde İMKB lisesi bulunduğu için yaya geçidi işaretlemesinin de yapıldığı (hem tabela hem yol boyama), yol zeminin muntazam olduğu bu çerçevede, söz konusu yol kesimi ile ilgili olarak idareye de atfedilebilecek bir kusur bulunmadığı, ... plakalı aracın sürücüsü ...'ün 2918 sayılı KTK'nın 52/a-b 46,47, 56/1-c maddelerini ihlali ettiğinden asli ve tam kusurlu (%100) olduğu, Ankara Batı 3.Asliye Ceza Mahkemesinin 16.02.2016 Tarih 2015/1638 Esas 2016/223 Karar sayılı ilamı ile ...’ün mahkumiyetine karar verildiği anlaşılmakla mahkemece anılan raporların hükme esas alınmasında bir isabetsizlik bulunmadığından davalılar vekillerinin kusur oranına ilişkin istinaf sebepleri yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2023/341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876547100)
 
 Davalılar vekili cevap dilekçesinde özetle; hizmet kusuruna ilişkin davanın idari yargının görev alanına girdiğini ve görev yönünden davanın reddine karar verilmesini talep ettiklerini, davanın iki yada daha çok motorlu aracın karıştığı kaza sonucu uğranılan hasar iddiasına değil yol bakım onarım kar ve buzla mücadele hizmet işinin gereği gibi ifa edilmediği iddiasına dayandığını, yol bakım onarım hizmetinin ifası ile görevli bulunan Karayoları Genel Müdürlüğünün hasım olarak gösterilmediğini, Karayoları Genel Müdürlüğünün ihale yolu ile firmalara devretmesinin kendi aralarındaki rücu ilişkisine sebebiyet verebileceğini, söz konusu görevlerin gereği gibi ifa edilmediği iddiasının hizmet kusuru kavramını değiştirmeyeceğini, davanın zamanaşımı nedeni ile reddine karar verilmesini talep ettiklerini, Trafik kazası tespit tutanağınnın tek başına aleyhe delil olma niteliğinin bulunmadığını tutanaktaki işaretlemelerde yolda çalışma yapıldığına diar levhanın mevcut olduğunu dava dışı ... plakalı araç sürücüsünün virajlı yolda çok hızla seyrettiğini belirtilmek sureti ile kazanın gerçekleşmesine sürücünün tek ve asli kusurlu olarak sebebiyet verdiğini açıklandığını, yol bakım onarım
 çalışması levhasının gereği gibi yerleştirildiğini, bayrakçının seyir halinde olan araçlara yolda çalışma yapıldığına dair gerekli uyarıları yaptığını, yolda görüşe engel cisim olmadığını sürücülerin işaretlemelere ve bayrakçı personeli görmeme ihtimalinin olmadığını, adi ortaklık çalışanlarınca her türlü önlemin alındığını, dava dışı ... plakalı araç sürücüsünün virajlı yolda görüşe engel durumunun olmadığını ve bayrakçıyı gördüğü halde hızını azaltmayarak tek ve asli kusurlu olarak hasarın gerçekleşmesine sebebiyet verdiğini, talebin zamanaşımına uğradığına savunarak davanın reddine karar verilmesini, ayrıca ...Sig AŞ'ne davanın ihbar edilmesini talep etmiştir.

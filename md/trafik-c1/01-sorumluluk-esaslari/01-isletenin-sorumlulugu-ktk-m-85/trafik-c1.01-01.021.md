@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/1507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826610200)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -54,6 +56,8 @@ aşağıdaki bentlerin kapsamı dışındaki sair istinaf itirazlarının reddin
 
 ## İzmir BAM 11. HD 2022/1477 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814744400)
+
 Davalı ... vekili, davanın reddini istemiştir.
 
 …
@@ -75,6 +79,8 @@ Dava tarihinden sonra davalı ... tarafından 18.10.2016 tarihinde hasar dosyas�
 Davalı ...A.Ş. vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2022/1433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777133900)
 
 DAVALI ... A.Ş.
 
@@ -110,6 +116,8 @@ Sigorta'nın tazminattan sorumlu olacağı hesap edilmekle hükmün bu yönlerde
 
 ## İstanbul BAM 9. HD 2022/1023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778892100)
+
 Maddesi gereğince, müvekkili şirketin sigortalı ...'un halefi olduğunu, kazaya karışan aracın zmss ile sigortalı olduğunu, davalı şirketin sigorta limitleri dahilinde tedavi giderlerinin ödenmesinden sorumlu olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle tedavi giderlerinin tahsiline yönelik icra takibine itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından;16.04.2014 günü sürücü ...'in sevk ve idaresindeki ... plakalı minibüs ile yoğun trafikte en sağ şeritte yolcusu olan ...'u indirdiği esnada, emniyet şeridinden gelen sürücü ...’un sevk ve idaresindeki ... plakalı motosikletinin ön kısımlarıyla ...’a çarpması sonucu meydana gelen trafik kazasında, yaralanan ... için yapılan tedavi masrafların tahsili için girişilen icra takibine itirazın iptalinin talep edildiği anlaşılmaktadır.
 Doktor bilirkişinin yer almadığı bilirkişi heyeti tarafından tanzim edilen 26/02/2019 tarihli bilirkişi raporunda; tedavi giderleri için hesaplama yapılmış, davalının, sürücünün kusuruna denk gelen 35.322,30 TL den sorumlu olabileceği bildirilmiştir. Mahkemece "2918 sayılı yasanın 98. maddesine bakıldığından, kazazedelerin devlet hastanesi, üniversite hastanesi, özel hastane gibi hiçbir ayrım gözetmeksizin tüm resmi ve özel sağlık kurum ve kuruluşlarında alacakları sağlık hizmetleri bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağının açıkça belirtildiği, ödeme esaslarına ilişkin hiçbir sınırlamanın getirilmediği" gerekçesiyle istinafa konu karar verilmiştir. Sosyal Güvenlik Kurumu, tüm tedavi giderlerinden değil, 6111 Sayılı Yasa ile değiştirilen 2918 Sayılı Yasa'nın 98. maddesi kapsamında kalan ve belgeli tedavi giderlerinden sorumludur. Belgeye dayanmayan tedavi giderleri yönünden ise işleten, sürücü ve sigortacının sorumluluğu devam etmektedir.
 
@@ -120,6 +128,8 @@ Doktor bilirkişinin yer almadığı bilirkişi heyeti tarafından tanzim edilen
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775411900)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -136,6 +146,8 @@ Ltd Şti. de ... plakalı otobüsün maliki olduğuna göre, işleten olarak kaz
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davacı vekili ve davalılar ... İnş. San. Tic. Ltd Şti. ile ... vekilinin istinaf başvurusunun REDDİNE, B-Davalı ... Ticaret A.Ş. (Yeni ünvan ... San. ve Tic. A.Ş.) vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Bursa BAM 13. HD 2022/806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809963500)
 
 Davacı vekili 06/02/2020 tarihli ıslah dilekçesi ile bilirkişi raporu doğrultusunda talep edilebilecek değer kaybının 14.448,00 TL olduğu belirlendiğinden dava değerini 13.948,00 TL arttırarak fazlaya ilişkin haklar saklı kalmak kaydı ile 14.448,00 TL'nin davalı sigorta şirketi yönünden dava tarihinden itibaren diğer davalılar yönünden kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -156,6 +168,8 @@ Dolayısıyla, 2918 sayılı Karayolları Trafik Kanunu’nun 88/1. maddesinde t
 Trafik kazası nedeniyle üçüncü kişilerin uğradığı zarardan sürücü TBK 49 maddesi uyarınca haksız fiil hükümlerine göre, işleten KTK 85 maddesine göre tehlike sorumluluğuna göre ve sigorta şirketi de KTK 91 maddelerine göre sözleşme hükümlerine göre sürücünün kusuru oranında müteselsilen sorumlu olduğu ve müteselsil sorumlulukta TBK 162 maddesi uyarınca borçlulardan her biri alacaklıya karşı borcun tamamından sorumlu olup 163.maddesine göre alacaklı borcun tamamını ya da bir kısmının ifasını dilerse borçluların hepsinden dilerse yalnız birinden isteyebileceğinden bu hususta seçimlik hak alacaklıya ait olduğundan ve zarar gören üçüncü kişi olan davacının zararı ile ilgili davalı aracın sigorta şirketi ile birlikte işleten ve sürücüye karşı da dava açmasında engel bulunmadığından davalıların tazminatın sigorta teminat dahilinde kalması nedeniyle kendilerine yöneltilmeyeceğine ilişkin istinaf istemlerinin yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 9. HD 2022/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759608600)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -195,6 +209,8 @@ Asıl davada davacı ve birleşen davada davacılar vekili ile birleşen dava da
 
 ## İstanbul BAM 8. HD 2022/585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757995700)
+
 Dava; trafik kazası sonucunda oluşan araç hasar bedelinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali isteğine ilişkindir.
 
 …
@@ -208,11 +224,15 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlık
 
 ## İstanbul BAM 40. HD 2022/535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751445300)
+
 Bunun sonucu olarak da, araç maliki sorumlu tutulmamalıdır. Gerek öğretide, gerekse Yargıtay'ın uygulamalarında, kiracının işleten sıfatının belirlenmesinde, kira sözleşmesinin uzun süreli olması, araç üzerinde fiili hakimiyet ve ekonomik yararlanma unsurlarının birlikte bulunması gerekmektedir. Somut olayda, davalının maliki olduğu ... plakalı otomobili Çin Halk Cumhuriyeti uyruklu dava dışı ... adındaki kişiye 16/8/2015 gününden 24/8/2015 gününe kadar geçecek süre için kiraya verdiği, trafik kazasının da bu süre içerisinde 21/8/2015 günü meydana geldiği anlaşılmıştır. Bu itibarla davalı ile dava dışı ... adındaki kişi arasında akdedilen kira sözleşmesi uzun süreli olmaması ve araç üzerinde davalının fiili hakimiyeti ile ekonomik yararlanma olanağını ortadan kaldırmaması nedeni ile davalının oluşan zarardan işleten sıfatıyla sorumlu tutulmasında isabetsizlik bulunmamaktadır.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## Trabzon BAM 4. HD 2022/507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764489200)
 
 Davalı ...... ve ........ Tic.
 

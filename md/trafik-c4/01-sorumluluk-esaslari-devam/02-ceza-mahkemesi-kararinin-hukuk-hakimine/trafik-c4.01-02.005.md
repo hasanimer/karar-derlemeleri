@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138632700)
+
 Ceza mahkemesinde bir maddi olayın varlığı ya da yokluğu konusundaki kesinleşmiş kabule rağmen, aynı konunun hukuk mahkemesinde yeniden tartışılması olanaklı değildir. (Yargıtay HGK'nun 11/10/1989 gün E:1989/11-373, K:472 ve 27/04/2011 gün ve E:2011/17-50, K:2011/231 sayılı ilamları) Somut uyuşmazlıkta İstanbul Anadolu 12. Ağır Ceza Mahkemesinin 2015/399 Esas ve 2017/28 Karar sayılı kesinleşen kararı ile maddi vakıayı belirlemiştir.Ceza Mahkemesi kararının kesinleşmesi ile maddi olgu da kesinleşmiştir. Türk Borçlar Kanunu'nun 74. maddesi gereğince, hukuk hakimi ceza hakiminin tespit ettiği kusurla ve beraat kararı bağlı değil ise de Ceza Mahkemesince tespit edilen fiilin hukuka aykırılığı ve illiyet bağını saptayan maddi vakıalar yönünden Ceza Mahkemesi kararı ile bağlıdır.
 Bu durumda ceza mahkemesince kabul edilen olayın meydana geliş biçimi ile ilgili maddi olgu hukuk mahkemesi içinde bağlayıcı olduğundan mahkemece ceza mahkemesince kabul edilen maddi olgulara göre düzenlenen kusur raporunun hükme alınmasında isabetsizlik bulunmamaktadır.Karayolları Trafik Kanunu'nda manevi tazminat konusunda özel bir düzenleme yapılmadığından trafik kazası nedeniyle oluşan cismani zarar nedeniyle manevi tazminat talep edilmesi halinde TBK'da manevi tazminata ilişkin hükümler uygulanacaktır.TBK'nın "manevi tazminat" başlıklı 56/2.maddesinde "Ağır bedensel zarar veya ölüm hâlinde, zarar görenin veya ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir.” şeklinde düzenleme yer almaktadır.Bu yasal hüküm gereğince, hükmedilecek para, zarara uğrayanda manevi huzur duygusunu doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır.
 Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir.22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
@@ -31,6 +33,8 @@ Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanma
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacılar vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137780900)
 
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -52,6 +56,8 @@ Kazanın meydana geliş şekli ve kesinleşen maddi olguya göre davalı sürüc
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı - karşı davalılar ..., ..., ... vekili ile davalı- karşı davacılar ... ve Tasfiye Halinde ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131982400)
 
 Davacı vekili, 24.09.2018 tarihinde davalıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı aracın kırmızı ışıkta geçerek yeşil ışıkta karşıdan karşıya geçmekte olan yaya davacı ...'e çarparak yaralanmasına ve malul kalmasına neden olduğunu, davalıya 02.04.2019 tarihinde başvurmalarına rağmen ödeme yapılmadığını, ev hanımı olan davacının kusursuz olduğunu belirterek HMK’nın 107. maddesi gereğince 100 TL geçici işgöremezlik tazminatı ile 100 TL sürekli işgöremezlik tazminatı olmak üzere toplam 200 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 29.06.2022 tarihli bedel arttırım dilekçesi ile sürekli işgöremezlik tazminatını 283.408,07 TL’ye, geçici işgöremezlik tazminatını 3.264,54 TL’ye yükseltmiştir.
 
@@ -101,6 +107,8 @@ Tüm bu açıklamalar doğrultusunda mahkemece öncelikle ceza dosyası dosya ar
 
 ## İzmir BAM 11. HD 2024/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079875100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kazanın meydana gelmesinde dava dışı sürücü ...'nun tam kusurlu olduğu, olay yerini terk ettiğinden alkol ölçümü yapılamadığı ve kaza raporunda sürücü bilgileri olmaması nedeniyle sürücü belgesi ve alkol durumu dosya kapsamında belirtilmedi şeklinde rapora yansıtıldığı, davalı tarafça çarpma dahi olmadığı belirtilse de kaza mahallinden ayrıldıktan sonra aracını durdurup kontrol etmesinin kazaya karıştığı ve kazayı gördüğü anlamına geldiği, aktüerya raporuna göre dava dışı çocuk ...’in %5 oranında kalıcı maluliyetini oluştuğu, ödenen maluliyet tazminatının hesaplanan maluliyet tazminatını aşmadığı, sigortalı araç sürücüsünün haklı sebebe dayanmadan kaza yerini terk ettiği ve zorunlu mali sorumluluk sigortası genel şartları B.4.f maddesine istinaden sigortacının sigortalısına rücu hakkı doğduğu gerekçesiyle davanın kabulü ile 35.832,73 TL tazminatın 23.11.2018 tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -122,6 +130,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 8. HD 2024/1835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086852700)
+
 İlk derece mahkemesince; davalı tarafça zamanaşımı itirazında bulunulmuş ise de, kazanın yaralamalı olması nedeniyle kaza tarihi itibari ile yürürlükte bulunan 5237 sayılı TCK gereğince öngörülen 8 yıllık ceza zamanaşımı süresinin dava tarihi itibariyle dolmadığı, davacının, kazaya karışan araçta yolcu olarak bulunduğunu iddia ettiği, davalı yanın ise aracı kullanan sürücünün tespit edilmesi gerektiğini savunduğu, bu nedenle kazaya karışan araç sürücüsünün tespitine yönelik inceleme yapılması gerektiği, Menderes Asliye Ceza Mahkemesi'nin 2019/128 esas, 2019/233 karar sayılı ilamı ile 1.26 promil alkollü olarak araç kullanan sanık ...'in (davacı) güvenli sürüş yeteneğini kaybettiği gerekçesi ile TCK'nın 179/3 maddesi delaleti ile 179/2, 62 maddeleri gereğince cezalandırılmasına karar verildiği, kararın 28/06/2019 tarihinde kesinleştiği, TBK'nın 74. maddesi gereğince ceza mahkemesinde verilen beraat kararı hukuk hakimini bağlamaz ise de hukuk hakiminin bu bağımsızlığının sınırsız olmayıp, ceza mahkemesinin maddi vakıaların belirlenmesine ilişkin mahkumiyet kararının hukuk hakimini bağlayıcı nitelikte olduğu, taraflar yönünden kesin delil niteliği taşıdığı, ceza mahkemesince verilecek
 mahkûmiyet kararı ve belirlenecek maddi vakıalar hukuk hâkimi yönünden bağlayıcı olmakla huzurdaki davacının kazaya kendi fiili neticesinde sebebiyet verdiği, kimsenin kendi kusuruna dayanarak hak talep edemeyeceği gerekçesi ile davanın reddine karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur. Davacı vekilinin istinaf nedenleri; ceza yargılamasında müvekkilinin aracı kullandığı kabul edilerek mahkumiyet kararı verilmiş ise de verilen kararın hukuk hakimini bağlamadığı, aracı dava dışı meçhul şahsın kullandığı ve aksine kanıt bulunmadığı, kazaya karışan aracın müvekkili tarafından kullanıldığının ispatlanamadığı, müvekkilinin kazadan sonra alkollü olduğunun tespit edildiği, yapılan soruşturma neticesinde araç kullananın kimliğinin belirlenemediği, ceza mahkemesince kusur ve sorumluluğa ilişkin kararının davaya dayanak yapılmasının hatalı olduğu hususlarına ilişkindir. Dava, trafik kazasına bağlı cismani zarar nedeniyle tazminat istemine ilişkindir.
 
@@ -132,6 +142,8 @@ Dosya içeriğine, hükmün dayandığı yasal ve hukuksal gerekçeye, delilleri
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/1643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081652500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -146,6 +158,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 9. HD 2024/1608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077618200)
+
 Poliçesi mevcut olup, işbu poliçe kapsamında manevi tazminat klozu da bulunmakta olduğundan, huzurdaki davanın müvekkili açısından reddine karar verilmesi gerektiğini belirterek istinaf yasa yoluna başvurmuştur.Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.İstanbul Anadolu 19. Asliye Ceza Mahkemesi 2018/5 Esas-2019/446 Karar sayılı dosya kapsamında ATK Trafik İhtisas Dairesi'den alınan bilirkişi raporunda; davalı sürücü ...'ın ın %100 kusurlu olduğu belirtilmiştir. Mahkemece yapılan yargılama sonucunda davalı sürücünün cezalandırılmasına karar verilmiş, kararın istinaf edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi'nin 2019/4683 Esas ve 2020/798 Karar sayılı ilamı esastan reddine karar verilerek kesinleşmiştir.Yargıtay’ın yerleşik uygulamasına ve öğretideki genel kabule göre, maddi olgunun tespitine ilişkin ceza mahkemesi kararı hukuk hakimini bağlar.
 Ceza mahkemesinde bir maddi olayın varlığı ya da yokluğu konusundaki kesinleşmiş kabule rağmen, aynı konunun hukuk mahkemesinde yeniden tartışılması olanaklı değildir. (HGK'nun 11/10/1989 gün ve E:1989/11-373, K:472; HGK'nun 27/04/2011 gün ve E:2011/17-50, K:2011/231 sayılı ilamları) 6098 sayılı Borçlar Kanunu 74. maddesi (818 sayılı BK'nın 53.m) gereğince hukuk hakimi kusurun mevcudiyetine ilişkin Ceza Mahkemesi kararı ile bağlı değil ise de Ceza Mahkemesinde kusurlu olduğu kabul edilerek hakkında mahkumiyet kararı verilen kimse Hukuk Mahkemesinde tamamen kusursuz kabul edilemez.
 
@@ -158,6 +172,8 @@ Davalılar zarara sebebiyet veren aracın işleteni ve sürücüsü olduğuna g�
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere: A-a-)Davalı .... Şti. vekili ile davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine …
 
 ## Sakarya BAM 3. HD 2024/1508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066846900)
 
 Davalı ... vekili cevap dilekçesinde; ...'nın Çayırova Belediyesi çalışanı olarak 23.07.2014 tarihinde ... Nakliyat Hay Seyahat Tur Otom Pet İnş. San ve Tıc Ltd Şti'ye ait ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2022/2146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844507400)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
 
 Dosya kapsamından, 06/01/2012 tarihinde davacının yönetimindeki ... plakalı motosiklet ile davalıya sigortalı ... plakalı otomobile çarpması sonucu davacının yaralandığı, dava öncesinde, davacı tarafından davalı ... şirketine başvurulması üzerine 14/07/2014 tarihinde ödeme yapıldığı, ancak ödemenin yetersiz olduğu iddiası ile işbu davanın açıldığı anlaşılmıştır. Eldeki davanın, dava şartı niteliğindeki dava yoluna gidilmeden önce sigorta şirketine yazılı başvuruda bulunması zorunluluğuna ilişkin 2918 sayılı KTK'nın 97. maddesinde değişiklik yapan 6704 sayılı Kanunun yürürlüğe girdiği 26/04/2016 tarihinden önce 14/12/2015 tarihinde açıldığının anlaşılması karşısında davalı vekilinin dava açılmadan önce müvekkili sigorta şirketine başvurulması gerektiğine ilişkin istinaf itirazı yerinde görülmemiştir.
@@ -55,6 +57,8 @@ Davalı vekilinin tüm istinaf nedenleri yerinde görülmediğinden istinaf iste
 
 ## İstanbul BAM 8. HD 2022/1099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799963900)
+
 Dava; trafik kazası sonucunda meydana gelen ölüm olayına dayanılarak açılmış destekten yoksun kalma tazminatı isteğine ilişkindir.
 
 Kaza tarihi itibariyle yürürlükte bulunun 2918 sayılı KTK'nın 14/04/2016 tarih ve 6704 sayılı Kanunun 5. maddesi ile değişik 97. maddesine göre; "zarar görenin, zorunlu mali sorumluluk sigortasında öngörülen sınırlar içinde dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerekir. Sigorta kuruluşunun başvuru tarihinden itibaren en geç 15 gün içerisinde başvuruyu yazılı olarak cevaplamaması veya verilen cevabın talebi karşılamadığına ilişkin uyuşmazlık olması halinde, zarar gören dava açabilir veya 5684 sayılı Kanun çerçevesinde tahkime başvurabilir." Söz konusu madde ile dava açmadan önce zorunlu mali sorumluluk sigorta şirketine başvuru yapılması dava şartı haline getirilmiştir. 14/05/2015 tarihli 29355 sayılı Resmi Gazetede yayınlanarak 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.2.maddesinin 3.paragrafı ile aynı genel şartların C.7.maddesi başlığı ile birlikte 02/08/2016 gün 29789 sayılı Resmi Gazetede yayınlanarak yürürlüğü giren düzenlemeyle değiştirilmiş ve genel şartların Ek 6.maddesinde de tazminat ödemesinde istenilecek belgelerin neler olduğu açıklanmıştır.
@@ -68,6 +72,8 @@ Sigortacının başvuru tarihinden itibaren en geç 15 gün içinde başvuruyu y
 HÜKÜM: Gerekçe uyarınca; 1-Davalı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KISMEN KABULÜ ile, İstanbul 12. Asliye Ticaret Mahkemesi'nin 09/04/2019 tarih ve 2018/44E. - 2019/315K. sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## Bursa BAM 13. HD 2022/892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809961300)
 
 Davacı vekili dilekçesinde, davalı ... nezdinde ve şahsına kayıtlı diğer davalı ...Ş adına poliçe ile sigortalı olan ... plakalı araca Bursa ili, Nilüfer ilçesinde 10/06/2018 tarihinde meydana gelen kaza sonucunda maddi hasar verdiğini, kazanın meydana gelmesinde Bursa 1.
 
@@ -86,6 +92,8 @@ AŞ vekilinin bu yoldaki istinaf sebebi yerinde değildir.
 
 ## İstanbul BAM 8. HD 2022/741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766180500)
+
 Dava konusu olayda davalı şirkete ZMMS poliçesi ile sigortalı ... plakalı aracın sürücüsü ...’nın % 100 (Yüzdeyüz) oranında asli ve tamamen kusurlu olduğu, davacıya ait araçtaki toplam hasar miktarının 10.907,01-TL. olduğu, davacıya ait araçtaki değer kaybının 2.762,17- TL olduğu, davacının davalılardan talep edebileceği toplam maddi zararının 13.669,18-TL olduğu, Davacının alacağına davalılardan ... Sigorta A.Ş. yönünden dava tarihinden itibaren, diğer davalılar yönünden ise kaza tarihinden itibaren yasal faiz talep edebileceği '', gerekçesiyle, Davanın kabulüne, dava ve ıslah dilekçesine göre; 13.669,18-TL tazminatın KDV dahil 10.907,01-TL hasar tazminatı ve 1.000,00-TL değer kaybı tazminatı olmak üzere toplam 11.907,00- TL tazminatın davalı ... Sigota AŞ den dava tarihinden ;davalılar ... Ticaret Ltd. Şti., ... dan kaza tarihi olan 11/02/2016 tarihinden itibaren işleyecek, ıslah edilen 1.762,17- TL değer kaybı tazminatının da ıslah tarihi olan 11/03/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, karar verilmiştir. Karara karşı davalı sigorta şirketi vekili ve davalı ...
 Ltd Şti vekili tarafından istinaf yasa yoluna başvurulmuştur. İstinaf nedenleri: davalı sigorta şirketi vekili; davacı tarafça müracaat şartının usulüne uygun şekilde yerine getirilmediğini, dosya kapsamında alınan kusur raporunun eksik ve denetime elverişsiz olduğunu, bilirkişi raporunda piyasa araştırması yapılmadan davacının beyanları doğrultusunda hasar belirlemesi yapıldığını, hasar miktarının fahiş olduğunu, değer kaybının teminat dışı olduğunu, değer kaybı belirlemesinde kıymet kazanma tenzili uygulanmadığını ve aracın daha önce kazası olup olmadığının değerlendirilmediğini belirterek kararın kaldırılmasını istemiştir. Davalı ... Ltd Şti vekili, davacı tarafça davalı sigorta şirketine başvuru şartı yerine getirilmeden dava açıldığını, bu nedenle davacı lehine yargılama gideri ve vekalet ücreti hükmedilmesinin hatalı olduğunu belirterek kararın kaldırılmasını istemiştir.
 
@@ -95,6 +103,8 @@ Ltd Şti vekili tarafından istinaf yasa yoluna başvurulmuştur. İstinaf neden
 HÜKÜM: Gerekçe uyarınca; 1-Usûl ve yasaya uygun olan ve başlıkta yazılı bulunan İstanbul 4. Asliye Ticaret Mahkemesi'nin 19/04/2019 tarih ve 2016/796 Esas, 2019/386 Karar sayılı kararına karşı davalı sigorta şirketi vekili ve davalı ... Ltd Şti vekilinin tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1.maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760114500)
 
 Olay tarihinde yürürlükte bulunan 2918 sayılı Karayolları Trafik Kanunun 97. maddesinde “Zarar gören, zorunlu mali sorumluluk sigortasında öngörülen sınırlar içinde doğrudan doğruya sigortacıya karşı talepte bulunabileceği gibi dava da açabilir” hükmü mevcut olup, zarar görene seçimlik bir hak tanınmış, dava açmadan önce sigorta şirketine başvurunun zorunlu olduğu belirtilmemiş olup, olay tarihinden sonra 26/04/2016 tarihinde yürürlüğe giren 6704 sayılı kanunun 5. maddesi ile yapılan değişiklik ile zarar görenlere dava açmadan önce sigorta şirketine başvuru yapılması dava şartı haline getirilmiştir.
 Davacı zarar gören tarafından her ne kadar kanun değişikliğinin yürürlüğe girmesinden sonra dava açılmış ise de, dava konusu olayda kazanın meydana geldiği tarihte yürürlükte olan lehe kanunun uygulanması gerektiğinden, Mahkemece işin esasına girilerek tarafların delilleri toplanıp sonucuna göre karar verilmesi gerekirken, dava şartı yokluğu nedeniyle davanın reddine karar verilmesi doğru olmadığına işaret edilmek suretiyle ilk derece mahkemesince verilen kararın kaldırılmasına karar verilmiş ve dairemizce verilen kaldırma gönderme kararından sonra yapılan yargılama sonucunda mahkemece iddia, savunma, toplanan deliller, bilirkişi raporları ve tüm dosya kapsamı gözetilerek;
@@ -127,6 +137,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 40. HD 2022/7 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721994000)
+
 Bununla birlikte Sosyal Güvenlik Kurumu, 6111 sayılı Kanun ile değiştirilen 2918 sayılı KTK'nin 98'inci maddesi kapsamında, tüm tedavi giderlerinden değil, yalnızca söz konusu madde kapsamında kalan tedavi giderlerinden sorumludur. Belgeye dayanmayan tedavi giderleri, 6111 sayılı Kanun kapsamında değildir. Belgeli olmayan tedavi giderlerinden SGK sorumlu olmayıp, ... ile araç işleteni ve sürücüsünün sorumluluğu devam etmektedir. Somut uyuşmazlık yukarıda açıklanan yasal düzenlemeler ışığında değerlendirildiğinde; ZMSS poliçesi bulunmayan ... plakalı otomobil sürücüsünün %100 kusuruyla neden olduğu kazada davalı ...'nın belgesiz tedavi gideri niteliğindeki geçici iş göremezlik tazminatı yönünden sorumluluğunun devam ettiğinin anlaşılması karşısında davalı vekilinin dilekçesinde ileri sürdüğü istinaf nedenleri yerinde görülmemiştir. Bir davada mahkemece öncelikle dava şartlarının inceleneceği ve bu konuda karar verileceği HMK'nin 138/1'inci maddesinde hükme bağlanmış; genel dava şartları aynı Kanunun 114/1'inci maddesinde tek tek sayılmış, bu maddenin 2'nci fıkrasında da diğer kanunlarda yer alan dava şartlarına ilişkin hükümlerin saklı olduğu belirtilmiştir.
 Öngörülen dava şartlarının bir bölümü nitelikleri gereği dava açıldıktan sonra giderilmesi olanağı bulunmayan; bir bölümü ise giderilebilecek nitelikteki dava şartlarıdır. HMK'nin 30'uncu maddesiyle yargılamanın makul süre içinde ve düzenli bir biçimde yürütülmesini, gereksiz gider yapılmamasını sağlamak bakımından "usul ekonomisi ilkesi" benimsenmiş, bu ilkeye uygunluğun sağlanması bakımından HMK'nin 115/2'nci maddesiyle dava şartı eksikliğinin giderilmesi olanaklıysa bunun tamamlanması için kesin süre verileceği belirtilmiştir. 2918 sayılı KTK'nin "Doğrudan Doğruya Talep ve Dava Hakkı" başlıklı 97'nci maddesinde “Zarar görenin, zorunlu mali sorumluluk sigortasında öngörülen sınırlar içinde dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerekir.
 
@@ -138,6 +150,8 @@ Diğer yandan ZMSS poliçesi bulunmayan ... plakalı otomobil sürücüsünün %
 KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davacı... vekilinin istinaf başvurusunun bu aşamada incelenmesine yer olmadığına, 2-Davalı ... vekili ile davacılar vekilinin istinaf başvurularının ayrı ayrı kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-a/4-6'ncı maddesi gereğince kaldırılmasına …
 
 ## İzmir BAM 20. HD 2022/6 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723393900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkiline ait ve ...'ın sevk ve idaresindeki ... plakalı araç, 15.04.2015 tarihinde ...'nun maliki ve ...'ın kullanıcısı olduğu ... plakalı aracın ...'ün maliki ve kullanıcısı olduğu ... plakalı aracına çarpması ve onunda kendisine çarpmasıyla maddi hasarlı trafik kazasına karıştıklarını ve kazada ... plakalı aracın kullanıcısı ...'ın asli kusurlu olduğunu, ... plakalı aracı 87890428 nolu poliçeyle ZMMS ile sigortalayan davalı ...
 
@@ -161,6 +175,8 @@ Davalı vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 27/11/2018 tarihli, 201
 
 ## İstanbul BAM 8. HD 2021/1828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705015200)
+
 2918 sayılı kanunun 14/04/2016 tarih ve 6704 sayılı kanunun 5. maddesi ile değişik 97.maddesi gereğince, dava açılmadan önce sigorta şirketine başvurunun dava şartı olduğu, davacı tarafından dava açılmadan önce sigorta şirketine başvuru yapılmadığı, bu anlamda davacının başvuru şartlarını yerine getirmediği gerekçesiyle davanın dava şartı yokluğu nedeniyle reddine karar verilmiş, karara karşı davacı vekilince süresi içinde istinaf yoluna başvurması üzerine BAM 8. Hukuk Dairesinin 14/02/2019 tarih ve 2017/1794 esas 2019/303 karar sayılı kararı ile; 26/04/2016 tarihinde yürürlüğe giren 6704 sayılı Kanunu'nun 5. maddesiyle değişik 97. maddesi ile zarar görenin, dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerektiği düzenlenmiş, aynı değişiklikle sigorta kuruluşunun başvuru tarihinden itibaren en geç 15 gün içinde başvuruyu yazılı olarak cevaplamaması veya verilen cevabın talebi karşılamadığına ilişkin uyuşmazlık olması hâlinde, zarar görenin dava açabileceği belirtilmiştir. Yapılan değişiklikle, zarar gören hak sahipleri ZMSS sigortacısına karşı artık doğrudan dava açamayacak olup yasa ile özel bir dava şartı getirilmiştir.
 Olayda, dava tarihi olan 29/07/2016 itibariyle 2918 sayılı KTK'nın 97. maddesinde yapılan değişiklik yürürlükte olup davacı tarafça dava tarihinden önce davalı sigorta şirketine başvuru yapılmadığı sabittir. Dava şartları, davanın esası hakkındaki yargılamanın devamı için gerekli olan şartlar olup, davanın açılabilmesi için değil, mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır. HMK'nın 115/2 maddesi uyarınca mahkeme dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı, dava şartı yokluğu sebebiyle usulden reddeder.
 
@@ -169,6 +185,8 @@ Olayda, dava tarihi olan 29/07/2016 itibariyle 2918 sayılı KTK'nın 97. maddes
 HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan İstanbul 18. Asliye Ticaret Mahkemesi'nin 07/04/2021 tarih ve 2019/104 E. - 2021/274 K. sayılı kararına davalı ... Sigorta A.Ş. vekili tarafından yapılan istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2021/1598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716682100)
 
 Davalı sigorta şirketi vekili cevap dilekçesinde özetle; Trafik sigortası kusurlu bir sürücünün bir üçüncü kişiye zarar vermesi halinde devreye girdiğini, kendi kusuru ile kendi ölümüne neden olan sürücünün yakınlarının destekten yoksun kalma tazminatı taleplerinin teminat dışında olduğunu, davaya konu talebin zamanaşımına uğradığını, kusur durumunun tespiti gerektiğini, tazminat hesaplamasının aktüer sıfatına sahip bilirkişiler tarafından ZMMS genel şartları çerçevesinde yapılması gerektiğini, kazazedenin müterafik kusuru nedeniyle indirim yapılması gerektiğini, müvekkil sigorta şirketi temerrüde düşmediğini, dava tarihinden itibaren taraflar açısından yasal faiz uygulanması gerektiğini, davanın reddinin gerektiğini, aleyhe hüküm kurulmaması halinde yargılama masrafları ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ettiği görülmüştür.
 

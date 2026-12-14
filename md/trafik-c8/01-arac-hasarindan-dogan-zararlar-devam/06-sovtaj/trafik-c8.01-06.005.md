@@ -134,6 +134,8 @@ Bu durumda, öncelikle davacıya ait motosikletin modelinin doğru şekilde tesp
 
 ## Adana BAM 3. HD 2026/844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198159500)
+
 Dava, meydana gelen maddi hasarlı trafik kazası sonucu açılmış olan değer kaybına ilişkindir.
 
 Mahkemece davanın kısmen kabulüne karar verilmiş olup karar davacı vekili tarafından istinaf edilmiştir.
@@ -147,6 +149,8 @@ Mahkemece aldırılan asıl rapor ile hükme esas alınan 05.01.2024 tarihli ek 
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2026/672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200496600)
 
 Davacı vekili dava dilekçesinde;
 21.06.2024 tarihinde davalı ... idaresindeki davalı sigorta şirketince kasko sigortası ile sigortalanmış 34 ... plakalı araç ile davacının idaresindeki 41 ... plakalı aracın sağ yan taraflarına vurması sonucu aracın yolun soluna savrulduğunu ve sol şeritte seyreden ... idaresindeki 41 ... plakalı aracın sağ ön kısmına çarptığını, kaza sonucu davacının aracında büyük hasar meydana geldiğini ve aracın hurdaya ayrıldığını, sonrasında tutulan kaza tespit tutanağında davalı sürücünün trafik kurallarına ihlal ettiğinin anlaşıldığını, davalı sürücünün zorunlu trafik sigortasına yapılan başvuru neticesinde davacının, araç sovtaj (hurda) bedeli için 236.000,00 TL, tazminat bedeli olarak da Koru Sigorta A.Ş.’den ZMSS teminat limiti olan 200.000,00 TL ödeme aldığını, sigorta şirketine yaptıkları başvurunu ile davacının bakiye zararı için 17.09.2024 tarihinde 20.000,00 TL ödeme yaptığını, ödenen miktarların gerçek zararı karşılamadığını belirterek davacının bakiye zararının tazmini için şimdilik belirsiz olmak üzere 1.000,00 TL'nin kaza tarihinden itibaren işleyecek yasal faizi ile davalılardan müteselsilen alınarak davacıya ödenmesine karar verilmesini talep etmiştir.
@@ -163,6 +167,8 @@ Dava, davalı sigorta şirketi tarafından Genişletilmiş Kasko Sigorta Poliçe
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı, mahkemece hükme esas alınan raporda belirlenen aracın rayiç değeri ile sovtaj değerinin piyasa koşullarına uygun bulunduğunu, davacının gerçek zararının Yargıtay güncel içtihatlarına göre belirlendiği, bilirkişi raporunda 4.7 numaralı bendinde belirtilen kaza tarihinin maddi hatadan kaynaklandığı, Motorlu Kara Taşıtları İhtiyari Mali Sorumluluk Sigortası Genel Şartları'nın Sigorta Teminatının Kapsamı başlıklı 1 inci maddesinde; bu tür sorumluluk sigortasını yapan sigortacının, zorunlu mali sorumluluk sigortası hadlerinin üzerinde kalan kısmını poliçede yazılı hadlere kadar temin etmekle yükümlü olduğunun belirtildiği, bu kapsamda davacıya yapılan ödemeler dikkate alındığında davacının bakiye zararının bulunmadığı anlaşıldığından davanın reddine karar verilmesi doğru bulunmuş davacı vekilinin istinaf sebepleri yerinde görülmemiştir.
 
 ## Ankara BAM 26. HD 2026/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201922300)
 
 Davacı vekili, 02.10.2023 tarihinde davalı sigorta şirketine ihtiyari mali sorumluluk sigortası ile sigortalı ... plakalı araç sürücüsünün tam kusurlu olarak davacıya ait ... plakalı araca çarpması sonucu meydana gelen trafik kazasında, davacıya ait aracın pert-total olup hasarlı haliyle 55.000,00 TL'ye satıldığını, davacıya ait araçta meydana gelen pert zararının giderilmesine yönelik olarak kazaya sebebiyet veren ... plaka sayılı aracın zorunlu mali mesuliyet sigortacısı ...
 
@@ -183,6 +189,8 @@ Bu durumda davacıya ait 1997 model ... marka aracın kaza tarihindeki hasarsız
 Davalı Sınırlı Sorumlu ... Sigorta Kooperatifi vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200717400)
 
 Davacı vekili dava dilekçesinde; 04.05.2023 tarihinde davalı sigorta şirketine zorunlu mali mesuliyet sigortası ile sigortalı olan aracın, davacıya ait araca çarparak maddi hasar verdiğini, ekspertiz raporuna göre davacının aracında 186.901,69 TL hasar ve 100.000,00 TL değer kaybı meydana geldiğini, ayrıca ekspertiz ücreti de ödediğini, zararlarından davalının sorumlu olduğunu, belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL değer kaybı tazminatı, 100,00 TL hasar tazminatı olmak üzere toplam 200,00 TL tazminat bedelinin kaza tarihinden itibaren işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili, 900,00 TL ekspertiz ücreti de dahil olmak üzere yargılama giderleri ve yasal vekalet ücretinin davalılar üzerinde bırakılmasına karar verilmesini istemiş, 11.01.2024 tarihli ıslah dilekçesi ile de hasar bedeline ilişkin talebini toplamda 120.000,00 TL olarak artırmıştır …
 

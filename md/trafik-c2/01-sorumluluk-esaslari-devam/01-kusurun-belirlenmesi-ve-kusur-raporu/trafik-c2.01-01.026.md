@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 3. HD 2026/991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200336600)
+
 Davalı ... vekili cevap dilekçesinde; davacının tüm talepleri zamanaşımına uğradığı, bu sebeple zamanaşımı itirazında bulunulduğu, somut olay ... İli sınırlarından gerçekleştiğinden yetkili mahkeme ...
 
 …
@@ -138,6 +140,8 @@ Adli Trafik Bilirkişi ... ve Hasar Bilirkişisi ........'ün mahkememize sunmu�
 Taraf vekillerinin istinaf başvurusunun açıklanan sebeplerle KABULÜ ile Yerel Mahkeme kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2026/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200080800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacının maddi tazminat talebinin kabulü ile, davacının 500,00 TL geçici iş göremezlik tazminatı ve 409.500,00-TL sürekli iş göremezlik tazminatı olmak üzere toplam 410.000,00 TL maddi tazminatın 1.000,00 TL'sinin temerrüt tarihi olan 23/07/2021 tarihinden, 409.000,00 TL'nin ıslah tarihi olan 31/05/2024 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 

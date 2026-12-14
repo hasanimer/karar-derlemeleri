@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/1743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181614900)
+
 Davalı ......
 
 …
@@ -34,6 +36,8 @@ bütün olarak değerlendirilmesi neticesinde tüm zarar kalemleri davalı sür�
 
 ## İstanbul BAM 12. HD 2025/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181876100)
+
 Fabrika yetkililerinin protokolleri ve yorumlarını içeren) tarafına sunulmayacağının söylendiği, araç serviste dağıtılmış bulunduğundan çalıştırılamadığı, "vites geçmiyor" şikayetinin olası sebeplerinin a) yağ kaçağı ve yağlama performansının iyi olmaması(araçta bakım eksikliği olmadığı, aracın hız ve tork ihtiyacına göre olması gereken vitesin belirlenmesi; sensörlerin ve ilgili eyleyicinin tahriki ile vites geçişini gerçekleştiren sağlayan konrolcüde ki elektronik donanım arızaları olduğu (2 nolu bakımda hız sensör değişiminin yapıldığı) üçüncü olası sebebin vites geçişini sağlayan kontrolcüdeki kartın fiziksel (donanım) arızası veya algoritmanın doğru veri analizi yapamaması olup servisin bu olasılığı değerlendirerek "şanzıman kontrolcüsünün" değiştirildiği, yapılan onarımların sonuç vermemesi üzerine "garanti kapsamında şanzımanın komple değişimine karar verildiği "yetkili servisin şanzımanın komple değiştirilmesi gerektiği "kararı verildiği, aracın yük ve yol koşullarına göre tekrarlayan bu arızaların elektrik tesisatı, soket bağlantısı, elektronik kart ve yazılım hatalarından kaynaklanmış olabileceği," vitese geçmiyor" şikayetinin; algılayıcılardan hız, sıcaklık, yük
 verilerinin hassas bir şekilde alınması ve bu verilere göre uygun vitese karar vererek, elektropnömatik tahrikli vites değiştirme mekanizması ile uygun vitese geçişi sağlayacak komutu oluşturan şanzıman kontrolcüsü yazılımından kaynaklana bileceği; arızalar arası gün, kilometre ve motor saat süreleri dikkate alındığında arızalar arası şikayet oluşana kadar geçen sürelerde planet dişli mekanizmasının uygun vites değişimi yaptığı, yani şanzıman fonksiyonunu kısmen yerine getirdiği ve çalıştığı için hem dişli hem eletronik donanımın son onarım tarihine kadar kalıcı sorunu olmadığı, bu uygun olmayan vites seçimlerinin de şanzımana ayrıca kalıcı zarar verebileceği "şanzımanın değişmesine rağmen arızanın devam etmesi halinde "aracın üretici tarafından incelenmesi gerektiği hususları bildirilmiştir.Raporun incelenmesinde henüz şanzıman değiştirilmeden aracın incelendiği anlaşılmaktadır.Yargılama sırasında alınan bilirkişi raporunda da aynı tesbitlere yer verilmekle birlikte; aracın vites geçişlerinin yol denemesi ile kontrol edildiği ,ancak vites geçişlerinde halen sorun bulunduğu, gaza basıldığında bazen vites geçişinin 1 den direk 5 e geçebildiği gibi, bazen de gaza basılsa dahi (devir
 yükseliyor ancak vites geçişi olmadığı görülmüştür.) vites geçişinin olmadığı, bu kapsamda aracın seyir halinde iken vites geçişi olmaması, zorunlu trafik akışı nedeni ile durdurulan aracın vites geçiş sorunu nedeni ile tekrar hareket ettirilemediği, hatta yokuş yukarı çıkarken tehlike arz ettiği, aracın vites geçiş sorununun süreklilik göstermesi aracın şanzımanının elektronik yazılımından kaynaklı imalat hatalı olacağı, ancak dava dışı Erdeğerler tarafından şanzımanın orjinali ile onarılmada komple değiştirilmiş olması durumunda aynı arızayı tekrar vermesinin teknik olarak mümkün olmadığı, dava konusu aracın şanzımanının satın alındığında ayıplı olduğu, ve kullanıcı hatasından bahsedilmesinin mümkün olmadığı, bu ayıbın kullanım sonrası ortaya çıkan ve üretimden kaynaklı bir arıza olduğu ve söz konusu ayıbın trafikte seyir halinde emniyetsiz/yaralanma/ölüme neden olabilecek sonuçlar doğurabileceği, gizli ayıplı mal olarak değerlendirilmesi gerektiğini, araçtaki vites geçiş sorununun komple şanzıman değişimi yapılmasına rağmen çözülemediği, dava konusu araçtaki vites geçiş sorununun şanzıman değişimi yapılmasına rağmen halen sorunun devam ettiği dikkate alındığında onarımının
@@ -44,6 +48,8 @@ mümkün olmadığı, aracın serviste geçirdiği sürede taleple bağlı kalı
 Davalılar vekillerinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/1577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186098500)
 
 Davacı vekili dava dilekçesinde özetle; 01.04.2022 tarihinde, davacı kuruma ait ... plakalı otobüsün, davalıya ait rögar kapağının üzerinden geçerken kapağın yerinden çıkması sonucu hasar gördüğünü, hasarın davalının rögar kapağının yapım veya bakımındaki eksikliğinden kaynaklandığını, kaza sonrasında düzenlenen raporda zararın 32.258,40 TL olduğunun belirlendiğini ileri sürerek şimdilik 32.258,40 TL maddi tazminatın kaza tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiştir.
 

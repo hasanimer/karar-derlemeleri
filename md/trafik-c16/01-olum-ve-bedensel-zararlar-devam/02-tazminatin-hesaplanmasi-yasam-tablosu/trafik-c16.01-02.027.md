@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2025/406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130489600)
+
 Davacı vekili dava dilekçesinde; 07/05/2016 tarihinde davalı sigorta şirketine ZMSS poliçesi ile sigortalı aracın, davacının kullandığı araca çarpması sonucu gerçekleşen trafik kazasında davacının yaralanarak malul kaldığını, zararın karşılanması için sigorta şirketine başvuru yapıldığını, bir kısım ödeme alındığını ancak zararlarının tamamen karşılanmadığını belirterek ve fazlaya ilişkin haklarını saklı tutarak şimdilik; geçici işgücü kaybı için 30,00 TL, kalıcı işgücü kaybı için 30,00 TL, tedavi gideri 20,00 TL ve bakım-bakıcı gideri için 20,00 TL olmak üzere toplam 100,00 TL’nin kaza tarihinden, aksi halde davalı yanın kısmi ödeme tarihinden itibaren avans faizi ile birlikte tahsiline karar verilmesini talep etmiş, talep artırım dilekçesi ile geçici işgöremezlik tazminatı talebini 33.147,80-TL, daimi işgöremezlik tazminatı talebini 62.633,30-TL geçici bakıcı gideri tazminatı talebini 3.705,75-TL, SGK tarafından karşılanmayan tedavi gideri talebini ise 9.216,82-TL olarak artırmış, BAM kaldırma kararı sonrası davacı vekili tarafından sunulan 02.05.2024 tarihli ıslah dilekçesi ile dava değeri daimi işgöremezlik tazminatı için 284.467,85-TL olarak artırılmıştır.
 
 Davalı vekili cevap dilekçesinde; kazaya karışan aracın davalı şirket nezdinde kaza tarihini kapsar şekilde sigortalı olduğunu, sorumluluklarının sigortalının kusuru ve poliçe limiti ile sınırlı olduğunu, maluliyet ve kusur tespitinin Adli Tıp Kurumunca yapılması gerektiğini, davalı şirketin davacıya 23/03/2017 tarihinde 25.532,15 TL ödeme yaptığını belirterek, davanın reddine karar verilmesini talep etmiştir.
@@ -43,6 +45,8 @@ yapılan ödemelerin güncellenerek hesaplanan tazminattan düşülmesinde bir i
 
 ## Sakarya BAM 3. HD 2025/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120203000)
+
 Davacı vekili dava dilekçesinde; davalı ...'un 05.02.2014 tarihinde yönetimindeki ... plakalı araçla, geçiş üstünlüğü ve dikkat kurallarına uymamasından dolayı davacının kullandığı motosiklete çarparak davacının yaralanmasına, güç kaybına, uzun süre çalışamamasına ve maluliyetine neden olduğunu, Kocaeli 8. Asliye Ceza Mahkemesinin 2015/144 Esas 2015/726 Karar sayılı dosyasında ...'a taksirle yaralama suçundan ceza verildiğini belirterek, 10.000,00 TL maddi, 100.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine karar verilmesini talep etmiştir.
 
 …
@@ -59,6 +63,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 düzenlendiği, karar tarihine en yakın veriler ve asgari ücretteki artış da dikkate alınarak hesaplamanın asgari ücret üzerinden yapıldığı,kazaya karışan aracın davalı ...'e ait olduğu tereddüte yer bırakmayacak şekilde belirlenemediğinden davalı malik ve aracın zorunlu trafik sigortacı bakımından davanın pasif husumet yokluğundan reddine karar verilmesi dairemizce uygun bulunmuş. haksız fiil niteliğindeki eylemin gerçekleştiği yer ve zaman, gerçekleşme biçimi ve sonuçları, yaralanmanın mahiyeti, kusur durumu, olayların gelişimi, tarafların sosyal ve ekonomik durumu ile manevi tazminat takdirine ilişkin diğer ilkeler de nazara alındığında dairemizce yerel mahkeme tarafından hükmedilen manevi tazminat miktarının da olaya uygun olduğu değerlendirildiğinden taraf vekillerinin istinaf sebepleri yerinde görülmemiştir.
 
 ## Ankara BAM 26. HD 2025/392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133650800)
 
 Davacı vekili dava dilekçesinde özetle; 23.01.2018 tarihinde, davalı şirkete zorunlu mali sorumluluk sigorta poliçesi ile sigortalı aracın, yaya konumundaki davacıya çarparak yaralanmasına ve malul kalmasına neden olduğunu belirterek belirsiz alacak davası olarak 400,00 TL geçici iş gücü kaybı, 100,00 TL geçici bakıcı gideri, 5.500,00 TL sürekli iş gücü kaybı tazminatının temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesi ile maddi tazminat tutarını geçici ve sürekli iş gücü kaybı tazminatı için 294.162,00 TL’ye yükseltmiştir.
 
@@ -82,6 +88,8 @@ Mahkemece hükme esas alınan bilirkişi raporunda Yargıtay tarafından kabul e
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu’nun 353/1.b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133220100)
 
 Davacı vekili, 17.06.2020 tarihinde davalı ... adına kayıtlı, davalı sürücü ... idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı dolmuşun, kırmızı ışıkta beklemekte olan davacı idaresindeki motosiklete çarpması sonucunda meydana gelen kazada davacının ağır şekilde yaralandığını, ceza yargılamasında alınan Adli Tıp Kurumu raporunda davalı sürücünün %100 oranında kusurlu olduğunun belirtildiğini, davacının ayağını eskisi gibi kullanamadığını, 3-4 ay boyunca iş göremezlik raporu aldığını ve aylarca çalışamadığını, davacının kaza tarihinde asgari ücretin %20 üzerinde gelirle çalıştığını, kaza nedeniyle manevi olarak zarar gördüğünü, davanın 6100 sayılı HMK’nin 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL maddi tazminatın tüm davalılardan olay tarihinden itibaren işleyecek avans faizi ile birlikte müştereken ve müteselsilen tahsiline, 70.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalı araç sahibi ve sürücüden müştereken ve müteselsilen tahsiline karar verilmesini istemiş, yargılama sırasında sürekli iş
 göremezlik tazminatı talebini 198.657,87 TL, geçici iş göremezlik tazminatı talebini 2.950,27 TL ve bakıcı gideri talebini 686,70 TL olarak artırmıştır.
@@ -118,6 +126,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 9. HD 2025/361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128141500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -130,6 +140,8 @@ Davadan önce parayı alan ve bu dönem zarfında parayı kullanan davacının s
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128115300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -147,6 +159,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 40. HD 2025/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143735400)
+
 Hukuk Dairesinin güncel kararları gereğince tazminat hesaplarında bakiye ömrün belirlenmesinde TRH 2010 tablosu uygulanacak, bilinmeyen (işleyecek) devre bakımından da progresif rant formülü kullanılarak tazminatın hesaplanması gerekecektir.Somut olayda ilk derece mahkemesince karara dayanak yapılan 19/06/2019 tarihli bilirkişi raporunda; bakiye ömrün belirlenmesinde TRH 2010 yaşam tablosu ve %1,8 teknik faiz uygulanarak yapılan hesaplamada destekten yoksun kalma zararının davacı ... için 51.824,38 TL, davacı ... için 51.067,46 TL olduğu, davalı sigorta şirketi tarafından 31/05/2018 tarihinde davacı ... için 28.231,36 TL, davacı ... için 27.689,81 TL ödeme yaptığı, davacılara yapılan ödemeler, ödeme tarihinden rapor tarihine kadar işlemiş faiziyle güncellenerek hesaplanan destek zararlarından düşülmek suretiyle davacıların nihai ve gerçek maddi zararlarının ... için 20.919,94 TL, ...' için 20.755,84 TL olduğu tespit edilmiştir.Öncelikle Yargıtay'ın güncel kararları gereğince karara dayanak yapılan bilirkişi raporunda bakiye ömrün belirlenmesinde TRH 2010 yaşam tablosunun kullanılmasında isabetsizlik bulunmamaktadır.Davacı tarafça 19/06/2019 tarihli bilirkişi raporuna süresinde
 itiraz edilmiş ise de hesaplamanın 1,8 teknik faize göre yapılmasına ilişkin itiraz edilmemiştir.Bu durumda bilirkişi raporundaki hesaplama bakımından davalı lehine usuli kazanılmış hak oluştuğundan davacılar vekilinin bu yöne ilişkin istinaf itirazı yerinde görülmemiştir.Cenaze ve defin giderine ilişkin istinaf itirazı yönünden ise 16/11/2020 tarihli bilirkişi ek raporu dosya içeriğine uygun olup mahkemece yazılı şekilde karar verilmesinde isabetsizlik bulunmamaktadır.2-Davalı vekilinin istinaf itirazlarının incelenmesi;Davalı tarafça dava tarihinden (20/04/2018) sonra 31/05/2018 tarihinde davacı ... için 28.231,36 TL, davacı ... için 27.689,81 TL olmak üzere toplam 55.921 TL ödeme yapıldığı, hasar dosyası içinde yer alan ve davacılar vekili adına imzalanan "Protokol-İbraname/Makbuz" başlıklı belgenin incelenmesinde; davacıların destek ...'in ölümü nedeniyle sadece yapılan kısmi ödeme ile sınırlı kalmak kaydıyla ve fazlaya ilişkin talep ve dava hakları saklı kalmak suretiyle, yapılan kısmi ödemeye ilişkin olarak gayrikabili rücu sona erdiğini kabul ve beyan ettiği anlaşılmıştır.Davalı tarafından yapılan ödemenin destek zararlarından mahsup edilmek suretiyle yapılan hesaplamada
 usul ve yasaya aykırılık bulunmamaktadır.Kolluk tarafından düzenlenen trafik kazası tespit tutanağında motosiklet sürücüsü desteğin koruyucu tertibat olarak kask takıp takmadığına ilişkin bölümün "tespit edilemedi" biçiminde işaretlendiği, dosya kapsamında desteğin müterafik kusurlu olduğuna dair herhangi bir bilgi ve belge bulunmadığından müterafik kusura; destek araçta yolcu değil, sürücü olduğundan hatır taşımasına yönelik itirazlar yerinde görülmemiştir.
@@ -154,6 +168,8 @@ usul ve yasaya aykırılık bulunmamaktadır.Kolluk tarafından düzenlenen traf
 KARAR:Gerekçesi yukarıda açıklandığı üzere;1-Davacılar vekili ve davalı vekilinin istinaf başvurularının HMK'nin 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 9. HD 2025/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127946100)
 
 Davalı ... Şirketi tarafından yapılan başvuru üzerine davacılara kısmi ödeme yapıldığı, dosya kapsamına ibraname sunulmadığı görülmüştür. Bu doğrultuda taraflar arasında imzalanan ibraname bulunmadığından, KTK'nın 111.maddesi kapsamında ortada anlaşma olmadığından dava tarihinden önce yapılan ödeme ile ödeme tarihi itibariyle yapılması gereken ödeme arasında orantısızlık bulunup bulunmadığının araştırılmasına gerek yoktur. Bakiye alacak yönünden usulünce verilmiş ibraname bulunmadığı için Yargıtay yerleşmiş içtihatlarına uygun şekilde önceden yapılan ödeme makbuz hükmünde kabul edilerek dava tarihinden önceki ödeme rapor tarihine kadar güncellenerek tazminattan mahsup edilmesinde isabetsizlik bulunmamaktadır. (Yargıtay 17. Hukuk Dairesinin 2015/14406 E.2018/8459 K.sayılı kararı) Anayasa Mahkemesinin26/07/2023 tarih, 2023/43 Esas ve 2023/141 Karar sayılı ile CMK'nın 253/19 fıkrasının 5. cümlesi olan "Uzlaşmanın sağlanması halinde, soruşturma konusu suç nedeniyle tazminat davası açılamaz" hükmünün iptali nedeniyle uzlaşma sağlansa bile tazminat davası açılabileceğinden davalı vekilinin istinaf talebi yerinde görülmemiştir.Yargıtay 4.
 Hukuk Dairesinin güncel kararları gereğince Yargıtay Daireleri arasında tazminat hesabında birliğin sağlanması açısından ve yine bu tablonun ülkemize özgü ve güncel verileri içerdiği göz önüne alınarak davacılar için TRH 2010 Tablosu'na göre muhtemel bakiye ömür süresinin belirlenmesi, % 1,8 teknik faiz uygulanmadan ve işleyecek devre bakımından "progresif rant" formülü kullanılarak tazminat hesaplaması gerekmektedir (Yargıtay 4. Hukuk Dairesinin 2023/585 E.- 2023/8309 K., 2021/3033 E- 2021/1560 K. sayılı kararları).Yargıtay 17. Hukuk Dairesinin kabul görmüş pay esasına göre "çocuksuz durumda destek, desteğin gelirini eşi ile ortak paylaşacağı varsayımına dayalı olarak, gelirden desteğin %50 ve eşin %50 pay alacağı kabul edildiği; Çocukların eş ile birlikte destek payı alacağı durumda ise destek gelirden eşi ile birlikte 2’şer pay alırken çocuklara birer pay verileceği, yine eş, çocuklar ile ana babanın pay alacağı durumlarda desteğe 2 pay, eşe 2 pay, çocukların her birine 1’er pay, ana ve babaya 1’er pay ayrılarak böylece gelirin tamamının dağıtılacağı esasına dayalı olduğu;

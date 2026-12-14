@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/1690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958918700)
+
 Bilirkişi raporunda iki farklı hesaplama yapıldığı, mahkeme tarafından ödemenin bugünkü değerinin hükme esas alınmasının hatalı olduğu, hükme esas alınan bilirkişi raporunda, müvekkili tarafından yapılan ödemenin yeterli olup olmadığı değerlendirilirken müterafik kusur indirimi düşülmediğinden hatalı hesaplama yapıldığı, davacı ...’ın ödeme tarihindeki verilere göre maddi zararının 52.127,61-TL, davacı ...’ın ödeme tarihindeki verilere göre maddi zararının 44.900,35-TL olarak hesaplandığı, daha sonrasında müvekkili sigorta şirketi tarafından yapılan ödemenin düşüldüğü ve ödemenin yetersiz olduğu kanaatine varıldığı, ancak buradaki bakiye farkın mahkemenin de aynı kanaatte olduğu üzere %20 müterafik kusur indiriminden kaynaklandığı, davacı ... için ödeme tarihindeki verilere göre maddi zarar 52.127,61-TL - %20 müterafik kusur indirimi (10.425,40-TL) = 41.702,21-TL olup müvekkili sigorta şirketi tarafından 13.12.2020 tarihinde ... için 43.188,00-TL ödendiği dikkate alındığında ödemenin yeterli hatta fazla olduğu, aynı şekilde davacı ... için ödeme tarihindeki verilere göre maddi zararı 44.900,35-TL - %20 müterafik kusur indirimi (8.980,07-TL) = 35.920,08-TL olup müvekkili sigorta
 şirketi tarafından 13.12.2020 tarihinde ... için 38.170,00-TL ödendiği dikkate alındığında ödemenin yeterli hatta fazla olduğu, bu nedenle davanın reddi gerekirken kabulüne karar verilmesinin hatalı olduğu, bizzat avukat tarafından ibra edildikten sonra bakiye destek tazminatı iddiası ile yeniden müvekkili şirket aleyhine dava açılmasının da yersiz olduğu, ölenin müterafik kusurunun sabit olduğu, hatır taşıması ile ilgili indirim yapılması gerektiği, müvekkili sigorta şirketinin başvurudan itibaren sulh görüşmelerine başlamış olup süresi içerisinde temerrüde düşmeden 13.12.2018 tarihinde ödemeyi gerçekleştirdiği, 05.10.2018 tarihinden itibaren yasal faize hükmedilmesinin hatalı olduğu, ayrıca müvekkili sigorta şirketi temerrüte düşmediğinden aleyhine yargılama giderine de hükmedilmemesi gerekirken hükmedilmesinin hatalı olduğu, hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan ölüm nedeniyle destekten yoksun kalma maddi tazminatı istemine ilişkindir.
 
@@ -34,6 +36,8 @@ hükmedilmesinin, ayrıca davalı aleyhine yargılama giderine hükmedilmesinin 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Bakırköy 2. Asliye Ticaret Mahkemesi'nin 19/06/2020 tarih ve 2018/1239 Esas 2020/328 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 maddesi gereğince esastan reddine …
 
 ## Ankara BAM 21. HD 2023/1636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967869300)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, 2918 sayılı KTK.nun Madde 13. maddesinde aynen “Karayolunun yapımı, bakımı, işletilmesi ile görevli ve sorumlu bütün kuruluşlar, karayolu yapısını, trafik güvenliğini sağlayacak durumda bulundurmakla yükümlüdür," denilmek suretiyle zikredilen kurumlar arasında davalı kurumun olmayıp, yol yapım vc bakımından sorumlu Belediyenin sorumlu olduğu. Kazanın davalı İdareye ait rögar kapağından kaynaklanmış olsa bile 2918 sayılı KTK'na göre davalı İdarenin sorumluluğunun olmadığından bahisle davanın reddini istemiştir.
 
@@ -63,6 +67,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 8. HD 2023/1626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950092900)
+
 İhtisas maluliyet raporunda başvuru sahibinin bakıcıya ihtiyacı olup olmadığı konusunda bir tespit yapılmadığı halde, dosya kapsamında alınan 24/05/2019 tarihli aktüer raporunda davacının 9 aylık iyileşme süresinin 1/3 yani 3 ay kadar bakıcıya ihtiyacı olduğu kabul edilmek suretiyle yapılan hesaba göre tespit edilen 2.281,50-TL bakıcı giderinden %20 oranında hatır taşıması indirimi yapılarak yazılı şekilde karar verilmiştir.Halbuki, dava konusu trafik kazasında oluşan maluliyet nedeniyle davacının bakıcıya ihtiyacı olup olmadığı ve bakıcıya ihtiyacı olduğu tespit edilir ise ihtiyaç duyulan sürenin ne kadar olduğunun belirlenmesi için maluliyet raporunu düzenleyen ATK 3. İhtisas Kurulu'ndan, davacının maluliyeti ile ilgili bakıcıya ihtiyacı olup olmadığı, ihtiyaç var ise süresi hususunda rapor alınması gerekirken yazılı şekilde eksik araştırma ve inceleme ile hüküm kurulması da doğru görülmemiştir. ( Yargıtay 4. HD'nin 2021/11461 Esas, 2022/5232 Karar sayılı ilamı)(4)Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde sözkonusu olan müterafik kusur, 6098 sayılı TBK md. 52'de düzenlenmiştir.
 Mağdurun kusurunun zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması sözkonusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılmasını da gerektirebilir.Somut olayda; davalı taraf davacının kask, dzilik ve koruyucu kıyafet giymemesi nedeniyle müterafik kusur indirimi yapılması gerektiğini savunmuş; yerel mahkemece davacının maluliyetine sebep olan arazların kask kullanılmamış olmasıyla igisi bulunmadığı gerekçesiyle müterafik kusur indirimi yapılmamıştır. Davacının kaza sonucunda oluşan yaralanmasının sağ tıbia diafiz fraktürü olduğu görülmektedir.Açıklanan vakıalar karşısında yerel mahkemece;
 
@@ -72,6 +78,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Yukarıda açıklanan nedenlerle, 
 
 ## Kayseri BAM 3. HD 2023/1619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938375700)
+
 Davalı ... vekili cevap dilekçesinden özetle; davanın zaman aşımı nedeniyle usulden reddi gerektiğini, davada davacının zararı ile olay arasındaki nedensellik bağının baştan araştırılması ve kusur derecesinin buna göre belirlenmesi gerektiğini, davaya konu trafik kazasının, davacının hız kurallarına uymayışından kaynaklandığını, 36 m fren izi olduğunu, davacının kendi kusurunun sebebiyet verdiğini, iş makinesi operatörünün herhangi bir kural ihlalinin olmadığını, dolayısı ile müvekkili idare yönünden husumet yokluğu nedeniyle davanın reddi gerektiğini, manevi tazminatın haksız fiile sebep olan araç sürücüsünden talep edilebileceğini, müvekkili açısından husumet yokluğu nedeniyle reddi gerektiğini, iş bu davanın müvekkili idare yönünden husumet yokluğu nedeniyle reddine, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
 
 …
@@ -79,6 +87,8 @@ Davalı ... vekili cevap dilekçesinden özetle; davanın zaman aşımı nedeniy
 Müterafik kusur açısından yapılan değerlendirmede; davacının kaza sırasında emniyet kemeri takmadığı kaza tespit tutanağı ile sabittir. Davacının kaza nedeniyle yaralanması yalnız el bölgesinde olmayıp 21/06/2019 tarihli trafik kazası sonucu akciğer kontüzyonu, alveoler hemoraji de meydana geldiğinden emniyet kemeri takmaması ile zarar arasında nedensellik bağı olduğu açıktır. Bu nedenle davacı vekilinin aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
 
 ## İstanbul BAM 8. HD 2023/1547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943159100)
 
 Derneği' nin emsal ücret yazı cevabı doğrultusunda yapılan hesaplamaya göre davacının maluliyet tazminatının 67.514,98 olduğunun tespit edildiği, davacının kask takmamış olması nedeniyle hesaplanan tazminattan müterafık kusur indirimi yapılması talep edilmiş ise de İstanbul 11. Asliye Ceza Mahkemesinin 2016/228 esas sayılı dava dosyasının incelenmesinde; davacının, olay sırasında kask taktığını beyan ettiği, sanık ... müdafiinin kaskın kazadan sonra da sağlam olması nedeniyle kaza sırasında kaskın takılmamış olduğunu ileri sürdüğü, kaza tutanağı ve dosya kapsamından, kaza mahalinde bulunan kaskın kaza sırasında takılı olmadığına ilişkin bir veri bulunmadığından; müterafık kusur indirimi yapılmadığı, davacının toplam 67.514,98-TL maddi tazminat talep etme hakkı bulunduğu, davalı ...nın, ... Yönetmeliği'nin 9/1-b maddesi uyarınca oluşan zarardan sorumlu olduğu anlaşılmakla, davanın kısmen kabulüne, davadan önce davalıya başvuruda bulunularak davalının temerrüde düşürüldüğüne ilişkin belge sunulmadığından, faiz başlangıcının dava tarihi olarak kabul edilmesine karar verilmiştir." gerekçesi ile;
 Davanın kısmen kabulü ile, 67.514,98-TL nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, verilen karara karşı davalı vekili ile dava ihbar olunan vekili tarafından istinaf yasa yoluna başvurulmuştur. Davalı ... vekilinin istinaf sebepleri; Kaza tarihi 06.12.2015 olup, 01.06.2015 tarihinde yürürlüğe giren trafik sigortası genel şartları gereğince, dava açmadan önce ilgili sigorta kuruluşuna başvuru yapılması gerekirken başvuru yapılmadan açılan davanın, dava şartı yokluğundan reddi gerekirken kabulüne karar verilmesinin hatalı olduğu, davacının daimi maluliyet durumunun tespiti adına ATK 3.
@@ -92,6 +102,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı vekilinin istinaf başvur
 
 ## İstanbul BAM 40. HD 2023/1443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975214100)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
 …
@@ -102,6 +114,8 @@ Karayolları Trafik Yönetmeliği'nin 150/2-b maddesi düzenlemesine göre vefat
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/1384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951677600)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -123,6 +137,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar ..., ... ve ..
 
 ## İstanbul BAM 40. HD 2023/1344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975243800)
+
 Dava, kasko poliçesi kapsamında güvence altına alınan riziko bedelinden kaynaklı alacağın tahsiline ilişkindir.
 
 …
@@ -135,6 +151,8 @@ Olaya ilişin 12/04/2019 tarihli makina mühendisi- trafik kazaları uzmanı ve 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/1339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981548000)
 
 İş Makina AŞ.'nin sahibi olduğu, davalı ticari şirketlere kiralanan ...seri numaralı ekskavatörün hava alanı pisti dolgu alanından kontrolsüz dönüş yaparak çarpması neticesinde maddi hasarlı trafik kazasına sebebiyet verdiği, kasko poliçe kapsamında ödenen bedelin tahsili için yapılan takibe itiraz üzerine açılmış itirazın iptali isteminin takip borçlusu davalı ticari işletmelere açıldığı anlaşılmıştır. Davacı vekilinin istinaf sebepleri yönünden; Davalı ... İş ... İş. Mak. İmalat Pazarlama ve Satış A.Ş ile diğer davalı İGA Havalimanları İnşaatı Adi Ortaklığı Ticari İşletmesi arasında kazaya karışan ... seri numaralı ekskavatörün uzun süreli kiralanmasına ilişkin 3. Kişileri bağlayıcı sözleşme yapıldığı, kiracı İGA Havalimanları İnşaatı Adi Ortaklığı Ticari İşletmesinin kiracı işleten konumunda bulunduğu, davalı ... İş ... A.Ş'nin araç sahibi olarak sorumluluğunun bulunmadığı anlaşılmakla, hakkında husumet nedeniyle verilen ret kararının doğru olduğu, redde göre hükmedilen vekalet ücretinin ve yargılama giderinin davacıdan tahsiline karar verilmesinde isabetsizlik bulunmadığı anlaşılmaktadır.
 Davalılar vekilinin istinaf sebepleri yönünden;Davalılar vekili istinaf dilekçelerinde aracın ZMSS ve kasko poliçesi bulunduğunu, bu nedenle davacı kasko sigortacısının yaptığı ödemeyi öncelikle ZMS sigortacısından talep etmesi gerektiğini belirtmiştir. Davacının rücu talebine dayanak olan trafik kazasının meydana geldiği tarih 01/10/2017; davacının sigortalısına ödeme yaparak onun haklarına halef olduğu ve dolayısıyla rücu hakkının doğduğu tarih de 11/12/2017'dir. Bu durumda yürürlük tarihi 01/04/2013 olan 2013 Kasko Sigortası Genel Şartları'nın B.4.4.3 maddesinin somut olayda uygulanması gerekmektedir. (Yargıtay 17. HD 2015/9080 E. 2016/3878 K. Sayılı kararı) Mahkemece, davacının rücu hakkının doğumuna yol açan kaza tarihi ve sigortalısına ödeme yaparak rücu hakkını kazandığı 2017 yılında geçerli olan KSGŞ'nın B.4.4.3 maddesindeki düzenlemenin "Sigorta şirketi ödediği tazminat tutarınca sigortalıya halef olur. Sigorta şirketi ödediği tutar için rücu talebini, sigorta limitleri dahilinde, öncelikle ilgili risk için teminat sunan sigorta şirketine yöneltir.

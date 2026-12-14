@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2022/875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759941700)
+
 Bu itibarla gerek ölen desteğin, gerekse destek alacaklısı davacılar ... ve ...'ın bakiye ömürlerinin TRH-2010 yaşam tablosuna göre PMF-1931 yaşam tablosunda daha kısa olduğu ve buna göre hesaplanacak tazminatın da fazla olacağının anlaşılması karşısında, davalı ... AŞ vekilinin hükme karşı bu nedene dayalı olarak istinaf kanun yoluna başvurmakta hukuki yararı bulunmamaktadır. Diğer yandan, KTK'nin 90'ıncı maddesinde yer alan "bu Kanun çerçevesinde hazırlanan genel şartlarda öngörülen usul ve esaslara tabidir" bölümündeki "bu Kanun çerçevesinde hazırlanan genel şartlarda" ibaresi, Anayasa Mahkemesinin 7/7/2020 gün ve 2019/40 (E) - 2020/40 (K) sayılı kararıyla, Anayasa'ya aykırı olduğu gerekçesiyle iptaline karar verilmiştir. Bu nedenle; işgücü kaybı tazminatı hesabında, eldeki davaya konu trafik kazasının meydana geldiği tarih itibarıyla yeni ZMSS Genel Şartları ekindeki cetvellerin kullanılması olanağı bulunmadığından ve %1,8 teknik faiz uygulaması da anılan cetvellerle getirildiğinden artık uygulanması mümkün değildir. Bu nedenle, tazminat hesaplamasının, %1,8 teknik faiz uygulanarak yapılması gerektiğine ilişkin istinaf nedeni de yerinde görülmemiştir.
 
 …
@@ -29,6 +31,8 @@ Bu itibarla gerek ölen desteğin, gerekse destek alacaklısı davacılar ... ve
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davacılar ..., ..., ... ve ... vekili ile davalı ... AŞ vekilinin istinaf başvurularının ayrı ayrı kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararı ile 6/9/2021 tarihli tavzih kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Adana BAM 3. HD 2022/856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747670600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın reddine karar verildiği görüldü.
 
@@ -47,6 +51,8 @@ Otomobil sürücüsü ...'ın, otomobilin hasarı sağ ön çamurluk kısmından
 
 ## İstanbul BAM 40. HD 2022/800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765865300)
+
 Davaya konu olan kaza tarihi, 01/06/2015 tarihinde yürürlüğe giren trafik sigortası genel şartlarından önceki bir tarih olup, yeni trafik sigortası genel şartlarında öngörülen değer kaybı hesabına ilişkin formülasyona göre hesaplama yapılması usulen mümkün bulunmamaktadır. Kaza tarihindeki mevzuat boşluğunu dolduran Yargıtay içtihatlarına göre, değer kaybı zararı belirlenirken (varsa aracın önceki hasarları da gözetilerek) kaza tarihi itibariyle serbest piyasa koşullarına göre hasarsız haldeki 2. el değerinin belirlenmesi ve aracın tamir edilmesinden sonra, aracın yaşı, hasar miktarı ve hasarlı kısımların özelliği dikkate alındığında yine serbest piyasa koşullarında 2.el değerinde ne kadarlık bir azalma olacağı belirlenerek değer kaybının tespiti gerekmektedir.
 (Yargıtay 17 Hukuk Dairesinin 2016/18770 Esas 2017/7829 Karar sayılı kararı ve benzer nitelikteki kararları) İlk derece mahkemesince dosyaya kazandırılan 28/05/2016 tarihli bilirkişi raporunda, davaya konu aracın çok lüks sınıfta olması nedeniyle 2. el satışında aracın onarım görmüş olmasının olumsuz olarak değerlendirileceği ve bu hususun değer kaybına sebebiyet vereceği gerekçesiyle değer kaybı bedelinin 10.000,00 TL olarak belirlendiği, işbu rapora yönelik itiraz üzerine dava öncesinde alınan delil tespit raporuyla işbu rapor arasındaki çelişkinin giderilmesi için alınan 15/05/2017 tarihli raporda, değer kaybı bedelinin 11.000,00 TL olarak hesaplandığı, işbu rapora yönelik itiraz üzerine alınan 03/05/2019 tarihli ek raporda ise, trafik sigortası genel şartlarında öngörülen formüle göre yapılan hesaplamada değer kaybı bedelinin 3.937,51 TL;
 
@@ -58,6 +64,8 @@ KARAR: Yukarıda açıklanan gerekçe ile; 1-6100 sayılı Hukuk Muhakemeleri Ka
 
 ## İstanbul BAM 9. HD 2022/797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759920900)
+
 Dosya kapsamından 07.06.2013 tarihinde davacıya ait ... plakalı aracı taşıyan davalı sürücü ... sevk ve idaresindeki, davalı sigorta şirketine ZMMS sigortalı ... plakalı kurtarıcının seyahat halindeyken önündeki aracın kırmızı ışıkta durması sonucu ani olarak durması ile kasasında taşımakta olduğu ... plakalı aracın, iyi sabitlenmediği için bağlı olduğu yerden kurtularak kurtarıcının demirlerine çarpması sonucu, ... plakalı araçta hasar meydana geldiği, açılan dava ile değer kaybı talep edildiği anlaşılmıştır. İlk Derece Mahkemesince davalı sigorta şirketi yönünden zamanaşımı definin reddine karar verilmiş olup bu husus davacı lehine olduğu kaldı ki kazanın 07/06/2013 tarihinde meydana geldiği ve dava tarihinin ise 01/06/2015 olduğu ve buna göre 2918 sayılı Yasanın 109. Maddesinde düzenlenen 2 yıllık zamanaşımı süresinin dolmadığının anlaşılmasına göre davalı sigorta vekilinin zamanaşımı definin reddine karar verilmesinde isabetsizlik bulunmamaktadır.
 Poliçe tarihinde yürürlükte bulunan Zorunlu Mali Sorumluluk Sigortası Genel Şartları sigortanın kapsamını düzenleyen A.1. maddesi “Araca bağlı olarak çekilmekte olan römork veya yarı römorkların (hafif römorklar dahil) veya çekilen bir aracın sebebiyet vereceği zararlar çekicinin sigortası kapsamındadır” hükmünü, teminat dışında kalan halleri düzenleyen A.3-g bendi “İşletenin aracına veya bu araç vasıtasıyla çekilen römorklara ve yarı römorklara veya çekilen araçlara gelecek zararlar nedeniyle ileri sürülecek talepler” hükmünü içermektedir. Anlaşılacağı üzere çekilen araçlara gelecek zararlar nedeniyle ileri sürülecek taleplerin trafik poliçesi kapsamındaki rizikolardan olmadığı başka bir ifadeyle teminat kapsamına dahil edilmediğinin anlaşılmasına göre davalı sigorta şirketinin ZMMS poliçesi kapsamında sorumluluğu doğmayacağından aleyhine açılan davanın reddine karar verilmesinde isabetsizlik görülmemiştir. İlk Derece Mahkemesince alınan ilk bilirkişi raporunda kaza ve poliçe tarihi 2013 olduğu halde 01/06/2015 tarihinde yürürlüğe giren ZMMS Genel Şartlarında düzenlenen formül yöntemi esas alınarak değer kaybının belirlendiği görülmektir.
 
@@ -67,6 +75,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758963600)
 
 Dava, ölümlü trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -81,6 +91,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin yuka
 
 ## Adana BAM 3. HD 2022/716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740286500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kısmen kabulü ile ... hesabı yönünden dava tarihi itibariyle işleyecek yasal faiziyle beraber 54.133,20 TL tazminatın davalıdan alınarak davacıya verilmesine, ... Sigorta yönünden feragat nedeniyle reddine karar verilmiştir.
 
 …
@@ -90,6 +102,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin yuka
 Bu madde hükümüne göre davacının trafik kazası nedeni ile tazminat davası açmadan önce sigorta şirketine yazılı olarak başvuru zorunluluğu bulunmaktadır. Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartlarının Tazminat ve giderlerin ödenmesi başlıklı B2 maddesinde davacının tazminat davası açmadan önce kaza veya zararın tespit edilebilmesi için gerekli olan belgeler ile sigorta şirketine başvurması halinde sigorta şirketinin ödeme yapacağı düzenlenmiştir. Bu genel şartların ekinde yer alan ve başvuru sırasında sigorta şirketine sunulması gereken belgeler arasında davalı ... hesabı tarafından eksik olduğu bildirilen makbuz-ibranamenin yer almadığı, davacılar tarafından davanın açılmasından önce davalı ... Hesabı'na usulüne uygun olarak başvuru yapıldığı, ancak davalı kurum tarafından herhangi bir ödeme yapılmadığı anlaşılmakla davalı vekilinin bu yöndeki istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 ## Ankara BAM 35. HD 2022/678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848250300)
 
 Davacı vekili dava dilekçesinde; davacıya çarparak yaralanmasına neden olan ... plakalı aracın kaza tarihi itibariyle her hangi bir sigorta şirketi nezdinde ZMMS poliçesi ile teminatı olmadığından güvence hesabı yönetmeliğinin 9/1-b maddesi gereğince olay nedeniyle davacının kırık oluşacak şekilde yaralanmasından dolayı geçici ve kalıcı işgöremezliğe maruz kaldığını, bakıcıya ihtiyacı olduğunu, dava konusu kaza sebebiyle Ankara 12.
 
@@ -140,6 +154,8 @@ Davacılar vekilinin istinaf nedenleri yerinde görülmediğinden 6100 Sayılı 
 
 ## İstanbul BAM 40. HD 2022/641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765084800)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -172,6 +188,8 @@ Dava; yaralanmalı trafik kazası sebebiyle geçici, sürekli iş göremezlik, f
 Trafik kazası, 03/08/2013 tarihinde gerçekleşmiş olup,Dayanak poliçenin düzenleme tarihi 22/03/2013 olup Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın yürürlük tarihi (01/06/20105) ve 2918 sayılı yasanın 6704 sayılı yasa ile değişik 90. Maddesinin yürürlük tarihi (26/04/2016 )dikkate alındığında davalı ... Vekilinin buna yönelik istinafı itirazı yerinde görülmemiştir.
 
 ## İstanbul BAM 8. HD 2022/541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749689500)
 
 Dava, trafik kazasına bağlı ölüm olayı nedeniyle destekten yoksun kalma maddi tazminatı ile cenaze ve defin giderleri istemine ilişkindir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/1234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985751900)
+
 4\.
 
 …
@@ -47,6 +49,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784787500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin işleteni, davalının trafik sigortacısı olan araçta yolcu konumunda olan desteğin 13.11.2008 tarihinde meydana gelen tek taraflı trafik kazasında vefat ettiğini, ... Asliye Hukuk Mahkemesinin 2009/628 E., 2011/771 K. sayılı dosyasında fazlaya ilişkin haklarını saklı tutarak davalı şirket aleyhine açılan destekten yoksun kalma davasının kabulüne karar verildiğini, kararın Yargıtay incelemesinden geçerek kesinleştiğini ileri sürerek 44.255,94TL destekten yoksun kalma tazminatının 11.02.2009 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -63,6 +67,8 @@ Bu nedenle mahkemece somut olayda BK 44. maddesi gereğince tazminattan uygun or
 Yukarıda III-A. maddesinde açıklanan nedenlerle davacı vekilinin; III-B. maddesinde açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77508300)
 
 Söz konusu maddeye göre, Bağ-Kur’un rücu hakkının doğabilmesi için öncelikle 3. kişinin yani sigortalı dışında kalan bir başka kişinin suç sayılır hareketinin mevcut olması ve bu sebeple sigortalıya Kurumca yardım yapılması gerekir. Dava konusu olayda sigortalı kendi kullandığı araçla, kazaya sebep olarak hayatını kaybettiğine göre, kazanın oluşumunda 3. kişinin doğrudan doğruya etkisi söz konusu bulunmamakta, araç işleteni olan davalının sorumluluğu ise münhasıran sürücü belgesi bulunmayan sigortalıya aracını vermekten kaynaklanmakta olup, dayanağı 2918 sayılı Karayolları Trafik Kanununun 36. maddesidir.
 
@@ -93,6 +99,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 4. HD 2025/1594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174387600)
+
 Davacı vekili dava dilekçesinde; 02.08.2020 tarihinde davalının zorunlu trafik sigortacısı olduğu aracın davacının sevk ve idaresindeki motosiklete çarptığını ve müvekkilinin yaralanmasına neden olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL sürekli iş göremezlik tazminatının davalıdan tahsilini talep etmiş, talep artırım dilekçesi ile talebini 229.406,79 TL'ye yükseltmiştir.
 
 …
@@ -111,6 +119,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı vekilinin, (3) num
 
 ## Yargıtay 4. HD 2023/13578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117503600)
+
 Davacı dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 09.06.2017 tarihinde karıştığı tek taraflı kazadan dolayı yolcu olan davacının yaralandığını ve maluliyetinin oluştuğunu belirterek, şimdilik 100 TL sürekli iş göremezlik tazminatının olay tarihinden avans faizi ile beraber davalıdan tahsilini talep etmiş; bedel artırım dilekçesi ile talebini 143.366,00 TL 'ye yükseltmiştir.
 
 …
@@ -126,6 +136,8 @@ Somut olayda; davalıya sigortalı araçta yolcu konumunda bulunan davacının t
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/8045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055931400)
 
 Davacı vekili dava dilekçesinde; davacının trafik sigortacısı olduğu davalıya ait aracın çift taraflı trafik kazasına karıştığını, sigortalı araç sürücüsünün yeterli ehliyeti bulunmadan sigortalı aracı kullandığını ve üçüncü kişilere zarar verdiğini, bu nedenle üçüncü kişilere yapılan ödemenin rücuen tahsili için davalı alehine Bursa 16. İcra Müdürlüğü'nün 2021/4127 E. sayılı icra dosyası ve Bursa 16. İcra Müdürlüğü'nün 2021/4826 E. sayılı icra dosyası ile icra takibi başlattıklarını, davalının haksız yere takiplere itiraz ettiğini belirterek icra dosyalarına yapılan itirazların iptali ile %20 icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -143,6 +155,8 @@ Davaya konu olayda; talebin, sorumluluk sigortası türü olan zorunlu mali soru
 
 ## Yargıtay 4. HD 2023/7908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000119500)
+
 Davacılar vekili dava dilekçesinde; zorunlu trafik sigortası olmayan aracın 17.10.2020 tarihinde karıştığı tek taraflı kazadan dolayı davacıların kızı olan yolcu desteğin vefat ettiğini, davacıların destekten yoksun kaldığını, yapılan ödemenin yeterli olmadığını belirterek fazlaya ilişkin hakları saklı kalmak üzere davacı ... için 2000 TL, ... için 3050 TL destekten yoksun kalma tazminatının 08.01.2021 tarihinden avans faizi ile beraber davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesi ile talebini davacı ... için 85.528,05 TL'ye, ... için 123.076,95 TL'ye yükseltmiştir.
 
 …
@@ -158,6 +172,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/5198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999825000)
 
 Davacı vekili dava dilekçesinde; 30.06.2016 tarihinde meydana gelen trafik kazasında davacıya ait aracın yayaya çarpması sonucu, kaza sonrası olay yerine gelen yayanın akrabaları tarafından davalı tarafından kasko sigorta poliçesi ile teminat altına alınan araca zarar verildiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 65.000,00 TL'nin davalıdan tahsilini talep etmiştir.
 
@@ -175,6 +191,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz baş
 
 ## Yargıtay 4. HD 2023/725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981706200)
+
 Davacı vekili dava dilekçesinde; 24.01.2015 tarihinde davalının sigortalısı olduğu müvekkili şirkete trafik (...) sigortalı aracın, ehliyetsiz destek Okan Demir idaresinde iken meydana gelen çift taraflı trafik kazası sonucu hak sahiplerine 120.432,49 TL destekten yoksun kalma tazminatı ödendiğini belirterek, bu miktarın ödeme tarihinden itibaren reeskont avans faizi ile davalıdan tahsilini talep etmiştir.
 
 …
@@ -190,6 +208,8 @@ Destek sürücünün, davalı sigortalının izni dışında motosikleti kulland
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 17. HD 2021/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657092300)
 
 Davalı İstanbul Valiliği İl Özel İdaresi vekili, kazaya karışan aracın ... adına kayıtlı olduğunu, aracın hiçbir zaman müvekkiline devredilmediğini ve demirbaşında yer almadığını beyanla davanın husumetten ve esastan reddini savunmuştur.
 
@@ -207,9 +227,13 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle dava ihbar olunan ... 
 
 ## Yargıtay 5. HD 2020/9631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659783400)
+
 Davacı; zorunlu mali sorumluluk sigorta şirketi olup, işbu davada kendi akidi olan davalıya sigorta sözleşmesine aykırı şekilde aracın ehliyetsiz kullandırılması nedeni ile ödemek zorunda kaldığı sigorta tazminatını nedeniyle rücu etmektedir. Sigorta hukuku 6102 sayılı Türk Ticaret Kanunu'nun 6. kitabında 1401 ve devamı maddelerinde, zorunlu sorumluluk sigortası ise 1483 ve devamı maddelerinde düzenlenmiştir. Türk Ticaret Kanunu'nda düzenlenen hususlardan olması nedeniyle de dava, TTK 4/1-a maddesi gereğince mutlak ticari davadır.
 
 ## Yargıtay 17. HD 2019/11349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578406400)
 
 Davacı vekili, davalıya ait olup şirketleri nezdinde trafik sigortalı aracın ehliyetsiz sürücü sevk ve idaresindeyken yaptığı kazada ölen 3. kişinin hak sahiplerine 72.332,00 TL. destekten yoksun kalma tazminatı ödediklerini, aracın ehliyetsiz kullanımı nedeniyle davalıya rücu haklarının doğduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 72.332,00 TL'nin ödeme tarihi olan 03.02.2012'den işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -224,6 +248,8 @@ Açıklanan vakıalar karşısında mahkemece; davacı trafik sigortacısının 
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine …
 
 ## Yargıtay 22. HD 2019/8347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507361300)
 
 Davacı vekili, davalı Türkiye Belediyeler ve Genel Hizmetler İşçileri Sendikası Genel Disiplin Kurulu’nun 30 Eylül 2016 tarih ve 10 no’lu kararı ile sendika ... Çevre Şube Başkanı ...’in yapılacak ilk genel kurula kadar görevden geçici ihraç edilmesine ilişkin kararının iptaline karar verilmesini talep etmiştir.Davalı Cevabının Özeti:
 
@@ -243,6 +269,8 @@ Genel Disiplin Kurulu aldığı her türlü kararı ilgililere ve sendika yönet
 işçi ücretleri ve yemek bedellerinden 14/06/2014 tarihinden itibaren indirim yapılması öngörülmüştür. Bununla birlikte söz konusu eyleme istinaden disiplin cezası ise eylemin üzerinden 2 yılı aşkın bir süre geçtikten sonra olmak üzere 30/09/2016 tarihinde verilmiştir. Sendika disiplin kurulunca, eylem tarihinden itibaren makul süre geçtikten sonra verilen disiplin cezasının hukuka uygun olduğu kabul edilemez. Ayrıca sendika disiplin kurulunca davacının yetkisi olmadığı halde protokol imzaladığının disiplin cezasına konu edilmesine göre, yetkisiz şekilde imzalanan toplu iş sözleşmesine ek protokol hükümlerinin de geçersiz kabul edilmesi gerektiği gözetildiğinde, davacı hakkında ihdas olunan geçici ihraç cezasının hukuka aykırı olduğu sonucuna ulaşılmaktadır.Bu açıklamalar karşısında, İlk Derece Mahkemesince davanın kabulü ile dava konusu disiplin cezasının iptaline karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi ve bu karara karşı yapılan istinaf başvurusunun esastan reddi kararı hatalı olup bozmayı gerektirmiştir.Sonuç:Temyiz olunan Bölge Adliye Mahkemesi kararının ortadan kaldırılarak İlk Derece Mahkemesi kararının yukarıda yazılı sebeplerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/4925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543915100)
 
 Davalı vekili davanın reddi gerektiğini savunmuştur.
 

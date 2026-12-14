@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2023/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887101200)
+
 Davacı vekili dava dilekçesi ile; müvekkili sigorta şirketine ... nolu Motorlu Kara Taşıtları Zorunlu Mali Sorumluluk Sigorta Poliçesi ile sigortalı olan davalıya ait ... plakalı aracın Adana, Kozan Hacıbeyli Mahallesinde takla atmak suretiyle tek taraflı kazaya karıştığını, kaza neticesinde kapalı kamyonet kasasında bulunan yedi kişinin yaralandığını, davalıya ait aracın sürücüsünün kazada % 100 kusurlu olduğunu, müvekkili şirket tarafından kazada yaralanan ... ... için 84.301,66.TL maluliyet tazminatı ödendiğini, müvekkili sigorta şirketine zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı aracın kapalı kasa kamyonet olduğunu, kapalı kasa kamyonetlerde yolcu taşımacılığın yasak olduğunu, kaza anında yolcu taşımacılığı yapmanın yasak olduğu araçta yolcular yaralandığından Zorunlu Mali Mesuliyet Sigortası Genel Şartlarının B.
 
 …
@@ -39,6 +41,8 @@ ilk derece mahkemesince dava konusu aracın yolcu taşıma ruhsatının olup olm
 
 ## İstanbul BAM 9. HD 2023/132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863622000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -54,6 +58,8 @@ Hukuk Dairesinin 15/066/2022 tarih, 2021/11367 E. ve 2022/8878 K. sayılı karar
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile davalılar ... Sigorta A.Ş. ve ... Tic.A.Ş. vekillerinin ayrı ayrı istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/43 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866024000)
 
 Davacı vekili dava dilekçesinde özetle; 09.04.2015 tarihinde, davalılardan ... Sigorta A.Ş.’ye zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı çekicinin okul önündeki yaya geçidi üzerine parketmesi sonucu anılan aracın yanından seyir halinde bulunan davalı ... Sigorta A.Ş.’ye zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı aracın yaya geçidinden geçmekte olan davacı küçük ...’ye çarparak yaralanmasına ve malul kalmasına neden olduğunu, davadan önceki başvuru üzerine davalı ...
 
@@ -82,6 +88,8 @@ Davalı ... Sigorta A.Ş. vekili ve ... Sigorta Şirketi vekilinin istinaf başv
 
 ## Ankara BAM 26. HD 2022/2455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849785500)
+
 Davacı vekili dava dilekçesinde; 17/09/2016 tarihinde meydana gelen trafik kazasında yaya konumunda olan davacı ...'in yaralandığını, davacıya çarparak yaralanmasına sebebiyet veren aracın davalıya trafik sigortalı olduğunu, kazaya ilişkin olarak Sorgun Cumhuriyet Savcılığınca soruşturma başlatıldığını beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 2.500,0-TL sürekli, 1.000,00-TL geçici iş göremezlik tazminatı ile 500,00-TL bakıcı gideri olmak üzere şimdilik toplam 4.000,00-TL'nin 14/09/2016 kaza tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı taraf, usulüne uygun tebliğe rağmen süresi içerisinde cevap sunmamıştır.
@@ -100,6 +108,8 @@ Davacının yaralanma durumu, uygulanan tedaviler, davacının maluliyetine dair
 Davacı vekilinin istinaf başvurusunun kabulü ile; Ankara 1.Asliye Ticaret Mahkemesi’nin 20.03.2018 tarih,2015/57 esas-2018/233 karar sayılı kararının, HMK.nın 353/1.a.6 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2022/2360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845282600)
 
 Davacı vekili dava dilekçesinde;07/08/2017 tarihinde davalıya trafik sigortalı aracın, yaya davacıya çarparak yaralanmasına sebebiyet verdiğini belirterek şimdilik sürekli işgöremezlik için 100,00-TL ve geçici işgöremezlik için 50,00-TL olmak üzere 150,00-TL tazminatın temerrüt tarihinden itibaren davalıdan tahsilini talep etmiştir.
 
@@ -123,6 +133,8 @@ Davacı... vekili ile davalı ... Aş vekilinin istinaf talebinin 6100 Sayılı 
 
 ## İstanbul BAM 9. HD 2022/2359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849004500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -135,6 +147,8 @@ Mahkemece alınan kusur bilirkişi raporunda, "Olayın oluş şekli, tanık beya
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2022/2300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843083800)
 
 Davacı vekili dava dilekçesinde; 02.01.2016 tarihinde, dava dışı sürücü ...'in sevk ve idaresindeki araç ile seyir halinde bulunduğu esnada, aynı bulvar üzerinde yaya geçidinden yaya olarak karşıdan karşıya geçmekte olan davacıya çarpması sonucu meydana gelen trafik kazasında davacının ağır şekilde yaralandığını, işgöremezliğe maruz kaldığını, sürekli bakım ihtiyacı ve dolayısıyla bakıcı gideri ihtiyacı doğduğunu, trafik kazasına kusuru ile sebebiyet veren aracın Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigorta Poliçesi uyarınca davalı... Sigorta A.Ş.’nin teminatı kapsamında olduğunu, bakıcı gideri/yardımcı kişi tazminatı için gerekli bilgi, belge ve evraklarla birlikte davalı... Sigorta A.Ş.’ye başvuruda bulunulduğunu, dilekçe ve eklerinin 05.09.2016 tarihinde...
 
@@ -191,6 +205,8 @@ Davalı idarenin kazaya karışan diğer davalı ... yönetimindeki aracın traf
 maluliyetinin olmadığı, 1 haftada iyileşeceğinin hükme esas alınan maluliyete ilişkin rapordan anlaşılmıştır.
 
 ## Ankara BAM 26. HD 2022/2154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830070900)
 
 Davacı vekili dava dilekçesinde: davacının yolcu olarak içinde bulunduğu, kuzeni ...'in sevk ve idaresindeki aracın 22/10/2016 tarihinde kazaya karıştığını, kaza neticesinde yaralanma ve maddi hasar meydana geldiğini, araç sürücüsü ...'in KTK’nın 51.maddesine göre kural ihlalinde bulunduğunun Trafik Kaza Tespit Tutanağında belirtildiğini, kaza sonrasında davacının ambulans ile Ankara Numune Eğitim ve Araştırma Hastanesine götürüldüğünü ve başında çok sayıda kesi ve kanama göğüste ağrı ve nefes darlığı şikayeti ile ilk müdahalesinin burada yapıldığını, kaza nedeni ile %15 oranında sürekli engel halinin bulunduğunun tespit edildiğini, sigorta şirketi tarafından düzenlenen poliçenin 22/12/2015 - 22/12/2016 tarihleri arasında geçerli olup kazanın gerçekleşmiş olduğu 22/10/2016 tarihini kapsadığını, maddi kayıpların telafisini teminen davalı sigorta şirketine 29/05/2017 tarihli istem yazısı gönderildiğini fakat davalı sigorta şirketi tarafından 30 gün geçmiş olmasına rağmen yazılı cevap verilmediğini ve hatta şifahi olarak yapılan telefon görüşmesinde dosyanın açılmadığının belirtildiğini, davacının 22/10/2016 kaza tarihinden bu yana tedavi ve iyileşme süreci nedeniyle çalışamadığını,
 22 yaşında olup...

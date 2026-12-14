@@ -54,6 +54,8 @@ H Ü K Ü M:Yukarıda açıklanan nedenlerle, Davalının istinaf başvurusunun 
 
 ## İstanbul BAM 9. HD 2022/1111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781913900)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -87,6 +89,8 @@ raporu ile de davacının aracında 9.864,76 TL hasar tespiti yapıldığı, dav
 Davalı .... şirketi vekilinin istinaf başvurusu yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkrası (b-1) bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782658700)
 
 Davalı Adem Kısa, davanın reddini istemiştir.
 
@@ -127,6 +131,8 @@ Davalı Ekol Lojistik A.Ş. vekilinin istinaf talebinin KABULÜ ile Bursa 1. Asl
 
 ## İstanbul BAM 4. HD 2022/967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743477100)
+
 …
 
 : İstinaf sebepleri ile bağlı kalınarak yapılan incelemede; Dava; araç değer kaybı nedeniyle maddi tazminat davasıdır. ... Sigorta tarafından yapılan ödeme araç onarım ve işçilik bedellerine ilişkin olup dosyada değer kaybı nedeniyle davalı ya da ... Sigorta A.Ş. tarafından yapılan bir ödeme tespit edilmemiştir. ... Sigorta A.Ş. dava konusu zarardan poliçe teminatı kapsamında davalı ile birlikte müteselsilen sorumludur.(TBK madde 61)Ancak davalı ile aralarında zorunlu dava arkadaşlığı bulunmamaktadır. Müteselsil borçlu olan sigorta şirketine davanın zorunlu dava arkadaşı olarak ihbar edilmiş olması halinde hakkında hüküm kurulması mümkün değildir.Zira hüküm taraflar hakkında verilir. (HMK madde 69) Bu nedenle davalı vekilinin ... Sigorta A.Ş. hakkında hüküm kurulmasına yönelik istinaf istemi doğru değildir.
@@ -136,6 +142,8 @@ Davalı Ekol Lojistik A.Ş. vekilinin istinaf talebinin KABULÜ ile Bursa 1. Asl
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 27/02/2020 tarih, 2018/892 Esas- 2020/201 Karar sayılı kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun HMK 353/1/b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782643800)
 
 İlk derece mahkemesince yapılan yargılama neticesinde; toplanan tüm delillere, iddia, savunma ve dosya kapsamına göre; davacı tarafından 24.11.2019 tarihinde meydana gelen maddi hasarlı trafik kazasından kaynaklanan ... plakalı araçta meydana gelen değer kaybının tahsili için davalılar aleyhine açılan tazminat davasında, davalılar tarafından sunulan cevap dilekçelerinde ayrı ayrı zamanaşımı itirazında bulunulduğu, 2918 Sayılı KTK'nın 109.maddesinde “Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrar” hükmüne yer verildiği, davaya konu trafik kazasının 24.11.2019 tarihinde meydana geldiği ve 2 yıllık zamanaşımı süresi dolduktan sonra davacı tarafından 25.11.2021 tarihinde arabulucuya başvuruda bulunulduğu, bu suretle yasal iki yıllık zamanaşımı süresinin geçtiği görüşünden hareketle; davanın zaman aşımı nedeniyle reddine karar verilmiş, verilen karara karşı davacı vekili tarafından yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf başvuru nedenleri;
 İlk derece mahkemesince zamanaşımını durduran arabulucuya başvuru tarihinin yanlış belirlendiği, davacı ... adına Av. ... tarafından başvuru formunda da belirtildiği üzere, Avukat Portal Başvurusunun 24/11/2021 günü saat 23:25'te yapıldığı, vekaleten 24.11.2021 tarihinde yapılan arabuluculuk başvurusunun yasal zamanaşımı süresi içerisinde olduğu, arabuluculuk sürecinin tamamlandığı aynı gün eldeki davanın açıldığı, hal böyle olunca da zamanaşımı süresi içerisinde arabuluculuğa başvurulup dava açıldığı, bu nedenle de mahkemenin kararının hatalı olduğu, hususlarına ilişkindir. İstinaf edenin sıfatı, istinaf nedenleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme neticesinde; Eldeki dava; maddi hasarlı trafik kazasından kaynaklanan ... plakalı araçta meydana gelen değer kaybı bedelinin davalılardan tahsili istemine ilişkindir.
@@ -148,6 +156,8 @@ Az yukarıda açıklanan yasal hükümlerin göz önüne alınması suretiyle ya
 K A R A R/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf isteminin yukarıda açıklanan nedenlerle KABULÜ ile istinaf incelemesine konu ve başlıkta yazılı ilk derece mahkemesi kararının HMK'nın 353/1-a/4. maddesi hükmü gereğince kaldırılmasına …
 
 ## Bursa BAM 13. HD 2022/906 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809950800)
 
 Davacı vekili 16/03/2020 tarihli ıslah dilekçesi ve 16/10/2020 tarihli ıslah açıklama dilekçesi ile bilirkişi raporu doğrultusunda 10.000,00 TL olan maddi tazminat taleplerini 4.300,00 TL arttırarak toplam 14.300,00 TL'nin kaza tarihinden itibaren işleyecek faizi ile birlikte davalılardan müştereken ve müteselsilen (davalı sigortanın poliçe limiti ile sınırlı olmak kaydıyla ve 09/12/2016 temerrüt tarihinden itibaren işleyecek faizi ile birlikte ) tahsiline karar verilmesini talep etmiştir.
 
@@ -184,6 +194,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. ma
 
 ## Ankara BAM 21. HD 2022/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784506900)
+
 Davacı vekili dava dilekçesinde özetle; davacı şirkete ait aracın 27.02.2015-27.02.2016 tarihleri arasını kapsayan kasko poliçesi ile davalı ... tarafından sigortalandığını, aracın davacı şirket çalışanının sevk ve idaresinde iken 15.04.2015 tarihinde saat 23.00 sıralarında Gölbaşı-Samsun istikametinde müvekkili şirkete ait aracın önünde seyrederken bariyerlerin arasından aniden U dönüşü yapan plakası bilinmeyen tırın trafik kazasına yol açtığını, kaza sebebiyle hasarlanan araç sebebiyle kasko poliçesi kapsamında uğranılan hasar bedeli ve değer kaybının ödenmesi talep edilmesine rağmen davalı ... şirketinin gönderilen ihtarnameye cevap vermediğini iddia ederek 13.000,00 TL tazminatın kaza tarihinden itibaren işleyecek reeoskont faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -201,6 +213,8 @@ Bankası lehine dain-mürtehin kaydının 30/05/2016 tarihinde kaldırıldığı
 Ankara 3. Asliye Ticaret Mahkemesi'nce verilen 25.02.2020 tarihli ve 2019/421 Esas-2020/114 Karar sayılı Kararının HMK'nın 353/1-b-2. Maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2022/813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747078800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin maliki olduğu 2011 model ... marka ... plakalı aracı ile karşı tarafın trafik poliçesini ürettiği ... plakalı araç arasında kaza olduğunu, kaza akabinde yaptırılan tespit ile müvekkilinin aracının piyasa değerinin 29.000,00-TL, hurda değerinin ise 7.000,00-TL olarak belirlendiğini, davalıya başvuru yapılmasına rağmen herhangi bir ödeme yapmadığını, davalıya 19/03/2018 tarihinde tebliğ yapıldığını ve 04/04/2018 tarihinde temerrüde düştüğünü ileri sürerek fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 15.000,00-TL’nin temerrüt tarihinden itibaren işleyecek avans faizi ve Kahramankazan Sulh Hukuk Mahkemesi 2018/6 D. İş. dosyasının masrafları ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 

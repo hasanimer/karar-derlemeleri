@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879208900)
+
 Somut olayda kazanın oluş şekli, kazanın olduğu saat, desteğin seyrettiği yolun tünel çıkışı olması, davalı araç sürücüsünün tarafından tünel çıkışına, sol şeride ve park yapılmaz levhasının tam olarak bulunduğu noktaya park ettiği hususları ve tüm raporlarda da aynı şekilde tespit edildiği üzere sadece hızlı olduğu gözetildiğinde desteğe izafe edilen kusur oranı fazla olup, meydana gelen olayda desteğe izafe edilecek kusur oranı en fazla %30’dur. Buna göre mahkemece desteğin kusur oranı %30 olarak, davalı araç sürücüsünün kusur oranı da %70 olarak kabul edilerek sonucuna göre karar verilmek üzere hükmün bozulmasına karar verilmesi gerektiği" gerekçesiyle, dairemizin yukarıda özetlenen kararının bozulmasına karar verilmiş, dosyanın dairemize iade edilmesi üzerine duruşma açılarak taraflara Yargıtay bozma ilamı ekli, duruşma günü ve saatini bildirir meşruhatlı duruşma davetiyesi gönderilmiştir.Davalı ...
 Sigorta A.Ş vekili, usulüne uygun davetiyeye rağmen duruşmaya katılmamıştır.Davacılar vekili 14/03/2023 tarihinde yapılan duruşmaya katılarak, Yargıtay bozma ilamına uyulmasını ve bozma doğrultusunda işlem ve yargılama yapılmasını talep ettiklerini bildirmiş; duruşmaya katılan diğer davalılar vekili ise, bozma ilamına katılmadıklarını beyanla, dosyada mevcut bilirkişi raporu doğrultusunda karar verilmesini talep etmiştir.Yargıtay bozma ilamı, dairemizin bozmaya konu kararı ve duruşmaya katılan taraf vekillerinin beyanları doğrultusunda yapılan değerlendirme sonucunda;Dava; trafik kazası sonucunda meydana gelen ölüm olayına dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkin olup, temel uyuşmazlık ölümle sonuçlanan trafik kazasının oluşumunda taraf kusur durum ve oranlarının ne olduğuna yöneliktir.Somut olayda; 20.10.2012 günü saat 03.20 sıralarında davacıların desteği (sürücü) ...’nın sevk ve idaresindeki otobüs ile Esenler Atışalanındaki tünelden çıkıp katılım yolunu takiben Yüzyıl Köprü istikametine doğru seyretmek üzere ...
 
@@ -38,6 +40,8 @@ edilmesine, 2-Bakırköy 4. Asliye Ticaret Mahkemesi'nin 25/09/2018 tarih ve 201
 
 ## İstanbul BAM 9. HD 2023/418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881274200)
+
 İhtisas Kurulu raporunun sonuç kısmının ilk paragrafında ise ''ayrıntılı ortopedi raporu ve grafilerinin gönderilmesi halinde yeniden değerlendirileceği'' açıkça belirtilmiş olmasına rağmen bu yapılmadan karar verildiğini, hesap bilirkişisi tarafından yapılan hesaplamada da hatalar olduğunu, kaza tarihi 16.06.2017 olmasına rağmen hesaplamanın 16.06.2016 tarihine - yani 1 yıl önceye- göre yapıldığını, 4 aylık geçici iş görmezlik dönemine ait hesaplama yapılmışsa da bu dönemde davacının SGK dan geçici iş göremezlik ödeneği alıp almadığının araştırılmadığını ve alınan ödemelerin mahsup edilmediğini, hükmedilen manevi tazminat miktarının yüksek olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 Dosya kapsamından, 16.06.2017 günü davalı sürücü ... sevk ve idaresindeki ... plakalı otomobil ile Birlik sanayi sitesi istikametinden Adakent yönüne doğru ... caddesini takiben seyrini sürdürürken, olay mahalli Nehir sokak kavşağına geldiği esnada, seyre göre sağ taraftan kaplamaya giriş yapıp karşıdan karşıya geçiş yapan davacı yaya ...' a aracın sol ön kısmı ile çarpması sonucu dava konusu yaralamalı kaza meydana gelmiştir.
 
@@ -52,6 +56,8 @@ HMK'nın 309 ve 310. maddelerine göre davadan feragat; dava hakkında verilen k
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A-Davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan REDDİNE,B-Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874786300)
 
 Davacı vekili, 23.05.2019 tarihli dilekçesi ile, müvekkilinin bu davada alınacak kalıcı iş göremezlik raporu sonrası şoförlük yapmasından dolayı iş bulamayacağı, işsiz kalacağı düşüncesi ile maddi tazminat taleplerinden ve kalıcı iş göremezlik raporu alınması talebinden vazgeçtiklerini beyan etmiştir.
 
@@ -77,6 +83,8 @@ manevra yapması devamında devrilmesi neticesi meydana gelen kazada aldığı �
 Davalı ... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878614000)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -119,6 +127,8 @@ B- Davalılar ... ve ... vekillerinin ilk derece mahkemesi kararına yönelik is
 
 ## İzmir BAM 11. HD 2023/364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868809900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, bilirkişi raporunda, davacının...plakalı aracı ile seyir halinde iken kavşak girişinde yavaşlaması ve ilk geçiş hakkını karşı araca vermesi ve sola geniş bir açı ile dönmesi gerekirken, caddeye dikkatsiz tedbirsiz ve kontrolsüz girmesi neticesinde, sigortalı aracın sol ön kapısına çarparak kazaya sebebiyet verdiğinden kazanın oluşumunda %75 oranında asli kusurlu olduğu, sigortalı araç sürücüsü ...'ün, idaresindeki ... plakalı aracı ile seyir halinde iken, her ne kadar geçiş hakkı kendisinde olsa da, kavşağa girerken yavaşlaması, dikkatli ve kontrollü kavşağa girmesi gerekirken, aksi tavrı neticesinde kazaya karıştığından kazanın oluşumunda %25 tali kusurlu olduğu, davaya konu aracın onarım masrafının Almanya koşullarında orijinal parça ile KDV dahil 5.338,82 Euro olduğu, davalı sigorta şirketinin %25 kusur oranına göre sorumlu tutulabileceği hasar miktarının (5.338,82 Euro x %25) 1.334,75 Euro olduğu yönünde görüş bildirildiği, bilirkişi raporunun hükme esas alınması gerektiği sonucuna varılarak davanın kısmen kabulü ile 1.334,75 Euro tazminatın temerrüt tarihi olan 20.03.2019 tarihinden itibaren işleyecek yabancı para
 bakımından 3095 sayılı yasanın 4/A mad göre yürütülecek değişken faizi ile birlikte ve fiili ödeme tarihindeki Merkez Bankası Efektif Satış kuru karşılığı TL olarak davalıdan tahsili ile davacıya ödenmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
@@ -137,6 +147,8 @@ Dava, trafik kazası nedeniyle davacının aracında oluşan hasar bedelinin kaz
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Gaziantep BAM 3. HD 2023/360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977861100)
 
 Davacı vekili dava dilekçesinde özetle; davalının işleteni olduğunu, müvekkil şirketce ZMSS poliçesi ile sigortalanmış .......... plakalı aracın .......... tarihinde dava dışı sürücü ............ idaresinde iken dava dışı ............ plakalı araca çarparak hasarına sebebiyet verdiğini, zarar gören ......... plakalı araç sahibinin müvekkil şirkete başvurması üzerine yapılan ekspertiz çalışması sonucunda hesaplanan ......... TL hasar bedelinin ........... tarihinde kendisine ödendiğini, sigortaladıkları aracın sürücüsünün kaza yerini terk etmesi nedeniyle rücuen başlattıkları takibin itirazla durduğunu, bu nedenle itirazın iptali ile takibin devamına, %20 icra inkar tazminatına hükmedilmesi, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep etmiştir.
 

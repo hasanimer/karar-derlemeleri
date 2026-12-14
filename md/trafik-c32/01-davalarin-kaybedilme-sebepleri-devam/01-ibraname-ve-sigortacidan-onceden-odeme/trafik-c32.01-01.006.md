@@ -62,6 +62,8 @@ itibaren 2 yıl içerisinde açılmış olması nedeniyle sonuca etkisi olmadı�
 
 ## İstanbul BAM 40. HD 2021/1178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683210700)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -74,6 +76,8 @@ Ancak, zorunlu trafik sigortacısının zarardan sorumluluğu 2918 sayılı KTK'
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2021/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664228000)
 
 Dava, yaralamalı trafik kazası, sürekli işgöremezlik tazminatı ve sürekli işgöremezlik nedeni ile bakıcı gideri istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -90,6 +94,8 @@ Sigorta A.Ş.'nin ödediği bedelin, ödemenin yapıldığı tarih ile zarar hes
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2021/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671744900)
 
 Somut uyuşmazlıkta, Mahkemece her ne kadar 2918 sayılı Karayolları Trafik Kanunu'nun 111/2.maddesinde öngörülen iki yıllık hak düşürücü süre nedeniyle davanın reddine karar verilmiş ise de; taraflar arasında düzenlenen 08/08/2012 tarihli "Makbuz ve İbraname" başlıklı belgede, davacı tarafın fazlaya ilişkin haklarının saklı tutulduğu yazıldığından, öncelikle bu belgenin anılan maddede belirtilen ibraname olarak nitelendirilmesi doğru olmamıştır. Bu belge ancak bir ödeme makbuzu olarak değerlendirilebilir. Ayrıca davalı vekilinin cevap dilekçesinde ve ibranamede, davalı tarafça 08/08/2012 tarihinde yapılan ödemenin açık bir şekilde maluliyet tazminatı olduğu belirtilmiştir. Yargıtay 17. Hukuk Dairesinin 08/02/2021 tarih ve 2020/2566 Esas-2021/902 Karar sayılı ilamı ile Dairemizin yerleşik kararlarında vurgulandığı üzere, sürekli bakıcı gideri zararı ZMSS poliçesindeki tedavi gideri teminatı kapsamında olduğundan, poliçedeki sakatlık teminatı kapsamında ödenen maluliyet tazminatına ilişkin ödeme makbuzunun, işbu davada talep edilen bakıcı gideri tazminatı yönünden dikkate alınması da doğru değildir.
 Bu nedenle, davacı vekilinin istinaf başvurusundaki iddia ve itirazlar yerinde görülmüştür. O halde, Mahkemece, yukarıda belirtilen yasal düzenleme ve ilkeler doğrultusunda tarafların delillerinin toplanarak davacı tarafın bakıcı gideri tazminatı talebi yönünden nihai bir kararın verilmesi gerekmektedir.
@@ -136,6 +142,8 @@ Eldeki dava ise 29.04.2014 tarihinde açılmış olup, bu durumda davalı taraf�
 
 ## İstanbul BAM 9. HD 2021/322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641731900)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma, maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -152,6 +160,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı ... A.Ş. vekili,
 
 ## İstanbul BAM 9. HD 2021/201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634703200)
+
 Dava, yaralamalı trafik kazası nedeni ile sürekli sakatlık tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -166,6 +176,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin isti
 
 ## İstanbul BAM 40. HD 2021/154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665936200)
+
 Sigorta AŞ açısından , 47.812,32 TL maluliyet tazminatı ve 175.000,00 TL bakıcı gideri olmak üzere toplam 222.812,32 TL üzerinden davasını ıslah ettiğini, Mahkemece, müvekkili aleyhine 42.419,85 TL maluliyet tazminatı ve 175.000,00 TL bakıcı gideri tazminatının kabulüne ve 5.352,47 TL maluliyet tazminatının reddine karar verildiğini ve ancak reddedilen 5.352,47 TL üzerinden müvekkili lehine 2.180,00 TL vekalet ücreti verilmesi gerekirken 631,52 TL vekalet ücretine hükmedilmemesinin hatalı olduğunu, müvekkili aleyhine poliçe limiti olan 175.000,00 TL bakıcı gideri tazminatına hükmedilmiş ise de, bakıcı gideri açısından davanın reddine karar verilmesi gerektiğini, aksi halde müvekkili sigorta şirketi tarafından bakıcı gideri olarak 28/09/2010 tarihinde 375,49 TL, 02/11/2010 tarihinde 18.624,45 TL, 27/12/2010 tarihinde 2.882,62 TL, 27/12/2010 tarihinde 37.600,66 TL, 27/12/2010 tarihinde 29,20 TL, 03/01/2011 tarihinde 15,50 TL 21/12/2010 tarihinde 2.245,48 TL olmak üzere toplam 61.773,40 TL ödeme yapıldığını ancak yapılan bu ödemelerin eski tarihli ve otomatik yapıldığı için dekont ibraz edemediklerini bunun yerine yapılan ödemelere ilişkin taraflarına gönderilen belgeleri istinaf
 başvuru dilekçesinin ekinde ibraz ettiklerini, gerek görülmesi halinde ... Bankası AŞ Galata Ticari Şubesine müzekkere yazılarak yapılan ödemelerin yapılıp yapılmadığının ve kime yapıldığının tespit edilmesini talep ettiklerini belirtmiştir. 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava ve Uyuşmazlık, TBK'nin 54. maddesi kapsamında yaralamalı trafik kazasından kaynaklanan bakiye güç kaybı ve bakıcı tazminatı istemlerine ilişkindir. Dosya kapsamından, davalı ... Sigorta AŞ'nin ZMS sigortacısı olduğu ... plakalı araç ile davalı ...
 
@@ -174,6 +186,8 @@ başvuru dilekçesinin ekinde ibraz ettiklerini, gerek görülmesi halinde ... B
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davacı vekilinin katılma yoluyla istinaf başvuru dilekçesi hakkında karar verilmesine yer olmadığına, B-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulü ile, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2021/101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627498000)
 
 Somut olayda, Anamur Cumhuriyet Başsavcılığı'nın 2016/3698 soruşturma sayılı dosyası üzerinden davacı ile haksız fiil faili olan dava dışı araç sürücüsü ... anılan yasa hükmü uyarınca uzlaştıkları, uzlaşma formunda suça konu olaydan mütevellit tazminat davası açılamayacağının belirtilmekte olduğu, zarardan en başta sorumlu olan haksız fiil failine karşı tazminat davası açma hakkı sona ermiş ise onun sorumluluğunu yasa ve sözleşme gereği üstlenen işleten ve trafik sigortacısının da dava konusu kazadan mütevellit sorumluluğunun evveliyetle sona erdiğinin kabulü gerektiği, uzlaşma işleminin savcılık marifetiyle yapılmış olması nedeniyle aydınlatma yükümlülüğünün ihlal edildiğinden bahsedilemeyeceği, davanın halline esas tutulan sözü geçen yasa hükmünün, 2918 sayılı Yasa'nın 111. maddesine göre daha özel nitelikte bir norm oluşu nedeniyle genel norm özel norm çatışmasında özel normun uygulama alanı bulacağı, ilk derece mahkemesi kararında belirtilen Yargıtay 17.
 Hukuk Dairesi kararlarına ilaveten aynı dairenin 2018/3955 Esas, 2020/321 Karar sayılı kararı ile 2019/6262 Esas, 2020/7041 Karar sayılı kararlarının da aynı yönde olduğu karşısında yazılı gerekçelerle davanın reddine karar verilmiş olmasında usul ve yasaya aykırı bir yön bulunmamaktadır.Bu durumda yapılan yargılamaya, toplanan delillere, dosya içeriğine, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve yazılı şekilde karar verilmiş olması doğru olduğuna göre; yerinde olmayan istinaf başvurusunun esastan reddine karar vermek gerekmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2024/71 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998713300)
+
 1/6/2015 günü yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında sağlık giderleri teminatı kapsamının belirtildiğini, anılan genel şartların A.6'ncı maddesinde teminat dışında kalan hallere yer verildiğini, bu nedenle davacı vekilinin dolaylı zararlarının tazmini talebini Sosyal Güvenlik Kurumu tarafından karşılanması nedeniyle davanın müvekkili şirket yönünden reddine karar verilmesi gerektiğini, ticari iş niteliğini taşımayan davaya konu kaza nedeniyle avans faizine hükmolunmasının dayanağının bulunmadığı gibi meydana gelen kazada sigortalı araç sürücüsünün ticari bir sebeple bu davaya taraf olmadığını, aracın ticari bir araç sınıfında yer almasının mevcut durumunu ticari iş haline getiremeyeceğini belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede:
 ATK İstanbul 2'nci Adli Tıp İhtisas Kurulunun 10/3/2021 gün ve 4459 sayılı raporunda, davacı ...'ın 11/3/2016 günü geçirdiği trafik kazasına bağlı yaralanması sebebiyle Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerinden yararlanarak ve meslek grup numarası 1 kabul edilerek E Cetveline göre meslekte kazanma gücünü %36 oranında kaybetmiş sayılacağı iyileşme süresinin olay tarihinden itibaren 12 aya kadar uzayabileceği; 17/1/2020 gün ve 495 sayılı raporunda ise Balthazard formülüne göre engellilik oranı %42,59 oranı olarak hesaplanan davacının tüm vücut engellilik oranının %43 olduğu, iyileşme süresinin 12 aya kadar uzayabileceği belirtilmiştir.
 
@@ -34,6 +36,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davamı yukarıda esas ve 
 
 ## İstanbul BAM 8. HD 2024/18 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983707200)
+
 K A R A R Görülmekte olan dava; trafik kazasından kaynaklanan cismani zarar sebebiyle açılan maddi tazminat ilişkin olup, ilk derece mahkemesince yapılan yargılama neticesinde; -Davanın KABULÜNE; -Davacının maddi tazminat talebinin kabulü ile 132.279,97-TL sürekli iş göremezlik tazminatının 27/10/2016 temerrüt tarihinden (başvuru tarihinden itibaren 8 iş günü tarihi) itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketinden (Sigorta Şirketi yönünden poliçe limitleri ile sınırlı olmak kaydıyla) tahsili ile davacıya verilmesine karar verilmiş, verilen karara karşı davalı ... Sigorta Anonim Şirketi vekili tarafından kararın usul ve yasaya aykırı olduğu belirtilerek istinaf kanun yoluna başvurulmuştur. Davacı vekili Av. ... istinaf aşamasında Uyap aracılığıyla gönderdiği 13/12/2023 günlü dilekçe ile; davalı sigorta şirketi ile sulh olunduğunu, sigorta şirketi aleyhine olan davadan ve dava konusu tüm haklarından, fazlaya ilişkin talep haklarından ve bunların faiz, masraf ve ücreti vekalet dahil tüm ferilerinden feragat ettiklerini talep ve beyan etmiştir.
 Henüz istinaf incelemesi sonuçlanmadan, davacı vekili tarafından açıkça, dava konusu alacağın tahsil edildiği ve sulh olunmasından dolayı davadan feragat ettikleri anlaşılmakla, davacı vekilinin davanın esasına ilişkin beyanına öncelik verilmesi gerektiği sonucuna varılmıştır. Dosya kapsamından, davacı vekilinin davadan feragat hususunda vekaletname ile yetkili kılındığı, anlaşılmıştır. Feragat; karşı tarafın muvafakatına bağlı olmadığı gibi (HMK.m. 309/2) kesin hüküm gibi hukuki sonuç doğurur (HMK.m. 311) Ayrıca feragat beyanında bulunan taraf davada aleyhine hüküm verilmiş gibi yargılama giderlerine de mahkum edilir. (HMK.m. 312/1) Ne var ki; davalıların avukatları tarafından gönderilen ve az yukarıda özetlenen dilekçelere göre davacı tarafın davadan feragat etmesi nedeniyle vekalet ücreti talep etmediklerini bildirdikleri, anlaşılmıştır.
 Davacı vekilinin ilk derece mahkemesi kararından sonra ve fakat istinaf aşamasında davadan feragat ettiği anlaşılmış olmakla, HMK'nın 353/1-b/2.maddesi hükmü uyarınca ilk derece mahkemesi kararının kaldırılarak HMK'nın 307.maddesi uyarınca davanın feragat nedeniyle reddine, karar verilmesi gerektiği sonucuna varılarak aşağıdaki biçimde karar tesis edilmiştir.
@@ -41,6 +45,8 @@ Davacı vekilinin ilk derece mahkemesi kararından sonra ve fakat istinaf aşama
 K A R A R /Açıklanan nedenlerle, 1/İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 2017/168 Esas - 2021/1240 Karar sayılı ve 24/12/2021 tarihli kararının yukarıda açıklanan nedenle HMK'nın 353/1-b/2. maddesi hükmü uyarınca kaldırılmasına …
 
 ## Adana BAM 3. HD 2023/2490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976785500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile; 20.165,00 TL değer kaybı bedelinin davalı ...'dan kaza tarihi olan 12/06/2019, davalı sigorta şirketinden dava tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine karar verildiği görüldü.
 
@@ -58,6 +64,8 @@ HMK 26. maddesi gereğince hakim tarafların talepleri ile bağlı kalıp, talep
 
 ## İstanbul BAM 9. HD 2023/2487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988140300)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -71,6 +79,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 9. HD 2023/2342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984442900)
+
 Sigorta Şirketi poliçede tanımlanan motorlu aracın işletilmesi sırasında, üçüncü şahısların ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı, 2918 sayılı Karayolları Trafik Kanunu’na göre sigortalıya düşen hukuki sorumluluk çerçevesinde bu genel şartlarda içeriği belirlenmiş tazminatlara ilişkin talepleri, kaza tarihi itibariyle geçerli zorunlu sigorta limitleri dahilinde karşılamakla yükümlü olduğundan dava konusu tazminatların muhatapları araç maliki ve sigorta şirketi olacağını, bu noktada vekil eden şirketin bir sorumluluğu gündeme gelmeyeceğini, manevi tazminat klozu, kasko poliçesi ile teminat altına alındığını, bu sebeple; kusurlu aracın kasko poliçesini düzenleyen sigorta şirketi ile kusurlu araç şoförü ve araç maliki, mağdur ya da müteveffanın desteğini kaybedenlere karşı müşterek ve müteselsil manevi tazminat hususunda sorumlulukları bulunduğunu, trafik kazasına karışan aracın Zorunlu Mali Sorumluluk Sigortası (Trafik Sigortası) veya poliçe kapsamına göre İhtiyari Mali Mesuliyet Sigortası (Kasko Sigortası) hangi sigorta şirketi tarafından yapılmışsa, o sigorta şirketi de ölüm, yaralama veya diğer zararlardan sorumlu olacağı
 KTK m.91'de açıkça ifade edildiğinin kabul anlamına gelmemekle birlikte, davacı ... talep etmiş olduğu 25.000,00 TL ve İstanbul 2. Ticaret Mahkemesi'nin 15.000,00 TL manevi tazminata hükmetmesi manevi tazminatın genel amacı ile bağdaşmayacak kadar yüksek takdir edilmiş bulunduğunu belirterek istinaf yasa yoluna başvurmuştur.Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 
@@ -82,6 +92,8 @@ Dosya kapsamından, 17/08/2019 tarihinde davacının yolcu olduğu otobüsün te
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekili ve davalı ... Tic.Ltd. Şti. vekili vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2023/2205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972924000)
 
 Müteselsil sorumluluk "dış ilişkide" TBK 61. maddesinde; “Birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanır.” şeklinde düzenlenmiştir.Buna göre, araç işletenin sorumluluğunun dayanağı 2918 sayılı KTK'nın 85. maddesi, zorunlu mali sorumluluk sigortasının sorumluluğu aynı kanunun 91. maddesi sürücünün sorumluluğu TBK'nın 49. maddesi ve ev başkanın sorumluğu ise TMK'nın 369. maddesidir.Müteselsil sorumlular arasındaki ilişki ise aynı zarardan çeşitli nedenlerden dolayı sorumlu olma halidir.
 Zarar gören, zarar miktarının tamamının veya bir kısmının ifasını, dilerse borçluların tamamından, dilerse yalnız birinden isteyebilecek, talebini, isterse tüm sorumlulara karşı bir arada tek dava ile isterse ayrı ayrı açacağı davalar ile ileri sürebilecektir.Somut olayda, trafik kazası neticesinde zarar gören davacı ... plaka sayılı aracın içerisinde yolcu olup, trafik kazasının meydana gelmesinde sürüş kurallarına ilişkin etkin bir kusuru olmadığı gibi zararın artmasına sebebiyet vermiş olan herhangi bir müterafik kusurları da olmadığından, trafik kazası nedeniyle oluşan zararlarının tamamını 6098 sayılı Türk Borçlar Kanunu’nun 61. maddesi ve 163. maddesi uyarınca, trafik kazasına sebebiyet vermiş olan ... plaka sayılı ve ... plaka sayılı aracın işleteni, sürücüsü ve ZMMS'inin her birisinden, bir kaçından yada yalnızca birisinden talep edebilir, zarar gören davacı bu hususta seçimlik hakka sahip olup, davacıya kusur oranından ya da sorumluluğundan daha fazla ödeme yapan davalı müteselsil ilişkide 6098 sayılı Türk Borçlar Kanunu’nun 62. ve 167. maddesi uyarınca şartları varsa rücu edebilecektir.
@@ -98,6 +110,8 @@ Maddenin özellikle 2. fıkrasında "dava, cezayı gerektiren bir fiilden doğar
 
 ## İstanbul BAM 9. HD 2023/2160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974565400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -111,6 +125,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ...vekili ile dav
 …
 
 ## İstanbul BAM 8. HD 2023/2154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980610000)
 
 Söz konusu bu bozma kararı sonrasında dairemizce duruşma açılarak 28/09/2021 ünlü duruşma oturumunda usul ve yasaya uygun bozma ilamına uyulmasına karar verilmiş ve bozma ilamı doğrultusunda yapılan inceleme, araştırma ve değerlendirme sonucunda verilen 05/04/2022 gün, 2021/731 Esas - 2022/465 Karar sayılı ilamla; " ... davacının yaralanması ile sonuçlanan 03/03/2015 günlü trafik kazasına neden olan ... plaka sayılı aracın, Zorunlu Karayolu Taşımacılık Sigortasının ve Zorunlu Mali Mesuliyet Sigortası poliçesinin bulunup bulunmadığı ve bu poliçeler kapsamında davacıya bakıcı gideri olarak ödeme yapılıp yapılmadığı konusu araştırılmış ve bu araştırma sonucunda söz konusu aracın kaza tarihini kapsar biçimde davalı ... nezdinde trafik sigortalı, ... Sigorta A.Ş nezdinde de Zorunlu Karayolu Taşımacılık Sigortalı bulunduğu ve davacı tarafa bu sigorta poliçeleri kapsamında bakıcı giderine ilişkin olarak herhangi bir ödeme yapılmadığı, ancak davalı ... tarafından davacıya Kocaeli 1.Asliye Ticaret Mahkemesince verilen 2015/1171 Esas, 2017/212 Karar sayılı ilam gereğince, Kocaeli ... İcra Müdürlüğünün ...
 Esas sayılı dosyası ile başlatılan icra takibi sonucunda Zorunlu Koltuk Ferdi Kaza Sigortası kapsamında 175.000,00-TL ödeme yapıldığı tespit edilmiştir." "Hükmüne uyulan bozma ilamında da belirtildiği üzere, ilk derece mahkemesince yapılan yargılama sırasında temin edilen 23/10/2016 günlü bilirkişi raporunda bakıcı gideri toplamının 434.123,10-TL olduğu tespit edilmiş olup, ıslah talebi de poliçe limitine göre, 175.000,00-TL üzerinden yapılmıştır.Dosyada mevcut diğer poliçe bilgilerine göre, davalı ... nezdinde düzenlenen Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta Poliçesinin Sağlık Giderlerine ilişkin kişi başı teminat limitinin 290.000,00-TL, dava dışı ... Sigorta Şirketi nezdinde düzenlenen Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta Poliçesinin Sağlık Giderlerine ilişkin kişi başı teminat limitinin de 290.000,00-TL olduğu anlaşılmaktadır.
@@ -141,6 +157,8 @@ Davacı vekili, bakiye değer kaybı alacağı ile ilgili davalı ... şirketine
 Yukarıdaki açıklamalar uyarınca sigorta şirketi tarafından KTK 96 maddesi uyarınca garamaten ödeme yapılması için zarar görenlerin birden fazla olması ve zarar miktarının poliçe limitini aşması gerekmekte olup somut olayda kasko tarafından yapılan ödemenin de davacının aracına ilişkin hasar ödemesi olduğu bu yönüyle zarar gören bir tane olup yapılan ödemenin aynı zararın devamı niteliğinde olduğu ve KTK 96 maddesinin uygulanması söz konusu olmadığından davalı ... tarafından kasko şirketinin müracaatına istinaden davacının aracına ilişkin hasar ödemesi yapıldıktan sonra bakiye miktar yönünden davacıya kısmi değer kaybı ödemesi yapılmasında ve bu şekilde poliçe limitinin tüketilmesinde aykırılık bulunmadığı anlaşılmakla poliçe limitini aşan miktardan davalı ... şirketinin sorumluluğu bulunmadığından davacı vekilinin istinaf isteminin reddi gerekmiştir …
 
 ## İstanbul BAM 8. HD 2023/2024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978029800)
 
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 

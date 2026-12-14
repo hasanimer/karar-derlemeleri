@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2026/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196893100)
+
 Davacı vekili dava dilekçesinde; 02.11.2019 tarihinde sürücü ...'ın sevk ve idaresindeki araç ile seyri sırasında, önünde seyir halinde bulunan davacı yönetimindeki motosiklete çarpması sonucu meydana gelen kazada davacının yaralandığını, geçici ve kalıcı iş göremezliğe maruz kaldığını, bakıcı ihtiyacı doğduğunu, bu sebeple gerekli bilgi ve belgelerle davalı ... başvuruda bulunulduğunu, hasar dosyasının açıldığını, bu kapsamda davacıya kısmi ödeme yapıldığını, ancak yapılan ödemenin davacının zararlarını karşılamaktan uzak, fahiş miktarda eksik ve yetersiz olduğunu belirterek, talep artırım hakkı saklı olmak üzere sürekli iş göremezlik tazminatı olarak 10.000,00 TL, geçici bakıcı gideri tazminatı olarak 100,00 TL olmak üzere toplam 10.100,00 TL tazminatın kaza tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile sürekli iş göremezlik tazminatı talebini 138.893,43 TL, bakıcı gideri talebini 5.142,44 TL olarak artırmış, kaldırma kararından sonra yapılan yargılamada ıslah dilekçesi ile sürekli iş göremezlik tazminatı talebini 349.920,00 TL olarak artırmıştır.
 
 Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini istemiştir.
@@ -43,6 +45,8 @@ oluşacak sonuca göre karar verilmesi gerekirken yazılı olduğu şekilde eksi
 
 ## İstanbul BAM 8. HD 2025/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177045200)
+
 Davacı vekili dava dilekçesinde özetle;plakası ve sürücüsü tespit edilemeyen bir aracın, vekil edeninin sevk ve idaresindeki motosiklete çarpması neticesinde meydana gelen 12/06/2016 günlü trafik kazasında müvekkili ...'ın ağır bir biçimde yaralanarak iş ve gücünden kaldığını, kazaya sebebiyet veren aracın plakası tespit edilemediğinden, oluşan bedensel zararın giderilmesinden davalı ... Hesabı sorumlu olduğu halde yapılan başvurudan sonuç alınamadığını belirterek, fazlaya ilişkin haklar saklı kalmak kaydıyla (belirsiz alacak) şimdilik 1.000,00-TL iş görmezlik tazminatının temerrüt tarihinden işletilecek avans faiziyle birlikte davalı ...
 
 …
@@ -54,6 +58,8 @@ Hesabı'nın temerrütü bulunmadığından faizin dava tarihinden başlatılmas
 1/İstanbul 12. Asliye Ticaret Mahkemesi'nin 06/07/2022, 2017/8 Esas - 2022/728 Karar sayılı kararına yönelik olarak davalı ... Hesabı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181345000)
 
 Davacı vekili 15/03/2024 uyap tanzim tarihli ıslah dilekçesi ile, davalı sigorta şirketinin poliçe limiti ile sorumlu olması kaydıyla, 500,00 TL kalıcı iş göremezlik tazminatını 390.000,00 TL ye, 250,00 TL tedavi gideri talebini 2.700,00 TL ye çıkartarak temerrüt tarihi olan 10.03.2020 tarihinden itibaren işleyecek olan avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -77,6 +83,8 @@ Yapılan açıklamalar kapsamında, gerek kusur, gerek maluliyet ve gerekse akt�
 
 ## İstanbul BAM 40. HD 2025/1521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178547000)
+
 Davacı vekili dava dilekçesinde özetle; davalıya Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı ...plakalı aracın karıştığı kazada müvekkili davacı ...'in ağır biçimde yaralandığını belirterek, geçici bakıcı gideri ile Sosyal Güvenlik Kurumu tarafından karşılanmayan yol, yemek, refakatçı vs. giderlere ilişkin talep ve dava hakları saklı kalmak koşuluyla meslekte kazanma gücü kaybından kaynaklanan zararı için fazlaya ilişkin taleple dava hakların saklı tutularak, olay tarihinden itibaren işleyecek avans faiziyle birlikte 1.000 TL maddi tazminatın davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiş; 16/2/2021 günü sunduğu dilekçeyle de, talep ettiği tazminatın 5.696 TL geçici iş göremezlik tazminatı, 86.398,59 TL sürekli iş göremezlik tazminatı olmak üzere toplam 92.094,59 TL olduğunu bildirmiştir.
 
 …
@@ -88,6 +96,8 @@ Sigorta AŞ tarafından gönderilen belgede olayın 19/11/2015 günü ihbar edil
 Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Adana BAM 3. HD 2025/1422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149376600)
 
 Davalı ... vekili cevap dilekçesinde özetle; müvekkilinin tam kusurlu olduğuna dair iddianın gerçeği yansıtmadığını, Adli Tıp Kurumu raporu incelendiğinde her iki tarafın da asli kusurlu olduğunun görüleceğini, müteveffa ile müvekkilinin aynı oranda kusurlu olduğunu, davacıların sigortaya başvurarak para aldıklarını, işbu davaya konu ölüm, kaza sonucu gerçekleşmiş olup müvekkilinin hiç kastı bulunmamasının yanında her iki tarafın da tam kusurlu olduğu göz önüne alındığında talep edilen miktarın sebepsiz zenginleşmeye neden olacağını belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -119,6 +129,8 @@ Davalı... kazaya neden olan aracın ihtiyari mali mesuliyet sigortacısıdır. 
 
 ## İstanbul BAM 8. HD 2025/966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154847300)
+
 Her kanadın türbin üzerindeki diğer iki kanatla beraber dengeli ve bir arada çalışması gerektiğinden rüzgar türbünleri bu şekilde parçalanarak meydana gelen bir hasarın tamiratı yapılmamakta ve yenisi ile değiştirilmektedir" şeklindeki gerekçenin mahkememizi tatmin ettiği, değiştirilmesi gereken rüzgar gülü için davacı şirketçe ödenen bedel piyasa rayicinde olup kadri maruf olduğu, her ne kadar hasarın tespitine ilişkin raporda bilirkişi heyetince Euro üzerinden ödenen bedelin kur hesabı yapılırken dava tarihi, dosyanın istinaf incelemesinden sonraki yeni esasına kaydedildiği tarih olarak esas alınmışsa da bu hatanın mahkememizce fark edildiği, yeniden rapor alınmasını gerektirmeyecek bir eksiklik olmakla dava tarihi itibarıyla taleple bağlılık ilkesi gereğince dava dilekçesinde bildirilen kur oranı üzerinden mahkememizce hesaplama yapıldığı, buna göre davalı ...'ın %25 kusuruna tekabül eden miktarın 65.438,73 TL olduğu, davalı gerçek kişinin haksız fiil tarihi olan 15/05/2012 tarihi itibarıyla temerrüde düşmesi mümkün ise de davacı tarafça tebliğ edilen ihtarname ile tazminatın ödenmesi için 7 günlük süre verilerek temerrüt süresi uzatıldığından, ihtarnamenin tebliğ edildiği
 27/05/2013 tarihine 7 gün eklendikten sonra 06/06/2013 tarihi itibarıyla davalı ...'ın temerrüde düştüğünün belirlendiği, diğer davalı ... yönünden temerrüt, KTK'nun 99. maddesi uyarınca ihtarnamenin tebliğinden itibaren 8 iş günü sonunda gerçekleşeceğinden 28/05/2013 tarihinde tebliğ edilen ihtarnameye 8 iş günü eklendiğinde 10/06/2013 tarihi itibarıyla davalı ...'nın temerrüde düştüğü, sigortanın 22.500 TL poliçe limiti ile sorumlu tutulmasının gerektiği, dava tarihi itibarıyla sigorta şirketine başvuru dava şartı düzenlemesinin yürürlükte olmadığı..." şeklindeki gerekçeyle; -Davanın KISMEN KABULÜ İLE, -65.438,73 TL maddi tazminatın (davalı ....
 
@@ -128,6 +140,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yuka
 
 ## İstanbul BAM 9. HD 2025/929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151357700)
+
 Davalılar ... ve ... zarara sebebiyet veren aracın işleteni ve sürücüsü olduğuna göre aleyhlerine dava açılmasında ve tüm tazminattan sorumlu tutulmalarında usul ve yasaya aykırılık bulunmadığından bu yöndeki istinaf itirazının reddine karar verilmiştir.Desteğin araçta işi nedeni bulunması nedeniyle menfaate dayalı taşıma olmayacağına göre hatır indirimi yapılmamasında isabetsizlik bulunmamaktadır.KTK'nın 109/2.maddesine göre "Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrar.Dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uzun bir zaman aşımı süresi öngörmüş bulunursa, bu süre, maddi tazminat talepleri için de geçerlidir."Dava konusu kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 85/1 ve 66/1-d maddelerine göre, ceza dava zamanaşımı 15 yıldır. Kaza tarihi olan 16/07/2007 tarihi ile dava tarihi ve ıslah dikkate alındığında 15 yıllık ceza dava zamanaşımının dolmadığı anlaşılmaktadır.
 Dolayısıyla, davalı tarafın zamanaşımına yönelik istinaf iddia ve itirazı yerinde değildir.Haksız fiillerde temerrüt tarihi, haksız fiilin meydana geldiği tarih olup, zarar sorumlusunun ayrıca ihbar ve ihtar edilmesine gerek bulunmadığından ıslah edilen kısım içinde temerrüt tarihi aynı tarih olacağından ıslah edilen kısma ıslah tarihinden itibaren faiz uygulanması gerektiği yönündeki istinafın reddi gerekmiştir.Yargılama aşamasında mahkemece aldırılan 22/10/2019 tarihli aktüerya bilirkişi raporuna karşı davacı vekili tarafından hesaplama yöntemi, yaşam tablosu yönünden itiraz edilmemiştir. Bu durumda HMK'nın 281. maddesi çerçevesinde bilirkişi raporunda ki hesaplama ve tazminat miktarı bakımından davalı lehine usuli kazanılmış hak oluşmuştur.
 
@@ -136,6 +150,8 @@ Dolayısıyla, davalı tarafın zamanaşımına yönelik istinaf iddia ve itiraz
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacılar vekili, davalı ... vekili, davalı ...'ın vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/781 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149899800)
 
 Davacı vekili dava dilekçesinde; 15.11.2017 tarihinde Tunceli İli Pertek İlçesinde meydana gelen tek taraflı kaza sonucu araç içerisinde yolcu olan davacının yaralandığını, davacının kazanın meydana geldiği tarihte henüz 5 yaşında olup, o tarihten itibaren birden fazla operasyona maruz kaldığını, kaza tarihinde kazaya karışan aracın davalı tarafından ZMM sigorta poliçesi ile sigortalandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 400,00 TL maddi tazminatın (100,00 TL geçici iş göremezlik tazminatı, 100,00 TL sürekli iş göremezlik tazminatı, 100,00 TL bakıcı gideri, 100,00'TL tedavi gideri) kazanın meydana geldiği 15/11/2017 tarihinden itibaren işleyecek ticari temerrüt (avans) faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini 330.000,00-TL olarak artırmıştır.
 
@@ -154,6 +170,8 @@ Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat iste
 Bununla birlikte ilk derece mahkemesi tarafından, hükmedilen tazminata dava tarihinden itibaren faiz işletilmesine karar verildiği anlaşılmaktadır. Haksız fiil sorumluluğunda TBK'nın 117. maddesi gereğince, haksız fiil tarihinde borçlu temerrüde düştüğü gibi, sigorta şirketi açısından da KTK'nın 99. maddesi gereğince başvuru ile sigorta şirketinin temerrüdü oluşur. Davacı, temerrüt tarihinden itibaren faizi ile alacağın tahsilini talep etmesine ve davanın açılmasından önce gerekli evraklarla davalı ... şirketine başvuru yapıldığının anlaşılmasına rağmen, mahkemece hükmedilen tazminata dava tarihinden itibaren faize hükmedilmesi doğru görülmemiştir.
 
 ## İstanbul BAM 13. HD 2025/262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130575300)
 
 Bu şekil şartı geçerlilik şartı olup, bu şekle uygun yapılmayan sözleşmeler baştan itibaren geçersizdir. Geçersiz sözleşmeler ise taraflar için hak ve borç doğurmazlar. Taraflar sadece ve ancak birbirlerine verdiklerini sebepsiz zenginleşme hukuksal nedenine dayalı olarak geri isteyebilir. (HGK 2003/4-676 E.-639 K.sayılı kararında açıklandığı gibi) Geçersiz sözleşmeye dayalı olarak kararlaştırılan cezai şart da (cayma tazminatı) geçersizdir.Dava konusu araç satış sözleşmesinin resmi şekilde düzenlenmemiş olması nedeniyle, 2918 sayılı Karayolları Trafik Kanunu’nun 20/d maddesi uyarınca geçersiz olduğu anlaşılmakta olup, bu tür geçersiz sözleşmelerde taraflar sözleşme uyarınca birbirlerine verdiklerini sebepsiz zenginleşme hükümleri uyarınca geri isteme hakkına sahiptirler. Somut olayda da geçersiz sözleşme nedeniyle herkes aldığını iade ile yükümlüdür. Yine geçersiz olan sözleşme nedeniyle cezai şart talebinde bulunulamayacağı kanaatine varılmıştır.
 Bu nedenle davacı tarafından davalıya verilen 500.000 ABD Doları alacağın davalıdan alınarak davacıya verilmesine, fazlaya ilişkin 75.000 ABD Doları cezai şart isteminin reddine karar vermek gerekmiştir.11-Temerrüt tarihi ile ilgili inceleme ve gerekçe: Davacı taraf, dava dilekçesinde alacağın fiili ödeme tarihindeki faizi ile birlikte tahsilini tahep etmiştir. Kural olarak TBK'nin 117. Maddesi uyarınca; “muaccel bir borcun borçlusu alacaklının ihtarıyla temerrüde düşer. Borcun ifa edileceği gün, birlikte belirlenmiş veya sözleşmede saklı tutulan bir hakka dayanarak taraflardan biri usulüne uygun bir bildirimde bulunmak suretiyle belirlemişse bugünün geçmesiyle” temerrüdün başlayacağı kabul edilir. Taraflar arasında düzenlenen sözleşmelerde yabancı para akdi veya gecikme faizi kararlaştırılmadığı hallerde, yabancı para borcunun faizinde Devlet bankalarının o yabancı para ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranı uygulanır. (3095 Sayılı Kanun m. 4/a) İzmir BAM 4. Hukuk Dairesi'nin 2019/1948 esas, 2022/456 karar sayılı ilamında;

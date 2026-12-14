@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634606300)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -41,6 +43,8 @@ Kazazedelerin, bunun dışında kalan bakıcı veya tedaviye bağlı sair harcam
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekili ile davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641260000)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -71,6 +75,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davacılar vekilinin i
 
 ## İstanbul BAM 9. HD 2021/122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631342800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -90,6 +96,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I- Davalı ... A.Ş.'nin 
 
 ## İstanbul BAM 8. HD 2021/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628053100)
+
 Dava, trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -100,6 +108,8 @@ Bu kapsamda açılan davalarda Borçlar Kanunu'nun haksız fiile ilişkin hükü
 HÜKÜM: Gerekçe uyarınca;1-Usûl ve yasaya uygun olan ve başlıkta yazılı bulunan İstanbul 8. Asliye Ticaret Mahkemesi'nin 04/04/2019 tarih ve 2017/672 E., 2019/302 K. sayılı kararına karşı davalılar ...A.Ş. ve ... A.Ş. vekilleri tarafından yapılan istinaf başvurularının HMK 353/1-b/1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/4141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621781400)
 
 Dava, yaralamalı trafik kazasından kaynaklanan sürekli, geçici maluliyet ile tedavi ve bakıcı gideri tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -114,6 +124,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1- Davalı ... Sigorta Şi
 
 ## İstanbul BAM 40. HD 2020/4138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633841900)
+
 Adli Tıp İhtisas Kurulunun 03/05/2017 tarihli raporunda, trafik kazası nedeniyle davacının %24.0 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme (iş göremezlik) süresinin kaza tarihinden itibaren 4 aya kadar uzayabileceği mütalaa edilmiş ancak davacının bakıcıya ihtiyacı olup olmadığı yönünden herhangi bir değerlendirme ve tespit yapılmamıştır. Bu durumda, Mahkemece, 07/07/2017 tarihli aktüerya raporunda, 4 aylık iyileşme süresi dikkate alınarak hesaplanan 5.094,00 TL bakıcı giderine hükmedilmesi doğru olmadığından bu yöne ilişkin istinaf iddia ve itirazı da yerinde görülmüştür. O halde, Mahkemece, maluliyete ilişkin 03/05/2017 tarihli rapor ve Adli Tıp Kurumu 3. Adli Tıp İhtisas Kuruluna gönderilerek davacı ...'un bakıcıya ihtiyati olup olmadığının belirlenmesi, bakıcıya ihtiyacı bulunduğunun tespiti halinde, aktüer bilirkişiden, davacının, geçici ve kalıcı maluliyeti ile bakıcı gideri tazminatı yönünden ek rapor alındıktan sonra, maddi tazminat yönünden nihai bir kararın verilmesi gerekmektedir. B-)Davacılar vekili ile davalı ... Ltd. Şti. vekilinin manevi tazminat davasına yönelik istinaf başvurularının değerlendirilmesi:
 HMK'nın "Manevi tazminat" başlıklı 56. maddesinde "Hakim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir. Ağır bedensel zarar veya ölüm halinde, zarar görenin veya ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir." şeklinde düzenleme getirilmiştir. Somut uyuşmazlıkta, yukarıda da belirtildiği üzere davacı ...'un yaralanmasının niteliği, maluliyet oranı dikkate alındığında, davacı ...'un eşi ve çocukları olan diğer davacılar yönünden TBK'nın 56/2. maddesinde düzenlenen "ağır bedensel zarar" koşulunun gerçekleştiği kanısına varıldığından, bu davacılar lehine manevi tazminat verilmesi gerekmiştir.
 
@@ -123,6 +135,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-1-)Davacılar vekili, d
 
 ## İstanbul BAM 40. HD 2020/4032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621443800)
+
 Olayda uyuşmazlık, haksız eylemden kaynaklanmaktadır. Haksız eylem faili, ihtar ve ihbara gerek olmaksızın, zararın doğduğu anda, başka bir anlatımla haksız eylem tarihinden itibaren zararın tamamı için temerrüde düşmüş sayılır. Dolayısıyla zarar gören, haksız eylem tarihinden itibaren temerrüt faizi isteme hakkına sahiptir. O halde, haksız fiil faili veya işleten yönünden, maddi tazminata ilişkin faiz başlangıcının kaza tarihinden itibaren olması gerekir. Kazaya karışan ve davacının zarara uğramasına neden olan aracın Zorunlu Karayolu Taşımacılık Mali Mesuliyet sigortacısı olan davalı ... AŞ yönünden ise; 2918 sayılı Karayolları Trafik Kanununun 99/1'inci maddesi ile Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası Genel Şartlarının, tazminatın ve giderlerin ödenmesine ilişkin B.4'üncü maddesi uyarınca, rizikonun ihbar edildiği tarihten itibaren 8 iş günü içinde sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır. Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalının temerrüt tarihinden itibaren faizden sorumlu olduğunun kabulü gerekir. Dava dosyasına sunulan belgelerin incelenmesinde, davacının bedensel zararının giderilmesi amacıyla davalı ...
 AŞ'ye hangi tarihte başvurduğu anlaşılamamış ise de; davacı vekilinin anılan sigorta şirketine 25.6.2013 günü ulaştığı anlaşılan dilekçe ile aktüerya hesabına itiraz ettiğinin anlaşılması, davacıya sürekli sakatlık tazminatı kapsamında 2.8.2013 tarihinde 45.799,00 TL'nin ödenmesi karşısında, davalı ... AŞ'nin temerrüt tarihinin 25.6.2013 olarak kabul edilmesi gerekirken, hükmolunan maddi tazminata haksız fiil niteliğindeki trafik kazasının meydana geldiği 21.2.2013 tarihinden itibaren faiz işletilmesine karar verilmesi isabetli değildir. Davalı ... AŞ vekili cevap dilekçesinde aktüer incelemesine göre hesaplanan 45.799,00 TL daimi sakatlık tazminatının 2.8.2013 tarihinde ödendiğini beyan etmiştir. Nitekim anılan sigorta şirketinden getirtilen hasar dosyasın içinde 45.799,00 TL'nin ödendiğine dair "Tazminat Tediyesi" başlıklı belgenin bulunduğu anlaşılmıştır.
 
@@ -131,6 +145,8 @@ AŞ'ye hangi tarihte başvurduğu anlaşılamamış ise de; davacı vekilinin an
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı ... vekili ile davalı ... AŞ vekilinin istinaf başvurularının ayrı ayrı KABULÜ ile Yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2020/4017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626546000)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
@@ -145,6 +161,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekili ile da
 
 ## İstanbul BAM 9. HD 2020/3990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614669700)
+
 Aynı Kanun'un 85/1. maddesine göre "Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar. " maddenin son fıkrasına göre ise "işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur." İşletenin bu sorumluluğu bir tehlike sorumluluğudur. 2918 sayılı KTK'nın 3. maddesinde işleten sıfatının belirlenmesinde şekli ve maddi ölçüt olmak üzere iki ayrı ölçüden yararlanılmıştır. Şekli ölçüye göre trafik sicilinde malik görülen kişi işletendir. Maddi ölçüye göre ise trafik sicilinde adı geçen kişinin önemi bulunmamakta olup önemli olan araç üzerindeki fiili hakimiyet, araçtan ekonomik yarar sağlama, masraf ve rizikolara katlanma gibi ölçütlerdir. İşletenin belirlenmesinde doktrin ve Yargıtay'ın kabul ettiği görüş maddi ölçüdür (Yargıtay 17.
 Hukuk Dairesinin 28/02/2019 tarih, 2016/6712 E. ve 2019/2237 K. sayılı kararı).Araç üzerinde trafik tescil kaydında malik görünen kişinin aracın fiili kullanıcısı olmadığı, araçtan ekonomik yarar sağlayanın masraf ve rizikolarına katlanan kişinin 3. Bir kişi olduğu iddiasını ispatlamakla yükümlüdür. Somut olayda davalı kazaya karışan aracın kaza tarihinde kayden maliki olmadığını fiilen noter satışı olmaksızın ... isimli kişiye sattığını, çek ödenmediği için resmi satış işlemini yapmadığını, bu kişinin de aracı başka bir kişiye verdiğini, fiili hakimiyetin kendisinde olmadığını iddia etmiş ise de Yerleşmiş Yargıtay İçtihatları doğrultusundaki belgelerle bunun ispatını yapamamıştır.
 
@@ -156,6 +174,8 @@ Davalı aktüer bilirkişiden rapor alınmadığı hususunu istinaf talebi yapm�
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/3970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616273600)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140572800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece 08/04/2025 tarihli ara kararı ile; Dain-i mürtehin uygulama sayesinde alacağın teminat altına alınması için borca konu mal üzerinde alacaklı lehine rehin hakkı tesis edilebileceğini, sigorta yaptıran kişiye vermiş olduğu borç ya da kredi nedeniyle, ödenecek tazminattan birinci derecede alacaklı olan ve bu durumunun poliçede belirtildiği gerçek ya da tüzel kişi olduğunu, malikin alacaklı lehine yaptırdığı sigortalarda rehin alacaklısı ( dain ve mürtehin ) sigorta lehtarı yani sigortalı olarak gösterildiğinden, rizikonun gerçekleşmesi durumunda sigorta tazminatını talep ve dava hakkı öncelikle sigorta lehtarı durumunda olan rehinli alacaklıya ait olduğu, zararlandırıcı olayın teminat altına alan sigorta poliçesinde bankanın dain-i mürtehin olduğu, TTK md.
 
 …
@@ -34,6 +36,8 @@ Bankası, tahsil ettiği parayı faiz alacağından indirmiş olsa bile, teminat
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE, 2-Bakırköy 3. Asliye Ticaret Mahkemesinin2024/1072 Esas ve 08/04/2025tarihli ara kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141974000)
 
 Davacı vekili dava dilekçesinde; 01/06/2021 tarihinde, davalı ... adına kayıtlı, davalı ...'in sevk ve idaresindeki, davalı ... Kargo'nun kargo yükü taşınan, davalı ...
 
@@ -56,6 +60,8 @@ Somut olayda, mahkemece hükme esas alınan raporda, araç hasarı ve değer kay
 Bu durumda, yukarıda açıklandığı üzere, yeni bir bilirkişiden veya bilirkişi heyetinden araç değer kaybından kaynaklanan gerçek zararın tespit edildiği, hasar bedeline ilişkin davalı sigorta şirketi tarafından davacıya yapılan ödemenin de nazara alınıp irdelendiği rapor alınarak sonucuna göre karar verilmesi gerekirken, hüküm kurmaya elverişli olmayan, değer kaybının ne şeklide tespit edildiği anlaşılamayan rapor çerçevesinde karar verilmiş olması doğru görülmemiştir.
 
 ## İzmir BAM 11. HD 2025/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132571600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece; hasar dosyası ve kayıtlarına göre davacının kendi kasko sigorta poliçesi kapsamında aracının onarım işlemlerini yaptırdığı, onarım bedelinin davacı adına davacının kasko sigortacısı dava dışı ... Sigorta A.Ş. tarafından dava dışı ...
 
@@ -88,6 +94,8 @@ Davacının değer kaybına ilişkin talebi tüm davalılar için, kazanç kayb�
 Taraf vekilleri ile davalı ...’ın istinaf isteminin KABULÜNE, kararın 6100 Sayılı HMK'nun 353/1 fıkra (a-6) bendi gereğince KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2025/446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119806300)
 
 Davalı ... vekili cevap dilekçesinde özetle; davacıların idarenin kusuru nedeniyle zarara uğradıklarını iddia ettiklerinden davanın öncelikle görev yönünden reddinin gerektiğini, belediyeye ait araç sürücüsünün kaza tarihinde müvekkili şirketin işçisi olmadığından husumet yönünden reddinin gerektiğini, bu nedenle davanın ...ye ihbar edilmesini, usul ve yasaya aykırı açılan davanın reddini talep etmiştir.
 
@@ -152,12 +160,16 @@ Davalı vekilinin istinaf isteminin KABULÜNE, kararın 6100 Sayılı HMK'nun 35
 
 ## İstanbul BAM 40. HD 2025/287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129271200)
+
 Maddi Hasarlı/Yaralanmalı Trafik Kazası Tespit Tutanağı içeriği ile 5684 sayılı Sigortacılık Kanunu'nun 22'nci maddesinin 17'nci fıkrası uyarınca maddî hasarla sonuçlanan trafik kazaları için kanıt niteliğini taşıyan sigorta ekspertiz raporu da değerlendirilerek düzenlenen ve hükme esas alınan bilirkişi raporunda ise, davacıya ait ... plakalı otomobilde oluşan hasarın onarım bedelinin ve değer kaybı toplamının 17.408,10 TL olarak belirlendiği; böylece, davacıya ait ... plakalı otomobilde oluşan hasarın onarım bedelinin ve değer kaybının yöntemine uygun olarak belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve yeterli gerekçeyi de taşıyan bilirkişinin raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı kabul edilmiş; davalı işleten ...'na ait ... plakalı otomobilin ZMSS poliçesini düzenleyen davalı ...
 AŞ'nin, davaya konu trafik kazasında hasar gören ... plakalı otomobilde oluşan değer kaybından, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının A.5'inci maddesinin "a" bendi uyarınca sorumlu tutulmasının yerinde olduğu anlaşılmış; kırmızı ışık ihlalinin hangi sürücü tarafından gerçekleştirildiği tam olarak belirlenemediğinden, davalı sürücü ... ile davacıya ait ... plakalı otomobilin dava dışı sürücüsü ...'in eşit kusurlu kabul edilerek, davalı işleten, sürücü ve ZMSS poliçesini düzenleyen sigorta şirketinin oluşan maddi zarardan sorumlu tutulmasında isabetsizlik görülmemiştir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı ...Sanayi AŞ vekili ile davalı ... AŞ vekili ve davalılar ... ve ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi uyarınca ayrı ayrı esastan reddine …
 
 ## Ankara BAM 26. HD 2025/162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123572100)
 
 Davacı vekili, 12.11.2021 tarihinde davacıya ait ... plakalı aracıyla trafiğin durması nedeniyle beklediği sırada davalı ...’in idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın arkadan çarpması sonucunda meydana gelen kazada davacıya ait aracın hasarlandığını, aracın onarımının sigorta tarafından sağlandığını, araçta değer kaybı meydana geldiğini, davalı sigorta şirketine yapılan başvurudan ve arabuluculuk aşamasından sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 500,00 TL’nin kaza tarihinden itibaren avans faizi ile aksi halde yasal faiziyle davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -177,6 +189,8 @@ ardı edilmiş olması doğru değildir.
 Davacı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2025/108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105007800)
 
 Davalı ... vekilinin cevap dilekçesinde özetle; davacının müvekkilinin kusursuz olduğu iddiası ile açmış olduğu tazminat davasını kabul etmediklerini, kaza tespit raporuna dayanılarak tüm kusur müvekkile addedilemeyeceğini, haksız ve hukuki dayanaktan yoksun davanın reddi ile yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
@@ -201,6 +215,8 @@ Hükme esas alınan raporlarda bu kritere göre hesaplama yapılmadığı anlaş
 
 ## Ankara BAM 26. HD 2025/66 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117682200)
+
 Davacı vekili, 29.07.2021 tarihinde davalı ...’a ait olup davalı ... idaresindeki ve davalı sigorta şirketine ihtiyari mali sorumluluk sigortası ile sigortalı ... plakalı aracın davacı şirkete ait park halindeki ... plakalı araca çarparak hasar görmesine neden olduğunu, davacıya ait araçta 55.948,55 TL tutarında hasar oluştuğunu, davalıya ait aracın zorunlu mali sorumluluk sigortası tarafından 8.206,42 TL ödeme yapıldığını ve limiti dolmuş olması nedeniyle husumet yöneltilmediğini, davalı sigorta şirketine başvurudan ve arabuluculuk aşamasından sonuç alınamadığını, ekspertiz raporu uyarınca araçta 35.000,00 TL değer kaybı oluştuğunun tespit edildiğini, ayrıca aracın hasar görmesi nedeniyle araçtan mahrum kaldığını, dava dışı kasko şirketi tarafından 14 gün için ikame araç sağlandığını, hasarın daha uzun sürede giderildiğini, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla aracın değer kaybı nedeniyle 1.000,00 TL, araç mahrumiyet bedeli olarak 500,00 TL'nin ve davacı tarafından yapılmış olan 320,00 TL ekspertiz bedeli yargılama giderinin kaza tarihinden itibaren yasal faizi ile
 davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiş, yargılama sırasında değer kaybı talebini 21.793,58 TL, araç mahrumiyet bedeli talebini 4.200,00 TL olarak belirlemiştir.
 
@@ -220,6 +236,8 @@ Dosya içeriğinden 29.07.2021 tarihinde davalıların sürücüsü, işleteni v
 Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2024/2047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096012100)
 
 Fıkrasının (a) bendine göre; "Tazminatı gerektiren olay, sigortalının veya eylemlerinden sorumlu olduğu kişilerin kasti bir hareketi veya ağır kusuru sonucunda meydana gelmiş ise" ödemede bulunan sigortacı kazaya sebebiyet veren sigortalıya rücu edilebildiğini, müvekkilinin söz konusu kazada kast ya da ağır kusuru bulunmadığını, hal böyle iken davacının müvekkil ile aralarındaki trafik sigortası kapsamında ödemekle yükümlü olduğu bedeli müvekkiline rücu ettirmek istemesinin mesnetsiz olup hukuki dayanaktan yoksun olduğunu, hiçbir surette kabul anlamına gelmemekle birlikte bir an için aksi düşünülse dahi öncelikle kazadaki kusur oranlarının nihai olarak tespiti gerektiğini, kusur oranlarının netlik kazanması akabinde hasar bedeli üzerinden hesaplama yapılarak zarar görene ödeme yapılabileceğini, ancak davacı sigorta şirketinin, eksik araştırma neticesinde dava dışı 3. Kişiye yapmış olduğu ödemenin tamamını müvekkiline yükletmek için başlatmış olduğu icra takibinin usul ve yasaya aykırı olduğunu belirterek davanın reddine karar verilmesini talep etmiştir. İlk derece Mahkemesince, "Dosyadaki tüm belgeler incelendiğinde; dava dışı zarar gören ... plakalı araç sahibi ...
 A.Ş'nin araçta oluşan değer kaybına ilişkin olarak davacı ... A.Ş aleyhine Sigorta Tahkim Komisyonu'na müracaat ettiği ve Sigorta Tahkim Komisyonunca 2018/2646 Esas - 2018/11453 Sayılı kararı ile ... plakalı araçta meydana gelen değer kaybı yönünden 2.746,84TL tazminat ile yargılama gideri kapsamında bulunan 354TL değer kaybı ekspertiz ücreti ve 500TL yargılama gideri ve 2.180,00TL vekalet ücretinin davacı ... A.Ş'den tahsiline karar verildiği görülmektedir. Sigorta Tahkim Komisyonuna müracaat eden dava dışı ... A.Ş tarafından tahkim kararı, ... sayılı dosyası ile takibe konulmuş ve icra takip dosyasına 28.03.2018 tarihinde davacı tarafından 6.735,60TL ödeme yapılmıştır. Davacının, davalı tarafın maliki bulunduğu ... plakalı araca ait Zorunlu Mali Sorumluluk Sigorta Poliçesi teminatının kalmadığını, bu nedenle ...'ne ödediği 6.735,60TL'nin, teminat üstü kalmasından dolayı, sigortalısı davalı ...

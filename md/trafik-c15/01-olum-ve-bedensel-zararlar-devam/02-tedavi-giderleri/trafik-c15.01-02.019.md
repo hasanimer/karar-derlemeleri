@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2024/998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070162600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalı sigortacının trafik sigortasını sağladığı aracın sürücüsünün, tek taraflı, yaralamalı trafik kazasının meydana gelmesinde asli ve tam kusurlu bulunduğundan 3.şahsın uğradığı cismani zararın telafisinden, mağduriyetinin giderilmesi için tedavi ve buna bağlı giderlerinin karşılanmasından davalı sigortanın, sigortalısı ve araç sürücüsü ile birlikte müştereken ve müteselsilen sorumlu olduğu, yabancı uyruklu kişilerin trafik kazalarına bağlı tedavilerinin devamını yabancı ülkelerde sürdürmeleri halinde yurtdışında verilen tedavi hizmetlerinin SGK tarafından karşılanmayacağı düzenlemesi gereğince SGK"nın sorumlu olmadığı gerekçesi ile davanın kısmen kabulüne, 31.680,64 Euro'nun davalı ... yönünden kaza tarihi olan 13/07/2009 tarihinden, davalı...
 
 …
@@ -58,6 +60,8 @@ A.Ş vekilinin bu husustaki istinaf isteminin de reddi gerekmiştir. (Yargıtay 
 
 ## İstanbul BAM 8. HD 2024/808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028033000)
+
 Hastanesi'nde ameliyat geçirdiğini, akabinde tarfik kazasına bağlı olarak gelişen psikolojik rahatsızlıklar sebebi ile piskolojik tedavi gördüğünü ve 2 yıl boyunca antidepresan ilaçlar kullandığını ileri sürdüğü; ameliyat faturasını ve reçeteleri dosyaya sunduğu anlaşılmakla, bu durumda mahkemece; konusunda uzman adli tıp doktor bilirkişisinden, davacının iş bu trafik kazasındaki yaralanması ile tedavisinin mahiyeti, tedavi süresi ve şekli ile tedavi belgeleri dikkate alınmak suretiyle, psikolojik rahatsızlık ve buna bağlı ilaç kullanımının dava konusu kazadan kaynaklanıp kaynaklanmayacağı, tedavi sürecinde yapılmış ve SGK tarafından varsa karşılanmayan tedavi giderlerinin (ilaç, ameliyat, muayene..vs) miktarı konusunda ayrıntılı, gerekçeli, denetime elverişli bir rapor alınarak, oluşacak sonuca göre, SGK tarafından karşılanmayan tedavi giderlerinden davalı sigorta şirketi ile diğer davalıların sorumlu olduğu da gözetilmek suretiyle davacı isteminin karara bağlanması gerektiği; davacının dava açarken, trafik kayıt malikine husumet yöneltmiş olmasında herhangi bir kusuru bulunmadığından, davalı ...Ltd Şti lehine yargılama gideri ve vekalet ücretine hükmedilmemesi gerekirken, bu
 hususun gözetilmemesinin de hatalı olduğu." gerekçesi ile, kararın HMK'nın 353/1.a-6 maddesi gereğince kararın kaldırılmasına karar verilmiş, kaldırma kararı sonrasında yapılan yargılama neticesinde; '' .kaldırma kararından sonra alınan 03/06/2023 tarihli dr bilirkişi raporunda davacının SGK tarafından karşılanmayan toplam 6.505,05-TL belgeli gideri ve 1.000,00-TL belgelendirilemeyen gideri olduğunun tespit edildiği, bilirkişi raporu gerekçeli ve dosya kapsamıyla uyumlu bulunduğundan hükme esas alındığı dosya kapsamında alınan tüm bilirkişi raporları kapsamında davacının 990,00 TL araç hasar bedeli, 330,04-TL araç çekme ücreti, belgeli- belgesiz tedavi ve yol gideri toplam 7.505,05-TL olmak üzere toplam 8.825,09 TL tazminat isteyebileceği, ancak davacının toplam 1.250,00-TL tedavi gideri istemi, toplam 1.000,00-TL araç değer kaybı, çekici ve hasar bedeli istemi göz önünde bulundurularak, istemle bağlı olarak ve davalı sigorta şirketinin davacıya ait araç hasarı için 1.000-TL ödeme yaptığı gözetilerek 1.250,00-TL tedavi giderine ve davacının bilirkişi raporuyla belirlenen 1.320,04-TL araö hasarından 1.000,00-TL'lik araç hasarına ilişkin ödeme düşüldüğünde geriye kalan 320,04-TL'ye
 hükmetmek gerektiği; davacının zararından davalı sürücü, işleten davalı ...
@@ -67,6 +71,8 @@ hükmetmek gerektiği; davacının zararından davalı sürücü, işleten daval
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili ve davalı ... Yönetim A.Ş.vekili tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/784 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039600800)
 
 Davacı vekili dava dilekçesinde özetle; 12.11.2016 tarihinde, davacının Bahçelievler Mahallesi Prof. ... Caddesi üzerinde yürürken karşıya geçmek istediği anda ... Sokak üzerinden ... Caddesine dönen davalı sigorta şirketine sigortalı, sürücü ... idaresindeki ... plakalı aracın davacıya çarparak yaralanmasına neden olduğunu, dişlerinin kırıldığını, özel bir poliklinikte tedavisinin yapıldığını belirterek fazlaya dair hakları saklı kalmak kaydıyla tedavi giderinden kaynaklanan zararı için şimdilik 100,00 TL'nin avans faiziyle birlikte tahsilini davalıdan tahsiline karar verilmesini talep etmiş, yargılama aşamasında dava değerini 9.000,00 TL olarak ıslah etmiştir.
 
@@ -91,6 +97,8 @@ Davalı vekilinin istinaf başvurusunun HMK.nın 353/1-a-6 maddesi gereğince ka
 
 ## İstanbul BAM 40. HD 2024/721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035266800)
+
 Dava, trafik kazsından kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -101,6 +109,8 @@ Ortopedi ve Travmatoloji Uzmanı Tabip bilirkişi tarafından düzenlenen rapord
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## Ankara BAM 35. HD 2024/643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035351300)
 
 Davacı vekili dava dilekçesinde; 10/03/2014 tarihinde davalı ...'ın sevk ve idaresindeki davalılardan ...'a ait olan ... plakalı, davalı ... Sigorta A.Ş. tarafından ZMMS ile davalı ...
 
@@ -123,6 +133,8 @@ Taraf vekillerinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 S
 
 ## İzmir BAM 11. HD 2024/487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003502100)
+
 Davalı ... vekili, trafik kazası tespit tutanağının hatalı olduğunu, müvekkilinin dönüşünü tamamladığı sırada, yolun sol tarafında park halinde bulunan kamyonetin arkasından elindeki telefonu ile oynayarak çıkan yaya ...'e çarptığını, müvekkilinin araçtan inerek davacıya yardım etmek istediğini, davacının Ege Üniversitesi Hastanesinde Özkanlar Polis Merkezinde görevli ekibe vermiş olduğu ifadesinde müvekkilinden şikayetçi olmadığını, park halinde bulunan kamyonetin arkasından yola çıktığını ayrıca elindeki telefonu ile meşgul olduğunu ve sağına soluna bakmadan yola çıktığını beyan ettiğini, kazanın meydana gelmesinde davacının asli kusurlu olduğunu, tedavi giderleri ve bakıcı giderlerine ilişkin talepler yönünden 6111 sayılı Yasa gereği SGK'nın sorumlu olduğunu, davacının özel hastaneyi tercih etmesinin müvekkilinin sorumluluğunda olmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -138,6 +150,8 @@ Davacı vekili maluliyet raporunun hatalı olduğunu istinaf sebebi olarak ileri
 Açıklanan maddi ve hukuki vakıalar karşısında; Anayasa Mahkemesi'nin KTK 90/İ maddesinin iptali de göz önüne alınıp TBK'nın 54. maddesi ile KTK'nın 98. maddesi hükümleri birlikte değerlendirildiğinde, kazadaki yaralanmadan kaynaklanan geçici iş göremezlik zararından sorumluluk, zarara neden olanlar ile bu kişilerin sorumluluğunu poliçe ile üstlenen sigorta şirketine aittir. (Yargıtay 4. H.D 10.03.2022 tarih 2021/12001 E, 2022/4532 K ve 24.03.2022 tarih 2021/22793 E, 2022/5790 K sayılı kararları). Davalı sigorta vekili ve davalı ... vekilinin bakıcı ve tedavi giderlerinin SGK'nın sorumluluğunda olduğuna yönelik istinaf sebepleri yerinde görülmemiştir.
 
 ## Sakarya BAM 3. HD 2024/362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997808800)
 
 Davalı Mapfre Sigorta A.Ş. vekili cevap dilekçesinde; ... plakalı aracın kaza tarihinde ZMMS Poliçesi ile ... adına sigortalı olduğunu, davalının poliçe limitiyle sorumlu olduğunu, tedavi giderlerinden sorumlu olmadığını, davalının maddi tazminattan sorumlu olduğu düşünülse bile sigortalı araç sürücüsünün kusuru oranında sorumlu olduğunu, kusur oranının ve maluliyetin bilirkişi marifetiyle tespit edilmesi gerektiğini, aleyhe hüküm kurulması halinde faiz türünün yasal faiz olarak uygulanmasını beyanla davanın reddine karar verilmesini talep ve beyan etmiştir.
 

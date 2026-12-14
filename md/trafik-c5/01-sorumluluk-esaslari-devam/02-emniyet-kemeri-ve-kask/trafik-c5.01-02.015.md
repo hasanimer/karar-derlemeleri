@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2025/1582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179110000)
+
 Davacı vekili dava dilekçesinde özetle; davalı ...'e ait davalı ... Sigorta AŞ'ye Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı sürücüsü davalı ... ...'ın yönetimindeki ... plakalı minibüsün, 29/1/2017 günü Sultanbeyli İlçesinde köprü üzerinde seyir halinde iken adı geçen davalı sürücünün hatalı sollamayla şerit ihlali yaparak, müvekkili davacının yolcu olarak bulunduğu ... plakalı araçla çarpıştığını belirterek, belirsiz alacak davası niteliğinde tedavi giderini de kapsayan bedensel yaralanmasından kaynaklanan 18.300 TL maddi tazminatın, tedavi giderlerinden ... (SGK) sorumlu tutulması koşuluyla, davalılardan müştereken ve müteselsilen tahsiline; 50.000 TL manevi tazminatın davalılar ... ... ve ...'den müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.Davalılar ..., SGK ve ... ... vekilleri cevap dilekçelerinde davanın reddini savunmuşlardır.
 
 …
@@ -37,6 +39,8 @@ Kabule ve uygulamaya göre yapılan incelemede ise, 2918 sayılı Karayolları T
 Davalı ... ile davalılar ... ... mirasçıları ... ..., ... ..., Mizgin ..., Fetullah ..., ... ... vekkillerinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 9. HD 2025/1556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177928300)
 
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -55,6 +59,8 @@ A- Davalılar ... Sigorta A.Ş. vekili ve... vekilinin istinaf başvurusunun red
 
 ## İstanbul BAM 9. HD 2025/1545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173921200)
+
 Dosya kapsamından, davacıya ait ... plakalı aracına davalı sigorta şirketine ZMMS poliçesi ile sigortalı ... plakalı aracın çarpması neticesinde meydana gelen kazada, aracın hasarlanması nedeniyle eksik ödenen değer kaybı tazminatı ve ekspertiz ücreti talep edildiği anlaşılmaktadır.İlk Derece Mahkemesince davalı sigorta şirketi tarafından dava açılmadan önce davacıya ait ... plakalı aracın kasko sigortacısı olan ... Sigorta A.Ş'ye toplamda 28.988,39 TL hasar ödemesi yapıldığını ve bakiye poliçe limitinin 10.811,61 TL olduğu itirazında bulunulmuşsa da davalı sigorta şirketi tarafından sunulan ödeme dekontlarında dava konusu trafik kazasına ilişkin davacıya ait araçta meydana gelen hasara ilişkin olduğunun anlaşılamadığı, mahkemece ... Sigorta A.Ş'ye ... plakalı araca ilişkin kasko sigorta poliçesi olup olmadığı, varsa bir örneğinin gönderilmesi ile davalı ... Sigorta A.Ş. tarafından ... plakalı araca ilişkin 22/09/2020 tarihinde meydana gelen kaza nedeniyle ödeme yapılıp yapılmadığı ile ödeme yapılmışsa ödeme dekontlarının gönderilmesi istenmiş olup müzekkere cevabında poliçe örneği, hasar dosyası ve ödeme dekontlarının gönderildiği, ...
 Sigorta A.Ş'nin ... plakalı aracın kasko sigortacısı olduğu, araçta meydana gelen hasarın giderildiği firmaların düzenlediği faturaların bulunduğu ve hasar ödemesinin firmalara yapıldığı ve ödenen tutarların davalı sigorta şirketi tarafından sunulan dekontlardaki miktarlarla uyuşmadığı anlaşıldığından, bilirkişi raporunda hesaplanan bedelden belgelenen ve davacı tarafın da kabulünde olan 1.200,00 TL ödeme düşülerek kalan poliçe limiti dikkate alınarak karar verilmesinde isabetsizlik bulunmamaktadır. Dosya kapsamından hükme esas alınan bilirkişi raporunun istinaf talep eden davalı vekiline HMK 281. maddesi gereğince ihtarat içeren tebligat ile tebliğ edildiği halde davalı vekilinin "yedek parça fiyatlarının fahiş belirlendiğine" ilişkin itirazı bulunmadığı anlaşılmaktadır.
 
@@ -67,6 +73,8 @@ Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalını
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175614000)
 
 Davacı vekili, dava dilekçesinde özetle; davalı sigorta şirketi ile imzalamış olduğu 13.09.2011 ve devamında 25.07.2016 tarihli acentelik sözleşmeleriyle, davalı sigorta şirketinin acenteliğini yaptığını. taraflar arasındaki acentelik sözleşmesinin davalı tarafça Beyoğlu 47. Noterliğinin 24.05.2018 tarih ve ... yevmiye nolu fesih bildirim ihbarnamesi ile 13.09.2018 tarihi itibariyle tek taraflı ve haksız olarak feshedildiğini, yine Beyoğlu 47.
 
@@ -121,6 +129,8 @@ Trafik Kazası Tespit Tutanağında; Kazanın Özeti Bölümünde; olay yeri kav
 
 ## İstanbul BAM 9. HD 2025/1459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170409200)
+
 Caddesi üzerinde Sarıyer-Levent istikametine seyir halindeyken, olay mahalli olan varyant altında bulunan köprü ayağındaki orta refüje geldiği sırada refüje çarparak savrulup varyant ayağına çarpıp akabinde idaresindeki aracın ön kısımlar ile refüjdeki demir bariyer çitlere çarpması sonucu otomobilde yolcu olarak bulunan davacı ...'in meydana gelen trafik kazası sonucu davacı yaralanmış eldeki davayı açarak maddi ve manevi tazminat talep edildiği anlaşılmıştır. 2918 sayılı Karayolları Trafik Kanunu’nun 91/1. maddesine göre işletenlerin, bu Kanun'un 85/1. maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur. Aynı Kanun'un 85/1. maddesinde ise bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olacağı düzenlenmiştir.
 Kaza tarihinde yürürlükte olan 6098 sayılı Türk Borçlar Kanunu'nda haksız fiil halinde müteselsil sorumluların dış ilişkisi 61.maddede düzenlenerek birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanacağı kabul edilmiş ; müteselsil sorumlar arasındaki iç ilişkisi ise 62.maddede düzenlenmiştir. Müteselsil sorumluluğa ilişkin TBK'nın 162/1.maddesine göre ise müteselsil borçlulardan her biri, alacaklıya karşı borcun tamamından sorumludur. Aynı Kanun'un 163.maddesine göre borç tamamen ifa edilinceye kadar alacaklıya karşı bütün borçluların sorumluluğu devam eder. Alacaklı, borçluların birinden, bir kısmından veya hepsinden alacağını talep etme ve dava açma hakkına sahiptir.Davalı ... Otomotiv Tic. San. A.Ş.vekili istinaf dilekçesinde aracın sigorta poliçesi bulunduğunu, bu nedenle zararın sigorta şirketinden tazmin edilmesi gerektiğini belirterek istinaf talep etmiştir.
 
@@ -137,6 +147,8 @@ Bu nedenle geçici ve kalıcı bakıcı giderleri zararlarının, poliçedeki te
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Otomotiv Tic. San. A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2025/1428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171957300)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi istemine ilişkindir.
 

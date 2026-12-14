@@ -42,6 +42,8 @@ Davalı ...A.Ş. vekili ve davalılar ... ve ... vekilinin istinaf başvuruları
 
 ## İstanbul BAM 40. HD 2023/1175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933252200)
+
 3645 sayılı İstanbul Elektrik, Tramvay ve Tünel İdareleri Teşkilât ve Tesisatının İstanbul Belediyesine Devrine Dair Kanunun 3'üncü maddesinin, "B" bendi uyarınca İstanbul'da otobüs servisleri ihdas etmek, işletmek ve işlettirmek suretiyle ulaşımı sürdürme ve görevi tüzel kişiliği bulunan İETT Genel Müdürlüğüne aittir.
 Somut uyuşmazlıkta; trafik kazasına karışan otobüsün denetimi altında bulunduğu davalı İETT'nin düzenlediği elektronik biletle yolcu taşıyabildiğinin anlaşılması karşısında, elektronik yolcu biletini düzenleyen ve denetleme yetkisi bulunan davalı İETT'nin, KTK'nin 3'üncü maddesi ve 85'inci maddesinin 1'inci fıkrası uyarınca trafik kazasından dolayı meydana gelen zarardan, işleten sıfatıyla diğer davalılarla birlikte müştereken ve müteselsilen sorumlu tutulmasında isabetsizlik bulunmamaktadır.Olaydan sonra kolluk tarafından düzenlenen ölümlü/yaralanmalı trafik kazası tespit tutanağı içeriğinde davalı sürücü ...'ın yönetimindeki aracın, dava dışı ... adındaki yaya çarptığı, bu sırada araç içinde bulunan yolcu ...'in frenin etkisiyle yaralandığı, kazanın oluşumunda taşıt yolu üzerinde trafiği tehlikeye düşürecek davranışlarda bulunma kuralına aykırı davranan dava dışı ... ile araçların hızlarının yaya geçitlerine girerken azaltmamak kuralına aykırı davranan davalı sürücü ...'ın neden olduğu belirtilmiş; hükme esas alınan Adli Tıp Kurumu (ATK) Trafik İhtisas Dairesinin 20/4/2018 gün ve 10570 sayılı raporunda, olay yerinde kontrolsüzce kaplamaya girerek seyir halindeki otobüsün
 istikametini kapatıp seyir dengesini bozan dava dışı yayanın kazanın oluşumunda %65, yönetimindeki otobüs ile olay yerinde seyri sırasında yola gereken dikkatini vermeyen, dikkatsiz ve tedbirsiz biçimde seyri sonunda olay yerinde kaplamaya giren yayayı zamanın da fark edememesinin etkisiyle uyguladığı fren tedbiri ile karıştığı kazada %25; otobüste kendi can güvenliğini sağlayacak biçimde tutunmamasının etkisiyle araç içinde düşen davacı ...'in ise %10 oranında kusurlu olduğu bildirilmiş;
@@ -73,6 +75,8 @@ Ancak somut uyuşmazlıkta, kazaya karışan otobüsün Zorunlu Mali Sorumluluk 
 Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.4.d maddesi uyarınca, işletenin veya eylemlerinden sorumlu olduğu kişilerin veya motorlu aracın hatır için karşılıksız olarak kendilerine verilen kişilerin uyuşturucu veya keyif verici maddeler almış olarak aracı sevk ve idare etmeleri sırasında meydana gelmiş veya olay yukarıda sayılan kişilerin alkollü içki almış almaları nedeniyle aracı güvenli sürme yetenekleri kaybetmiş bulunmalarından ileri geliyorsa zarar nedeniyle yapılan ödemenin ''sigorta ettirenden'' rücuen talep edilebileceği düzenlenmiştir.
 
 ## İzmir BAM 11. HD 2023/1148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929882400)
 
 Davalı ... vekili cevap dilekçesinde, davaya konu kaza tarihini kapsayan dönemde 2015/33785 İKN'li Ambulans Sürücülük Hizmeti Alımı gerçekleştirildiğini ve yapılan ihale sonucu ... AŞ ile sözleşme imzalandığını, diğer davalı ... 'ün hizmet alımı kapsamında sürücülük yaptığını, 2015/33785 İKN'li ihale doğrultusunda düzenlenen Ambulans Sürücülük Hizmeti Alımı Teknik Şartnamesi hükümleri dikkate alındığında hizmet alımı kapsamındaki araç sürücüsünün kusurunun tespit edilmesi halinde sorumluluk, yüklenici ...
 
@@ -114,6 +118,8 @@ Antalya 3. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 24/12/2020
 
 ## Ankara BAM 26. HD 2023/1110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982019900)
+
 Davacı vekili, 12.07.2009 tarihinde davalının Zorunlu Mali Mesuliyet Sigortacısı olduğu, dava dışı ... yönetimindeki ... plakalı aracın park etmeye çalıştığı sırada, davacının aracın kasasına çıkmaya çalıştığını, merdivenden yere düştüğü bunu fark etmeyen sürücünün davacının ayağından geçerek onun yaralanmasına neden olduğu trafik kazasında davacının yaralandığını belirterek HMK'nın 107.maddesi gereğince fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik; kalıcı iş göremezlik tazminatı için 5.100,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, dava konusu kazaya karışan ... plakalı aracın davalı sigorta şirketince 08.02.2009-04.09.2009 tarihleri arasında geçerli olmak üzere 22771934 nolu trafik sigorta poliçesiyle sigortalı olduğu ve sorumluluklarının da sigortalı araç sürücüsünün kusuru oranında poliçe limitiyle sınırlı olduğunu, davacının kendilerine başvuru yaptığını, gerekli belgeleri sunmadan, ödeme süresini beklemeden dava açtığını, davanın usulden reddi gerektiğini, ATK’dan kusur ve maluliyet raporu alınması gerektiğini, dava tarihinden itibaren yasal faiz uygulanabileceğini, davanın reddini savunmuştur.
@@ -151,6 +157,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince es
 
 ## Kayseri BAM 3. HD 2023/1056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898651700)
+
 Somut olayda; dosya arasındaki 15/01/2020 tarihli Adli Tıp Kurumu Ankara Grup Başkanlığı kusur raporuna göre davalı ... 'in işleteni davalı ... A.Ş.'nin trafik sigortacısı olduğu ... plaka sayılı aracın sürücüsünün kazanın meydana gelmesinde %100 oranında kusurlu olduğu anlaşılmıştır. Erciyes Üniversitesi Tıp Fakültesi, Adli Tıp Anabilim Dalı Başkanlığının 30/10/2019 tarihli raporuna göre davacı ... 'ın %8 oranında meslekte kazanma gücünü kaybetmiş sayılacağı, iyileşme süresinin altı (6) ay olduğu tespit edilmiş, bu raporun "Özürlülük Ölçütü, Sınıflandırması ve Özürlülere verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" kapsamında hazırlandığı görülmüştür. Aktüerya uzmanı bilirkişi ve doktor bilirkişi tarafından müştereken hazırlanan 25/01/2022 tarihli bilirkişi ek raporunda, davacı ... 'ın %8 özür oranına göre nihai gerçek sürekli iş göremezlik zararının 220.923,59 TL olduğu, SGK tarafından karşılanmayan tedavi masrafları toplamının 8.000,00 TL olduğu belirlenmiştir.
 Aktüerya uzmanı bilirkişi tarafından hazırlanan 25/01/2022 tarihli bilirkişi ek raporundaki hesaplamalarda prograsif rant yöntemi ve TRH 2010 yaşam tablosu kullanılmıştır.Maluliyete ilişkin alınacak raporlar 11/10/2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik'i, 01/09/2013 tarihi ile 01/06/2015 tarihleri arasında sonrada Maluliyet Tespiti İşlemleri Yönetmelik'i, 01/06/2015 tarihi ile 20/02/2019 tarihleri arasında Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine, 20/02/2019 tarihinden sonra da Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir. (Yargıtay 4. Hukuk Dairesi'nin E:2021/11777, K:2022/4888 sayılı ve Yargıtay 4.
 
@@ -165,6 +173,8 @@ Tedavi giderleri bakımından bir talep olduğunda mahkemece, davaya konu edilen
 
 ## İstanbul BAM 9. HD 2023/1052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911740700)
+
 Mahkemece hükme esas alınan Selçuk Üniversitesi Tıp Fakültesi Hastanesi Adli Tıp Anabilim Dalı tarafından hazırlanan raporun Erişkinler İçin Engellilik Değerlendirmesi Yönetmelik kapsamında olmadığını, Selçuk Üniversitesi tarafından hazırlanan raporda davacının geçirdiği trafik kazasına bağlı yaralanması sebebiyle Özürlülük Ölçütü, Sınıflandırılması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümleri kapsamında kişinin tüm vücut engellilik oranının %11 olduğu, iyileşme süresinin 18 aya kadar uzayabileceğinin belirtildiğini, yine aynı hastanenin 26.10.2018 tarihli engelli sağlık kurulu raporunda ise davacının engel oranının %37 olduğunun belirtildiğini, bu sebeple maluliyet raporları arasındaki çelişki giderilerek karar verilmesi ile müvekkili kurumun geçici iş göremezlik tazminatına ilişkin sorumluluğunun bulunmadığını, 01/06/2015 tarihli trafik genel şartları gereği sağlık gideri teminatından SGK'nın sorumlu olduğunu, davacının ceza davasında yaralanmasına sebebiyet veren şahıstan davacı ve şikayetçi olmadığından şahsi haklarından da vazgeçtiği artık hukuk mahkemesinde de dava açamayacağını, davacının ehliyetsiz sürcünün aracında yolculuk etmesi ve
 koruyucu ekipman olmadan araca binmesi sebebiyle müterafik kusur ve hatır taşıması indirimi yapılması gerekirken doğrudan aktüer hesabı üzerinden hüküm kurulduğunu, KTK'nun 21. maddesi uyarınca araçların trafik belgesi ve tescil plakası alma zorunluluğu olduğunu, kazaya sebebiyet veren motosikletin tescilsiz olması sebebiyle ...’nın sorumluluğu bulunmadığını belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 
@@ -173,6 +183,8 @@ koruyucu ekipman olmadan araca binmesi sebebiyle müterafik kusur ve hatır taş
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/1025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915552600)
 
 Davacı vekili dava dilekçesinde;19/10/2013 tarihinde .... ... Hastanesi açık otoparkında davalılardan .... sürücüsü olduğu diğer davalı ..... işleteni olduğu ve davalı sigorta şirketi tarafından ZMMS ile sigortalı araç ile ...
 
@@ -193,6 +205,8 @@ Alınan raporda, mevcut duyma kaybının doğuştan geldiğine yönelik açık b
 Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 1. Asliye Ticaret Mahkemesi tarafından verilen 20/10/2020 tarihli 2020/329 Esas - 2020/609 Karar sayılı kararın, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/1018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913838100)
 
 6098 sayılı Türk Borçlar Kanunun 74 üncü maddesinin, 1 inci fıkrası karşısında Gaziosmanpaşa 3 üncü Asliye Ceza Mahkemesinin 2012/1338 (E) sayılı davasındaki verilen hükmün kesinleşmesinin bekletici sorun yapılmamasının yerinde olduğu kabul edilmiş; davacı vekili tarafından ıslah dilekçesiyle talep edilen tazminatlara uygulanacak faizin türünün değiştirilerek ve davaya konu geçici iş göremezlik tazminatı talebinin dokuz aylık süreyi kapsayacak biçimde genişletildiğinin, şikayetten vazgeçmenin sonuçlarına ilişkin 5237 sayılı Türk Ceza Kanununun 73 üncü maddesinin 7 nci fıkrası uyarınca, şikayetten vazgeçtiği ileri sürülen davacı ...'un şahsi haklarından da vazgeçtiğini ayrıca açıkladığına ilişkin belge de sunulmadığının anlaşılması karşısında, davalılar ... ile ...
 Sanayi Ticaret Limited Şirketi vekilinin bu konuya yönelen istinaf nedeni de yerinde görülmemiştir.Hükme esas alınan kusura ilişkin Adli Tıp Kurumu (ATK) İstanbul Trafik İhtisas Dairesinin 4/5/2017 tarihli raporunda, yönetimindeki traktör ile gündüz vakti yerleşim yeri sınırlarında sokakta seyrini sürdürürken yola gereken dikkatini vermeyen, hızını yol koşullarına ve aracın teknik özelliklerine göre ayarlamayan, yola çıkan çocuğa çarpmamak için kontrollü manevrayla birlikte fren tatbik etmeyip vasıtayı kontrolsüzce sola yönlendirmesiyle aracın hakimiyetinden çıkmasına neden olan davalı sürücü ...'ın kazanın oluşumunda %60, davalı sürücünün yönetimindeki aracın seyir şeridine girerek davalının sürüş dengesinin bozulmasına neden olan kimliği saptanamayan çocuğun hatalı tutum ve davranışlarının olayın oluşu üzerinde %40 oranında etken olduğu, davacı yaya ...'un ise kusursuz olduğu bildirilmiş;

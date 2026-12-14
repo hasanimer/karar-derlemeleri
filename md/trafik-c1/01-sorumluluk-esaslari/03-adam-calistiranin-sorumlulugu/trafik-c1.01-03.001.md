@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726494100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait işyerinde çalışırken 21.12.2009 tarihinde geçirdiği iş kazasında sağ gözüne tel batması nedeniyle sakat kaldığını, aylık ücretinin 720TL olduğunu, ayrıca yemek ve servis sosyal haklarından yararlandığını, iş kazasının davalı şirketin gerekli iş sağlığı ve güvenliği önlemlerini almaması nedeniyle meydana geldiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 50.000TL manevi ve 20.000TL maddi olmak üzere toplam 70.000TL tazminatın faizi ile birlikte davalıdan tahsilini talep etmiş; 14.02.2014 tarihli ıslah dilekçesi ile maddi tazminat talebini arttırarak 75.150,10TL’ye yükseltmiştir.
 
 …
@@ -36,6 +38,8 @@ Mahkemece, maddi tazminat isteminin kabulüne, manevi tazminat isteminin ise kı
 Bir kimsenin kusurlu ve hukuka aykırı bir fiille sözleşme dışında diğer bir kimseye vermiş olduğu zararın giderilmesini düzenleyen sorumluluk haksız fiil sorumluluğu olup, Türk Borçlar Kanunu'nun 49. vd. maddelerinde düzenlenmiştir. Diğer taraftan tazminat, adam çalıştıranın sorumluluğu (TBK m. 66), hayvan bulunduranın sorumluluğu (TBK m. 67), yapı malikinin sorumluluğu (TBK m. 69), tehlike sorumluluğu (TBK m. 71) gibi kusursuz sorumluluk hâllerinde ortaya çıkabileceği gibi, Türk Medeni Kanunu'nun 369. maddesinde yer alan ev başkanının sorumluluğu, 2918 sayılı Karayolları Trafik Kanunu'nun (2918 sayılı Kanun) 85. maddesinde düzenlenen araç işletenin sorumluluğu hâllerinde de söz konusu olabilmektedir.
 
 ## Yargıtay 4. HD 2025/12585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188647500)
 
 Davacı tarafa taleplerini açıklanması için verilen süre sonrası, davacı vekili 30.01.2019 tarihli dilekçesi ile taleplerini somutlaştırarak, davacılar ... ile ... için geçici iş göremezlik, sürekli iş göremezlik, tedavi ve iyileşme giderleri, ekonomik geleceğin sarsılmasından doğan zararlar ile destekten yoksun kalma tazminatı talep ettiklerini; davacılar ... ve ... için ise destekten yoksun kalma tazminatı taleplerinin olduğunu beyan etmiştir.
 
@@ -57,6 +61,8 @@ Mahkemece, alınan kusur raporlarında davalı .... Şti.'ye kusur atfedilmediğ
 
 ## Yargıtay 10. HD 2024/9300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091716300)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabul ve kısmen reddine karar verilmiştir.
 
 …
@@ -77,6 +83,8 @@ Davacı vekilinin temyiz itirazları nedeniyle İlk Derece Mahkemesi kararının
 
 ## Yargıtay 10. HD 2023/10168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012651100)
+
 Davalı vekili cevap dilekçesinde özetle; uygun illiyet bağı ortadan kalkmış olduğundan dolayı olayın iş kazası olarak nitelendirilemeyeceği, kusurlu ve/veya kusursuz sorumluluğu söz konusu olmadığı, davacının özlük haklarında ve maaş alacaklarında herhangi bir eksilme söz konusu olmadığından bahisle davanın reddine karar verilmesi gerektiğini savunmuştur.
 
 …
@@ -95,6 +103,8 @@ Somut olayda, İlk Derece Mahkemesince davalıya bir kusur atfedilmemiş olsa da
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/1361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579385000)
 
 Davacılar vekili, ...'ın, davacılardan ...'nın imam nikahlı eşi, diğer davacıların da babası olduğunu, ...'ın ... Tarım Ür. Üretim Paz.
 
@@ -119,6 +129,8 @@ SONUÇ: Yukarıda (1) nolu bentde açıklanan nedenlerle temyiz edilen hükmün 
 
 ## Yargıtay 10. HD 2019/4882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525124100)
+
 Dava, rücuan tazminat istemine ilişkindir.
 
 Mahkemece, ilamda belirtildiği şekilde davanın kısmen kabul kısmen reddine karar verilmiştir.
@@ -136,6 +148,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 21. HD 2019/4728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520061900)
+
 Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
 …
@@ -147,6 +161,8 @@ Mahkemece, davalı ... Halinde ... yönünden davanın reddine, davacı babanın
 Diğer taraftan destekten yoksun kalma tazminatı, adam çalıştıranın sorumluluğu (TBK m. 66), hayvan bulunduranın sorumluluğu (TBK m. 67), yapı malikinin sorumluluğu (TBK m. 69) ve tehlike sorumluluğu (TBK m. 71) gibi sözleşme dışı sorumluluk sebebiyle kusursuz sorumluluk hâllerinde de ortaya çıkabilmektedir. Ayrıca Türk Medeni Kanunu’nun 369 uncu maddesinde yer alan ev başkanının sorumluluğu, Karayolları Trafik Kanunu’nun 85 inci maddesinde yer alan araç işletenin sorumluluğu da sözleşme dışı kusursuz sorumluluk hallerine örnek teşkil etmektedir.
 
 ## Yargıtay 21. HD 2019/807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498583100)
 
 Davacı, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
 
@@ -163,6 +179,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2018/9893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460748100)
+
 Dava, rücuan tazminat istemine ilişkindir.
 
 Mahkemece, ilamında belirtildiği şekilde, davanın reddine karar verilmiştir.
@@ -176,6 +194,8 @@ Dava; 18.01.2006 tarihli trafik kazasında yaralanan sigortalıya bağlanan malu
 SONUÇ : Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2017/6409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390503700)
 
 Dava, rücuan tazminat istemine ilişkindir.
 
@@ -191,6 +211,8 @@ SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2015/13177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171771400)
+
 Dava, rücuen tazminat istemine ilişkindir.
 
 …
@@ -204,6 +226,8 @@ Bu haliyle davalı işverenin sorumluluğunun, kusursuz sorumluluk hallerinden, 
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2014/5235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107837100)
 
 Mahkemece davalı işveren R... Güvenlik AŞ ile servis hizmeti alınan A..
 
@@ -221,6 +245,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2013/20650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464447000)
+
 Dava, rücuan tazminat istemine ilişkindir.
 
 Mahkemece, davanın kabulüne karar verilmiştir.
@@ -235,6 +261,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/16750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786026100)
+
 Davacı vekili, müvekkilinin eşinin sevk ve idaresindeki araç ile davalıların trafik sigortalısı, sürücüsü, maliki, sürücünün istihdam edeni olduğu aracın çarpışması sonucu müvekkilinin kolundan yaralandığını ve halen tedavi gördüğünü belirterek, 1.000,00TL maddi 20.000,00TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -246,6 +274,8 @@ Her ne kadar mahkemece, davacının davasını ispatlayamadığı gerekçesi ile
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2013/9017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440392400)
 
 Dava, rücuan alacak istemine ilişkindir.
 
@@ -265,6 +295,8 @@ S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA
 
 ## Yargıtay 17. HD 2013/5884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567443500)
+
 Davacı vekili, davalıların işleteni ve sürücüsü olduğu aracın trafik kazası sonucu müvekkili şirkete kasko sigortalı araçta hasara neden olduğunu ve hasar bedelinin sigortalılarına ödendiğini ileri sürerek, 4.637,00 TL. tazminatın ödeme tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalılar, kusur ve hasarı kabul etmediklerini, davanın reddi gerektiğini savunmuşlardır.
@@ -280,6 +312,8 @@ Mahkemece toplanan delillere göre; davalı ... yönünden davanın reddine, ...
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 10. HD 2013/5736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524927900)
 
 Dava, davacının rücuan tazminat istemine ilişkindir.
 
@@ -300,6 +334,8 @@ Yasa Koyucu tarafından, 25.02.2011 tarihli Resmi Gazetede yayımlanarak yürür
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2013/3657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821452400)
 
 Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 

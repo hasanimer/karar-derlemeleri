@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2011/7389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791259400)
+
 Davacı 3.kişi vekili, 11.5.2007 tarihinde aldıkları ... plakalı araca davalı İdare tarafından 26.3.2008 tarihinde haciz konularak 13.12.2009 tarihinde parka çekildiğini belirterek haczin kaldırılmasını;15.1.2010 ve 19.2.2010 tarihli dilekçesiyle de haczin 4.1.2010 tarihinde kaldırıldığını,aracı haksız haciz nedeniyle 2 ay 21 gün kullanamadıklarından günlük 150,00TL'den hesaplanacak kira bedeli ile 2009/535 Esas sayılı dava dosyasındaki masrafların davalıdan tahsilini istemiştir.
 
 Davalı alacaklı vekili, Adli yargının görevli olmadığını, ilk haczin 31.8.2007 ikinci haczin 4.1.2010 tarihinde kaldırıldığından davanın konusuz kaldığını belirterek davanın reddini savunmuştur.
@@ -37,6 +39,8 @@ O halde mahkemece istihkak davası yönünden dava konusuz kaldığından konusu
 SONUÇ:Yukarıda açıklanan nedenlerle davacı 3.kişi vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/4308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790082900)
 
 Davacı vekili, davalı taraf aracının müvekkiline ait araca çarpması nedeniyle değer kaybı, hasar bedeli ve araç mahrumiyeti toplamı 28.543 TL tutarında zararları olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere bu bedelin olay tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
@@ -58,11 +62,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı ... vekilinin temyiz itirazını
 
 ## Yargıtay 15. HD 2010/6338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779204300)
+
 Şu halde mahkemece uyuşmazlık konusu hakkında uzmanlığı bulunan bir bilirkişinin görüşüne başvurularak dava konusu aracın çalındığı 12.12.2005 tarihinden bulunarak davacıya teslim edildiği 03.01.2010 tarihine kadarki dönem için davacının isteyebileceği net araç mahrumiyeti bedelinin tespit ettirilmesi ve bulunacak bu bedel üzerinden hükme varılması gerekirken davacının dosyaya ibraz ettiği kira sözleşmesinin adi nitelikte olduğu ve sözleşmeye ilişkin kiralama bedellerinin tahsil edildiğine dair makbuz ibraz edilemediği gerekçe gösterilerek hukuki uyuşmazlığa ve dosya kapsamına uygun düşmeyen sebeplerle davanın reddine karar verilmesi usul ve yasaya aykırı olmuş, bozmayı gerektirmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/7543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869260700)
 
 Davacı vekili dava dilekçesinde, müvekkiline ait araca, davalıların malik ve sürücüsü oldukları aracın tam kusurlu çarpması sonucu hasar meydana geldiğini belirterek, kasko sigortasınca karşılanmayan 3.540.00 YTL araç kiralama bedeli ve 3.000.00 YTL değer kaybı toplamı olan 6.540.00 YTL’nın, dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -82,6 +90,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacının tüm, dava
 
 ## Yargıtay 17. HD 2008/3337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876567900)
+
 Davacı vekili, müvekkiline ait araca, davalıların maliki ve sürücüsü olduğu aracın tam kusurlu çarparak hasara neden olduğunu, bu kaza nedeni ile araçta taşınan CD'lerden 224 tanesinin zarar gördüğünü, zarar gören CD'lerin bedeli olan 1.753.50 YTL ile 2.220 YTL araç kirası, 500 YTL çekici ve 250 YTL ekspertiz masrafı olmak üzere toplam 4.723.50 YTL'nın tahsili için başlatılan icra takibinin davalıların itirazı üzerine durduğunu ileri sürerek itirazın iptali ile %40 icra inkar tazminatı talep etmiştir. Davasını daha sonra ıslah ederek toplam 5.203.50 YTL'nın kaza tarihinden işleyecek ticari faizi ile birlikte davalılardan tahsilini talep etmiştir.
 
 Davalılar vekili cevabında, davacının ıslahla dava türünü değiştiremeyeceğini, buna muvafakatlarının olmadığını, 40 adet CD'nin zarar gördüğünü, kusurlarının olmadığının savunarak davanın reddini istemiştir.
@@ -95,6 +105,8 @@ Bu durumda, davacının aracı pert olduğuna göre, yeni bir araç satın alana
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin tüm, davalılar vekilinin sair temyiz itirazlarının reddi gerekmiştir, 2 nolu bentde açıklanan nedenle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2008/3101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876553200)
 
 Davacı vekili, müvekkiline ait park halindeki araca, davalıların malik ve sürücüsü oldukları aracın tam kusurlu olarak çarpması sonucu hasar meydana geldiğini belirterek, fazlaya ilişkin haklar saklı kalmak üzere, 2.100.00 YTL hasar bedeli, 4.000.00 YTL değer kaybı ve 200.00 YTL araç mahrumiyeti bedeli toplamı olan 6.300.00 YTL’nin olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş, yargılama aşamasında verdiği ıslah dilekçesi ile talebini 8.400.00 YTL arttırarak 14.700.00 YTL’ye çıkarmıştır.
 
@@ -114,6 +126,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... ... vekilin
 
 ## Yargıtay 17. HD 2006/5329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16211700)
+
 Davacı vekili, davalı ... adına kayıtlı davalı Erdoğan idaresinde bulunan 54 ... 077 plakalı aracın müvekkiline ait 34 ... 9231 plakalı araca çarpması nedeniyle araçta 10.689.731.080 TL hasar bedeli belirlendiğini, 2.750.000.000 TL'nin davalının sigorta şirketi tarafından ödendiğini, aracın tamirde kalacağı 45 gün süresince 2.300.000.000 TL kira bedeli ödeneceğini, aracın İstanbul'a nakli için 118.000.000 TL çekici ücreti ödendiğini belirterek 10.357.731.080 TL tazminatın olay tarihinden işleyecek yasal faizi ile birlikte davalılardan müteselsilen tahsilini talep etmiştir.
 
 Davalılar vekili, kusur oranı ve talep edilen tazminat miktarını kabul etmediklerini, davanın reddini savunmuştur.
@@ -129,6 +143,8 @@ Kabule göre de; talep konusu 10.357.731.080 TL'nin kabul ve reddedilen kısıml
 Sonuç: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin sair temyiz itirazlarının reddine, (2, 3 ve 4) nolu bentlerde açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün (BOZULMASINA)
 
 ## Yargıtay 17. HD 2005/10615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16458300)
 
 Davacı vekili, davalılardan U.......Ltd. Şti'ne ait ...'ın sevk ve idaresindeki 34..........3137 plakalı aracıyla müvekkiline ait 34.......7078 plakalı aracına çarptığını belirterek hasar, değer kaybı, araç mahrumiyeti ve KDV toplamı olarak 3.500.000.000 TL'sı tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiştir.
 

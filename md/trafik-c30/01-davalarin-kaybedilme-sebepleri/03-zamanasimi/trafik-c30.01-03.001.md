@@ -38,6 +38,8 @@ Bunun yanı sıra başvurucu tarafından, belirtilen haber içeriğinde evinde �
 
 ## Yargıtay HGK 2025/5 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131055100)
+
 Davacılar vekili dava dilekçesinde; davalının işleteni ve sürücüsü olduğu aracın davacıların desteği ... idaresinde bulunan araca çarpması sonucunda desteğin vefat ettiğini, olayda davalı ...’un 5/8 oranında kusurlu olduğunu, yoldan kaynaklanan kusurun ise 3/8 olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL maddi tazminat talep etmiş, ıslah dilekçesi ile talebini müvekkili ... için 222.752,14 TL, ... için ise 62.470,55 TL’ye artırmıştır.
 
 Davalı ... vekili cevap dilekçesinde; kusur oranı ve tazminat miktarını kabul etmediklerini, ıslah dilekçesinin zamanaşımı süresi dolduktan sonra verildiğini belirterek davanın reddini savunmuştur.
@@ -56,6 +58,8 @@ Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Öz
 
 ## Yargıtay HGK 2024/31 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012498300)
+
 Davacılar vekili dava dilekçesinde; davalıların işleteni ve sürücüsü olduğu otobüsün, davacı ...'in idaresindeki motosiklete çarpmasıyla meydana gelen kazada davacının ağır biçimde yaralandığını ve çalışma gücünü kaybettiğini, bakıma muhtaç hâle geldiğini, davacı annenin oğlunun tedavisi için Sosyal Güvenlik Kurumu (SGK) tarafından karşılanmayan masraf yaptığını ve oğlunun gelecekteki desteğinden yoksun kaldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, davacılar için 1.000,00'er TL maddi tazminat ile toplam 40.000,00 TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiş; 31.05.2012 tarihli ıslah dilekçesiyle, davacı ... için maddi tazminat taleplerini 600.098,00 TL'ye yükseltmiştir.
 
 …
@@ -70,6 +74,8 @@ Yukarıdaki ilkeler ışığında somut olay değerlendirildiğinde; trafik kaza
 Mahkemece, kaza nedeniyle oluşan bedensel zararın sebep olacağı maluliyet oranının belirlendiği tarihin, zararın öğrenilmesi kavramına bir etkisi olmadığı, bedensel zararın (yaralanmanın) gerçekleşmesi ve bu yaralanmayla ilgili tedavinin tamamlanması ile zararın kapsamının belli olduğunun kabul edilmesi gerektiği, kaza nedeniyle değişen ya da gelişen bir arızanın bulunmadığı, davaya konu olay bakımından uygulanması gereken beş yıllık ceza zamanaşımı süresinin geçtiği gibi KTK'nın 109/2 maddsinde düzenlenen ve her hâlde öngörülen on yıl olarak öngörülen sürenin de dolduğu, davalı ... Başkanlığı vekilinin, süresinde zamanaşımı def'îni ileri sürdüğü gözetilerek, bu davalı yönünden ıslah edilen kısım için davacı talebinin reddine karar verilmesi gerekirken; hatalı gerekçe ile yazılı şekilde karar verilmesi isabetli bulunmamıştır.
 
 ## Yargıtay HGK 2023/299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897498800)
 
 Davacı vekili dava dilekçesinde; 07.12.2004 tarihinde dava dışı ... ve idaresindeki zorunlu mali sorumluluk sigortası bulunmayan aracın davacının yolcu olarak bulunduğu motosiklete çarpması sonucu davacıda %19 oranında malûliyet oluştuğunu, kazanın dava dışı sürücünün kusuruyla meydana geldiğini ileri sürerek 02.09.2014 harç tarihli ıslah dilekçesiyle artırdığı 12.041,34 TL malûliyet tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -101,6 +107,8 @@ Görüldüğü üzere mahkemece ilk kararda KTK’nın 109/2 nci maddesine dayan
 
 ## Yargıtay HGK 2020/982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638471500)
+
 Davacılar vekili 31.03.2015 harç tarihli dava dilekçesinde; müvekkillerinin desteğinin sevk ve idaresinde bulunan sigortasız motosiklet ile 02.10.2006 tarihinde yaptığı kaza sonucu vefat ettiğini, kazanın desteğin kendi kusurundan kaynaklandığını, müvekkillerinin destekten yoksun kalan üçüncü kişi sıfatıyla zamanaşımı süresi içinde dava açtıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile eş ... için 2.000,00TL ve diğer davacılar için 1.000,00'er TL olmak üzere toplam 5.000,00TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek ticari faizi ile davalıdan tahsiline karar verilmesini talep etmiş iken; 22.10.2015 havale tarihli ıslah dilekçesi ile dava değerini toplam 57.500,00TL’ye yükseltmiştir.
 
 …
@@ -123,6 +131,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının açık
 
 ## Yargıtay HGK 2020/277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602208100)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
 Davacılar vekili; davalı ... şirketine zorunlu trafik sigorta poliçesiyle sigortalı aracın sürücüsü ve işleteni olan davacıların desteğinin 24.07.2008 tarihinde meydana gelen tek taraflı trafik kazasında vefat ettiğini ileri sürerek toplam 7.000,00TL destekten yoksun kalma tazminatının olay tarihinden işleyecek avans faiziyle davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -143,6 +153,8 @@ kabulü ile Hukuk Genel Kurulunun 09.04.2019 tarihli ve 2019/17-1508 E., 2019/42
 
 ## Yargıtay HGK 2011/710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17157500)
+
 Davalılar vekilleri, davanın 2 yıllık zamanaşımından sonra açıldığını, davanın reddini savunmuşlardır.
 
 Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, muris yönünden ceza zamanaşımının uygulanamayacağı, davanın 2 yıllık zamanaşımı içinde açılmadığı gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
@@ -157,6 +169,8 @@ O halde uygulanması gereken zamanaşımı süresi, ceza zamanaşımı süresi o
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "Geçici madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429.Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2011/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77242400)
 
 Davalı Y...Nakliyat Turizm İnşaat Sanayi Limited Şirketi vekili, 2918 sayılı KTK'nun karayolunda uygulanacağını, olayın meydana geldiği mahallin karayolu olmadığını bu nedenle genel hükümlerin uygulanamayacağını, haksız fiil hükümleri gereğince 1 yıllık zamanaşımı süresinin dolduğunu, kusuru, hasarı kabul etmediğini belirterek davanın B...Sigorta A.Ş.'ne ihbarını ve davanın reddini savunmuştur.
 
@@ -237,6 +251,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/13740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189213900)
+
 Davacılar vekili asıl dava dilekçesinde; davalılardan ...'ın sürücüsü, diğer davalı şirketin işleteni olduğu aracın yaya konumunda olan ...'a çarparak yaralanmasına neden olduğunu belirterek 20.000,00 TL maddi tazminatın işlemiş 2.000,00 TL tutarındaki faizi ve işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -253,6 +269,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalılar vekilinin birle
 
 ## Yargıtay 4. HD 2025/9947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172925900)
+
 Davacı vekili dava dilekçesinde; davalı ... Belediyesi ... İşletmeleri Genel Müdürlüğü'ne ait, davalı ...'ın sevk ve idaresindeki aracın, yaya olan müvekkiline çarpması sonucu davacının ömür boyu sakatlanarak, meslekte kazanma gücünü %100 olarak kaybettiğini, ...
 
 …
@@ -265,6 +283,8 @@ Somut olayda kazanın 16.08.2005 tarihinde meydana geldiği, davacının son ted
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davalı ... Belediyesi ... Genel Müdürlüğü temyiz itirazlarının kabulü ile temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2025/7610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151802900)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 

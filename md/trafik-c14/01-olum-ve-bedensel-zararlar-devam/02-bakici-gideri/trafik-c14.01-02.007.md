@@ -48,6 +48,8 @@ Davalı ... vekili ve davalı ... Sigorta A.Ş. vekilinin istinaf başvuruların
 
 ## Ankara BAM 26. HD 2026/841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209946500)
+
 Davacı vekili, 17.09.2014 tarihinde, davacının içerisinde yolcu olarak bulunduğu, davalı ... Sigorta Anonim Şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ... sevk ve idaresindeki ... plakalı araç ile davalı ... Sigorta Şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ... sevk ve idaresindeki ... plakalı aracın çarpışması sonucu meydana gelen trafik kazası neticesinde, davacının ağır şekilde yaralandığını, kazadan sonra düzenlenen kaza tespit tutanağında, iki araç sürücüsünün de kusurlu olduklarının belirtildiğini, dava açılmadan önce ...
 
 …
@@ -63,6 +65,8 @@ Dava, trafik kazasından kaynaklanan yaralanma nedeniyle geçici ve sürekli iş
 Yukarıda belirtilen maddelerden de anlaşılacağı üzere, geçici işgöremezlik tazminatı, yaralanan kişinin iyileşme süresince çalışamaması nedeniyle ortaya çıkan zarar, bakıcı gideri ise iyileşme süresi veya ömür boyu başkasının yardımına ihtiyaç duyulması olup, TBK'nın 54. maddesinde sayılan bu zararlardan, zarar sorumluları 2918 sayılı Karayolları Trafik Kanununun 85. ve 91.maddeleri gereğince, araç işleteni ve zorunlu mali sorumluluk sigortası sorumlu olduğundan ve KTK'nın 98. maddesinde belirtilen SGK'nın sorumlu olduğu sağlık hizmet bedeli kapsamında geçici işgöremezlik zararı ve bakıcı gideri bulunmadığından ve Kanun ile düzenlenmeyen hususun zorunlu mali sorumluluk sigortası genel şartları ile düzenlenmesi mümkün olmadığı gibi kanun maddesine aykırı genel şart hükümleri de getirilemeyeceğinden davalı sigorta şirketinin geçici işgöremezlik zararından sorumlu olmayacağı yönündeki istinaf gerekçesi yerinde değildir.
 
 ## İstanbul BAM 9. HD 2026/840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204112200)
 
 Dava, yarala-malı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -91,6 +95,8 @@ Davalı vekili davaya cevap dilekçesinde özetle; kazaya karışan ... plaka sa
 Geçici iş göremezlik tazminatından, bakıcı giderinden ve davacı tarafça belgelendirilemeyip SGK tarafından karşılanmayan tedavi giderlerinden, kaza ve dava tarihi itibariyle yürürlükte bulunan mevzuat hükümleri uyarınca zorunlu mali sorumluluk sigorta şirketi de sorumlu olduğundan, davalı sigorta şirketi vekilinin geçici iş göremezlik tazminatından sorumlu olmadıkları yönündeki istinaf talebi yersizdir.
 
 ## Ankara BAM 26. HD 2026/771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208384700)
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; olay tarihinde davalı ... Gıda Dağ.
 
@@ -135,6 +141,8 @@ gerektiğinin belirtildiği, mahkemece anılan delillerin değerlendirilmesiyle 
 
 ## Ankara BAM 26. HD 2026/698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207701000)
+
 Davacı vekili, dava dilekçesinde; 25.04.2022 tarihinde davalı tarafından zorunlu mali mesuliyet sigortası ile sigortalanan aracın sürücüsünün yaya olan davacıya çarpmasıyla trafik kazası meydana geldiğini ve davacının yaralandığını, uzun süren bir tedavi süreci geçirdiğini, neticede tam iyileşemeyerek sürekli maluliyeti oluştuğunu, zararlarından davalının sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 50.000,00-TL sürekli iş göremezlik, 100,00-TL geçici iş göremezlik, 50,00-TL bakıcı ve 50,00-TL tedavi gideri olmak üzere toplam 50.200,00-TL maddi tazminatın kaza tarihinden işleyecek avans faizi ile davalıdan tahsilini istemiş, değer artırım dilekçesiyle de; dava değerini 230.152,13-TL'ye yükseltmiştir.
 
 Davalı vekili cevap dilekçesinde; davacı tarafın eksik evrakla başvurduğundan usulüne uygun başvuru yapmadığını, dava şartının sağlanmadığını, belirterek davanın usulden reddine karar verilmesini aksi kanaatte olunursa davayı kabul anlamına gelmemek üzere, davacının, kusuru, maluliyeti ve zararını kanıtlaması gerektiğini, ayrıca SGK tarafından rücuya tabi ödeme var ise nazara alınması gerektiğini savunarak davanın reddini istemiştir.
@@ -155,6 +163,8 @@ Davacı hakkında tanzim edilen raporda, davacının engel oranın alt ekstremit
 Davalının tedavi gideri ve bakıcı giderine yönelik istinaf sebeplerinin incelenmesinde; Haksız fiilden kaynaklanan cismani zarar nedeniyle TBK'nın 54. maddesi kapsamında kalan tedavi giderlerini, KTK'nın 92. maddesinde, sigorta teminatı kapsamında dışında tutulmadığından, KTK'nın 98. maddesi kapsamında SGK'nın sorumlu olduğu tedavi giderleri hariç olmak üzere, sigorta şirketinden de, tedavi ve sağlık gideri teminatı kapsamında, tedavi giderleri talep edilebilir ise de; davacının bu kapsamdaki zararlarının da denetime elverişli rapor ile tespit edilmesi gerekir. Bu çerçevede, zarar görenin iyileşme süresi içerisinde bakıcı ihtiyacının tespit edildiği ve bu durumda tazminat hesaplandığı durumda, bakıcı ihtiyacı, davacının refakatçiye ihtiyaç duyulacağı durumları da esas alınarak belirlendiğinden, bakıcı gideri yanında ayrıca refakatçi giderine hükmedilmemeli, ayrıca bakıcı haricinde, refakatçi ücreti ödenecekse gerekçelerinin raporda açıkça belirtilmesi gerekir.
 
 ## Ankara BAM 26. HD 2026/682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207997300)
 
 Dava, trafik kazasından kaynaklanan yaralanma nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 

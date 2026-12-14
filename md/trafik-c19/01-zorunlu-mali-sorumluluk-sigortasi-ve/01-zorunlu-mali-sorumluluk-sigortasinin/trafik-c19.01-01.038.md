@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/1199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808429000)
+
 Somut olayda; kaza 13/06/2015 tarihinde meydana gelmiş olup, poliçenin düzenlenme tarihi ise 15/05/2015 tarihi olarak görülmektedir. Davalı ... tarafından düzenlenen poliçenin teminat başlangıç ve bitiş tarihleri 15/05/2015-15/05/2016 tarihleri olup, davalı ... şirketinin sorumluluğunun kapsamı ise 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarına göre değil, 12/08/2003 tarihli ve 25197 sayılı resmi gazetede yayınlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarına göre belirlenecektir.
 
 Hal böyle olunca, eldeki davada davalı ... şirketinin sorumluluğunu belirleyen poliçenin düzenleme tarihi olan 15/05/2015 tarihi itibariyle geçerli ZMMS Genel Şartlarının, Karayolları Trafik Kanunu ile Türk Borçlar Kanununun haksız fiillere ilişkin hükümlerine aykırı olmayan hükümleri ile Yargıtay'ın 01/06/2015 tarihinde uygulanmaya başlanılan genel şartların yürürlüğe girmesinden önceki yerleşmiş içtihatları doğrultusunda uygulama yapılması gerektiği, buna göre; sürücü ister kendi kusuru, ister bir başkasının kusuru ile ölmüş olsun, ölüm destekten yoksun kalanlar üzerinde doğrudan zarar doğuran bir sonuç olduğundan, desteğin kusurunun destekten yoksun kalanlara yansıtılamayacağı, sürücünün tam kusurlu olması halinde dahi 3.kişi konumunda olan destekten yoksun kalan kişilerin tazminat isteme hakkına sahip olduğu, bu durumda 3.kişi sıfatıyla dava açan destekten yoksun kalan kişiler bakımından TBK'nın 135. maddesinde düzenlenen alacaklı-borçlu sıfatlarının birleşmesi durumunun da gerçekleşmeyeceği gözetilmek suretiyle (Yargıtay Hukuk Genel Kurulunun 14/03/2019 tarih ve 2017/17-1089 esas, 2019/294 kararı emsal) bilirkişi tarafından davacıların hak ettikleri destekten yoksun kalma
@@ -30,6 +32,8 @@ maddi tazminatının tam olarak tespit edilerek, destekten yoksun kalma maddi ta
 HÜKÜM: Gerekçe uyarınca; 1-)Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.nun 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/1198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808659200)
 
 Dava, trafik kazası nedeniyle araçtaki değer kaybı ile aracın tamir süresince kullanılamaması (araç mahrumiyeti) nedeniyle oluşan zararın tahsili istemine ilişkindir.
 
@@ -44,6 +48,8 @@ Somut olaya dönüldüğünde mahkemece görüşüne başvurulan 03/10/2018 gün
 HÜKÜM; Gerekçe uyarınca;1-)Bakırköy 3. Asliye Ticaret Mahkemesi'nin 18/12/2018 tarih ve 2017/75 Esas 2018/1322 Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin HMK'nın 353/1-b/2 maddesi gereğince KABULÜNE,a-)İstinaf yasa yoluna başvuran davacı vekili tarafından yatırılan nispi istinaf karar ve ilam harcının talep halinde davacıya iadesine,b-)İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c-)İstinaf yasa yoluna başvuran davacı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2-)Bakırköy 3. Asliye Ticaret Mahkemesi'nin 18/12/2018 tarih ve 2017/75 Esas 2018/1322 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/1078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768318400)
 
 Sigorta nezdinde 20/09/2013-2014 vadeli ZMMS Poliçesi ile sigortalı olduğunu, müvekkil şirketin sorumluluğunun, Karayolları Trafik Kanunu ve Poliçe Genel Şartları gereğince “Karayolu”nda meydana gelen zararlarda poliçe limitini aşan miktar dahilinde sigortalı araç sürücüsünün kusuru oranında ve gerçek zararın tazmini ile sınırlı olduğunu, taraflar arasındaki asıl ihtilaf kusura ilişkin olduğundan öncelikle kusur raporu alınmamasının usul ve esas açısından eksiklik olduğunu, kaza nedeni ile sorumlu sigorta şirket nezdinde ... nolu hasar dosyası açılmış olduğunu, hasar evrakları değerlendirildiğinde sigortalı araç sürücüsüne müvekkil ...'a izafe edilebilecek bir kusurun bulunmadığının tespit edildiğini, hasar dosyası kapsamında düzenlenmiş olan ekspertiz raporu ile bilirkişi raporu arasında çelişki giderilmeden karar verildiğini, müvekkilinin temerrüdünün de söz konusu olmadığını, faiz taleplerinin de haksız olduğunu belirterek istinaf yasa yoluna başvurmuştur.
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat/maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından, 13/09/2014 tarihinde Habibler - Arnavutköy yolu İstoç istikametinde ... plakalı aracın sol arka tekerinin aniden fırlaması ile tekerin karşı yönden gelen davacıya ait ... plakalı araca çarpması sonucunda davacının yaralandığı ve bu yaralanması nedeni maddi tazminat talep ettiği anlaşılmıştır. İlk Derece Mahkemesince tarafların kusur oranlarını belirleyen kusur raporu alınmadan, gerekçeli kararda kusur yönünden herhangi bir değerlendirme yapılmadan eksik inceleme ile karar verilmiş olması doğru olmamıştır. Davalılar vekili tarafından dosya kapsamından hükme esas alınan bilirkişi raporuna itiraz dilekçesinde açıkça ekspertiz raporu ile çelişki olduğu yönünde itirazda bulunmamıştır.
@@ -77,6 +83,8 @@ Davalı ... Sigorta A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf ba�
 
 ## İstanbul BAM 40. HD 2022/1033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782724600)
+
 Kaza tarihinde yürürlükte bulunan 4925 sayılı Karayolu Taşıma Kanunu'nun (mülga 14/4/2016-6704/17 md.) 17. maddesi şehirlerarası ve uluslararası yolcu taşımacılarının, kalkış noktasından varış noktasına kadar meydana gelecek kazalar sonucu yolcunun ölümü ve yaralanmasından dolayı sorumlu olacağını, 18. maddesi ise bu zararların teminat altına alınması için Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortasının yaptırılması gerektiğini hüküm altına almıştır. Ayrıca bu Kanuna dayanılarak çıkarılan Karayolu Taşıma Yönetmeliği'nin 64. maddesi gereği yolcu taşımacılığı yapan taşıyıcıların Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası yaptırma zorunluluğunun bulunduğu belirtilmiştir.Anılan Kanun'un 19/son ve Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası genel şartlarının B.8. maddeleri hükümlerine göre meydana gelen zarar öncelikle taşımacının sorumluluk sigortasından karşılanır. Ancak meydana gelen zararın bu sigorta tazminatlarının üzerinde bulunması halinde teminatların üzerinde kalan kısmı için, sırasıyla zorunlu mali sorumluluk sigortasına ve varsa ihtiyari mali sorumluluk sigortasına başvurulur.
 Karayolu Taşıma Kanunu'nun 2/3. maddesinde ise il sınırları içerisindeki taşımalar ile yüz kilometreye kadar olan şehirlerarası taşımaların düzenlenmesinin, il ve ilçe trafik komisyonları ile işbirliği yapılmak suretiyle ilgili valiliklere, belediye sınırları içerisindeki şehiriçi taşımaların ise belediyelere, bu Kanuna göre düzenlenecek yönetmelik esasları dahilinde bırakılabileceği açıklanmıştır. Somut olayda, davaya konu kaza, sigortalı minibüsün, 29/11/2015 tarihinde, Köse ilçesinden Gümüşhane ili istikametine gittiği esnada meydana gelmiş olup, gidiş geliş güzergahı aynı il sınırları dahilinde 45 km'dir. Buna göre. şehirlerarası bir taşıma söz konusu olmayıp, kaza, şehiriçi taşımacılık faaliyeti gerçekleştirilirken meydana gelmiştir.
 
@@ -89,6 +97,8 @@ Davalı vekili tarafından müterafik kusur nedeni teşkil eden başka bir sebeb
 KARAR: Yukarıda açıklanan gerekçe ile; 1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/3 maddesi hükmü uyarınca davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 11. HD 2022/1028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782655400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalıya ait ZMMS poliçesi incelendiğinde sigorta başlangıç tarihinin 01.12.2011, bitiş tarihinin ise 01.12.2012 olduğu, davaya konu olan kazanın ise 01.12.2012 tarihi 22.10 sularında gerçekleştiği, sigorta poliçesinin aynı gün saat 12.00 itibariyle sonlanmış olduğunun kabul edilmesi gerektiği, kazanın davalıya ait araç sürücüsünün % 75 kusurlu kullanımı ile gerçekleştiği, kazada ...'ın %73 oranında maluliyete uğradığı, 24 aya kadar geçici maluliyetinin gerçekleştiği, davacının yaptığı ödemelerden davalının sorumlu tutulması icap ettiği gerekçesiyle asıl ve birleşen davanın kabulü ile itirazın iptaline, takibin devamına, takip tarihlerinden itibaren % 9 oranını aşmamak koşuluyla yasal faiz yürütülerek takibin devamına karar verilmiştir.
 
@@ -128,6 +138,8 @@ Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 ma
 
 ## İzmir BAM 20. HD 2022/902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770833700)
+
 Davalı vekili cevap dilekçesinde özetle; kazaya karışan ... plakalı aracın müvekkili şirket nezdinde 01.08.2016/2017 tarihleri arasında 227333040/0 sayılı trafik poliçesiyle ... adına kişi başı sakatlık ve ölüm teminatı 310.000,00 TL ile sınırlı olmak üzere sigortalı olduğunu müvekkil şirketin poliçeden dolayı sigortalı araç sürücüsünün kusuru oranında gerçek zarar miktarı kadar poliçe limitiyle sorumlu olduğunu, davadan önce davacı tarafın müvekkili şirkete başvurusu üzerine 30.01.2017 tarihinde ibraname karşılığında 44.096.00-TL ödendiğini, yapılan bu ödeme ile müvekkili şirketin sorumluluğunun yerine getirildiğini belirterek , davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -148,6 +160,8 @@ Davaya konu trafik kazası, 21/08/2016 tarihinde davalı sigorta şirketince zor
 
 ## Bursa BAM 13. HD 2022/899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809962800)
+
 Davacılar vekili 17/06/2020 tarihli ıslah dilekçesi ile; bilirkişi raporu doğrultusunda fazlaya ilişkin her türlü dava ve hakları saklı kalmak kaydıyla davacı ... için talep edilen 1.000,00 TL maddi tazminatı 132.852,86 TL arttırarak 133.852,86 TL'nin davalılardan (sigorta şirketlerinin poliçe limitleri ile sınırlı olmak kaydıyla ) müştereken ve müteselsilen olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 Davalı Mapfre Sigorta vekili cevap dilekçesinde, dava dilekçesinde bahsi geçen 07.05.2017 tarihli kazaya karıştığı belirtilen, ... plakalı aracın, müvekkil şirkete 05.01.2017 - 05.01.2018 tarihleri arasında geçerli olmak üzere ... numaralı ZMM (trafik) Sigorta Poliçesi ile sigortalı olduğunu, poliçede teminat limitinin kişi başı 330.000-TL olduğunu, manevi tazminat teminat dahilinde olmadığını, davaya konu kaza sebebiyle davadan önce davacı tarafın müvekkil şirkete vaki başvurusu üzerine müvekkil sigorta şirketi nezdinde 4100625885/3 no.lu hasar dosyası açıldığını, 14.03.2018 tarihinde 42.812,75-TL ödeme yapıldığını, bu meyanda davaya konu talepler bakımından, davacı tarafa amir mevzuata ve kusur oranına uygun olarak ödeme yapıldığından huzurdaki talepler bakımından müvekkili sigorta şirketinin başkaca sorumluluğu bulunmadığından davanın reddini talep etmiştir.
@@ -166,6 +180,8 @@ Davacılar vekili ile davalı ..., davalı Türkiye (Halk) Sigorta A.Ş. ve dava
 
 ## İstanbul BAM 9. HD 2022/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759525800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -182,6 +198,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin isti
 
 ## İstanbul BAM 9. HD 2022/673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749346400)
+
 Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi getirilmiştir. Bu yasal düzenlemeler gereğince 01/01/2019 tarihinden sonra konusu bir miktar paranın ödenmesi talebi ile açılan ticari davalarda dava açılmadan önce uyuşmazlıkla ilgili arabulucuya başvurup anlaşılamaması halinde son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin dava dilekçesine eklenmesi zorunludur. Arabulucuya başvurulmadan doğrudan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğundan usulden reddine karar verilecektir. Dava şartı olan zorunlu arabuluculuk hükümlerinin uygulanabilmesi için taraflar arasındaki uyuşmazlığın ticari dava olması gerekir.
 Ticari dava ile ilgili düzenleme TTK'nun 4. maddesinde yapılmıştır. TTK'nun 4/1 maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır. Sigorta hukuku 6102 sayılı TTK'nın 1401 vd. maddelerinde, zorunlu sorumluluk sigortası ise 1483 vd. maddelerinde düzenlenmiştir. Davacı da zorunlu mali sorumluluk sigorta poliçesine dayanarak davalıdan rücuen tazminat talep etmektedir. Bu durumda dava, TTK'da düzenlenmiş olan sigorta hukukuna dayandığından TTK' nın 4/1. maddesine göre mutlak ticari dava niteliğindedir. Somut uyuşmazlıkta;
 
@@ -194,6 +212,8 @@ Bu nedenle davalı gerçek kişilere yöneltilen dava, ticari dava olmadığı v
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/4. maddesi uyarınca KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2022/610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846609200)
 
 Davalı ...... A.Ş. cevap dilekçesinde özetle; davacıların müvekkiline müracaatları olmadığını, dava şartı gerçekleşmediğini belirterek davanın reddine karar verilmesini istemiştir.
 

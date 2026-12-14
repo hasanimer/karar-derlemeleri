@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 3. HD 2025/805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137422300)
+
 Buna göre asıl davanın, davaya konu trafik kazasında davacılar desteğinin ölümüne yol açan ... plakalı aracın sürücüsü ... ile malik/işleteni ... ve aracın zorunlu trafik sigortacına karşı 6098 sayılı TBK Genel Hükümleri ile 2918 sayılı KTK hükümlerine göre açılmış maddi ve manevi tazminat davası olduğu, birleşen davanın ise davanın devamı sırasında ölen ...'ye yöneltilmiş olan ve kusursuz sorumluluk ilkesine dayalı olarak açılan 6098 sayılı TBK'nun 66 maddesi kapsamında maddi ve manevi tazminat davasıdır.
 
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; kusurun tayin ve tespiti için Ceza dosyası kapsamında alınan oluşa ve dosya kapsamına uygun olarak düzenlenmiş bulunan kusur raporları tartışılıp değerlendirildikten sonra olay anına ilişkin kamera kayıtları da incelenerek ve bilirkişi raporuna gerek duyulmaksızın; davalı araç sürücüsünün davaya konu kazanın meydana gelmesinde trafik akışının ters yönünde hareket ederek; kazadan kaçınma olanağı bulunmayan davacılar desteğine çarpmasında davalı araç sürücüsünün, bilinçli taksir düzeyinde tam ve tek kusurlu olduğunun benimsenmesinde bir isabetsizlik bulunmamasına, Mahkemece Yargıtay'ın güncel ve değişen içtihadı doğrultusunda Teknik Faiz Uygulanmadan TRH Yaşam Tablosu ve Prograsif Rant Yöntemine göre alınan aktüerya raporuna dayalı olarak karar verilmesinde, kazaya karışan aracın ruhsat kayıtlarına cinsinin kapalı kasa kamyonet ve kullanım amacının ise hususi olduğunun yazılı olmasına rağmen aracın ekmek dağıtım işinde ticari amaçla kullanıldığı gözetilerek ticari faize hükmedilmesinde, davalı ... yönünden 2918 Sayılı
@@ -30,6 +32,8 @@ KTK 99.maddesine uygun olarak temerrüt tarihinin belirlenmesinde bir isabetsizl
 Öte yandan, birleşen dava yönünden her ne kadar mahkemesince davalı ...'nin 2918 sayılı KTK 3. Ve 85.maddelerine "işleten" sıfatının bulunmadığı isabetli şekilde ele alınıp değerlendirilmiş ise de dosyaya yansıyan bilgi ve belgelere göre davaya konu trafik kazasının "... Ekmek Fırını" adlı işletmeye ait ... plakalı ekmek dağıtımı işi yapan kamyonet ile meydana geldiği, bahsi geçen aracın ve işletmenin dava dışı "A101" isimli market zincirine ekmek dağıtım işini üstlenmiş olduğu ve kazanın meydana geldiği yerinde bu marketin önü olduğu ve dosyaya kazandırılan kamera kayıtlarının da bu firmaya ait kamera kayıtları olduğu, Mahkemesince gerek ... ve gerekse de ... yönünden bir kısım SGK,Ticaret Odası ve Vergi Dairesi kayıtlarının dosyaya getirtilmiş olduğu, incelenen kayıtlara göre de davalı araç sürücüsünün, davalı ...'ye ait işletmede kaza öncesi ve sonrasında sigortalı hizmet kaydının bulunmasına göre, ceza dosyası içeriği de değerlendirilerek; davalı ...'nin TBK 66.maddesine göre "adam çalıştıran" olarak olayda kusursuz sorumluluğunun tartışılmadan ve değerlendirilmeden karar verilmesi doğru görülmemiştir.
 
 ## Ankara BAM 21. HD 2025/792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159382900)
 
 Davalı vekili cevap dilekçesinde özetle; aracın kaza tarihi itibarıyla rayiç değeri belirlenerek poliçedeki kloz ve muafiyetler düşülerek davacıya ödendiğini, müvekkilinin temerrüte düşmediğini, ancak yasal faiz talep edilebileceğini bildirerek davanın reddini istemiştir.
 
@@ -55,6 +59,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 8. HD 2025/770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143422800)
+
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle;
 6704 sayılı yasanın 5.maddesiyle değişik 2918 sayılı KTK'nın 97.madde hükmü uyarınca dava şartı haline getirilen hususun sadece dava açılmadan önce sigorta şirketine yazılı başvuruda bulunulması gereği olup, somut olayda davacının eldeki davayı açmadan önce davalı sigorta şirketine yazılı biçimde yeterli bilgi ve belgeyle birlikte başvuruda bulunulduğu ve bu başvurunun 10/10/2016 tarihinde kuruma ulaştığı halde başvuru gereği yerine getirilmediğine ve herhangi bir ödeme de yapılmadığına göre; mahkemece dava şartının yerine getirildiği ve temerrüt halinin de oluştuğu kabul edilerek buna göre hüküm tesis olmasında herhangi bir isabetsizlik bulunmadığına; ayrıca TRH 2010 Yaşam Tablosu ve prograsif rant uygulaması ile davacı gelirinin de asgari ücret olduğu varsayımıyla düzenlendiği anlaşılan 09/03/2023 günlü aktüer bilirkişi raporundaki hesaplama yönteminin,Dairemizin de katıldığı Yargıtayın istikrar kazanan uygulamalarına da uygun bulunmasına ve dahi davalı tarafın itirazı üzerine kaza tarihinde yürürlükte bulunan "Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" hükümleri gözetilerek, konusunda uzman ATK 2.
 İhtisas Dairesince 03/06/2020 tarihinde düzenlendiği anlaşılan yeterli ve geçerli nitelikteki günlü raporla, daha önce ATK 3. İhtisas Kurulu'ndan temin edilen 23/07/2018 günlü raporun örtüşmesi karşısında, mahkemece dosyada mevcut maluliyete ilişkin raporlar gözetilerek uyuşmazlığın sonuçlandırılmış olmasında somut olayın özelliklerine ve itiraz nedenlerine göre bir isabetsizlik tespit edilememesine (Bkn; Yargıtay 4.
@@ -65,6 +71,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca, 1/İstanbul 9. Asliye Ticaret Mahkem
 
 ## İstanbul BAM 8. HD 2025/669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140243300)
+
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle davacıya ait aracın Alman plakalı bulunduğu, davacının Almanya'da ikamet ettiği, tatil amacıyla geldiği Türkiye'de meydana gelen kazada aracının hasarlandığının anlaşılmış olmasına, bu nedenle davacının ikametgahı olan ülkedeki koşullara ve bu ülkenin para birimi gözetilerek yapılan hasar tespitine dayanılarak uğradığı zararın karşılanmasını istemesinde bir isabetsizlik bulunmamasına, yani davacının yaşadığı ülke koşullarına göre oluşan zararının tazminini talep etmesinde herhangi bir yasal engel olmamasına, kaldı ki davacının yabancı para cinsinden ve yaşadığı ülke koşullarına göre uğradığı zarar miktarının (KDV dahil 2.704,29-euro) kadri maruf olduğunun dosyaya oluşa uygun, denetlenebilir gerekçeler içeren 06/01/2021 günlü bilirkişi raporuyla da doğrulanmış bulunmasına, tüm bunlardan ayrı, 2918 sayılı Karayolları Trafik Kanunu'nun 97.madde hükmü uyarınca dava şartı haline getirilen sigorta şirketine yazılı başvuru zorunluluğunun somut olayda gerçekleşmesi ve bu başvuru üzerine davalı sigorta şirketi tarafından davacıya bir miktar ödeme yapılmış
 bulunması karşısında mahkemece başvuru dava koşulunun yerine getirildiğinin kabul edilmesinde de bir yanılgı tespit edilememesine göre; davalı vekilinin açıklanan bu hususları amaçlayan istinaf başvurusunun reddine karar vermek gerekmiştir. 2-Davacı vekilinin ret vekalet ücretinin fazla hesaplandığına yönelik istinaf itirazı incelendiğinde; Dava, maddi hasarlı trafik kazası sonucu meydana gelen zararın tahsili amacıyla başlatılan icra takibine vaki itirazın iptali isteğine ilişkin olup; itirazın iptali davaları takibe sıkı sıkıya bağlı davalardandır. Takip konusu toplam tazminat alacağının, 18.054,25-TL bulunduğu ve davanın da bu miktar üzerinden açıldığı sabittir. Mahkemece yapılan yargılama neticesinde davanın kısmen kabulüne ve kısmen reddine karar verilerek, duran takibin 14.791,26-TL üzerinden yasal faiziyle devamına karar verilmiştir.
 
@@ -73,6 +81,8 @@ bulunması karşısında mahkemece başvuru dava koşulunun yerine getirildiğin
 ve 2020/184 Esas 2021/90 Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun yukarıda (2) nolu bentte açıklanan sebeple REDDİNE; davalı sigorta şirketi vekili tarafından yapılan istinaf başvurusunun ise yukarıda bentler halinde ayrı ayrı gösterilen nedenlerle KISMEN KABULÜNE ve KISMEN REDDİNE, a/İstinaf yasa yoluna başvuran davalı tarafından peşin olarak yatırıldığı anlaşılan toplam 311,90-TL istinaf karar ve ilam harcının talebi halinde davalıya iadesine, b/İstinaf yasa yoluna başvuran davacıdan karar tarihinde yürürlükte bulunan Harçlar Kanunu hükümleri uyarınca alınması gereken 615,40-TL harçtan peşin yatırılan 59,30-TL harcın düşümü ile bakiye 556,10-TL maktu istinaf karar ve harcının davacıdan tahsili ile Hazineye gelir kaydedilmesine, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, d/İstinaf yasa yoluna başvuran taraflarca, istinaf aşamasında yapılan diğer yargılama giderlerinin ise takdiren yapan taraf üzerinde bırakılmasına, 2/İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 02/02/2021 tarih ve 2020/184 Esas - 2021/90 Karar sayılı kararının HMK'nın 353/1-b/2 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151804100)
 
 Davacı vekili dava dilekçesinde; 20.06.2023 tarihinde, davalı sigorta şirketine sigortalı araç sürücüsü ve aynı zamanda araç maliki davalı ...'nun tamamen kusurlu olarak davacıya ait araca çarpması sonucu meydana gelen kazada, davacıya ait araçta 62.749,33 TL hasar meydana geldiğini, bu hasarın da davacıya ait kasko sigorta şirketi olan dava dışı ... Sigorta A.Ş. tarafından karşılandığını, ancak araçta oluşan hasar nedeniyle değer kaybı meydana geldiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 100,00 TL değer kaybı tazminatının davalı ... yönünden haksız fiil tarihi olan 20.06.2023 tarihinden, diğer davalı ...
 
@@ -111,6 +121,8 @@ Dosyanın incelenmesinde; 20/10/2015 günü, davalı ...'ın maliki olduğu ve y
 
 ## İstanbul BAM 8. HD 2025/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140235900)
+
 Dava; trafik kazasından kaynaklanan araç hasar bedeli ve değer kaybı bedelinin tahsili istemine ilişkindir.
 
 …
@@ -121,6 +133,8 @@ Dairemiz'in bu husustaki kararlarında, ayrıca Yargıtay 4 ve 17.Hukuk Daireler
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı sigorta şirketi vekili ile davalılar ... ve ...vekilinin istinaf başvurularının yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 21. Asliye Ticaret Mahkemesi'nin 24/09/2021 tarih ve 2019/1008 Esas 2021/611 Karar sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca kaldırılmasına …
 
 ## İzmir BAM 11. HD 2025/527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128092900)
 
 Davacı vekili 21.02.2022 tarihli dava değerinin artırılması talepli dilekçesiyle, dava dilekçesinde talep edilen 2.000,00 TL sürekli iş görmezlik tazminatı alacağını 75.944,78 TL artırarak 77.944,78 TL'ye, geçici iş görmezlik tazminatı alacaklarını 6.062,73 TL'ye çıkartarak toplam 84.007,51 TL'nin 18.11.2019 temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -138,6 +152,8 @@ HMK'nın 297/2 maddesinde "Hükmün sonuç kısmında, gerekçeye ait herhangi b
 
 ## İstanbul BAM 8. HD 2025/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134598700)
+
 Şirketi aleyhine, trafik kazasına bağlı cismani zarar sebebiyle iş göremezlik tazminatı, tedavi gideri ve manevi tazminat istemiyle dava açıldığı,Mahkemece bu davanın ilk celsesinde davalılar ... ve ... yönünden açılan davanın tefrikine karar verildiği ve tefrik edilen davanın mahkemenin 2017/781 esas sırasına kaydının yapıldığı,Davalı ... Şirketi hakkında yargılamaya devam olunan ... esas sayılı dava dosyasında, 2016/838 Esas, 2017/684 Karar sayılı ve 04/07/2017 tarihli kararı ile, dava açılmadan önce sigorta şirketine başvuru şartının yerine getirilmediği gerekçesiyle davanın usulden reddine karar verildiği, bu karara karşı istinaf yasa yoluna başvurulması üzerine, istinaf incelemesinin İstanbul Bölge Adliye Mahkemesi 9.
 Hukuk Dairesi'nce yapılarak 2017/1736 Esas, 2017/697 Karar sayılı ve 12/10/2017 tarihli karar ile, ilk derece mahkemesinin kararının kaldırılmasına karar verildiği ve davanın mahkemenin ... esas sırasına kaydedildiği,Davaları sigorta şirketinin davasından tefrik edilerek mahkemenin 2017/781 esas sırasına kaydedilen davalı ... ve ... hakkındaki davaya ilişkin yapılan yargılamada, 2017/781 Esas, 2017/733 Karar sayılı ve 17/07/2017 tarihli kararı ile, davaya bakma hususunda görevli mahkemenin Asliye Hukuk Mahkemesi olduğu gerekçesiyle görevsizlik kararı verildiği, bu karara karşı istinaf yasa yoluna başvurulması üzerine, Dairemizin 2019/961 Esas ve 2019/862 Karar sayılı ilamı ile, mahkemece verilen görevsizlik kararının; müteselsil sorumlular hakkındaki yargılamanın birlikte yapılması gerektiği gerekçesiyle kaldırılmasına karar verildiği, Dairemizin açıklanan kaldırma kararından sonra davanın mahkemenin 2019/271 esas sırasına kaydedildiği ve 2019/271 Esas, 2019/782 Karar sayılı ve 18/06/2019 tarihli kararı ile davanın; mahkemenin 2017/1168 esas sayılı (Sigorta Şirketi hakkındaki davayla) dava dosyası ile birleştirilmesine karar verildiği,Özetle ve öz olarak; müteselsil sorumluların
 tamamı hakkında açılan davanın, bir kısım müteselsil sorumlular yönünden tefrik edilmesinden sonra yeniden birleştirildiği ve hukuki durumun davanın ilk açıldığı ana avdet ettiği anlaşılmıştır.
@@ -147,6 +163,8 @@ tamamı hakkında açılan davanın, bir kısım müteselsil sorumlular yönünd
 GEREĞİ DÜŞÜNÜLDÜ/Açıklanan nedenlerle,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı; yukarıda (1) nolu maddede açıklanan sebeple davalı ... mirasçılarının vekilinin istinaf başvurusunu HMK'nın 346/1 ve 352. maddeleri gereğince usulden reddine, (2) no lu maddede açıklanan sebeplerle istinaf eden davalı mirasçıların vekilinin ve davacı mirasçıların vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince ayrı ayrı esastan reddine …
 
 ## Ankara BAM 35. HD 2025/467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142127900)
 
 Davacı vekili dava dilekçesinde; 09.10.2022 tarihinde davalı şirket nezdinde ZMMS poliçesi ile sigortalı aracın müvekkiline ait park halinde bulunan araca çarptığını, müvekkilinin aracında meydana gelen değer kaybı bedelinin tahsili için davalı şirkete başvuru yaptıklarını, ancak herhangi bir ödeme yapılmadığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL araç değer kaybının olay tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -166,6 +184,8 @@ Davalının bu yönde itirazları gözetilerek, yeni bir bilirkişiden hasarın 
 
 ## İstanbul BAM 40. HD 2025/418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139802300)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, davalı ZMSS poliçesinden kaynaklanan araç hasar bedeli ile ekspertiz ücretinin tahsili istemine ilişkindir. Söz konusu olaya dair, Sigorta İtiraz Hakem Heyeti'nin 02/10/2020 Tarih, 2020.İ.21999 2020/İHK-21514 sayılı kararında talebin "başvuru sahibi tarafından hasarın tazmini için gerekli ve elzem belgeleri Sigorta Şirketi'ne sunarak talepte bulunması dava ön şartı olduğundan, bu eksikliğin tamamlanması için ara karar ile hakem tarafından verilen kesin süre içerisi de de bu belgeleri sunulmadığı anlaşıldığından, eksik evrak ile sigorta şirketine başvurulması nedeniyle talebin usulden red edilmesi gerekirken esasa girerek, talebin reddine karar verilmesi hatalı görülmüş ve neticen İtiraz Hakemliği'nin resen Hakem kararının kararın kaldırılmasına karar verilerek, talebin usulden reddine karar verildiği" görülmüştür.
 Bu durumda, Sigorta İtiraz Hakem Heyeti'nin 02/10/2020 Tarih, 2020.İ.21999 2020/İHK-21514 sayılı kararının içeriğinin usule ilişkin olduğundan taraflar arasında kesin hüküm oluşturmadığı yönünde mahkemenin değerlendirmesi yerindedir. Kazaya karışan araç davalı sigorta şirketine ZMSS poliçesi ile sigortalı olup davacı vekili sigorta şirketine 20/05/2020 tarihinde ve 28/10/2020 tarihinde başvurular yaptıktan sonra verilen olumsuz yanıt üzerine dava açtığına göre KTK'nin 97.maddesindeki başvuru koşulu yerine getirildiğinin kabul edilmesinde usul ve Yasaya bir aykırılık yoktur.
 
@@ -174,6 +194,8 @@ Bu durumda, Sigorta İtiraz Hakem Heyeti'nin 02/10/2020 Tarih, 2020.İ.21999 202
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun kabulü ile, Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Ankara BAM 35. HD 2025/180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115905100)
 
 Davacı vekili ıslah dilekçesinde; sürekli iş göremezlik için 700,00 TL olarak talep edilen maddi tazminatı 132.763,22 TL artırarak 133.463,22 TL üzerinden, geçici iş göremezlik için 300,00 TL olarak talep edilen maddi tazminatı 11.609,52 TL artırarak 11.909,52 TL üzerinden ve bakıcı giderleri için talep edilen 100,00 TL ile birlikte toplam 145.472,74 TL'ye talebini yükselterek, tahsilini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907318300)
+
 Sigorta A.Ş.nezdinde ZMM sigortalı olduğunun anlaşıldığı, bu durumda, 5684 sayılı Sigortacılık Kanununun 14.maddesi uyarınca davalının pasif husumet ehliyetinin bulunmadığı görüşünden hareketle; davanın pasif husumet yokluğundan reddine karar verilmiş; mahkemece verilen 10/12/2018 gün 2017/961E.-2018/1238K.sayılı bu ilama karşı, davacılar vekili tarafından istinaf yasa yoluna başvurulması üzerine Dairece; Sigorta Bilgi ve Gözetim Merkezinin 11/10/2018 gün ... sayılı cevabi yazısı ekinde mevcut Trafik Sigortası Poliçe Bilgisinde ... plaka sayılı aracın, 03/10/2014 ile 03/10/2015 tarihleri arasını kapsar biçimde ... nolu ZMMS poliçesi uyarınca, ... Sigorta A.Ş.nezdinde sigortalı bulunduğu şeklindeki bilgi ile yetinilerek, ...
 Sigorta A.Ş.tarafından düzenlendiği belirtilen poliçenin onaylı bir örneği adı geçen sigorta şirketinden temin edilmeden, ... plaka sayılı aracın kaza tarihini kapsar biçimde sigortalı olup olmadığı ve eğer sigorta poliçesi var ise bu poliçenin kazanın meydana geldiği 03/10/2014 tarihinde hangi saatte düzenlendiği hususu üzerinde durulmadan, diğer bir ifade ile kaza tarihi ve saati itibariyle davalı ...nın sorumluluğunun devam etmekte olup olmadığı değerlendirilmeden, yazılı biçim ve şekilde davanın husumet yokluğu nedeniyle reddine karar verilmesinin isabetsiz olduğuna işaret edilerek, ilk derece mahkemesince verilen kararının HMK.m.353/1-a/6 hükmü kapsamında kaldırılmasına ve gerekli inceleme ve değerlendirme yapıldıktan sonra, taraflar arasındaki uyuşmazlık hakkında yeni bir karar verilmek üzere dosyanın mahkemesine gönderildiği görülmüştür.
 
@@ -34,6 +36,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Usul ve yasaya uygun olan ve yuka
 
 ## İstanbul BAM 8. HD 2023/972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909533500)
+
 Bu nedenle dosya kapsamı, anılan kanun hükümleri ve yerleşik Yargıtay içtihatları doğrultusunda, yukarıda gerekçesi açıklanmış olduğu üzere, davanın pasif husumet yokluğu nedeniyle reddine karar verilmesi " gerektiği gerekçesi ile; Davanın pasif husumet yokluğu nedeni ile REDDİNE, karar verilmiştir. Verilen karar davacı vekilinin istinafı üzerine dairemizin 25/11/2021 tarih ve 2020/548 esas 2021/1849 sayılı kararı ile; "... plaka sayılı aracın trafik sigortacısı olan ... Sigorta A.Ş'nin 07/08/2015 tarihinden itibaren mali bünye zafiyeti nedeniyle sürekli olarak bütün branşlardaki ruhsatlarının iptal edilmesi nedeniyle 5684 sayılı Sigortacılık Kanununun 14/2 (c) maddesi kapsamında bulunan tazminat talepleri bakımından davalı ...nın sorumlu olduğu konusunda bir uyuşmazlık bulunmamaktadır. Bu durumda davanın ...na yöneltilmesinde usule aykırılık bulunmadığı" görüşünden hareketle, davacı vekilinin istinaf talebinin kabulü ile kararın HMK 353/1-a/4 maddesi uyarınca kaldırılmasına karar verilerek dosya mahkemesine gönderilmiştir. İlk derece mahkemesince yeniden esasa kaydedilen davada yapılan yargılama sonunda;
 "Tüm dosya kapsamı, hasar dosyası, poliçe ve hükme ve denetime elverişli rapor içeriği birlikte değerlendirildiğinde, 9/8/2015 tarihinde meydana gelen kazada davalı ...'nın selefi konumunda bulunan ... numaralı araç sürücüsünün kusurunun bulunmadığı, aksine kazanın oluşumunda kusurlu yanın davacı olduğu, bu haliyle haksız eylem iddiasıyla maddi zararın talep edilemeyeceği, yasal şartların oluşmadığı anlaşıldığından davanın reddine karar verilmiştir." gerekçesi ile;
 
@@ -42,6 +46,8 @@ Bu nedenle dosya kapsamı, anılan kanun hükümleri ve yerleşik Yargıtay içt
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/2 madde hükmü uyarınca kısmen kabulüne, a/İstinaf eden davacı tarafından yatırılan harcın iadesine, b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran davacı tarafından yapılan giderlerin kendi üzerinde bırakılmasına, 2/İstinaf istemine konu olan İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 08/11/2022 gün ve 2021/844 E. - 2022/910 K. sayılı kararının HMK'nın 353/1-b/2 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970388200)
 
 Davacılar vekili istinaf başvuru dilekçesinde özetle; mahkemece alınan rapor ile davalının %100 tam kusurlu olduğu, davacıların kazada herhangi bir kusur ve ihmalinin bulunmadığının belirlendiğini, davacının vücut genel çalışma gücünden %3,3 oranında kaybettiği ve erişkin olması halinde 4 ay süre ile iş göremezlik halinde kalacağını, olay sonucu ...'in ayağında kırık meydana geldiğini, kırığın kaynaması sırasında sıkıntılar oluştuğu için ayağı 6 kere yeniden kırılıp herhangi bir kayıp olmadan kaynaması için uğraşıldığını, araçları olmayan davacılar hastaneye gidiş gelişin bir yerden sonra çok zorlaşması neticesinde araç kiraladıklarını ve toplam 1600 TL araç kiralama ücreti ödediklerini, ...'in okula gidemediği süreçte geride kalmaması için evde özel ders aldırıldığını ve öğretmenlere bu sebepten 2000 TL ödeme yapıldığını, kazaya neden olan aracın şase numarası ile yapılan sorgulamada davalı sigorta şirketi nezdinde sigortalı olduğunu öğrendiklerini, bu nedenle davalı şirket yönünden davanın kabul edilmesi gerektiğini, davacılar lehine hükmedilen manevi tazminatın az olduğunu ileri sürerek ilk derece mahkemesi kararının kaldırılmasına karar verilmesini talep etmiştir.
 
@@ -73,6 +79,8 @@ Motorlu Araçlar Turizm Sanayi ve Ticaret A.Ş.'ni hakkında açılan davanın p
 
 ## İstanbul BAM 40. HD 2023/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897814800)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355 inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda: Tüm dosya kapsamının incelenmesinde kazaya karışan davalı sürücü ...'in yönetimindeki ... plakalı tırın davalı ...'e ait olduğu anlaşılmaktadır. Davalı ... Turizm Sanayi ve Ticaret AŞ ... plakalı tırın işleteni olmadığı gibi uzun süreli kiralayanı da değildir. Diğer yandan davalı sürücü ...'in davalı ... Turizm Sanayi ve Ticaret AŞ'nin çalışanı olduğuna ilişkin kanıt bulunmamaktadır. Bu itibarla kazanın oluşumuna kusurlu davranışlarıyla neden olduğuna ilişkin kanıt bulunmayan ve 2918 sayılı Karayolları Trafik Kanununun (KTK) 3 üncü maddesi uyarınca işleten sıfatını da taşımayan davalı ...
 Sanayi ve Ticaret AŞ'nin, davaya konu trafik kazası nedeniyle ortaya çıkan maddi ve manevi zararlardan ötürü işletenin sorumluluğuna ilişkin KTK'nin 85 inci maddesi ile kusura dayanan sorumluluğa ilişkin 6098 sayılı Türk Borçlar Kanununun (TBK) 49 vd. maddelerine, adam çalıştıranın sorumluluğuna ilişkin aynı Kanunun 66 vd. maddeleri kapsamında sorumlu tutulmasına olanak bulunmadığının anlaşılması karşısında, davalı ...Turizm Sanayi ve Ticaret AŞ'ye karşı açılan davanın pasif husumet ehliyetinin yokluğu nedeniyle usulden reddine karar verilmesinde isabetsizlik bulunmamaktadır. Hükme esas alınan ATK Trafik İhtisas Dairesinin raporunda yönetimindeki vasıta ile olay yerine geldiğinde seyir halinde olduğu orta şeritten sağ şeride doğru kısa mesafede ve kontrolsüzce yönelen davalı sürücü ...'in %100 oranında tam kusurlu olduğu bildirilmiş, ATK 2 nci İhtisas Kurulunun 31/7/2019 tarihli raporunda ise davacının yaralanmasına ilişkin bulgulara yer verilerek tüm vücut engellilik oranının %0 olduğu, iyileşme süresinin de kaza tarihinden itibaren 9 aya kadar uzayabileceği belirtilmiştir.
 TBK'nin 56 ncı maddesinin 1 inci fıkrasına göre hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir.
@@ -82,6 +90,8 @@ TBK'nin 56 ncı maddesinin 1 inci fıkrasına göre hâkim, bir kimsenin bedense
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1 inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2023/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890679300)
 
 Dava; trafik kazası sonucunda meydana gelen bedensel zararın giderilmesi için özel sağlık sigorta poliçesi kapsamında yapılan tedavi gideri ödemelerinin rücuen tahsili isteğine ilişkindir.
 
@@ -102,6 +112,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-İstanbul Anadolu 1. Asliye Ticare
 
 ## İstanbul BAM 17. HD 2023/464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886067600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, dava dilekçesinde davalı olarak gösterilmeyen SGK'nın davaya dahil edilmesinin mümkün olmadığı, taraf değişikliğine ilişkin HMK'nın 124. maddesi şartlarının bulunmadığı, SGK'ya yönelik usulüne uygun açılmış bir davanın bulunmadığı; davacının ıslah dilekçesinde dava dilekçesinde davalı olarak gösterilen davalılar yönünden davaya etmediğini beyan ettiği, bu nedenle davalılara ilişkin husumetin devam etmediği gerekçesiyle SGK hakkında karar verilmesine yer olmadığına, diğer davalılara açılan davanın pasif husumet yokluğu nedeniyle reddine karar verilmiştir.
 
 …
@@ -118,6 +130,8 @@ Söz konusu sağlık hizmet bedelleri için bu Kanunun 59'uncu maddesine göre b
 Yargıtay HGK'nın 2012/10-1156 Esas, 2013/339 Karar sayılı kararında belirtildiği üzere; kurumun, süresinde aktarılmayan prim ve katkı payları için sigorta şirketlerine karşı 5510 sayılı Kanunun 89.maddesine göre takip yaparak tahsil yetkisi bulunduğu gözetildiğinde, trafik kazası nedeniyle sigortalıya yapılan tedavi giderleri için 6111 sayılı Kanunun 59 ve geçici 1 maddeleri uyarınca sürücü ve işletene karşı, Kurumun rücu hakkının sona erdiğinin kabulü gerekir. Buna göre tedavi giderlerinin tamamından dava dışı SGK'nın sorumlu olduğu, 6111 Sayılı Yasa'nın uygulanmasıyla işletenin yatırdığı primlerin aktarılmasıyla sürücü ve işletenin de sorumluluğunun bulunmadığı dikkate alındığında, araç maliki ve zorunlu trafik sigortacısı olan davalılar hakkında davanın pasif husumet nedeniyle reddine karar verilmesi sonucu itibarıyla yerindedir. 3-Davalılar ve SGK lehine hükmedilen vekalet ücretine yönelik istinaf incelemesinde;
 
 ## İzmir BAM 20. HD 2023/463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876912200)
 
 Davalı ...
 
@@ -136,6 +150,8 @@ Aynı trafik kazası nedeniyle taraflar arasında (sigorta şirketi dışındaki
 Davalı ... AŞ. vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 2015/639 Esas - 2020/150 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880567400)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -169,6 +185,8 @@ Bununla birlikte davacıların tazminat taleplerinin hangi hukuksal nedene bağl
 Alanya Asliye Ticaret Mahkemesinin .... Esas ... Karar sayılı, 15/11/2022 tarihli kararının 6100 Sayılı HMK'nun 353/1 fıkra (a-6) bendi gereğince ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867266700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı sürücü ...'un % 75, davalı sürücü ...'ın % 25 oranında kusurlu olduğu, belgeli tedavi giderlerinin SGK sorumluluğunda bulunduğu, geçici iş görememezlik ve sürekli iş görememezlik tazminatlarının ıslah dilekçesi ile kusur oranlarında talep edildiği, belirtilerek; davacının davasının kısmen kabulüne fazlaya ilişkin talebin reddine karar verilmiştir.
 

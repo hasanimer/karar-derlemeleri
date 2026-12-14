@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2014/5080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106341400)
+
 Davacı vekili, olay tarihinde davalı O.. T..'ın sevk ve idaresindeki aracın davalı F.. K.. sevk ve idaresindeki araca çarptığını, davalı F..
 
 …
@@ -45,6 +47,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 17. HD 2013/2684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536235700)
+
 Davacı vekili, müvekkiline ait, davalıya kasko sigortalı aracın karıştığı trafik kazası sonucu hasarlandığını, hasar tutarının davalı ... tarafından ödenmediğini belirterek 12.215,07 TL hasar bedelinin 15.10.2010 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, davaya konu trafik kazasının başka yerde ve zamanda meydana geldiğini, araçlar üzerindeki hasarın örtüşmediğini bildirerek davanın reddini savunmuştur.
@@ -60,6 +64,8 @@ Onarım masrafları, taşıtın rizikonun gerçekleştiği tarihteki değerini a
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/10305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791785600)
 
 Davacı vekili müvekkiline kasko sigortalı aracın, davalıya ait aracın çarpması sonucu hasarlandığını belirterek, fazlaya ilişkin hakları saklı kalmak üzere sigortalıya ödenen tazminattan davalının trafik sigortasından 12.500,00 TL alındıktan sonra kalan 3.809,00 TL’nin 08.01.2009 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -78,6 +84,8 @@ Bu durumda mahkemece, davacıya sigortalı araçta davaya konu kaza nedeniyle me
 SONUÇ : Yukarıda 1 nolu bentte açıklanan nedenlerle davalının sair temyiz itirazının reddine, 2 nolu bentte açıklanan nedenlerle davalının temyiz itirazının kabulüyle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541500000)
 
 Davacı vekili, müvekkili şirkete trafik ve ... poliçesi bulunan dava dışı sigortalı aracının, davalı aracı ile çarpışması sonucu davalı aracının pertinin uygun görülerek 20.000 TL araç bedeli tesbit edildiğini, trafik sigortası poliçesi limitinin 8.000 TL, ... poliçesi limitinin 20.000 TL olduğunu, davalı tarafa ... 'den 8.000 TL, ... 'dan 12.2.2008 tarihinde 12.000 TL ödeme yapıldıktan sonra sehven ikinci kez 13.2.2008 tarihinde 12.000 TL daha ödendiğini belirterek sehven ödenen 12.000 TL'nin 13.2.2008 tarihinden işleyecek avans faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -247,6 +255,8 @@ Dosya kapsamı, kararın dayandığı delillerle, yasaya uygun gerektirici neden
 Davalı .... Şti. vekilinin, İzmir 1. Asliye Ticaret Mahkemesi'nin 2023/107 Esas ve 2023/710 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2026/1173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202891400)
 
 Dava, trafik kazası sonucunda araçta oluşan değer kaybı, hasar bedeli ve ikame araç bedelinin tazmini talebine ilişkindir.
 

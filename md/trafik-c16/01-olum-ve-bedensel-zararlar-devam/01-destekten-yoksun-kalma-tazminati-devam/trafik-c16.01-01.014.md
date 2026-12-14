@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2022/1696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824858300)
+
 Dava, trafik kazasından kaynaklanan ölüm nedeniyle destekten yoksun kalma tazminatı istemine ilişkindir.
 
 Eldeki davada, dava dışı araç sürücüsü olan ...'un sevk ve idaresinde bulunan davalıya sigortalı ... plaka sayılı araç ile ... plaka sayılı aracın, 31/01/2016 tarihinde karışmış olduğu trafik kazasında, araçta yolcu olarak bulunan araç sürücüsünün de birinci dereceden yakınları olan ..., ... ve ...'un vefat ettiği, davacılardan ..., ... ve ...'nın anneleri olan ...'nin vefatı nedeniyle; ...'ın ise babası ve annesi olan ... ile ...'un vefatı nedeniyle destekten yoksun kalma tazminatı talebinde bulundukları, davacılardan ... hakkındaki davanın, yargılama sırasında vefat etmiş olması nedeniyle, eldeki davadan tefrik edildiği görülmektedir.Dairemizce de oluşa, usul ve yasaya uygun görülen bilirkişi raporuna göre davalıya sigortalı araç sürücüsü (...) gerçekleşen kazada tam kusurludur. Dolayısıyla zararın tamamından, limit dahilinde trafik sigortacısı olan davalı şirket sorumludur. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 357. maddesi gereğince, bölge adliye mahkemesince resen göz önünde tutulacaklar dışında, ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenilmez, yeni delillere dayanılamaz.
@@ -33,11 +35,15 @@ KARAR: Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kan
 
 ## İstanbul BAM 40. HD 2022/1678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818523300)
+
 Diğer yandan Yargıtayın yerleşik uygulamalarına göre, çocuklar için destekten yoksun kalacakları sürenin belirlenmesinde; yaşları, eğitim durumları, içinde yaşadıkları sosyal ve ekonomik koşulların ayrı ayrı değerlendirilmesi, yüksek öğrenim yapacaklar ise 25 yaşının doldurulmasına kadar; yüksek öğrenim yapmamakta ise yerleşik ve kabul gören uygulamaya göre, erkek çocukları için 18 yaşında, kız çocukları için 22 yaşında desteğin sona ereceği yaş olarak kabul edilerek hesaplama yapılması gerekmektedir. Dava dosyasının incelenmesinde trafik kazasının meydana geldiği 4/11/2012 günü itibarıyla 6/2/1986 günü doğduğu anlaşılan davacı ...'in 26 yaşını, 14/4/1991 günü doğduğu anlaşılan ...'in ise 21 yaşını doldurduğu; kolluk tarafından yapılan ekonomik ve sosyal durum araştırması içeriğine göre davacı ...'in ortaokul mezunu olup gaz altı kaynakçısı olarak çalıştığı, davacı ...'in ise ev hanımı ve ortaokul mezunu olduğu, 2 çocuğunun bulunduğu anlaşılmıştır. Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendirildiğinde; davacıların destek alacaklısı niteliğini taşımadıkları anlaşıldığından davanın reddine karar verilmesinde isabetsizlik bulunmamaktadır.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar ... ve ... vekili ile davalı ... vekilinin, yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin manevi tazminata ilişkin hükümlere yönelik istinaf dilekçelerinin HMK'nin 352/1-ç maddesi uyarınca ayrı ayrı reddine, 2-Davalılar ... vekili ve ... Ticaret Limited Şirketi vekilinin, yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin bedensel yaralanmadan kaynaklanan geçici iş göremezlik tazminatına ilişkin hükümlere yönelik istinaf dilekçelerinin, HMK'nin 352/1-b maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 9. HD 2022/1602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801520800)
 
 Bu durumda mahkemece, davacıların davalı zorunlu mali sorumluluk sigortacısından destekten yoksun kalma tazminatı talep etme hakkı bulunmadığından davanın esastan reddine karar verilmesi gerekirken yazılı olduğu şekilde "dava şartı yokluğundan usulden" reddine karar verilmesi doğru görülmemiş " belirlemesi ile gerekçe düzeltilerek davacıların davasının reddine karar verildiği, 31/12/2018 tarihli Dairemiz ilamının davacı vekili tarafından temyiz edilmesi üzerine Yargıtay 17.Hukuk Dairesine gönderildiği, davacı vekilinin de 20/10/2020 tarihli dilekçesi ile Yargıtay'a gönderilmek üzere 09/10/2020 tarihli Anayasa Mahkemesi kararının sunulduğu, Yargıtay 17.Hukuk Dairesi'nin 22/10/2020 tarih, 2019/2205 Esas ve 2020/6115 Karar tarihli ilamı ile davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1.maddesi uyarınca onanmasına karar verildiği, Dairemizin ilamının Yargıtay 17.Hukuk Dairesi'nin 22/10/2020 tarih, 2019/2205 Esas ve 2020/6115 Karar tarihli ilamı ile kesinleştiği, davacı vekilinin 23/11/2020 tarihli Yargıtay'ın Anayasa Mahkemesi kararını dikkate almadığını belirterek ve HMK md.375/f.1-(a) ve (ğ) bendinde belirtilen sebeplere dayanarak
 yargılamanın iadesi kararı verilmesini talep ettiği anlaşılmıştır. T.C. Anayasası'nın 153/1.maddesinde Anayasa Mahkemesi kararları kesin olduğu; 153/3. maddesinde iptal edilen hükümlerin iptal kararının Resmi Gazete’de yayınlanmasından itibaren yürürlükten kalkacağı;153/5.maddesinde Anayasa Mahkemesi kararlarının geriye yürümeyeceği ve 153/6.maddesinde ise yargı organlarını bağlayacağı düzenlenmiştir. Anayasa Mahkemesinin 12.12.1989 tarih ve 1989/11-48 sayılı kararında "Anayasa’nın 152. maddesine göre, itiraz yoluna başvuran mahkemeler, Anayasa Mahkemesi'nce verilecek kararlara uymak zorundadırlar. Bu durumda, itiraz eden mahkeme, elinde bulunan ve Anayasa Mahkemesi'nin iptal kararından önce açılmış olan bir davayı Anayasa Mahkemesi kararına göre çözecek ve doğrudan iptal kararının etkisini önceye uygulayacaktır. Ayni durum, itiraz yoluna başvurmayan mahkemeler yönünden de geçerlidir.
@@ -52,6 +58,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 40. HD 2022/1365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783922600)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -61,6 +69,8 @@ Desteğin kusurunun mirasçılara yansıtılamayacağı kuralı, sigortalı ara�
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2022/1279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785243400)
 
 Davalıların sürücüsü işleteni ve trafik sigortacısı oldukları... plaka sayılı şehirlerarası yolcu otobüsünün, Kocaelinden Antalya'ya sefer yaptığı ve seyir halinde olduğu esnada yine sağ şeritte seyir halinde bulunan ... plaka sayılı kamyona arkadan çarparak sebebiyet verdiği trafik kazasında tam kusurlu olduğu hususunun gerek kesinleşen Afyon 1. Ağır Ceza Mahkemesinin 2014/86 Esas - 2015/77 Karar sayılı karar dosyası ve gerekse oluşa uygun düzenlenen 31/05/2017 havale tarihli bilirkişi raporuyla sabit olduğu, giderek kusura yönelik istinaf itirazlarının yerinde olmadığı görülmektedir. Dosya kapsamında bulunan bilgilere göre, desteğin ablası olan davacı ...'ın kaza tarihinden önce ve halen evli olduğu, kaza tarihinde yaklaşık 30 yaşında olan desteğin kardeşi ...'ün ise çiftçilikle geçindiği, desteklik ilişkisinin varlığına dair bir ispatın ortaya konulamadığı, bu davacılar yönünden destekten yoksun kalma tazminatı isteminin sübut bulmadığından bahisle reddine karar verilmiş olmasında yasaya aykırılık bulunmadığı görülmektedir.Bu yöne ilişkin davacılar vekilinin istinaf başvurusu yerinde değildir.
 Kaza tarihinde yürürlükte bulunan 4925 sayılı Karayolu Taşıma Kanunu'nun (mülga 14/4/2016-6704/17 md.) 17. maddesi şehirlerarası ve uluslararası yolcu taşımacılarının, kalkış noktasından varış noktasına kadar meydana gelecek kazalar sonucu yolcunun ölümü ve yaralanmasından dolayı sorumlu olacağını, 18. maddesi ise bu zararların teminat altına alınması için Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortasının yaptırılması gerektiğini hüküm altına almıştır. Ayrıca bu Kanuna dayanılarak çıkarılan Karayolu Taşıma Yönetmeliği'nin 64. maddesi gereği yolcu taşımacılığı yapan taşıyıcıların Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası yaptırma zorunluluğunun bulunduğu belirtilmiştir.Anılan Kanun'un 19/son ve Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası genel şartlarının B.8. maddeleri hükümlerine göre meydana gelen zarar öncelikle taşımacının sorumluluk sigortasından karşılanır.
@@ -101,6 +111,8 @@ Davalı ... ... A.Ş. vekilinin istinaf başvurusunun KABULÜ ile Ankara 2. Asli
 
 ## İstanbul BAM 9. HD 2022/1012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774986200)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -114,6 +126,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin isti
 
 ## İstanbul BAM 40. HD 2022/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773893600)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355'nci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve hasar tazminatı istemine ilişkindir. HMK'nin 27'nci maddesinde düzenlenen hukuki dinlenilme hakkı; davanın taraflarının hak arama özgürlüklerini ve savunma haklarını en iyi biçimde kullanabilmeleri, dava ile ilgili bütün belge ve bilgileri bilmelerini kapsayan yargılama ile ilgili olarak bilgi sahibi olunması hakkı; tarafların uyuşmazlık konusu ile ilgili her türlü iddia, savunma ve ispat hakkı; mahkemenin taraflarının iddia ve savunmalarını dikkate alma ve gerekçeli karara bağlama zorunluluğu öğelerinden oluşur.
 Anılan maddenin gerekçesinde açıklandığı üzere Anayasanın 36'ncı, Avrupa İnsan Hakları Sözleşmesinin ise 6'ncı maddesinde düzenlenen ve adil yargılanma hakkının en önemli öğesi olan, iddia ve savunma hakkı olarak da bilinen bu hak; tarafların yargılama konusunda tam bilgi sahibi olmalarını, açıklama ve ispat hakkını tam ve eşit biçimde kullanabilmelerini, yargı organlarının da bu açıklamaları dikkate alarak gereği gibi değerlendirme yapıp karar vermelerini zorunlu kılmaktadır. Hâkim tarafları dinlemeden veya açıklama ve ispat hakkını kullanmaları için kanuna uygun biçimde davet etmeden hükmünü veremez. Somut uyuşmazlıkta ise; davacılar ..., ..., ..., ..., ... ile davalılar ... Ticaret AŞ, ... ve ... AŞ arasında görülen, Yargıtay 17'nci Hukuk Dairesinin karar düzeltme talebinin reddine ilişkin 1/2/2017 gün ve 2016/9860 (E) - 2017/900 (K) sayılı kararıyla karar düzeltme talebinin reddine karar verilmesi suretiyle kesinleşen, Büyükçekmece 1'inci Asliye Hukuk Mahkemesinin 2008/630 (E) sayılı davasında hesap bilirkişisi tarafından düzenlenen 12/5/2011 tarihli raporun, davalı ...
 Sigorta AŞ'ye tebliğ edilmeden, hukuki dinlenilme hakkına ilişkin HMK'nin 27'nci maddesine aykırı davranılarak hükme esas alınması yerinde görülmemiştir. Kararın kaldırılma gerekçesine göre; davalı ...
@@ -123,6 +137,8 @@ Sigorta AŞ'ye tebliğ edilmeden, hukuki dinlenilme hakkına ilişkin HMK'nin 27
 KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davalılar ... Sanayi ve Ticaret AŞ ve ... vekili ile davacılar ..., ... ve ... vekilinin istinaf başvuruları konusunda karar verilmesine yer olmadığına, 2-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## Adana BAM 3. HD 2022/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750098200)
 
 Davalı ... ... vekili cevap dilekçesinde özetle: davanın reddine karar verilmesini talep etmiştir.
 
@@ -141,6 +157,8 @@ Bu nedenle davacı ...'in belirlenen destek tazminatı zararlarından davalı ..
 
 ## İstanbul BAM 9. HD 2022/652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747833800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -157,6 +175,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davacılar vekili ve da
 
 ## İstanbul BAM 8. HD 2022/506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747234200)
+
 Manevi tazminatın tayin ve taktirinde ilk derece mahkemesince; vefat edenle davacılar arasındaki kişisel ilişkilerin tespiti ve incelenmesi gerekirken bunun yapılmamış olmasının ve olaya özgü koşulların ve kişisel hallerin tam olarak incelenerek tespit edilmeden istinafa konu kararın verilmesinin, davacıların manevi tazminat istemlerinin, hak ve nesafet kuralları çerçevesinde reddedilmesi gerekirken fahiş miktarda manevi tazminata hükmedilmesinin usul ve yasaya aykırı olduğu, davacıların iddia ettiği maddi ve manevi zararlarının; ilk derece mahkemesince verilen karardan sonra ... ve ... sigorta tarafından ödendiği ve tarafların sulh oldukları, davacıların maddi ve manevi zararlarının tazmin edildiğini beyan ederek tüm davalıları ibra ettikleri, bu nedenle ilk derece mahkemesince; davacıların tüm talepleri yönünde karar verilmesine yer olmadığına ilişkin ek karar verilmesi istemlerinin değerlendirilmemesinin hatalı olduğu, hususlarına ilişkindir. İstinaf edenlerin sıfatı, istinaf nedenleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme neticesinde;
 Dava; trafik kazasından kaynaklanan cenaze ve defin giderleri ile destekten yoksun kalma maddi tazminatı ve manevi tazminat istemine ilişkindir. Görülmekte olan davada ilk derece mahkemesince verilen karara karşı davacılar vekili tarafından, münhasıran hüküm altına alınan manevi tazminatların az olduğu belirtilerek, istinaf eden ... Anonim Şirketi vekili tarafından ise, hüküm altına alınan manevi tazminatların fahiş olduğu, davacılar vekili ile (-... plaka sayılı kaza tarafı aracın dava dışı kasko sigortacısı-) ... Sigorta AŞ arasında, görülmekte olan davanın konusunu oluşturan tazminatların tamamına şamil olmak üzere ibraname, feragatname ve makbuz başlıklı anlaşma yapıldığı ve bu suretle davacıların davadaki tüm taleplerinin, davacıların; davanın davalılarını ibra etmeleri nedeniyle konusuz kaldığı belirtilerek, istinaf isteminde bulunulduğu anlaşılmıştır.
 
@@ -165,6 +185,8 @@ Dava; trafik kazasından kaynaklanan cenaze ve defin giderleri ile destekten yok
 HÜKÜM: Gerekçe uyarınca; 1-İstinaf incelemesine konu başlıkta yazılı bulunan ilk derece mahkemesinin kararına karşı davalı ... A.Ş. vekilinin istinaf başvurusunun kabulüne, kararın HMK'nın 353/1-a/6.maddesi hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2022/402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744237900)
 
 Davanın Kabulü ile; a)65.946,89 TL destekten yoksun kalma tazminatının temerrüt tarihi olan 11/11/2011 tarihinden itibaren işleyecek avans faizi ile davalıdan alınarak davacı ...'e verilmesine, b)7.864,52 TL destekten yoksun kalma tazminatının temerrüt tarihi olan 11/11/2011 tarihinden itibaren işleyecek avans faizi ile davalıdan alınarak davacı ...'e verilmesine karar verilmiş, verilen karara karşı davalı ... vekili tarafından yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. Davalı ... vekilinin istinaf başvuru sebepleri;
 Davanın 2 yıllık zamanaşımı süresi geçtikten sonra açıldığı, zamanaşımı itirazlarının kabul edilmemesinin hukuka aykırı olduğu, dava konusu kaza sonucu meydana gelen zararın sigorta teminatı kapsamında olmadığı, bahsi geçen sigortanın kapsamına giren bir kazadan söz edilebilmesi için ilgili kazanın karayolunda en az bir aracın karışarak ölüm, yaralama ve maddi zararla sonuçlanması gerektiği, somut olayda ise dava konusu kazanın, işyeri sınırlarına dahil olan bir şantiye bölgesinde gerçekleştiği, bu nedenle kazanın meydana geldiği alanın karayolu olmaması hasebiyle Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası kapsamında olmadığından davalı ... şirketinin sorumlu tutulamayacağı, bu nedenle verilen hükmün hukuka aykırı olduğu, kazanın meydana gelmesini kaçınılmaz kılan dava dışı işveren iken söz konusu kazadan müvekkili sigorta şirketi tarafından sigortalanan aracın sürücüsünün %100 kusurlu olduğu belirtilerek müvekkili şirketin sorumlu tutulmasının hukuka ve hakkaniyete aykırı olduğu, kusur oranlarının yeniden belirlenerek karar verilmesi gerektiği, daire farklı görüşte ise kabul anlamına gelmemekle beraber kazanın meydana gelmesinde asli kusurlu olmasa da müterafik kusuru

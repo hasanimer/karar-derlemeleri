@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808345300)
+
 Dava; trafik kazası sonucunda meydana gelen cismani zarara dayanarak açılmış maddi tazminat isteğine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ HÜKÜM: Gerekçe uyarınca; 1-İstanbul 14. Asliye Ticaret Mahkemesi'nin 29/04/
 
 ## İstanbul BAM 9. HD 2022/1175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784316500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin dava dışı ...'un sevk ve idaresindeki ... plakalı araçta yolcu olarak ikamet ederken sürücünün direksiyon hakimiyetini kaybetmesi sonucu meydana gelen kazada yaralandığını, Karabük Üni. Eğt. Ve Araş.
 
 …
@@ -51,6 +55,8 @@ Takdiri indirim kapsamında da yargılama giderleri ve vekalet ücretinden davac
 Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/1169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766281100)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -67,6 +73,8 @@ Hükme esas alınan Ege Üniversitesi Tıp Fakültesi Hastanesi'nce tanzim edile
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2022/1161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783227600)
 
 İlk derece mahkemesi kararına karşı süresi içerisinde davacılar vekili ve davalı ... tarafından istinaf kanun yoluna başvurulmuştur.İstinaf incelemesi HMK 355. maddesi gereğince ileri sürülen istinaf sebepleri ve kamu düzeni ile sınırlı olarak yapılmıştır.Duruşma açılmasını gerektiren sebepler bulunmadığından HMK'nın 353 ve 355 maddeleri gereğince inceleme ve müzakereler dosya üzerinden yürütülmüştür.Dosya içerisindeki bilgi ve belgeler esas alındığında; 24/09/2017 tarihinde davalı ...
 
@@ -87,6 +95,8 @@ Yukarıda izah edilen sebeplerle ilk derece mahkemesi kararında davanın esası
 
 ## Kayseri BAM 3. HD 2022/1159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782690300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk derece mahkemesince yapılan yargılama sonucunda; "...Davanın kabulü ile davalıların sorumluluğu ZMMS poliçe teminat limiti ile sınırlı olmak kaydı ile geçici iş göremezlik tazminatı için 5.803,64-TL ve kalıcı iş göremezlik tazminatı için 168.449,73-TL olmak üzere toplam 174.253,37-TL'nin dava tarihi olan 26/11/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesine" şeklinde karar verildiği görülmüştür.İlk Derece Mahkemesinin 05/07/2021 tarihli tashih şerhinin incelenmesinde; "...davacı vekili 10/06/2021 tarihli dilekçesi ile ıslah harcını sehven 2.720,00 TL yatırdıklarını, yatması gereken ıslah harcının 543,93-TL olduğunu beyan ettiği, mahkememizce 10/06/2021 tarihinde ...
 
 …
@@ -99,6 +109,8 @@ Adli Tıp Uzmanı ... tarihli raporunda özetle; davacı ... 'in kaza anında em
 1-) Davalı ... Hesabı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/1154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778934900)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -118,6 +130,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 9. HD 2022/1109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782665500)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -133,6 +147,8 @@ O halde Mahkemece yapılması gereken, dosyada ki mevcut delil durumuna göre m�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/1096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799974700)
 
 Dava; trafik kazası sonucunda meydana gelen cismani zarara dayanılarak açılmış maddi tazminat isteğine ilişkindir.
 

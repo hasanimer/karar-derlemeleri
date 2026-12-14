@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/2121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185035700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -44,6 +46,8 @@ Sigorta A.Ş. vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1-a/6. ma
 
 ## İstanbul BAM 8. HD 2025/1985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185033000)
+
 Asliye Ticaret Mahkemesi'nin 2014/2138 Esas sayılı dosyasında verilen kararın eldeki dava için kesin hüküm oluşturduğu, davacının maluliyetinde artış bulunmadığı, KTK m.90'ın iptalinin hesaplama yönteminin değişmesine gerekçe olamayacağı, davaya konu kazanın iş kazası olması sebebiyle SGK tarafından gelir bağlanacağı ve bağlanan gelirin müvekkili şirkete rücu edilmesi halinde mükerrer ödeme yapılmak zorunda kalınacağı, peşin sermaye değerinin hesaplanarak tazminattan düşülmesine yönelik taleplerinin mahkemece değerlendirilmediği, müterafik kusur ve hatır taşıması nedeniyle indirim yapılması gerektiği, güncel değerler üzerinden hesaplama yapılması nedeniyle faiz isteminin yersiz olduğu, gelecek dönem zararına geçmiş tarihten faiz işletilmesinin hatalı olduğu hususlarına ilişkindir.Dava, trafik kazasına bağlı gelişen cismani zarar nedeniyle tazminat istemine ilişkindir.Taraflar arasında görülen İstanbul Anadolu 4.
 Asliye Ticaret Mahkemesi'nin 2014/2138 Esas sayılı dosyasının incelenmesinde; yargılama aşamasında Çukurova Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen 01/08/2014 tarihli raporda; sağ dirsek eklemindeki hareket kısıtlılığı için genel beden gücü kayıp oranının %8.1 olduğu kanaatine varıldığının, ATK 3. Adli Tıp İhtisas Kurulu tarafından düzenlenen 09/11/2016 tarihli 20763 sayılı raporda; trafik kazasına bağlı gelişen arızası nedeniyle sürekli maluliyet oranının %15,2 olduğu kanaatine varıldığının bildirildiği, mahkemece, Çukurova Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen 01/08/2014 tarihli rapora davacı tarafça itiraz edilmemesi nedeniyle davalı taraf yararına maluliyet oranı yönünden usuli kazanılmış hak oluştuğu gerekçesi ile, %8,1 maluliyet oranı üzerinden hesaplanan tazminata hükmedildiği, mahkeme kararına karşı davacılar vekilinin istinaf talebinin, Dairemizin 15/11/2018 tarihli 2017/1213 Esas ve 2018/1309 Karar sayılı ilamı ile esastan reddine karar verildiği, Dairemiz kararının, davacılar vekilinin temyiz istemi üzerine Yargıtay 17.
 
@@ -52,6 +56,8 @@ Asliye Ticaret Mahkemesi'nin 2014/2138 Esas sayılı dosyasının incelenmesinde
 1/Davalı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 22/02/2022 tarih ve 2017/795 Esas 2022/172 Karar sayılı kararının HMK'nın 353/1-a/4 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185034100)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... nezdinde ZMM sigortalı bulunan ... plaka sayılı aracın, müvekkilinin sevk ve idaresindeki ... plaka sayılı motosiklete çarpması neticesinde meydana gelen 04/09/2017 günlü trafik kazasında ciddi bir biçimde yaralandığını, sol elinin ikinci, üçüncü, dördüncü ve beşinci parmaklarının kırıldığını, bu nedenle elini ve parmaklarını tam olarak kullanamadığını, ayrıca kazada ayaklarında da ciddi ezilmeler ve yaralanmalar oluştuğunu, kazaya karşı yönden gelen ve alkollü bir biçimde araç sevk eden davalı ...'in sebebiyet verdiğini ve eldeki dava açılmadan önce davalı ... şirketine yapılan başvurudan da sonuç alınamadığını ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla 100,00-TL'si geçici iş göremezlik, 100,00-TL'si kalıcı iş göremezlik, 50,00-TL'si bakım ve bakıcı gideri, 50,00-TL'si de tedavi için yapılmak zorunda kalınan yol masrafına karşılık olmak üzere toplam 300,00-TL maddi tazminatın olay tarihinden işletilecek avans faiziyle birlikte her iki davalıdan müştereken ve müteselsilen tahsiline karar verilmesini, ayrıca 50.000,00-TL manevi tazminatın da sadece davalı ...'ten kaza tarihinden işletilecek avans faiziyle birlikte
 alınarak müvekkiline verilmesini istemiş;
@@ -73,6 +79,8 @@ itirazları birlikte değerlendirildiğinde;6098 sayılı Türk Borçlar Kanunu�
 
 ## İstanbul BAM 8. HD 2025/1871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185034200)
+
 Davacı vekili dava dilekçesinde özetle; 08.07.2018 günü tespit edilemeyen bir otomobilin müvekkili ...idaresindeki bisiklete çarpması neticesinde çift taraflı ve yaralanmalı trafik kazası meydana geldiğini, müvekkili ...'un, geçirdiği trafik kazası sonucu tedavi gördüğünü ve tedavi sonunda sakat kaldığını, zararın tazmini için davalı yana 08.11.2018 tarihli dilekçe ile başvuruda bulunulduğunu ancak ödeme yapılmadığını beyanla zararın değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğu anda arttırılmak üzere (belirsiz alacak davası) 200 TL maddi tazminatın kaza tarihi olan 08.07.2018 tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, yargılama aşamasında sunduğu 23/11/2021 tarihli dilekçesi ile; maddi tazminat taleplerini 51.908,43-TL'ye artırdıklarını bildirmiştir.Davalı vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -86,6 +94,8 @@ davalı vekilinin bu hususlara ilişkin istinaf talebi yerinde değildir.
 Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/1866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180729300)
 
 Davacı vekili dava dilekçesinde özetle; 19/03/2004 tarihinde davacının sevk ve idaresindeki ... plaka sayılı aracın, ... tarafından kullanılan ... plaka sayılı araçla çarpışması sonucu meydana gelen kazada ...’ın vefat ettiğini, kaza nedeniyle davacı aleyhine başlatılan yargılama neticesinde Çorum Ağır Ceza Mahkemesi'nin 2005/475 esas, 2008/52 karar sayılı kararıyla davacının cezalandırıldığını, kaza tarihinde ... plaka sayılı aracın davalı nezdinde sigortalı olduğunu, kazada vefat eden ...’ın hak sahiplerine SGK tarafından gelir bağlandığını, bağlanan gelirin davalı ... şirketinden yazı ile talep edildiğini, davalı şirket tarafından ödeme yapılmayınca davalı ve davacı aleyhine SGK tarafından Çorum 2.
 
@@ -101,6 +111,8 @@ Davacı vekili dava dilekçesinde özetle; 19/03/2004 tarihinde davacının sevk
 1/İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 22/10/2021 tarih, 2019/427 Esas, 2021/747 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun kabulüne (HMK.m.353/1-b/2)2/İstinaf karar ve ilam harcının talep halinde davalıya iadesine,3/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,4/İstinaf aşamasındaki diğer yargılama giderlerinin istinaf eden üzerinde bırakılmasına, 5/İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 22/10/2021 tarih, 2019/427 Esas, 2021/747 karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2025/1758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177939100)
 
 Davacı vekili dava dilekçesinde özetle; ... plakalı motosikletin 06/12/2017 tarihinde yaya olan müvekkiline çarparak yaralanmasına neden olduğunu, motosikletin sigortasının bulunmadığını, bu nedenle uğranılan zararlardan davalının sorumlu olduğunu, müvekkilinin kaza nedeniyle sürekli sakat kaldığını, sürekli sakatlık talebi ile davalı ... Hesabı'na başvuru yapıldığını ancak ödeme yapılmadığını, kazaya ilişkin Ankara Cumhuriyet Başsavcılığı tarafından ... Soruşturma dosyasından adli soruşturma başlatıldığını belirterek davanın kabulü ile ilk aşamda 100,00-TL sürekli sakatlık tazminatının olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

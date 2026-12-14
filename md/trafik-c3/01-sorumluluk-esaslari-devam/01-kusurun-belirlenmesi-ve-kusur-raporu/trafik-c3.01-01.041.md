@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872019800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -42,6 +44,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin isti
 
 ## İstanbul BAM 9. HD 2023/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873603400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -57,6 +61,8 @@ TBK'nın "manevi tazminat" başlıklı 56/1.maddesi ve 22.06.1966 günlü ve 7/7
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2023/220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861167000)
 
 Davalı ...A.Ş. vekili, cevap dilekçesinde özetle; Yetki itirazlarının bulunduğunu, davanın yetkili İstanbul Nöbetçi Asliye Ticaret Mahkemesi'nde açılması gerektiğini, ... plakalı aracın müvekkili şirket nezdinde ... numaralı Trafik Sigorta Poliçesi ile 01/06/2018 - 2019 tarihleri arasında sigortalı olduğunu, poliçe limitinin 36.000,00 TL ile sınırlı olup sorumluluklarının sigortalı araç sürücüsünün kusuru oranında ve zarar nispetinde olduğunu, müvekkili şirketin sigortalısının kusurun oranında ve ancak gerçek hasarı ödemekle yükümlü olduğunu savunarak davanın reddine, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -78,6 +84,8 @@ Dosya kapsamında davacıya ait aracın hasar bedelinin tespiti için makine mü
 
 ## Ankara BAM 26. HD 2023/210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882883200)
+
 Davalı ...
 
 …
@@ -95,6 +103,8 @@ manevi tazminat talebinin kısmen kabulü ile, 10.000,00 TL manevi tazminatın k
 Mahkemece 20.06.2015 tarihinde meydana gelen trafik kazası sonucu kusursuz olan davacının yaralanması nedeniyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla; tarafların sosyal ve ekonomik durumları, davacının yaşı,yaralanması, maluliyet oranı, kusur oranları, olay tarihindeki paranın alım gücü göz önünde bulundurulduğunda davacı için belirlenen manevi tazminatın uygun takdir edildiği görülmüştür.
 
 ## Ankara BAM 26. HD 2023/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882547800)
 
 Davacı vekili dava dilekçesinde özetle; 16.01.2017 tarihinde, davalılardan ...’e ait, ... A.Ş.’ye tüm oto sigorta poliçesi ile sigortalı dava dışı ...’ın sevk ve idaresindeki ... plakalı aracı ile daha önce meydana gelen trafik kazasında yaralılara yardım eden davacıya çarparak yaralanmasına ve malul kalmasına neden olduğunu, davalı ... şirketine 26.07.2018 tarihinde başvurmalarına rağmen talebin 02.08.2018 tarihinde reddedildiğini, davacının derin bir üzüntü ve acı yaşadığını belirterek 100.000,00 TL manevi tazminatın, kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan (sigorta şirketi poliçe limitiyle ) müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -114,6 +124,8 @@ Davacı vekili ile davalı ...Ş. vekilinin istinaf başvurusunun Hukuk Muhakeme
 
 ## Ankara BAM 26. HD 2023/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882231200)
+
 Davacılar vekili dava dilekçesinde; 04/02/2019 tarihinde davalıya ZMSS poliçeli halk otobüsünün davacıların desteği yaya ...'e çarpması sonucu ölümüne neden olduğunu, sigorta şirketine başvurduklarını ve bir kısım ödeme yapıldığını, ancak bunun zararlarını karşılamadığını, arabuluculuktan bir sonuç elde edilemediğini belirterek, fazlaya ilişkin hakları saklı kalmak üzere şimdilik davacı eş ... için 300,00-TL, müşterek çocuklar ... için 100,00 er TL olmak üzere toplam 500,00-TL'nin kaza tarihinden itibaren avans faizi ile birlikte davalıdan tahsilini talep etmiş; 17.02.2020 tarihli bedel artırım dilekçesiyle; ... için talebini 300,00-TL'den 117.592,26-TL'ye, ... için 100,00-TL'den 5.246,42-TL ye, ... için 100,00-TL'den 18.176,86-TL'ye yükseltmiştir.
 
 Davalı sigorta şirketi vekili cevap dilekçesinde; davaya konu aracın davalı sigorta şirketi nezdinde ZMSS poliçesi ile sigortalı olduğunu, davacılar için trafik sigortası genel şartlarında ve diğer mevzuatta belirtilen usul ve esaslara göre toplam 61.056,00-TL destekten yoksun kalma tazminatı hesap edildiğini ve davacılara ödendiğini, davacıların fazlaya ilişkin taleplerinin haksız olduğunu, davacıların kusura ilişkin iddialarının gerçeği yansıtmadığını, kabul anlamına gelmemek üzere kusur oranının tespiti bakımından dosyanın Adli Tıp Trafik İhtisas Dairesine gönderilmesi gerektiğini, müteveffanın gelirinin resmi belgelerle kanıtlanmasını, aksi takdirde asgari ücret olarak alınması gerektiğini, davacıların kaza sebebiyle elde ettiği gelir ve tazminatların mahsubu gerektiğini belirterek davanın reddini savunmuştur.
@@ -128,6 +140,8 @@ Somut olayda resmi görevlilerce düzenlenen kaza tespit tutanağında davalıya
 
 ## Bursa BAM 13. HD 2023/189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878319800)
+
 Davacı vekili dilekçesinde, 28.10.2014 tarihinde davalı ... yönetimindeki ... plaka sayılı aracıyla müvekkili motosiklet sürücüsü ... idaresindeki ... plaka sayılı araca kavşak içerisinde çarpması neticesinde müvekkilinin basit tıbbi müdahale ile giderilemeyecek Ağır ( 4 ) derecede vücutta kırık oluşacak şekilde yaralandığı, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla şimdilik, toplam 10.000,00-TL maddi tazminatın davalı ... açısından temerrude düştüğü tarihten, diğer davalılar açısından haksız fiilin meydana geldiği tarihten itibaren yasal faizi ile birlikte müştereken ve müteselsilen tahsiline, davalılar ... ile ...'tan 30.000,00-TL manevi tazminatın trafik kazasının meydana geldiği tarihten itibaren işleyecek yasal faiziyle birlikte müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ...Ş. vekili cevap dilekçesinde, ... plakalı aracın müvekkili şirket nezdinde 11.07.2014-2015 vadeli ZMMS Poliçesi ile sigortalanmış olduğunu, işbu poliçe ile kişi başına toplam 268.000,00 TL'lik sakatlanma ve ö lüm zararı teminatı sağlandığını, davacının 10.02.2017 tarıhınde müvekkil kurumdan 33.477,00 TL maluliyet tazminatı almış olduğunu ve müvekkili kurumu ibra ettiğini, müvekkil kurumun davacıya yapılan ödeme ile borçtan ve yükümlülükten kurtulmuş olduğunu, sair hususlar hakkındaki beyan hakları saklı kalmak kaydıyla davanın usul ve esasa ilişkin olarak sundukları gerekçeler dikkate alınarak reddine karar verilmesini talep etmiştir.
@@ -141,6 +155,8 @@ Mahkemece, davacının maddi tazminat talebinin kabulü ile, 32.099,84.-TL'nin d
 11/01/2018 tarihli bilirkişi raporunda ve 24/04/2018 tarihli bilirkişi raporunda, kazanın meydana gelmesinde davalı sürücü ...'un %75, davacı sürücü Şerif 'in %25 oranında kusurlu olduğunun bildirildiği, her iki kusur raporunun da birbiriyle ve ceza yargılaması aşamasında alınan ATK Trafik İhtisas Dairesi kusur raporuyla örtüştüğü, 28/10/2014 tarihli kaza tespit tutanağında davacıya kusur atfedilmemiş ise de, davacının da 2918 sayılı KTK 52/a ve b maddelerine aykırı davranışla tali derecede kusurlu olduğunun kabulü gerekmekle, kusur raporuna itibar edilmesinde isabetsizlik bulunmamaktadır. Davacı vekili ve davalı ...Ş. vekilinin bu yöndeki istinaf sebepleri ayrı ayrı yerinde değildir.
 
 ## Ankara BAM 35. HD 2023/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872749400)
 
 Davacılar vekili dava dilekçesinde; 04.09.2010 tarihinde davalı ...’nin maliki ve sürücüsü olduğu aracın, davalı sigorta şirketine zorunlu trafik sigortası ile sigortalanan traktöre arkadan çarpması neticesinde traktör üzerinde bulunan davacı küçük İlayda ile diğer davacı annesi ...in yaralandığını kaza neticesinde ...’nın beyin ameliyatı olduğunu, bu nedenle 1 yıl okula gidemediğini, diğer davacının kalçasına platin takıldığını beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla davacılar yönünden ayrı ayrı 1.000,00’er-TL maddi ve 10.000,00’er TL manevi tazminatın 04/09/2010 tarihinden itibaren işleyecek yasal faizi birlikte davalılardan tahsiline karar verilmesini talep etmiş, açıklama dilekçesi ile 1.000 TL maddi tazminat talebinin 900 TL ‘sinin kalıcı iş göremezlik 98 TL’sinin geçici iş göremezlik 1 TL’sinin tedavi gideri ve 1 TL’sinin ulaşım gideri olduğunu, davacılardan ... yönünden maddi tazminat talebinden feragat ettiklerini belirtmiş, ıslah dilekçesi ile davacı... için davalılardan ... ve ...’na yönelik maddi tazminat alacağını (geçiçi+sürekli iş göremezlik zararını) fazlaya ilişkin hakları saklı kalmak kaydıyla 80.790,33 TL olarak, davalı ...
 
@@ -164,6 +180,8 @@ uyarınca, davacı ...in trafik kazası sonucunda asetabulum kırığına bağl�
 Davacılar vekilinin ve davalı ... vekilinin istinaf başvurusunun ayrı ayrı KABULÜ ile; Ankara 4.Asliye Ticaret Mahkemesi tarafından verilen 17/09/2020 tarih, 2013/290 Esas 2020/512 Karar sayılı kararının, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882241000)
 
 Davacı vekili dava dilekçesinde özetle, 07.08.2010 tarihinde davalılardan ... Sigorta A.Ş.’ne Zorunlu Mali Mesuliyet Sigortası poliçesi ile sigortalı... plakalı araç ile diğer davalı ... Sigorta A.Ş.’ne Zorunlu Mali Mesuliyet Sigortası poliçesi ile sigortalı ... plakalı araçların karıştığı trafik kazasında... plakalı araçta yolcu olarak bulanan davacının kızı ...’nın vefat ettiğini, davalılara 29.11.2018 tarihinde başvurmalarına rağmen ödeme yapılmadığını davacı annenin kızının ölümü nedeniyle destekten yoksun kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere davacı anne için 5.000,00-TL destekten yoksun kalma tazminatının kaza tarihinden işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 29.05.2019 tarihli dilekçesi ile 28.05.2019 tarihinde davalı ...
 

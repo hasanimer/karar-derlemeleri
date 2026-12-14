@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/2675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107887600)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın usulden reddine karar verilmiştir.
 
 …
@@ -45,6 +47,8 @@ Değerlendirme bölümünde açıklanan nedenlerle davacılar vekilinin temyiz i
 
 ## Yargıtay 4. HD 2023/11549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114332800)
+
 Davalı vekili cevap dilekçesinde; görevli mahkemenin idare mahkemesi olduğunu, 13.04.2012 tarihli 602 sayılı Belediye Meclis kararına istinaden altyapı tesis açım ruhsatı ile ruhsatlandırma yapılması amacıyla Türk Telekomünikasyon A.Ş. ile belediyeleri arasında akdedilen protokolde belirtildiği üzere Türk Telekomünikasyon A.Ş. tarafından çalışılan zeminlerin eski haline getirilme süresi içinde can ve mal güvenliğinin tehlikeye düşmesinden ve yasal sonuçlarından Türk Telekomünikasyon A.Ş.'nin sorumlu olduğu, ayrıca çalışma alanlarında oluşabilecek her türlü problemde sorumluluğun ruhsat sahibine ait olduğu ifade edildiğinden asıl hasmın Türk Telekomünikasyon A.Ş. olduğunu, davanın husumetten reddi gerektiğini belirterek davanın reddini istemiştir.
 
 …
@@ -60,6 +64,8 @@ Aynı Kanun'un 110 uncu maddesi ise "İşleteni veya sahibi Devlet ve diğer kam
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/1887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931205100)
 
 Davacı vekili dava dilekçesinde; müvekkilince dava dışı Finans Finansal Kiralama A.Ş.'ne ait iş makinesi için Leasing All Risk Sigorta Poliçesi düzenlendiğini, ...'in sevk ve idaresindeki aracın park halinde bulunan sigortalı iş makinesine çarpması neticesinde maddi hasarlı trafik kazası meydana geldiğini ve sigortalı iş makinesinde hasar oluştuğunu, espertiz incelemesi ile belirlenen zarar bedelinin sigortalıya ödendiğini, zarardan araç maliki ve sürücüsü olan ... ve adı geçeni istihdam eden şirketin yanında yolun yapım, bakım ve onarımından sorumlu kurum olan davalı ...'nün de sorumlu olduğunu ileri sürerek 178.878.63 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -85,6 +91,8 @@ Bu itibarla, İlk Derece ve Bölge Adliye Mahkemelerince, somut uyuşmazlık bak
 
 ## Yargıtay 4. HD 2022/16182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943590700)
+
 Davacılar vekili; davacılardan ...’ın eşi, ... ve ...’ın babası ... sevk ve idaresindeki ...’a ait ... plaka sayılı traktör ile seyir halindeyken, havanın yağışlı ve yolların ıslak olması nedeniyle direksiyon hakimiyetini kaybederek yoldan çıktığını ve tek taraflı kaza sonucunda hayatını kaybettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik ... için 8.000,00 TL, ... için 8.000,00 TL olmak üzere toplam 16.000,00 TL destekten yoksun kalma tazminatının 23/05/2016 tarihinden itibaren işleyecek yasal faizi ile sigorta şirketinden tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili; davanın reddini savunmuştur.
@@ -106,6 +114,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 4. HD 2022/13480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922954700)
+
 Hükmüne uyulan Dairemizin 24.02.2021 gün 2020/3951 E. 2021/790 K. sayılı ilamında; “...Dosyanın incelenmesinde; davacıların, yol arasında deforme halde bulunan tel çitlerden geçerek yolun karşısına ulaşmaya çalışan müteveffaya, davalı ...’in sevk ve idaresinde bulunan aracın çarpması şeklinde gerçekleşen kazanın, davalıların kusurlu davranışı nedeniyle meydana geldiği iddiası ile eldeki davayı açtığı, bu hali ile uyuşmazlığın 2918 sayılı Kanun’dan kaynaklandığı anlaşılmaktadır. Şu durumda, yukarıda yapılan açıklamalar doğrultusunda, eldeki davanın görüm ve çözüm yerinin adli yargı olduğu gözetilerek mahkemece, davalı idare yönünden işin esasına girilerek ulaşılacak sonuca göre bir karar verilmesi gerekirken, yargı yolu nedeniyle davanın reddine karar verilmiş olması usul ve yasaya uygun olmamış, kararın bu sebeple bozulması gerekmiştir...” denilerek hükmün bozulmasına karar verilmiştir.
 
 …
@@ -113,6 +123,8 @@ Hükmüne uyulan Dairemizin 24.02.2021 gün 2020/3951 E. 2021/790 K. sayılı il
 Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 80 …
 
 ## Yargıtay 4. HD 2021/8383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799184600)
 
 Davalılar ve vekilleri, davanın reddini savunmuştur.
 
@@ -129,6 +141,8 @@ Somut olayda; 01/01/2008 tarihinden önce 12/03/2005 tarihinde gerçekleşen tra
 SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/3580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592549000)
 
 Davacılar,murisleri olan ...’ın 15/09/2013 tarihinde... karayolunda meydana gelen trafik kazası sonucu hayatını kaybettiğini,alınan 25/12/2013 tarihli raporda davalının kusurunun sabit görüldüğünü,her ne kadar davalı yol yapım işini ihale ile dava dışı ...Adi Ortaklığına vermiş ise de,kendisinin de yolun yapımının kontrolünden sorumlu olan kamu tüzelkişisi sıfatıyla sorumlu olduğunu,söz konusu kazanın davalının yolda bulunması gereken uyarı levhalarını koymaması, gerekli bakım ve onarımı yapmaması sebebiyle meydana geldiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, müteveffa ...'ın anne ve babası olan ... ve ... için ayrı ayrı 5.000,00'er TL olmak üzere toplam 10.000,00 TL maddi tazminatın olay tarihi olan 15/09/2013 tarihinden itibaren işleyecek reeskont faizi ile; müteveffa ...'ın anne ve babası olan ... ve ... için ayrı ayrı 5.000,00'er TL olmak üzere toplam 10.000,00 TL manevi tazminatın olay tarihi olan 15/09/2013 tarihinden itibaren işleyecek yasal faizi ile;müteveffa ...'ın kardeşleri olan ... için ayrı ayrı 4.000,00'er TL olmak üzere toplam 32.000,00 TL manevi tazminatın olay tarihi olan 15/09/2013 tarihinden itibaren işleyecek yasal faizi ile davalıdan
 tahsiline karar verilmesini talep ve dava etmişlerdir.
@@ -147,6 +161,8 @@ Asliye Hukuk Mahkemesi’nin görevsizlik kararının kaldırıldığı anlaşı
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 371. maddesi uyarınca temyiz olunan ... Bölge Adliye Mahkemesi 17.Hukuk Dairesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2020/2212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590794100)
 
 Dava, trafik kazası sonucu desteğin ölümü nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -168,6 +184,8 @@ SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA 23/06/2
 
 ## Yargıtay 4. HD 2019/5100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562438000)
+
 Dava, kaza tespit tutanağının iptali ve kusursuzluğun tespiti istemine ilişkindir.
 
 …
@@ -181,6 +199,8 @@ Bu genel açıklamadan sonra somut olaya bakılacak olursa; Öncelikle hemen bel
 SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan Bölge Adliye Mahkemesi kararının HMK 373/1. maddesi gereğince KALDIRILMASINA ve İlk Derece Mahkemesi kararının HMK 371. maddesi uyarınca BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 07/11/2019 gününde oy birliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2019/3287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505830400)
 
 Davalı ... vekili, davanın 1 yıllık zaman aşımı süresi içerisinde açılmadığını, 5 yıllık ceza zamanaşımı süresinin de dolduğunu, ...'a velayeten ...'ın açmış olduğu davanın husumetten reddinin gerektiğini, dava tarihi itibariyle ...'ın dava açma ehliyetinin olmadığını, ...ın dava tarihinde reşit olması nedeniyle davayı bizzat açması gerektiğini, ...'ın ...'ın gerçek kızı olmadığını, ...'nin ...'ın ölümünden dolayı üzüntü duymasının mümkün olmadığını,bu nedenle ...'a velayeten ... tarafından açılan davanın da husumetten reddi gerektiğini, ... yönünden ise olay tarihinden itibaren 10 yıl sonra manevi tazminat talebinde bulunmanın hayatın gerçekleri ile bağdaşmadığını belirterek davanın reddini savunmuştur.
 
@@ -203,6 +223,8 @@ SONUÇ: Yukarıda (1), (2) ve (3) nolu bentlerde açıklanan nedenlerle davacıl
 
 ## Yargıtay 13. HD 2019/1658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480025200)
+
 Davacı, 24.03.2014 tarihinde davalılardan ...San. ve Tic A.Ş.'den diğer davalının ithalatçısı olduğu dava konusu aracı satın aldığını, dava konusu aracın satın alındığı günden kısa süre sonra ortaya çıkan farklı bölümlerindeki arızalardan dolayı dört defa servise götürülmek zorunda kalındığını, aracın bu haliyle gizli ayıplı bulunduğunu ileri sürerek sözleşmenin iptali ile araç için ödenmiş olan bedelin iadesine karar verilmesini dilemiştir.
 
 Davalılar, ilk derece yargılama makamına sunmuş oldukları yanıt dilekçeleri ile usuli ve esasa ilişkin gerekçelere dayanarak davanın reddi gerektiğini savunmuştur.
@@ -216,6 +238,8 @@ Mahkemece; davanın kısmen kabul kısmen reddine, davacıda bulunan dava konusu
 SONUÇ: Yukarıda açıklanan birinci bent gereğince, davacının tüm davalıların ikinci bent kapsamı dışında kalan temyiz itirazlarının reddine, ikinci bent gereğince, temyiz eden davalıların temyiz itirazlarının kabulü ile kararın hüküm kısmının 1 numaralı bendi b fıkrasında yer alan “Aracın tescil kaydının iptali ile davalılar adına tescil edilmesine,” ibaresinin hükümden tamamen çıkarılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA …
 
 ## Yargıtay 17. HD 2018/11576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464781900)
 
 Davacı vekili, 06/02/2010 tarihinde, müvekkili şirketçe sigortalı bulunan ... plaka sayılı aracın İpekyolu Nusaybin istikametinde seyir halindeyken meydana gelen tek taraflı trafik kazası nedeniyle kasko sigortası genel şartları mucibince yaptırılan ekspertiz neticesinde ... plakalı araçta tespit edilen ve 01.04.2010 tarihinde sigortalı ...’a ödenen 2.640,00 TL hasar miktarının ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -231,6 +255,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin temy
 
 ## Yargıtay 4. HD 2018/4237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424376600)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -245,6 +271,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; boz
 
 ## Yargıtay 17. HD 2018/1209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410005800)
+
 Davalı ... vekili, yargı yoluna itiraz ederek davanın reddini savunmuştur.
 
 …
@@ -255,6 +283,8 @@ O halde mahkemece, davalı ...'ne yönelik taleple ilgili olarak da idari yargı
 Kabule göre de; dosya kapsamında alınan 08.02.2016 tarihli bilirkişi raporunda belirlenen kusur oranına göre davalıların toplam yüzde 80 oranında kusurlu olduğu, kurum ve şirkete ayrı ayrı izafe edilen kusur oranlarının iç ilişkide nazara alınabileceği,davalıların davacıya karşı müteselsilen sorumlu olduklarına karar verilmesi gerekirken, yazılı şekilde davalı şirketin hasar bedelinin yüzde altmışından sorumlu olduğu şeklinde karar verilmesi yerinde görülmemiştir.SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2018/296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403502900)
 
 Mahkemece; ilâmında belirtildiği şekilde, davanın reddine karar verilmiştir.
 

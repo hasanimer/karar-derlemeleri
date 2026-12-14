@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2014/4287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106483600)
+
 Davacı vekili, davalıların işleten ve sürücüsü olduğu aracın kusurlu olarak sebebiyet verdiği trafik kazası sonucu müvekkilinin yaralandığını, uzun süre tedavi gördüğünü, tedavinin devam ettiğini, maddi ve manevi zararının oluştuğunu, aracın trafik sigortası bulunmadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 150.000,00 TL maddi ve 60.000,00 TL manevi tazminat talep etmiştir.
 
 Davalılar, davanın reddi gerektiğini savunmuştur.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğe
 
 ## Yargıtay 17. HD 2014/3557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/365186600)
+
 Dava, iş göremezlik tazminatının tahsili istemine ilişkindir.
 
 …
@@ -45,6 +49,8 @@ Dava, iş göremezlik tazminatının tahsili istemine ilişkindir.
 Asliye Hukuk Mahkemesi ise, uyuşmazlığın 5684 sayılı Sigortacılık Kanunun 14/1 maddesi uyarınca güvence hesabının zorunlu mali mesuliyet sigortasının yerine geçtiği ve zorunlu mali mesuliyet sigortalarından doğan uyuşmazlıkların ticaret mahkemesinin görev alanına girdiği gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 21. HD 2014/1332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107753600)
 
 Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -57,6 +63,8 @@ Kabul ve uygulama açısından da ZMM sigortacısı olan davalı A.. A..’nin y
 SONUÇ: Hükmün yukarda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2013/21409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461872700)
 
 Dava, rücuan tazminat istemine ilişkindir.
 
@@ -72,6 +80,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2013/19783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461412100)
+
 Dava, rücuan tazminat istemine ilişkindir.
 
 Mahkemece, davanın kısmen kabulüne karar verilmiştir.
@@ -85,6 +95,8 @@ Trafik-iş kazasına dayalı rücuan tazminat davasında, davaya konu araçla il
 bendi olarak “Davalılardan Güvence Hesabı hakkındaki davanın, husumet yokluğu nedeniyle reddine; lehine 1100,00 TL vekalet ücretinin davacı Kurum'dan alınarak, anılan davalıya verilmesine;” cümlesinin; kararda yazılı birinci paragraftan önce gelmek üzere “(B)- Davalılardan ... ile Müflis Akdeniz Sigorta A.Ş. İflas İdaresi yönünden” ibarelerinin; (1) numaralı bendinde yazılı “41.650,95 TL” rakamları silinerek yerine, “43.620,92 TL” rakamlarının; harca ilişkin (2) numaralı bendinde yazılı “2476,30 TL” rakamları silinerek yerine “2595,30 TL” rakamlarının; davacı Kurum lehine vekalet ücretine ilişkin (3) numaralı bendinde yazılı “4809,00 TL” rakamları silinerek yerine, “5026,10 TL” rakamlarının; aynı bentte Kurum aleyhine vekalet ücretine ilişkin yazılı “1100,00 TL vekalet ücretinin davacı Kurum'dan alınarak davalılara verilmesine” rakam ve sözcükler silinerek yerine, “sigorta şirketinin vekil ile temsil edilmediği hususu ile, Güvence Hesabı yönünden davanın husumet nedeniyle reddedildiği hususu gözetildiğinde, 7168,67 TL nispi vekalet ücretinin davacı Kurum’dan alınarak, davalılardan ...’e verilmesine” rakam ve sözcüklerinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 17. HD 2013/16571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785956200)
 
 Davacılar vekili asıl ve birleştirilen dava ile, davalı taraflara ait araç sürücülerinin kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı ... için 8.000 TL destek, 6.000 TL manevi, ... için 5.000 TL destek, 7.000 TL manevi, ... için 6.000 TL destek, 7.000 TL manevi tazminatın ticari reekont faizi ile müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir. Davacılar vekili ıslah ile maddi tazminat talebi miktarı toplamını ... yönünden 25.374,07 TL'ye yükseltmiştir.
 
@@ -101,6 +113,8 @@ Sözü geçen davanın kesinleşmesi durumunda davacı ... Hesabının eldeki da
 4 nolu bentte açıklanan nedenlerle de davalı ... Hesabının temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve 990.00 TL vekalet ücretinin davalı ...'den alınarak duruşmada vekille temsil olunan davacılara verilmesine …
 
 ## Yargıtay 10. HD 2013/12917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448134200)
 
 Davacı, trafik kazası sonucu yararlanan sigortalıya yapılan harcanma ve ödemeler nedeniyle meydana gelen Kurum zararının tahsili için yapılan icra takibine vaki itirazın iptaline ve icra inkar tazminatına karar verilmesini istemiştir.
 

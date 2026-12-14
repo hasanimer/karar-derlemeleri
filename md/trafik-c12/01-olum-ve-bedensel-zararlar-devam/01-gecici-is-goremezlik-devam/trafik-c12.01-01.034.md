@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868813900)
+
 20/02/2017 tarihli İstanbul ATK Trafik İhtisas Dairesi tarafından düzenlenen rapora göre araç sürücüsü davalı ...'nın %80, davacının %20 oranında kusurlu olduğu, ATK 3. İhtisas Kurulu 06/06/2018 tarih ... numaralı raporunda; davacının geçirmiş olduğu trafik kazasına bağlı yaralanmasının maluliyetine neden olacak düzeyde araz bırakmadığından sürekli maluliyet tayinine mahal olmadığı, iyileşme (geçici işgöremezlik) süresinin kaza tarihinden itibaren 3 aya kadar uzayabileceğinin bildirildiği, tedavi ve yol masrafları talebi bakımından davacının belgelendirebildiği bir tedavi yol masrafının bulunmadığı, manevi tazminat istemi yönünden tarafların ekonomik ve sosyal durumu, olayın oluş şekli, kusur oranı, geçici iş göremezlik süresi ve manevi tazminatın zenginleşme veya fakirleşme aracı olamayacağı gerekçesi ile; "1-Davanın kısmen kabulü ile; Davacının geçici işgöremezliğe ilişkin maddi tazminat talebinin kabulü ile 1.909,67 TL maddi tazminatın (davalı sigorta şirketi dava tarihinden itibaren işleyecek yasal faizle ve poliçe limitiyle sorumlu olmak üzere) davalılar ... ve ... Tic. Ltd.
 Şti.’den olay tarihi olan 03/06/2014 tarihinden itibaren işleyecek yasal faiziyle sorumlu olmak üzere davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, Tedavi gideri ve yol giderine ilişkin maddi tazminat talebinin ispatlanamadığından reddine, Davacının manevi tazminat talebinin kısmen kabulü ile 1.500 TL manevi tazminatın olay tarihi olan 03/06/2014 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ... ve ... Tic. Ltd. Şti.’den müştereken ve müteselsilen alınarak davacıya verilmesine" karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur. Davacı vekilinin istinaf nedenleri; Bakırköy Adli Tıp Şube Müdürlüğü ve ATK 3. İhtisas Kurulu tarafından verilen raporların birbirleri ile çeliştiği, müvekkilinin kaza neticesinde oluşan kırıklarının ve yaralanma bölgelerinin yaşı itibariyle iyileşmesinin mümkün olmadığı, ATK 3.
 
@@ -32,6 +34,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Yukarıda başlıkta yazılı bulunan ilk derece mahkemesi kararına karşı davacı vekili maddi tazminat yönünden kurulan hükme karşı istinaf talebinin HMK m. 353/1-b/1 gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2023/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887384400)
 
 Davacı vekili; 06.04.2016 tarihinde plakası ve sürücüsü tespit edilemeyen aracın davacı yayaya çarparak yaralanmasına neden olduğunu, davalıya başvurmalarına rağmen ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı tutularak 500,00 TL sürekli ve geçici işgöremezlik tazminatın dava itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 10.02.2020 tarihli ıslah dilekçesi ile sürekli iş göremezlik tazminatını 19.173,94 TL’ye, geçici iş göremezlik tazminatını 7.429,13 TL’ye yükseltmiştir.
 
@@ -53,6 +57,8 @@ Davalı vekilinin istinaf başvurusunun HMK.nın 353/1-a-6 maddesi gereğince ka
 
 ## İstanbul BAM 40. HD 2023/245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876002200)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
 …
@@ -64,6 +70,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıd
 
 ## İstanbul BAM 8. HD 2023/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865213100)
+
 Açıklamalardan sonra somut olaya gelince; davacının Sigorta Tahkim Komisyonu nezdinde ki başvurusunun, trafik kazasına bağlı yaralanması nedeniyle oluşan kalıcı iş göremezlik zararına ilişkin olup, geçici iş göremezlik, bakıcı gideri ve tedavi masraflarına ilişkin Sigorta Tahkim Komisyonu nezdinde başvurusunun ve talebinin olmadığı, bu nedenle de kesinleşmiş olsa dahi tahkim kararının; geçici iş göremezlik, bakıcı gideri ve tedavi masrafları yönünden eldeki dava için kesin hüküm oluşturmayacağı, hal böyle olunca da ilk derece mahkemesince yargılamaya devam edilerek, toplanan ve toplanacak delillere göre, davacının; geçici iş göremezlik, bakıcı gideri ve tedavi masrafları talebine ilişkin olumlu yada olumsuz bir karar verilmesi gerekirken, yanılgılı değerlendirme ve tahkim kararının eldeki dava için kesin hüküm oluşturacağı düşüncesiyle, davanın usulden reddine karar verilmesi hatalı olmuştur.
 Bundan ayrı; her ne kadar kalıcı iş göremezlik talebi yönünden ilk derece mahkemesince, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının görülmekte olan dava için kesin hüküm oluşturduğu gerekçesiyle davanın usulden reddine karar verilmiş ise de, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının usulüne uygun kesinleştirilip kesinleştirilmediği araştırılmadan eksik araştırma ve incelemeye dayalı olarak karar verilmesi, bu yönüyle de hatalı olmuştur. Bu durumda ilk derece mahkemesince yapılacak iş, her ne kadar kesin olarak verilmiş ise de, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının usulüne uygun kesinleştirilip kesinleştirilmediğinin araştırılması, sonucuna göre tahkim kararının kalıcı iş göremezlik talebi yönünden eldeki dava için kesin hüküm oluşturacağı sonucuna varılır ise, davacının geçici iş göremezlik, bakıcı gideri ve tedavi masrafları istemine ilişkin bir karar verilmesi, aksi taktirde derdestlik dava koşulu üzerinde de durularak davacının tüm talepleri hakkında olumlu yada olumsuz bir karar verilmesinden ibarettir.
 Sonuç olarak; davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin kararının açıklanan nedenlerle HMK'nın 353/1-a/4-6.maddesi hükmü gereğince kaldırılmasına karar verilmesi gerekmiştir.
@@ -71,6 +79,8 @@ Sonuç olarak; davacı vekilinin istinaf başvurusunun kabulü ile ilk derece ma
 GEREĞİ DÜŞÜNÜLDÜ/ Açıklanan nedenlerle;1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun kabulü ile kararın HMK'nın 353/1-a/4-6. maddesi hükmü uyarınca kaldırılmasına …
 
 ## Ankara BAM 26. HD 2023/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883158700)
 
 Davacı vekili, 12.02.2014 tarihinde davalı ...ın sevk ve idaresindeki, davalı ... ...Sigorta A.Ş’ne zorunlu mali sorumluluk sigortası ile sigortalı, davalı ......Ltd. Şti'ye ( ....Şti.) ait ... plakalı araç ile kaldırımda yürümekte olan davacıya çarpması sonucu davacının yaralanmasına sebebiyet verdiğini, davacının maddi ve manevi zarara uğradığını, araç sürücüsünün kusurlu olması nedeniyle davacının uğramış olduğu maddi zarardan davalıların sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 3.000,00-TL geçici, 3.000,00-TL sürekli iş göremezlik tazminatı, 1.000,00-TL, tedavi ve ulaşım gideri ile 70.000,00-TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, yargılama aşamasında sürekli iş göremezlik tazminatı talebini 301.205,81-TL olarak ıslah etmiştir.
 
@@ -90,6 +100,8 @@ Bu hale göre dava konusu olayda davacıya SGK tarafından geçici iş göremezl
 
 ## İstanbul BAM 14. HD 2023/163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869823100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda;
 "...Mahkemece anılan gerekçeyle varılan kabul doğrultusunda, denetime ve hükme esas almaya uygun, kanunun ve yerleşik Yargıtay uygulamalarına göre hesaplama yapılarak düzenlenen bilirkişi raporu doğrultusunda ve davacı tarafça mahkemece verilen yasal süre içerisinde davacının yaralanması nedeniyle yaptığını beyan ettiği tedavi masrafları ile bu masrafların tarafınca ödendiğine dair dosyaya kanaat uyandırır somut bir delil sunulmadığından, maddi tazminat talebi bakımından davanın kısmen kabulü doğrultusunda aşağıdaki hali ile hüküm kurulmuştur.Davacının manevi tazminat talebi konusunda ise ; davacının yolcu olarak bulunduğu davalı tarafça işletilen vapur boğaz turu esnasında vapur çay ocağı önünde meydana gelen düşerek yaralanması ile kaza nedeninin vapur çay ocağı zemininin ıslak ve kaygan olması da dikkate alındığında gerek olay anında gerek tedavi sürecinde davacının acı ve ızdırap çektiği gözönüne alınarak TBK 'nun 56.maddesine göre davacı yararına manevi tazminata karar verilmesi gerektiği değerlendirildiğinden, davacının yaralanma durumu ile sosyal ve ekonomik durumu da gözönüne alınarak takdiren 5.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile
 birlikte davalıdan tahsiline, fazlaya ilişkin talebin reddi yönünde aşağıdaki şekilde hüküm kurmak gerekmiştir." gerekçesiyle, maddi tazminat talebine yönelik davanın kısmen kabulü ile 29.355,15 TL'nin kaza tarihi olan 03/08/2010 tarihinden itibaren işleyecek yasal temerrüt faizi ile birlikte davalıdan tahsil edilerek davacıya verilmesine, manevi tazminat talebine yönelik davanın kısmen kabulü ile 5.000,00 TL manevi tazminatın kaza tarihi olan 03/08/2010 tarihinden itibaren işleyecek yasal temerrüt faizi ile birlikte davalıdan tahsil edilerek davacıya verilmesine, karar verilmiştir.
@@ -105,6 +117,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; Davacı vekilinin istinaf başvuru
 
 ## İstanbul BAM 9. HD 2023/133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866781800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -117,6 +131,8 @@ olacağı, davalı sigorta Şirketin 225.000,00 TL teminat limitinden ödenen - 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864066500)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -156,6 +172,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, Ankara 1. Asliye Ticaret Ma
 
 ## İstanbul BAM 8. HD 2023/122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861753700)
+
 Dava, trafik kazasından kaynaklanan geçici ve kalıcı iş göremezlik tazminatı, yol, bakım ve tedavi gideri ile manevi tazminat istemine ilişkindir.
 
 …
@@ -168,6 +186,8 @@ bakıcı giderinden ... Sigorta AŞ dışındaki davalılar sorumlu tutulmak sur
 K A R AR/ Gerekçe uyarınca, 1/Davalılar ... ve ... Ticaret Ltd. Şti vekili ile davalı ... Sigorta AŞ vekili tarafından yapılan istinaf başvurularının yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852713000)
 
 Dava, trafik kazasından kaynaklanan yaralanma nedeniyle davacının uğradığı sürekli ve geçici iş göremezlik zararı, bakıcı gideri, SGK tarafından karşılanmayan tedavi gideri ve tedavi amaçlı yol gideri, maaş kaybı nedeniyle kazanç kaybından oluşan maddi tazminatın tüm davalılardan, manevi tazminatın karşı araç maliki ve sürücüsünden tahsili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabul, kısmen reddine karar verilmiştir.
 
@@ -182,6 +202,8 @@ Ancak her ne kadar ilk derece mahkemesince kazanç kaybına yönelik zararlar y�
 İzmir 4. Asliye Ticaret Mahkemesinin 03.12.2019 tarih 2014/1032 Esas 2019/1307 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2023/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852474500)
 
 Dava, trafik kazasından kaynaklanan iş göremezlik tazminatı istemine ilişkindir.
 

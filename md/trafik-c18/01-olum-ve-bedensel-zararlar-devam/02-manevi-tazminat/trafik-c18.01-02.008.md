@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2026/566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204697200)
+
 Davacı vekili dava dilekçesinde; 31.08.2020 tarihinde davacının motorlu bisikleti ile seyir halinde olduğu sırada davalı ...’ın sevk ve idaresindeki aracın davacıya çarpmasıyla meydana gelen kazada davacının yaralandığını belirterek, şimdilik, 25,00 TL sürekli iş göremezlik tazminatı, 25,00 TL geçici iş göremezlik tazminatı, 25,00 TL tedavi gideri ve 25,00 TL bakıcı gideri tazminatı olmak üzere toplam 100,00 TL maddi tazminatın davalı sürücü yönünden olay tarihinden davalı sigorta şirketi yönünden temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline, 600.000,00 TL manevi tazminatın davalı ...’dan tahsiline karar verilmesini istemiş, ıslah dilekçesi ile maddi tazminata ilişkin dava değerini bakıcı gideri yönünden davalı sigorta şirketi yönünden 410.000,00 TL poliçe limiti ile sınırlı olmak kaydıyla, 8.829,00 TL yine davalı sigorta şirketi yönünden 410.000,00 TL poliçe limiti ile sınırlı olmak kaydıyla, 2.329,00 TL geçici iş göremezlik ve 2.977.815,87 TL sürekli iş göremezlik tazminatı olmak üzere toplam 2.980.145,13 TL olarak artırmış, tedavi giderine ilişkin talepleri yönünden davadan feragat ettiğini bildirmiştir.
 
 Davalı ... Sigorta A.Ş. vekili cevap dilekçesinde; davanın reddini talep etmiştir.
@@ -46,6 +48,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 3531-b.1 maddesi gereğince ESA
 
 ## İstanbul BAM 8. HD 2026/556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205838800)
+
 Davacı vekili dava dilekçesinde özetle; 27/04/2021 kaza tarihinde, davalı nezdinde .......Poliçesi ile sigortalı olan, dava dışı ...’e ait ve dava dışı sürücü ...’in sevk ve idaresinde ki ... plakalı aracın dur ikazına uymaması ve bu suretle müvekkiline ait olup Emniyet Müdür lüğü'ne kiralanan ...plakalı ve ... plakalı sivil ekip otosuna çarpması neticesinde araçlarda hasar oluşmasına neden olduğunu, bu araçların polis ekiplerince sivil ekip otosu olarak kullanılmaları nedeniyle kiralama süresi boyunca plakalarının değiştirildiğini, ......plakalı aracın eski plakasının ...; ... plakalı aracın eski plakasının ...olduğunu, davalı şirkete ... plakalı araçta oluşan hasar bedelinin tahsili için 05/10/2021 tarihli ihtarname tebliğ edildiğini, ancak ödeme yapılmadığını beyanla, (HMK.m.107) 100,00-TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -62,6 +66,8 @@ geldiği tarihten itibaren işleyecek 2 yıllık zamanaşımı süresinin 27.04.
 
 ## Ankara BAM 35. HD 2026/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198104100)
+
 Mahkemece yapılan yargılama sonunda; somut olayda alacağın varlığı yargılamayı gerektirdiği gibi alacağın muaccel olduğu ya da borçlunun mal kaçırdığı ya da mal varlığını gizlediği ve bu yönde hileli işlemlerde bulunduğuna ilişkin dosya kapsamına sunulan bir delil de bulunmadığı, bu nedenlerle İ.İ.K.'nın 257/1. maddesinde belirtilen ihtiyati haciz koşullarının oluşmadığı kanaatiyle ihtiyati haciz talebinin reddine karar verilmiş; karara karşı ihtiyati haciz talebinde bulunan davacılar vekili tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -75,6 +81,8 @@ Trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi tazminat 
 ihtiyati haciz talebinin kabulüne, takdiren alacağın %15'i tutarına karşılık gelen 45.262,50TL tutarında teminat alınmasına karar verilmesi gerektiği vicdani kanaati ile aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 9. HD 2026/369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195781800)
 
 Sokak kesişiminde yine aynı cadde ve aynı istikamette seyir eden davalı sürücü ...'nin sevk ve idaresindeki ... plakalı aracın arkadan çarpması nedeni ile meydana gelen zincirleme trafik kazası nedeniyle davacının yaralandığı ve bu yaralanması nedeni maddi ve manevi tazminat talep ettiği anlaşılmıştır.İşleten tanımı, 2918 sayılı Karayolları Trafik Kanunu'nun 3. maddesinde “Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehni gibi hallerde kiracı, ariyet veya rehin alan kişidir. Ancak ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiği ve araç üzerinde fiili tasarrufu bulunduğu ispat edilirse, bu kimse işleten sayılır” şeklinde yapılmıştır.
 Bu yasal düzenleme karşısında, kazaya karışan araçların meydana getirdikleri zararlardan araç sahiplerinin hukuken sorumlu olacağı ilkesi benimsenmiş ise de, araç malikleri tarafından herhangi bir sebeple yararlanılması için bir başka kimseye devir edilmesi halinde (kısa bir süre için kiralanmaması kaydıyla) artık üzerindeki fiili hâkimiyeti kalmaması ve bu sebeple ekonomik yönden de bir yararlanma olanağının kalktığı durumlarda, o araca kaza sırasında fiili hâkimiyeti altında bulunduran ve ondan iktisaden yararlanan kimsenin işleten sıfatıyla meydana gelen zarardan sorumlu tutulması gerekir. Bunun sonucu olarak da, araç maliki sorumlu tutulmamalıdır.Gerek doktrinde, gerekse Yargıtay'ın uygulamalarında, kiracının işleten sıfatının belirlenmesinde, kira sözleşmesinin uzun süreli olması, araç üzerinde fiili hâkimiyet ve ekonomik yararlanma unsurlarının birlikte bulunması gerekmektedir (Yargıtay 17. Hukuk Dairesinin 15/10/2019 tarih, 2016/19555 E. ve 2019/9439 K. sayılı kararı).Somut uyuşmazlıkta İlk Derece Mahkemesince kaza tarihinde davalı .... A.Ş. ile ....
@@ -122,6 +130,8 @@ Davacılar vekili ve davalı ... vekilinin ilk derece mahkemesi kararına ilişk
 
 ## Ankara BAM 26. HD 2026/344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199499200)
+
 Davalı vekili cevap dilekçesinde: davaya konu kazaya karışan aracın, davalı sigorta şirketine ihtiyari mali mesuliyet sigortası kapsamında sigortalı bulunduğunu, iş bu sigortanın Zorunlu Trafik Poliçesi ile aynı risklere karşı teminat sağlamakla birlikte, Trafik Sigorta Poliçesinde tamamen teminat harici tutulan manevi tazminat taleplerini de kapsadığını, söz konusu kaza neticesinde yolcu ...’ın vefat etmesi nedeniyle, müteveffanın çocukları tarafından araç sürücüsü sıfatıyla ... ve araç maliki işleteni sıfatıyla ... aleyhine Ankara 37.Asliye Hukuk Mahkemesi’nin 2021/62 E. sayılı dosyasında manevi tazminat istemli davanın açıldığını ve mahkemece davacının sorumluluğuna karar verildiğini, davacının sorumlu olduğu zararın teminat kapsamında olmadığını, davalının 3. kişilerin zararından sorumlu olduğunu, savunarak davanın reddini istemiştir.
 
 …
@@ -162,6 +172,8 @@ Davacılar vekilinin 07/01/2026 tarihli ara kararına karşı istinaf başvurusu
 
 ## İstanbul BAM 8. HD 2026/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197926700)
+
 …
 
 -Diğer davacılar ..., ... ve ... yönünden ise 1.000,00'er TL cenaze giderinin, Tüm davalılardan müteselsilen tahsiline, bu tahsilat yapılırken davalı sigortadan yapılacak tahsilatlarda 15/12/2017 tarihinden diğer davalılardan ise kaza tarihi olan 12/09/2017'den itibaren yasal faiz alınmasına, -Davacılar ...ve ...'in maddi tazminat yönünden fazlaya dair haklarının saklı tutulmasına, -Manevi tazminat talebinin kısmen kabulü ile, -Davacı eş ...için 20.000,00 TL'nin, -Diğer davacılar ..., ..., ... ve ... için ise ayrı ayrı 13.000,00'şer TL'nin kaza tarihi olan 12/09/2017'den itibaren işleyecek yasal faiziyle davalılar... ve...'dan alınarak bu davacılara verilmesine karar verilmiş, karara karşı davacılar vekili ile davalı... vekili tarafından; genel olarak kararın usul ve yasaya aykırı olduğu belirtilerek istinaf yasa yoluna başvurulmuştur.
@@ -174,6 +186,8 @@ Diğer bir anlatımla, bir davanın yargılaması sırasında taraflardan birini
 1/Davacı vekili ile davalı... vekilinin istinaf başvuruları gereğince yapılan inceleme sonucunda, gerekçe bölümünde açıklanan nedenle İstanbul Anadolu .... Asliye Ticaret Mahkemesi'nin 2018/.... Esas, 2021/... Karar sayılı ve .../12/2021 tarihli kararının HMK'nın 353/1-a/4 maddesi hükmü gereğince kaldırılmasına …
 
 ## Kayseri BAM 3. HD 2026/232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192973100)
 
 Davalı ... vekili cevap dilekçesinde özetle; Sarıoğlan Mahkemelerinin yetkili olması nedeni ile yetki itirazları ve zamanaşımı defilerinin olduğunu, davacı ..., ... tarihinde, saat 15.00 sıralarında, sevk ve idaresindeki ... plakalı araç ile kendisinden beklenen dikkat ve özen yükümlülüğüne riayet etmeyerek davalıya ait ... plakalı araca çarparak kazaya sebebiyet vermiş olduğunu, öncelikle davacı tarafın söz konusu haksız davasına dayanak olarak kaza tespit tutanağında ve Kayseri 1.Ağır Ceza Mahkemesi 2019/397 E. 2020/21 K.
 
@@ -188,6 +202,8 @@ Somut olayda, trafik kazası neticesinde cismani zarara uğramış olan davacı,
 Somut olayda, trafik kazasının meydana gelmesinde davalı ...'ın sürücüsü olduğu ... plaka sayılı araç için ... kaza tarihi kapsayacak şekilde "genişletilmiş kasko poliçesinin" düzenlenmiş olduğu, düzenlenen bu sigorta poliçesinde "İhtiyari mali sorumluluk maddi-bedeni ayrımsız" şeklinde kloz düzenlenmekle birlikte " ayrıca ve açıkça manevi tazminat" klozunun düzenlenmediği, sigorta poliçesinin "İhtiyari mali sorumluluk sigortası klozu" başlıklı kısmının son cümlesinde "Poliçede yazılı ve limiti belirtilmiş olması şartıyla, manevi tazminat talepleri teminata dahildir. Poliçede yazılı olmaması halinde manevi tazminat talepleri teminet haricidir." şeklinde düzenleme olduğu hususu dikkate alındığında davalı sigorta şirketince manevi tazminatın teminat altına alınmadığı, mahkemece davacı tarafın manevi tazminat talebini davalı sigorta yönünden reddine karar verilmesi gerekirken kabulüne karar verilmesi doğru görülmemiş olup, davalı sigorta vekilinin bu yöndeki istinafının yerinde olduğu görülmüştür.
 
 ## İstanbul BAM 3. HD 2026/157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189618900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket adına kayıtlı ... plakalı ... marka 3.20 ...
 

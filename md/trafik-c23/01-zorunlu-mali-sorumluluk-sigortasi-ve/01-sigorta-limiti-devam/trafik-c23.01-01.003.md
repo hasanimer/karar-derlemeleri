@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2021/2101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713630300)
+
 Davacı ... için 20.000 TL, Davacı ... için 8.000,00 TL , Davacı ... için 5.000,00 TL ve Davacı ... için 5.000,00 TL olmak üzere toplam 38.000,00 TL manevi tazminatın kaza tarihi olan 12.08.2006 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'den alınarak davacılara ÖDENMESİNE, bu davalı yönünden FAZLAYA İLİŞKİN İSTEMİN ve DİĞER DAVALILARA YÖNELİK MANEVİ TAZMİNAT İSTEMİNİN TÜMDEN REDDİNE karar verilmiş, verilen karar davalı ... vekili ile davalı ... Sigorta vekili tarafından istinaf edilmiştir. Davalı ... vekilinin istinaf sebepleri; hükmedilen manevi tazminatın fahiş olduğu, dosya kapsamında alınan bilirkişi raporları arasında çelişki olduğu, çelişkiler giderilemeden ve kusur durumu tam olarak netleştirilemeden ve iş göremezlik raporu tam olarak aydınlatılmadan dosyanın hesap bilirkişine gönderilerek rapor alınması ve rapor doğrultusunda hüküm verilmesinin hatalı olduğu hususlarına ilişkindir. Davalı ... (...) Sigorta vekilinin istinaf sebepleri;
 12.08.2006 tarihli kazaya karıştığı iddia edilen ... plaka sayılı aracın müvekkili şirket nezdinde 02/11/2005-2006 vadeli ZMSS Trafik poliçesi bulunduğu, teminat limiti 57.500,00 TL olup davacı ... için 25.06.2010 tarihinde 18.431,00 TL ödeme yapıldığı, kalan teminat limiti 39.069,00 TL olup buna göre karar tesis edilmesi gerekirken ilk derece mahkemesi tarafından sorumlu oldukları tutarın net bir şekilde belirtilmemesinin hatalı olduğu, sorumlu olmadıkları manevi tazminatın da karar ilam harcına dahil edilmemesi gerektiği hususlarına ilişkindir. İstinaf edenlerin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir. 6098 sayılı Türk Borçlar Kanunu’nun 56/1. maddesine göre, hakimin olayın özelliklerini göz önünde tutarak manevi tazminat adı ile hak sahibi yararına takdir edeceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır.
 Bir ceza olmadığı gibi, malvarlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir.
@@ -31,6 +33,8 @@ Bir ceza olmadığı gibi, malvarlığı hukukuna ilişkin zararın karşılanma
 HÜKÜM: Gerekçe uyarınca; 1-)Usul ve yasaya uygun olan İstanbul 11. Asliye Ticaret Mahkemesi 10/12/2020 tarih 2014/1234 E. - 2020/887 K. sayılı kararına yönelik davalı ... vekili ile davalı ... (...) Sigorta vekilinin istinaf başvurusunun HMK'nun 353/1-b/1 madde hükmü uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/1988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703375400)
 
 Davacının daimi maluliyeti % 61 oranında olmakla, müvekkili şirketin tanzim edilen poliçenin ferdi kaza teminatı kapsamındaki sorumluluğunun da davacının maluliyeti oranında olacağını, bu nedenle yerel mahkemece, müvekkili şirketin sorumluluğu açısından poliçe teminat limitinin davacının maluliyeti doğrultusunda oranlanarak sınırlandırılması gerekirken, müvekkil şirketin poliçe teminat limitinin tamamından sorumlu tutulmasının hatalı olduğunu, bilirkişi raporunda da poliçe teminat limitinin davacının maluliyeti oranında ödenmesi gerekeceğinin tespit edilmiş olduğunu, maluliyete ilişkin Adli Tıp Raporu ile 19.04.2018 tarihli hesap bilirkişi raporunun, vekil ile temsil edilmesine rağmen doğrudan müvekkil şirketin adresine tebliğ edilmiş, savunma ve adil yargılanma hakkının ihlal edilmiş olduğunu, vekil vasıtasıyla takip edilen işlerde tebligatın vekile yapılmasının esas olduğunu, Dosyaya taraflarınca, 08.07.2014 tarihinde Uyap'tan vekaletname sunulduğunu, ancak mahkemece dosyaya vekaletname sunulmuş ve Uyap'ta vekil kaydı da yapılmış olmasına rağmen, dosyadan yapılan tüm tebligatların tarafına değil eski vekile yapılmış olduğunu, davacının dava değerinin arttırılması ilişkin
 beyanının, kendilerine usulüne uygun tebliğ edilmemiş, itiraz, savunma ve adil yargılanma hakkının ihlal edilmiş olduğunu belirterek istinaf yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından; 11.07.2011 tarihinde sürücü ... sevk ve idaresindeki ... plakalı kamyonet ile sağ şeridi işgal edecek şekilde gerisinde gerekli emniyet önlemlerini almadan ve arkasında ışıklandırma bulunmayan park halindeki sürücü ... sevk ve idaresindeki ... plakalı traktörün arkasına takılı ikinci römorkun sol arka kısmına çarpmasıyla meydana gelen dava konusu kaza nedeniyle, ... plakalı araçta yolcu olan davacının yaralanmasına bağlı olarak, ... plakalı aracın kasko sigortacısı ...
@@ -43,6 +47,8 @@ Sigorta şirketinin adresi güncellenmek suretiyle bilirkişi raporlarının teb
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta Şirketi vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701295600)
 
 Eyleme uyan taksirle yaralama suçunun ceza davası zamanaşımı süresi 5237 sayılı Türk Ceza Kanunu'nun 66/1-e maddesine göre 8 yıl olduğundan açılan dava 8 yıllık dava zamanaşımı süresine tabidir. Somut olayda; davacının 22.10.2008 tarihinde meydana gelen kazada yaralandığı, davalı sürücü ... hakkında Nevşehir 1. Asliye Ceza Mahkemesinin 2013/398 Esas 2013/462 karar sayılı karar ile taksirle yaralama suçundan mahkumiyetine karar verildiği görülmektedir. Dava dilekçesi anlatımda davacının yaralanması nedeni ile gelişen durum olduğuna yönelik bir durumdan söz edilmemiştir. Davaya konu trafik kazasının aynı zamanda 5237 sayılı TCK'nun 89/1 maddesinde düzenlenen ve taksirle yaralama olarak tanımlanan cezayı gerektiren eylem niteliğinde bulunması, bu eylemle ilgili ceza davasının TCK'nun 66/1-e maddesi uyarınca sekiz yıllık zamanaşımı süresine tabi olması; 2918 sayılı KTK'nun 109/2 maddesi uyarınca bu sürenin görülmekte olan maddi tazminat davası için de geçerli olması; Davanın olay tarihi üzerinden sekiz yıl geçtikten sonra 21/11/2016 tarihinde açılmış olması karşısında, somut olayda uzamış ceza zamanaşımının gerçekleştiği açıktır. Davalı ...
 Sigorta A.Ş. vekilinin zamanaşımına değinen istinaf itirazı yerindedir. Dosyada aldırılan 19/09/2018 tarihli kusur ve aktüer bilirkişi raporunda, davacı sürücü ...' in 25 oranında tali, ... plakalı aracın sürücüsü davalı ...' ın % 75 oranında asli kusurlu olduğu görüşü açıklanmış, ATK 3. Adli Tıp İhtisas Kurulunun 09.01.2015 tarihli raporunda kazalı davacının geçirmiş olduğu trafik kazası nedeniyle meslekte kazanma gücünde azalma oranının % 4,1, iyileşme süresinin 2 ay olduğunun belirtildiği açıklanarak hesaplama yapılmıştır.Davalı ... Sigorta AŞ istinafı açısından; KTK 98. maddesinde SGK'nun sorumlu olduğu tedavi giderleri açıkça sayılmıştır. Bu giderler kapsamında geçici iş göremezlik tazminatının bulunmadığı açıktır. Bu doğrultuda poliçenin ve genel şartların tarafı olmayan SGK'yı yasal düzenleme olmaksızın tüm sağlık gideri teminatı kapsamındaki tazminat kalemlerinden sorumlu tutmak mümkün olmayacaktır.
@@ -79,6 +85,8 @@ Haksız fiilden doğan tazminat alacaklarında kural olarak faiz başlangıcı o
 
 ## İstanbul BAM 16. HD 2021/1693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684789200)
+
 …
 
 : Trafik kazasından kaynaklanan maluliyet tazminatı ve sağlık gideri harcamasının tahsili talepli alacak davasında, ilk derece mahkemesince; davacının ödenmeyen 25.469,70 TL tazminat alacağının 01/07/2016 hesaplama tarihinden itibaren işleyecek yasal faiziyle davalı şirket yönünden poliçe limitiyle sınırlı olarak davalılardan müştereken ve müteselsilen tahsiline, sağlık gideri yönünden fazlaya ilişkin talebin reddine karar verilmiş, Dairemizin 23/11/2018 tarihli 2017/3016 Esas-2018/2519 Karar sayılı kararıyla nispi karar ve ilam harcının tamamlatılarak yargılamaya devam edilmesi yönünden mahkeme kararının kaldırılmasına karar verilmiştir. Dosyanın mahkemesine gönderilmesinden sonra davacı vekili tarafından 07/12/2018 tarihinde 5,75 TL tamamlama harcı yatırılmış, mahkemece önceki hükmün değiştirilmesine yer olmadığı açıklanarak aynı şekilde hüküm kurulmuştur.
@@ -89,6 +97,8 @@ Davacı vekilinin istinaf sebeplerinin incelenmesinde; tedavi giderlerinin reddi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin yerinde görülmeyen istinaf başvurusunun 6100 Sayılı HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2021/1594 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712264300)
 
 Davalı ... vekili, aracın ZMMS sigortasının bulunduğunu, müvekkiline husumet yöneltilemeyeceğini, öngörülmeyen teknik arıza sebebiyle kazanın gerçekleştiğini, zarar miktarını kabul etmediğini, Almanya ülkesine göre zarar hesabının yapılmasının doğru olmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -133,6 +143,8 @@ Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle işgücü kaybı ve
 
 ## İstanbul BAM 40. HD 2021/1522 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708047600)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -164,6 +176,8 @@ Dava; yaralanmalı trafik kazası sebebiyle geçici, sürekli iş göremezlik, t
 Kesin hüküm oluşmaması halinde ise; 5684 sayılı Sigortacılık Kanunu ve Güvence Hesabı Yönetmeliği'ne dayanmakta olup; sorumluğu, zarara sebep olan meçhul araç sürücüsünün kusur oranı ve olay tarihinde geçerli olan zorunlu mali sorumluluk sigortası teminat limitleri ile sınırlı olarak sorumludur. 5684 sayılı Sigortacılık Kanunu'nun 14/2-a maddesinde; "sigortalının tespit edilememesi durumunda kişiye gelen bedensel zararlar” için hesaba başvurulabileceği düzenlenmiş, Güvence Hesabı Yönetmeliği'nin 9/1-a maddesinde de aynı şekilde belirtilmiştir.
 
 ## İstanbul BAM 40. HD 2021/1396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698335200)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 

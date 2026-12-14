@@ -57,6 +57,8 @@ Hukuk Muhakemeleri Kanununun 353/1-a-6 maddesi gereğince ... Asliye Ticaret Mah
 
 ## Ankara BAM 26. HD 2026/704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207704700)
+
 Davacı vekili, dava dilekçesinde; 22.04.2021 tarihinde davalı ... Sigorta AŞ'ye trafik sigorta poliçesiyle sigortalı olup diğer davalı ...'in de işleteni olduğu aracın, davacı şirkete ait araca çarparak davacıya ait aracın hasarlanmasına ve dolayısıyla da değer kaybına uğramasına neden olduğunu, davalı sigorta şirketine yapılan müracaat üzerine ise davacıya sadece 5.974,47 TL değer kaybı ödemesinin yapıldığını belirtilerek, şimdilik kaydıyla 500,00 TL bakiye değer kaybı tazminatının 22.04.2021 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 Davalı ... cevap dilekçesinde özetle; maliki olduğu aracın 22.04.2021 tarihli kazaya karıştığını, ancak meydana gelen kazada maliki olduğu araç sürücüsünün kusurlu olmadığı gibi davacıya ait araç değer kaybının Genel Şartlara göre belirlenen rakam olarak davacı tarafa ödenmiş olunduğunu ve dolayısıyla sorumluluklarının da kalmadığını, davacıya ait aracın da yüksek km.li bir araç olmakla değer kaybının da söz konusu olmayacağını savunarak davanın reddini istemiştir.
@@ -94,6 +96,8 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 B).... Asliye Ticaret Mahkemesi'nin 18/07/2025 tarih, ... Esas... Karar sayılı kararına karşı davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206505300)
 
 Davacı vekili dava dilekçesinde özetle; 21.04.2022 tarihinde davacının ... plaka sayılı 2015 model ... markalı aracı herhangi tramer/hasar kaydı bulunmaksızın 458.000,00-TL'ye satın aldığını, aracı bir süre şirket işlerinde kullandığını daha sonra aracı satmaya karar verdiğini, alıcı tramer kaydını sorguladığında ise ''KZ1: 08.04.2022 EPR - Çarpışma 35015-TL'' şeklinde hasar kaydı görüldüğünü, hasarsız alınan araçta davalı tarafın kusuru neticesinde ortaya çıkan Tramer kaydı nedeniyle kaydın düzeltilmesinin talep edildiğini, ancak olumlu bir sonuç alamadığını, davalı tarafın tam kusurlu olduğunu, davalı tarafın kusuru nedeniyle davacının araç satışından kaynaklı zararı ile mahrum kaldığı kardan yoksun kaldığını belirterek, belirsiz alacak davası şeklinde şimdilik 500,00-TL'nin zararın ortaya çıktığı 06.07.2022 tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş yargılama sırasında değer artırım dilekçesi ile dava değerini 172.540,39-TL olacak şekilde artırmıştır.
 
@@ -146,6 +150,8 @@ Davalı vekili cevap dilekçesinde özetle; davayı kabul mahiyetinde olmamak ka
 Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın; 04/12/2021 tarihli ve 31679 sayılı Resmi Gazete'de yayımlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında Değişiklik Yapılmasına Dair Genel Şartlar başlıklı Tebliğ'in; 4. maddesi ile değiştirilen A.5. maddesinin 1. fıkrasının (a) bendinde yer alan "bu Genel Şartların Ek 1'inde yer alan esaslara göre" ibaresinin ve 15. maddesi ile değiştirilen "Değer Kaybı Tazminatı Hesaplaması" başlıklı Ek 1'in, 4. maddesi ile değiştirilen A.5. maddesinin 1. fıkrasının (c) bendinde yer alan "bu Genel Şartların Ek 2'sinde yer alan esaslara göre" ibaresinin ve 15. maddesi ile değiştirilen "Sakatlık Tazminatı Hesaplaması" başlıklı Ek 2'nin, 4. maddesi ile değiştirilen A.5. maddesinin 1. fıkrasının (ç) bendinde yer alan "bu Genel Şartların Ek 3'ünde yer alan esaslara göre" ibaresinin ve 15. maddesi ile değiştirilen "Destekten Yoksun Kalma Tazminatı Hesaplaması" başlıklı Ek 3'ün İPTALİNE, KARAR VERİLİDİĞİ …
 
 ## Ankara BAM 35. HD 2026/610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206733600)
 
 Davalı sigorta şirketi vekili cevap dilekçesinde; dava şartı eksikliği nedeniyle davanın usulden reddi gerektiğini, mahkeme aksi kanaatte ise, müvekkilinin yeterli ödeme yaptığından davanın reddine karar verilmesini istemiştir.
 
@@ -203,6 +209,8 @@ Davalılar vekillerinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereği
 
 ## İstanbul BAM 12. HD 2026/594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204993800)
+
 Dava, tacirler arası satıma konu aracın ayıplı olduğu iddiasına dayalı onarım bedelinin iadesi ve değer kaybı kaynaklı zararın tazmini istemine ilişkindir.
 
 …
@@ -214,6 +222,8 @@ TBK'nın 227/4 maddesinde, aynı hükümde düzenlenen ayıptan kaynaklı seçim
 Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2026/542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202300100)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından müvekkiline karşı yapılmış bir ayıp ihbarının bulunmadığını, taraflar arasında ki olayda, davacı taraf, aracında ki arıza sebebi ile müvekkilinin firmasına ait servise geldiği, müvekkilinin firmasında yapılan işlemlere rağmen şikayetlerin sona ermediğini iddia ettiğini, fatura konusu edilen hizmet ve ürünlere ilişin bedelin iadesi talebinde bulunulmadığını, ancak davacı firmanın iddialarına ilişkin kanuni düzenlemelere uygun şekilde şikayetlerini dile getirmemiş olduğunu, davacı tarafın kayıtlarına alarak bedellerini ödediği faturaların üzerinden 10 ay geçtikten sonra müvekkil firmanın aleyhine dava açtığını ve fatura konusu hizmetin davacı taraf sorununu çözmediğinden bahisle fatura bedellerini talep etmesine, davacı tarafın basiretli bir tacir olmadığını, ve yasal yükümlülüklerini yerine getirmemiş olması nedeni ile gelinen aşama itibariyle haksız ve dayanaksız taleplerinin reddine karar verilmesini talep etmiştir.
 
@@ -228,6 +238,8 @@ Dava eser sözleşmesi niteliğinde araç tamirinin ayıplı olarak ifa edilmesi
 Taraflar arasında kurulduğu anlaşılan sözleşme, kurulduğu tarihte yürürlükte bulunan 6098 sayılı TBK'nın 470 ve devamı maddelerinde düzenlenen eser sözleşmesi niteliğindedir. Taraflar arasındaki anlaşmazlık ilişkin yapılan eser sözleşmesinden kaynaklı ayıplı ifa nedeniyle uğranılan zararın tazmini kapsamında değer kaybı, onarım bedeli ve araç yoksunluk bedeli taleplerine ilişkindir. 6100 sayılı HMK'nın 190. maddesi ve 4721 sayılı TMK'nın 6. maddesi gereğince iddia eden, iddiasını ispat yükümlülüğü altındadır. Kural olarak yapılan işin miktar ve değerini ispat yükü yüklenicide, iş bedelinin ödendiğini ispat yükü ise iş sahibindedir.
 
 ## Ankara BAM 26. HD 2026/411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200717400)
 
 Davacı vekili dava dilekçesinde; 04.05.2023 tarihinde davalı sigorta şirketine zorunlu mali mesuliyet sigortası ile sigortalı olan aracın, davacıya ait araca çarparak maddi hasar verdiğini, ekspertiz raporuna göre davacının aracında 186.901,69 TL hasar ve 100.000,00 TL değer kaybı meydana geldiğini, ayrıca ekspertiz ücreti de ödediğini, zararlarından davalının sorumlu olduğunu, belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL değer kaybı tazminatı, 100,00 TL hasar tazminatı olmak üzere toplam 200,00 TL tazminat bedelinin kaza tarihinden itibaren işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili, 900,00 TL ekspertiz ücreti de dahil olmak üzere yargılama giderleri ve yasal vekalet ücretinin davalılar üzerinde bırakılmasına karar verilmesini istemiş, 11.01.2024 tarihli ıslah dilekçesi ile de hasar bedeline ilişkin talebini toplamda 120.000,00 TL olarak artırmıştır …
 
@@ -249,6 +261,8 @@ piyasa koşullarında değer kaybı meydana gelip gelmeyeceği hususunda denetim
 Davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2026/367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200503000)
 
 Davalı Ray Sigorta Anonim Şirketi vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacının halefiyet için dava ehliyeti olduğunu ispatlaması gerektiğini, sigortalının kusur ve sorumluluğunun araştırılması ve davalının sorumluluğunun ispatlanması gerektiğini, davacının talebinin fahiş olduğunu, sigortanın ancak gerçek zararı ödemekle yükümlü olduğunu, davalının temerrüdünün söz konusu olmadığını beyan ederek davanın reddine, karar verilmesini talep etmiştir.
 

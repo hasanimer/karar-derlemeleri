@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/1918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825932500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -38,6 +40,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 40. HD 2022/1914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833126900)
+
 Şu hale göre; sürücü murisin, ister kendi kusuru ister bir başkasının kusuru ile olsun, salt ölmüş olması, destekten yoksun kalanlar üzerinde doğrudan zarar doğurup; bu zarar gerek Kanun gerek poliçe kapsamıyla teminat dışı bırakılmamış olmakla, desteğinin kusurunun olması, davacının hakkına etkili bir unsur olarak kabul edilemez ve destekten yoksunluk zararından kaynaklanan hakkın sigortacıdan talep edilmesi olanaklıdır.Davacıların üçüncü kişi konumunda olduğu talep edilen tazminatın miras hukukundan ayrı olduğu mahkemenin kabulünde olduğu gibi, sürücünün yakınlarının uğradıkları destek zararlarının trafik sigortacısının sorumluluğu kapsamı dışında kaldığına ilişkin Kanun'da ve buna bağlı olarak poliçede açık bir düzenleme bulunmaktadır.Davacıların uğradığı zarara bağlı olarak talep ettiği hak, salt miras yoluyla geçen bir hak olmayıp, bilimsel ve yargısal içtihatlarda kabul edildiği üzere destekten yoksun kalanın şahsında doğrudan doğruya doğan, asli ve bağımsız bir talep hakkıdır. Davacıların talebi, ölenin mirasçısı sıfatına değil, destekten yoksun kalan üçüncü kişi sıfatına dayanmaktadır.
 Dolayısıyla, davacıların, ölenin mirasçısı sıfatına dayanmayan, doğrudan davacılar üzerinde doğan destekten yoksunluk zararının oluşumundaki desteğin kusuru davacılara yansıtılamayacak, sürücü desteğin tam kusurlu olması, onun desteğinden yoksun kalan davacıları etkilemeyecektir (HGK'nın 15.6.2011 gün ve 2011/17-142 Esas-411 Karar, HGK'nın 22.2.2012 gün 2011/17-787 Esas- 2012/92 Karar, HGK'nın 16.1.2013 gün ve 2012/17-1491 Esas- 2013/74 Karar sayılı ilamları uyarınca). Yukarıdaki tespitler, olgular ve açıklamalar çerçevesinde; davacıların, zarar gören üçüncü kişi sıfatına dayanan zarar giderim talebi nedeniyle desteğin kazadaki kusurunun davacılara yansıtılamayacağı, davalı ...'nın ödeme yapması halinde de davacılara rücu imkanının bulunmadığı gözetildiğinde, davalı tarafın tazminattan sorumluluğuna hükmedilmesinde usul ve yasaya aykırılık bulunmadığından, davalı vekilinin bu yöne ilişkin istinaf iddia ve itirazı yerinde değildir. KTK'nın 109/2 maddesinde, eylemin bir suç teşkil etmesi halinde tazminat talebinin ceza dava zamanaşımına tâbi olacağı öngörülmüştür.
 
@@ -48,6 +52,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin isti
 
 ## Kayseri BAM 3. HD 2022/1903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840507100)
+
 Somut olayda, eldeki davada Ankara ATK’dan alınmış olan 07/12/2017 tarihli kusur raporuyla, kaza tespit tutanağının uyumlu olduğu, arasında herhangi bir çelişkinin olmadığı, olaya ve oluşa uygunluk teşkil eden Ankara ATK'nın 07/12/2017 tarihli raporunun hükme esas alınmak suretiyle karar verilmiş olması isabetli olup, davalı ... vekilinin, davalı ... Ltd.Şti. vekilinin kusura ilişkin istinaflarının yerinde olmadığı görülmüştür.Davanın dayanağı olay, trafik kazasını da içinde barındıran bir kaza olup, KTK'nın 88. maddesi gereğince "Bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulur.” Yani işletilen bir aracın neden olduğu kaza sonucu araç sürücüsü, işleten ve sigorta şirketi ve varsa başka sorumlular müteselsilen sorumludur. Müteselsil sorumluluk "dış ilişkide" TBK 61. maddesinde;
 “Birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanır.” şeklinde düzenlenmiştir.Buna göre, araç işletenin sorumluluğunun dayanağı 2918 sayılı KTK'nın 85. maddesi, zorunlu mali sorumluluk sigortasının sorumluluğu aynı kanunun 91. maddesi sürücünün sorumluluğu TBK'nın 49. maddesi ve ev başkanın sorumluğu ise TMK'nın 369. maddesidir.Müteselsil sorumlular arasındaki ilişki ise aynı zarardan çeşitli nedenlerden dolayı sorumlu olma halidir. Zarar gören, zarar miktarının tamamının veya bir kısmının ifasını, dilerse borçluların tamamından, dilerse yalnız birinden isteyebilecek, talebini, isterse tüm sorumlulara karşı bir arada tek dava ile isterse ayrı ayrı açacağı davalar ile ileri sürebilecektir. 6098 sayılı Türk Borçlar Kanunu’nun 62/2. maddesi uyarınca "...tazminatın kendi payına düşeninden fazlasını ödeyen kişi, diğer müteselsil borçlulara karşı rücu hakkına sahip ve zarar görenin haklarına halef olur" hükmü düzenlenmiştir.
 
@@ -57,6 +63,8 @@ Buna göre zarara uğrayan, zarar doğuran eyleme razı olmuş veya kendisinin s
 Müterafik kusur indiriminde her somut olayın özelliğine göre olayın meydana geliş tarzı ve zararın artmasında zarar görenin kusurlu davranışının sonuca etkisi değerlendirilerek uygun oranda bir indirim yapılmasını gerektirir ve zarar görenin müterafik kusurunun tespiti halinde TBK’nın 52. maddesi uyarınca tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay İçtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır.
 
 ## Kayseri BAM 3. HD 2022/1871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831132000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesince yapılan yargılama sonucunda; "...Açılan davanın kısmen kabul kısmen reddi ile, davacının sürekli iş göremezlik zararı olarak 48.165,53-TL'nin dava tarihi olan 09/11/2019 tarihiden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine," şeklinde karar verildiği görülmüştür.
 
@@ -72,6 +80,8 @@ Buna göre hesaplanan tazminattan Yargıtay 4. ve 17.Hukuk Dairelerinin istikrar
 Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203.maddesi uyarınca dosyanın tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra İstinafa gönderilmesine veya arşive kaldırılmasına …
 
 ## Ankara BAM 26. HD 2022/1840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810917500)
 
 Davacı vekili dava dilekçesinde özetle;17.08.2016 tarihinde dava dışı ...'ın sevk ve idaresindeki zorunlu mali mesuliyet sigortası bulunmayan ... plakalı araçla yaptığı tek taraflı kaza sonucunda araçta yolcu konumunda olan davacının yaralandığını, geçici ve sürekli iş göremez hale geldiğini, davalıya 07.10.2016 tarihinde tebliğ edilen başvuruya rağmen ödeme yapılmadığını belirterek, belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik sürekli iş göremezlik için 1.000,00 TL, geçici iş göremezlik için 1.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş; 05.08.2019 tarihli bedel arttırım dilekçesinde sürekli ve geçici iş göremezlik bedeli olarak talep ettikleri 2.000,00 TL bedeli arttırarak 27.920,93 TL'nin kaza tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini istemiştir.
 
@@ -95,6 +105,8 @@ Davalı...vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. 
 
 ## Kayseri BAM 3. HD 2022/1810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828455900)
+
 Davalı .... A.Ş vekili cevap dilekçesinde özetle; müvekkili sigorta şirketine başvuru üzerine, davacılara 29.08.2019 tarihinde 105.496,00-TL ödeme yapıldığını, davacıların zararının karşılandığını, davaya konu trafik kazasında sigortalı aracın kusuru olmadığını, kusur araştırması ve kusur indirimi yapılması gerektiğini, ayrıca kaza tarihinden itibaren faiz talebinin yerinde olmadığını bildirerek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -103,6 +115,8 @@ Davaya konu somut olayın gerçekleşme şekli, yeri, zamanı, ölenin olay tari
 Müterafik (birlikte) kusur kavramını belirten Türk Borçlar Kanunu'nun 52. maddesine göre; ''zarar gören zararın doğmasında ya da artmasında etkili olmuş, yahut tazminat yükümlüsünün durumunu ağırlaştırmış ise; hakim, tazminatı indirebilir ya da tamamen kaldırabilir'' olarak düzenlenmiştir. Olayın oluş şeklini ve olay yeri özelliklerini anlatır trafik kazası tespit tutanağına göre, destek motosiklet sürücüsünün kaza anında kask kullanmadığı anlaşılmaktadır. Adli doktor tarafından yapılan ölü muayene raporunda, motosiklet sürücüsünün ölümünün kafa travmasına bağlı olduğu belirtilmiştir. Yani destek sürücü ..... kaza esnasında kask takmamış ve ölümü kafa travmasına bağlı gelişmiştir. Ölümle, kask takılmamasının arasında illiyet bağı bulunduğundan ilk derece mahkemesince müterafik kusur indirimi yapılması gerekirken eksik inceleme ile karar verilmesi hatalı olup davalılar .... ve .... vekili ile davalı .... Sigorta A.Ş. vekilinin istinaf itirazları haklı bulunmuştur. Hemen burada belirtmek gerekir ki emsal nitelikteki Yargıtay 4.HD.’nin 2021/11591 E. 2022/5709 K.
 
 ## Sakarya BAM 3. HD 2022/1790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844270400)
 
 Davacı vekili dava dilekçesinde; davacının ... adresinde kurulu fabrikada ticari faaliyet gösterdiğini, 23.02.2016 tarihinde davalı ... Kargo Nakliyat Lojistijk Ticaret Limited Şirketi’ ne ait ve davalı ... ...'ın şoförü olduğu ... plakalı aracın, müvekkili şirket iş yerinin bahçe tel örgülerine çarparak fabrika bahçesine girdiğini, bahçe içerisindeki ağaçlara zarar verdiğini; fabrikanın depo duvarına çarparak duvarı yıktığını, kazaya konu kamyon yanmaya başlayarak hem iş yerinde bir yangının başlamasına hem de yangın söndürme sisteminin çalışmasına sebebiyet vererek zarara neden olduğunu, söz konusu olaya ilişkin, Gebze 1.
 
@@ -120,6 +134,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 
 ## İstanbul BAM 8. HD 2022/1767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842566800)
+
 Sigortadan dava açılmadan önce maddi tazminat ödemesini almış bulunduğundan, dolayısıyla tarafınca dava açılmasına sebebiyet verilmediğinden yargılama gideri ve ücreti vekalet ile sorumlu tutulmasının hukuka aykırı olduğu, hem somut olayın özellikleri hem de müteveffanın kazaya sebep olan araçla birlikte kusuru dikkate alındığında takdir edilen manevi tazminat miktarının yüksek olduğu hususlarına ilişkindir. İstinaf edenlerin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Haksız bir fiil sonucu zarar oluştuğu iddiasıyla bir talepte bulunulması halinde, kazanın oluşumunda taraf kusurlarının ne olduğunun belirlenmesi esaslı unsur olup, sorumluluk belirlenecek bu duruma göre tespit edilmelidir.
 Bundan ayrı zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde diğer bir ifadeyle zarara uğrayan, zarar doğuran eyleme razı olmuş veya kendisinin sebep olduğu hal ve şartlar zarar meydana gelmesine etki yapmış veya zarar sorumlusunun durumunu ağırlaştırmış ise kaza tarihinde yürürlükte bulunan 6098 sayılı TBK'nun 52.maddesi (benzer düzenleme 818 sayılı Borçlar Kanunu'nun 44. Maddesinde de mevcuttur) uyarınca hakim tazminat miktarını hafifletebilir. Somut olayda bilirkişi heyet raporunda; ölen ...'un %15, ...z'in %75 ve ...'in %10 kusurlu olduğunun belirtildiği, kaza ile ilgili Bakırköy 36.Asliye Ceza Mahkemesinin 2016/585 esas sayılı davasının yargılaması sırasında ATK Trafik İhtisas Dairesinden alınan 06/10/2017 tarihli raporda ise seçenekli olarak tarafların kusurlarının belirlendiği, mahkemece 2. seçenek doğrultusunda sanık sürücü ... tam kusurlu olduğu görüşünden hareketle cezalandırılmasına, diğer sürücü sanık ...'in beraatine karar verildiği, ... ile ilgili hükmün istinaf incelemesi sonucu kesinleştiği, ilk derece mahkemesince hükme esas alınan kusur raporu ile bu rapor arasında çelişki bulunduğu açıktır.
 
@@ -130,12 +146,16 @@ K A R AR/ Gerekçe uyarınca, 1/Davalılar vekili tarafından yapılan istinaf b
 
 ## İstanbul BAM 8. HD 2022/1761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843176600)
+
 Bu durumda, mahkemece olayın özellikleri ve konunun önemi de dikkate alınmak suretiyle, İTÜ veya Karayolları Genel Müdürlüğü gibi kurumlardan seçilecek kusur konusunda uzman 3 kişilik bir bilirkişi kurulundan kaza tespit tutanağı, kaza ile ilgili olarak yapılan tüm soruşturma evrakları ile ceza soruşturma kapsamında alınan kusur raporları ve eldeki dosya kapsamında temin edilen ATK Trafik İhtisas Dairesinin raporunu da irdeleyen ve var olan çelişkileri de giderebilecek nitelikte 28/10/2016 günlü trafik kazasının oluşumunda, motosiklet sürücüsü davacıların desteği ... ve karşı araç sürücüsü ...'in kazanın oluşumundaki kusur durum ve oranının ne olduğu konusunda açık, ayrıntılı ve denetimine imkan verecek nitelikte rapor alınması ve destekten yoksun kalma tazminatı hesabının ölüm ile başlaması gerektiğinden 27/12/2016 tarihi dikkate alınarak destek tazminatının hesaplanması için bilirkişiden ek rapor alınması, destek ...'ün müterafik kusur durumunun ayrıca değerlendirilmesi ve ondan sonra ulaşılacak sonuca göre karar verilmesi gerekirken, tüm bunlar yapılmadan karar verildiğinden, bu yöne ilişkin istinaf başvurusunun kabulü ile HMK.nun 353/1-a/6 maddesi gereğince ilk derece
 mahkemesince verilen kararın kaldırılmasına, kaldırma gönderme gerekçesi gözetildiğinden davacılar vekili ile davalılar vekillerinin sair istinaf itirazları incelenmeksizin dosyanın mahkemesine gönderilmesine karar verilmesi gerektiği kanaatine varılmıştır.
 
 K A R AR/ Gerekçe uyarınca, 1/Davacılar ile davalılar vekillerinin tarafından yapılan istinaf başvurularının yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2022/1760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825642100)
 
 Raporlar arasında çelişki olduğu takdirde çelişkinin mahkemece Karayolları Genel Müdürlüğü Trafik kürsüsünden seçilecek heyetten ya da İTÜ trafik kürsüsünden seçilecek heyetten rapor aldırılmak suretiyle çelişkinin giderilmesi gerekir.Somut olayda, Ankara ATK'dan kusur raporu alınmış, alınan 19/12/2018 tarihli kusur raporunda dava dışı ... 'ın sevk ve idaresindeki ... plaka sayılı otomobil ile davacının içerisinde yolcu olarak bulunduğu dava dışı ... 'ın sevk ve idaresindeki ... plaka sayılı motorsikletin çarpışması neticesinde yaralanmalı ve maddi hasarlı trafik kazasının meydana gelmesinde davacının yolcu olarak içerisinde bulunduğu ... plaka sayılı motorsikleti sevk ve idare eden dava dışı ... 'ın %25 oranında, ... plaka sayılı otomobili sevk ve idare eden dava dışı ... 'ın ise %75 oranında kusurlu olduğunun, rapor edilmiş olduğu, anlaşılmakla; sürüş kurallarına göre kusur tanzimi yapılmış olduğu, yolcu konumunda olan davacının sürüş kurallarına ilişkin herhangi bir kusuru söz konusu olmadığından kusur raporları arasında çelişki var olsa bile çelişkinin giderilmesinin bu dava dosyası açısından pratik bir önemi olmadığı, davacı yolcu haricinde kalan sürücü - işleten ve ZMMS
 sigortalarının müteselsil sorumluluk gereğince birbirlerine karşı açacakları rücu davalarında iç ilişkiye ilişkin sorumluluğun tayini bakımından önemli olduğu anlaşılmakla, davalı ... vekilinin kusur raporlarındaki çelişkinin giderilmesi gerektiği yönündeki istinafının yerinde olmadığı görülmüştür.Tazminattan indirim sebeplerini düzenleyen, Türk Borçlar Yasasının 52. maddesinde (Borçlar Kanunu 44. madde) öngörülen sebepler, daha çok zarar görenle ilgilidir. "Hiç kimsenin kendi kusurundan yararlanamayacağı" yönündeki genel hukuk ilkesinin etkisiyle, maddede sayılan belirli hal ve durumlarda tazminattan indirim yapılması mümkün bulunmaktadır.Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde söz konusu olan müterafik kusur Borçlar Kanunu'nun 44. maddesinde (6098 sayılı TBK md. 52. md.) düzenlenmiştir.
@@ -148,6 +168,8 @@ Bu nedenle müteveffa yolcunun kaza anında kasksız olduğunun anlaşılması h
 1-) Davalının istinaf başvurusunun KISMEN KABULÜ İLE; 6100 sayılı HMK'nın 353/1-a/6. maddesi gereğince Kayseri 1. Asliye Ticaret Mahkemesi'nin 2018/279 Esas 2021/727 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/1747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834664200)
 
 Davalı ... Sigorta A.Ş. vekili, dava açmadan önce eksik evrakların tamamlanması istenmiş ise de yerine getirilmediğini, KTK 97. maddesi uyarınca dava şartının bulunmadığını, sigortalının kusurunun ispatlanması, hatır indiriminin uygulanması gerektiğini, maluliyet raporunun ATK tarafından alınması icap ettiğini, gecici iş göremezlik tazminatının teminat dışı olduğunu savunarak davanın reddini istemiştir.
 

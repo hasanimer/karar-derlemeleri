@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2019/735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495519000)
+
 Mahkemece; davanın belirsiz alacak davası olduğu, bu nedenle ıslah ile artırılan miktar yönünden davanın zamanaşımına uğramadığı, 03/03/2017 tarihli rapor ile davacıya ait araçta meydana gelen hasar miktarının 42.490,70-TL, iş kaybı zararının 15.500,00-TL olduğunun tespit edildiği, davalı sigorta şirketinin sigorta poliçesi kapsamında olmasa bile 6098 Sayılı TBK'nın 112. maddesi gereğince iş(kazanç) kaybı zararından sorumlu olduğu görüşünden hareketle; "Davacının davasının kısmen kabulü ile, 42.490,70 TL hasar ve 15.500,00 TL kazanç kaybı olmak üzere 57.990,70 TL nin 06/12/2012 tarihinden itibaren ticari faizi ile davalıdan alınarak davacıya verilmesine, fazla istemin reddine," karar verilmiş, karara karşı davacı vekili ile davalı vekili tarafından istinaf yoluna başvurulmuştur.Davacı vekilinin istinaf sebepleri; mahkemece araçta meydana gelen hasar miktarı ile kazanç kaybının tamamına hükmedilmediği, sigorta şirketinin temerrüt tarihinin hatalı belirlendiği hususlarına ilişkindir.
 Davalı vekilinin istinaf sebepleri; davanın belirsiz alacak davası değil kısmi dava olduğu, ıslaha konu taleplerin zamanaşımına uğramış olduğu, kazanç kaybının teminat kapsamında olmamasına rağmen TBK 112. maddesi gereğince kazanç kaybına hükmedilmesinin hatalı olduğu, davacı tarafça TBK 112. maddesine dayalı bir talepte bulunulmamasına rağmen Mahkemece taleple bağlılık ilkesi aşılarak bu madde gereğince kazanç kaybına hükmedilmesinin yanlış olduğu, dava konusu kazanın davacının iddia ettiği şekilde meydana gelmediğinin dosya kapsamında temin edilen bilirkişi raporlarıyla ortaya konulduğu, davacının doğru ihbar yükümlülüğünü yerine getirmediği, davacının herhangi bir tazminat talep etme hakkı bulunmamasına rağmen, talebinin kabulüne karar verilmesinin hatalı olduğu hususlarına ilişkindir. Dava, trafik kazası nedeniyle araçta oluşan hasar bedeli ile kazanç kaybı talebinden ibaret maddi tazminat davasıdır. 1)Davacı tarafça, araçta meydana gelen hasar bedelinin Ankara 5. Sulh Hukuk Mahkemesi'nin 2012/142 D.
 
@@ -30,10 +32,14 @@ HÜKÜM: Gerekçe uyarınca;1-İstanbul 11. Asliye Ticaret Mahkemesi'nin 01/06/2
 
 ## İstanbul BAM 9. HD 2019/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500529000)
+
 İhtisas Kurulu tarafından düzenlenen raporda "davacının 13/07/2008 tarihinde geçirdiği trafik kazasına bağlı herhangi bir tıbbi belgesinin bulunmaması nedeni ile maluliyet tespitinin yapılamayacağı, yaralanmaları hakkında bir bilgi bulunmadığından iyileşme süresi hakkında da bir yorum yapılamayacağı" bildirilmiş, bunun üzerine davacı asil mahkemeye vermiş olduğu 21/07/2017 tarihli dilekçesi ile maluliyetinin 13/07/2008 tarihli kaza ile değil 09/01/2007 tarihli başka bir kaza sonucunda oluştuğunu, bu nedenle davasını tamamen ıslah edeceğini ve yeni bir dava dilekçesi vereceğini bildirmiş ancak HMK'nın 180. maddesi gereğince bir hafta içerisinde yeni bir dava dilekçesi sunmamıştır. Davanın tamamen ıslahını düzenleyen HMK'nın 180. maddesine göre; "Davasını tamamen ıslah ettiğini bildiren taraf, bu bildirimden itibaren bir hafta içinde yeni bir dava dilekçesi vermek zorundadır.
 Aksi halde, ıslah hakkı kullanılmış sayılır ve ıslah hiç yapılmamış gibi davaya devam edilir."Davacı vekili istinaf dilekçesinde, müvekkili tarafından verilen 21/07/2017 tarihli dilekçenin kısmi ıslah dilekçesi olduğunu belirtmiş ise de davacı asil tarafından verilen 21/07/2017 tarihli dilekçede açıkça davanın tamamen ıslah edileceği belirtildiğinden bu dilekçenin kısmi ıslah olarak kabul edilmesi taleple bağlılık kuralı gereği olanaklı değildir. Bunun dışında söz konusu dilekçede sadece tazminata konu olan kazanın tarihi belirtilmiş, kazaya karışan araç plakası, sürücüsü, kaza mahalli, kusur oranları, aracın sigortalı bulunup bulunmadığı, sigorta sözleşmesi ve poliçe bilgileri, bu kaza nedeni ile davacının şekilde yaralandığına ilişkin maddi vakıalar konusunda bilgi verilmemiş ve talep sonucu açıklanmamıştır. Bu nedenle 21/07/2017 tarihli dilekçenin yeni bir dava dilekçesi olarak kabulü mümkün değildir. Kaldı ki aynı dilekçede davanın tamamen ıslah edileceği belirtilerek bir hafta içerisinde yeni bir dava dilekçesi sunulacağı da açıkça belirtilmiştir.
 
 ## İstanbul BAM 40. HD 2019/566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553530400)
 
 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 12. fıkrasında beş bin TL'nin altındaki uyuşmazlıklar hakkında verilen hakem kararlarının kesin olduğu, beş bin TL ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebileceği, kırk bin TL'nin üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebileceği belirtilmiştir.Davacılar vekilince ıslah dilekçesi ile her bir davacı için talep edilen ve İtiraz Hakem Heyetince reddine karar verilen, uyuşmazlık konusu miktarlar her bir davacı için ayrı ayrı dikkate alındığında, verilen karar, davacı ... için 5684 sayılı Kanun'un 30/12. maddesi gereğince kesin niteliktetir. Bu nedenle davacı ... yönünden istinaf başvurusunun 5684 sayılı Kanun'un 30/12.maddesi ile HMK'nın 352/1-b maddesi gereğince reddine karar verilmiştir. Somut olayda Zorunlu Mali Sorumluluk Sigorta Poliçesinin tanzim tarihi itibariyle 01.06.2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının yürürlük tarihinden sonradır.
 Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (Trafik) Yeni Genel Şartları 01/06/2015 tarihinde yürürlüğe girmiş olup, Türk Ticaret Kanunu'nun 1425. maddesine göre, sigorta poliçesi genel ve özel şartları içerecek şekilde düzenlenmelidir. 01.06.2015 tarihinde yürürlüğe giren yeni düzenlemeye göre destekten yoksun kalan hak sahibinin, sigortalının sorumluluk riski kapsamında olmayan destek tazminatı talepleri ile destekten yoksun kalan hak sahibinin, sigortalının sorumluluk riski kapsamında olmakla beraber destek şahsının kusuruna denk gelen destek tazminatı talepleri ZMS sigortasının teminat kapsamı dışında kalan halleri arasında sayılmıştır.
@@ -46,6 +52,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı ... yönünden is
 
 ## İstanbul BAM 40. HD 2019/423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540879000)
+
 İhtisas Kurulu tarafından düzenlenen 04/12/2015 tarihli raporun 2. sayfasının 4. Paragrafında ortopedi öyküsü kısmında 1994 yılındaki araç içi trafik kazası sonrası yaşanan yaralanmanın değerlendirildiği ve raporun sonuç bölümünde dava konusu trafik kazasına bağlı gelişen arızasının kaza tarihinde yürürlükte olan 11/10/2008 tarihli yönetmelik hükümlerine göre belirlendiğinin açıkça yazılı olduğu karşısında maluliyet raporunun güncel olmayan eski raporlara dayalı olarak düzenlendiği ve 1994 yılındaki yaralanmasının değerlendirilmediği yönündeki istinaf itirazlarının yerinde olmadığı, davacının Rize 82.
 Yıl Devlet Hastanesinden aldığı özürlülük raporunun kaza tarihindeki maluliyet tespitine ilişkin yönetmelik hükümlerine göre hazırlanmadığı, özürlü sağlık kurulu rapor şeklinde düzenlenen bu raporun hükme esas alınabilecek nitelikte olmadığı, farklı kıstaslara göre hazırlanan raporlar arasındaki çelişkinin mevcut olmadığı bu nedenlerle çelişkinin mevcut olmadığının kabulüyle maluliyet raporunun hükme esas alınmasında herhangi bir isabetsizlik bulunmadığı, bu yöne ilişkin istinaf itirazlarının da reddi gerektiği,Maddi tazminat davasının belirsiz alacak davası niteliğinde bulunduğu, davanın açıldığı tarih itibarıyla belirsiz nitelikteki alacağın tamamı için zamanaşımının kesildiği, kaldı ki ıslah işleminin de ceza zamanaşımı süresi içerisinde yapıldığı, zamanaşımı itirazının da varit olmadığı,Karşı tarafça yargılama sırasında itiraza uğramadığı üzere davacının Kemer bölgesinde eşi ile birlikte butik otel işletmeciliği yaptığı, bir butik otel işletmecisinin alabileceği aylık ücretin ... Sendikasından sorulduğu, verilen yazı cevabı doğrultusunda hesaplamaya esas ücretin belirlendiği, esnaf odası yazı cevabına göre işletmesini yaptığı ve sahibi olduğu ...
 
@@ -54,6 +62,8 @@ Yıl Devlet Hastanesinden aldığı özürlülük raporunun kaza tarihindeki mal
 KARAR:Yukarıda açıklanan gerekçe ile;1- 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1 maddesi hükmü uyarınca davalılar ... mirasçıları vekillerinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454877900)
 
 Mahkemece, iddia, savunma, toplanan deliller, bilirkişi raporu ve tüm dosya kapsamı değerlendirilerek; 15/01/2015 tarihinde meydana gelen çift taraflı trafik kazasının oluşumunda davalı sigorta şirketi nezdinde sigortalı bulunan ... plakalı araç sürücüsünün %75 oranında davacı sigorta şirketi nezdinde kasko sigortalı bulunan ... plaka sayılı araç sürücüsünün de %25 oranında kusurlu olduğu, kasko sigortalı araçta meydana gelen hasar bedelinin 10.838,00-TL bulunduğu, kusur oranları gözetildiğinde davalı sigorta şirketinin 8.128,44-TL bedelle sorumlu olduğu, faizin de temerrüt tarihinden başlatılması gerektiği görüşünden hareketle; "Davanın kısmen kabulü ile, 8.128,44 TL maddi tazminatın 01/07/2015 temerrüt tarihinden itibaren yasal faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine, fazlaya ilişkin istemin reddine, " karar verilmiştir.
 
@@ -72,6 +82,8 @@ Usul ve esas yönünden hukuka uygun olan ve başlıkta yazılı bulunan mahkeme
 
 ## İstanbul BAM 8. HD 2018/1322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452164300)
+
 Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; müteveffa...'ın tam kusuru neticesinde 22/08/2016 tarihinde meydana gelen trafik kazasında hayatını kaybettiği, başvuru sahibi olan ve ölenin eşi bulunan ...'ın, sigorta poliçesinin KTK'nın 92.maddesinde 26/04/2016 tarihinde yapılan yasal değişiklikten önce düzenlenmiş olması nedeniyle üçüncü kişi konumunda bulunduğu ve destek tazminatı talep etme hakkı olduğu görüşünden hareketle; başvuru sahibi davacı ...'ın talebinin ıslah edilmiş hali ile kabulüne karar verilmiş, sigorta şirketinin Sigorta Tahkim Komisyonuna itirazı üzerinde itiraz hakem heyetince itirazın reddine karar verilmiş, itiraz hakem heyeti kararı karşına davalı sigorta şirketi tarafından istinaf yasa yoluna başvurulmuştur.
 
 İstinaf nedenleri; kazanın meydana geldiği tarih gözetildiğinde, davacının talebi KTK'nun hükümleri ve ZMMS Genel Şartlarına göre teminat dışı olduğu halde, yazılı biçim ve gerekçeyle davanın kabulüne karar verilmesinin isabetsiz olduğu hususuna yöneliktir.
@@ -81,6 +93,8 @@ Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; müteveffa...'ın tam kus
 5/1-Başvuru sahibi ... tarafından Sigorta Tahkim Komisyonu nezdinde açılan DAVANIN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/1029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/436546800)
 
 Davacı vekili dava dilekçesi ile; davalı ... şirketince ZMMS poliçesi ile sigortalanan ... plakalı aracın 11/09/2006 tarihinde davacıya çarpması şeklinde gerçekleşen kaza sonucu davacı ...'ın yaralanmasına neden olduğunu, davacı müvekkilinin sürekli sakat kaldığını belirterek; fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla şimdilik, müvekkili için 500,00-TL bakıcı ve ulaşım gideri, 500,00-TL geçici iş göremezlik gideri, 500,00-TL sürekli sakatlık tazminatı olmak üzere toplam 1.500,00-TL maddi tazminatın avans faiziyle birlikte davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 14/02/2018 tarihli talep artırım dilekçesi ile talebini 57.500,00-TL'ye yükseltmiştir.
 

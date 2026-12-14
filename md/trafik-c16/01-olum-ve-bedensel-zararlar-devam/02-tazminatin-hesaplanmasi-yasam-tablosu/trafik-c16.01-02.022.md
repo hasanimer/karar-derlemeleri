@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175796000)
+
 Davacı vekili dava dilekçesinde; dava dışı ...’ün ... poliçe numaralı grup sağlık sigortası sertifikası ile müvekkili şirket sağlık sigortası teminat altında iken 20.06.2018 tarihinde ... plakalı aracın içerisinde trafik kazası sonucu yaralandığını, kaza sebebiyle gördüğü tedavilere ait giderlerin müvekkili tarafından karşılandığını, müvekkil şirketin sigortalısının yaralanmasına sebep olan ... plakalı aracın davalı şirket nezdinde zorunlu mali mesuliyet sigortası ile sigortalı olduğunun tespit edildiğini, sağlık giderlerinin SUT kapsamında kalan kısmının 11.581,46 TL olup bu tutarın SGK tarafından ödenmesinin talep edildiğini, tedavi masraflarının SUT'u aşan kısmının ise 64.569,22 TL olup bu tutarın davalı şirket tarafından ödenmesi talep edilmesine rağmen davalı şirketin müvekkiline herhangi bir ödeme yapmadığını belirterek fazlaya dair haklar saklı kalmak kaydıyla şimdilik 5.000,00 TL tazminatın ödeme tarihinden itibaren ticari temerrüt faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -45,6 +47,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun
 
 ## İstanbul BAM 8. HD 2025/974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154849800)
+
 Yönetmeliği " kapsamında düzenlenen raporda " davacı asilin %42 oranında maluliyetinin bulunduğu " iyileşme süresinin ise 12 aya kadar uzayabileceğinin belirtildiği, mahkememizce aktüerya bilirkişisinden alınan ve TRH 2010 yaşam tablosu ve güncel yasa ve içtihat hükümleri dikkate alınarak yapılan hesaplamada davacının kusur oranı dikkate alındığında talep edebileceği geçici iş göremezlik tazminatının 4.970,11- TL sürekli iş göremezlik tazminatının;116.175,10- TL bakıcı gideri tazminatının 2.241,75-TL ( toplam 123.386,98- TL ) olarak hesap edildiği, davalının 19/01/2018 tarihinde temerrüde düştüğü" gerekçesi ile; -Davanın kısmen kabulü ile, -1.378,51-TL geçici maluliyet, taleple bağlı kalınarak 116.175,10-TL sürekli maluliyet ve 2.241,75 TL geçici bakıcı gideri olmak üzere 119.795,36 TL tazminatın temerrüt tarihi olan 19/01/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, karar verilmiştir.Karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; davacı tarafından eldeki dava açılmadan önce müvekkil kuruma eksik belgeler ile başvuru yapıldığı, istenilen eksik
 belgeleri gidermediği, bu nedenle öncelikle davanın dava şartı yokluğundan reddine karar verilmesi gerektiği, müvekkil kurum tarafından başvurana ödeme yapıldığı ve başvuranın başkaca hak ve alacağının kalmadığı, mahkemece yapılan ödemenin yetersiz olduğu kanaatine varılır ise ödemenin yapıldığı tarihteki asgari ücrete göre hesaplama yapılması gerektiği ve kurumumuz tarafından yapılan ödemenin düşürülmesi gerektiği, ...'nın geçici iş göremezlik ve geçici bakıcı gideri zararlarından sorumlu olmadığı, dosyaya sunulan sağlık kurulu raporunun, rapora esas alınan yönetmeliğe aykırı olduğu, başvuru şartını sağlamaya elverişli olmadığı, bu nedenle davanın reddinin gerektiği, kazanın; anne ve babanın sorumluluğunu yerine getirmemesinden kaynaklandığı, dosyada belirlenen kusur oranlarının hatalı olduğu, kusura ilişkin çelişkilerin giderilmeden karar verilmesinin usul ve yasaya aykırı olduğu, bu nedenlerle mahkemece verilen kararın kaldırılması gerektiğine yöneliktir.Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
 (1)2918 sayılı KTK'nın 111.maddesi uyarınca, tazminat miktarlarına ilişkin olup da yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten itibaren 2 yıl içinde iptal edilebilirler.
@@ -58,6 +62,8 @@ inceleme sonucunda;
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152466900)
 
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir.
 
@@ -76,6 +82,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 1. Asliye Ticaret Mahke
 
 ## İstanbul BAM 8. HD 2025/946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151811600)
+
 İhtisas Kurulunun 23/02/2021 tarihli maluliyet raporu ile, davacının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik dikkate alındığında %26,2 oranında meslekte kazanma gücünden kaybetmiş sayılacağnın ve iyileşme süresinin kaza tarihinden itibaren 6 aya kadar uzayabileceğinin tespit edildiği, aktüerya bilirkişi tarafından TRH 2010 yaşama tablosu ve progresif rant yöntemi kullanılmak suretiyle tazminat hesabı yapıldığı, davacı vekilinin 24/06/2021 tarihli talep arttırım dilekçesi ile sürekli iş göremezlik tazminatı talebini 295.953,87-TL'ye arttırdığı gerekçesi ile;"Davanın KABULÜ ile,1-)Davacı ... yönünden 295.953,87 TL sürekli iş göremezlik tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine" karar verilmiş, karara karşı davalı vekili tarafından istinaf kanun yoluna başvurulmuştur.Davalı vekilinin istinaf nedenleri; dava öncesinde müvekkili kuruma usulüne uygun olarak başvuru yapılmadığı, davacı tarafça yapılan başvuru üzerine maluliyete ilişkin rapor sunulması gerektiğinin bildirilmesine rağmen eksikliğin tamamlanması yerine eldeki davanın açıldığı, maluliyet raporunun doğru yönetmeliğe
 göre hazırlanmadığı, tazminat hesabında TRH 2010 yaşam tablosu ve teknik faiz uygulanması gerekirken progresif rant yönteminin uygulandığı, davacının kaza anında bisiklet kullandığı ve bisikletin taşıt yoluna çıkması halinde sürücüsünün kask takması ve bisikletin trafik içinde kolay farkedilmesi için gerekli önlemleri alması gerekmesine rağmen bunları yapmayan davacı yönünden tazminattan müterafik kusur indirimi yapılması gerektiği hususlarına ilişkindir.Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir.(1) Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından geçici iş göremezlik süresi ile sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi zorunludur.
 
@@ -85,6 +93,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davalı vekilinin istinaf başvuru
 
 ## İstanbul BAM 40. HD 2025/943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157946900)
+
 Diğer yandan ATK 2'nci İhtisas Kurulunun 22/11/2019 tarihli raporunda, davacının 30/6/2016 günü geçirdiği trafik kazasına bağlı gelişen yaralanmasının, Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik kapsamında fonksiyonel araz bırakmadan iyileşmesi dolayısıyla tüm vücut engellilik oranının %2 olduğu, iyileşme süresinin kaza tarihinden itibaren 9 aya kadar uzayabileceği belirtilmiş;
 16/5/2019 tarihli raporunda ise, davacının 30/6/2016 tarihinde geçirdiği trafik kazasına bağlı yaralanması sebebiyle Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerinden yararlanılarak ve meslek grup numarası bildirilmemekle "grup 1" kabul edilerek E cetveline göre meslekte kazanma gücünden %4,1 oranında kaybetmiş sayılacağı, iyileşme süresinin olay tarihinden itibaren 9 aya kadar uzayabileceği bildirilmiş; hükme esas alınan aktüerya hesap uzmanı bilirkişinin raporunda ise davacının 30/6/2016 günü geçirdiği trafik kazasına bağlı gelişen yaralanmasının, Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre sürekli sakatlığının bulunmadığı gerekçesiyle sürekli sakatlıktan kaynaklanan maddi tazminatın hesaplanmadığı anlaşılmıştır.
 Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendirildiğinde, ATK 2'nci İhtisas Kurulunun 16/5/2019 tarihli raporuna göre davacının, 30/6/2016 tarihinde geçirdiği trafik kazasına bağlı yaralanması sebebiyle Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre meslekte kazanma gücünden %4,1 oranında kaybettiği kabul edilerek, aktüerya hesap uzmanı bilirkişiden, davacının sürekli sakatlıktan kaynaklanan zararına ilişkin rapor alınarak oluşacak sonuca göre karar verilmesi gerekirken, yazılı biçimde uygulama yapılmasında isabet görülmemiştir.Diğer yandan, kaldırma kararının nedeni ve niteliği itibarıyla davalı vekilinin ileri sürdükleri istinaf nedenleri bu aşamada inceleme dışı bırakılmıştır.
@@ -92,6 +102,8 @@ Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendiril
 KARAR:Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2025/927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154794100)
 
 ATK Trafik İhtisas Dairesi tarafından düzenlenen 28/12/2018 gün ve 7569 sayılı raporda yönetimindeki ... plakalı kamyonet ile olay mahalli kavşağa girmeden önce bölünmüş yol üzerinde seyreden araçları dikkate alması ve duramayacak biçimde yaklaşmış araçlara ilk geçiş hakkını vermesi gerekirken, bu hususlara uymayan kontrolsüz bir şekilde bölünmüş yola girerek kazaya neden olduğu anlaşılan davalı sürücü ...'nın %75 oranında asli; yönetimindeki ... plakalı otomobille, kavşağa asgari hızla, tetikte yaklaşmayan davacı sürücü ...'in ise %25 oranında tali kusurlu olduğu belirtilmiş; böylece davalı sürücü ...'nın yönetimindeki kamyonet ile davacı sürücü ...'in yönetimindeki otomobilin kaza sırasındaki konumları ve sürücülerinin davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranlarının yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının anlaşılması karşısında, dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan ATK Trafik İhtisas Dairesi raporunun hükme esas alınmasında hukuka
 aykırılık bulunmadığı kabul edilmiş; davacının, davaya konu trafik kazasında yaralanmasından kaynaklanan sürekli sakatlık oranının, 5/7/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 4 sayılı Cumhurbaşkanlığı Kararnamesinin 2'nci maddesi uyarınca adlî tıpla ilgili konularda bilimsel ve teknik görüş bildirmek görevi bulunan ATK 2'nci İhtisas Kurulunun 30/10/2019 gün ve 22728 sayılı raporuyla Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre, anılan kurulun 12/2/2021 gün ve 2454 sayılı raporuyla da Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre yöntemine uygun biçimde belirlendiğinin anlaşılması karşısında bu konuya yönelen istinaf nedenleri benimsenmemiştir.
@@ -107,6 +119,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ v
 …
 
 ## Ankara BAM 35. HD 2025/909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155817600)
 
 Davacı vekili dava dilekçesinde; 20.04.2020 tarihinde davacının, sevk ve idaresindeki aracı ile seyir halinde olduğu sırada kavşaktan kontrolsüzce ve geçiş üstünlüğü kurallarına aykırı şekilde geçiş yapan sürücü ...'in sevk ve idaresindeki traktör ile çarpışması sonucu meydana gelen kazada davacının ağır şekilde yaralandığını belirterek, HMK md. 107 uyarınca kalıcı iş göremezlik bedeli olarak 9.800,00 TL, geçici iş göremezlik bedeli olarak 100,00 TL, bakıcı gideri tazminatı olarak 100,00 TL olmak üzere toplam 10.000,00 TL maddi tazminatın kaza tarihinden itibaren değişen oranlarda avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile geçici bakıcı gideri tazminatı talebini 4.414,50 TL, sürekli iş göremezlik tazminatı talebini 410.000,00 TL olarak artırmıştır.
 

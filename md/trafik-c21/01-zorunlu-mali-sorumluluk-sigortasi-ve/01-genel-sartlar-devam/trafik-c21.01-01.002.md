@@ -36,6 +36,8 @@ Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlar�
 
 ## Ankara BAM 35. HD 2026/168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191855900)
+
 Davalı ... vekili cevap dilekçesinde; davacının Karayolları Trafik Kanunu'nun 97. maddesi gereğince usulüne uygun olarak başvuru yapmadığını, görevli mahkemesinin Asliye Hukuk Mahkemesi olduğunu, davanın yetkisiz mahkemede açıldığını, ... plakalı aracın kaza tarihinde geçerli Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası bulunup bulunmadığının, davacının kazadan dolayı maluliyetinin olup olmadığının ve davacının kaza anında emniyet kemeri takıp takmadığının araştırılması gerektiğini savunarak, davanın usulden ve esastan reddine karar verilmesini talep etmiştir.
 
 …
@@ -62,6 +64,8 @@ görülmediğinden 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince istinaf 
 Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2026/143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191448000)
 
 Davalı ..... A.Ş.
 
@@ -107,6 +111,8 @@ Her ne kadar bazı istinaf mahkemesi kararlarında ve uygulamasında; ZMMS Genel
 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMMS) Genel Şartları'nın "Zarar görenlerin haklarının saklı tutulması ve sigortacının sigortalıya rücu hakkı" başlıklı B.4/f bendinde "Bedeni hasara neden olan trafik kazalarında sigortalının veya eylemlerinden sorumlu olduğu kişilerin, tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma gibi zorunlu haller hariç olmak üzere, olay yerini terk etmesi veya kaza tutanağı, alkol raporu vb. kazanın oluş koşullarına ilişkin gereken belgelerin düzenlenmesi yükümlülüğüne aykırı davranması ..." rücu sebepleri arasında sayılmıştır.
 
 ## Sakarya BAM 7. HD 2026/126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193750700)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; "...Davanın Reddine..." karar verilmiştir.
 
@@ -162,6 +168,8 @@ Dava, maddi hasarlı trafik kazası nedeniyle araçta oluşan değer kaybı iste
 
 ## Ankara BAM 26. HD 2026/61 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193741600)
+
 Yargıtay kararında, kaza tarihini kapsar şekilde ... Sigorta Şirketinin yapmış olduğu sigortanın geçersizliğine yönelik kesin tespit olmadığı gibi, aksine ...'nın 01.06.2015 tarihinden sonraki kazalarda (01.06.2015 tarihinden önce yapılan poliçe mevcut değil ise ) Yeni Genel Şartlar çerçevesinde sorumluluğuna gidilemeyeceği Daire içtihatlarıyla kabul edildiği durumda ... zarardan sorumluluğunu kabul ederek, bir nev'i 01.06.2015 tarihinden önce yapılan sigortanın varlığı kabul edilerek, zarar görenlerin KTK'nın 91. maddesi ve Sigortacılık Kanunu 14. maddesi kapsamındaki haklarının korunması sağlandığı anlaşılmaktadır.
 
 …
@@ -169,6 +177,8 @@ Yargıtay kararında, kaza tarihini kapsar şekilde ... Sigorta Şirketinin yapm
 Asıl ve birleşen dosyada davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2026/49 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187732400)
 
 Davalı vekili cevap dilekçesinde; davalı sigorta şirketi 06... plaka sayılı aracın şirket nezdinde 02/06/2023-02/06/2024 vadeli Zorunlu Mali Mesuliyet sigorta poliçesi ile sigortalı olduğunu, şirketin poliçe sebebiyle sorumluluğunun sigortalı araç sürücüsünün kusur oranı ve poliçe limiti ile sınırlı olduğunu, yaralanma ve ölümlerde poliçe kişi başına azami teminatın 1.200.000-TL olduğunu, kazaya ilişkin kusur oranının Adli Tıp Kurumu Trafik İhtisas Kurulu tarafından tespit edilmesi, destek olgusunun ispat edilmesi, hesaplamanın mevzuatına uygun biçimde yapılması, yetiştirme giderlerinin belirlenen tazminattan mahsup edilmesi gerektiğini, davalı usulüne uygun temerrüde düşürülmediğinden faiz tarihinin ancak dava tarihi olabileceğini beyanla, davanın reddini istemiştir.
 
@@ -185,6 +195,8 @@ Dava, trafik kazasında ölüm nedeniyle destekten yoksun kalma tazminatı istem
 İhtiyari dava arkadaşı davacılar lehine ayrı ayrı vekalet ücreti verilmesi yerine nihai tazminat tutarı üzerinden tek vekalet ücretine hükmedilmesi, gerekçede 01.06.2015 tarihinde yürürlüğe giren ve kaza tarihi itibariyle geçerli Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlar yerine yürürlükte olmayan Genel Şartlar hükümlerine atıf yapılması doğru görülmemiş ise de istinaf konusu edilmeyen bu hususlar Dairemizce kaldırma nedeni sayılmamış ve yanılgıya işaretle yetinilmiştir.
 
 ## Ankara BAM 26. HD 2026/41 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193244500)
 
 Davacı vekili 11.09.2018 tarihli dilekçesi ile ... Sigorta AŞ hakkındaki taleplerini atiye bıraktıklarını, asıl davadaki ... hakkındaki davada ve birleşen davadaki taleplerini 23.147,00 TL olarak belirlediklerini belirterek davalılar ... ve ...'ndan tahsilini istemiştir.
 
@@ -225,6 +237,8 @@ KTK'nın 99.maddesine göre, ZMSS Genel Şartları ile belirlenen belgeler ile b
 Davalı ... A.Ş. vekili ile katılma yoluyla davacı vekilinin istinaf başvurularının KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/2169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185564500)
 
 Dava trafik kazası nedeniyle maddi istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204297500)
+
 Davacı vekili, 15.08.2024 tarihinde davacıya ait, ...’un idaresinde olan ... plakalı taksi ile davalılardan ...'un maliki olduğu ve ...’un idaresindeki ... plakalı aracın çarpışması sonucunda trafik kazası meydana geldiğini, davacıya ait aracın yolcu indirdiği esnada kazanın meydana geldiğini, sigorta şirketine yapılan başvuru ile 200.000,00 TL alındığını, davacıya ait aracın pert olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 150.000,00-TL maddi zararın ve ticari taksinin kazanç kaybı nedeniyle 1.000,00 TL tazminatının kaza tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemişlerdir.
 
 Davalılar vekili cevap dilekçesinde; davanın reddine karar verilmesini talep etmiştir.
@@ -45,6 +47,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi karar�
 
 ## Ankara BAM 26. HD 2026/131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196852700)
+
 Davacı vekili, 04.07.2017 tarihinde, davalı ... adına kayıtlı diğer davalı ... idaresindeki ... plakalı ve davalı ...
 
 …
@@ -66,10 +70,14 @@ Davalı ... Kargo AŞ vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353
 
 ## İstanbul BAM 37. HD 2025/2968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179102100)
+
 İstanbul Anadolu25. Asliye Hukuk Mahkemesince, "... kazaya karışan her iki aracın da ticari vasıf ile tescilli olduğu, davacının işleteni olduğu aracın da tacir adına kayıtlı olduğu anlaşılmakla, zararın davacının ticari iş ve işletmesiyle ilgili olduğu..." gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu 9. Asliye Ticaret Mahkemesi ise, "...davacının sürücü olduğu aracın sebebiyet verdiği trafik kazası sonucunda, davalıya ait araçta hasar meydana geldiği belirtilerek kazanç kaybının tahsili talebiyle takip başlatıldığı ve davacı tarafından ihtirazi kayıt ile ödenen bedelin istirdatının talep edildiği, taraflar arasındaki uyuşmazlığın haksız fiilden kaynaklandığı, davalının ve davacının tacir olduğuna dair dosyada delil bulunmadığı,..." gerekçesiyle görevsizlik yönünde karar vermiştir.6100 sayılı HMK'nın 2/1. maddesinde “Dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla, şahıs varlığına ilişkin davalarda görevli mahkeme, aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesidir.” hükmüne yer verilmiştir. 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar Asliye Ticaret Mahkemelerince görülerek karara bağlanır.
 Aynı Kanun'un TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.Dava kesinleşen icra takibine konu olup da ödenen araç mahrumiyet zarar bedelinin istirdatı isteminden kaynaklanmakta olup bu haliyle uyuşmazlığın sebebi trafik kazasıdır. Her ne kadar kazaya karışan araçlar ticari nitelikte ise de dava açan araç sürücüsü, araç malikinin çalışanı olup tacir konumunda değildir. Bu durumda, tacirler arasında görülecek nisbi nitelikte ticari bir dava bulunmadığı gibi, TTK hükümlerinin uygulanmasını gerektirir şekilde sigorta hukuku vs. sebepten kaynaklı mutlak ticari davanın da mevzuahis olmadığı nazara alındığında, HM"nın 2. Maddesi uyarınca davaya bakmak görevi asliye hukuk mahkemesine ait olmaktadır.
 
 ## İzmir BAM 4. HD 2025/2379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183001100) ⚠ Bedesten künyesindeki karar tarihi (15.12.2025) metindeki hüküm tarihiyle (16.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafın İzmir 22. İcra Müdürlüğü'nün 2019/1759 E.
 
@@ -91,6 +99,8 @@ Takip konusu alacak olay tarihi itibariyle (Menemen Ticaret Odası kayıtlarına
 
 ## Sakarya BAM 7. HD 2025/2100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182097800)
+
 Davacı vekili cevap dilekçesinde özetle; mahkemenin, raporun yeterli ve tatmin edici olduğunu değerlendirdiği takdirde ek rapor almayı reddedebileceğini, bu nedenle davalının bu yöndeki beyanlarının hukuki gerekçelendirmeden uzak olduğunu, herhangi bir geçerliliğinin bulunmadığını; mahkemece usulden ret kararının verilmesi durumunda vekalet ücretinin mahkemenin takdiri doğrultusunda belirleneceğini, dolayısıyla davalı tarafın bu husustaki iddialarının da yersiz olduğunu belirterek; haksız istinaf başvurusunun reddine karar verilmesini talep etmiştir.
 
 …
@@ -105,6 +115,8 @@ Somut olayda; davacı şirketin de alt kiracı olarak ... San. ve Tic A.Ş'den k
 733 plakalı aracın sürücüsü, taraflarına yazılı olarak bildirilmeyen ... olduğunun tespit edildiği, ...'ün ise alkollü olduğu, davacının davalılara kiraladığı araçta ağır hasar meydana geldiği, davalıların kira sözleşmesindeki yükümlülüklerine aykırı davranmaları nedeniyle meydana gelen kaza sonucunda aracın onarım bedeli ve ticari kazanç kaybının istemi amacıyla başlatılan icra takibine itirazın iptali istemiyle eldeki dava açılmıştır. Borcun kaynağı ve temel ilişki kira sözleşmesinden kaynaklanmakta olduğundan 6100 sayılı HMK.nun 4/1-a maddesi gereğince Sulh Hukuk Mahkemeleri görevlidir. (Benzer yönde İzmir Bölge Adliye Mahkemesi 23. Hukuk Dairesinin 2023/2688 esas 2023/2386 karar sayılı ilamı, Ankara Bölge Adliye Mahkemesi 15. Hukuk Dairesinin 2022/3459 esas 2023/414 karar sayılı ilamı)Bu nedenle Mahkemece 6100 sayılı yasanın 114/1-c ve 115/2.maddeleri gereği mahkemenin görevsizliğine karar verilmesi gerekirken davanın esası hakkında karar verilmesi hatalıdır.
 
 ## İstanbul BAM 9. HD 2025/2018 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183452600)
 
 Dava, maddi hasarlı trafik kazası nedeniyle hasar bedeli, değer kaybı ve kazanç kaybının tahsili talepli maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -124,6 +136,8 @@ Somut uyuşmazlıkta davalı işleten ile sigorta şirketi arasında zorunlu mal
 Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185034400)
 
 Sanayi ve Tic Ltd Şti. ve ... yönünden, davacı ...'ın kazanç kaybı zararının tazmini yönünden açılan davanın ...'ın çalışanlarının iş göremez hale gelmeleri iddiası yönünden talep ettiği zarar kaleminin muhtemel zarar olması nedeniyle davalıların sorumluluğunun bulunmadığı, davacı...tarafından almış olduğu ve sırf bu trafik kazası nedeniyle iptal edilen her hangi bir işi olduğunun ispatlanamaması nedeniyle kazanç kaybına ilişkin tazminat isteminin yerinde olmadığı, uçak bileti ve kiralık araç masrafının tahsili talebi yönünden; dosya kapsamından davacının 4.882,69 TL uçak bileti ve kiralık araç masrafı yaptığı tespit edilmiş ise de kaza yapılmamış olsaydı kazayı yapan araçla yolculuk yapmaları durumunda 82,85 TL masraf yapacakları bilirkişi raporu ile tespit edildiğinden 4.882,69 TL uçak bileti ve kiralık araç bedelinden 82,85 TL'nin mahsubundan sonra bakiye 4.799,84 TL'nin davacı...tarafından talep edilebileceği, bu talepten davalılardan ...'in kazaya tam kusuruyla sebebiyet vermesi nedeniyle haksız fiil hükümlerine göre, davalılardan ...
 SANAYİ VE TİC.LTD ŞTİ.'nin kazaya tam kusuruyla sebebiyet veren ... plakalı aracın işleteni olması nedeniyle KTK 85.maddesi uyarınca kazaya tam kusuruyla sebebiyet veren sürücü ile müştereken ve müteselsilen sorumlu olduğu,Davacıların yaralanmaları bulunması nedeniyle lehlerine uygun bir manevi tazminata hükmedildiği, davacıların manevi zararından davalılardan ...'in kazaya tam kusuruyla sebebiyet vermesi nedeniyle haksız fiil hükümlerine göre, davalılardan ... SANAYİ VE TİC.LTD ŞTİ.'nin kazaya tam kusuruyla sebebiyet veren ... plakalı aracın işleteni olması nedeniyle KTK 85.maddesi uyarınca kazaya tam kusuruyla sebebiyet veren sürücü ile müştereken ve müteselsilen sorumlu olduğu, Davacı ...'ın oğlu ...'ın yaralanması nedeniyle manevi tazminat talebi ile açtığı dava yönünden ...'ın yaralanmasının TBK 56.maddesinin 2.fıkrasında belirtilen ağır bedensel zarar kapsamında değerlendirilebilecek nitelikte olmaması nedeniyle şartları oluşmadığından reddine karar verilmesi gerektiği, gerekçesiyle;a-Davalı ... ... Sigorta A.Ş'ye açılan davanın REDDİNE, b-Davalılar ... ve ... San Tic. Ltd.
@@ -148,6 +162,8 @@ Bu durumda, somut davada davacının araç mahrumiyeti yönünden kazanç kaybı
 
 ## İstanbul BAM 9. HD 2025/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137780900)
+
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -165,6 +181,8 @@ Bu kapsamda, sadece cenaze ve defin giderleri talep edilebilecek, mevlüt, yemek
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı - karşı davalılar ..., ..., ... vekili ile davalı- karşı davacılar ... ve Tasfiye Halinde ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130027200)
 
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle; davacı tarafça ariyet sözleşmesi bitiminde geri teslim edilen mobilo araçta ilk ekspertiz incelemesi ile tespit edilen hasara ilişkin olarak yapılan ödemeden yaklaşık 2 ay sonra sökülerek yapılan detaylı incelemede araçta daha fazla hasar oluştuğu, motorun değiştiği, motor değişimine ilişkin yeni ruhsat bedeli için masraf yapıldığı ileri sürülmüş ise de, davacının basiretli bir tacir gibi davranması gerektiği ve aradan geçen süre nazara alındığında fazladan oluştuğu ileri sürülen hasarın davalı tarafça yapılan kaza ile illiyetli olduğunun dosya kapsamında davacı tarafça kanıtlanamamış bulunmasına; davalı ... mobilo aracı teslim alan kişi, ... ise mezkur kazayı yaptığı tanıklarca beyan edilen ...'ın eşi olarak 150.000,00-TL ödemeyi yapan kişi olup, mobilo araç için yapılan ariyet sözleşmesi davacı ile davalı ... şirketi arasında imzalanmış olduğundan, bu kişilerin haksız fiil sorumlusu olmadıkları, bu yönde bir iddia ve ispat da bulunmadığı göz önünde alındığında davalı ... ve ... yönünden davanın pasif husumet yokluğundan reddine karar verilmesinde bir isabetsizlik
 bulunmamasına; değer kaybı ile ilgili olarak taleple bağlı kalınarak karar verilmiş olmasında bir yanılgı bulunmamasına; kazanç kaybı ile ilgili olarak söz konusu araç ariyet sözleşmesinin 11.

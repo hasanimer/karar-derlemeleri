@@ -59,6 +59,8 @@ Davacı vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayıl�
 
 ## Adana BAM 3. HD 2026/1642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208315700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, açılan davanın kabulü ile, 53.350,00 TL değer kaybı tazminatının 18/09/2025 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verildiği görüldü.
 
 …
@@ -196,6 +198,8 @@ Kazasının kişilerin alım satım tercihlerinde önceki 8 kazaya rağmen yine 
 
 ## Kayseri BAM 3. HD 2026/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204408800)
+
 Davalı ... vekili cevap dilekçesinden özetle; davanın haksız ve mesnetsiz olduğunu, davalının yol üzerinde yanında tarla sahibi şahıs ile kendisine ait olmayan ancak kallanımında olan tır ile hareket halinde olduğunu, dönüş yapmak üzere sinyal verdiğini, kazaya karışan aracın hızını artırarak davalının şerit değiştirmesine engel olmaya çalıştığını ve kazaya sebebiyet verdiğini, yapılan ceza yargılamasında verilen kararın üst mahkemeye itiraz nedeniyle taşındığını, davalının kazanın oluşumunda kusurunun bulunmadığını, davacıların mululiyetlerinin gerçeği yansıtmadığını, ceza yargılamasında davacı ...'in kaza sebebiyle kendisinde bir yaralanma olmadığını beyan ettiğini, davacının aracında meydana gelen zararın karşılandığını, talep edilen tazminat taleplerinin fahiş olduğunu, davacıların iddia ettikleri zararların gerçeği yansıtmadığını belirterek bu nedenlerle davanın reddini talep ettiği görülmüştür.
 
 …
@@ -212,6 +216,8 @@ yer almamasına göre geçici iş göremezlik zararı, SGK tarafından karşıla
 1-)Davacılar ve davalılar vekillerinin istinaf başvurusunun KABULÜ ile, 6100 sayılı HMK'nın 353/1-a/6 maddesi gereğince Kayseri 2. Asliye Ticaret Mahkemesinin 2021/826 Esas, 2024/931 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2026/625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204765600)
 
 Davalı Sigorta vekili cevap dilekçesinde özetle: davalı şirket tarafından ...
 
@@ -255,6 +261,8 @@ Somut olayda, davacı alıcı tarafından araçta meydana gelen arızalar nedeni
 HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 40. HD 2026/251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197927100)
 
 Davacı vekili dava dilekçesinde özetle, davalı ...'a ait sürücüsü davalı ...'ın yönetimindeki davalı ... AŞ'e Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı ... plakalı kamyonetin adı geçen davalı sürücünün geçiş önceliği kuralına uymaması nedeniyle, davacı ...'nun yolcu olarak bulunduğu, dava dışı ...'nin yönetimindeki ... plakalı motosiklete çarparak adı geçen davacının yaralanmasına neden olduğunu belirterek, belirsiz alacak davası niteliğinde, bedensel yaralanmasından kaynaklanan zarar nedeniyle 1.000 TL maddi tazminatın davalılardan müştereken ve müteselsilen tahsiline; 40.000 TL manevi tazminatın sigorta şirketi dışındaki davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş; 2/7/2021 günü sunduğu dilekçeyle talep edilen sürekli iş göremezlik tazminatını 135.427,35 TL, geçici iş göremezlik tazminatını ise 11.939,66 TL olduğunu bildirmiştir.
 

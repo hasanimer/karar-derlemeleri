@@ -45,6 +45,8 @@ Somut olayda, destek şahsın kusuruna denk gelen zararlar sigortanın teminat k
 
 ## Adana BAM 3. HD 2022/1359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778501800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile; davacı ... için 199.828,87 TL, davacı ... için 39.047,13 TL ve davacı ... için 51.124,00 TL'nin 29/09/2015 tarihinden itibaren uygulanacak yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verildiği görüldü.
 
 …
@@ -60,6 +62,8 @@ Somut olayın gerçekleşme biçimi yukarıda açıkladığı şeklide gerçekle
 İlk derece mahkemesi kararı usul ve yasaya uygun olduğundan, davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2022/1260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804432500)
 
 Davacı vekili dava dilekçesinde, 25.10.2018 tarihinde meydana gelen trafik kazasında özetle; davalı ...’ın sevk ve idaresindeki, davalı ...’a ait ... plaka sayılı araç ile davacının sevk ve idaresindeki aracın çarpıştığını, davalının kazada tam kusurlu olduğunu, ZMMS çerçevesinde maddi zararların tazmini için 26.10.2018 tarihinde davalı sigorta şirketine başvuru yapıldığını, 514046 numaralı hasar dosyası açıldığını, ancak herhangi bir tazminat ödenmediğini, davacının aracında maddi hasar nedeniyle tamir gideri zararı olduğu gibi aracın değer kaybı zararı, aracı kullanamaması nedeniyle araç mahrumiyet zararı da bulunduğunu beyan ederek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL maddi hasar onarım bedeli, 1.000,00 TL araç değer kaybı ve 500,00 TL de ikame araç bedeli/araç mahrumiyet zararı toplamı 6.500,00 TL maddi tazminatın sigorta bakımından 08.11.2018 tarihinden, diğer davalılar bakımından ise kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -79,6 +83,8 @@ Davaya konu edilen araç mahrumiyet bedeline ilişkin zarar, kazadan kaynaklanan
 
 ## İzmir BAM 11. HD 2022/1179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797530600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davalı tarafından ZMMS poliçesi kapsamında sigortalı ... dava dışı ..., ... plaka sayılı araçlar ile davacı adına kayıtlı ... plaka sayılı park halindeki aracın karıştığı trafik kazası neticesinde davacının aracında hasar oluştuğu kabul edilmek sureti ile ... plaka sayılı araç sürücünün % 100 oranında kusuruna karşılık gelecek şekilde davacının davsının kısmen kabulü ile 8.950,00 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline fazlaya ilişkin talebin reddine karar verilmiştir.
 
 …
@@ -95,6 +101,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 9. HD 2022/1079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768313000)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -106,6 +114,8 @@ Bu durumda kaza mahallinin 2918 sayılı KTK'nun 2. maddesi gereğince karayolu 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2022/572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752191200)
 
 Davacı vekili dava dilekçesi ile; müvekkiline ait dava dışı ... Otomotiv Ltd. Şt bünyesinde oto kiralama işinde kullanılan ... plaka sayılı aracın dava dışı ... ... isimli şahsa kiralandığını ve bu şahısında 07.03.2018 tarihinde kaza yaptığını, kaza tarihinde müvekkiline ait aracın davalı ...
 
@@ -143,6 +153,8 @@ Birleşen dava davalı ... Sigorta AŞ vekilinin yerel mahkeme kararına yöneli
 
 ## İzmir BAM 11. HD 2022/287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729802300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, dava konusu kazada yaralanan kişinin % 67 oranında sürekli malul olduğu ve iyileşme süresinin 18 ay olduğu, bu oranlar esas alınarak ve kaza tarihi itibari ile PMF 31 yaşam tablosuna göre hazırlanan aktüer raporuna göre tazminat alacağının 337.845,30 TL olduğu, yapılan ödeme miktarının 165.744,87 TL olduğu, kazada yaralanan üçüncü kişinin sürücünün alkollü olduğunu bildiği halde araca binmesi nedeni ile Yargıtay içtihatları gereğince %20 indirim yapıldığında dahi davacı tarafından yapılan ödemenin tazminat alacağından düşük olduğu, kazanın münhasıran alkolün etkisinde meydana geldiği, bu durumun teminat dışı hallerden olması nedeniyle davacının ödediği tüm tazminat için davalıya rücu edebileceği gerekçesiyle davanın kabulü ile 83.944,87 TL nin ödeme günü olan 19.06.2014 tarihinden, 81.800,00 TL'nin ödeme günü olan 21.11.2017 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -156,6 +168,8 @@ Zorunlu mali mesuliyet sigorta poliçesi nedeni ile sigortalının sorumluluğu 
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2022/111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812584600)
 
 Davacı vekili dava dilekçesinde; 01.09.2016 tarihinde davalı ...
 
@@ -187,6 +201,8 @@ Davalı sigorta şirketi geçici iş göremezlik tazminatının zorunlu mali sor
 Maddesinde belirtilen SGK.nın sorumlu olduğu sağlık hizmet bedeli kapsamında geçici işgöremezlik zararı bulunmadığından ve yasa ile düzenlenmeyen hususun zorunlu mali sorumluluk sigortası genel şartları ile düzenlenmesi mümkün olmadığı gibi, kanun maddesine aykırı genel şart hükümleri de getirilemeyeceğine, ayrıca davacının maluliyetinin davalı sigorta şirketinin talebi gibi Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre belirlenen özür oranına göre yapılan hesaplamanın hükme esas alınmış olmasına, dosya kapsamı, kararın dayandığı delillerle gerektirici sebeplere göre, mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırı bir yön bulunmadığından davalı sigorta şirketinin bu hususlara ilişkin istinaf nedenleri yerinde görülmemiştir.
 
 ## İstanbul BAM 8. HD 2021/2126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717307200)
 
 Dava, trafik kazası nedeniyle destekten yoksun kalma maddi tazminatı istemine ilişkindir.
 

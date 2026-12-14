@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2021/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643636800)
+
 Davacı vekili, 12.10.2014 tarihinde davalıların zorunlu mali sorumluluk sigortacısı ve sürücüsü olduğu plaka sayılı aracın davacıya ait plaka sayılı araca çarpması sonucunda maddi hasarlı trafik kazası meydana geldiğini, olayda davalının kusurlu olduğunu, davalının zararı karşılayacağını beyan etmesi ile davacının uzlaşmayı kabul ettiğini, ancak davalının 500,00- TL bırakarak olay yerini terk ettiğini ve herhangi bir ödemede bulunmadığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 6.303,51 TL fatura bedeli ve 3.000,00 TL değer kaybının davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı ..., tam kusuru kabul etmediğini, kazaya sebebiyet veren karşı tarafın % 50 kusurlu olduğunu, hasar gören aracın sürücüsü ile anlaşarak tutanak düzenlemek istediğini, kendisinden 500,00 TL istendiğini, bu miktarı verdiğini, bir gün sonra sulh olma teklifinin davacı tarafından kabul edilmediğini, kaza tutanağının tek taraflı düzenlendiğini, kazaya neden olan aracın kasko sigortası olduğunu ve zorunlu trafik sigortasının mevcut olduğunu, hasar bedelinin sigorta şirketinden talep edilmesi gerektiğini savunmuştur.
@@ -45,6 +47,8 @@ Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 ma
 
 ## İzmir BAM 20. HD 2021/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648659600) ⚠ Bedesten künyesindeki karar tarihi (26.03.2021) metindeki hüküm tarihiyle (01.04.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davalı vekili, cevap dilekçesinde; Dava konusu talebin teminat limitlerine uygun olarak sigortalısının kazadaki kusur ve hasar durumuna göre değerlendirilmesi gerektiğini, müvekkili sigorta şirketince ilgili değer kaybı kusur ve hasar durumuna göre talebin değerlendirildiği ve değer kaybı oluşmadığından işbu talebin reddedildiğini, değer kaybına ilişkin hesaplamanın Genel Şartlar dikkate alınarak yapılması gerektiğini, aracın geçmiş hasar kayıtlarının sigorta bilgi merkezinden araştırılmasını talep ettiklerini, müvekkili şirketin temerrüdünün söz konusu olmadığını, dava konusu kazanın haksız fiilden kaynaklandığını ve ticari iş olarak nitelendirilemeyeceğini, bu nedenle uygulanması gereken faizin yasal faiz olacağını belirterek, davanın reddini talep etmiştir.
 
 …
@@ -56,6 +60,8 @@ Kara taşıtlarının karıştığı kazalardaki sorumlu kişiler ile sorumluluk
 İzmir 2. Asliye Ticaret Mahkemesinin 11/02/2020 tarihli, 2018/532 esas ve 2020/109 karar sayılı kararına karşı davacının istinaf başvuru sebeplerinin HMK 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2021/196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633219700)
 
 Dava maddi hasarlı trafik kazasından kaynaklanan değer kaybı istemine ilişkindir.
 
@@ -72,6 +78,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-... ... vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2021/162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627511900)
+
 Tüm dosya kapsamı ve yukarıda yer verilen BAM ve Yargıtay kararları bir arada değerlendirildiğinde; davalı araç sürücüsü ...'nın meydana gelen dava konusu kazada %100 oranında kusurlu olduğu, kaza nedeniyle davacı tarafa ait araçta meydana gelen hasar nedeniyle araçta oluşan değer kaybına ilişkin 01.06.2015 tarihi itibariyle mevzuatımıza giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları Ek-1 deki hesaplama tekniği dikkate alınarak yapılan hesaplamada araçta değer kaybı oluşmayacağı, bu hesaplamanın davalı sigorta şirketi bakımından geçerli olmasına rağmen davalı sürücü için bu yöntemin uygulanacağına dair yasal bir düzenleme bulunmayıp haksız fiil sorumlusu davalı sürücü ve araç işleten gerçek zarardan sorumlu olduğundan davalı sürücü ve araç işleten yönünden davacı vekilinin itirazları dikkate alınarak, Yargıtay içitihatlarında belirtildiği üzere aracın hasarsız ikinci el piyasa değeri ile onarıldıktan sonraki piyasa değeri arasındaki farka göre yapılan hesaplamada araçtaki değer kaybının 4.750,00 TL olacağının tespit edildiği, her ne kadar davacı tarafça dava konusu kaza nedeniyle aracın kullanılamamasına bağlı olarak kazanç kaybı tazminatı talep
 edilmişse de davacı taraf kazada hasarlanan aracı yerine aynı özelliklere sahip bir başka araç kiralayarak müşterilerine ulaşabileceğinden ve işine devam edip kazanç kaybına uğramayabileceğinden, davacının kazanç kaybını değil ancak tamir süresince kullanamadığı aracı için araç kiralama bedeli talebinde bulunabileceği anlaşılmakla davanın değer kaybı talebi bakımından sigorta şirketi yönünden reddine, diğer davalılar yönünden 4.750,00 TL üzerinden kısmen kabulüne; kazanç kaybı talebinin reddine karar verilerek aşağıdaki şekilde hüküm tesis olunmuştur." gerekçesiyle "1-Davanın davalılardan ... bakımından kısmen Kabulü ile davalı borçluların İstanbul Anadolu .... İcra müdürlüğünün ...
 
@@ -80,6 +88,8 @@ edilmişse de davacı taraf kazada hasarlanan aracı yerine aynı özelliklere s
 HÜKÜM: Gerekçe uyarınca;1-İstanbul Anadolu 10. Asliye Ticaret Mahkemesinin 02/07/2020 gün ve 2019/360 E. - 2020/331 K. sayılı kararına karşı davacı vekili ile davalı ... vekili tarafından yapılan istinaf başvurusunun açıklanan nedenlerle kısmen REDDİNE, kısmen KABULÜNE 2-İstinaf yasa yoluna başvuran davacı ve davalı ... tarafından yatırılan karar ve ilam harcının istek halinde kendilerine İADESİNE,3-İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine YER OLMADIĞINA,4-İstinaf yasa yoluna başvuran davacı ve davalı ... tarafından istinaf aşamasında yapılan giderlerin takdiren kendi üzerlerinde BIRAKILMASINA,5-İstanbul Anadolu 10. Asliye Ticaret Mahkemesinin 02/07/2020 gün ve 2019/360 E. - 2020/331 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577233400)
 
 Dava kasko sigorta poliçesine dayalı trafik kazası nedeniyle hasar ve değer kaybı istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355.
 
@@ -93,6 +103,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin istin
 
 ## İstanbul BAM 8. HD 2019/4102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551367300)
+
 A.Ş.'ye de 22.02.2017 tarihinde 10.088-TL ödendiğini, kusur ve zararın bilirkişi tarafından belirlenmesi gerektiğini beyanla, davanın reddine karar verilmesini talep etmişlerdir.Mahkemece yapılan yargılama sonucunda; toplanan tüm deliller kapsamında ... (TRAMER) den kazaya karışan araç yönünden daha evvel kazaya karıştığına dair bilgi olup olmadığı, bilirkişi .... alınan bilirkişi raporu ile ayrı ayrı tarihlerde meydana gelen trafik kazalarında davacıya ait araç sürücüsü değil karşı yan araç sürücüleri ... ve ... tam kusurlu oldukları, davacı araç sürücüsü ... kusursuz olduğu, 29/10/2016 tarihinde meydana gelen kazadan dolayı davacıya ait araçta 5.000-TL değer kaybı oluştuğu, 25/11/2016 tarihinde meydana gelen kazadan dolayı ise yine davacıya ait araçta 5.000-TL değer kaybı oluştuğuna ilişkin tespit ve raporu hükme esas alınarak davanın kabulüne karar verilmiştir. Davalı ... Ltd Şti ile ... A.Ş vekili tarafından istinaf yoluna başvurulmuştur. Davalı ... Ltd Şti vekili istinaf dilekçesinde; değer kaybı tazminatının fahiş olduğunu, bu zarardan sigorta şirketinin sorumlu bulunduğunu belirterek istinaf yoluna başvurmuştur. Davalı ... vekili istinaf dilekçesinde;
 25/11/2016 tarihli kaza nedeniyle başvuru şartının yerine getirilmediğini kusur raporlarının hatalı olduğunu değer kaybının ZMMS yeni genel şartları uyarınca belirlenmesi gerektiğini, davacıya ait aracın daha önce başka kazaya karışıp karışmadığının belirlenmesi gerektiğini belirterek istinaf yoluna başvurmuştur. İstinaf edenin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede;
 
@@ -102,6 +114,8 @@ Davalı ... nin istinaf istemi yönünden yapılan incelemede; davacı tarafınd
 HÜKÜM: Gerekçe uyarınca;1-Davalı .... vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2019/3983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544855000)
 
 Esas sayılı dosyasına yapmış oldukları yetki itirazının davalı ...'nin yerleşim yeri dikkate alınarak, İİK 50 ve HMK 7 maddeleri gereğince iptaline, 2-Davalılar tarafından Beykoz İcra Müdürlüğü'nün ... esas sayılı dosyasında borca yönelik yapmış oldukları itirazın;7.250 TL asıl alacak, 145 TL işlemiş faiz ve asıl alacağı takip tarihinden itibaren işletilecek yasal faiz yönünden iptali ile, takibin aynen devamına, 9.50 TL işlemiş faiz yönünden talebin Reddine, Davalılar ... ve ....Ltd.Şti'nin asıl alacak, işlemiş ve işletilecek faizden, davalı ....'nin asıl alacak ve işletilecek faiz yönünden müştereken ve müteselsilen sorumlu tutulmasına, Davalı ...'nin 154,50 TL lik faize yapmış olduğu itirazın iptaline yönelik açılan davanın İspatlanamamış olması nedeni ile Reddine,3-Alacağın yargılama ile belirlenmiş olması nedeni ile icra inkar tazmninatı talebinin Reddine," karar verilmiştir.Karara karşı davalılardan ...San.Tic.Ltd.Şti. vekili Av.... tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; takip konusu alacağın nedeni olan trafik kazası oluşumunda, davalı araç sürücüsünün kusurlu olmadığı, bu nedenle de işleten sıfatı ile vekil edenin sorumluluğu yoluna
 gidilemeyeceğinin, kaldı ki mahkemenin davalı tarafa ibraz ettiği ekspertiz raporunda kusur ve zarara ilişkin belirlemeleri esas almasının doğru olmadığı, değer kaybı zararından sigorta şirketi sorumlu olduğu halde, vekil edenin sürücü ve sigorta şirketi ile birlikte sorumlu tutulmasının da isabetsiz bulunduğu, ayrıca dosya kapsamında temin edilen ve oluşan değer kaybı zararı ile kusur durumunu belirleyen bilirkişi raporunun da yetersiz ve geçersiz rapor niteliğinde olduğu hususlarına yöneliktir.Dava; trafik kazası sonucunda meydana gelen araç değer kaybı zararının giderilmesi amacıyla başlatılan takibe vaki itirazın iptali isteğine ilişkindir.İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;
@@ -114,6 +128,8 @@ HÜKÜM: Gerekçe uyarınca;1-Usul ve esas yönünden hukuka uygun olan ve başl
 
 ## İstanbul BAM 9. HD 2019/3848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555229200)
+
 Sayılı takip dosyasına yapmış oldukları itirazlarının kısmen iptali ile değer kaybı yönünden 870,94 TL asıl alacak üzerinden davalılar yönünden aynen devamına, Kazanç kaybı talebi yönünden ise takibin 437,50 TL asıl alacak üzerinden sigorta şirketi dışındaki davalılar yönünden aynen devamına, fazlaya ilişkin taleplerin reddine, Asıl alacağa davalı ... yönünden takip tarihinden itibaren, diğer davalılar yönünden ise haksız fiil tarihi olan 19/11/2013 tarihinden itibaren işleyecek avans faizi uygulanmasına,Şartlar oluşmadığından davalılar aleyhine icra inkar tazminatı hükmedilmesine yer olmadığına, " karar verilmiştir. Bu karara karşı davacı vekili ile davalı ... San ve Tic LTD. ŞTİ vekili istinaf yasa yoluna başvurmuştur.Davacı vekili istinaf başvuru dilekçesinde: Bilirkişi raporuna yaptıkları itirazların ek raporda hiç değerlendirilmediğini, değer kaybı hesabının yargıtay kararlarına göre yapılmadığını, kazanç kaybı hesabının hatalı olduğunu, müvekkilinin aracı ticari faaliyette kullandığını, tamir süresince kullanamadığı nedenle zarara uğradığını bu nedenle kararın kaldırılmasını talep etmiştir.Davalı ...Ltd. Şti. vekili istinaf başvuru dilekçesinde:
 Kusur değerlendirilmesinin hatalı olduğunu, kusur açısından trafik bilirkişisinden rapor alınması ve HMK gereği teknik uzmanlık gerektiren ayrı dallar olmasına rağmen kusur, kazanç, değer kaybı kalemlerinin tespiti için dosyanın makine mühendisi tek bir bilirkişiye tevdinin hatalı olduğunu, alacak likit olmadığından icra inkar tazminatı talebinin reddi gerektiğini, müvekkili şirketin araç kiralama işi ile uğraştığını, kazaya karışan ...
 
@@ -125,6 +141,8 @@ HMK'nın 341/4.fıkrasına göre ise alacağın tamamının dava edilmiş olmas�
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1--Davalı vekilinin yukarıda belirtilen İlk Derece Mahkemesi kararına karşı istinaf başvurusunun, HMK'nın 352/1-b maddesi gereğince REDDİNE,2-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/1307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450220200)
 
 Davacı vekili Sigorta Tahkim Komisyonuna verdiği dilekçede özetle; vekil edeni şirkete ait olan ve davalı sigorta şirketi nezdinde sigortalı bulunan, ... plaka sayılı aracın 17/09/2016 tarihinde meydana gelen bir halk hareketi sonucunda hasarlanarak değer kaybına uğradığını ve belli bir süre araçtan mahrum kalındığını, ayrıca bu eylemler nedeniyle ticari itibarı zedelenen şirketin manevi zarara uğradığını, bu amaçla sigorta şirketine yapılan başvurunun ise sonuçsuz bırakıldığını belirterek, fazlaya ilişen haklar saklı kalmak kaydıyla 20.000,00-TL si değer kaybı zararı, 5.000,00-TL si araç mahrumiyeti zararına karşılık olmak kaydıyla toplam 25.000,00-TL maddi ve 15.000,00-TL manevi tazminatın davalı sigorta şirketinden tahsiline karar verilmesini istemiştir.
 

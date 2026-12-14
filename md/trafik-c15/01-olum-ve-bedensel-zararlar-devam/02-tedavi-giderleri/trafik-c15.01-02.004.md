@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2022/16768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948764600)
+
 Davacı vekili; müvekkili ...'nin 12.04.2015 tarihinde davalı şirket tarafından zorunlu trafik sigortası ile sigortalı aracın karıştığı çift taraflı trafik kazasında yolcu olarak bulunan davacının yaralanarak malül kaldığını, kaza nedeniyle kalçasına protez takıldığını, daha evvel sürekli iş göremezlik zararı için ödemede bulunulduğunu, poliçe gereği davalı şirketin protez giderlerinden de sorumlu olduğunu belirterek; belirsiz alacak davası olarak, şimdilik 1.000,00 TL protez giderinin temerrüt faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı vekili; dava konusu olaya ilişkin Van 5. AHM.nin 2015/317 Esas sayılı dosyasıyla açılan davada 25.04.2016 tarihli ibraname ile tedavi giderleri de dahil olmak üzere davacıya 29.04.2016 tarihinde toplamda 278.504,00 TL ödendiğini, kaldı ki tedavi giderinin Sosyal Güvenlik Kurumu tarafından karşılandığını, davalının sigorta poliçesi kapsamında sorumluluğunun bulunmadığını belirterek, davanın reddi gerektiğini savunmuştur.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan Bölge Adliye Mahkemesi 
 
 ## Yargıtay 4. HD 2022/10274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822305900)
+
 Mahkemece davacının sosyal güvencesi kapsamı dışında tedavi gideri bulunmadığının şahsi dosyası ve ATK raporundan anlaşıldığı gerekçesiyle tedavi giderlerine ilişkin talebin reddine karar verilmiş ise de, yapılan araştırma ve inceleme hüküm vermeye yeterli değildir.
 
 O halde, davacıya ait kaza ile ilgili tüm tedavi belgeleri (ameliyat vs.) getirtilerek, uzman doktor bilirkişiden tedavilerin kaza ile ilgili olup olmadığı hususunda ayrıntılı, gerekçeli ve denetime açık rapor alınmak suretiyle davacı tarafından talep edilen tedavi giderlerinden 2918 sayılı Karayolları Trafik Kanunu'nun 6111 sayılı yasa ile değişik 98. maddesi kapsamında kalanların ve Sosyal Güvenlik Kurumu'nun sorumluluğuna esas olanların belirlenmesi, SGK ödemeleri var ise bunlar kesin olarak belirlendikten sonra 6111 sayılı yasa karar yerinde tartışılarak Sosyal Güvenlik Kurumu’nun sorumluluğunda olan belgeli tedavi giderleri dışında kalan tedavi giderleri var ise bu giderlerden davalıların sorumlu tutulması gerektiğinin gözetilmemesi doğru görülmemiştir.
@@ -49,6 +53,8 @@ O halde, davacıya ait kaza ile ilgili tüm tedavi belgeleri (ameliyat vs.) geti
 Mahkemece uyulan bozma kararı gereğince yargılama yapılmış olmasına dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 4. HD 2022/10155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822251700)
 
 Davacı vekili; 20/06/2009 tarihinde meydana gelen trafik kazasında, davalılardan ...'in sürücüsü,...'in maliki olduğu aracın, kaldırımda yürüyen müvekkiline çarptığını, kazaya 101 promil alkollü olduğunu müvekkilinin kazada ağır yaralandığını, sağ bacağının bir çok yerden kırıldığını, sağ kolunun kullanılmaz hale geldiğini,sağ gözünü de kaybetmek riskiyle karşı karşıya olduğunu, kaza sebebiyle ...Numune Hastanesinde tedavi gördüğünü, kazadan evvel ...Musluk San. ve Tic.
 
@@ -69,6 +75,8 @@ Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yap�
 
 ## Yargıtay 4. HD 2022/9233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807553600)
+
 Davacı vekili; 02.05.2019 tarihinde ... plakalı aracın tek taraflı kazasında müvekkili ...’in ağır yaralandığını, Hacettepe Üniversitesi Adli Tıp Anabilim Dalı Başkanlığınca 22.06.2020 tarihinde tanzim edilen maluliyet raporuna göre müvekkilinin sürekli iş göremezlik oranının en az %96 olduğunu ve sürekli olarak başkasının bakımına muhtaç olduğunun tespit edildiğini, sigorta şirketine 08.07.2020 tarihinde başvuru yapıldığını ancak herhangi bir cevap verilmediğini belirterek fazlaya dair talep ve dava hakları saklı kalmak kaydıyla, sürekli iş göremezlik dolayısıyla 20.000,00TL, sürekli bakıcı ihtiyacı dolayısıyla 20.000,00TL ve Hacettepe Üniversitesi Adli Tıp Kurulu raporu için harcanan 1.140,00TL olmak üzere toplamda 41.140,00TL maddi tazminatın, davalının temerrüde düştüğü tarihten itibaren işlemiş yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah ile sürekli iş göremezlik zararı taleplerini “sakatlık ve ölüm teminatı” kapsamında 244.876,18TL’ye, sürekli bakıcı gideri tazminatı zararı taleplerini “sağlık giderleri teminatı” kapsamında 356.800,82TL’ye artırdıklarını beyan etmiştir.
 
 …
@@ -85,6 +93,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 4. HD 2022/8867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894594900)
+
 Mahkemece, bozmaya uyulduktan sonra yapılan yargılama sonucunda; davacının maddi tazminat talebinin kısmen kabulü ile 955,80 TL bakıcı ücret tazminat alacağının 02/04/2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, davacının manevi tazminat talebinin kısmen kabulü ile takdiren 1.500,00 TL manevi tazminatın 02/04/2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, fazlaya ilişkin taleplerin reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -96,6 +106,8 @@ Bu itibarla bu tür giderlerden dava dışı Sosyal Güvenlik Kurumu sorumlu olm
 SONUÇ: Yukarıda 1) numaralı bentte açıklanan sebeplerle davacı vekilinin diğer temyiz itirazlarının REDDİNE, 2) numaralı bentte açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/6332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797696400)
 
 Davacı vekili, davalının trafik sigortacısı olduğu aracın karıştığı kaza neticesinde müvekkilinin yaralandığını ve %43 oranında sürekli iş göremezliğinin oluştuğunu, sağ bacağını diz altından kaybetmesi nedeni ile sürekli protez takmak durumunda kaldığını, davalıya başvuru yapıldığını ancak başvurunun reddedildiği belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 30.000,00 TL sürekli iş göremezlik, 18.000,00 TL tedavi ve protez gideri olmak üzerem toplam 48.000,00 TL’nin davalıdan tahsilini talep etmiş; bedel artırım dilekçesiyle dava değerini 78.908,28 TL sürekli iş göremezlik tazminatı ve 213.192,59 TL protez gideri tazminatı olmak üzere toplam 292.100,87 TL'ye yükseltmiştir.
 
@@ -115,6 +127,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 4. HD 2022/783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806553900)
+
 Davacı vekili; 26/03/2017 tarihinde davacının sevk ve idaresindeki araçla davalının sigortacısı olduğu aracın karıştığı kazada davacının yaralanması neticesinde sağ bacağının ampütasyon sonucu %43 oranında malul kaldığını, bu nedenle protez bacak kullanması gerektiğini, tedavi gideri teminatı kapsamında davalının sorumluluğunun bulunduğunu belirterek; fazlaya dair hakları saklı kalmak kaydıyla 48.000,00 TL tedavi ve protez giderinin temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -127,6 +141,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 4. HD 2021/10435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731671700)
+
 Hükmüne uyulan Dairemizin 17/10/2018 Gün 2015/16906 E- 2018/9238 K sayılı ilamında; “....Somut olayda dava 31.10.2013 tarihinde 6111 Sayılı Yasa’nın yürürlüğünden sonra açılmıştır. Mahkemece hükme esas alınan 13.10.2014 tarihli hekim bilirkişi raporunda faturalandırılan 835,22 TL tedavi giderleri de tespit edilmiş ve mahkemece bu bedele de hükmedilmiştir. Oysa ki davacılar tarafından talep edilen ve belgelendirilen tedavi giderleri 2918 sayılı Kanun’un 98. maddesi kapsamında olup, dava dışı SGK'nın sorumluluğunda bulunduğundan, 835,22 TL'lik belgeli tedavi gideri bakımından davanın reddi gerekirken yazılı şekilde karar verilmesi doğru değildir.
 
 …
@@ -134,6 +150,8 @@ Hükmüne uyulan Dairemizin 17/10/2018 Gün 2015/16906 E- 2018/9238 K sayılı i
 Mahkemece uyulan bozma kararı gereğince yargılama yapılmış olmasına dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 4. HD 2021/10348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731591700)
 
 Mahkemece bozma ilamına uyulmasına karar verildikten sonra davacı ...'in tedavi giderlerine ilişkin ödeme yapılıp yapılmadığı araştırılarak ve bu hususta ek rapor alınıp bozma ilamı doğrultusunda karar verilmesi doğru ise de bozma ilamında davacı ... tarafından yapılan tedavi giderlerinden davalı sürücü ... ve 2918 sayılı Kanun'un 104. maddesine göre işleten olarak sorumluluğu bulunan otopark işletmecisi Özel Eğitim Hiz. San. ve Tic. A.Ş.'nin sorumluluğunun devam ettiğinin belirtilmesine rağmen, hükümde asıl dava davacısı ... tedavi giderleri açısından olumlu veya olumsuz bir hüküm verilmemiştir. Mahkemece bozmaya uyulduğu halde 640,00 TL bakıcı giderinin eklenmesi ile yetinilmesi doğru görülmemiştir. Her ne kadar 6111 Kanun gereği SGK'nın tedavi giderlerinin sorumlu tutulacağı kabul edilmiş ise de, SGK'nın sorumluluğu yanında zarara neden olan davalı sürücü ... ve 2918 sayılı Kanun'un 104. maddesine göre işleten olarak sorumluluğu bulunan otopark işletmecisi ... Özel Eğitim Hiz.
 San ve Tic A.Ş.'nin tedavi giderlerinden sorumluluğunun devam etmesi nedeniyle yapılması gereken; davacı ... tarafından yapılan tedavi giderlerinin de adı geçen davalılardan tahsiline karar vermek gerektiği” gerekçesiyle hükmün bozulmasına karar verilmiştir.
@@ -144,6 +162,8 @@ Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş
 
 ## Yargıtay 4. HD 2021/8363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797698200)
+
 Hükmüne uyulan bozma ilamında özetle; 6111 Sayılı Yasanın 59. maddesi ile değişik KTK 98. maddesi gereğince resmi ve özel sağlık kuruluşlarında yapılan faturaya bağlanmış tüm belgeli tedavi giderlerinden SGK sorumlu olup, 25.02.2011 tarihinden itibaren davalı ... şirketinin tedavi giderlerinden sorumluluğu kalmadığı için, talep edilen tedavi giderlerinin tamamından SGK nın sorumlu tutulması ve davalı ... yönünden davanın reddine karar verilmesi gerektiğine değinilmiştir.
 
 …
@@ -151,6 +171,8 @@ Hükmüne uyulan bozma ilamında özetle; 6111 Sayılı Yasanın 59. maddesi ile
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı Sosyal Güvenlik Kurumu Başkanlığı vekilinin temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz isteminin kabulü ile kararın davacı yararına BOZULMASINA ve 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca davalıdan harç alınmamasına …
 
 ## Yargıtay 4. HD 2021/7337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706172900)
 
 Davacı vekili, davalıların işletenleri, sürücüleri ve trafik sigortacıları olduğu motosiklet ile otomobilin çarpışması sonucu, motosiklet üzerindeki yolcunun fırlayarak kaldırımda yürüyen davacıya çarptığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 500,00 TL maddi tazminat ile 15.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -167,6 +189,8 @@ Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98.madd
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin sair temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasında yer alan “2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan ayrı ayrı 2.180,00'er TL vekalet ücretinin davacıdan alınarak kendisini vekil ile temsil ettiren davalılar Mapfre Genel Sigorta A.Ş. İle Euro Sigorta A.Ş.'ye verilmesine,” ibarelerinin çıkartılarak hükmün bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2021/7089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799030300)
 
 Davacı vekili, davalı nezdinde trafik sigortalı aracın karıştığı kaza neticesinde müvekkilinin yaralandığını ve maluliyetinin oluştuğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik, 100,00 TL geçici bakıcı gideri, 100,00 TL geçici iş göremezlik ve 643,00 TL rapor ücretinin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş; 09/04/2020 tarihli dilekçesi ile talebini 32.666,81 TL sürekli iş göremezlik tazminatı, 14.702,13 TL geçici iş göremezlik tazminatı, 14.428,08 TL geçici bakıcı gideri tazminatı olmak üzere toplam 61.797,02 TL’ye yükseltmiştir.
 
@@ -188,6 +212,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekili ile
 
 ## Yargıtay 4. HD 2021/3608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697837300)
+
 Davacı vekili, 26/06/2016 tarihinde davalı nezdinde ZMSS poliçesiyle sigortalı ve dava dışı sürücü ...'ın sevk ve idaresindeki aracın tek taraflı kaza yapması neticesinde araçta yolcu olarak bulunan müvekkilinin yaralandığını, tazminat ödenmesi için davalı tarafa başvurulmasına rağmen ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL maddi tazminatın temerrüt tarihi olan 27/04/2017 tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsilini talep etmiş; 05.10.2017 tarihli dilekçesi ile talebini 178.282,41 TL’ye yüskeltmiştir.
 
 Davalı vekili, davacının eksik evraklarla başvuru yapması nedeniyle davacıya tazminat ödenmediğini, müvekkilinin sorumluluğunun sigortalı araç sürücüsünün kusuru ve poliçe limitiyle sınırlı olduğunu, kusur durumunun tespit edilmesi, sürekli iş göremezlik tazminatının TRH 2010 Yaşam Tablosu ve %1,8 teknik faize göre yapılması gerektiğini, geçici iş göremezlik, tedavi ve bakıcı giderinin teminat dışında olduğunu, davacının bakıma muhtaç olduğunun tespit edilmesi, davacı lehine verilecek vekalet ücretinin 1/5 oranında olması gerektiğini belirterek davanın reddini savunmuştur.
@@ -204,6 +230,8 @@ Anayasa Mahkemesi'nin iptal kararı gereği, ZMSS Genel Şartları'nın A.5-c ma
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 40. Hukuk Dairesi 16.01.2020 tarih, 2019/496 E.- 2020/75 K. sayılı kararının KALDIRILMASINA; (2) numaralı bentte açıklanan nedenlerle davacı vekili ile davalı vekilinin sair temyiz itirazlarının reddine; (3) ve (4) numaralı bentlerde açıklanan nedenlerle İstinaf Mahkemesi kararı kaldırıldığından ve bu kararın dayanağı olan İtiraz Hakem Heyeti kararına karşı davalı vekili ile davacı vekilinin yaptığı istinaf başvuruları temyiz başvurusu olarak değerlendirildiğinden davacı vekilinin temyiz itirazlarının …
 
 ## Yargıtay 4. HD 2021/1372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649346800)
 
 Dava, trafik kazasından kaynaklanan cismani zarar nedeni ile maddi ve manevi tazminat istemine ilişkindir.
 
@@ -229,6 +257,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle
 
 ## Yargıtay 17. HD 2021/907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661037800)
+
 Davacı vekili, davacının yaşı küçük oğlunun geçirdiği trafik kazasında yaralanıp kafa travmasına maruz kaldığını, davalı tarafın SGK ile anlaşmalı kurum olduklarını belirtmesi üzerine çocuğun tedavisinin davalı hastanesinde yapıldığını, davacıdan tedavi bedellerinin talep edildiğini ve başlatılan icra takibinin kesinleştiğini, davacının maaşından kesinti yapıldığını, davalının tedavi bedellerini SGK'dan tahsil etmesi gerekirken davacıdan talepte bulunmasının haksız olduğunu belirterek, icra takibine konu edilen 56.910,38 TL'lik bedel ile fer'ileri yönünden davacının borçlu olmadığının tespitini, davacının ödediği bedellerin istirdatını ve takibin durdurulmasını talep etmiştir.
 
 Davalı vekili, SGK ile kurumları arasındaki anlaşma gereği, davacının oğlu için yapılan tedaviye ilişkin giderlerin birkısmının SGK'dan tahsil edildiğini, SGK ile aralarındaki sözleşmenin davacının bakiye tedavi giderlerini ödeme yükümlülüğünü ortadan kaldırmayacağını ve icra takibinin usule uygun olduğunu belirterek davanın reddini savunmuştur.
@@ -247,6 +277,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin sai
 
 ## Yargıtay 17. HD 2021/485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667346800)
+
 Davacı ... ile davalılar ..., ...işletmeleri Genel Müdürlüğü, ... Sigorta A.Ş., .... Sigorta A.Ş., dahili davalı ..., ihbar olunanlar ....
 
 …
@@ -262,6 +294,8 @@ Davalılar, davanın reddini savunmuştur.
 vekilinin sair temyiz itirazlarının REDDİNE; (3) nolu bentte açıklanan nedenlerle, davalı ... İşletmeleri Genel Müdürlüğü vekili ile davalı ... vekilinin, (4) nolu bentte açıklanan nedenlerle davalı ... Sigorta A.Ş. vekilinin, (5) nolu bentte açıklanan nedenlerle dahili davalı SGK Başkanlığı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA; aşağıda dökümü yazılı 31 …
 
 ## Yargıtay 17. HD 2021/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655925600)
 
 Davalılar, davanın reddini savunmuştur.
 

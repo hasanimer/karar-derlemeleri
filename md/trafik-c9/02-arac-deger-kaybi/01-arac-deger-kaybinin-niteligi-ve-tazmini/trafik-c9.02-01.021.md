@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2025/424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135021200)
+
 Davacı vekili, 19.04.2021 tarihinde davalı ... idaresinde olan ve davalı sigorta şirketine ihtiyari mali mesuliyet sigortası ile sigortalı ... plakalı araç ile davacıya ait ... plakalı araca çarparak hasar görmesine neden olduğunu, davalı sürücünün % 100 oranında kusurlu olduğunu, hasar nedeniyle aracın değer kaybına uğradığını ve kazanç kaybı oluştuğunu, davalıya ait aracın zorunlu mali sorumluluk sigortacısı aleyhine yapılan başvuru sonucunda Sigorta Tahkim Komisyonu’nun K-2021/161881 sayılı dosyasında değer kaybının 35.000,00 TL olduğunun tespit edildiğini, ancak sigorta şirketi tarafından teminat limiti tükendiği gerekçesiyle tamamının ödenmediğini, bakiye değer kaybından davalıların sorumlu olduğunu, ayrıca aracın 20 gün boyuncu kiraya verilemediğini ve 15.000,00 TL kazanç kaybı oluştuğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 1.000,00 TL değer kaybı bedelinin kaza tarihinden itibaren işleyecek avans faizi ile davalılardan tahsiline, 1.000,00 TL araç mahrumiyet bedelinin kaza tarihinden itibaren avans faizi ile davalı ...’dan tahsiline karar verilmesini istemiş, yargılama sırasında araç değer kaybı talebini 3.301,38 TL, araç mahrumiyeti bedeli talebini
 10.000,00 TL olarak ıslah etmiştir.
 
@@ -43,6 +45,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 Davacı vekili ile davalı ...'ın istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 4. HD 2025/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112892600)
 
 Davalı cevap sunmamıştır. İlk Derece Mahkemesince; "...Tüm dosya kapsamı ve bilirkişi raporu birlikte değerlendirildiğinde; Davacı taraf, Bandırma ...
 
@@ -82,6 +86,8 @@ Davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi gereğ
 
 ## İzmir BAM 11. HD 2025/281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131270700)
+
 Davacı vekili 12.01.2022 tarihli değer arttırım dilekçesi ile, bakiye ZMMS teminat limiti olan 32.500 TL'nin dava dilekçesinde talep ettiklerinden ZMMS poliçesi kapsamında herhangi bir arttırım yapmadıklarını, 32.500-TL bakiye hasar bedelinin davalı .... Sigorta A.Ş.'nin temerrüt tarihi olan eksik ödemenin yapıldığı 11.02.2021 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ... Sigorta A.Ş.'den tahsiline, ZMMS teminat limitini aşan 32.000-TL bakiye hasar bedeli ve 10-TL değer kaybının İMM sigortacısı davalı ...
 
 …
@@ -94,9 +100,13 @@ Somut olayda; otomotiv bilirkişisi tarafından tanzim edilen 10.01.2022 tarihli
 
 ## Tekirdağ BAM 4. HD 2025/191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120423400)
+
 Davalı sigortanın istinafına konu uyuşmazlık aleyhine hükmedilen 25.000 TL değer kaybı tazminatına ilişkin olup, anılan bu miktar ilk derece mahkemesi kararının verildiği 04/12/2024 tarihi itibarıyla geçerli istinaf kesinlik sınırının (28.250 TL) altında kaldığından, HMK'nin 341/2. maddesi gereğince davalı sigortanın istinaf kanun yoluna başvurma hakkı bulunmamaktadır. Bu nedenle, aynı Kanunun 352/1-b. maddesi gereğince istinaf dilekçesinin miktar itibarıyla reddine karar verilmesi gerektiği sonuca varılmıştır.
 
 ## Ankara BAM 35. HD 2025/161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118945100)
 
 Davacı vekili dava dilekçesinde; davalının borcu nedeniyle ikame edilen Ankara 12.Asliye Ticaret Mahkemesi'nin 2022/351 E. - 2022/644 K. sayılı ilamına konu alacağın Ankara 17.İcra Müdürlüğü'nün 2019/9972 E. sayılı dosyası üzerinden 02.09.2022 tarihinde tahsil edilebildiğini, mahkeme ilamına göre davalının temerrüdünün 21.07.2016 tarihinde başladığını, işbu dava ile, alacağın geç tahsili nedeniyle faiz ile karşılanamayan zararların (munzam zarar) tahsilinin amaçlandığını, temerrüt tarihleri ile tahsil tarihlerindeki, TEFE, Yİ-ÜFE oranları, bankalardan mevduat faiz oranları, döviz kurları, Devlet tahvil faiz oranları, işçi ücretleri ve diğer yatırım araçları (Dolar, Euro ve gram altın vb.) ile ilgili bilgiler resmi kurumlardan sorulup tespit edildikten sonra tahsiline karar verilen alacağın tahsil edilip temerrüt tarihi itibariyle bu yatırım araçlarından oluşacak sepete yatırılması halinde tahsil tarihlerinde ulaşabileceği miktar ile, bulunacak bu miktardan davada kabul edilen alacağın tahsil tarihinde ulaştığı miktar hesaplattırılıp faizle karşılanmayan zarar ve miktarı konusunda oluşturulacak bilirkişi kurulundan gerekçeli ve denetime elverişli rapor alınıp sonucuna uygun bir
 karar verilmesi gerektiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 30.000,00-TL'nin temerrüt tarihinden (11.04.2023) başlayacak yasal faizi ile davalıdan alınarak davacıya ödenmesine karar verilmesini talep etmiştir.
@@ -133,6 +143,8 @@ Davalı vekilinin istinaf talebinin KABULÜ İLE; ..... Asliye Ticaret Mahkemesi
 
 ## İzmir BAM 20. HD 2025/53 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126575500)
+
 Davalı ...
 
 …
@@ -149,6 +161,8 @@ Bu nedenle, davacıya ait aracın dava dilekçesinde de bahsedilen servise göt�
 Davalı sigorta şirketi vekilinin, davalılar ... ve ...'nın istinaf itirazlarının KISMEN KABULÜNE; İzmir 4. Asliye Ticaret Mahkemesi'nin 2021/287 Esas - 2022/115 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/43 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116974300)
 
 Davacı vekili, 04.10.2022 tarihinde davalı ... şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç ile davacıya ait ... plakalı aracın çarpışması sonucunda maddi hasarlı trafik kazası meydana geldiğini ve düzenlenen maddi hasarlı kaza tespit tutunağına göre sigortalı araç sürücüsünün % 100 oranında kusurlu olduğunu, davacıya ait araçta meydana gelen hasar bedelinin davalı ... tarafından ödendiğini, araçta meydana gelen değer kaybı yönünden yapılan başvuruya cevap verilmediğini, ayrıca araç mahrumiyeti nedeniyle zararı oluştuğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, davacıya ait araçta meydana gelen değer kaybı nedeniyle 1.000,00 TL ve araç mahrumiyeti nedeniyle 1.000,00 TL’nin kaza tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -172,6 +186,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile;6100 sayılı HMK’nın 353
 
 ## Adana BAM 3. HD 2024/2981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094549300)
+
 Dava, trafik kazası nedeni ile araçta meydana gelen değer kaybı ve hak mahrumiyetinden kaynaklı maddi tazminat istemine ilişkindir.
 
 Davacı vekili davalı sürücünün kusuru nedeni ile meydana gelen kazadan kaynaklı olarak aracının değer kaybına uğradığını ve kaza nedeni ile aracından mahrum kaldığını belirterek maddi tazminat istemi ile davalılar adına kayıtlı mal varlığı üzerine ihtiyati haciz konulmasına karar verilmesini talep etmiştir.
@@ -184,10 +200,14 @@ Mahkemesince her ne kadar davacının ihtiyati haciz talebinin reddine karar ver
 
 ## İstanbul BAM 37. HD 2024/2576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073810000)
+
 Üçüncü grup ticari davalar, yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır. Yukarıda açıklandığı üzere bir davanın ticari dava sayılması için kural olarak ya mutlak ticari davalar arasında yer alması ya da her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür. Somut olayda, taraflar adına kayıtlı bulunan ticari taksi araçların çarpışması sonucu, araçta meydana gelen hasar, onarım bedeli ve değer kaybı zararının tazmini için başlatılan icra takibinden dolayı borçlu olmadığının tespiti talep edilmekle; taraflar bakımından yaptırılan araştırmaya göre her iki tarafından gerçek kişi olması, vergi ve ticaret sicil kaydına göre her iki tarafın basit usulle defter tuttuğu, kazanç oranlarına göre tacir olmadıkları, davanın mutlak ticari davalardan olmadığı ve olayın haksız fiilden kaynaklandığı, her iki tarafın tacir olmaması nedeniyle uyuşmazlığın nispi ticari dava niteliğinde de bulunmadığı anlaşılmakla, uyuşmazlığın İstanbul Anadolu 24.
 Asliye Hukuk Mahkemesinde görülerek çözümlenmesi gerekmektedir.
 
 ## İzmir BAM 11. HD 2024/1991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089267000)
 
 Davalı ...'e yapılan tebligata rağmen davaya cevap vermediği görülmüştür.
 
@@ -216,6 +236,8 @@ Somut olayda davacı tarafın, davalı ... şirketine karşı dava açmadan önc
 KTK'nın 97.maddesine değişiklik sonucu getirilen, dava açılmadan önce sigortaya başvuru şartı noksanlığının, dava açıldıktan sonra giderilebilecek bir dava şartı noksanlığı olup olmadığı hususunun değerlendirilmesinde ise, dava açılmadan önce davadaki talebe ilişkin olarak ilgili birime başvuru yapılmasına ilişkin olarak getirilen düzenlemeler, mahiyeti gereği mutlaka davadan önce yerine getirilmesi gereken bir dava şartıdır. Çünkü bununla amaçlanan dava yoluna başvurmadan uyuşmazlığın çözümünü sağlamak, yargı yolu ile taleplerin karşılanmasının maliyetini azaltmak ve yargıdaki iş yükünü azaltmaya yöneliktir.
 
 ## İzmir BAM 20. HD 2024/1950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109052500)
 
 Davacı vekili dava dilekçesinde özetle; 13.03.2021 tarihinde ... ...
 

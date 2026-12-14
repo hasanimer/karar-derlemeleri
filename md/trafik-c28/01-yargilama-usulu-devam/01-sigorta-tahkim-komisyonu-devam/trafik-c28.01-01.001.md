@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/1401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785615900)
+
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin müteselsil sorumluluk kapsamında rücuen tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -36,6 +38,8 @@ Bu nedenle ödeme tarihinden itibaren faiz işletilmesi talep edildiği de göze
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-a. Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2022/1208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783426300)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
@@ -77,6 +81,8 @@ Davacı ... vekilinin istinaf talebinin 6100 Sayılı HMK'nın 353/1-b-1 maddesi
 
 ## İstanbul BAM 8. HD 2022/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757312000)
+
 Şti.ne ihbarı ile Sigorta Tahkim Komisyonunun 2017/E.170163 sayılı dosyasının celbi gerektiği, davacının aktif husumet ehliyetinin bulunmaması nedeniyle davanın husumet yokluğundan reddine karar verilmesi gerekirken eksik inceleme sonucu kabulüne karar verilmesinin hatalı olduğu, bilirkişi raporunda hatalı olarak belirlenen değer kaybı tutarının hükme esas alınmasının hatalı olduğu, kabul anlamına gelmemek kaydı ile ıslah edilen rakam için ıslah tarihinden faize hükmedilmesi gerekirken temerrüt tarihinden faize hükmedilmesinin hatalı olduğu hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazasından kaynaklanan araçtaki değer kaybı bedelinin ve ekspertiz ücretinin temliken tahsili istemine ilişkindir. Davalıya ZMMS ile sigortalı ve dava dışı ... San. Tic. Ltd. Şti'ne ait ... plakalı aracın 18/01/2017 tarihinde dava dışı ... Tic. Ltd Şti.’ne ait ... plakalı araca çarpmak suretiyle maddi hasarlı trafik kazası meydana geldiği, kaza sonucu ... plakalı araçta değer kaybı oluştuğu, meydana gelen değer kaybı alacağının dava dışı araç maliki ... Tic. Ltd.
 Şti.nin davacıya temlik ettiği, davacının da bu temliknameye dayanarak bu davayı açtığı, anlaşılmıştır. Somut olayda temlik alan davacı taraf 21/03/2017 tarihli dilekçesi ile; fazlaya ilişkin haklarını saklı tutarak 300,00-TL değer kaybı zararı ile 354, 00-TL ekspertiz ücretinin davalıdan tahsiline karar verilmesini istemiş, temlik eden dava dışı ... plakalı araç maliki ise 22/03/2017 tarihli dilekçesi ile davalı sigorta şirketi aleyhine Sigorta Tahkim Komisyonuna başvurarak araçta oluşan değer kaybının tazmini talep etmiş, Sigorta Tahkim Komisyonunca 17/05/2017 tarihinde "başvurunun kabulü ile 4.250,00 TL'nin 17/03/2017 tarihinden itibaren işleyecek yasal faizi ile davalı ... Sigorta A.Ş'den tahsili ile ... San. Tic. Ltd.
 
@@ -85,6 +91,8 @@ Davacı ... vekilinin istinaf talebinin 6100 Sayılı HMK'nın 353/1-b-1 maddesi
 HÜKÜM/ Gerekçe uyarınca; 1-)Davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.nun 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745003100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :İlk derece mahkemesince İİK'nın 257.maddesi uyarınca dosya açılma sigorta tahkim komisyonu kararı değerlendirilerek ihtiyati haciz talebinin kabulüne karar verilmiş bu karara borçlu tarafın itirazı üzerine bu defa duruşma açılmak suretiyle itirazın ihtiyati haczin dayandığı sebep olup rehinne temin edilmemiş ve vadesi gelmiş bir para borcu alacaklısının ihtiyati haciz isteyebileceğinden itirazın reddine karar verilmiştir.
 
@@ -98,6 +106,8 @@ Borçlu tarafın istinaf sebebi olarak ileri sürüldüğü İİK' nın 266. Mad
 İhtiyati hacze itiraz eden borçlu vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2022/12 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715269600)
 
 6098 Sayılı TBK'nın 54. maddesinde çalışma gücünün azalmasından veya yitirilmesinden doğan kayıplar ile kazanç kaybı, bedensel zararlar kapsamında sayılmış olup, geçici iş görmezlik zararlarının da bu kapsamda olmasına, sürücü ve işletenin, zarar görenin geçici iş görmezlik zararlarından sorumlu olması nedeniyle, aracın sigortalı olması halinde 2918 Sayılı Yasanın 90. maddesi gereğince, sigortanın sorumluluğu da TBK hükümlerine göre belirleneceğinden ve geçici iş göremezlik zararları da 2918 Sayılı Kanunun 92. maddesinde sigorta teminatı dışında tutulmadığından, davacının geçici iş göremezlik tazminatını, davalı sigorta şirketinden talep edebilmesine, her ne kadar davalı tarafından ZMSS yeni genel şartları ve 6111 Sayılı Yasa ile değişiklik yapılan 2918 Sayılı Yasanın 98. maddesi gereğince geçici iş görmezlik zararlarının tedavi giderleri kapsamında olduğundan bahisle, SGK'nın sorumluluğunda olduğu iddia edilmiş ise de, genel şartlara atıf yapan kanuni düzenleme Anayasa Mahkemesi'nce iptal edildiği gibi, geçici iş göremezlik zararı tedavi gideri olmayıp, 2918 Sayılı Yasanın 98. maddesinde geçici iş göremezlik zararlarının SGK'nın sorumluluğunda olduğuna ilişkin düzenlemenin de yer
 almamasına göre mahkeme kararının usul ve yasaya uygun bulunduğu anlaşılmış olup, davalı sigortanın bu yöndeki istinafının yerinde olmadığı görülmüştür.Yargıtay yerleşik uygulamalarına göre, haksız eylemden zarar gören kişinin bedensel zarar uğradığının ispatlanması yeterli olup, bakıcı giderlerinin ödediğine ilişkin belgelerin sunulması gerekmeyip, bakıcı gideri talebi yönünden kaza tarihinde yürürlükte olan brüt ücret tutarı (tamamı) üzerinden hesaplama yapılır. Bakıcı gideri kaza tarihindeki net asgari ücreti üzerinden yapılamayacağından, davalı sigorta şirketinin bakıcı giderlerinin Agisiz net asgari ücret üzerinden yapılması gerektiği yönündeki istinafının yerinde olmadığı tespit edilmiştir. (Yargıtay 17.HD.’nin 22/10/2020 tarihli ve 2020/1566 E. 2020/6103 K. sayılı ilamı)
@@ -128,6 +138,8 @@ Davalı vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayıl�
 
 ## İstanbul BAM 40. HD 2021/1978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720437600)
+
 Dava, davalı ile ZMSS poliçesini akdeden davacının, 3'üncü kişiye ödediği hasar tazminatının, sözleşmeye aykırı davranıldığı gerekçesiyle ZMSS poliçesini akdeden sigortalı aracın işleteninden rücuen tahsili amacıyla yaptığı icra takibine itirazın iptaline ilişkindir.
 
 …
@@ -141,6 +153,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## Adana BAM 3. HD 2021/1892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700022200)
+
 İLK DERECE MAHKEMESİ KARARI: Davanın kabulü ile; davacının Mersin 2. İcra Müdürlüğü'nün ....
 
 …
@@ -149,6 +163,8 @@ Somut olayda, ....... tarihinde ..... plakalı otomobil sürücüsü ...'un 2918
 Sigorta Eksperi ..... tarafından hazırlanan .... tarihli bilirkişi raporu olayın gerçekleşme biçimi ve Sigorta tahkim Komisyonu kararı içinde mevcut kusur raporları ile de uyumlu olacak biçimde kusur oranının belirlendiği anlaşılmakla, davalı vekilinin istinaf başvurusu haksız bulunmuştur.
 
 ## İstanbul BAM 8. HD 2021/1058 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666176600)
 
 Sigorta A.Ş'nin davalıya ait aracın ZMM sigortacısı ve aynı zamanda davacıya ait aracın kasko sigortacısı olduğu, davacının ZMM sigorta poliçesi kapsamında kaza sonrası aracında oluşan hasar bedeli ile değer kaybının tahsilini davalılardan, olmadığı takdirde terditli olarak hasar bedelinin kendi kasko sigortası kapsamında davalı ... şirketinden tahsilini talep ederek eldeki davayı açtığı anlaşılmıştır. HMK'nın 281.maddesinde tarafların bilirkişi raporunda eksik gördükleri hususların bilirkişiye tamamlattırılmasını, belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilecekleri, mahkeme bilirkişi raporundaki eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulmasını sağlamak için bilirkişiden ek rapor alabileceği, ayrıca gerçeğin ortaya çıkması için gerekli görürse yeni görevlendireceği bilirkişi aracılığıyla tekrar inceleme yaptırabileceği, HMK'nın 282.maddesinde hakimin bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerledireceği düzenlenmiştir. Bilirkişi raporu kural olarak hakimi bağlamaz. Hakim raporu serbestçe takdir eder.
 Raporu yeterli görmezse, bilirkişiden ek rapor isteyebileceği gibi gerçeğin ortaya çıkması için önceki bilirkişi veya yeniden seçeceği bilirkişi vasıtasıyla yeniden inceleme de yaptırabilir. Bilirkişi raporları arasındaki çelişki varsa veya bilirkişi raporu kendi içerisinde çelişkili ise hakim çelişkiyi gidermeden karar veremeyeceği gibi yetersiz bilirkişi raporuna dayanarak ta karar veremez. Yine mahkemece bilirkişi raporlarından farklı bir kanaate ulaşılması ve bu kanaat gereğince karar verilmesi halinde de, ulaşılan sonucun gerekçesinin yürürlükte ki mevzuata ve bilimsel verilere göre açıklanması zorunludur.
@@ -159,6 +175,8 @@ Açıklanan bilirkişi raporları çelişkili olduğundan, bu çelişki giderilm
 HÜKÜM: Gerekçe uyarınca; 1-)Davacı vekili ve davalı ... Sigorta A.Ş vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle kabulü ile istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6. maddesi hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2021/192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632916300)
 
 Dava, maddi hasarlı trafik kazası nedeni ile maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

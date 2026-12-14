@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202407700)
+
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle destekten yoksun kalma, iş göremezlik tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -56,6 +58,8 @@ Sayılı ilamı) değerlendirildiğinden aksi yöndeki istinaf itirazının yeri
 
 ## Kayseri BAM 3. HD 2026/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201633300)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından başvuru şartı yerine tam olarak getirilmediğini, müvekkili kurum tarafından davacıya yapılan ödeme doğrultusunda müvekkili kurumun kaza nedeniyle sorumluluğu kalmadığını, davacı tarafından taleplerinin somutlaştırılması gerektiğini, kazanın oluşumunda kusur oranı tespit edilmesi gerektiğini, kaza nedeniyle davacı ...'in maluliyeti oluşup oluşmadığı ve oluşmuşsa bunun kaza nedeniyle olup olmadığının tespit edilmesi gerektiğini, sosyal güvenlik kurumu tarafından kaza nedeniyle davacıya maddi tazminata mahsuben ödeme yapılıp yapılmadığı hususunun sorulması gerektiğini, müvekkili kurumun sorumluluğu teminat limitleri dahilinde olduğunu, sorumluluğu aşar nitelikte karar verilmemesi gerektiğini, müvekkili kurumun temerrüdü dava tarihi itibariyle oluşmuş olup müvekkil kurum ticari şirket olmadığından yasal faize hükmedilmesi gerektiğini talep ve dava etmiştir.
 
 …
@@ -76,6 +80,8 @@ Dosya içerisinde davalı ... tarafından sunulan dava öncesinde 20/05/2020 tar
 
 ## İstanbul BAM 9. HD 2026/542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198498700)
+
 Davacı vekili dava dilekçesinde özetle; 05/09/2020 tarihinde davalı sigorta şirketi nezdinde ... poliçesi ile sigortalı ... plakalı araç ile ...sevk ve idaresindeki ... plakalı aracın karıştığı trafik kazasında müvekkillerinin desteği ...'in vefat ettiğini, davalı sigorta şirketine başvuru yapıldığını ancak ödeme yapılmadığını, arabuluculuk görüşmelerinin sonuçsuz kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik her bir müvekkili için 1.000,00'er TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -92,6 +98,8 @@ Mahkemece hükme esas alınan aktüerya kök ve ek raporunda zaten TRH 2010 yaş
 b)Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6.maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2026/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204694800)
 
 Davacı vekili dava dilekçesinde; davacının 21/05/2022 tarihinde meydana gelen trafik kazasında yaralanarak beden gücü kaybına uğradığını, kazanın plakası tespit edilemeyen araç sürücüsünün kusuru ile meydana geldiğini belirterek, fazlaya dair hakları saklı kalmak kaydıyla 200,00 TL bakıcı gideri, 300,00 TL geçici iş göremezlik ve 29.500,00 TL daimi iş göremezlik tazminatı olmak üzere toplam 30.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek ticari temerrüt-avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, ıslah dilekçesi ile dava değerini kalıcı işgöremezlik tazminatına ilişkin 185.949,52-TL, geçici işgöremezlik tazminatına ilişkin 12.228,21-TL olarak artırmıştır.
 
@@ -117,6 +125,8 @@ Davacı vekilinin ve davalı vekilinin yerel mahkeme kararına yönelik istinaf 
 
 ## İstanbul BAM 9. HD 2026/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202124600)
+
 Davacı vekili dava dilekçesi özetle; 17.5.2015 tarihinde Adıyaman-......... karayolunda meydana gelen zincirleme kaza sonucu tescilsiz olan ... marka motosiklette yolcu olan müvekkillerinin oğlu ...'ın vefatından dolayı ölenin desteğinden yoksun kaldıklarını belirterek, fazlaya ilişkin hakları saklı kalmak ve kaza tarihi olan 17.5.2015 tarihinden itibaren işleyecek ticari avans faizi, uygun görülmediği takdirde yasal faiziyle her bir müvekkili lehine şimdilik 500,00-TL' den toplam 1.000,00-TL destekten yoksun kalma tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -135,6 +145,8 @@ Davacı vekili ve davalı vekili yukarıda esas ve karar numarası yazılı İlk
 
 ## Tekirdağ BAM 4. HD 2026/435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204273500)
+
 Davacı vekili ................ havale tarihli ıslah dilekçesinde özetle; mahkemece alınan bilirkişi raporu doğrultusunda maddi tazminat miktarlarının ıslah edildiğini, bu kapsamda sürekli maluliyet tazminatının ............. TL’ye, tedavi giderlerinin ise ................ TL’ye yükseltildiğini, geçici iş göremezlik bedeliyle birlikte toplam maddi tazminat talebinin ..............
 
 …
@@ -151,6 +163,8 @@ Kaza tespit tutanağı, ceza mahkemelerinde verilen cezanın hükmün geri bıra
 Mahkemece alınan .......... tarihli bilirkişi raporunda özetle;"... ..............,tablosu, ........... kadın tablosu, ............ kadın ............ Teknik Faiz Tablosu Kapsamındayapılan hesaplamalar neticesinde davacının ............ tablosuna göre .............TL davalıdan alacağı olduğu, ............ kadın tablosuna göre .............TL davalıdan alacağı olduğu, ............ Kadın ............. Teknik Faiz Tablosuna göre .............TL davalıdan alacağı olduğu, …
 
 ## Ankara BAM 35. HD 2026/408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201073200)
 
 Davacı vekili dava dilekçesinde; davalı şirkete ZMMS kapsamında sigortalı olan, sürücü ...'in sevk ve idaresindeki araçla sürücü ...'ın sevk ve idaresindeki aracın 20.05.2019 tarihinde çarpışmaları sonucu meydana gelen kazada sürücü ...'ın aracında yolcu olan davacının yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 900 TL sürekli iş göremezlik zararı, 100 TL bakıcı gideri olmak üzere toplam 1.000 TL tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte teselsül hükümlerine göre davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini 70.571,70 TL olarak artırmış, kaldırma kararından sonra yeniden yapılan yargılamada davacı ...’nin sürekli iş göremezlik tazminatına ilişkin talebini 285.981,62TL olarak artırmıştır.
 

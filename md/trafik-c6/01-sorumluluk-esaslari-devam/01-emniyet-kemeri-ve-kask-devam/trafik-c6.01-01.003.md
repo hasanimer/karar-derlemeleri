@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2023/357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875955500)
+
 Bilirkişiler kurulu tarafından düzenlenen raporda; yönetimindeki aracın geri manevrasını, arkasında bulunan ve beklemekte olan davacıya kasko poliçesiyle sigortalı ... plakalı kamyona isabet etmeyecek biçimde tanzim edemeyen; tedbirsiz, dikkatsiz davranarak, trafik güvenliği ve düzeniyle ilgili özen yükümlülüğüne ve manevraları düzenleyen genel kurallara aykırı biçimde hareket eden davalı ... Sigorta AŞ'ye (eski unvanı ... Sigorta AŞ) ZMSS poliçesiyle sigortalı, davalı ... Ticari İşletmesini oluşturan davalılar ... Ticaret AŞ, ... Ticaret AŞ, ... Ticaret AŞ, ... Ticaret AŞ, ...
 AŞ tarafından finansal kiralama sözleşmesiyle kiralanan kaya kamyonu sürücüsü davalı ...'in %100 oranında tam kusurlu olduğu, davacıya kasko poliçesiyle sigortalı kamyon sürücüsü dava dışı ...'in ise kusursuz olduğu belirtilmiş; davacıya kasko poliçesiyle sigortalı kamyonun fotoğrafları ile sigorta eksperi tarafından düzenlenen raporun incelenmesinden, davacıya kasko poliçesiyle sigortalı ... plakalı kamyonun KDV dahil onarım giderinin 8.394,63 TL olduğu bildirilmiş; kolluk tarafından düzenlenen 2/12/2014 tarihli tutanak içeriğine göre davaya konu kazanın üçüncü havalimanı şantiyesinde dörtyol kavşağında meydana geldiği anlaşılmıştır. 5684 sayılı Sigortacılık Kanununun 22 nci maddesinin 17 nci bendi gereğince, maddî hasarla sonuçlanan trafik kazaları için yetkili sigorta eksperleri tarafından düzenlenmiş, örneği İçişleri Bakanlığınca tespit olunacak rapor, sigorta tazminatının ödenmesinde 2918 sayılı Karayolları Trafik Kanununun (KTK) 99 uncu maddesindeki kaza ve zarara ilişkin kaza ve zarara ilişkin tespit tutanağı hükmündedir.
 
@@ -34,6 +36,8 @@ Bu açıdan köy, orman, dağ, tarla ve yayla yolları da karayolu tanımına da
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta AŞ vekili ile davalı ... Ticari İşletmesini oluşturan davalılar ... Ticaret AŞ, ... Ticaret AŞ, ... Sanayi ve Ticaret AŞ, ... Ticaret AŞ, ... Ticaret AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1 inci maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883445800)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -49,6 +53,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davalılar ... vekilinin
 
 ## İstanbul BAM 40. HD 2023/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876370800)
+
 Dava, trafik kazasından kaynaklanan araç değer kaybı ve kazanç kaybı tazminatının tahsili istemine ilişkindir.
 
 …
@@ -61,6 +67,8 @@ Dava dilekçesinin ekinde sunulan Sigorta Tahkim Komisyonunun 2016.E.886 2016/13
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A- Davacı vekilinin istinaf başvurusunun kabulü ile yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2023/293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875171700)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -79,6 +87,8 @@ A-Davalı vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar num
 
 ## İstanbul BAM 40. HD 2023/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872548300)
+
 Dava, kasko sigortacısı davacının, dava dışı sigortalısına ödediği araç hasar tazminatı zarar sorumlusunun adam çalıştıranından rücuen tahsili istemine ilişkindir.
 
 …
@@ -92,6 +102,8 @@ Bu itibarla bilirkişi tarafından düzenlenen raporda, davacıya kasko poliçes
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## Ankara BAM 26. HD 2023/221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882231700)
 
 Davacı vekili dava dilekçesinde;
 17.08.2016 tarihinde davacının sevk ve idaresindeki araç, davalı ...’ın sevk ve idaresindeki araç ve dava dışı ...’ın sevk ve idaresindeki araçların karıştığı trafik kazası sonucu davacının yaralandığını, kaza tespit tutanağı ile davalı araç sürücüsü ...’ın asli ve tam kusurlu olduğunun belirlendiğini, ... yönetimindeki aracın diğer davalı ... sigorta şirketine trafik sigortalı olduğunu, kaza nedeni ile davacının işgücü kaybı yaşadığını, işinden çok uzun bir süre uzak kaldığını, davacının iyileşme sürecinde SGK tarafından karşılanmayan giderlerinin olduğunu, zararın giderilmesi talebi ile davalı sigorta şirketine başvuruda bulunulduğunu ancak herhangi bir ödeme yapılmadığını, davacının çok uzun süre tedavi görmesi nedeni ile manevi olarak da çok yıprandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00.-TL geçici iş göremezlik tazminatı, 100,00.-TL sürekli iş göremezlik tazminatı,100,00.-TL tedavi gideri zararının davalı sigorta şirketinden temerrüt tarihinden, diğer davalıdan kaza tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsilini, 40.000,00.-TL manevi tazminatın davalı ...'dan kaza tarihinden itibaren yasal
@@ -114,6 +126,8 @@ edildiğinin anlaşılmasına,davalı sigorta şirketinin temerrüt tarihinden i
 Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875295800)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -151,6 +165,8 @@ Davadan önce sigorta şirketince 35.901,00 TL ödeme yapıldığı, dolayısıy
 Kararın kaldırılmasına ve hükmün HMK'nın 353/1-b …
 
 ## İzmir BAM 11. HD 2023/164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857087500)
 
 İlk Derece Mahkemesince taraf delilleri toplanarak hasar dosyasının getirtildiği, hasar dosyası ile İzmir 3. Sulh Hukuk Mahkemesinin 2018/21 D.İş dosyasının ve icra takip dosyasının getirtilmek suretiyle dosyanın bilirkişi heyetine tevdi edildiği, bilirkişi heyeti tarafından düzenlenen rapor ve ek raporlar alınarak bilirkişi raporları doğrultusunda davanın kısmen kabulüne karar verildiği görülmüştür.
 

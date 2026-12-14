@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090957600)
+
 Davalı ... AŞ vekili cevap dilekçesinde özetle; davanın yetkisiz mahkemede açıldığını, yetkili mahkemelerin İstanbul Anadolu Asliye Ticaret Mahkemeleri olduğunu, kaza tespit tutanağında müteveffanın asli kusurlu olarak görüldüğünü, poliçede davalının manevi tazminat sorumluluğunun poliçe limitinin %50'sine kadar olduğunu, talep edilen manevi tazminatın fahiş olduğunu belirterek davanın reddini talep etmiştir.
 
 …
@@ -43,6 +45,8 @@ Davacı vekili ve davalı ... vekilinin İzmir 1. Asliye Ticaret Mahkemesi'nin 2
 
 ## İstanbul BAM 40. HD 2024/1394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073767600)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 Adli Tıp Kurumu Trafik İhtisas Dairesinin 29/1/2020 gün ve 615 sayılı raporunda, yönetimindeki araç ile olay yeri kavşak mahallinden dönüş yapmadan önce araçların seyir durumlarını yeteri kadar kontrol etmesi, ilk geçiş hakkını sol tarafından gelen ve seyrine düz devam etmek isteyen davalı sürücü idaresindeki motosiklete vermesi gerekirken bu hususlara uymayıp yeterli kontrolleri yapmadan kavşak mahallinden geçiş yaparak davacı sürücü idaresindeki motosiklete çarpan davalı sürücü ...'in %75 oranında tali kusurlu; sevk ve idaresindeki motosiklet ile düz ve görüşün açık olduğu yolda kavşak mahallini de dikkate alarak tetikte seyretmesi, sağ tarafındaki sokak üzerinden gelip olay yeri kavşaktan seyir yoluna çıkan davalı sürücü idaresindeki araca karşı zamanında etkili fren ve direksiyon tedbiri alması gerekirken bu hususlara uymayıp davalı sürücü idaresindeki aracın sadmesine maruz kalan davacı sürücü ...'ın ise %25 oranında tali kusurlu olduğu belirtilmiş; böylece davalı sürücü ...'in yönetimindeki ... otomobil ile davacı sürücü ...'ın yönetimindeki ... plakalı motosikletin kaza sırasındaki konumları ve sürücülerinin davranışları irdelenerek, olayın meydana gelmesine neden olan kusur
@@ -58,6 +62,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... Sigorta AŞ
 
 ## İstanbul BAM 8. HD 2024/1388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066348500)
+
 Sağlık giderlerin teminatı Sosyal Güvenlik Kurumunun sorumluluğunda olup, ilgili teminat dolayısıyla sigorta şirketinin ve Güvence Hesabının sorumluluğu 2918 sayılı Karayolları Trafik Kanununun 98 inci maddesi hükmü gereğince sona ermiştir." denmekte ise de; 6111 sayılı kanunun 59.maddesi ile değişik Karayolları Trafik Kanununun 98.maddesinde Sosyal Güvenlik Kurumunca karşılanacak sağlık hizmeti bedellerinin neler olduğu açıklanmış ve sınırlandırılmıştır. KTK'nun 98.maddesinde; trafik kazaları nedeniyle, üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın, SGK tarafından karşılanacağı belirtilmiş olup; 6111 sayılı yasanın geçici 1.maddesi ile de, "Bu kanunun yayınlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin SGK tarafından karşılanacağı belirtilmiş olup, buna göre SGK 6111 sayılı yasa ile değiştirilen 2918 sayılı KTK'nun 98.maddesi uyarınca tüm tedavi giderlerinden değil sadece söz konusu madde kapsamında kalan tedavi giderlerinden sorumludur.
 Diğer bir ifadeyle SGK'nun hangi tedavi giderlerinden sorumlu olduğu, kanun uyarınca belirlenmiş olup, anılan kanun kapsamı dışına çıkılarak yapılan genel şartlardaki düzenlemeler ile, SGK'nun sorumluluk kapsamının genişletilmesi, bir kanun maddesinin idarenin yapmış olduğu bir düzenleme ile değiştirilmesi mümkün değildir. (Yargıtay Hukuk Genel Kurulunun 25/01/2004 tarih, 2004/4-40E-2004/113 K.sayılı İçtihadı).
 
@@ -70,6 +76,8 @@ hükmedilmiş olmasınında bir isabetsiz bulunmamasına; keza 24/05/2015 tarihi
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/1382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094719200)
 
 Davacılar vekili, 09.10.2019 tarihinde davalı ...’nun işleteni olup davalı ...’un idaresinde bulunan davalı ... şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın yaya konumundaki davacıların babası ...’a çarparak ölümüne neden olduğunu, sürücünün kaza sonrası olay yerini terk ettiğini, ölümün gerçekleşmesinde davalı sürücünün kusurlu olduğunu, manevi tazminatın telafi edici ve caydırıcı bir etki sağlayacak miktarda olması gerektiğini, davalı ... şirketine yapılan başvuru sonucunda ödeme yapılamayacağının bildirildiğini, arabuluculuk aşamasından sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, ölümlü trafik kazası nedeniyle fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL destekten yoksun kalma tazminatının işleten ve sürücüden olay tarihinden, davalı ... yönünden temerrüt tarihinden itibaren işletilecek faizi ile tüm davalılardan ortaklaşa ve zincirleme tahsili ile davacılara ödenmesine, her iki davacı için toplam 75.000,00 TL manevi tazminatın olay tarihinden işleyecek faizi ile davalı ... dışındaki davalılardan alınarak davacılara verilmesine karar verilmesini
 istemiştir.
@@ -88,6 +96,8 @@ Yargılama sırasında makine mühendisi bilirkişi tarafından ibraz edilen kus
 manasıyla kontrol etmeden taşıt yoluna çıkması nedeniyle % 60 oranında kusurlu olduğu, kusura ilişkin bilirkişi raporunun kaza tespit tutanağı, toplanan deliller, ceza yargılamasında Adli Tıp Kurmu Trafik İhtisas Dairesi tarafından düzenlenen 30.12.2019 tarihli rapor ve kazanın meydana geliş şekline uygun olarak düzenlendiği ve hükme esas alınmasında isabetsizlik bulunmadığı anlaşılmıştır.
 
 ## Ankara BAM 35. HD 2024/1361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088685000)
 
 Davacı vekili dava dilekçesinde; 08/03/2020 tarihinde davalı sigorta şirketi tarafından ZMM sigorta poliçesi ile sigortalanan, davalı ... Sigorta A.Ş tarafından kasko sigortası ile sigorta edilen, sürücü ...'nın sevk ve idaresindeki aracın, davacıya ait araca arkadan çarparak olay yerinden kaçtığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla davacıya ait araçta meydana gelen zarara ilişkin 100,00-TL, araç değer kaybına ilişkin 10,00 TL alacağın 08/03/2020 tarihinden itibaren uygulanacak yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile maddi zarara ilişkin dava değerini 40.000,00TL olarak artırmıştır.
 
@@ -112,6 +122,8 @@ Davacı vekilinin ve davalı ... vekilinin istinaf başvurularının 6100 Sayıl
 
 ## Diyarbakır BAM 4. HD 2024/1357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039935700)
+
 DAVACI VEKİLİNİN İSTEMİNİN ÖZETİ: müvekkillerinin içerisinde yolcu olarak bulunduğu, davalı sigorta şirketince zorunlu mali sorumluluk sigorta poliçesi düzenlenen .... plaka sayılı aracın .... tarihinde dava dışı ...'in sevk ve idaresinde iken tek taraflı, yaralanmalı ve maddi hasarlı trafik kazası meydana geldiğini, kaza esnasında yolcu konumunda bulunan müvekkillerinin çeşitli yerlerinden yaralandıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla (her bir davacı yönünden talep sonucunun açıklanmasının istenilmesi üzerine) müvekkili ....için 400,00 TL sürekli iş göremezlik, 40,00 TL geçici iş göremezlik ve 40,00 TL bakıcı giderinin, müvekkili ... için 400,00 TL sürekli iş göremezlik, 40,00 TL geçici iş göremezlik ve 40,00 TL bakıcı giderinin, müvekkili ....için ise 200,00 TL sürekli iş göremezlik, 20,00 TL geçici iş göremezlik ve 20,00 TL bakıcı giderinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -131,6 +143,8 @@ Dava, trafik kazasından kaynaklı maddi tazminat istemine ilişkindir.
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/1347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088551900)
 
 Davacılar vekili, 19.01.2019 tarihinde davalı ...'nın idaresindeki davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın destek ...'a çarpması ile oluşan trafik kazası sonucunda desteğin vefat ettiğini, aracın Ankara Emniyet Müdürlüğü adına kayıtlı olduğunu belirterek davacı eş ... için 2.000,00-TL maddi tazminatın (1.000,00-TL si destekten yoksun kalma tazminatı, 1.000,00-TL cenaze defin vs. gider) kaza tarihinden itibaren avans faizi ile, Selvinaz için 70.000,00-TL davacı çocuklar ..., ..., ... için ayrı ayrı 40.000,00-er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, yargılama sırasında destekten yoksun kalma tazminatı talebini 23.892,29-TL olarak ıslah etmiştir.
 

@@ -24,6 +24,8 @@ Başvurucu, yaşadığı trafik kazasında kusurunun bulunup bulunmadığı konu
 
 ## Yargıtay HGK 2022/1622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858917700)
+
 4\.
 
 …

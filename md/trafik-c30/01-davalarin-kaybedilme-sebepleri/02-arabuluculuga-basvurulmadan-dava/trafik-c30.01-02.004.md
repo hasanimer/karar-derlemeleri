@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/1486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066511900)
+
 Dava, kasko poliçesi kapsamında sigortalıya ödenen hasar bedelinin rücuen tahsili için başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bul
 
 ## İstanbul BAM 40. HD 2024/1472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096208300)
+
 Dava, trafik kazasından kaynaklanan bedensel tazminat istemine ilişkindir.
 
 …
@@ -51,6 +55,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... Sigorta AŞ
 
 ## Adana BAM 3. HD 2024/1153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024135700)
+
 İlk derece mahkemesince 12/07/2021 tarih, ... Esas -...
 
 …
@@ -63,6 +69,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince E
 
 ## İstanbul BAM 37. HD 2024/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010911800)
+
 K A R A R Dava, tazminat talebine ilişkindir. İstanbul Anadolu 9.
 Asliye Ticaret Mahkemesince, "... davalıların sigorta şirketi ve davalı gerçek kişi olarak ayrıştırılması suretiyle verilen tefrik kararı üzerine davalı gerçek kişi aleyhindeki eldeki davanın, TTK'nun 4/1-a maddesi kapsamında sigorta hukukuna ilişkin olmaktan çıktığı, trafik kazasından kaynaklı tazminat davalarında sigorta şirketi ile diğer davalı arasındaki dava arkadaşlığına istinaden asliye ticaret mahkemeleri görevli olmakta ise de sigorta şirketi bakımından arabuluculuk dava şartının mevcut olmaması sebebiyle dosyanın tefriki üzerine davalı gerçek kişi bakımından davanın ticari niteliğinin son bulduğu, davalı tarafın sıfatı bakımından huzurdaki davanın bu haliyle 6102 sayılı TTK'nın 4. maddesinin a-f bentlerinde sayılan mutlak ticari davalardan olmadığı, uyuşmazlığın trafik kazasından kaynaklanan manevi tazminat talebine ilişkin olması sebebiyle her iki tarafın ticari işletmesinden kaynaklanan nispi ticari dava niteliğinin de bulunmadığı, davacı ile davalı gerçek kişiler arasındaki uyuşmazlığın haksız fiil niteliğinde olduğu ve davanın Asliye Hukuk Mahkemelerinde görülüp sonuçlandırılması gerektiği ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 30.
 Asliye Hukuk Mahkemesince, uyuşmazlığın zorunlu sigorta sözleşmesinden kaynaklandığı davanın ticari nitelikte olduğu gerekçesiyle görevsizlik kararı verilmiştir. Dava tarihi itibariyle yürürlükte bulunan, 6102 sayılı Türk Ticaret Kanununun 1483/1. maddesinde, sigortacıların diğer kanunlardaki hükümler saklı kalmak üzere faaliyet gösterdikleri dalların kapsamında bulunan zorunlu sigortaları yapmaktan kaçınamayacakları belirtilmiş; aynı Kanunun 4/1-a maddesinde, tarafların tacir olup olmadıklarına bakılmaksızın, TTK'da öngörülen hususlardan doğan hukuk davalarının ticari dava sayılacağı düzenlenmiştir. TTK'nın 5. maddesi ise aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemelerinin, tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevli olduğu hükmüne yer verilmiştir. 7155 Sayılı Kanunun 20. Maddesi ile 6102 Sayılı Türk Ticaret Kanunu'na eklenen 5/A maddesi ile "Bu Kanunun 4.
@@ -70,6 +78,8 @@ Maddesince ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar 
 Asliye Ticaret Mahkemesince sigorta şirketine yönelik dava elde tutularak 15/06/2023 tarihli ara karar ile davalı sürücüye yönelik davanın dosyadan tefrik edildiği ve 2023/267 sayılı esasa kaydedilerek karşı görevsizlik kararı verildiği, davacının ve davalının dosyada tacir olduğuna dair bir delil bulunmadığı, davacı ile davalı gerçek kişil arasındaki uyuşmazlığın haksız fiil niteliğinde olduğu anlaşıldığından uyuşmazlığın genel hükümler uyarınca Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## İstanbul BAM 40. HD 2024/835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040989900)
 
 Şirketi tacir olmakla birlikte tarafların yalnızca tacir olmasının haksız fiile ticari eylem niteliği kazandırmadığını, zarara sebebiyet veren fiilin ticari işletmenin faaliyetleriyle ilgili olmadığını, bu nedenle Yargıtay içtihatları doğrultusunda görevli olduğu düşünülen asliye hukuk mahkemelerinde dava açıldığını ve asliye hukukta görülmekte olan davalarda arabuluculuk zorunluluğu bulunmadığını, Yargıtay içtihatları görevli mahkemenin asliye hukuk mahkemeleri olduğunu belirtmiş olmasına rağmen görevsizlik kararı sonrası kararın kesinleşmesi beklendikten sonra dosyanın görevli mahkemeye tebliğini takiben arabuluculuk süreci başlatıldığını, içtihatlara aykırı bir karar verilmesinin hayatın olağan akışına aykırı bir durum olduğunu, verilen karara takiben ivedilikle arabuluculuk süreci başlatıldığını belirterek kararın kaldırılmasını talep etmiştir. HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan araç hasar tazminatı istemine ilişkindir. Somut uyuşmazlıkta, dava ilk olarak 24/05/2021 tarihinde İstanbul 9.
 Asliye Hukuk Mahkemesinde açılmış, mahkemece 07/02/2023 tarih ve 2021/155 (E) 2023/61 (K) sayılı kararla asliye ticaret mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir. Bu karara karşı davacı vekili tarafından istinaf başvurusunda bulunulması üzerine Dairemizce 2023/559 (E) 2023/1007 (K) sayılı kararla davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine karar verilmiş, akabinde dava dosyasının 24/07/2023 tarihinde tevzi edildiği mahkemece yukarıdaki esasa kaydedilerek yargılamaya devam olunmuştur.7155 sayılı Kanun ile 6102 sayılı Türk Ticaret Kanunu'na eklenen ve 01/01/2019 tarihinde yürürlüğe giren 5/A maddesi ile bu kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak düzenlenmiştir.
@@ -81,6 +91,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 13. HD 2024/432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009886100)
+
 Madde ile korunmaya çalışılan menfaat yukarıda da belirtildiği gibi tarafların arabulucu görüşmelerinde uyuşmazlık konusunda yapılacak müzakerelerde kendilerini rahat hissetmeleri ve en önemlisi de arabuluculuk görüşmeleri öncesinde ön yargı taşımaksızın görüşmelere katılımının sağlanmasıdır.Aksi takdirde zorunlu arabuluculuk kurmunun dava öncesi anlaşma sağlama işlevinde ziyade dava öncesi yerine getirilmesi gereken usuli bir külfet olarak görülmesine yol açacaktır.Kanun lafzının geniş bir bakış açısıyla yorumlandığında görülecektir ki mahkeme tarafından dahi arabuluculuk görüşmesinde ileri sürülen beyanlar ve belgeler açıklanamazken ,borçlunun temerrüdü gibi ağır sonuçları olan bir olgunun oluştuğu ; arabuluculuk görüşmeleri sırasında artık alacaklının borcun ifasını talep iradesinin gerçekleştiği ,görüşmeler sırasında ifa mehlinin yerine getirildiği ve borçlunun da ödememe iradesinin vücud bulduğunu kabul etmek arabuluculuk kurumunu işlevsiz hale getirecektir.Yine değinilmesi gereken diğer husus da arabuluculuk kurumunun yargısal faaliyeti yerine getiren mahkemelerin yerine konulmaması gereğidir.Nitekim dava öncesi uyuşmazlık çözüm yolları değerlendirilirken bu çözüm yollarının
 işlevi hakkında mevcut evrensel şartların yanında yargı faaliyetinin modern devletin kurucu unsuru olduğu da göz önüne alınmalıdır.Zorunlu arabuluculuğun kapsamının ve işlevinin olması gerekenden geniş bir bakış açısıyla yorumlanması da adeta arabuluculuğu, kuvvetler ayrılığının 3 temel sac ayağından biri olan yargı unsurunun yürütmüş olduğu yargısal faaliyet yerine geçirmiş olacaktır.Kanunun arabuluculuk görüşmelerinde taraflara sağlamak istediği rahatlık,arabuluculuk görüşmelerinin işlevsel olmasının temel şartının taraflarca ön yargı taşımadan ve herhangi bir aleyhlerine esas veya usul açısından külfetler doğmaması,mahkemeler tarafından dahi görüşme içeriklerinin talep edilememesi göz önüne alındığında temerrüd gibi ağır şartları bulunan bir olgunun gerçekleşmesinin kabulü halinde arabuluculuk görüşmelerinin işlevsiz kalacak olmasının yanında arabuluculuk faaliyetinin dava öncesi çözüm yolu olmaktan çıkıp adeta yargısl faaliyetin esas unsuru olan mahkemeler yerine geçecek olması göz önüne alınarak zorunlu arabuluculuk faaliyetinin temerrüde yol açmayacağı kanaatine varılmıştır.Ayrıca her iki tarafı tacir olan ticari davalarda (nispi ticari dava) 6102 sayılı TTK'nın
 18/3.maddesinde belirtilen temerrüde ilişkin şartlar da unutulmamalıdır.Bir an için zorunlu arabuluculuğun dava şartı olması nedeniyle temerrüde yol açacağı(uzak ihtimal de olsa) düşünülebilirse de temerrüd olgusu ile dava şartı olgusunun birbirlerinden tamamen farklı olgular olduğu,Ktk 97.maddesi ile trafik kazaları nedeniyle sigortalara karşı açılacak davalarda getirilen dava şartı ile birlikte temerrüdün ne zaman oluşacağına dair yasal düzenlemenin de bulunduğu ve sigortaya başvuru ile arabuluculuk kurumunun birbirinden çok farklı kurumlar olduğu da göz önüne alınmalı ve bu durumun temerrüde yol açmayacağı unutulmamalıdır.
@@ -90,6 +102,8 @@ işlevi hakkında mevcut evrensel şartların yanında yargı faaliyetinin moder
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2023/2205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972924000)
 
 Yukarıda anlatılanlar ışığında ... Aş. ile davacı arasında düzenlenmiş olan “Sulh Protokolü, İbraname, Feragatname ve Makbuz” başlıklı belgenin ve yine davalı ... Aş.(... Aş.) arasında düzenlenmiş olan 30/04/2019 tarihli "İbraname, Feragat beyanı ve Sulh Anlaşması" başlıklı belgenin ibraname sayılması halinde, belgenin düzenlenmiş olduğu tarihten itibaren iki yıl geçtikten sonra ibraname geçerli hale gelecek ve iptali istenemeyecektir. Eğer ibranamenin düzenlenmesinden itibaren iki yıl geçirilmeksizin, ibranamede düzenlenen tazminat kalemleri yönünden dava açıldığı takdirde, 2918 sayılı KTK'nın 111.maddesi gereğince ibranamenin yetersiz olduğu ya da hesap edilen tazminat ile ibranamede kararlaştırılan bedel arasında fahiş fark olduğu takdirde, ibraname geçersiz sayılacak, ibraname gereğince davacı tarafa ödenen bedeller rapor tarihi itibariyle güncellenerek, hesaplanan tazminattan mahsup edilecektir.Somut olayda, davacı ile davalı ... AŞ arasında “Sulh Protokolü, İbraname, Feragatname ve Makbuz” başlıklı olarak düzenlenmiş belgenin tarihi belirli olmamakla birlikte bu ibranamenin Ankara 10.
 Asliye Ticaret Mahkemesi'nin 2019/24 Esas 2019/72 Karar sayılı dosyasına 07/02/2019 tarihinde bildirilmiş olduğu, Ankara 10. Asliye Ticaret Mahkemesi'nin 2019/24 Esas 2019/72 Karar sayılı davacı tarafça işgücü kaybı ve ekonomik geleceğin sarsılmasından kaynaklı olarak açılan davanın 18/01/2019 tarihinde açıldığı, davanın arabuluculuk şartı sağlanmadan açılmış olması nedeniyle 05/02/2019 tarihinde usulden reddine karar verildiği ve davalı sigorta tarafından davacıya 19/02/2019 tarihinde 40.000-TL asıl ve 4.740-TL dava vekalet ücreti olmak üzere toplam 44.740-TL'nin ödenmiş hususu değerlendirildiğinde, ibranamenin düzenlenmesinden itibaren iki yıl geçirilmeden eldeki davanın açıldığı; yine davalı ... AŞ ( ... AŞ) arasında 30/04/2019 tarihli "İbraname, Feragat beyanı ve Sulh Anlaşması"başlıklı belgenin düzenlenmesinden itibaren iki yıl geçmeden eldeki davanın açıldığı; aktüerye bilirkişisi tarafından davalı ... AŞ tarafından 19/02/2019 tarihinde yapılan 40.000-TL ve davalı ...
@@ -123,6 +137,8 @@ Davacı vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayıl�
 
 ## İstanbul BAM 12. HD 2023/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952365700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davanın dava şartı olarak arabuluculuğa tabi olduğu, davacı tarafça 14/09/2022 tarihinde icra takibi başlatılmış olup, itiraz üzerine takip durduğu, davacı tarafça duran takibe yönelik itirazın iptali davası açıldığı, ancak davadan önce bu konuda dava şartı olan arabuluculuğa başvurulmadığı, davacı tarafça icra takibinden önce 18.01.2022 tarihinde dava şartı arabuluculuğa başvurulmuş olup, itirazın iptali davası genel alacağa göre yürümeyeceğinden ve takibe sıkı sıkıya bağlı olduğundan, bu konuda dava şartı arabuluculuğun yerine getirildiğinden bahsedilemeyeceği gerekçesiyle, zorunlu arabuluculuk koşulu yerine getirilmediğinden davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmiştir.
 
 …
@@ -136,6 +152,8 @@ Somut olayda; davacı tarafça dava ve icra takibi öncesinde 18.01.2022 tarihin
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 24/05/2023 Tarih 2022/1070 Esas - 2023/472 Karar sayılı hükmün HMK'nın 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE"Davacı tarafından yatırılan 179 …
 
 ## Kayseri BAM 3. HD 2023/1030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901206600)
 
 Davalı ... vekili cevap dilekçesinde özetle; ... plakalı aracın müvekkili nezdinde ZMMS poliçesi ile sigortalı olduğunu, müvekkilinin sorumluluğunun sigortalı araç sürücüsü kusur oranı ve poliçe limiti ile sınırlı olduğunu, davacı zararlarının ispatı gerektiğini, müvekkili şirket nezdinde sigortalının kusurunun bulunmadığını, kusur oranının tespiti gerektiğini, davacı tarafın oluşan zararlarda müterafik kusurunun olup olmadığının tespiti gerektiğini, davacı vekili tarafından talep edilen manevi tazminatın tutarının fahiş olduğunu, usule ilişkin itirazlarının kabulü ile davanın usulden reddine karar verilmesini talep etmiştir.
 

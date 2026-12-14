@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2021/92 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665925100)
+
 Esas sayılı dosyası üzerinden ferileri hariç ödenen 6.000 TL geçici tazminat miktarının müvekkili aleyhine hükmedilen limitten düşülmesi gerektiğini belirtmiştir. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dosya kapsamından, birleşen davanın davalısı ...'nun maliki davalı ...'ın sürücüsü olduğu ve ZMSS poliçesi bulunmayan ... plakalı araç ile davacının sürücüsü olduğu ... plakalı aracın 13/07/2004 tarihinde kaza yapması neticesinde davacının yaralandığı, davacının kaza nedeniyle %100 oranında maluliyete uğradığı, davacının bu yaralanma nedeniyle asıl ve birleşen davada maddi ve manevi tazminat talebinde bulunduğu, Mahkemece yapılan yargılama sonucunda yukarıda belirtildiği şekilde karar verildiği anlaşılmıştır. KTK'nın 109/1. maddesine göre, motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve her halde kaza gününden başlayarak on yıl içinde zamanaşımına uğrar.
 Dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uzun bir zamanaşımı süresi öngörmüş bulunursa, bu süre, maddi tazminat talepleri için de geçerlidir. 765 sayılı Türk Ceza Kanunu'nun 102/3. maddesine göre, davaya konu trafik kazası sonucu gerçekleşen 455/1. maddesi kapsamındaki fiil için öngörülen ceza dava zamanaşımı süresi ise 5 yıldır. Ancak, Yargıtay 17. Hukuk dairesinin 06/02/2020 tarih ve 2018/4385 Esas-2020/284 Karar sayılı ilamında da belirtildiği üzere; "Bazı hallerde, zararın öğrenilmesi, onun kapsamının değil, varlığının öğrenilmesi anlamındadır, zararın varlığı, niteliği ve esaslı unsurları hakkında bir dava açmaya, o davayı ciddi ve objektif bir şekilde desteklemeye, gerekçelerini göstermeye elverişli yeterli hal ve şartların öğrenilmesi, zararın öğrenilmiş sayılması için yeterlidir.
 
@@ -35,6 +37,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-)Davalı ... vekilinin 
 
 ## Bursa BAM 13. HD 2021/69 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693621200)
+
 Davacı vekili dava dilekçesinde, 27/10/2016 tarihinde davacının oturduğu evin bulunduğu sokak üzerinde, davalı ... sevk ve idaresinde bulunan ve maliki ...'e ait sigorta edeni ... Olan ... plakalı aracın davacıya çarptığını, meydana gelen kaza sonucu davacının basit bir tıbbi müdahale ile giderilemeyecek derecede, kemik kırığının hayati fonksiyonlarını ağır derecede etkileyecek şekilde yaralandığını, meydana gelen zarar için fazlaya ilişkin haklı saklı kalmak kaydıyla şimdilik 2.500,00 TL maddi tazminatın her üç davalıdan müşterek ve müteselsilen tahsilini, davacı ...
 
 …
@@ -46,6 +50,8 @@ Mahkemece; Davacılar vekilinin 31/05/2021 tarihli talebi kapsamında, 03/06/202
 Eldeki davada, trafik kazasından kaynaklanan taksirle yaralamaya neden olmak nedeniyle haksız eyleme dayanıldığına göre, iddia edilen alacağın 6098 Sayılı TBK 117. maddesi gereğince kaza tarihi olan 27/10/2016 tarihinde muaccel hale gelmiştir. Dosya içinde bulunan Bursa Asliye Ceza Mahkemesinin 2017/31 Esas sayılı dosyasında alınan kusura ilişkin adli tıp raporu içeriğinden ve mahkeme dosyasında alınan maluliyete ilişkin alınan adli tıp raporu ve tazminat hesabına ilişkin rapor kapsamından davacıların alacağını yaklaşık da olsa ispat ettiğinin kabulü gerekir.
 
 ## İstanbul BAM 9. HD 2021/51 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632291400)
 
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle maluliyet tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -66,6 +72,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2021/10 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647780500)
+
 Sigorta AŞ.'nin ZMS sigortacısı ve davalı ...'in maliki ve sürücüsü olduğu ... plakalı aracın, 21/02/2012 tarihinde, davacının sürücüsü olduğu ... plakalı motosiklete çarpması nedeniyle meydana gelen trafik kazası neticesinde, davacının yaralandığı, işbu davada, davacının, maluliyet ve bakıcı gideri tazminatı ile manevi tazminat talebinde bulunduğu ve Mahkemece yapılan yargılama sonucunda yukarıda belirtildiği şekilde karar verildiği anlaşılmıştır. Mahkemece karara dayanak yapılan 30/11/2015 tarihli kusur bilirkişi raporunda; kazanın meydana gelmesinde davalı ...'in % 85, davacı sürücü ...'in %15 oranında kusurlu olduğu mütalaa edilmiştir. Raporun yapılan incelemesinde, raporun, kesinleşen ceza dosyasındaki kusur raporlarıyla örtüştüğü, HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, dosya kapsamına uygun, hüküm kurmaya ve denetime elverişli olduğu kanısına varıldığından, davalı vekilinin bu yöne ilişkin istinaf iddia ve itirazı yerinde görülmemiştir.
 Yine karara dayanak yapılan Adli Tıp Kurumu Genel Kurulunun 19/11/2015 tarihli raporunda; davacının yaralanması nedeniyle maluliyet tayinine mahal olmadığı ve iyileşme süresinin kaza tarihinden itibaren 9 aya kadar uzayabileceği oy birliğiyle mütalaa edilmiştir. Rapor, kaza tarihindeki Yönetmeliğe uygun olarak düzenlendiğinden, davalı vekilinin bu yöne ilişkin itirazında isabet bulunmamıştır. 22/05/2017 tarihli tazminat bilirkişi raporunda; davacının 9 aylık geçici iş göremezlik tazminatının 5.511,59 TL ve bakıcı tazminatının 6.988,27 TL olduğu mütalaa edilmiş ve Mahkemece de, davacı vekilinin ıslahı da dikkate alınarak bu miktarların toplamı üzerinden davacı lehine maddi tazminata hükmedilmiştir. Başka bir deyişle davacının bakıcıya muhtaç olduğu ispatlanmadığı halde, ATK Genel Kurulunun raporunda belirtilen 9 aylık iyileşme süresi yönünden hem geçici iş göremezlik tazminatı hem de bakıcı tazminatına hükmedilmiştir.
 
@@ -74,6 +82,8 @@ Yine karara dayanak yapılan Adli Tıp Kurumu Genel Kurulunun 19/11/2015 tarihli
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-)Davalı ... vekilinin istinaf başvurusunun kabulü ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2021/6 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623806100)
 
 Plaka sayılı traktörle çarpması sonucu meydana geldiği; kazada ... plaka sayılı araç sürücüsü ... ile araçta yolcu olarak bulunan ...'in vefat ettiği anlaşılmaktadır. Davacı küçüğe vasi atanmış ise de atamanın TMK m. 419/3 uyarınca yapıldığı ve küçüğün velayet altına alındığı anlaşıldığından davacı küçük için açılan davada herhangi bir eksiklik bulunmamaktıdır. Asıl davanın davacıları ...'in anne ve babası; birleşen davanın davacıları ise ölenler ... ile ...'in müşterek çocukları oldukları ve anne ve babalarının ölümü nedeniyle ayrı ayrı destekten yoksunluk tazminatı talep ettikleri anlaşılmaktadır. Öte yandan davalı ... sigorta müteveffa ...'in sürücüsü olduğu ... plaka sayılı aracın; davalı ... sigorta ise ... Plaka sayılı traktörün ZMM sigortasıcısıdır.
 1-Dosyada bulunan 21/05/2015 tarihli trafik kazası tespit tutanağında, kazanın oluşumunda ... plaka sayılı araç sürücüsü müteveffa ...'in 2918 sayılı KTK'nun 84. maddesinde belirtilen sürücülere ait asli kusurlardan arkadan çarpma ve önlerinde giden araçları güvenli ve yeterli mesafeden izlememe ve araçların hızlarını teknik özelliklerine, görüş, hava ve yol şartlarına göre ayarlamama kurallarını ihlal etmesi nedeniyle asli kusurlu olduğu, diğer traktör ...'in kazanın oluşumunda herhangi bir kusurunun bulunmadığı belirtilmiştir. Ceza mahkemesi dosyasında Bilirkişi ... tarafından düzenlenen 31/05/2015 tarihli raporunda ise olay yeri kaza mahalli bölgesinin incelenmesi neticesi ve aracın çarpma noktasından kaza yerinde bıraktığı izlerden yapmış olduğu tetkikler neticesinde, kazanın oluşumunda ... plakalı hususi oto sürücüsü ...'in asli kusurlardan arkadan çarpma ve önlerinde giden araçları güvenli ve yeterli bir mesafeden izlememe kurallarını ihlal ettiğinden birinci derece kusurlu olduğu, sürücü ...'in kazanın oluşumunda kusurunun bulunmadığı bildirilmiştir.
@@ -90,6 +100,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan İSTANBUL 13. ASLİYE T
 
 ## İstanbul BAM 40. HD 2020/4440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629587100)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -102,6 +114,8 @@ Sigorta AŞ'nin yerleşim yerinin ise İstanbul Anadolu Asliye Ticaret Mahkemesi
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin, yukarıda esas ve karar numarası yazılı ilk derece mahkemesi kararına yönelik istinaf başvurusunun HMK'nin 353/1-b/1'inci maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2020/4438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626694600)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
@@ -117,6 +131,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 40. HD 2020/4408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635131500)
+
 Kazanın meydana geliş şekli, davalı sürücünün %85, davacıların desteği (müteveffa) ...'ın %15 oranında kusurlu olması, tarafların sosyal ve ekonomik durumları ile TBK'nın 56/2. maddesinde düzenlenen manevi tazminat müessesesinin amacı bir bütün olarak değerlendirildiğinde; Mahkemece, davacılar lehine hükmedilen manevi tazminat miktarlarının, manevi tazminat müessesesinin amacına ve hakkaniyet ilkesine uygun düşmediği ve hükmedilen miktarların az olduğu kanısına varıldığından, davacılar vekilinin bu yöne ilişkin istinaf itirazı yerinde görülmüştür. Bu nedenle, kazanın meydana geliş şekli, kusur durumu, tarafların sosyal ve ekonomik durumları, manevi tazminat müessesesinin amacı ve hakkaniyet ilkesi gözetilerek takdiren, müteveffanın eşi ve çocukları olan davacıların her biri için ayrı ayrı 50.000 TL manevi tazminata hükmedilmiştir. B-)Davalılar ... Sigorta AŞ vekili ile ... Ltd. Şti. vekilinin istinaf başvurularının değerlendirilmesi:
 İTÜ öğretim üyeleri tarafından düzenlenen ve Mahkemece karara dayanak yapılan 13/09/2017 tarihli bilirkişi heyet raporunda; dava konusu kazanın meydana gelmesinde, davalı sürücü ...'in %85, davacıların desteği (müteveffa) ...'ın %15 oranında kusurlu oldukları mütalaa edilmiştir. Bilirkişi heyet raporunun, HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, trafik kazası tespit tutanağı, ceza dosyasında bulunan 26/09/2014 tarihli tek kişilik bilirkişi raporu, 09/02/2015 tarihli Adli Tıp Kurumu raporu, ceza mahkemesi kararı ve işbu dosyada aldırılan 31/05/2016 tarihli Adli Tıp Kurumu raporuyla örtüştüğü; dosya kapsamına uygun, denetim ve hüküm kurmaya elverişli olduğu görüldüğünden, davalı ... Sigorta AŞ vekilinin bu yöne ilişkin itirazı kabul edilmemiştir. Mahkemece karara dayanak yapılan 15/01/2018 tarihli bilirkişi raporunda; davacı ...'ın bakiye destekten yoksun kalma tazminatının 211.808,79 TL olduğu mütalaa edilmiştir.
 
@@ -127,6 +143,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-)Davalı ... Ltd. Şti.
 …
 
 ## İstanbul BAM 40. HD 2020/4157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633812800)
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin konularla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan destekten yoksun kalma ve manevi tazminat istemine ilişkindir.
 Keşfe dayalı olarak düzenlenen bilirkişiler kurulu raporunda; kaza tarihinde geçerli olan Kocaeli Büyükşehir Belediyesi Ulaşım Koordinasyon Merkezi (UKOME) kararına göre, D-100 karayolunun İstanbul il sınırı ile batı kavşağı arasında yer alan kesiminde hız sınırının 110 km/s olarak belirlendiğini, bu kararın m2 tipi minibüs araç içinde geçerli olduğunu ilgili kararda belirtildiğini, buna göre ... plaka sayılı araç sürücüsü davalı ...'ın olayda kusurunun bulunmadığı, müteveffa ...'un ise karşıya geçmek için yolun boş olduğunu kontrol etmesi, güvenli biçimde geçebilecek yeterli süre olduğuna karar vererek en kısa yerden karşıya geçmesi, karanlık bir ortamda daha fazla dikkatli olması, gelen araçların geçişine öncelik vermesi gerekirken bu tedbirlere başvurmamak suretiyle Karayolları Trafik Yönetmeliğinin 138/b maddesine aykırı hareket ettiği gerekçesiyle %100 oranında kusurlu olduğu bildirilmiş, dosyanın gönderildiği Adli Tıp Kurumu Trafik İhtisas Dairesinin 12/1/2015 tarihli raporunda davalı sürücü ...'ın; idaresindeki otomobil ile seyir halinde iken yola giren yayaya çarpmasında, olayın oluş yeri ve biçimi itibarıyla alacak bir önlemi bulunmadığını, olaya etken herhangi bir kural

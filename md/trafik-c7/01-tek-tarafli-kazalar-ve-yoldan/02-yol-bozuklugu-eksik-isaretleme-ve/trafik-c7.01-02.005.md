@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2025/728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144102600)
+
 Davacı vekili dava dilekçesinde; 01/11/2019 tarihinde, davalının sigortalısı olan araçta yolcu olarak bulunan müvekkilinin çift taraflı trafik kazasında yaralandığını, kazaya kusuru ile sebebiyet veren aracın kaza tarihi itibariyle zorunlu mali mesuliyet sigortasının davalı şirket tarafından yapıldığını, maluliyet tazminatının ödenmesine ilişkin başvurusunun haksız olarak reddedildiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL geçici iş göremezlik, 100,00 TL bakıcı gideri ve 9.800,00 TL daimi iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; hak düşürücü süre ve zamanaşımının dolduğunu, başvuru dava şartının usulüne uygun olarak yerine getirilmediğini, davayı kabul anlamına gelmemekle birlikte müvekkil şirket sorumluluğunun sigortalısının kusuru ve poliçe limiti ile sınırlı olduğunu, davacının araçtan indikten sonra kazaya uğramış olması nedeni ile sorumluluklarının bulunmadığını, maluliyetin, kusurun ve davacının gerçek gelir durumunun usulüne uygun delillerle ispatlanması gerektiğini, hatır taşıması ve müterafik kusur indirimi yapılması gerektiğini bildirerek, davanın reddini talep etmiştir.
@@ -53,6 +55,8 @@ Davalı tarafa usulüne uygun davetiye tebliğ edildiği ancak davaya cevap veri
 06/06/2024 tarihli tanzim edilen bilirkişi raporu ile; ...... Plakalı Kamyon sürücüsü davalı ...'in; 2918 sayılı Karayolları Trafik Kanunun 57/1-a (Kavşağa yaklaşan sürücüler kavşaktaki şartlara uyacak şekilde yavaşlamak, dikkatli olmak, geçiş hakkı olan araçların önce geçmesine imkan vermek zorundadırlar) ve 47/-c (Trafik işaret levhaları, cihazları ve yer işaretlemeleri ile belirtilen veya gösterilen hususlara, uymak zorundadırlar) maddesi kuralını ihlal ettiği, Karayolları Trafik Kanunun trafik kazalarında sürücü kusurlarının tespiti ve asli kusur sayılan haller başlıklı 84.Maddesin de yer alan asli kusurlardan (h) bendindeki (Kavşaklarada geçiş Önceliğine Uymama )kurallarını ihlal ettiği, kazanın oluşumunda % 75 (9675) kusurlu olduğu; ...... Plakalı Kamyonet Sürücüsü davacı ...'un; 2918 sayılı Karayolları Trafik Kanunun 52/1-a (Kavşaklara yaklaşırken, .... hızlarını" azaltmak zorundadırlar) maddesi kuralını ihlal ettiğini ve kazanın oluşumunda % 25 (2625) kusurlu olduğu ve ...... Plakalı Kamyonette Yolcusu ...'un kazanın oluşumunda her hangi bir kusurunun bulunmadığı, görüş ve kanaatinde olduğunu bildirmekle itiraz yersizdir.
 
 ## İzmir BAM 11. HD 2025/677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137508900)
 
 Dava, işletenin hukuki sorumluluğu ve ZMMS ile İMMS kapsamında maddi ve manevi tazminat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle maddi tazminat davasının feragat nedeniyle reddine, manevi tazminat davasının ise kısmen kabulüne fazlaya ilişkin talebin reddine karar verilmiştir.
 
@@ -88,6 +92,8 @@ Antalya 1. Asliye Ticaret Mahkemesinin... Esas -... Karar sayılı, 07/03/2022 t
 
 ## İstanbul BAM 8. HD 2025/546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136508000)
+
 Bu halde mahkemenin kararını nasıl oluşturduğu net olmayıp karar denetime elverişli değildir. Bu hususlar yukarıda açıklanan ilkelere aykırılık oluşturduğundan doğru görülmemiştir. 2/ 09.02.2021 tarihli heyet raporuna göre olayın cereyan ettiği ... caddesindeki lokal yağlanmanın, anlık bir olumsuz değişiklik olup kilometrelerce uzunluktaki yol ağından sorumlu olan ..., yol ağının her noktasını, her an kontrol etmesinin, dolayısıyla yoldaki yağlanmayı saptayıp tedbir almasının mümkün olmadığı, böyle bir hizmetin davalı idareden beklenemeyeceği, sonuç olarak, davalı ...'nin, dava konusu trafik kazasından dolayı sorumlu sayılmasının, kendisine kusur izafe edilmesinin mümkün olmadığı, davacı motosiklet sürücüsü ...'in etkili kural ihlalinin bulunmadığı, davacı motosiklet yolcusu ... ...'in etkili kural ihlali mevcut olmadığı, davalı ...
 
 A.Ş.'ye trafik sigortalı otomobilin sürücüsü davalı ...'ün hatalı sevk ve idaresinin birinci (asli) derecede ve takdiren %50 (yüzde elli) oranında etkili olduğu, olayın cereyan ettiği yoldaki lokal yağlanmanın birinci (asli) derecede ve davalı sürücü ...'ün hatalı sevk ve idaresi ile eşdeğer derecede eşit oranda %50 (yüzde elli) oranında etkili bulunduğu belirtilmiş olmakla, yerel mahkemece alınan iş bu rapor doğrultusunda davalı... yönünden davanın reddine karar verilmiş ise de, kazanın meydana geldiği yoldaki lokal yağlanmanın kazanın meydana gelmesinde %50 oranında etkili olduğunun dosya kapsamından (Yargıtay denetiminden geçerek kesinleşen ceza dosyasında hükme esas alınan 23.11.2010 tarihli 3 kişilik heyet raporunda, davalı sürücü ...'ün yarı yarıya kusurlu olduğu, taşıt yolu üzerindeki lokal yağlanmanın olayın oluşu üzerinde yarı yarıya etkili olduğu, sürücü ...'in kusursuz olduğu belirtilmiştir) anlaşıldığı, davacı tarafça yol üzerindeki yağlanmanın temizlenmesi ve kazanın meydana geldiği yolun ...'nin sorumluluk alanında olduğu ileri sürülerek hizmet kusuruna dayanılmak suretiyle davalı ... davalı olarak gösterilmesine rağmen ilk derece mahkemesince kaza tarihinde kazanın
@@ -116,6 +122,8 @@ Davalı vekillerinin istinaf başvurusunun açıklanan sebeplerle KABULÜ ile Ye
 
 ## İstanbul BAM 12. HD 2025/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128848100)
+
 Aracın periyodik bakım ve yağ değişimleri yetkili serviste yapılmış olup, yetkili serviste yapılmadığı anlaşılan son yağ değişiminin özel serviste yapıldığına yönelik olarak da davacı tarafça fatura ve iş emri sunulmuştur. Bu tespitlere göre davacının aracındaki ayıp, üretimden kaynaklanan gizli ayıp niteliğindedir. Davalı... ise aracın satıcısı değil onarımı yapan yetkili servistir. Dava konusu onarım bedelinin tahsil edildiği ilk arızada davalı tarafından turbo değişimi yapılmıştır. Bu durumda ilk değişimi yapılan turbo ünitesinin üretim kaynaklı gizli ayıplı olduğu tespit edildiğine göre, aracın onarımını yapan davalı... şirketinin hizmet kusurundan veya ayıplı hizmetinden söz edilemez. ... edilen ilk turbo ünitesinin arızalı çıkması sonucunda ikinci değişim işlemi de bu davalı tarafından ücretsiz olarak gerçekleştirilmiştir. Arızanın kullanım hatası kaynaklı olduğu varsayımında da yine davalı ...'nun ayıplı hizmetinden söz edilemeyecektir. Bu durumda davalı ...'nun dava konusu onarım bedeli ile ikame araç bedelinden sorumlu tutulması mümkün olmadığından, bu davalı aleyhine açılan davanın reddine karar verilmesi gerekirken kabulüne karar verilmesi doğru olmamıştır.
 
 …
@@ -123,6 +131,8 @@ Aracın periyodik bakım ve yağ değişimleri yetkili serviste yapılmış olup
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davalılar vekillerinin istinaf başvurusunun kabulüne; İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 13/01/2022 Tarih 2018/1451 Esas - 2022/15 Karar sayılı kararının HMK.'nın 353(1)b-2 gereği KALDIRILMASINA;"Davanın davalı ... yönünden zamanaşımı nedeniyle reddine …
 
 ## İzmir BAM 11. HD 2025/224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126635800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, her ne kadar davacı tarafça davalı şirket sürücüsünün alkollü olması sebebi ile kazaya sebebiyet verdiği belirtilerek dava dışı şahıslara ödenen hasar bedeli ve tazminatın ödenmesi talebinde bulunulmuş ise de, davalı şirkete ait aracın karıştığı kazanın münhasıran sürücünün alkollü araç kullanması sebebi ile meydana geldiğinin davacı tarafça ispatlanamadığı ve sadece sürücünün alkollü olması üçüncü şahıslara ödenen hasar bedeli ve tazminatların sigortalıya rücu için yeterli olmaması gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -141,6 +151,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 8. HD 2025/202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122198100)
+
 16/07/2016 tarihli trafik kazası tespit tutanağında; trafik kazasının oluşumunda, dikkatli ve tedbirli davranmayan ve trafik kurallarına riayet etmeyen ... plakalı sayılı araç sürücüsünün KTK'nın 52/1-b maddesi hükmü kapsamında kusurlu olduğu, 12/04/2019 tarihli bilirkişi kurulu raporunda; kazanın oluşumuna, merkep ölüsünün % 100 etkili olduğu, sürücüye atfedilebilecek kusur bulunmadığı,22/08/2019 tarihli bilirkişi kurulu raporunda; trafik kazasının oluşumuna merkep ölüsünün % 100 etkili olduğu, sürücünün kusurunun bulunmadığı, Karayolları Genel Müdürlüğü'nün etkili her hangi bir denetim ve gözetim eksikliğinin bulunmadığı, 02/01/2020 tarihli bilirkişi raporunda; trafik kazasının oluşumunda ... plakalı sayılı araç sürücüsünün KTK'nın 47.d, 52/1-b, 63 ve 64.maddeleri kapsamında % 100 kusurlu olduğu, 17/12/2018 tarihli Adli Tıp Kurumu Trafik İhtisas Dairesi'nin raporunda; trafik kazasının oluşumunda ölü merkebin % 100 etkili olduğu, sürücüye atfedilebilecek bir kusur bulunmadığı yönünde görüş bildirildiği anlaşılmıştır.
 (1)Öncelikle belirtilmelidir ki; dava konusu uyuşmazlık, davalının hizmet kusuru bulunduğu iddiasına dayanmakta olup, Dairemizce de benimsenen Uyuşmazlık Mahkemesi kararları ve güncel Yargıtay içtihatları gereğince idarenin hizmet kusuruna dayalı uyuşmazlıklarda adli yargının görevli bulunması nedeniyle, davalı vekilinin idari yargı yerlerinin görevli olduğu yönündeki istinaf başvurusunun yerinde olmadığı, reddine karar verilmesi gerektiği sonucuna varılmıştır. (-bkz.UYM’nin 11/04/2016 tarihli ve 2016/163-210 E-K sayılı;
 
@@ -149,6 +161,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 3.Asliye Ticaret Mahkemesi'nin 09/07/2021 tarih ve 2021/375 Esas, 2021/450 Karar sayılı kararına karşı; yukarıda (1) no lu maddede açıklanan hususlarda davacı ve davalı vekilinin istinaf başvurularının HMK'nın 353/1-b/1.maddesi hükmü gereğince ayrı ayrı esastan reddine …
 
 ## Ankara BAM 21. HD 2025/123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123560200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin düşen görevi yerine getirerek rögar kapaklarının düzenli bir şekilde kontrolünü sağladığını, söz konusu yerde rastlanılan bir arıza kaydının olmadığını, kırılmadan veya çalınmadan dolayı herhangi bir baca kapağı değiştirme işlemi yapılmadığını, kazadan dolayı olay günü bölge şube müdürlüğüne herhangi bir ihbarda bulunulmadığını, müvekkilini ilgilendiren böyle bir kazada personelin imzasının bulunduğu bir tutanağın olmadığını, söz konusu rögar kapağının idareye ait olup olmadığının da belirsiz olduğunu belirterek davanın reddini istemiştir.
 

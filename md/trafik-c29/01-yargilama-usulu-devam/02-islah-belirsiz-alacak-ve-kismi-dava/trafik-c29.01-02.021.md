@@ -21,12 +21,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2019/3458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536681200)
+
 Bu durumda dosya kapsamı ve hükme esas alınan bilirkişi raporuna göre davaya konu kazanın sırf araca fazla yolcu alınması nedeni gerçekleşmediği, sigortalı araç sürücüsünün trafik kazasının gerçekleşmesine neden olan başka kural ihlalleri de bulunduğu anlaşıldığına göre davacının aracında oluşan hasarın poliçe kapsamında değerlendirilmesinde bir isabetsizlik bulunmadığından davalı vekilinin bu bende ilişkin istinaf talebinin reddine karar verilmesi gerektiği kanaatine varılmıştır.Ancak İlk Derece Mahkemesi tarafından davacının delil olarak sunduğu 3 ayrı fatura esas alınarak değiştiği belirtilen parçaların kaza ile uyumlu olup olmadığı (kaza ile illiyet bağı bulunup bulunmadığı) faturalarda yazılı parça ve işçilik bedellerinin piyasa rayiçlerine uygun olup olmadığı konularında denetlenmekle yapacak şekilde değerlendirme içeren bilirkişi raporu aldırılarak ve dava dilekçesindeki talep ile bağlı olunarak karar verilmesi gerekirken ekspertiz raporuna göre değerlendirilme yapılan bilirkişi raporuna göre karar verilmesi doğru olmamıştır.Kabule göre de davacı tarafından 11/06/2016 tarihli 1.029,42 TL bedelli ıslahının sadece hasar bedeli üzerinden yapıldığı, davacının dava dilekçesi ile
 11.500,53 TL ve 840,05 TL olmak üzere toplam 12.340,58 TL hasar tazminatı talep ettiği, bu doğrultuda ıslah ile toplam hasar talebinin 13.370,00 TL olmasına rağmen mahkemece hasar tazminatı yönünden talepten fazlasına karar verilmesi, dava dilekçesi ile talep edilen 1.180,00 TL araç kiralama bedeli hakkında karar verilmemiş olması da usul ve yasaya aykırıdır.Açıklanan nedenlerle davalı vekilinin istinaf başvurusunun HMK'nın 353/1-a-6 maddesi gereğince kabulüne karar verilmiştir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜNE, yukarıda esas ve karar numarası belirterek İlk Derece Mahkemesi kararının HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2019/519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513690700)
 
 Davacı...vekili başvuru dilekçesinde özetle; 10/09/2015 tarihinde meydana gelen trafik kazasında, ... plakalı araçta yolcu olarak bulunan ...'ın vefat ettiğini, davacıların bu vefat nedeniyle çocukları ...ın desteğinden yoksun kaldıklarını, olayla ilgili Doğanşehir Asliye Ceza Mahkemesi'nin 2015/400 Esas - 2015/483 Karar sayılı kararıyla sanık...sürücünün mahkumiyetine karar verildiğini, tek taraflı kazaya karışan ... plakalı aracın çalıntı olduğu gerekçe gösterilerek tazminat taleplerinin davalı...tarafça reddedildiğini iddia ederek, fazlaya ilişkin haklarının saklı tutulması koşuluyla, 40.100,00 TL destekten yoksun kalma tazminatının ilk hasar ihbarının yapıldığı tarihten 8 gün sonrasından başlayacak avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -40,6 +44,8 @@ Bu minavalde, Dairemizce aldırılan 01/02/2019 tarihli bilirkişi ek raporuna g
 Başka bir deyişle, davacı...baba ... için Dairemizce aldırılan bilirkişi ek raporunda tespit edilen 54.828,00 TL, davacı...anne ... için ise İtiraz Hakem Heyeti kararına dayanak oluşturulan ve davacı...tarafça ıslah edilen 72.825,00 TL üzerinden %20 müterafik kusur ve %20 hatır taşıması indirimi uygulanarak davacıların başvurularının kabulüne karar verilmesi gerekmektedir.
 
 ## İstanbul BAM 8. HD 2018/1377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454877900)
 
 Mahkemece, iddia, savunma, toplanan deliller, bilirkişi raporu ve tüm dosya kapsamı değerlendirilerek; 15/01/2015 tarihinde meydana gelen çift taraflı trafik kazasının oluşumunda davalı sigorta şirketi nezdinde sigortalı bulunan ... plakalı araç sürücüsünün %75 oranında davacı sigorta şirketi nezdinde kasko sigortalı bulunan ... plaka sayılı araç sürücüsünün de %25 oranında kusurlu olduğu, kasko sigortalı araçta meydana gelen hasar bedelinin 10.838,00-TL bulunduğu, kusur oranları gözetildiğinde davalı sigorta şirketinin 8.128,44-TL bedelle sorumlu olduğu, faizin de temerrüt tarihinden başlatılması gerektiği görüşünden hareketle; "Davanın kısmen kabulü ile, 8.128,44 TL maddi tazminatın 01/07/2015 temerrüt tarihinden itibaren yasal faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine, fazlaya ilişkin istemin reddine, " karar verilmiştir.
 
@@ -58,6 +64,8 @@ Usul ve esas yönünden hukuka uygun olan ve başlıkta yazılı bulunan mahkeme
 
 ## İstanbul BAM 9. HD 2018/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401191600)
+
 Başvuru sahiplerince, olay tarihi olan 22/09/2013 tarihinde ... plakalı motosiklette sürücü olarak bulunan eş ve babaları...'in vefat etmesi ve aracın zorunlu mali mesuliyet sigortasının bulunmaması nedeniyle Güvence Hesabı'ndan ıslah dilekçesi ile yükseltilerek, eş ... için 3.803,10 TL, evlat ... için 3.025,10 TL, evlat ... 42.104,34 TL olmak üzere toplam 48.932,54 TL destekten yoksun kalma tazminatı talep ve dava olunmuştur.
 
 …
@@ -65,6 +73,8 @@ Başvuru sahiplerince, olay tarihi olan 22/09/2013 tarihinde ... plakalı motosi
 Davalı tarafın istinaf başvurusunun davacı ... açısından KABULÜ ile istinaf istemine konu Sigorta Tahkim Komisyonunun yukarıda belirtilen kararının HMK'nın 353/1-a/6.maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400520700)
 
 Davalı ... şirketi vekili cevap dilekçesinde; dava konusu kaza nedeniyle davacı tarafa 26/11/2015 tarihinde 1.239,00 TL hasar bedeli ödendiğini, davacının, aracını yasak yerde park ettiğini, kaza tutanağındaki kusur oranını kabul etmediklerini, davacının talebinin poliçedeki "Aşkın Zarar" maddesine dayandığını belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -82,6 +92,8 @@ Bursa 2. Asliye Ticaret Mahkemesi'nin 17/03/2017 Tarih 2015/1566 Esas ve 2017/37
 
 ## İstanbul BAM 9. HD 2018/421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397602600)
+
 Olay tarihinde, ... plaka sayılı minibüs ile ... plaka sayılı komyonetin çarpışmasıyla meydana gelen çift taraflı kaza sonrasında minibüs yolcusu ...'ın %10 oranında daimi sakat kalması ve zararın tamamından her iki aracın işleteni, sürücüsü ve sigorta şirketleri müşterek ve müteselsilen sorumlu olmaları nedeniyle karşı taraf aracının zorunlu mali sorumluluk sigortasından 10.100,00 TL (ıslah ile 55.002,21 TL) tazminat talep edilmiştir.
 
 …
@@ -89,6 +101,8 @@ Olay tarihinde, ... plaka sayılı minibüs ile ... plaka sayılı komyonetin ç
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2018/415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397608900)
 
 Olay tarihinde, davalılar ... Ve ...'ne zorunlu trafik sigortalı olan ... plakalı otobüsün karıştığı trafik kazasında, araçta yolcu konumunda bulunan ...'ın malul kalması nedeniyle 40.050,00 TL(ıslahla 53.964,15 TL) sakatlık tazminatının temerrüt tarihinden itibaren avans faiziyle birlikte sigorta şirketlerinden tazminini talep etmiştir.
 

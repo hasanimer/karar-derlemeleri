@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195584300)
+
 Buna göre, davacı işleten yönünden rücu hakkı kendi yükümlülüğünü tam olarak yerine getirdiği (hak sahiplerine ödemenin yapıldığı) tarihte doğmakta olup zamanaşımı da bu tarihte işlemeye başlayacaktır. TBK 154. maddesi zamanaşımının kesilmesi durumlarını belirtmiş, ikinci maddede gibi alacaklı dava veya defi yoluyla mahkemeye veya hakeme başvurmuşsa, icra takibinde bulunmuşsa zamanaşımının kesileceğini hüküm altına almıştır. TBK'nın 156. maddesine göre zamanaşımının kesilmesi ile yeni bir süre işlemeye başlar. Bu durumda davacı sigorta şirketi tarafından ödeme tarihinden itibaren iki yıllık süre içinde icra takibi başlatıldığına göre zamanaşımı süresi dolmamıştır.KTK'nın 109/3.maddesinde düzenlenen ceza (uzamış) zamanaşımı, sadece KTK'nın 109/2. maddesi gereğince motorlu araç kazalarından doğan maddi zararların haksız fiil sorumlularından tazmini talebi ile açılan davalar için öngörülmüştür.
 Oysa eldeki dava, haksız fiil faili aleyhine açılan bir tazminat davası olmayıp ... poliçesine dayalı olarak işleten tarafından sigorta şirketi aleyhine açılmış olduğundan KTK'nın 109/3. maddesindeki zamanaşımı hükmünün olaya uygulanması olanağı bulunmamaktadır.Bu nedenle, her ne kadar İlk Derece Mahkemesince somut olaya zamanaşımı bakımından uygulanması gereken 2918 sayılı KTK'nın 109/4. maddesi yerine KTK 109/3 maddesine göre değerlendirme yapılarak zamanaşımı nedeniyle davanın reddine karar verilmiş olması doğru olmamıştır..." gerekçesiyle kararın kaldırılmasına karar verilmiştir.Somut olayda, davacı işleten tarafından Sosyal Güvenlik Kurumu tarafından Bakırköy 31. İş Mahkemesinde 2013/222 Esas numaralı dosyası ile tahsiline karar verilen ilamın ... tarafından Bakırköy 15. icra Müdürlüğünün ... sayılı dosyası ile ilamlı icra takibi başlatıldığını ve tüm alacak miktarı faiz ve fer'ileri ile birlikte 115.626,10 TL olarak 16.12.2013 tarihinde ödeme yapıldığı, davalı aleyhine 16/04/2015 tarihinde 9. İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi başlatmıştır.Rücu davaları; gerçek zararının giderilmesi amacına yönelik olup, zenginleşmeye bir vesile teşkil etmemelidir.
 
@@ -33,6 +35,8 @@ Dolayısıyla zarar sorumlusundan halefiyet ilkelerine dayalı olarak talepte bu
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198097900)
 
 Davalı vekili cevap dilekçesinde; 29/04/2021 kaza tarihinden 2 yıl geçmiş olmakla talebin zamanaşımına uğradığını, davacının zamanaşımı konusundaki ilamsız takip dayanağı mesnetsiz olup taleplerinin reddi gerektiğini, davacı tarafça tespit edilen tazminatın fahiş olduğunu, davacının gerçek zararının tespitinin gerektiğini, davalı şirketin söz konusu zarardan poliçe teminat limitleri dahilince sorumlu olduğunu, davayı kabul manasında olmamak üzere, faizin dava tarihinden itibaren yasal faiz olması gerektiğini bildirerek, davacının taleplerinin reddine karar verilmesini talep etmiştir.
 
@@ -49,6 +53,8 @@ Dosya kapsamındaki bilgi ve belgelerden; davada zamanaşımının söz konusu o
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194801800)
 
 Davalı... A.Ş.
 
@@ -67,6 +73,8 @@ Somut olayda, davacı sigorta şirketi tarafından, sigortalısının trafik kaz
 
 ## Adana BAM 3. HD 2026/180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188240000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile; 57.556,55 TL tazminatın .... tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsil edilerek davacıya ödenmesine karar verilmiştir.
 
 …
@@ -78,6 +86,8 @@ Dava, trafik kazası nedeni ile meydana gelen yaralanmadan kaynaklı maddi tazmi
 2918 sayılı yasanın 109/2 maddesi gereğince, meydana gelen kaza sırasında davacının yaralandığı, dava dışı 3. Kişinin ise vefat etmiş olduğu anlaşılmakla olayda ceza zaman aşımı dikkate alınacaktır. Bu durumda 5237 Sayılı Türk Ceza Kanunun 85 ve 66/1-d maddeleri nazara alındığında 15 yıllık zaman aşımı süresi dikkate alınmalıdır. 2918 sayılı sayanın 109/2 maddesi ve 5237 sayılı sayanın 89 ve 66 maddeleri birlikte değerlendirildiğinde desteğin ölümüne neden olan kazanın .... gününde meydana geldiği, eldeki davanın ise .... tarihinde 15 yıllık zaman aşımı süresi dolmadan açılmış olduğu anlaşılmakla davalı vekilinin bu yöndeki istinaf başvurusunun reddi gerekmiştir.
 
 ## İstanbul BAM 8. HD 2026/101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189791400)
 
 Ancak, tazminat ceza kanunlarının daha uzun bir zamanaşımını öngördüğü cezayı gerektiren bir fiilden doğmuşsa, bu zamanaşımı uygulanır." denilerek mülga 818 sayılı BK'nın 60. maddesinde olduğu gibi üç türlü zamanaşımı süresi öngörülmüştür.6098 Sayılı TBK'nın 72/1. (BK'nın 60/1.) maddesi, özellikle zamanaşımının başlangıç anını belirleyen bir düzenlemedir. Bu düzenlemeye göre tazminat istemi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten itibaren iki yılın geçmesiyle zamanaşımına uğrar. Burada, uygulamada "kısa süreli zamanaşımı" olarak adlandırılan süre söz konusu olup, sürenin başlangıcı sübjektif bir koşula bağlanmıştır. Çünkü, sürenin başlaması zarar görenin zararı ve tazminat sorumlusu kişiyi öğrenmesi gibi sübjektif bir koşulun gerçekleşmesi ile mümkündür.Mutlak nitelikteki "uzun süreli zamanaşımı"nın başlangıç tarihi ise zarar verici eylemin gerçekleştiği tarihtir. Buna göre, tazminat istemi her halde eylemin gerçekleştiği tarihten itibaren on yılın geçmesi ile zamanaşımına uğrar. Burada on yıllık sürenin başlangıç anı, zarar verici eylemin gerçekleştiği tarih gibi objektif bir koşula bağlanmıştır.
 Olağan zamanaşımı süresi iki yıllık olan kısa zamanaşımı süresidir. Yani zarar ve zararın sorumlusu olan kişi öğrenildiği takdirde davanın kısa zamanaşımı süresi içerisinde açılması gerekir. Ve bu iki yıllık zamanaşımı süresi on yıllık süre ile sınırlıdır. Bu nedenle zarar veren eylemin işlenmesinden itibaren on yıl geçtikten sonra zarar ve zararı veren kişi öğrenilmi olsa bile tazminat istemi, zamanaşımı def'î ile karşılaştığında reddedilir(Yargıtay Hukuk Genel Kurulu 20/12/2017 tarih ve 2017/3-2786 E., 2017/2016 K. Sayılı kararı).TBK'nın 72/1. (BK'nın 60/2.) maddesinde düzenlenen üçüncü süre ise "ceza zamanaşımı süresi"dir. Zarara neden olan eylem, aynı zamanda ceza kanunları uyarınca suç teşkil eden bir eylem oluşturuyor ve bu eylem için ceza kanunlarının öngördüğü zamanaşımı süresi daha uzun bir süre ise bu takdirde uygulanacak olan zamanaşımı süresi, o suçun bağlı olduğu ceza zamanaşımı süresidir.
@@ -102,6 +112,8 @@ Davalı vekili cevap dilekçesinde özetle; davacının talebinin zamanaşımın
 Açıklanan ilkeler ışığında somut olay incelenecek olursa; dava konusu trafik kazasında davacı ... yaralanmış olup, yaralama fiili bu anlamda cezayı gerektiren bir fiil niteliğindedir. Buna göre taksirle yaralama suçu olay tarihinde yürürlükte bulunan 5237 sayılı TCK’nın 89/1. maddesi kapsamındadır ve dava zamanaşımı süresi 5237 sayılı TCK’nun 66/e maddesi uyarınca 8 yıldır. Olayın gerçekleşme (08/10/2016) ve eldeki Ek Dava (09/04/2025) tarihine göre, 8 yıl 6 aylık süre geçtiği, davada TBK'nın 72/1.maddesi, 1.cümlede düzenlenen 2 yıllık zamanaşımı süresinin ve 2.cümlede düzenlenen ceza zamanaşımının dolduğu, davalı tarafça süresinde sunulan cevap dilekçesinde zamanaşımı definin ileri sürüldüğü, somut olayda TBK'nın 158.maddesinin uygulanmasına da yer olmadığı, kaldı ki TBK'nın 158.maddesinde ön görülen 60 günlük sürenin de geçirildiği, davanın zamanaşımı nedeniyle reddine karar verilmesi gerekirken, kabulü yönünden verilen kararın yerinde olmadığı anlaşıldığından, itirazın kabulü gerekmiştir.
 
 ## Adana BAM 3. HD 2025/2806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184136900)
 
 Davalı ...
 
@@ -137,6 +149,8 @@ Somut olayda, maddi tazminat için KTK 109 maddesi uyarınca uygulanacak zaman a
 
 ## İstanbul BAM 9. HD 2025/2250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185036500)
+
 Dava yaralamalı trafik kazası nedeni ile sürekli iş göremezlik, geçici iş görmezlik, geçici bakıcı gideri, tedavi gideri tazminatına ilişkindir.
 
 …
@@ -149,6 +163,8 @@ Durma süresi olan 95 günün, zamanaşımın son günü olan 07/07/2024 tarihin
 Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2025/2204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172583100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın zamanaşımı nedeniyle reddine karar verilmiştir.
 
@@ -165,6 +181,8 @@ Bu durumda mahkemece davalının zamanaşımı itirazı reddedilerek davanın es
 .... Asliye Ticaret Mahkemesinin 21/03/2024 tarih ve 2024/97 Esas, 2024/353 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2025/2190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190088600)
 
 İlk satış itibariyle bu davalı tarafından satışa konu araç bakımından 2 yıllık garanti verilmiştir. Bu durumda garanti veren sıfatıyla davalı ... de davacı karşısında ayıba karşı tekeffül yükümlülüğünden dolayı satıcı ile birlikte müteselsilen sorumludur. Bu nedenle davalı vekilinin husumete yönelik istinaf nedeni yerinde değildir.Davalı ... tarafından süresinde zamanaşımı defi ileri sürülmüştür. TBK'nın 231. maddesi hükmüne göre; satıcı daha uzun bir süre için üstlenmiş olmadıkça, satılanın ayıbından doğan sorumluluğa ilişkin her dava, satılandaki ayıp daha sonra ortaya çıksa bile, satılanın alıcıya devrinden başlayarak iki yıl geçmekle zamanaşımına uğrar. Alıcının satılanın kendisine devrinden başlayarak iki yıl içinde bildirdiği ayıptan doğan defi hakkı, bu sürenin geçmiş olmasıyla ortadan kalkmaz. Satıcı satılanı ayıplı olarak devretmekte ağır kusurlu ise iki yıllık zamanaşımı süresinden yararlanamaz. Satıcı tarafından daha uzun süreli garanti verilmiş ise, zamanaşımı süresinin garanti süresinin sonuna kadar uzayacağı ve bu sürenin sonuna kadar dava açılabileceği de Yargıtay içtihatları ile kabul edilmiştir.
 Aracın davacıya satış ve teslimi 17.03.2016 tarihinde gerçekleştirilmiş olup, işbu dava ise 2 yıllık zamanaşımı süresinden sonra 10.08.2018 tarihinde açılmıştır. Davalı ... tarafından verilen garanti süresi de satıştan itibaren 2 yıl olup bu süre dava tarihinden önce dolmuştur. Mahkemece alınan son bilirkişi raporunda dava konusu araçtaki ayıbın davalının ağır kusuru ile davacıdan gizlendiğinin kabulünün gerektiği bildirilmiş, mahkemece de davalıların ağır kusurlu olduğu kabul edilerek davalının zamanaşımı definin reddine karar verilmiştir. Ancak bilirkişi raporunda, araç sol ön kapı üzerindeki boyanın robotik ortamda yapılmış fabrikasyon boya olduğu, kapının karoseri bakımından da orijinal olduğu, ancak civata ve menteşelerde önceden sök tak yapıldığına dair ufak izler tespit edildiği, bu nedenle kapının üretim esnasında araç üzerinden sökülerek tekrar orijinal boyalı bir kapı parçasının yeniden takıldığı kanaatine varıldığı bildirilmiştir.
@@ -183,6 +201,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2025/2067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187040500)
+
 Dava, satıma konu aracın gizli ayıplı olduğundan bahisle misli ile değiştirilmesi talebine ilişkindir.
 
 …
@@ -196,6 +216,8 @@ aykırı olmadığı, davalılarca, aracın değer kaybına sebep olabilecek şe
 Davalıların istinaf başvurularının 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2025/2024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178565200)
 
 Davacı vekili dava dilekçesinde; 01/08/2013 tarihinde müvekkili şirket çalışanı ... sevk ve idaresinde bulunan müvekkili şirkete ait 34 ... 0745 plakalı araç ile dava dışı ... tarafından kullanılan 06 ... 1387 plakalı araç arasında trafik kazası meydana geldiğini, 06 ...
 

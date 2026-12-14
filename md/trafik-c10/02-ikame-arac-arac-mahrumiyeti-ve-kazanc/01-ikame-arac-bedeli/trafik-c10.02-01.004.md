@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2026/334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197687400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili firmanın ...'den 18 Adet ...marka Kamyonet (BA Kamyonet), Kamyonet (Kapalı kasa), Kamyonet .......Adet ... .......marka Kamyonet (..........) ve Kamyonet ..........modellerini satın aldığını, günlük kullanım sırasında yaşanan problemlerden ötürü garanti kapsamında kendi servisine götürüldüğünü, herhangi bir başka serviste araçlara işlem yapılmadığını, söz konusu araçlarda yaşanan üretim kaynaklı arızaların giderilmesi için davalılar tarafından davacıya, araçların üretimlerinin durduğunun bu sebeple yedek parça üretimlerinin de yapılmadığının, değişmesi gereken parçanın yerine muadil bir parça taktıklarının ve kendileri tarafından garanti kapsamında olduğunun bildirildiğini, teslim tarihinde malın ayıplı olduğu davacı müvekkili tarafından tespit edilemediğini ve tespit edebilmesinin beklenemeyeceğini, müvekkilinin tüm gizli ayıplı malları, faaliyette bulunduğu işinin aksamaması için ve üretimi duran aracın yedek parçasının da üretilmemesi sebebiyle meydana gelen muadil yedek parça değişimini onaylayarak tüm iyi niyetiyle araçların tamir edilmesini istediğini ve davalı yetkili servisi tarafından 1 ay süre ile tamir edildiğini, ancak
 kısa bir zaman sonra araçların yeniden arıza verdiğini ve tekrar davacı tarafından davalı yetkili servise gönderildiğini, garanti süresinde aracında ortaya çıkan üretim kaynaklı arıza nedeniyle aracın onarımını talep eden davacı müvekkilinin sözleşmenin devam etmesi yönünde iyi niyetli bir irade göstermiş olduğunu, ancak tamiri yetkili servis tarafından yapıldığı halde onarımın başarısız olduğunu, araçtaki gizli ayıbın giderilmesinin yetkili servis tarafından dahi mümkün olmaması ve yine davacı adına aynen ifa talebinin yerine getirilmemesi sonucunda davacı müvekkilinin başka bir çaresi kalmadığını ve sözleşmeden dönerek ödediği bedelin iadesini ve yaptığı masrafları talep etme zarureti doğduğunu iddia ederek, araçların gizli ayıbın giderilmesinin mümkün olmaması ve yine aynen ifa talebinin yerine getirilmemesi sonucunda sözleşmeden dönerek ödenen bedelin iadesine ve 1000,00-TL. maddi tazminatın dava tarihinden itibaren işleyecek faiziyle birlikte, yargılama giderleri ve vekalet ücretinin davalı şirketlerden müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.Davacı vekili tarafından 05/07/2021 tarihinde sunulan ıslah dilekçesinde özetle;
 Araçlardaki ayıptan dolayı oluşan zararın tazmini için 1000,00-TL olan bedel indirimi taleplerini 410.767,81 TL'ye çıkartılarak bu bedelin işletilecek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
@@ -62,6 +64,8 @@ Davalı ... ile davalı ...'in tüm istinaf nedenleri yerinde görülmediğinden
 
 ## İzmir BAM 4. HD 2025/2379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183001100) ⚠ Bedesten künyesindeki karar tarihi (15.12.2025) metindeki hüküm tarihiyle (16.12.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafın İzmir 22. İcra Müdürlüğü'nün 2019/1759 E.
 
 …
@@ -84,6 +88,8 @@ Bu nedenle, Mahkemece aracın Sigorta Bilgi Gözetim Merkezi kayıtları ve geç
 
 ## İstanbul BAM 8. HD 2025/2016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185031700)
+
 Davacı vekili Asliye Hukuk Mahkemesi'ne hitaben sunduğu dava dilekçesinde özetle; davalı şirketin maliki, diğer davalının da sürücüsü bulunduğu ... plaka sayılı kamyonet ile vekil edeni şirkete ait ... plaka sayılı ambulansın çarpışması neticesinde meydana gelen ve maddi hasarla sonuçlanan 14/06/2016 günlü trafik kazasının oluşumunda, davalı araç sürücüsü ... ...'nin tam kusurlu olduğunu, müvekkilinin söz konusu kazada hasarlanan aracı nedeniyle oluşan maddi zararlarının karşılanması amacıyla davalı tarafa ait aracın ZMM sigortacısı bulunan ...
 
 …
@@ -96,6 +102,8 @@ müteselsilen tahsili ile davacı tarafa ödenmesine karar verilmiştir.Karara k
 1/... Anadolu 8. Asliye Ticaret Mahkemesi'nin 09/11/2021, 2020/200 Esas 2021/832 Karar sayılı kararına yönelik olarak davalılar vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2025/1941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181396100)
 
 Davacı vekili; ... tarihinde saat 12.00 sıralarında ... yakınında müvekkili ...'ın kullandığı ve ...'ın arka koltukta oturur vaziyette içinde bulunduğu ... plakalı araçla seyir halinde orta şeritte giderken sol şeritte seyir halinde ilerleyen ...'nun kullandığı, ... AŞ.'ye ait olan...plakalı çekici vasfında olan aracın, müvekkillerinin bulunduğu araca sol arka taraftan çarpması sonucu davaya konu trafik kazasının gerçekleştiğini, müvekkili ...'ın, ... plakalı çekici vasfında olan aracın kendisine çarpmasıyla birlikte direksiyon hakimiyetini kaybettiğini, bu sebeple aracının ağır hasar gördüğünü, Kayseri 9.
 
@@ -123,6 +131,8 @@ Yukarıda izah edilen sebeplerle ilk derece mahkemesi kararında davanın esası
 
 ## İstanbul BAM 12. HD 2025/1895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180941600)
+
 Mahkemece; ihtiyati tedbir talebinin dava konusu hakkında verilebileceğini, talebe konu araç tahsisin ise dava konusu olmadığını ve yaklaşık ispat koşulunun sağlanmadığı gerekçesiyle ihtiyati tedbir talebinin reddine karar verilmiştir.
 
 Dava; TBK nın 227. maddesine dayalı ayıplı araç satımı nedeniyle seçimlik haklarının kullanılmasına ilişkindir. Davacı yargılama süresince ikame araç tahsisi istemektedir. Davacı talebi davanın konusunu teşkil etmediği gibi davanın niteliğine uygun düşmediğinden ihtiyati tedbir isteminin reddine ilişkin ara kararda isabetsizlik olmadığından, ihtiyati tedbir talep eden davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -132,6 +142,8 @@ Dava; TBK nın 227. maddesine dayalı ayıplı araç satımı nedeniyle seçimli
 İhtiyati tedbir talep eden davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/1843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180732400)
 
 Davacı vekili dava dilekçesi ile; müvekkili şirketin maliki olduğu ... plaka sayılı aracın, diğer davalıların maliki ve sürücüsü olduğu ... plaka sayılı aracın 04/09/2019 tarihinde arkadan çarpması ile hasara uğradığını, araçta 36.652,36-TL hasar ve 44.270,00-TL değer kaybı oluştuğunun belirlendiğini, dava dışı trafik sigortacısı tarafından değer kaybına ilişkin olarak 2.350,00-TL ödemede bulunulduğunu, ruhsat sahibi olarak davalı şirketin müvekkilinin zararından sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile (kısmi dava) 5.400,00-TL değer kaybı zararının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiş, yargılama aşamasında sunduğu 31/05/2021 tarihli dilekçesi ile; tazminat taleplerini 37.650,00-TL'ye artırdıklarını bildirmiştir.Davalı ...
 
@@ -146,6 +158,8 @@ Oto Kiralama...şirketinin işletenlik sıfatının bulunmadığı göz önüne 
 
 ## İzmir BAM 11. HD 2025/1774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183155900)
+
 Dava, trafik kazasından kaynaklı bakiye değer kaybı ve araç mahrumiyet zararı talebine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -157,6 +171,8 @@ Ne var ki, ilk derece mahkemesi gerekçesinde de işaret edildiği üzere, davac
 Davalı ... A.Ş. vekilinin istinaf başvurusunun KABULÜ ile İzmir 5. Asliye Ticaret Mahkemesinin 24.11.2022 tarih 2021/438 Esas 2022/1112 Karar sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2025/1697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171032300)
 
 Davalı ...
 
@@ -171,6 +187,8 @@ verilmesi için dosyanın mahkemesine gönderilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 12. HD 2025/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181876100)
+
 Fabrika yetkililerinin protokolleri ve yorumlarını içeren) tarafına sunulmayacağının söylendiği, araç serviste dağıtılmış bulunduğundan çalıştırılamadığı, "vites geçmiyor" şikayetinin olası sebeplerinin a) yağ kaçağı ve yağlama performansının iyi olmaması(araçta bakım eksikliği olmadığı, aracın hız ve tork ihtiyacına göre olması gereken vitesin belirlenmesi; sensörlerin ve ilgili eyleyicinin tahriki ile vites geçişini gerçekleştiren sağlayan konrolcüde ki elektronik donanım arızaları olduğu (2 nolu bakımda hız sensör değişiminin yapıldığı) üçüncü olası sebebin vites geçişini sağlayan kontrolcüdeki kartın fiziksel (donanım) arızası veya algoritmanın doğru veri analizi yapamaması olup servisin bu olasılığı değerlendirerek "şanzıman kontrolcüsünün" değiştirildiği, yapılan onarımların sonuç vermemesi üzerine "garanti kapsamında şanzımanın komple değişimine karar verildiği "yetkili servisin şanzımanın komple değiştirilmesi gerektiği "kararı verildiği, aracın yük ve yol koşullarına göre tekrarlayan bu arızaların elektrik tesisatı, soket bağlantısı, elektronik kart ve yazılım hatalarından kaynaklanmış olabileceği," vitese geçmiyor" şikayetinin; algılayıcılardan hız, sıcaklık, yük
 verilerinin hassas bir şekilde alınması ve bu verilere göre uygun vitese karar vererek, elektropnömatik tahrikli vites değiştirme mekanizması ile uygun vitese geçişi sağlayacak komutu oluşturan şanzıman kontrolcüsü yazılımından kaynaklana bileceği; arızalar arası gün, kilometre ve motor saat süreleri dikkate alındığında arızalar arası şikayet oluşana kadar geçen sürelerde planet dişli mekanizmasının uygun vites değişimi yaptığı, yani şanzıman fonksiyonunu kısmen yerine getirdiği ve çalıştığı için hem dişli hem eletronik donanımın son onarım tarihine kadar kalıcı sorunu olmadığı, bu uygun olmayan vites seçimlerinin de şanzımana ayrıca kalıcı zarar verebileceği "şanzımanın değişmesine rağmen arızanın devam etmesi halinde "aracın üretici tarafından incelenmesi gerektiği hususları bildirilmiştir.Raporun incelenmesinde henüz şanzıman değiştirilmeden aracın incelendiği anlaşılmaktadır.Yargılama sırasında alınan bilirkişi raporunda da aynı tesbitlere yer verilmekle birlikte; aracın vites geçişlerinin yol denemesi ile kontrol edildiği ,ancak vites geçişlerinde halen sorun bulunduğu, gaza basıldığında bazen vites geçişinin 1 den direk 5 e geçebildiği gibi, bazen de gaza basılsa dahi (devir
 yükseliyor ancak vites geçişi olmadığı görülmüştür.) vites geçişinin olmadığı, bu kapsamda aracın seyir halinde iken vites geçişi olmaması, zorunlu trafik akışı nedeni ile durdurulan aracın vites geçiş sorunu nedeni ile tekrar hareket ettirilemediği, hatta yokuş yukarı çıkarken tehlike arz ettiği, aracın vites geçiş sorununun süreklilik göstermesi aracın şanzımanının elektronik yazılımından kaynaklı imalat hatalı olacağı, ancak dava dışı Erdeğerler tarafından şanzımanın orjinali ile onarılmada komple değiştirilmiş olması durumunda aynı arızayı tekrar vermesinin teknik olarak mümkün olmadığı, dava konusu aracın şanzımanının satın alındığında ayıplı olduğu, ve kullanıcı hatasından bahsedilmesinin mümkün olmadığı, bu ayıbın kullanım sonrası ortaya çıkan ve üretimden kaynaklı bir arıza olduğu ve söz konusu ayıbın trafikte seyir halinde emniyetsiz/yaralanma/ölüme neden olabilecek sonuçlar doğurabileceği, gizli ayıplı mal olarak değerlendirilmesi gerektiğini, araçtaki vites geçiş sorununun komple şanzıman değişimi yapılmasına rağmen çözülemediği, dava konusu araçtaki vites geçiş sorununun şanzıman değişimi yapılmasına rağmen halen sorunun devam ettiği dikkate alındığında onarımının
@@ -181,6 +199,8 @@ mümkün olmadığı, aracın serviste geçirdiği sürede taleple bağlı kalı
 Davalılar vekillerinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186571400)
 
 Davalı vekili cevap dilekçesinde özetle; davacının talebinin teminat dışı olması nedeniyle reddedildiğini, sigortalı araç sürücüsünün kazadan sonra olay yerini terk ettiğini, aracın pert olduğunun ispatlanamadığını, araç mahrumiyeti bedelinin teminat dışı olduğunu bildirerek davanın reddini istemiştir.
 
@@ -202,6 +222,8 @@ Hal böyle olunca, mahkemece alınan bilirkişi raporu ile sigortalı aracın pe
 
 ## İstanbul BAM 12. HD 2025/1333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173492800)
+
 Dava, tacirler arası satıma konu aracın ayıplı olduğu iddiasına dayalı onarım ile ikame araç bedeli ve yapılan masrafların tahsili istemine ilişkindir.
 
 …
@@ -213,6 +235,8 @@ Davacının motordaki arıza nedeniyle araçtan yararlanamadığı süre boyunca
 Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179500900)
 
 Davalı ... ve ... vekilinin cevap dilekçesinde: “ …Meydana gelen kazada araç sürücüsü ....ın hiçbir kusuru bulunmadığını,kaza yerini gösteren fotoğraflardan anlaşılacağı üzere davacının maliki bulunduğu aracın seyir etmekte olduğu ....
 

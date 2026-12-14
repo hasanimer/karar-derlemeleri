@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2012/7826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119401100)
+
 Dava; zararlandırıcı sigorta olayı sonucu sürekli iş göremezlik durumuna giren sigortalıya yapılan sosyal sigorta yardımları nedeniyle uğranılan zararın, 506 sayılı Kanunun 26’ncı maddesi gereğince davalıdan rücuan alınması istemine ilişkindir.
 
 Mahkemece, davanın kısmen kabulüne karar verilmiştir.
@@ -36,11 +38,15 @@ S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA
 
 ## Yargıtay 4. HD 2011/12161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005024300)
+
 Davaya konu olay, 14/07/1998 tarihinde meydana gelmiş; birleştirilen dava ise 07/02/2006 tarihinde açılmıştır. Davacının yaralanmasının niteliği ve derecesi 22/10/2004 günlü raporla belirlenmiş olup; rapor, 10/02/2005 günlü oturumda okunmak suretiyle davacı tarafından öğrenilmiştir. Davacının yaralanması itibariyle gelişen durum söz konusu olup; maluliyet durumu da 10/02/2005 gününde öğrenilmiştir. Şu durumda, 2918 sayılı Yasa'nın 109. ve BK'nun 60. maddesinde düzenlenen zamanaşımı süreleri dolmamıştır. Mahkemece, birleşen davanın da esasının çözümlenmesi gerekir. Karar, bu bakımdan yerinde görülmemiş ve bozmayı gerektirmiştir.
 
 SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 21/11/2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2009/3103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868942200)
 
 Davacı vekili dava dilekçesinde, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu araçta yolcu olan müvekkilinin meydana gelen kaza sonucunda yaralandığının ileri sürerek, 1.000,00 YTL maddi ve 10.000,00 YTL manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiş, ıslah dilekçesi ile maddi tazminat talebini 8.637,00 YTL olarak ıslah etmiştir.
 

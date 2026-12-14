@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013161100)
+
 Asliye Hukuk Mahkemesi'nin 2016/73 D.İş. sayılı dosyasında davaya konu araçta kaza sonucunda 40.000,00-TL değer kaybı olacağı belirlenmişse de; aracın değer kaybı tespit edilirken Türkiye'deki değeri nazara alınarak değil aracın onarım durumu, marka ve modeli, hasar durumu ve onarım şekli, kilometresi, kullanım şartları ve piyasa koşullarının dikkate alınması gerektiği, bu bağlamda aracın 10 yaşında olması, üst segment bir araç olması, hasar durumu ve onarımının yetkili serviste orijinal parçalarla yapılması dikkate alındığında; araçta 1.612,45-TL (500,00-Euro) değer kaybı oluştuğunun belirlendiği, davalı araç sigortacısı ... A.Ş.'nin; takipten önce temerrüde düşürüldüğünün ispat edilememesi sebebiyle bu davalının işlemiş faizden sorumlu tutulamayacağı, alacağın likit olmaması, bilirkişi incelemesi sonucu tespit edilmesi nedeniyle icra inkar tazminatı talebinin reddine karar vermek gerektiği kanaati ile; "1-Davanın KISMEN KABULÜ ile KISMEN REDDİNE; İstanbul .... İcra Müdürlüğünün ... takip sayılı dosyasında davalıların itirazının kısmen iptali ile; takibin bu defa;
 13.493,11-TL onarım bedeli ile 1.612,45-TL değer kaybı olmak üzere toplam 15.105,56-TL asıl alacak ile 882,74-TL işlemiş faiz ( işlemiş faizden yalnızca davalılar ... ile ... Tic. Ltd.
 
@@ -32,6 +34,8 @@ hasarsız 2. el piyasa rayiç değeri ile aracın hasarı onarıldıktan sonraki
 GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca,1-Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 16. Asliye Ticaret Mahkemesi'nin 25/02/2020 tarih ve 2017/435 Esas 2020/127 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/1199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976845500)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dosyadaki delillerin birlikte değerlendirilmesinde hatalı yakıt doldurulması sonucu aracın motor aksamında meydana gelen hasarın davalı tarafından giderildiği sabittir. Yapılan tamiratın aracın kaportasına ilişkin olmayıp kullanılarak eskiyen parçaların orijinal yenileri ile değiştirilmiş olması nedeniyle araçta herhangi bir değer kaybı bulunmadığı aksine aracın değerinde artış olduğu sonucuna varılmış davacının değer kaybına ilişkin tazminat talebinin reddine karar verilmiştir.
 
@@ -69,6 +73,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince es
 
 ## İzmir BAM 11. HD 2022/1785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834085300)
+
 Dava, karşı aracın zorunlu mali mesuliyet sigortacısından hasar ve değer kaybı bedeli istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle hasar bedeli talebinin kabulüne, değer kaybı talebinin reddine karar verilmiştir.
 
 …
@@ -82,6 +88,8 @@ Somut uyuşmazlıkta davacıya ait araç ile davalının zorunlu mali sorumluluk
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769761700)
 
 Davalılar ... Şti ve ... vekili, tespit dosyasında belirtilen miktarın gerçekle bağdaşmadığını, dava konusu aracın kaza öncesinde toplam 3 adet kazaya karıştığını ve aracın parçalarının değiştiğini, tespit dosyasında alınan bilirkişi raporuna itiraz ettiklerini, ek raporda, aracın daha önce kazaya karıştığının bilinmediğini, kaza sonrası ise aracın değer kaybının 5.000,00 TL değil de 2.000,00 TL olduğunun belirtildiğini, fakat mahkeme tarafından kök rapor esas alınarak karar verildiğini savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -101,6 +109,8 @@ Taraf vekillerinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1
 
 ## İstanbul BAM 40. HD 2022/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741593000)
+
 Sanayi ve Ticaret Limited Şirketine onarımının yaptırıldığı; dava dışı ... tarafından kaza nedeniyle araçta oluşan değer kaybı ile ayıplı onarım nedeniyle oluşan değer kaybının tazmini için açılan davada İstanbul 4'üncü Asliye Ticaret Mahkemesinin 17/11/2016 gün ve 2015/302 (E) - 2016/858 (K) sayılı kararıyla davanın kısmen kabulüne, kusurlu onarım nedeniyle oluşan 22.276,74 TL tutarındaki değer kaybı tazminatının ... Sigorta Şirketinden tahsiline, sözleşmenin tarafı olmayan davalı ... İhracat Sanayi ve Ticaret Limited Şirketine açılan davanın pasif husumet yokluğu nedeniyle reddine karar verildiği, anılan kararla hükmolunan tazminatın davacı ... Sigorta Şirketi tarafından icra dosyasına 28/12/2016 günü ödenmek suretiyle yerine getirildiği anlaşılmıştır. Davacı ile dava dışı ... arasında kasko poliçesinin akdedildiği tarihte ve halen yürürlükte olan Kara Taşıtları Kasko Sigortası Genel Şartlarının, Tazminatın Hesabı ve Ödenmesi Başlıklı B.3.3.2'nci maddesi uyarınca hasar tazmininin ne şekilde yapılacağı poliçede açıkça belirtilir.
 Onarım yapılacak olması halinde onarımın şirketçe belirlenecek servislerde veya sigortalı tarafından belirlenecek servislerden hangisinde yapılacağı hususu açıkça yer alır. Ayrıca hasarın tazmininde orijinal parça veya eş değer parça gibi seçeneklerinden hangisinin kullanılacağı belirtilir. Bu yönde bir belirleme olmazsa sigortalının tercih ettiği tazmin yöntemi, servis ve parça esas alınır. Davalı ... Limited Şirketinin, trafik kazası nedeniyle hasar gören ve 26/4/2013 günü kasko ekspertiz raporu düzenlenen kasko sigortalı dava dışı ...'e ait ...plakalı aracın 37.000,00 TL karşılığında onarmayı taahhüt ettiği, ardından İstanbul Anadolu 4'üncü Asliye Ticaret Mahkemesinin 2015/302 (E) - 2016/858 (K) sayılı hükmüne esas alınan Bilirkişiler Kurulu tarafından düzenlenen raporlarda, kasko poliçesiyle sigortalı ... plakalı aracın trafik kazasından kaynaklanan onarımının yan sanayi ve çıkma parçalar kullanılarak yapıldığı, kusurlu onarıma bağlı değer kaybının ise 22.276,74 TL olduğu bildirilmiştir.
 
@@ -109,6 +119,8 @@ Mahkemenin hükmüne esas aldığı bilirkişi raporunda ise ... plakalı araçt
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Limited Şirketi vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İzmir BAM 11. HD 2022/310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729991000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kazanın oluşumunda davalıya sigortalı araç sürücüsünün %100 oranında asli ve tam kusurlu olduğu, davacı araç sürücüsünün ise kusursuz olduğu, kaza sebebiyle davacının sürücüsü olduğu araçta 19.850,00 TL miktarında hasar oluştuğu, aracın önceki hasarları da dikkate alındığında, işbu kaza nedeniyle davacı aracında değer kaybı oluşmadığı, her ne kadar davalı tarafça kazanın oluşuna dair itirazda bulunulmuş ise de, kaza tarihinin 19.12.2017 tarihi olduğu, davacının hasar ve oluşan zarar miktarının tespiti hususunda İzmir 8.
 

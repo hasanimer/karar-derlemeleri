@@ -29,6 +29,8 @@ Eğer olayda failin veya onun hareketinden sorumlu olan şahsın, mesela istihda
 
 ## Yargıtay HGK 2024/137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038681700)
+
 Davacı vekili dava dilekçesinde; müvekkillerinin desteği sürücü ...'in aracıyla seyir hâlindeyken sürücü...’in idaresindeki çekiciye takılı yarı römorka 02.11.2015 tarihinde arkadan çarpması sonucu vefat ettiğini, olayda desteğin asli ve tam kusurlu olduğunu, üçüncü kişi konumunda bulunan destekten mahrum kalanlara destek/sürücünün kusurunun yansıtılamayacağını, davalı sigortaya yapılan başvuruya rağmen ödeme yapılmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla davacı eş ... ile oğlu ... için ayrı ayrı 1.000,00 TL destekten yoksun kalma tazminatının davalıya yapılan başvuru tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini talep etmiş; bedel artırım dilekçesi ile maddi tazminat talebini davacı ... için 88.966,38 TL'ye, davacı ... için ise 20.156,44 TL'ye artırmıştır.
 
 …
@@ -53,6 +55,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/1760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862968400)
+
 Davacı vekili dava dilekçesinde; 27.07.2004 tarihinde davalıya ait işyerinde çalışmaya başlayan müvekkilinin 23.11.2005 tarihinde davalı işveren tarafından verilen motosiklet ile işten çıkıp eve giderken geçirdiği trafik kazası sebebiyle sağ kolunun sakat kaldığını, 31.10.2013 tarihine kadar da davalıya ait işyerinde danışma görevlisi olarak çalışmaya devam ettiğini, kaza günü havanın yağmurlu olmasına ve zeminin motosiklet kullanmaya uygun olmamasına rağmen davalı işveren tarafından müvekkiline başka bir aracın tahsis edilmediğini, ileri sürerek 10.000TL maddi ve 30.000TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -65,6 +69,8 @@ Zarar görenin kendi kusurunda, kişinin kendisine zarar veren bir hareket tarz�
 Zira bu hâlde zarar görenin kusuru, diğer ortak sebepler arasında kısmi bir sebep olarak zararın doğmasına veya artmasına katkıda bulunmuştur (..., s. 791). 41. Başka bir deyişle zarar görenin kusurunun illiyet bağını kesecek yoğunlukta olup olmadığı tespit edildikten sonra zarar görenin müterafik (ortak) kusuru belirlenerek sorumluluk paylaştırılıp tazminattan indirim yapılacaktır.
 
 ## Yargıtay HGK 2022/429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784787500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin işleteni, davalının trafik sigortacısı olan araçta yolcu konumunda olan desteğin 13.11.2008 tarihinde meydana gelen tek taraflı trafik kazasında vefat ettiğini, ... Asliye Hukuk Mahkemesinin 2009/628 E., 2011/771 K. sayılı dosyasında fazlaya ilişkin haklarını saklı tutarak davalı şirket aleyhine açılan destekten yoksun kalma davasının kabulüne karar verildiğini, kararın Yargıtay incelemesinden geçerek kesinleştiğini ileri sürerek 44.255,94TL destekten yoksun kalma tazminatının 11.02.2009 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -83,6 +89,8 @@ Yukarıda III-A. maddesinde açıklanan nedenlerle davacı vekilinin; III-B. mad
 
 ## Yargıtay HGK 2022/214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762440400)
+
 Davacılar vekili dava dilekçesinde; davalının zorunlu ve ihtiyari mâli sorumluluk sigortacısı olduğu kamyonette yolcu olarak bulunan davacıların eşi/ annesi ...'nin araçtan düşmesiyle ölümlü kaza meydana geldiğini, davacı eşin ölenin desteğinden yoksun kaldığını, İhtiyari Mali Sorumluluk Sigortası (İMSS) kapsamındaki ferdi kaza teminatının da ödenmediğini, davalının her iki poliçeden dolayı sorumlu olduğu hâlde başvuruya rağmen ödeme yapılmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000TL maddi tazminatın temerrüt tarihinden işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; 25.02.2009 tarihli ıslah dilekçesiyle, taleplerini davacı ... için 53.765,57TL'ye ve ... için 9.000TL'ye yükseltmiştir.
 
 …
@@ -94,6 +102,8 @@ Sorumluluktan kurtulamayan işleten veya araç işleticisinin bağlı olduğu te
 Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2015/2626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/253175300)
 
 Davalı ... şirketi vekili, davacıların murisinin şirketlerine trafik sigortalı aracın sahibi olduğunu bildirerek zorunlu mali mesuliyet sigortasının sigortalısının uğradığı zararları teminat altına almayacağını bildirerek davanın reddini savunmuştur.
 
@@ -111,6 +121,8 @@ Yargıtay 17.H.D. 10.03.2014 gün 2013/3177 E- 2013/3340 K. sayılı Bozma ilam�
 
 ## Yargıtay HGK 2012/92 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77096600)
+
 Davalı vekili, davacıların zararının sigorta teminatı kapsamında olmadığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, dava konusu zararın araç işleteninin zararı değil, davacıların zararı olduğu, davacıların zarar gören 3. kişi konumunda oldukları gerekçesi ile, davanın kabulüne, toplam 100.000,00 TL’nin davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
@@ -124,6 +136,8 @@ Dava, destekten yoksun kalma tazminatı istemine ilişkindir.
 Yukarıda açıklanan yasal düzenlemelerde işletenin yakınlarının uğradıkları destek zararlarının trafik sigortacısının sorumluluğu kapsamı dışında kaldığı açıkça düzenlenmemiş olmakla birlikte yansıma yoluyla zarar görmüş olan destek tazminatı isteyenlerin kendisine destek sağlayan kişinin sahip olduğu haktan fazlasına sahip olmaları mümkün değildir. BK.nun 44/I. maddesi hiç kimse kendi kusurundan yararlanamaz ilkesine dayanmaktadır. Zararın artmasına veya doğmasına sebep olan kişi sonuçlarına kendisine katlanmalıdır. 818 sayılı Borçlar Kanunu’nun 51/2. maddesi hükmüne göre de öncelikle haksız fiil sorumlusuna zararın tümü yüklenmiş bulunmaktadır. Diğer bir deyişle, nasıl ki desteğin ölümü sebebiyle meydana gelen zararın yansıma yoluyla destek görenleri de etkilediği kabul ediliyorsa desteğin kusurlu davranışları da aynı şekilde destek görenlere yansır.
 
 ## Yargıtay HGK 2011/411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77059600)
 
 Davalı vekili, müvekkili şirketin davacıların murisinin sürücüsü olduğu aracın Zorunlu mali sorumluluk sigorta şirketi olduğunu ve işletenin üçüncü şahıslara verdiği zararı üstlendiğini, davacıların sürücünün kusurundan yararlanamayacağını, davanın reddini savunmuştur.
 
@@ -243,6 +257,8 @@ Davalı vekilinin temyiz itirazlarının reddiyle temyiz olunan İtiraz Hakem He
 
 ## Yargıtay 4. HD 2025/15562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195202100)
+
 Davacı vekili dava dilekçesinde; Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi bulunmayan aracın karıştığı çift taraflı trafik kazası sonucu karşı araç sürücüsü olan davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; yargılama sırasında ıslah dilekçesi ile talebini 396.506,13 TL'ye yükseltmiştir.
 
 …
@@ -261,6 +277,8 @@ görülmemiştir.
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2025/14589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190134000)
 
 Davacı vekili dava dilekçesinde; 15.12.2019 tarihinde davacı idaresindeki araca davalıya zorunlu trafik sigortalı aracın çarpması ile meydana gelen trafik kazası sonucunda davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 40.000,00 TL sürekli iş göremezlik tazminatı ve 1.723,00 TL rapor ücreti olmak üzere toplam 41.723,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; 07.11.2021 tarihli ıslah dilekçesi ile talebini 159.771,28 TL'ye yükseltmiştir.
 

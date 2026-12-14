@@ -67,6 +67,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının değiş
 
 ## Yargıtay HGK 2022/1079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794744600)
+
 4\.
 
 …
@@ -89,6 +91,8 @@ Davalı ... Anonim Şirketi vekilinin temyiz itirazlarının kabulü ile, direnm
 
 ## Yargıtay HGK 2022/672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764848800)
+
 Davacı ... (SGK/Kurum) vekili dava dilekçesinde; dava dışı sigortalı ...’un davalılar ... ve ... adına işlem gören ve davalı ...
 
 …
@@ -109,6 +113,8 @@ Davalı ... A.Ş. vekilinin temyiz itirazlarının kabulü ile direnme kararın�
 
 ## Yargıtay HGK 2021/1317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720126100)
+
 5\.
 
 …
@@ -125,6 +131,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2020/648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638104500)
+
 4\.
 
 …
@@ -140,6 +148,8 @@ Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkind
 Görev kuralları kamu düzenine ilişkin olup, mahkemece kendiliğinden (resen) dikkate alınması zorunludur. Esasen 2918 sayılı Karayolları Trafik Kanunu’nun hukuki sorumluluğa ilişkin 85 ve onu izleyen maddelerinde araç işletenin sorumluluğu düzenlenmiş olup idarenin kusurundan kaynaklanan sorumluluğu bu Kanun kapsamı dışında tutulmuştur.
 
 ## Yargıtay HGK 2020/418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602857200)
 
 4\.
 
@@ -160,6 +170,8 @@ Burada üzerinde durulması gereken diğer bir husus da; tam kusurlu olduğu kab
 Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; meydana gelen trafik kazasında vefat eden ve aynı zamanda aracın işleteni olan sürücünün tam ve ağır kusurlu olması, davacıların tam ve ağır kusurlu olan bu sürücünün ölümüne dayalı tazminat istemiş olmaları ve bu kişinin ağır kusuru nedeniyle sorumluluk koşullarından olan illiyet bağının kesilmesi nedeniyle davalı ... şirketinin davacılara karşı uğradıkları destek yoksunluğu nedeniyle tazminat sorumluluğu bulunmamaktadır. Tüm bu nedenlerle davanın reddine dair direnme kararının bu gerekçelerle onanması gerektiği görüşünde olduğumdan …
 
 ## Yargıtay HGK 2019/1211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579506400)
 
 Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
 
@@ -183,6 +195,8 @@ SONUÇ: Davalılar ..., ..., ... ve MEDAŞ vekillerinin temyiz itirazlarının k
 
 ## Yargıtay HGK 2018/1354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469949300)
+
 Davalı ... vekili; poliçe priminin ödenmemesi nedeniyle poliçenin daha sonra iptal edildiğini, kaza tarihi itibariyle geçerli bir sigorta poliçesi bulunmadığını bildirerek davanın reddini savunmuştur.
 
 …
@@ -201,6 +215,8 @@ SONUÇ: Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararı
 
 ## Yargıtay HGK 2016/909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232793000)
+
 Davalı ... vekili, davanın idari yargının görevi kapsamında olduğunu belirterek davanın reddini savunmuştur.
 
 Mahkemece yargı yolu itirazı reddedilerek, davanın kısmen kabulü ile davalının İstanbul 28. İcra Müdürlüğü'nün 2012/8611 Esas sayılı dosyasına vaki itirazının iptali ile takibin devamına karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
@@ -216,6 +232,8 @@ Yukarıdan beri yapılan açıklamalar değerlendirildiğinde, KTK’dan doğan 
 Mahkemelerin görevi ancak kanunla belirlenir. Ve kamu düzenini ilgilendiren kurallardan olup, yargılamanın her aşamasında istek üzerine yada re'sen gözetilmesi gerekir. Mahkemenin direnme kararı yerindedir. Onanması gerekirken, bozulmasına dair sayın çoğunluğun değerli görüşüne katılmıyoruz.
 
 ## Yargıtay HGK 2016/29 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/163046700)
 
 Davalı sigorta şirketi vekili, sigortalının kusuru oranında sorumlu olduklarını, zarar görene manevi tazminat ödeneceğine dair mahkeme kararının gönderilmediğini belirterek davanın reddini savunmuştur.
 
@@ -234,6 +252,8 @@ Somut olayda Mahkemece zarar gören tarafından sigorta şirketine başvuru yap�
 
 ## Yargıtay HGK 2015/1541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114723600)
+
 Davalı sigorta şirketleri vekilleri, davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma ve toplanan kanıtlara göre; asıl davanın kabulü ile, davacı dilek için 50.000 TL, ... için 30.000 TL destekten yoksun kalma tazminatının 13.12.2007 den işleyecek avans faizi ile davalıdan tahsiline, birleştirilen davanın kabulü ile, davacı ... için 60.000 TL, ... için 20.000 TL destekten yoksun kalma tazminatının 30.3.2011 den işleyecek avans faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalılar vekilleri tarafından temyiz edilmiştir.
@@ -249,6 +269,8 @@ Bu itibarla, kazaya neden olan her iki aracın zorunlu mali sorumluluk sigortala
 S O N U Ç : Yukarıda (I) nolu bentte açıklana nedenlerle asıl ve birleşen dosyalarda davalılar vekillerinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2015/1224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113637100)
 
 Davalı E.. Y.., kusuru kabul ettiğini belirtip tazminat tutarına itiraz ederek davanın reddini savunmuştur.
 
@@ -272,6 +294,8 @@ Yukarıda (II) nolu bentte yer alan nedenlerle davalılar E.., M. B. ve B.. Ş..
 
 ## Yargıtay HGK 2012/620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77350300)
+
 Davacılar, davalı makinistin yönetimindeki diğer davalı TCDD İşletmesi Genel Müdürlüğü'ne ait trenin Horasan-Pasinler seferi yaptığı sırada tren raylarında oynayan 1,5 yaşındaki çocuklarına çarparak ölümüne neden olduğunu; davalı makinistin treni aşırı hızlı kullanması nedeni ile diğer davalı TCDD İşletmesi Genel Müdürlüğü'nün ise raylara yaklaşılmasını önleyici gerekli güvenlik önlemlerini almamış olması nedeni ile kusurlu olduğunu belirterek, davalıların maddi ve manevi tazminat ile sorumlu tutulmalarını istemişlerdir.
 
 …
@@ -289,6 +313,8 @@ Mahkemece, davacıların küçük yaştaki çocuklarına tren çarpması sonucu 
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2012/326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/56138100)
 
 Davacı, davalı sürücünün aracını buzlanan yolda geri geri kaydırması nedeniyle, davalı yanın aracı ile kendi aracı arasında kalarak yaralandığını, davalı sürücünün tam kusurlu olduğunu belirterek, davalıların maddi ve manevi tazminat ile sorumlu tutulmalarını istemiştir.
 
@@ -311,6 +337,8 @@ Bir başka deyişle; 2918 s. KTK’nun 85/1. maddesinden gösterilen koşulları
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen değişik nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2011/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77024500)
 
 Davalı vekili, kaza anında karşı tarafın alkollü olduğunu hatalı ödemenin kendilerinden talep edilemeyeceğini savunmuştur.
 

@@ -75,6 +75,8 @@ E sayılı dosyasına sunulan ATK raporunda kaza tespit tutanağına benzer gör
 
 ## Adana BAM 3. HD 2023/2371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971701200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı tam kusurlu olduğundan davanın reddine karar verilmiştir.
 
 …
@@ -92,6 +94,8 @@ Mahkemece talimat yoluyla keşif yapılmış olup olay yerinin fotoğrafları, k
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/2367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984436400)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -127,6 +131,8 @@ Mahkemece alınan 14/01/2022 tarihli bilirkişi raporunda kazanın meydana gelme
 
 ## İstanbul BAM 9. HD 2023/2335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981420900)
+
 Dava, maddi hasarlı trafik kazası nedeniyle Kasko poliçesi kapsamında maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -139,6 +145,8 @@ Dosya kapsamına sunulan tüm beyan ve belgelerden dava dışı sigortalı araç
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2023/2328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978792800)
 
 Davalı .... vekili, cevap dilekçesinde özetle; Davanın zamanaşımına uğradığını, dava dilekçesinde bahsi geçen... plakalı aracın müvekkili nezdinde ... no'lu ZMMS ile 23.12.2019-2020 tarihleri arasında doğacak rizikolara karşı teminat altına alındığını, poliçeden dolayı müvekkilinin sorumluluğunun sigortalısının kusuru oranında olmak üzere maddi zararlarda araç başına 41.000-TL ile sınırlı olduğunu; meydana gelen hasar talebiyle yapılan ihbar üzerine ... no'lu hasar dosyası açıldığını; davacının aracında olduğu iddia edilen hasar bedelinin fahiş olduğunu, araçta bir değer kaybı mevcut ise gerçek değer kaybının tespit edilmesini; davacının avans faiz talebinin bulunduğunu, olayda zarar gören 3.kişi konumunda olduğunu, müvakkili ile arasındaki ilişkinin ticari bir nitelik arz etmediğini, haksız fiilden kaynaklandığını; belirterek dosyanın İstanbul Anadolu ATM'ye gönderilmesini, davanın usulden reddini; davanın reddini; yargılama masrafları ve vekalet ücretinin karşı tarafa tahmilini talep etmiştir.
 
@@ -160,6 +168,8 @@ Davalı ....'nin, davacı ...'a ait ... plaka sayılı araca çarparak kazaya se
 
 ## İstanbul BAM 9. HD 2023/2321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984656500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -175,6 +185,8 @@ Bu hususlara değinen istinaf talepleri yerinde değildir TBK'nın "manevi tazmi
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ..., ..., ... ve ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/2306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984486500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

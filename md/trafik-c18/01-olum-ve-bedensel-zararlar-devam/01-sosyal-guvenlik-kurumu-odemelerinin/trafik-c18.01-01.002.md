@@ -62,6 +62,8 @@ Davalı ... AŞ yukarıda esas ve karar numarası yazılı ilk derece mahkemesin
 
 ## Sakarya BAM 3. HD 2026/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203470400)
+
 Davalı vekili cevap dilekçesinde; Davacının, dava açmadan önce başvuru şartlarını eksiksiz ve zamanında yerine getirdiğini ispatlaması gerektiğini, sürekli sakatlık tazminatına ilişkin sakatlık oranının belirlenmesinde kaza tarihi itibariyle yürürlükte olan yönetmeliğe göre hazırlanacak sağlık kurulu raporu dikkate alınması gerektiğini, trafik kazası ile maluliyet arasında illiyet bağının tespit edilmiş olması gerektiğini, dava dilekçesinde ileri sürülmüş maluliyet taleplerinin kabulünün mümkün olmadığını, maluliyet oranının tespitinin Adli Tıp Kurumu 3.
 
 …
@@ -95,6 +97,8 @@ yapılmadığı hususunun sorulması, tedavi gideri bedelinin davacı tarafça �
 
 ## Ankara BAM 26. HD 2026/650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208260900)
+
 Davacılar vekili, 20.03.2006 tarihinde davalı ... idaresinde olup davalı ...
 
 …
@@ -118,6 +122,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b
 
 ## İstanbul BAM 9. HD 2026/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202172100)
+
 Davacı vekili asıl dosya dava dilekçesinde özetle; davalı ...sevk ve idaresindeki, davalı... firmasına ait, davalı sigorta şirketince sigortalı ... plakalı aracın kusurlu şekilde müvekkillerinin içinde bulunduğu metrobüse çarpması sonucu müvekkillerinin yaralandığını belirterek dava tarihi itibari ie 16.500,00 TL maddi tazminatın davalılardan, 50.000,00 TL manevi tazminatın davalı... ve ...'dan tahsilini talep ve dava etmiştir.
 
 …
@@ -136,6 +142,8 @@ Davacı vekili ve birleşen dosyada davalı ... vekilinin istinaf başvurusunun 
 
 ## Ankara BAM 26. HD 2026/512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203331100)
+
 Davacılar vekili dava dilekçesinde özetle;
 07.11.2020 tarihinde davacıların oğlu olan müteveffa ...'ın sevk idaresindeki ... plakalı araca davalı sigorta şirketine zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olan ... plakalı aracın çarpması neticesinde meydana gelen kazada ...'ın vefat ettiğini, davacıların müteveffanın annesi ve babası olduğunu ve vefatı ile desteğinden yoksun kaldıklarını, olay nedeniyle sigorta şirketine başvuru yapılmasına rağmen başvurunun sonuçsuz kaldığını, olayın meydana gelmesinde müteveffanın kusuru bulunmadığını, davacıların zararlarını davalı sigorta şirketinin karşılaması gerektiğini, kaza sebebiyle davacıların derin bir acı ve ızdırap duydukları gibi müteveffanın desteğinden de yoksun kaldıklarını, müteveffanın annesi ve babası ile birlikte yaşadığını, müteveffanın kaza tarihinde 32 yaşında olup şoför olduğunu belirterek, belirsiz alacak davası şeklinde şimdilik her bir davacı için ayrı ayrı 1.000,00-TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek ticari avans faiziyle tahsiline karar verilmesini talep etmiş, yargılama sırasında 12.04.2023 tarihli değer artırım dilekçesi ile dava değerini davacı ... için 201.188,11-TL, ... için 93.047,01-TL olacak şekilde
 artırmış daha sonra 24.04.2024 tarihli ıslah dilekçesi ile ... için 288.968,00-TL ... için ise 121.032,00-TL olacak şekilde ıslah etmiştir.
@@ -153,6 +161,8 @@ belirlenen temerrüt tarihinden avans faiz yürütülmesine, tarafların iddia v
 Davacılar vekili ile davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/2170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185563700)
 
 Davalılar süresinde cevap dilekçesi sunmamıştır.
 
@@ -179,6 +189,8 @@ Bu nedenle İlk Derece Mahkemesince, davacının yolcu olması da gözetilerek d
 Davacı vekili, davalı ...Ş vekili, davalı ... San. ve Tic. Ltd. Şti. vekili vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/2123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185569400)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

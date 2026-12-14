@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/1580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180479800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı nezdinde ZMMS poliçesi ile sigortalı davalı adına kayıtlı .... plakalı minibüs sürücüsünün olay mahafli alanda seyri sırasında önündeki aracı geçişi esnasında seyir istikametindeki kamyonetin sağ yan kısmına sürtmesiyle seyir dengesi bozulan kamyonetlinin sağ taraf istinat duvarına çarpmasıyla sonuçlanan olayda % 100 (Yüzde yüz) oranında asli kusurlu olduğunu, .... plakalı kamyonet sürücüsünün ise kazanın oluşumunda herhangi bir kusurunun olmadığı kanaatine varıldığını, olay nedeniyle zarar gören araçta 16.200,02-TL hasar 3.659,20-TL değer kaybı oluştuğu, sigortalı araç sürücüsü asli ve tam kusuruyla kazaya sebebiyet verdiği kazanın akabinde olay yerini terk ettiği, zorunlu haller hariç olmak üzere olay yerini terk etmenin düzenlendiği, belirtilen hasar miktarı ve değer kaybı miktarı doğrultusunda davacı tarafın icra takibinde haklı olduğu, davalı taraf temerrüde düşürülmediğinden faiz talebinde haklı olunmadığı, belirtilerek; kanaatiyle davanın kısmen kabulü ile Davalının Muğla Ortaca İcra Müdürlüğünün 2021/762 Esas sayılı takibine yaptığı itirazın kısmen iptaline, takibin 16.200,00-TL hasar
 bedeli asıl alacak, 2.566,86-TL değer kaybı asıl alacak üzerinde devamına, fazlaya ilişkin talebin reddine, icra inkar tazminatının reddine, davalı tarafın kötü niyet tazminatı talebinin reddine, karar verilmiştir.
@@ -44,6 +46,8 @@ Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## Sakarya BAM 3. HD 2025/1541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167207900)
+
 Davacı vekili dava dilekçesinde;
 01.09.2019 tarihinde saat 13:30 sıralarında ...Hastanesi yanı duraklarında plakası ve sürücüsü tespit edilmeyen ... nolu halk otobüsünün müvekkiline çarpması neticesinde yaralamalı trafik kazası meydana geldiğini, kaza tespit tutanağının olay yeri krokisi mağdur ve müşteki ifadelerinin ve söz konusu kazaya ilişkin tüm belgelerin Gebze Cumhuriyet Başsavcılığı'nın 2019/11166 Soruşturma dosyasında mevcut olduğunu, anılan soruşturma dosyasında bulunan belgelere göre kazanın meydana gelmesinde plakası ve sürücüsü tespit edilemeyen araç sürücüsünün kusurlu olduğunu, müvekkilinin kaza sonucunda sakat kaldığını ve tedavisinin halen devam ettiğini, müvekkilinin kaza nedeni ile uzun bir süredir çalışmadığını, uzun bir süre de çalışamayacağını, müvekkilinin yargılama esnasında ortaya çıkacak ve poliçe limitlerindeki maddi zararından davalı sigorta şirketinin sorumlu tutulmasını, müvekkilinin fazlaya ilişkin tüm dava ve talep hakları saklı kalmak kaydıyla şimdilik 4.000,00 TL daimi maluliyet tazminatı ve fazlaya ilişkin tüm dava ve talep hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL geçici iş görememezlik tazminatının davalı sigorta şirketinin tümerrüte düştüğü tarihten işleyecek yasal
 faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
@@ -62,6 +66,8 @@ Bu kapsamda, Güvence Hesabına başvurulabilecek durumları düzenleyen 5684 sa
 
 ## İstanbul BAM 9. HD 2025/1456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173924200)
+
 Dava, yaralamalı trafik kazası nedeniyle tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -74,6 +80,8 @@ Aynı Kanun'un 85/1. maddesine göre "Bir motorlu aracın işletilmesi bir kimse
 Davalılar ... ve ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2025/1446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171931200)
 
 Davacı vekili dava dilekçesinde özetle; 31/12/2016 tarihinde, ... plakalı otomobil sol şeritte ve ... plakalı araç sağ şeritte seyir halinde iken arkalarından gelen davacıya Zorunlu Mali Sorumluluk Sigortası (ZMSS) ile sigortalı, davalı ... Hiz. ve Tıbbi Mal. Tic.
 
@@ -122,6 +130,8 @@ görene ödemek zorunda olmalarına ve (Yargıtay 17 HD'nın 05.06.2014 tarih ve
 
 ## İstanbul BAM 3. HD 2025/884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127929700)
+
 Ayrıca herbir davacının sahibi olduğu araç farklı olduğundan davacılar arasında ihtiyari dava arkadaşlığı bulunmadığı da açıktır.Mahkemece herbir davacının davasının ayrı dava olduğu gerekçesi ile ayrı ayrı ele alınmasında da usul ekonomisi açısından aykırılık görülmemiştir.Söz konusu dava edilen onarım hizmetinin eser sözleşmesi kapsamında bulunduğu,onarım yönünden taahhüt edilen süreye rastlanmadığı görülmüştür.Davaya konu edilen araçların otomobil olmaması nedeniyle 45 iş günü onarım süresine tabi olduğu,ancak ... plakalı aracın onarım nedeniyle 51 iş günü serviste kaldığı, 45 iş günü sürenin servis hizmeti sırasında aşıldığı,bu sürede de ayıplı hizmet yönünden ihbarın gerçekleşmediği görülmüştür. ...plakalı araç yönünden ise motor değişimi nedeniyle değer kaybı tazminatı istenilmiş ise de, davalı ...
 AŞ'nin ayıplı hizmet nedeniyle diğer davalı ...AŞ'nin ithalatçı sıfatıyla sorumlu olduğunun iddia edildiği,taraf vekilince araçta motor değişimi yapıldıktan sonra yetkili serviste motorun parçalara ayrılarak dava dışı hurda firmasına 13.09.2021 tarihinde parçalar halinde teslim edildiğinin beyan edildiği,bu nedenle motor üzerinde inceleme yapılamadığından, motorun ayıp nedeniyle değişip değişmediğinin belirlenemediği,bu açıdan motor değişiminin değer kaybına yol açıp açmayacağının de ayıplı imalat-ürün ve hizmet iddiasının da ispatlanamadığının tespiti ile ... plakalı aracın da 45 günden fazla tamirde kaldığı ispatlanamadığından davalılar yönünden davanın reddinde aykırılık görülmemiştir.Bu arada davaya konu edilen araçların ... AŞ'ye ait olduğu gözetilerek diğer davacı ....Şti.'ye husumet düşmediğinden bu davacı hakkında davanın husumet yokluğundan reddine karar verilmesi de yerinde bulunmuştur.
 
@@ -132,6 +142,8 @@ Mevcut bulgulara nazaran hükme esas alınan .. tarihli rapor, işyeri sahibi ve
 Hal böyleyken, aracın tamir amacıyla dava dışı tamirhaneye bırakıldığı ve yangın olayının bu esnada meydana geldiği çekişmesiz olup,aracın davacı işleten malikin hakimiyetinde bulunmadığı bir sırada meydana geldiği, KTK'nın 104. maddesi gereği araç malikinin işletenlik sıfatının kalktığı, zarardan farazi işleten konumundaki sigortalı tamirhane sahibinin sorumlu olduğu, dahası meydana gelen yangın hadisesinde yangının çıkışının akü kutup başının çıkartılmadığından meydana geldiği ve bu haliyle davacıya atfı kabil kusurun davalı sigortacı tarafından ispat edilemediği, dolayısıyla malik işleten olarak davacının bir sorumluluğunun olmadığı anlaşılmakla, rücu için başlatılan ..sayılı ilamsız takibin haksız olduğu anlaşılmakla, yerel mahkemece yazılı şekilde cebri icra bakısı altında ödenen bedelin istirdadına karar verilmesinde herhangi bir isabetsizlik görülmemiştir.
 
 ## Diyarbakır BAM 4. HD 2025/728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141232800)
 
 Davacı vekili dava dilekçesinde özetle;
 "Müvekkiline ait .... plakalı araç ile davalı sigorta şirketine .... poliçe numarası ile trafik sigortalı..... plakalı kamyon arasında ..... tarihinde ..... yolu arasında yaralanmalı ve maddi hasarlı trafik kazası gerçekleştiğini, taraflar arasında düzenlenen maddi hasarlı kaza sonrası tutulan kaza tespit tutanağından anlaşılacağı üzere davalı şirket tarafından trafik sigortalı ..... plakalı araç sürücüsünün tamamen kusurlu olduğunu, kaza sonrası onarıma giren araçta birçok parçanın değişimi gerektiğini, parça değişimi ve onarım giderleri sigorta şirketince karşılanmışsa da orijinal parça yerine eşdeğer veya ikinci el değişen parçalar takılmış olduğunu, bu sebeple müvekkiline ait aracın onarımı ile değişen parçalar hasar fark bedeli oluşturduğunu,kaza sonrası müvekkiline ait araçta ağır hasar meydana geldiğini, kaza sonrası müvekkiline ait aracın değer kaybına uğradığını,davalı sigorta şirketinin taleplerine karşılık 5.000 TL ödeme yaptığını ancak ödenen bu tutarın yetersiz olduğunu, bakiye alacak için davalı sigorta şirketine tekrar başvuru yapılmışsa da taleplerine ilişkin herhangi bir cevap verilmediğini,davanın belirsiz alacak davası olarak kabulüyle, fazlaya ilişkin talep ve

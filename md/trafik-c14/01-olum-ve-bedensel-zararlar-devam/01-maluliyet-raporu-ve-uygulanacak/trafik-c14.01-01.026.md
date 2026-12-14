@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2020/4097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626564200)
+
 Sokak köşebaşı olduğunu ve olay mahallinde İETT durağının bulunmadığını, böyle bir yolda ek davalarının davalısı ...'nın keyfi bir şekilde durarak 11 yaşındaki çocuğu yola bıraktığını, hatalı şekil veya yerde yük ve yolcu alma-indirme, tali kusurlu hallerden sayılmasına rağmen bilirkişi heyetinin çok basit ve çok keyfi bir şekilde, "İstanbul'da özellikle halk otobüsü sürücülerinin yol kenarında durup ellerini kaldıran yolcuları almak ve indirmek için durak dışı yerlerde durdukları sıkça rastlanan bir durumdur." şeklinde rapor tanzim ettiklerini ve davalı ...'nın kusursuz olduğuna karar verdiklerini, bilirkişi heyetinin trafik kurallarına aykırı bir durumu gayet normal bir şeymiş gibi göstermeye çalışmasının ve trafik kurallarını ihlal ederek rapor düzenlenmesinin kabul edilemeyeceğini, dolayısıyla bu raporun hukuka aykırılık bir yana, hukuka olan güveni yerle bir ettiğini ve bu raporla kurulan hükmü kabul etmediklerini; gerekçeli kararda manevi tazminat taleplerinin "manevi tazminatın mahiyeti gereği bölünemeyeceği gerekçesiyle" reddedildiğini ve yine kusurla orantılı olarak 30.000,00 TL ödemenin olayın oluşuna uygun olduğunun belirtildiğini ancak bu hükmün hiçbir şekilde
 caydırıcılık ve tatmin edicilik tarafının bulunmadığını, davaya konu kazanın 31/07/2012 tarihinde gerçekleştiğini, ... ve ... ile anlaşmanın ise 30/10/2012 tarihinde yapıldığını, müvekkili küçük hastanede yoğun bakımda iken müvekkilleri ebeveynlerinin, ilk aşamada çocuklarının nasıl olacağını, sürecin nasıl işleyeceğini bilemediklerinden ve tedavi için paraya ihtiyaç duyduklarından uzlaşmak zorunda kaldıklarını, ancak sonraki süreçte çocuklarının %100 malul kalacağını ve sürekli bir tedavi altında olması gerektiğini doktorlardan öğrendiklerini, dosyada bulunan 2015 tarihli Adli Tıp Kurumu raporunun da bu hususu doğruladığını, kararda belirtilen 30.000,00 TL manevi tazminat miktarının, olayın oluşuna uygun olduğu gerekçesinin de kabul edilebilir bir gerekçe olmadığını, müvekkillerinin uğradığı manevi çöküntünün acının parayla ölçülebilir bir değerinin bulunmadığını, ancak manevi tazminatın caydırıcı olmasının, bir nevi insanda rahatlatma duygusu uyandırması gerektiğini, hükmedilen manevi tazminatın caydırıcı ve tatmin edici olmadığını, kararın bu yönlerden usul ve yasaya ve dahi hakkaniyete aykırı olduğunu belirtmiştir.
 
@@ -33,6 +35,8 @@ Yine bu dosyadan aldırılan Adli Tıp Kurumu Trafik İhtisas Dairesinin 18/11/2
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/4023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618324400)
 
 Müvekkilinin maluliyetinin belirlenmesi için İzmir Adli Tıp Şube Müdürlüğüne müzekkere yazıldığını, Adli Tıp Şube müdürlüğü 23.06.2015 tarihli ön raporu ile istenen eksikliklerin tamamlanması için İzmir’e talimat yazdırdığını, talimat mahkemesinin ise ön raporda belirlenen eksikliklerin giderilmesi için müvekkilini Ege Üniversitesine sevk ettiğini ancak Ege Üniversitesinin kaza ile ilgili daha önceki tıbbi evrakların gönderilmesini istediğini ve talimat gereğini yapmadığını, kaza ile ilgili daha önceki tıbbi evrakların tamamlandığını ve Ege Üniversitesine gönderildiğini ancak bu seferde Ege Üniversitesi müvekkilinin psikolojik tedavisi için en az 6 aylığına bir devlet hastanesine gidip gelmesine karar verdiğini, müvekkilinin talimat gereği Ege Üniversitesine defalarca gidip geldiğini, Ege Üniversitesi uzun süre talimat gereğini yerine getiremediğini, talimat mahkemesi kaleminin defalarca arandığını, tedavilerin uzun sürmesi sebebi ile raporun gecikeceğinin belirtildiğini ve talimatın iade edilmemesinin istenildiğini yerel mahkemenin de bu durumdan haberdar edildiğini, durumun kendilerinden ya da müvekkilinden kaynaklanmadığının bildirilmesine rağmen mahkeme tarafından hukuka aykırı
 bir şekilde davanın reddedildiğini belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle sürekli ve geçici maluliyet tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının tespiti açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir.
@@ -46,6 +50,8 @@ Davacı tarafa İzmir Asliye Ticaret Mahkemesi tarafından usulüne uygun daveti
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2020/3553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601500300)
 
 Dava, trafik kazası sonucunda meydana gelen sürekli iş göremezlik zararının tazmini isteğine ilişkindir.
 
@@ -61,6 +67,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Davalı ...vekilinin istinaf başvurusunun yukar�
 
 ## İstanbul BAM 8. HD 2020/3344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/594764800)
+
 Davacı vekili dava dilekçesinde özetle; Davalı ... şirketi nezdinde trafik sigortalı olan ... plaka sayılı araçla, vekil edeninin yolcu olarak bulunduğu ... plaka sayılı motosikletin karıştığı 23/11/2011 günlü trafik kazasında davacının ağır biçimde yaralanarak beden gücü kaybına uğradığını, davalı ... şirketine yapılan başvuru sonucunda 71.283,00-TL ödeme yapıldığını, ancak bu ödemenin yetersiz olduğunu ileri sürerek, fazlaya ilişen haklar saklı kalmak kaydıyla (belirsiz alacak) 1.000,00-TL maddi tazminatın temerrüt tarihinden işletilecek ticari faiziyle birlikte davalı ... şirketinden tahsiline karar verilmesini istemiş, 16/03/2015 havale günlü bedel arttırım dilekçesi ile istek miktarını 36.275,43-TL'ye, 26/03/2018 havale günlü ıslah dilekçesi ile de istek miktarını 65.827,11-TL'ye çıkarttıklarını açıklamıştır.
 
 …
@@ -74,6 +82,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Davacı ... vekilinin istinaf başvurusunun yukar
 
 ## İstanbul BAM 14. HD 2020/1062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605437700)
+
 Hastanesinin 14.08.2007 yatış - 15.08.2007 çıkış tarihli epikriz raporunun değerlendirildiği, yine 15.08.2007 tarihli, 16.08.2007 tarihli, 22.08.2007 tarihli ve 29.08.2007 tarihli ... Hastanesi tarafından yapılan muayene neticesi oluşturulan raporların bilirkişilerce göz önünde bulundurulduğu, davacının kaza tarihi itibariyle 21 yaşında olduğu, yukarıda bahsi geçen belgelerden anlaşılacağı üzere 15.11.2007 tarihine kadar tedavisinin devam ettiği gerçeğinden hareketle 6 aylık iş ve güçten kalma süresi davacı vekilinin müvekkilinin aylık net gelirini 800 TL şeklinde beyanı ile birlikte göz önünde bulundurularak hesaplanmıştır. Yine davacının 5 ay süreyle bakım ve refakat zorunluluğu altında bulunduğu, bu sebeple 2.500 TL ücret ödendiği ileri sürülmüş olsa da tedavi sürecindeki 04.10.2007 tarihli muayene raporu göz önünde bulundurularak davacının 2 aylak süre için refaketçiye ihtiyaç duyabileceği yönünde değerlendirme yapılmış ve bu sebeple 1.000,00 TL refakatçi giderinin uygun olacağı sonucuna ulaşılmıştır.
 Dosya içerisindeki Adli Tıp Kurumu raporunun incelenmesinde; davacının 13.08.2007 tarihinde geçirmiş olduğu trafik kazasına bağlı olarak gebelik yeteneğini kaybettiğine ilişkin tıbbi delillerin bulunmadığı ve yine kazadan ötürü maluliyetini gerektirir yaralanma durumuna bağlı araz tanımlanmadığı değerlendirilmiştir. Dosya içerisinde Bakırköy 30.Asliye Ceza Mahkemesinin 2008/824 Esas sayılı dosyası mevcuttur. Ceza dosyası içinde yapılan yargılamada söz konusu kazadan dolayı ... deniz otobüsü kaptanının asli kusurlu, kazaya karışan diğer geminin kaptanının ise kusursuz olduğuna yönelik tespit yapılmıştır. İlk derece mahkemesinde yapılan yargılama neticesi aldırılan bilirkişi raporu ve Adli Tıp raporu doğrultusunda, kazanın oluş şekli ve söz konusu kazanın davacıda meydana getirdiği maddi zarar dosya içerisindeki belgelerle birlikte değerlendirilerek sonucu gidilmiştir. Bahsi geçen sebeplerle davacının Adli Tıp Kurumu Üçüncü İhtisas Kurulu tarafından eksik inceleme neticesi rapor tanzim edildiği hususundaki istinaf başvurusu yerinde değildir.
 
@@ -82,6 +92,8 @@ Dosya içerisindeki Adli Tıp Kurumu raporunun incelenmesinde; davacının 13.08
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; HMK'nın 353/1.b.1 maddesi uyarınca dosya üzerinden yapılan inceleme sonucunda, davalının istinaf başvurusunun esastan reddine; davacının istinaf başvurusunun kısmen kabulüyle HMK'nın 353/1.b.2 maddesi uyarınca ilk derece mahkemesinin istinafa konu kararının faiz yönünden düzeltilmek üzere kaldırılarak davanın esası hakkında Dairemizce yeniden hüküm verilmesine bu doğrultuda; 1-Davanın KISMEN KABULÜ ile 7.300 …
 
 ## İstanbul BAM 9. HD 2020/683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579668700)
 
 Dava, yaramalı trafik kazasından kaynaklanan maddi ve manevi tazminat isteğine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -99,6 +111,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekilinin yuka
 
 ## İstanbul BAM 9. HD 2020/607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578437300)
+
 Dava, yaramalı trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -111,6 +125,8 @@ O halde Mahkemece; yukarıda açıklandığı üzere öncelikle davalılara dava
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ... ve ... vekilinin istinaf başvurusunun KABULÜ ile, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2020/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585974300)
 
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: 15/09/2012 tarihinde davacılardan ...'ın sürücüsü olduğu, diğer davacıların yolcu konumunda olduğu ... plakalı araç ile davalıların işleten ve sürücüsü olduğu ... plakalı aracın çarpışması neticesi oluşan trafik kazasında tazminat talepleri ile ilgili yapılan yargılama neticesi her üç davalının da alınan Adli Tıp raporuna göre kazadan kaynaklı maluliyetlerinin oluşmadığı, manevi tazminatın zenginleşme amacı taşımaması gerektiği, tarafların kusur durumları, ekonomik ve sosyal durumları, yaralanmaların derecesi ve manevi tazminat kurumunun amacı nazara alındığında, mahkemece hükmedilen miktarların dosya içeriğine uygun olduğu sonucuna varılarak davacılar vekilinin manevi tazminata ilişkin istinaf itirazlarının reddi gerekmiştir. Davacılar vekilinin maddi tazminata ilişkin istinaf itirazlarına gelince:
 Davacı ...'ın Adli Tıp İhtisas Kurulunda fiziken muayene edildiği, verilen raporda davacı ...'ın önceki rahatsızlıklarına ilişkin raporların da değerlendirildiği anlaşılmakla, davacı vekilinin Adli Tıp raporuna ilişkin soyut istinaf itirazları yerinde görülmemiştir. Davacı ...'ın aracının kazadan dolayı çalışamadığı günlere ilişkin kazanç kaybının bilirkişi raporu ile hesaplanarak hükme bağlanmış olduğu, bilirkişi raporunun ayrıntılı gerekçeli ve denetime elverişli olduğu heyetimizce de uygun görülmüş, kazanç kaybına ilişkin istinaf itirazları yerinde görülmemiştir. Davacılar görülmekte olan davada ihtiyari dava arkadaşı konumunda olup her birinin talebi birbirinden ayrı ve bağımsızlığını korumakta, her bir davacının davası ayrı bir dava niteliğini taşımakta olduğundan, reddedilen talepler için ayrı ayrı vekalet ücretine hükmedilmesinde usul ve yasaya aykırılık ve bu itibarla bu yöndeki istinaf itirazında isabet bulunmamaktadır.
@@ -130,6 +146,8 @@ Davalı vekili, öncelikle hatır taşıması ve müterafik kusur itirazında bu
 Kaldı ki, alınan maluliyet raporunun kaza ve sigorta başlangıç tarihine göre uygun yönetmelik hükümlerine ve uzman kişilerden oluşan üniversite bilirkişi heyetinden alındığı, birbirini teyit eden keza trafik kaza tespit tutanağı, ceza dosyasında alınan kusur bilirkişi raporu ve mahkemece alınan Adli Tıp Kurumu raporları ile davalıya sigortalı aracın sürücünün tamamen kusurlu olduğu da anlaşıldığından mahkemece bu kabule göre karar verilmesinde de bir isabetsizlik bulunmamaktadır.
 
 ## İstanbul BAM 40. HD 2020/436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577171100)
 
 Dava ve uyuşmazlık, trafik kazası nedeniyle uğranılan bedensel zararın giderilmesi istemine ilişkindir.
 

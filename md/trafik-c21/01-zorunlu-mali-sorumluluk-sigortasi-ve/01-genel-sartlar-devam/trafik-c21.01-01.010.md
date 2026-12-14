@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 3. HD 2024/2672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083961900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile; 13.153,00-TL değer kaybı tazminatının sigorta şirketi yönünden 07/01/2021 tarihinden itibaren, diğer davalılar ... ve ... yönünden ise kaza tarihinden itibaren işleyecek yasal faizi ile birlikte müşterek ve müteselsilen tahsili ile davacıya verilmesine, 1.400,00 TL araç mahrumiyeti tazminatının 100,00-TL’sine kaza tarihinden itibaren, bakiye kısmına ise ıslah tarihi olan 04/04/2022 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ...’dan müşterek ve müteselsilen tahsili ile davacıya verilmesine karar verildiği görüldü.
 
 …
@@ -42,6 +44,8 @@ Hükme esas alınan bilirkişi raporunda bilirkişinin, başvuruna ait aracın d
 
 ## Adana BAM 3. HD 2024/2671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084087300)
+
 Davalı ... vekili cevap dilekçesinde özetle; dava dilekçesinde davacı tarafın müvekkili hakkında ileri sürdüğü iddiaların gerçekle uzaktan yakından hiçbir ilgisi bulunmadığını, öncelikle zamanaşımı itirazında bulunduklarını, davacı, davacı tarafın yapılan ceza yargılamasında şikayetçi olmadığını beyan etmiş bulunduğundan manevi tazminat davası açma hakkı bulunmadığını, kazanın oluşumunda müvekkilinin hiçbir kusurunun bulunmadığını, her ne kadar kaza tutanağında müvekkiline de tali kusur izafe edilmiş ise de bu tespiti kabul etmediklerini, kaza tutanağında müvekkiline atfedilen kusurun davacının uğradığı zarara neden olan kusur olmadığını, kazanın oluşumuna asıl etkenin davacının direksiyon hakimiyetini kaybederek spin atması olduğunu, bunun sonucunda davacının refüje çıkarak direğe çarptığını, davacının yaralanmasının bu anda gerçekleşmiş olduğunu, müvekkilinin ise davacıya çarpmamak için manevra yaparak kendisinin de refüje çıktığını, ancak davacının aracına çarpmasının söz konusu olmadığını, bu halde davacının tamamı ile kendi kusuru nedeni ile yaralanmış olduğunu, müvekkilinin aracı arkadan geldiğini ve davacı aracına müdahalesi bulunmadığını, bu nedenle kusur durumunun tam
 anlamı ile tespiti için Adli Tıp Kurumu Trafik İhtisas Dairesinden veya Karayolları Fen Heyetinden kusur raporu alınmasını gerektiğini, davacının Adli Tıp Kurumu 3.
 
@@ -57,6 +61,8 @@ Maddesi (a) ve (b) bendi hükümlerine aykırı, dikkatsiz ve tedbirsizce davran
 
 ## İstanbul BAM 9. HD 2024/2113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100921500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -69,6 +75,8 @@ Bu nedenle İlk Derece Mahkemesince işleten olan 3.kişi olmayan davacının ya
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/2106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098777400)
 
 İhtisas Kurulu raporları ile yukarıda belirtildiği gibi tespit edilmiş olup, kaza tarihi itibariyle ZMMS Genel Şartlardaki düzenleme nedeniyle Özürlülük Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerinin uygulanacağı düşünülerek 24/12/2019 tarihli ATK raporu aldırılmışsa da; Anayasa Mahkemesinin 17.7.2020 tarihinde 2019/40 E-202/40 K. sayılı kararı ile Karayolları Trafik Kanunu’nun 90. maddesinin birinci cümlesinde yer alan “...ve bu Kanun çerçevesinde hazırlanan genel şartlarda …
 
@@ -91,6 +99,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Bakırköy 4. Asliye Ticaret Mahkem
 
 ## İstanbul BAM 9. HD 2024/1944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097288300)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -106,6 +116,8 @@ Hukuk Dairelerinin Anayasa Mahkemesinin 17/07/2020 tarih, 2019/40 Esas ve 2020/4
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2024/1928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067091000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın kabulü ile; 21.377,78 TL araç hasar bedeli, 289,10 TL ekspertiz ücreti toplamı 21.666,88 TL alacağın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -127,6 +139,8 @@ Davacı eldeki davada 25/08/2020 tarihinde meydana gelen maddi hasarlı trafik k
 
 ## İstanbul BAM 8. HD 2024/1893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089491800)
+
 Dava, trafik kazasından kaynaklanan araç değer kaybı ve ikame araç bedeli( kazanç kaybı) istemine ilişkindir.
 
 …
@@ -138,12 +152,16 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 8. Asliye Ticaret Mahke
 
 ## İstanbul BAM 8. HD 2024/1817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092311900)
+
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, kazanın meydana geldiği 01.04.2013 tarihi itibariyle geçerli ZMMS Genel Şartlarının, Karayolları Trafik Kanunu ile Türk Borçlar Kanununun haksız fiillere ilişkin hükümlerine aykırı olmayan hükümleri ile Yargıtay'ın 01/06/2015 tarihinde uygulanmaya başlanılan genel şartların yürürlüğe girmesinden önceki yerleşmiş içtihatları doğrultusunda uygulama yapılması gerekmesine, buna göre; araç sürücünün tam kusurlu olması halinde dahi 3.kişi sıfatıyla dava açan destekten yoksun kalan kişiler bakımından TBK'nın 135. maddesinde düzenlenen alacaklı-borçlu sıfatlarının birleşmesi durumunun gerçekleşmeyecek olmasına, 2918 sayılı KTK'nin uygulanması için kazanın mutlaka karayolunda meydana gelmesi gerekmeyip karayolu ile bağlantısı olan bir alanda meydana gelmesinin de yeterli kabul edilmesine ve davaya konu trafik kazasının meydana geldiği yerin (tarlanın) karayolu ile bağlantısı bulunmasına göre davalının zarardan sorumluluğuna karar verilmesinde isabetsizlik bulunmamakta ise de, kazaya karışan traktörün ticari nitelikte olmaması
 ve davalının, davacı tarafça dava açılmadan evvel yapılan başvuru üzerine 29.03.2016 tarihinde temerrüde düştüğü göz önünde bulundurularak davacı ... lehine hükmolunan tazminata davalının temerrüde düştüğü 29.03.2016 tarihinden itibaren yasal faiz işletilmesine karar verilmesi gerekirken kaza tarihinden itibaren avans faizi işletilmesine karar verilmesi hatalı olup, davalı vekilinin bu hususa isabet eden istinaf nedeni yerindedir. Bununla birlikte, Dairece tespit edilen hukuka aykırılık yeniden yargılama yapılmasını gerektirmediğinden ilk derece mahkemesi kararının HMK m. 353/1-b/2 gereğince kaldırılarak davacı ... yönünden kurulan hükme yönelik taraflar yararına oluşan usuli kazanılmış haklara dokunulmaksızın, davacı ... yönünden hükmedilen tazminata 29.03.2016 tarihinden itibaren yasal faiz işletilmesine yönelik yeniden hüküm kurmak gerektiği sonuç ve kanaatine varılmıştır.
 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Yukarıda başlıkta yazılı bulunan ilk derece mahkemesi kararına karşı davalı vekili tarafından davacı ... yönünden kurulan hükme yönelik istinaf talebinin HMK'nın 346/1 ve 352. maddeleri gereğince USULDEN REDDİNE, davacı ... yönünden kurulan hükme yönelik istinaf talebinin KABULÜNE, a/İstinaf yasa yoluna başvuran davalı tarafından peşin olarak yatırıldığı anlaşılan 3.507,00-TL nispi istinaf karar ve ilam harcının talep halinde kendisine iadesine, b/İstinaf yasa yoluna başvuran davalı tarafından, istinaf aşamasında yapılan diğer giderlerin ise takdiren üzerinde bırakılmasına, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, 2/Başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-b/2 madde hükmü uyarınca kaldırılmasına …
 
 ## İzmir BAM 11. HD 2024/1807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075780900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, 07/08/2015 tarihinde dava dışı ... tarafından sevk ve idare edilen ... plakalı araç ile dava dışı ... tarafından sevk ve idare edilen ... plakalı araçlar arasında meydana gelen çift taraflı, yaralamalı ve vefatlı trafik kazasından kaynaklı kamu davasının görüldüğü, İzmir 17.
 
@@ -156,6 +174,8 @@ Poliçe tarihi olan 31.10.2014 tarihi itibariyle, 01.06.2015 tarihli Karayollar�
 Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/1804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086854000)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -170,6 +190,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin isti
 
 ## İstanbul BAM 40. HD 2024/1773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140197600)
+
 Dava, trafik kazasından kaynaklanan yaralanma nedeniyle geçici ve sürekli iş göremezlik tazminatı istemine ilişkindir.
 
 …
@@ -182,6 +204,8 @@ karar verilmesinde isabet görülmemiştir. Yargıtay 17. Hukuk Dairesi genel ş
 B-Davacı vekilinin istinaf başvurusunun kabulü ile, Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İzmir BAM 20. HD 2024/1690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093737800)
 
 Davalı vekili cevap dilekçesinde özetle; davanın yetkisiz mahkemede açıldığını, davanın haksız fiilden doğan zarara ilişkin tazminat talepli olduğunu, işbu davanın hasarın meydana geldiği yerde, haksız fiilden zarar gören davacının yerleşim yerinde veya müvekkil şirketin merkezinin bulunduğu İstanbul'daki mahkemelerden birinde açılması gerektiğini, davacının, HMK'da yetkili olarak belirtilen mahkemelerin hiçbirinde davasını ikame etmediğini, dava dilekçesinde bahsi geçen 30/09/2011 tarihli kazaya karıştığı belirtilen, ... plakalı aracın, müvekkil şirkete 26/01/2011-2012 tarihleri arasında geçerli olmak üzere 124374811 numarası ile Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigorta Poliçesi ile sigortalı olduğunu, söz konusu poliçede teminat limitinin kişi başına 200.000,00 TL olduğunu, poliçe teminat limitlerini belirtmelerinin davayı kabul anlamına gelmediğini, müvekkil sigortacı şirketin, üçüncü kişilerin uğramış olduğu bedeni zararlardan, sigorta poliçesinde belirtilen azami limitlerle ve işletenin veya işletenin eylemlerinden sorumlu tutulduğu kişilerin kusuru oranında maddi tazminat ile sorumlu tutulabileceğini, müvekkil şirketin daha önce yapmış olduğu ödeme
 dolayısıyla bakiye tazminat borcunun kalmadığını, kaza sebebiyle müvekkil sigorta şirketi nezdinde 124374811-0001 nolu hasar dosyası açılmış olup talebin incelendiğini, ekli temliknameden de açıkça görüleceği üzere davacı yanın, işbu dosyaya konu alacağının %20’sini ...

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/1970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970768500)
+
 26/04/2016 tarihinde yayınlanarak yürürlüğe giren 6704 sayılı Kanunu'nun 5. maddesiyle değişik 2918 sayılı Karayolları Trafik Kanunu'nun 97. maddesinde, zarar görenin, dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerektiği düzenlenmiş, aynı değişiklikle sigorta kuruluşunun başvuru tarihinden itibaren en geç 15 gün içinde başvuruyu yazılı olarak cevaplamaması veya verilen cevabın talebi karşılamadığına ilişkin uyuşmazlık olması hâlinde, zarar görenin dava açabileceği belirtilmiştir.Yasal değişiklikle, zarar gören hak sahipleri ZMSS sigortacısına karşı artık doğrudan dava açamayacak olup yasa ile özel bir dava şartı getirilmiştir.Olayımızda, dava tarihi olan 28/06/2016 itibariyle 2918 sayılı KTK'nın 97. maddesinde yapılan değişiklik yürürlükte olup davacı tarafça dava tarihinden önce davalı sigorta şirketine başvurulmadığı hususunda taraflar arasında bir ihtilaf bulunmamaktadır.Dava şartları, davanın esası hakkındaki yargılamanın devamı için gerekli olan şartlar olup, davanın açılabilmesi için değil, mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır.
 HMK'nın 115/2 maddesi uyarınca mahkeme dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için süre verir.
 
@@ -81,6 +83,8 @@ Davalı vekilinin yerinde görülmeyen istinaf isteminin 6100 Sayılı HMK'nun 3
 
 ## İstanbul BAM 9. HD 2023/1882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959997600)
+
 Dava, trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin davalı sigorta şirketinden rücuen tahsili (itirazın iptali) istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -115,6 +119,8 @@ Davalı sürücünün tam kusurlu olması trafik kazasının meydana gelme şekl
 
 ## İstanbul BAM 8. HD 2023/1818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959172800)
+
 Yönetmeliği'nin 9/1-ç hükmüne göre "Sigorta şirketinin malî bünye zaafiyeti nedeniyle sürekli olarak bütün branşlarda ruhsatlarının iptal edilmesi ya da iflası halinde ödemekle yükümlü olduğu maddi ve bedensel zararlar için" ...'na başvurulabileceği, 28/06/2011 tarihinde içinde yolcu olarak bulunduğu ... plakalı aracın yaptığı trafik kazası sonucu ...'un vefat ettiği, kızını kaybeden davacıya davalı ...'nın meydana gelen zararı tazminle yükümlü bulunması gerektiğinden, hükme elverişli görünen bilirkişi raporu doğrultusunda davanın kabulüne karar verilmesi gerekmiştir." gerekçesi ile; Davanın ıslah edilmiş hali ile KABULÜ ile 51.405,25.-TL 'nin dava tarihinden (28/12/2018) itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, verilen karar davalı vekili tarafından istinaf edilmiştir. Davalı vekilinin istinaf sebepleri;
 Dava tarihinden önce müvekkili kuruma gerekli belgelerle başvuru yapılmadığından, tazminat talebi için başvuru şartı yerine getirilmeden ikame edilen bu davanın usulden reddi gerekirken kabulünün hatalı olduğu, bu davadan ötürü müvekkili kurumun herhangi bir sorumluluğu bulunmadığı, ... plakalı aracın kaza tarihini kapsayan Trafik (ZMSS) Sigortası bulunduğu, bu hususun mahkemece de kabul edildiği, davanın ...
 
@@ -143,6 +149,8 @@ Davacı vekilinin istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK
 
 ## Kayseri BAM 3. HD 2023/1783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947873700)
+
 Davalı sigorta şirketinin istinaf dilekçesinin ekinde sunulan uzman görüşünde olay tarihinde yürürlükte bulunmayan Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerinden de faydalanıldığının belirtilmesi ayrıca hükme esas alınan Erciyes Üniversitesi Tıp Fakültesi, Adli Tıp Anabilim Dalı Başkanlığının ... tarihli raporunun dosya kapsamındaki Kayseri Şehir Hastanesi'nin ... tarihli raporuyla ve dosya arasındaki tüm tıbbi belgelerle uyumlu şekilde hazırlandığı dikkate alınarak; uzman görüşüyle hükme esas alınan maluliyet raporu arasında çelişki bulunduğu kapsamındaki davalı sigorta şirketi istinaf itirazının yerinde olmadığı sonucuna varılmıştır.2918 sayılı KTK md. 97 uyarınca davacının dava açmadan önce sigorta şirketine yazılı olarak başvuruda bulunduğu anlaşıldığından, bir kısım belgelerin eksik olduğu gerekçesiyle bu başvurunun geçersiz sayılması gerektiği yönündeki sigorta şirketinin istinaf itirazının yerinde olmadığı açıktır.
 Ayrıca davacının sigorta şirketine başvurusu sırasında Genel Şartlar uyarınca gerekli tüm belgeleri ("Özürlülük Ölçütü, Sınıflandırması ve Özürlülere verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" kapsamında hazırlanan Kayseri Şehir Hastanesi'nin ... tarihli maluliyet raporu da dahil olmak üzere) başvuru evrakına eklediği anlaşıldığından, sigorta şirketi bakımından temerrüt tarihinin bu başvurudan 8 iş günü sonrası olarak belirlenmesi doğrudur. Zira sigorta şirketinin 28/03/2018 tarihli yazısında eksik belge olarak belirttiği ... plaka sayılı aracın dava konusu olaya karıştığına dair bilgi ve belgeler sigortaya sunulan kolluk görevlilerince hazırlanmış tahkikat evrakı arasında mevcuttur.Son olarak; KTK'nın 6704 sayılı Yasayla değişik 90, 92, 93, 97 ve 99. maddelerinin kimi yönlerden Anayasanın bir kısım hükümlerine aykırılık oluşturacağından bahisle yapılan itiraz başvuruları üzerine, 09/10/2020 günlü ve 31269 sayılı Resmi Gazetede yayımlanan Anayasa Mahkemesinin 17/07/2020 tarih, 2019/40 esas ve 2020/40 karar sayılı ilamında;
 
@@ -155,6 +163,8 @@ Bu durum istinaf incelemesi sırasında duruşma yapılmadan karar verilebilecek
 1-) Davalı ... A.Ş.'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/1709 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977307700)
 
 Davacı vekili dilekçesinde, 30/11/2020 günü sürücü ... sevk ve idaresindeki ... plakalı aracıyla seyir halindeyken yolun sağında bulunan dinlenme tesisinden çıkıp karşıya geçmeye çalışan yaya ...'ye çarpması sonucu müvekkilinin desteği olan ...'nin vefat etmesine neden olan ölümlü yaralamalı ve maddi hasarlı trafik kazasının meydana geldiği, olayla ilgili olarak, kaza mahallinde görevli memurlarca tutulan kaza tespit tutanağına göre; ...'ye asli ve tek kusur verildiğini, bunu kabul etmediklerini, ... plakalı aracın da kusurlu olduğunu, davalı tarafa Düzce Cumhuriyet Başsavcılığı'nın 2020/13375 numaralı soruşturma dosyası ve içinde bulunan tüm belgelerle başvurduklarını, gelir hususundaki asgari ücrete göre hesaplama yapılmasına muvafakat etmelerine rağmen, poliçe sahibinin kusuru olmamasından dolayı ödeme yapamayacaklarını bildirdiklerini, fazlaya ilişkin hakları saklı kalmak kaydıyla; Muris ...'nin eşi olan ...'ye destekten yoksun kalma tazminatı olarak şimdilik 1.000,00 TL'nin ...
 

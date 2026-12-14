@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2024/270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000638000)
+
 Davacı vekili dava dilekçesinde; 02.12.2016 tarihinde ... plakalı aracın müvekkili yaya ...'e çarpması sonucunda meydana gelen kaza ile müvekkilinin ağır yaralanarak sakat kaldığını, kazanın meydana gelmesinde müvekkilinin kusuru bulunmadığını, davadan önce davalı sigorta şirketine başvuru yapıldığını, taraflarına yapılan ödemenin yetersiz olduğunu belirterek, şimdilik 2.000,00-TL geçici iş göremezlik, 1.000,00-TL sürekli iş göremezlik, 600,00-TL bakıcı gideri olan maddi tazminatın kaza tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan tahsil edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -64,12 +66,16 @@ Kişinin Tüm Vücut Engellilik Oranının %8(yüzdesekiz) olduğu ve İyileşme
 
 ## İstanbul BAM 40. HD 2024/267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998706400)
+
 Kabule ve uygulamaya göre yapılan incelemede ise: Hükme esas alınan Adli Tıp Kurumu (ATK) Trafik İhtisas Dairesinin 12/12/2018 tarihli raporunda yönetimindeki otobüsle yerleşim yerinde gündüz görüş alanını kontrol altında bulundurarak tetikte seyretmesi, yolun sağında arıza nedeniyle duran ve onun arkasında yardım için dörtlü uyarı lambaları açık durumda bekleyen araçları dikkate alıp kontrollü biçimde seyrini sürdürmesi gerekirken, bu hususlara uymayıp durmakta duran araca tedbirsiz biçimde çarpan davalı sürücü ... asli derecede %100 oranında kusurlu olduğu, diğer sürücüler ... ve ... ise kusurunun bulunmadığı belirtilmiş; ATK 3'üncü Adli Tıp İhtisas Kurulunun 17/11/2017 gün ve 24755 sayılı raporunda ise, davacının 7/12/2011 günü geçirdiği trafik kazasına bağlı yaralanmasının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğine göre meslekte kazanma gücünden %23,2 oranında kaybetmiş sayılacağı bildirilmiştir.
 Dosyaya eklenen ZMSS poliçesi ile motorlu araç tescil belgesinin tıpkıçekiminden, kazaya karışan ... plakalı aracın ticari işlerde kullanılan otobüs olduğu anlaşılmış; davacı vekili dava dilekçesinde dava ve bedel arttırım dilekçelerinde hükmolunan tazminatlara en yüksek mevduat faizi uygulanmasını istemiştir. Bu itibarla davacı lehine hükmolunan maddi ve manevi tazminata, 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un 2'nci maddesinin, 2'nci fıkrası uyarınca Türkiye Cumhuriyet Merkez Bankasının kısa vadeli avanslar için uyguladığı faizin uygulanmasına karar verilmesi gerekirken, yasal faize hükmedilmesi yerinde görülmemiştir. Davacı vekilinin dilekçesinde ileri sürdüğü manevi tazminata ilişkin istinaf nedenleri bu aşamada inceleme dışı bırakılmıştır.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2024/266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998704400)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -85,6 +91,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2024/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998710200)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: Davalılar ... ve ... vekillerinin, ilk derece mahkemesinin maddi tazminat hükmüne göre istinaf dilekçelerinin incelenmesine: Davacı ... lehine hükmolunan 5.846,33 TL geçici iş göremezlik tazminatının, ilk derece mahkemesinin hükmünü verdiği 2021 yılı için HMK'nin 341'inci maddesinin, 2'nci fıkrasında öngörülen ve aynı Kanunun ek 1/1-2'nci maddesi uyarınca her takvim yılı başından geçerli olmak üzere yeniden değerleme oranında artırılması suretiyle hesaplanan istinaf başvuru sınırı olan 5.880 TL'den az olduğunun anlaşılması karşısında, davalılar ... ve ... vekillerinin, davacı ... lehine hükmolunan geçici iş göremezlik tazminatına ilişkin hükme yönelik istinaf dilekçelerinin HMK'nin 341'inci maddesinin 2'nci fıkrası uyarınca ayrı ayrı reddine karar verilmesi gerekmiştir. Davalılar ... ve ... vekillerinin, ilk derece mahkemesinin manevi tazminat hükmüne yönelik istinaf başvuruları üzerine yapılan incelemede:
 Adli Tıp Kurumu (ATK) 2'nci İhtisas Kurulunun 27/3/2021 gün ve 4905 sayılı raporunda davacı ...'nin 25/9/2015 günü geçirdiği trafik kazasına bağlı yaralanması sebebiyle Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre tüm vücut engellilik oranının %0 olduğu, iyileşme süresinin olay tarihinden itibaren 6 ay kadar uzayabileceği bildirilmiştir. Hükme esas alınan ATK Trafik İhtisas Dairesinin raporunda ise yönetimindeki otomobille seyir halinde iken yola gereken dikkatini vermeyen, direksiyon hakimiyetine özen göstermeyip yol içinde kalacak biçimde seyrini sürdürmeyen davalı sürücü ... %85 oranında kusurlu olduğu, alkollü olduğunu bildiği davalı sürücünün yönetimindeki araca binen davacının ise %15 oranında kusurlu olduğu bildirilmiştir.
 
@@ -94,12 +102,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalılar ... ve ... vek
 
 ## İstanbul BAM 40. HD 2024/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007089900)
+
 Yukarıda açıklanan ilkeler ışığında, manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkında hüküm kurulurken; olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı, bu nedenle tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş biçimi ve tarafların kusur durumları göz önünde tutularak, 4721 sayılı Türk Medeni Kanunu'nun 4'üncü maddesinde belirtildiği gibi, hukuka ve hakkaniyete uygun sonuca varılmalıdır.
 Somut olay yukarıda açıklanan yasal düzenlemeler ve ilkeler ışığında değerlendirildiğinde; davacıların dosya kapsamından anlaşılan sosyal ve ekonomik durumlarına, olayın meydana geliş biçimine, bilirkişi raporundan anlaşılan kusur oranlarına, İstanbul Üniversitesi İstanbul Tıp Fakültesi Adli Tıp Ana Bilim Dalı Öğretim Üyeleri tarafından düzenlene rapor içeriğine göre Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği Hükümlerine göre 2/6/2014 günü maruz kaldığı trafik kazasına bağlı yaralanmasının %28 oranında kalıcı iş göremezlik durumuna neden olduğu belirtilen davacı ...'in yaralanmasının ağırlığına ve olayın meydana geldiği tarihe göre, kazada yaralanan davacı ... ile adı geçen davacının annesi olduğu anlaşılan davacı ... lehine hükmolunan manevi tazminat miktarında isabetsizlik bulunmadığı sonucuna varılmıştır.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı İstanbul Büyükşehir Belediyesi vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## Ankara BAM 26. HD 2024/221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006572200)
 
 Davacı vekili, 06.08.2017 tarihinde dava dışı sürücünün idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın, davacının içinde yolcu olarak bulunduğu ... plakalı araca çarpması sonucunda meydana gelen kazada davacı ...'ın kalıcı şekilde iş göremez hale geldiğini, kazanın meydana gelmesinde sigortalı araç sürücüsünün tam ve asli kusurlu olduğunun kaza tespit tutanağında belirtildiğini, davalı sigorta şirketine tüm belgelerle yapılan başvurunun 22.08.2017 tarihinde tebliğ edildiğini, davalı tarafça heyet raporu almadan oran belirlemesi yapıldığını beyan ettiğini, başvurunun sonuçsuz kaldığının kabulü gerektiğini, taleplerinde tüm denkleştirme nedenlerinin dikkate alındığını ve davalının sigortalısının tam kusuruna dayanıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 3.500,00 TL iş göremezlik tazminatının 20.10.2017 tarihinden itibaren avans faizi ile birlikte davalıdan müştereken ve müteselsilen tahsiline karar verilmesini istemiş, yargılama sırasında 09.03.2021 tarihli dilekçesi ile talebini 163.736,08 TL'ye, 15.07.2021 tarihli dilekçe ile 191.039,67 TL'ye artırmıştır.
 
@@ -123,6 +135,8 @@ Davalı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi karar�
 
 ## Ankara BAM 35. HD 2024/204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000675000)
+
 Davalı vekili cevap dilekçesi ile; dava açılmadan önce sigorta şirketine ... tarafından yazılı başvuru yapıldığını, ...'in başvurusunun reddedildiğini zira, müvekkiline iletilen belgeler arasında yer alan trafik kazası tespit tutanağının incelenmesinde ve ekte sundukları bilirkişi raporu doğrultusunda plakası tespit edilemeyen araç sürücüsünün kazanın meydana gelmesinde kusurunun bulunmadığının tespit edildiğini, müvekkilinin sorumluluğunun Zorunlu Mali Mesuliyet Sigortası bulunmayan araç sürücüsünün kazanın oluşumundaki kusuru ile sınırlı olduğunu, ticari faiz talep edilmesinin doğru olmadığını belirterek, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -141,6 +155,8 @@ Yönetmeliği”ne göre ve yetkili olduğu anlaşılan Ankara Üniversitesi Tı
 
 ## İstanbul BAM 40. HD 2024/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998744800)
+
 İstanbul Anadolu 10'uncu Asliye Ceza Mahkemesinde görülen 2019/288 (E) sayılı davada Adli Tıp Kurumu (ATK) trafik ihtisas dairesi tarafından düzenlenen raporda, yönetimindeki otomobil ile gündüz vakti yerleşim yeri için hız sınırının 50 km./sa. olarak belirtildiği, cadde üzerinde seyir halinde iken dikkatini yola vermesi, olay yerinde yolun karşısına geçmek üzere yolun ortasına kadar gelen yayaları gördüğün de sesli uyarıya ek olarak kazayı engelleyecek biçimde zamanında frenle birlikte etkin önlem alması gerekirken, bu konulara yeterince özen göstermeye, solundaki şerit çizgisi üzerinden seyir şeridine koşarak giren yayaya çarpan davacı sürücü ... alt düzeyde tali kusurlu; karşıdan karşıya geçiş yaptığı olay yerinde, taşıt yoluna girmeden önce yolu yeterince kontrol etmeyen, gelen araçların seyir durumlarını dikkate alması, geçiş hakkını taşıt yolu üzerinde seyir halinde olan araçlara vermesi gerekirken, bu hususlara uymadan kendi güvenliğini tehlikeye düşürecek biçimde sağından gelen ve ilk geçiş hakkına sahip davalı sürücü idaresindeki otomobilin seyir şeridine koşarak giren davacı yaya ... asli kusurlu olduğu belirtilmiş; hükme esas alınan aktüerya uzmanı ile kusur ve hasar
 bilirkişi tarafından birlikte düzenlenen raporda ise, kazanın oluş biçimi irdelenerek, araçların gelişini kontrol etmeyip kendisine yaklaşan aracın hızını ve yakınlığını göz önüne almadan güvenli geçiş yapmayan davalı ... %75, yayaların karşıdan karşıya geçiş yapabileceğini göz önüne alarak hızını yavaşlatması, yola giriş yapabilecek kişileri kontrol etmesi, hızını çarpmadan durabileceği seviyeye düşürmesi, sesli uyarıya ek olarak frenle birlikte etkili önlem alması gerekirken bu yükümlülüklerini yerine getirmeyen davalı sürücü ... ise %25 oranında kusurlu olduğu belirtilmiş, böylece davalı sürücü ... ile davacı yaya ... kaza sırasındaki konumları ve davacı ile davalı sürücünün davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranlarının, yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişiler kurulu raporunun hükme esas alınmasında hukuka aykırılık
 bulunmadığı kabul edilmiştir.25/2/2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 13/2/2011 gün ve 6111 sayılı Bazı Alacakların Yeniden Yapılandırılması ile Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve Diğer Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanunun 59'uncu maddesiyle değiştirilen KTK 98'inci maddesinde trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın SGK tarafından karşılanacağı öngörülmüştür.
@@ -150,6 +166,8 @@ bulunmadığı kabul edilmiştir.25/2/2011 tarihli Resmi Gazetede yayımlanarak 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekili ile davalı ... AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi uyarınca ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 40. HD 2024/165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998501100)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -162,6 +180,8 @@ yaralanması sebebiyle Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oran�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:I-Davalılar ... ve ... vekillerinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi gereğince ayrı ayrı esastan reddine …
 
 ## Ankara BAM 26. HD 2024/148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000460700)
 
 Davacı vekili dava dilekçesinde özetle; 25.04.2011 tarihinde, davalı şirkete ZMMS poliçesi ile sigortalı olan ... plakalı aracın sürücüsünün direksiyon hakimiyetini kaybetmesi nedeniyle meydana gelen tek tarafla kazada araçta yolcu olarak bulunan davacı ...'un yaralandığını, maluliyetinin oluştuğunu belirterek belirsiz alacak davası olarak 1.000,00.TL (500,00 TL geçici işgöremezlik tazminatı, 500,00 TL süreli işgöremezlik tazminatı) maddi tazminatın dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 

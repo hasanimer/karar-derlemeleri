@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2026/908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204709600)
+
 Davalı ... Araç Kiralama ...
 
 …
@@ -75,6 +77,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/15681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198104300)
+
 Davacı vekili dava dilekçesinde; davalıya zorunlu mali mesuliyet sigorta (ZMMS) poliçesi ile sigortalı aracın karışmış olduğu 13.01.2017 tarihli trafik kazasında davacının malul kaldığını, sigorta şirketine usulüne uygun başvuru yapıldığını ancak ödeme olmadığını beyanla, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik belirsiz alacak olarak 15.000,00 TL sürekli iş göremezlik tazminatının 02.01.2023 tarihinden itibaren yasal faiziyle birlikte davalıdan tahsilini talep etmiş; yargılama sırasında talebini 330.000,00 TL'ye yükseltmiştir.
 
 …
@@ -114,6 +118,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/13789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186643200)
+
 Davacı vekili dava dilekçesinde; davacının kızı olan ...'ın 24.12.2015 tarihinde yaptığı tek taraflı kaza neticesinde vefat ettiğini, davacının destekten yoksun kaldığını, desteğin ... Üniversitesi ... Bölümü mezunu olduğu ve elde edeceği gelirin ...
 
 …
@@ -152,6 +158,8 @@ Yukarıda (1) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/10801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183989400)
+
 Davacı vekili dava dilekçesinde; davalı ... tarafından Kasko Sigorta Poliçesi ile teminat altına alınan aracın 11.08.2021 tarihinde hasar gördüğünü belirterek belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 40.001,00 TL araç pert bedelinin temerrüt tarihinden itibaren işleyecek avans faizi ile tahsiline karar verilmesini talep etmiş; bedel artırım dilekçesiyle taleplerini 185.000,00 TL'ye yükseltmiştir.
 
 …
@@ -167,6 +175,8 @@ Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlar�
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davalı vekilinin temyiz itirazının kabulü ile Uyuşmazlık Hakem Heyeti kararına bir bent eklenmek suretiyle "Hasarlı aracın trafikten çekme belgesiyle ve üzerindeki takyidatlardan âri (temiz) olarak davalı sigortacıya teslimine " ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2025/9293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194654100)
 
 Davacı vekili dava dilekçesinde;davalı şirkete ihtiyari mali sorumluluk sigortası (İMSS) sigortalı aracın 02.07.2021 tarihinde karıştığı trafik kazasında, araç içinde yolcu olan müvekkilinin yaralandığını ve sürekli iş göremezliğe uğradığını açıklayarak fazlaya dair hakları saklı kalmak kaydıyla 50,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş; talebini 300.000,00 TL olarak ıslah etmiştir.
 
@@ -185,6 +195,8 @@ Yukarıda açıklanan sebeple davalı vekilinin temyiz itirazlarının kabulü i
 
 ## Yargıtay 4. HD 2025/9163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174991500)
+
 Davacı vekili dava dilekçesinde; sürücü olan müvekkili ile davalıya trafik sigortalı araç arasında 08.06.2018 tarihinde meydana gelen kazada davacının yaralandığını beyanla fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının kaza tarihinden itibaren işleyecek reeskont faizi ile davalıdan tahsilini talep etmiştir.
 
 …
@@ -200,6 +212,8 @@ Dosyanın incelenmesinde; kaza tespit tutanağında davalıya sigortalı araç s
 Yukarıda açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/8062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166866300)
 
 Davalı vekili cevap dilekçesinde; ceza mahkemesinde beraat kararı verildiğini, kazada davalının kusurunun olmadığını davanın reddi gerektiğini savunmuştur.
 

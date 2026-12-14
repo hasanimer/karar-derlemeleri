@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2022/2378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845825900)
+
 Davacı vekili dava dilekçesinde özetle; davacıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı, davalılardan .... Ltd. Şti. adına kayıtlı ...’nin sevk ve idaresindeki ...plakalı araçla 30/01/2015 tarihinde dava dışı ... plakalı araca çarpması sonucu oluşan maddi hasarlı trafik kazası sonucu davacı tarafından dava dışı ... plakalı araç sahibine 05.05.2015 tarihinde 20.000,00 TL ödeme yapıldığını, kaza anından davalı sürücü ...’nin 1,95 promil alkollü olduğunu, davalılara 12.08.2015 tarihinde rücüu yazısı gönderilmesine rağmen ödeme yapmadıklarını bunun üzerine alacağın tahsili için Ankara 31.
 
 …
@@ -42,6 +44,8 @@ Asliye Ticaret Mahkemesinin 09.09.2019 tarih 2017/716 Esas 2019/721 Karar sayıl
 
 ## İstanbul BAM 40. HD 2022/1999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855114000)
+
 Şirketi olduğu, kaza tarihinin ise poliçenin yürürlük süresi olan 20/08/2015 tarihinde gerçekleştiği, sigorta şirketi ile dava dışı ... arasında 82.492,55 TL tazminat ödenmesi konusunda uzlaşmaya varıldığı görülmektedir. Poliçe başlangıç tarihindeki Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.4-d maddesi uyarınca ödemede bulunan sigortacı, ilgili mevzuatta belirlenen seviyenin üzerinde alkollü alkol almış kişilerce sigortalı aracın kullanılması sırasında meydana gelen zararları sigortalıdan rücuen isteyebilir. Trafik Sigortası Genel Şartlarının B.4 maddesinde belirtilen rücu sebeplerine ilişkin ZMSS şirketi tarafından sadece sigorta sözleşmesinin tarafı (âkidi, sigortalısı) hakkında dava açılabilir. Herhangi bir nedenle araç işleteninin değişmesi, husumetin sigortalı yerine işletene ait olması sonucunu doğurmaz. Bir başka ifadeyle, husumet sigorta sözleşmesine aykırı davranan davalı sigortalıya aittir. Bu itibarla, somut olaya emsal teşkil etmeyen yargı kararlarına dayanılarak ileri sürülen istinaf itirazlarında isabet bulunmamaktadır.
 Bu durumda, kaza sırasında aracın yasal sınırın üzerinde alkollü bir şekilde kullanılması ve kazanın münhasıran alkolün etkisiyle meydana gelmesi durumunda sigortacının, sigortalı davalıya rücu hakkı bulunmaktadır. (Yargıtay 17. Hukuk Dairesi 2010/2887 Esas - 2011/1755 Karar; aynı daire 2018/6426 Esas - 2020/781 Karar; aynı daire 2016/19118 Esas - 2019/9533 Karar; aynı daire 2016/ 12054 Esas - 2019/4925 Karar sayılı kararı ve benzer nitelikteki kararları) Yargıtay'ın yerleşik uygulamalarında ve konuya ilişkin Yargıtay Hukuk Genel Kurulunun 13/05/2015 tarih ve 2013/17-2156 Esas ve 2015/1338 Karar ve 26/02/2014 tarih ve 2013/17-626 Esas - 2014/146 Karar sayılı kararları uyarınca, sürücünün aldığı alkolün oranının doğrudan doğruya sonuca etkisi bulunmadığından, olayın salt alkolün etkisiyle gerçekleşip gerçekleşmediğinin, alkol dışında başka unsurların da olayın meydana gelmesinde rol oynayıp oynamadığının saptanması gerekmektedir. Bir başka ifadeyle, bu türden açılan davalarda sürücünün yasal sınırın üzerinde alkollü olması, yalnız başına hasarın teminat dışında kalmasını gerektirmez.
 
@@ -51,6 +55,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 
 ## İstanbul BAM 40. HD 2022/1996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834916400)
+
 Eldeki dava, trafik sigortasına dayalı olarak üçüncü kişilere ödeme yapan davalı ... şirketinin, sigortalı araç sürücüsünün alkol raporu aldırmadan ve kaza tespit tutanağı düzenlenmeden olay yerini terk etmesi nedeniyle, trafik sigortası genel şartlarına aykırı davranıldığından bahisle, rücu hakkının doğduğu iddiasıyla üçüncü kişilere yapmış olduğu ödemenin rücuen tahsili amacıyla, davacı sigortalı ve araç sürücüsü gözüken diğer davacı hakkında başlattığı icra takibinden kaynaklı menfi tespit istemine ilişkindir. 03/06/2012 tarihinde gerçekleşen kaza tarihi itibarıyla yürürlükte bulunan trafik sigortası genel şartlarında alkollü araç kullanmak ve ehliyetsizlik hali rücu sebebi olarak düzenlenmiş ise de salt olay yerinin terk edilmesi rücu sebebi olarak kabul edilmemiştir. Ancak, Yargıtay 17. Hukuk Dairesinin 2011/9220 Esas - 2012/2906 Karar sayılı kararında ve benzer nitelikteki kararlarında, ZMSS Genel Şartları ve TTK.
 1292/3. maddesi uyarınca rizikonun gerçekleştiğine dair doğru ihbar mükellefiyetinin kasten yerine getirilmemesi veya iyiniyet kurallarına açıkça aykırı şekilde sigorta teminatı dışında kalan bir hususun, riziko teminatı içinde kalmış gibi ihbar edilmesi halinde bu durumun rücu sebebi teşkil edeceği kabul edilmektedir.Somut olayda, sigortalı aracın aynı zamanda kasko sigortacısı da olan davalı ... şirketi ile davacı arasında İstanbul 7. Asliye Ticaret Mahkemesinin 2013/542 Esas - 2016/321 Karar sayılı dosyasında görülen kasko sözleşmesinden kaynaklanan hasar tazminatı davasında, davalı ... şirketi, aynı yönde, rizikonun teminat dışında olduğunu savunmuştur. Mahkemece, istinaf itirazına konu edilen kişiler de dinlenilmek ve diğer deliller toplanmak suretiyle yapılan yargılama sonucunda davanın kabulüne karar verilerek 100.000 TL sigorta tazminatının eldeki davanın davalısından tahsiline karar verilmiştir.
 
@@ -59,6 +65,8 @@ Eldeki dava, trafik sigortasına dayalı olarak üçüncü kişilere ödeme yapa
 KARAR: Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi uyarınca davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 20. HD 2022/1851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851104000)
 
 Davalı vekili cevap dilekçesinde özetle; yapılan icra takibi ve açılan davanın haksız olduğunu, davalıya husumet yöneltilemeyeceğini, her ne kadar araç davalı şirketin mülkiyetinde olsa da aracın şirket çalışanı ... tarafından yetkililerin izni olmadan alındığını ve kaza yapıldığını, davalının olayda sorumluluğu bulunmadığını, KTK 85. md gereğince işletenin trafik kazası sonucu meydana gelen zarardan sorumlu olduğunu, şirket çalışanı ...'in farazi işleten sıfatı ile sorumlu olduğunu, İzmir 4. ATM 2016/386 E sayılı dosyasının davalıya ihbar edilmediğini ayrıca İzmir 4.
 
@@ -83,6 +91,8 @@ Davacı vekilinin İzmir 6. Asliye Ticaret Mahkemesi'nin 09/12/2019 tarihli 2019
 
 ## İstanbul BAM 40. HD 2022/1787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824069800)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir. Aynı zamanda davacılardan ...'nun eşi, davacılar ... ve ...'nun babası olan destek ...'nun, yönetimindeki davalı ... AŞ'ye ZMSS poliçesi ile sigortalı ... plakalı araç ile 1/4/2014 günü seyir halinde iken meydana gelen trafik kazası sonucu öldüğü konusunda bir uyuşmazlık bulunmamaktadır. Somut olayda, tartışılması gereken hukuki sorun, 1/4/2014 tarihinde meydana gelen trafik kazası sonucu destek ...'nun ölümü nedeniyle davacılar lehine destekten yoksun kalma tazminatına hükmedilip hükmedilemeyeceğine ilişkindir.
 Destek ...'nun Adli Tıp Kurumu Morg İhtisas Dairesinde yapılan otopsisi kapsamında düzenlenen 27/5/2014 tarihli otopsi raporu içeriğinden anlaşılan adı geçen desteğin 212 mg/dl (2,12 promil) etanol oranında alkollü olduğuna ilişkin tespit; kolluk tarafından düzenlenen olay yeri inceleme raporu ile "Ölümlü/Yaralanmalı Trafik Kazası Tespit Tutanağı" içeriği ile kolluk tarafından düzenlenen olay yeri krokisinden anlaşılan desteğin yönetimindeki beyaz renkli ... marka ... plakalı araç ile dava dışı sürücü ...'ın yönetimindeki siyah renkli ... marka ... plakalı araçlarda meydana gelen hasarların oluştuğu yerler ile otomobillerin bulundukları konum, olay nedeniyle başlatılan soruşturmada kolluk tarafından düzenlenen 9/4/2014 tarihinde düzenlenen "CD İzleme Tutanağı" içeriğinden anlaşılan siyah renkli ... plakalı otomobilin seyir yönü ile çarpmanın ardından oluşan durum birlikte değerlendirildiğinde, davacıların desteği ...'nun yönetimindeki ... plakalı otomobil ile alkollü biçimde ters yönde seyir halinde olduğu kabul edilerek, buna göre kusur durumuna ilişkin rapor düzenlenmesinde isabetsizlik bulunmamaktadır.
 
@@ -94,6 +104,8 @@ Bu itibarla davacılar vekilinin dilekçesinde ileri sürdüğü kusura ilişkin
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacılar vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2022/1601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801538300)
 
 Dava, zorunlu mali mesuliyet kapsamında davacı sigorta şirketi tarafından kaza sonucunda sigortalısının karşı taraf aracına verdiği zararı ödemesi nedeniyle yapılan ödemenin teminat dışı olduğu iddiasıyla davalı sigortalısından rücuen tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -111,6 +123,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf 
 
 ## İstanbul BAM 40. HD 2022/1576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806493500)
+
 Sigorta yönünden açılan davanın esası hakkında karar verilmesine yer olmadığına karar verilmiş, 31/10/2019 tarihli tavzih kararıyla da hükümdeki "ıslah talebi de nazara alınarak davanın kısmen kabulü ile" kısmı ile hüküm fıkrasının 1 nolu bölümündeki "fazlaya dair talebin reddine" kısmının hükümden çıkarılması suretiyle hükmün tavzihine karar verilmiştir. Karara karşı davalı ... Sigorta AŞ vekili, davaya konu kazanın meydana gelmesinde müvekkili şirket nezdinde sigortalı bulunan araç sürücüsünün kusurunun bulunmadığını, mahkemece alınan 04/04/2017 tarihli bilirkişi raporu ile Adli Tıp Kurumu Trafik İhtisas Dairesinden alınan raporda müvekkiline sigortalı araç sürücüsünün kusurunun bulunmadığının tespit edilmesine rağmen mahkemece hükme esas alınan raporda ise zorlama gerekçelerle müvekkiline sigortalı araç sürücüsüne kusur izafe edildiğini, karşı araç sürücüsünün alkollü olduğunu ve süratli bir şekilde, şerit ihlali yaparak tam kusuru ile kazaya sebebiyet verdiğini belirterek istinaf başvurusunda bulunmuştur. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir. Dosya kapsamından 05/02/2012 tarihinde, davalı ... Sigorta AŞ nezdinde zorunlu mali sorumluluk sigortası poliçesi ile sigortalı ... plakalı araç ile davalı ... Sigorta AŞ nezdinde zorunlu mali sorumluluk sigortası poliçesi ile sigortalı ... plakalı aracın karıştığı trafik kazası sonucu, ... plakalı araçta yolcu olarak bulunan davacının yaralandığı anlaşılmış, mahkemece alınan İzmir ATK Başkanlığı'nın 27/01/2017 tarihli raporunda davacının meslekte kazanma gücünde azalma (kalıcı sakatlık-maluliyet) oranının % 5.2 olduğu, yaralanmasının 9 ayda tıbbi şifa bulacağı belirlenmiştir. Trafik kazası tespit tutanağında, ... plakalı araç sürücüsü ...'nun 2918 sayılı KTK'nın 84. maddesinde geçen asli kusurlardan "şeride tecavüz etme" kuralını ihlal ettiğinden 1. derecede, ... plakalı araç sürücüsünün 52/1-a "Araçların hızlarını, dönemeçlere girerken azaltmamak" kuralını ihlal ettiğinden 2. derecede kusurlu olduğu tespit edilmiştir.
 
@@ -122,6 +136,8 @@ Mahkemece ATK Trafik İhtisas Dairesinden alınan 26/03/2018 tarihli kusur rapor
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2022/1541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819195400)
 
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355'inci maddesi kapsamında ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı yapılan inceleme sonunda:
 Davacıların desteği ...'in yolcu olarak bulunduğu, kolluk tarafından düzenlenen "Ölümlü/Yaralanmalı Trafik Kazası Tespit Tutanağı" içeriğinde 2,39 promil oranında alkollü olduğu belirtilen ve Gebze Fatih Devlet Hastanesinde düzenlenen rapor içeriğine göre de 2,40 mg/dl etanol tespit edilen sürücüsü dava dışı ...'nin yönetimindeki ... plakalı otomobilin, bölünmüş yolu ayıran hendeği geçerek, bölünmüş yolun karşı yönünden gelen ...'ın yönetimindeki araca çarpması sonucu öldüğü, diğer yandan olaya ilişkin Gebze 1'inci Ağır Ceza Mahkemesinin 2017/187 (E) - 2018/55 (K) sayılı gerekçeli kararının içeriğinde yer verilen Adli Tıp Kurumu Trafik İhtisas Dairesinin raporunda; ...'nin sevk ve idaresindeki otomobil ile seyri sırasında olay mahalline geldiğinde, dikkatini yola vermemesi, dikkatsiz ve tedbirsiz bir şekilde seyretmesi, hızını aracının teknik özelliklerine, mahal ve yol şartlarına göre ayarlamaması sonucu aracının direksiyon hakimiyetini kaybetmesi ve kontrolsüzce sola savrulup karşı istikamet şeridine girerek, karşı istikametten gelen müteveffa sürücü idaresindeki kamyonet ile kamyonetin istikamet şeridi üzerinde karşılıklı çarpışmaları sonucu sebebiyet verdiği kazada dikkat ve
@@ -137,6 +153,8 @@ Aynı Kanunun 85/1'inci maddesinde, bir motorlu aracın işletilmesi bir kimseni
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2022/1190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812715100)
 
 Dava konusu olayda davacının, kask ve bunun gibi koruyucu ekipmanlar kullanmayarak zararın artmasına sebep olduğu, dava dışı sürücünün içkili olduğunu bilerek aracına bindiği ve araç sürücüsünün içkinin etkisiyle yaptığı kazada yaralandığı, mahkemece; bilirkişi tarafından belirlenen zarar miktarı üzerinden hem davacı hatır taşıması ile taşındığı için hatır taşıması indirimi, hem de sürücünün alkol alması ve hız yapmasını engellemediği için ve koruyucu ekipmanlar kullanmadığı için müterafik kusur indirimi yapılması gerekirken, bu hususların göz ardı edilmesi suretiyle tazminata hükmedilmesinin hukuka aykırı olduğu, karara gerekçe yapılan bilirkişi raporunun hatalı ve verilen kararda belirtilen tazminat tutarının fahiş olduğu, raporda malulün beklenen ömrünün 28 yıl olarak hesaplandığı, yaptıkları hesaplamada malulün eklenen ömrünün 27,79 yıl ve beklenen ömrün bitiş tarihinin de 10.03.2042 olarak hesaplandığı, bu nedenle bilirkişi tarafından yaklaşık 2,5 ay daha fazla hesaplama yapıldığı ve tazminat tutarının 207.924 TL olması gerekirken bilirkişi tarafından hesaplanan sürekli iş göremezlik tazminat tutarının 209.731-TL olarak ve kendilerinin hesabından 1.807-TL daha fazla ve hatalı
 olduğu, davacının talebinin davanın açılış tarihi itibariyle zamanaşımına uğradığı halde davanın kabulüne karar verilmesinin hukuka aykırı olduğu, hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazasına bağlı cismani zarar nedeniyle sürekli iş göremezlik tazminatı istemine ilişkindir. Dosya kapsamından;

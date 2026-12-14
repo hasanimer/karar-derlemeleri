@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2022/494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749730900)
+
 Davacı vekili dava dilekçesinde özetle; 14/02/2017 tarihinde müvekkiline ait ... plakalı ...
 
 …
@@ -47,6 +49,8 @@ Davalı vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 08/11/2018 tarihli, 201
 
 ## İzmir BAM 11. HD 2022/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734281500)
+
 Davacı vekili, 21.05.2018 tarihli ıslah dilekçesi ile bilirkişi raporu doğrultusunda hasar bedelini 62.500,00 TL'ye, değer kaybı alacağını 5.000,00 TL'ye yükseltmiş, hasar bedeli alacağının 33.000,00 TL'sinin davalı ... Sigorta A.Ş.'den poliçe limiti dahilinde, kalan 34.500,00 TL'sinin ise davalı ... Sigorta Kooperatifinden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -65,6 +69,8 @@ Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kan
 
 ## İzmir BAM 11. HD 2022/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729805700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, meydana gelen hasar nedeniyle davalının ödemesi gereken gerçek hasar tutarının 265.820,50 TL olduğu halde davalının 230.000,00 TL ödemede bulunduğu, davacının gerçek zararının tam olarak karşılanmadığı, alınan denetime ve hüküm kurmaya elverişli bilirkişi raporuna göre gerçek zarar miktarı ile davalı kasko sigorta şirketi tarafından ödenen meblağ arasındaki fark tutarının 35.820,50.- TL olduğu gerekçesiyle davanın kabulü ile 35.820,50 TL maddi zarar bedelinin dava tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -78,6 +84,8 @@ KTK.111.maddesi kasko sözleşmelerinde uygulanamayacağı gibi davacı tarafın
 Davalı vekilinin istinaf başvurusunun KABULÜ ile İzmir 3.Asliye Ticaret Mahkemesinin 20.11.2018 tarih 2018/175 Esas 2018/1245 Karar sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727077500)
 
 Davalı ... Sigorta A.Ş vekili cevap dilekçesinde özetle;davacı tarafından vekalet verilen ... ile yapılan protokol, sulh, feragatname ve ibraname ile; ...
 
@@ -99,6 +107,8 @@ bedelinin 95.000.00.-TL olarak bulunacağı, trafik sigortacısı ... Sigorta A.
 
 ## İzmir BAM 11. HD 2022/161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724792800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı sürücünün % 100 oranında kusuruyla kazanın meydana geldiği, aracın ağır hasarlı olduğu, pert total olarak değerlendirilmesi gerektiği, davacının gerçek zararının 45.5000,00 TL - 22.500,00 TL= 23.000,00 TL olduğu, tespit giderlerinin yargılama gideri olarak değerlendirilmesi gerektiği, dava tarihinde aracın pert totale tabi tutulacağının belli olmadığı, bilirkişi raporuyla değer kaybının oluşmayacağının ortaya çıktığı, davacının dava açarken değer kaybı talebinde bulunmakta haklı olduğu, bu nedenle davalı sigorta lehine pert total nedeniyle red vekalet ücreti ve yargılama gideri takdir edilmediği gerekçesiyle davacının hasar tazminatı davasının kabulü ile 23.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle tahsiline, değer kaybı bedeline yönelik tazminat talebinin aracın pert total işlemine tabi tutulması nedeniyle reddine karar verilmiştir.
 
 …
@@ -115,6 +125,8 @@ Delil tespiti dosyasında alınan kök ve ek raporda aracın piyasa rayici yön�
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729211300)
 
 Tüm bu sebeplerle mahkemece alınan bilirkişi raporu dikkate alınmayarak davacı ile davalı arasında davacıya ait aracın sovdaj bedeli olarak 12.100,00-TL ve tazminat bedeli olarak da 12.900,00- TL üzerinden mutabakata varıldığı,12.100,00-TL'nin ödenmiş olması 12.900,00- TL'nin ödenmemiş olması sebebiyle itirazın iptali ile takibin 12.900,00-TL asıl alacak üzerinden avans faizi işletilmek üzere takip şartlarının aynen devamına, fazlaya ilişkin talebin reddine, icra inkar tazminatının şartları oluşmadığından reddine, kötü niyet tazminatı talebinin şartları oluşmadığından reddine karar vermek gerektiği '', gerekçesiyle, Davanın KISMEN KABULÜ İLE, İstanbul Anadolu ... İcra dairesi ... Esas sayılı dosyasında yapılan itirazın iptali ile takibin 12.900,00-TL asıl alacak üzerinden avans faizi işletilmek üzere takip şartlarının aynen devamına, Fazlaya ilişkin talebin reddine, 2-İcra inkar tazminatı talebi oluşmadığından REDDİNE, 3-Kötü niyet tazminatı oluşmadığından REDDİNE, karar verilmiştir. Karara karşı davalı ... vekili, tarafından istinaf kanun yoluna başvurulmuştur. İstinaf nedenleri:
 Davalı ... vekili; davacıya sovtaj bedeli ödeme yapılmış olup aracın çalıntı olduğunun anlaşılması üzerine zarar teminat dışı olduğundan başkaca ödeme yapılmadığını, bilirkişi raporu da bu yönde olmasına rağmen yerel mahkemece verilen kararın hukuka ve içtihatlara aykırı olduğunu belirterek kararın kaldırılmasını istemiştir. 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince, İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava trafik kazasından kaynaklanan maddi tazminat istemine ilişkin itirazın iptali davasıdır.
@@ -154,6 +166,8 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 9. HD 2021/1959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703768400)
+
 Dosya kapsamından, 24/12/2013 tarihinde ... plakalı aracın davacıya kasko sigortalı ... plakalı araca arkadan çarpması sonucunda gerçekleşen trafik kazası neticesinde, .... plakalı araçta oluşan hasar nedeniyle sigortalısına ödenen bedelin rücuen tahsilinin talep edildiği anlaşılmaktadır. Somut uyuşmazlıkta Mahkemece kusur ve tazminatın belirlenmesi için alınan bilirkişi raporunda taraflar arasında düzenlenen kaza tespit tutanağı çerçevesinde değerlendirme yapılarak davalı araç sürücünün ise % 100 oranında kusurlu olduğu belirlenmiştir. Bu durumda taraflarca düzenlenen aksi ispat edilemeyen kaza tespit tutanağı esas alınarak düzenlenen kusur raporunun olayın oluşuna uygun düştüğü nazara alındığında kusura yönelik istinaf itirazı yerinde görülmemiştir. Kaza yeri Türkiye olsa bile yurtdışında kayıtlı aracın meydana gelen kaza nedeniyle tamir ettirilmeden yurtdışına götürülmesi halinde, tamir bedelinin yurtdışındaki malzeme ve işçilik fiyatları ile değerlendirilmesinde yasaya aykırı bir yön bulunmamaktadır.
 Davacı taraf bu açıdan aracını Türkiye' de tamir ettirmeye yada Türkiye koşullarındaki hasar bedeli ile tazmine zorlanamayacağından davalı vekilinin istinaf talebi yerinde görülmemiştir. (Benzer yönde Yargıtay 17. Hukuk Dairesinin 18.6.2013 tarih, 2013/8078 Esas ve 2013/9341 Karar sayılı kararı). Ancak hükme esas alınan bilirkişi raporunda hasarın kaza ile uyumu, hasarlanan parçaların değeri , tamirinin ekonomik olup olmadığı, pert, sovtaj değeri, araç değeri yönünden dava dilekçesinde eklenen ekspertiz raporuna atıf yapılarak değerlendirme yapılmış olduğu raporun bu nedenle denetime elverişli olmadığı, ayrıca davalı ... Sigorta A.Ş. tarafından yapılan ödemeye ilişkin belgelerin celp edilip, davalı sigorta şirketi tarafından yapılan ödemenin ödeme tarihindeki Euro kurundan hesaplanarak tespit edilen tazminat miktarından düşülerek sonucuna göre değerlendirilmesi gerekmektedir. 818 sayılı Borçlar Kanunu'nun 83/son maddesi (6098 sayılı TBK m. 99) hükmüne göre, yabancı para borcunun vadesinde ödenmemesi halinde alacaklı, bu borcun vade veya fiili ödeme günündeki rayice göre Türk parası olarak ödenmesini isteyebilir.
 
@@ -162,6 +176,8 @@ Davacı taraf bu açıdan aracını Türkiye' de tamir ettirmeye yada Türkiye k
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili, davalı ... vekili ve davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Gaziantep BAM 17. HD 2021/1866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718602100)
 
 Davalı .... vekili cevap dilekçesinde; açılan davayı kabul etmediklerini, davacının trafik kurallarını ihlal ettiğini, kazanın oluşumunda müvekkilinin bir kusurunun olmadığını, halefleri olan sigorta şirketleri kusur konusunda mutabık kaldıklarını, bu mutabakat tarafları ve sigorta şirketlerini bağlayıcı nitelikte olduğunu, davacının bahsettiği 5.Asliye Hukuk Mahkemesinin 2018/15 D.İŞ sayılı kararı taraflarına tebliğ edilmediğini belirterek açılan davanın reddini savunmuştur.
 
@@ -186,6 +202,8 @@ Davalı ... vekili cevap dilekçesinde; davalının olayda herhangi bir kusurunu
 Davacıya ait araçta davaya konu kaza nedeniyle 9.080,00 TL parça bedeli, 6.018,00 TL işçilik bedeli olmak üzere toplam 15.098,00 TL onarım gideri olduğu, aracın kaza tarihindeki hasarsız rayiç bedelinin 17.500,00TL, sovtaj bedelinin 7.000,00TL olup, sovtaj bedelinin mahsubu ile bakiye 10.500,00TL. zarar oluşacağı, bu durumda aracın onarımı ekonomik olmayıp, pert kabul edilmesinin daha ekonomik ve uygun olduğunun bilirkişi raporunda belirlendiği, aracın pertinin uygun ve kabulü halinde, onarım yapılmadığından tamir sonrası değer kaybı oluşmayacağının tespitinde bir isabetsizlik bulunmadığından ve hükme esas alınan bilirkişi raporunun denetime ve hükme elverişli bulunmasına göre davalı idare vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair istinaf taleplerinin reddine karar vermek gerekmiştir.
 
 ## İzmir BAM 11. HD 2021/1208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689583900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, sigortalı araç sürücüsünün % 75, diğer sürücü ...'ın % 25 kusuruyla kazanın gerçekleştiği, aracın kaza tarihindeki piyasa değerinin ortalama 40.000,00 TL olup hasar miktarının KDV dahil 21.433,20 TL olması nedeniyle aracın pert total sayılması gerektiği, aracın sovtaj değerinin 15.000,00 TL olarak belirlendiği, aracın davacıda kaldığı, sovtaj bedelinin düşülmesiyle toplam zararının 25.000,00 TL'ye denk geldiği, bunun % 75'i olan 18.750,00 TL'den sigorta şirketi tarafından yapılan ödemenin mahsubu ile geriye ödenmesi gereken 1.942,38 TL bakiye hasar tazminatı kaldığı, araç pert total olmakla değer kaybının söz konusu olmadığı gerekçesiyle davanın kısmen kabulü ile toplam 1.942,38 TL'nin 1.000,00 TL'sine dava tarihinden, bakiyesine ıslah tarihinden itibaren işleyecek yasal faiziyle tahsiline, değer kaybı talebinin araç pert olduğu için reddine, 150,00 TL çekici ücretinin dava tarihinden itibaren yasal faiziyle tahsiline karar verilmiştir.
 

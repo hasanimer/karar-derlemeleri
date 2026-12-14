@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2011/2307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789750900)
+
 Davacı vekili, davalı şirkete trafik sigortalı aracın müvekkiline ait yabancı plakalı araca çarparak hasarlandığını, davalı tarafın olayda asli ve tam kusurlu olduğunu, müvekkiline ait araçta meydana gelen hasarın... Motorlu Taşıt Bilirkişilik Bürosu tarafından 23.11.2009 tarihli raporla tesbit edildiğini KDV hariç 3.767,53 Euro hasar bedeli, 950 Euro değer kaybı zararı oluştuğunu ayrıca söz konusu rapor tanzimi için 854 Euro ekspertiz ücreti ödendiğini, toplam 5.571,53 Euro zararın hasar tarihindeki kur üzerinden 11.625,55 TL tutarında olduğunu, davalıya 22.12.2009 tarihinde hasar ihbarında bulunulduğunu, davalının 15.2.2010 tarihinde 5.812,78 TL kısmi ödeme yaptığını belirterek bakiye 5.812,77 TL.nin 31.12.2009 temerrüt tarihinden işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, kazaya karışan ve davacı aracına zarar verdiği iddia edilen dava dışı ...'a ait aracın müvekkili nezdinde trafik sigortası bulunduğunu sigortalının kusuru oranında azami 15.000 TL poliçe limiti ile sorumlu olduklarını davacının ihbarı üzerinde %50 kusur oranına isabet eden hasar bedelinin davacı tarafa ödendiğini, müvekkilinin sorumluluğunu yerine getirdiğini belirterek davanın reddini savunmuştur.
@@ -37,6 +39,8 @@ Davalı ... zarar veren aracın trafik sigortacısıdır. ..., işletenin 2918 s
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekillerinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davacı ... vekillerinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/2061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791251900)
 
 Davacı vekili, müvekkili tarafından uzun süreli kira sözleşmesi uyarınca kiralanan aracın, davalıların işleteni ve sürücüsü oldukları araçların neden olduğu kaza sonucunda hasar gördüğünü ileri sürerek, hasar bedeli, değer kaybı vekazanç kaybı toplamı 27.205,02 TL maddi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... Elektrik
 
 ## Yargıtay 17. HD 2011/641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791353300)
+
 Davacı vekili, asıl davada müvekkilinin sürücüsü olduğu aracın, davalının işleteni-sürücüsü olduğu aracın neden olduğu kaza sonucunda hasar gördüğünü ileri sürerek, 2.975,00 TL maddi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacı-davalı ... 
 
 ## Yargıtay 13. HD 2011/485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753633700)
+
 Davacı, davalı ... Otomotiv.… Ltd.Şti’den satın aldığı aracın, çeşitli arızalar nedeniyle defalarca servise gitmesine rağmen sorunun giderilemediğini ileri sürerek, aracın ayıpsız yenisiyle değiştirilmesine karar verilmesini istemiştir.
 
 Davalılar, davanın reddini savunmuşlardır.
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların diğer tem
 
 ## Yargıtay 13. HD 2010/9533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778012200)
+
 Davacı, davalıdan satın aldığı aracı bir müddet kullandıktan sonra gizli ayıplı imalattan kaynaklı arızalarını ortaya çıktığını, Tüketici Hakem Heyetine başvurduğunu araç bedelinin iadesine karar verildiğini, davalının bedeli ödemediğini bu nedenle icra takibini başlattığını, davalılar tarafından icra takibine yapılan haksız itirazın iptaline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -99,6 +109,8 @@ Aracın kaza geçirdiği bu nedenle, değer kaybına uğradığı bilirkişi rap
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine, 2,3,4 nolu bentlerde açıklanan nedenlerle temyiz edilen kararın davalılar yararına bozulmasına peşin alınan temyiz harcının istek halinde iadesine …
 
 ## Yargıtay 17. HD 2010/9373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797306000)
 
 Davacı vekili, davalı ... şirketi nezdinde kasko sigortası bulunan müvekkiline ait araç ile diğer davalı ...'in sürücüsü olduğu aracın karıştığı kazada müvekkilinin aracının hasarlandığını, davalı ... şirketinin aracın tamir edilmesini ve hasar bedelinin karşılanacağını taahhüt etmesine rağmen daha sonra hasarın tazminat kapsamında olmadığını bildirerek ödeme yapmadığını, davalı ...'in olayda tali kusurlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 7.812 TL hasar bedeli ile mahkemece tesbit edilecek değer kaybının olay tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
@@ -116,6 +128,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair te
 
 ## Yargıtay 15. HD 2010/6141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777529600)
+
 Mahkemece, davanın kısmen kabulüne ve Üsküdar 4. İcra Müdürlüğü’nün 2008/14529 Esas sayılı dosyasında davalının vâki itirazının kısmen iptâli ile takibin 2.844,05 TL asıl alacağı takip tarihinden itibaren temerrüt faizi yürütülmek suretiyle devamına, fazlaya ilişkin istemin reddine karar verilmiş, verilen karar davacı vekilince temyiz edilmiştir.
 
 …
@@ -130,11 +144,15 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin diğer temyi
 
 ## Yargıtay 18. HD 2010/5073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802841000)
+
 Dava konusu taşınmazın tamamı 126.71 m² olup bunun 70.27 m².si yol genişletilmesi amaçlı kamulaştırılmış, geriye 56.44 m² kalmıştır. Kamulaştırılan kısımdan arta kalan yerin yüzölçümü, konumu ve geometrik durumu birlikte değerlendirildiğinde, artan kısımda makul oranda değer kaybı olacağının tespiti gerekirken, zaten yol kenarında olan taşınmazın yola daha geniş bir cephe kazanacağı gerekçesi ile değer kaybı vermeyen bilirkişi raporunun hükme esas alınması doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/4644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792398000)
 
 Davacı vekili, müvekkiline ait, davalıya kasko sigortalı aracın, dava dışı ...’ın kullanımında iken, ihtiyaç gidermek için yolun sağına çekip ayrılmasının akabinde kendiliğinden hareket edip şarampole yuvarlanması neticesinde hasara uğradığını, başvuruya rağmen davalı sigortanın ödeme yapmadığını belirterek, 12.600.00 TL hasar bedeli, 2.500.00 TL değer kaybı ve 500.00 TL kâr kaybı olmak üzere toplam 15.600.00 TL’nın, kaza tarihinden itibaren işleyecek temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -152,6 +170,8 @@ Temyiz itirazlarını kabulü ile hükmün BOZULMASINA ve peşin alınan harcın
 
 ## Yargıtay 19. HD 2010/4272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813416600)
+
 Davacı vekili, müvekkili şirketin 20.04.2006 tarihinde davalılardan ...
 
 …
@@ -165,6 +185,8 @@ Mahkemece, toplanan delillere göre, davacının süresi içinde ayıp ihbarınd
 SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/3270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770618000)
 
 Davacı, davalılardan ... A.Ş. tarafından üretilen ve ... Bayisi olan davalı ...
 
@@ -181,6 +203,8 @@ SONUÇ: 1. bent gereğince davalının temyiz itirazlarının reddine, 2. bentte
 
 ## Yargıtay 13. HD 2010/3146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770353000)
+
 Davacı, davalıların üretici ve satıcısı olduğu Renault Clio marka aracı satın aldığını, ... süresi içerisinde boyada dökülmeler başladığını, imalat hatası olduğunu ileri sürerek sözleşmenin feshine, araç için ödediği 25.263.18 TL.nin faizi ile ödetilmesine karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -192,6 +216,8 @@ Dairemiz bozma ilamında, dava konusu aracın davacının kullanımı sırasınd
 SONUÇ: Yukarıda açıklanan nedenle davacının karar düzeltme isteğinin kabulüne, dairenin 23.11.2009 gün 2009/3985 esas 2009/13629 karar sayılı bozma ilamının kaldırılmasına …
 
 ## Yargıtay 13. HD 2010/2534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772744000)
 
 Davacı, davalı ... A.Ş’den. 04.10.2002 tarihinde davaya konu aracı 56.403,06 TL bedelle satın aldığını, sözleşme gereğince davalı bankadan kredi kullandığını, aracın tesliminden sonra sürekli arızalanması nedeniyle 7 defa servise başvurduğunu, her defasında önemli parça değişikliklerinin yapıldığını, yapılan işlemlerin ... kapsamında olmadığı söylenerek kendisinden ücret tahsil edildiğini belirterek araç bedeli ve sözleşme nedeni ile yapmış olduğu masraflar ve zararın miktarı olan 73.240 TL’nin dava tarihinden itibaren işleyecek ticari faizi ile davalılardan tahsilini talep etmiştir.15.01.2008 tarihli ıslah dilekçesi ile talep miktarı 83.643,13 TL’ye çıkartmıştır.
 
@@ -207,6 +233,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalıların sair kara
 
 ## Yargıtay 13. HD 2010/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773146300)
+
 Davacı, 4.11.2003 tarihinde davalı bayii’den sıfır km. araç satın aldığını, aracın kaportasının 11 değişik yerinde boya verniğinin kabarıp yer yer soyulmaya başladığını, aracın ayıplı olduğunu ileri sürerek yenisi ile değiştirilmesine karar verilmesini istemiştir.
 
 Davalı davanın reddini dilemişlerdir.
@@ -220,6 +248,8 @@ Gerek davacı beyanı ve gerekse 29.12.2008 tarihli bilirkişi kurulu raporuna g
 SONUÇ: Yukarıda birinci bent gereğince diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/9421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887624900)
 
 Davacı vekili, müvekkilinin davalılardan ... Araçlar İmal ve Satış A.Ş’nin bayisi olan diğer davalı ......, Motorlu Araçlar Ltd.Şti’nden 18.12.2003 tarihli fatura ile aldığı otomobilin buji, enjektör ve katalizörlerinde sürekli olarak arıza meydana geldiğini, araçta aynı tipteki arızanın birden çok oluşması nedeniyle davalılara ihtarname çekilerek aracın ayıptan ari misli ile değiştirilmesinin talep edilmesine rağmen bunun kabul edilmediğini ileri sürerek aracın ayıptan ari misli ile değiştirilmesine, bunun mümkün olmaması halinde 33.230.00 YTL araç bedelinin davalıların temerrüde düştüğü, 11 Şubat 2005 tarihinden itibaren, aracın tamir gördüğü sırada dava dışı şirkete ödenen 1.770.00 YTL kira bedelinin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -236,6 +266,8 @@ Dava konusu aracın davacı elindeyken hasara uğradığı dosyadaki bilgi ve be
 SONUÇ:Yukarıda (1) sayılı bentte açıklanan nedenlerle davalıların diğer temyiz itirazlarının reddine, (2) sayılı bentte açıklanan nedenlerle hükmün temyiz eden davalılar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/8527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871557000)
 
 Davacı vekili dava dilekçesinde, davalı tarafa ait aracın müvekkilinin aracına çarptığını belirterek, fazlaya ilişkin hakları saklı kalmak üzere şimdilik hasar bedeli, değer kaybı, ulaşım gideri olmak üzere toplam 6.500.-YTL'nin davalılardan tahsilini talep etmiş; İzmir 7.Sulh Hukuk Mahkemesi'nin 2005/244-1786 sayılı dosyasında açtığı davada 8.2.2005 tarihli dava dilekçesinde mahkemenin 2003/710-2004/729 sayılı dosyasında 27.12.2004 tarihli kararla 4.897.50.-YTL yönünden davalarının kabul edildiğini, o davada faiz talep edilmediğinden faize ilişkin hüküm verilmediğini alacağı henüz tahsil etmediklerini belirterek, olay tarihinden karar tarihine kadar hüküm altına alınan alacak için tesbit edilen 3.460.-YTL faizin davalılardan tahsilini istemiş; bu dosyanın 29.11.2005 tarihli kararla eldeki dava dosyası üzerinde birleştirilmesine hükmedilmiştir.
 
@@ -255,6 +287,8 @@ SONUÇ: Yukarıda 1, 2 ve 3 nolu bentlerde açıklanan nedenlerle davacı ... ve
 
 ## Yargıtay 13. HD 2009/7881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833061000)
+
 Davacı, 3.8.2005 tarihinde satın aldığı aracın ... süresi içinde sık sık arızalandığını ileri sürerek aracın ayıpsız misli ile değişimini, olmaz ise araçtaki değer kaybı ve arızalar nedeniyle fazlası saklı kalmak üzere 100 YTL tazminatın tahsilini istemiştir.
 
 Davalılar, zamanaşımı süresinin dolduğunu, aracın ayıplı olmadığını, aracın çok sayıda hasarlı kaza yaptığını savunarak davanın reddini dilemişlerdir.
@@ -268,6 +302,8 @@ Davaya konu aracın davacı kullanımında iken 5 kez hasarlı trafik kazasına 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalıların diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca temyiz olunan kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/4398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832593200)
 
 Davacı, davalı ... Otomotiv Tur. Ve San.Ltd.Şti.den 18.05.2005 tarihinde araç satın aldığını, davalı ...
 
@@ -285,6 +321,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalıların ikinci bend
 
 ## Yargıtay 17. HD 2009/1857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870477700)
+
 Davacı vekili dava dilekçesinde, müvekkilinin maliki olduğu araca, davalıların maliki ve sürücüsü olduğu aracın çarparak hasara neden olduğunu, davalı araç sürücüsünün olayda %30 kusurlu bulunduğunu savunarak, sigortalısına ödenen miktardan 5.156YTL'nin ödeme tarihinden yasal faiziyle birlikte davalılardan tahsilini talep etmiştir.
 
 Davalı ... Bakanlığı davaya cevap vermemiştir.
@@ -301,6 +339,8 @@ SONUÇ:Yukarıda l nolu bentte açıklanan nedenlerle davalılar vekillerinin t�
 
 ## Yargıtay 17. HD 2009/1121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869254900)
+
 Davacı vekili dava dilekçesinde, davalı tarafın kusurlu hareketleri nedeniyle, müvekkili idareye ait aracın hasarlandığını ve değer kaybı oluştuğunu belirterek, 12.203.53.-YTL hasar bedeli ile 2.500.-YTL değer kaybı toplamı 14.703.53.-YTL'nin olay tarihinden işleyecek yasal faizi ile, davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... AŞ. vekili cevap dilekçesinde, müvekkilinin hangi aracın, hangi çeşit sigortacısı olduğunun anlaşılamadığını, temerrüt tarihinden itibaren yasal faizle sorumlu olacaklarını belirtmiştir.
@@ -316,6 +356,8 @@ O halde mahkemece; ... Müdürlüğü fen heyeti gibi kurumlardan seçilecek uzm
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle, davacı vekilinin sair temyiz itirazlarının reddine, davalı ... AŞ. vekilinin tüm temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazının kabulü ile hükmün davacı yararına BOZULMASINA ve aşağıda dökümü yazılı 420.14.-TL kalan onama harcının temyiz eden davalı ... AŞ'den alınmasına 5.3.2009 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2008/9147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836216300)
 
 Davacı, davalı ... Pazarlama A.Ş.den satın aldığı araçta çeşitli arızalar çıktığını, diğer davalının ise aracın ithalatçısı olduğunu, arızaların yapılan onarımlara rağmen halen devam ettiğini öne sürerek aracın yenisiyle değiştirilmesine karar verilmesini istemiştir.
 

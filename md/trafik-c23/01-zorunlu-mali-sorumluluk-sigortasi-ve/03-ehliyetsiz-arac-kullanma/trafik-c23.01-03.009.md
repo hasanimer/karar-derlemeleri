@@ -39,6 +39,8 @@ Yukarıda 1, 2 ve 3 nolu bentlerde açıklanan nedenlerle davacılar vekili ile 
 
 ## İstanbul BAM 9. HD 2021/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691703200)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -96,12 +98,16 @@ Yukarıda 2 nolu bentte açıklanan nedenlerle davalı ... ... A.Ş. vekilinin y
 
 ## İstanbul BAM 8. HD 2021/916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661400200)
+
 Bu sigorta işleteni değil aracı takip etmektedir. Zorunlu Mali Mesuliyet Sigortası işletenin Karayolları Trafik Kanunu’nun 85/1. maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere yapılmaktadır. KTK’nın 91. maddesinde, işletenlerin bu kanunun 85/1. maddesine göre sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmalarının zorunlu olduğu, aynı yasanın 94. maddesinde, "sigortalı aracı işletenlerin değişmesi halinde, devreden kişi 15 gün içinde sigortacıya durumu bildirmek zorundadır. Sigortacı sigorta sözleşmesini durumun kendisine tebliği tarihi itibariyle 15 gün içinde fesh edebilir. Sigorta poliçesinin fesih tarihinden 15 gün sonrasına kadar geçerli olacağı" hükümlerine yer verilmiştir. Dosya kapsamından sigortalı davalı tarafından işletenin değiştiğine dair bir bildirimde bulunulmadığı, bu nedenle de ilk derece mahkemesince aracın kiralanması ve davalının işleten olmaması nedeniyle davanın husumetten reddine karar verilmesinde isabet bulunmadığı, anlaşılmıştır.
 Bundan ayrı dava dışı sürücü ... ehliyetsiz olduğuna ilişkin iddia da bulunulmuş ise de; hasar dosyası içinde dava dışı sürücü ... sürücü belgesine ait detay bilgilerinin bulunduğu, bu belgede sürücü belgesinin alkol nedeni ile iptal edildiğinin belirtildiği, bu durumda dava dışı sürücü ... olay tarihi itibariyle geçerli bir sürücü belgesi bulunup bulunmadığının araştırılarak, bulunmaması halinde ise ZMMS poliçesi şartlarına aykırılık oluşturup oluşturmadığının açıkça belirlenmesi daha sonra tarafların diğer iddia ve delillerinin birlikte değerlendirilerek sonuca göre bir karar verilmesi gerekirken bunun yapılmamış olduğu anlaşıldığından, davacı vekilinin istinaf isteminin kabulü ile kararın HMK.nun 353/1-a/6 maddesi uyarınca kaldırılması gerektiği sonuç ve kanaatine varılmıştır.
 
 HÜKÜM: Gerekçe uyarınca;1-Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.nun 353/1-a/6 maddesi hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2021/560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667408900)
 
 Asliye Ticaret Mahkemesi'nin 2015/1175 E. sayılı dosyası ile görülen tazminat davasının sonucunun beklenilmesi gerektiğini, şayet bu davada davacının tazminat hakkının bulunmadığına karar verilirse sigorta şirketinin müvekkili şirkete rücu hakkının da kalmayacağına, araç sürücüsü ...'ın ehliyetsiz olması sebebiyle %100 kusurlu olduğu kabul edilmişse de, bu kusur oranının sigorta şirketinin araç maliki olan müvekkili şirkete rücu hakkının varlığının kabulü halinde uygulanacak kusur oranı olmadığını, iç ilişkide yani müteselsil sorumluların kendi aralarındaki sorumluluğun paylaştırılması noktasında ise ayrıca kusur ve sorumluluk oranının belirlenmesi gerektiğini, müvekkilinin kazayı yapan sürücü ... ile arasında araç kiralaması dahil hiç bir hukuki bağ ve ilişki bulunmadığını, müvekkilinin sürücü ...'nin aracı kullandığından haberi olmadığı gibi rızasının da bulunmadığını, kararın kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:
 Dava, zorunlu mali sorumluluk sigortacısı olan davacının zarar gören üçüncü kişiye ödediği tazminatın, sigortalısı olan davalıdan rücuen tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. Trafik sigortacısı, 2918 sayılı Karayolları Trafik Kanunu'nun 95/2. maddesi ve zorunlu mali sorumluluk sigortası genel şartlarının B-4 maddesi gereğince, tazminat yükümlülüğünün azaltılması veya kaldırılmasına ilişkin halleri üçüncü kişilere karşı ileri süremeyeceğinden, zarar görene ödeme yaptıktan sonra, sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre kendi sigorta ettirenine rücu edebilir.

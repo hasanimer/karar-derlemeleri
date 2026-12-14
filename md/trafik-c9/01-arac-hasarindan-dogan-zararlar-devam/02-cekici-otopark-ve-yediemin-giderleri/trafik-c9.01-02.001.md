@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2019/11703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571253600)
+
 Davacı vekili, davalıya ait ... plakalı aracın 2/3/2007 tarihinde müvekkili şirketin otoparkına çekildiğini, bu tarihten sonra araç sahibinin aracı almaya gelmediğini, birikmiş otopark ücretini de ödemediğini, buna ilişkin alacağın tahsili için ... 5. İcra Müdürlüğünün 2014/11575 Esas numaralı dosyası ile davalı aleyhine 14.045,00 TL asıl alacak için başlatılan genel haciz yolu ile ilamsız icra takibinin davalının haksız itirazı nedeniyle durduğunu ileri sürerek, itirazın iptali ile takibin devamına ve davalı aleyhine %20'den az olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 Davalı, davanın öncelikle zamanaşımı ve hak düşürücü süre nedeniyle reddi gerektiğini, talep edilen otopark ücretinin mevzuata aykırı olarak tahakkuk ettirildiğini, otoparka çekilen 1972 model aracının 2012 yılında hurdaya ayrılarak sicilden terkin edildiğini, Adalet Bakanlığına ait depo ve garajlarda muhafaza edilen mahcuz mallar için alınacak ücret tarifesi hakkında tebliğ uyarınca, otopark ücretinin aracın satışa esas değerinin %30'unu geçemeyeceğini belirterek davanın reddini talep etmiştir.
@@ -46,6 +48,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 4. HD 2019/1340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495165100)
+
 Dava, haksız haciz nedeni ile maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -60,6 +64,8 @@ Mahkemece, ...... plaka sayılı araç yönünden sadece yediemin ücretine yön
 SONUÇ: Temyiz edilen kararın yukarıda (3) nolu bentte açıklanan nedenlerle davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/6830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/428326000)
 
 Davacı, hakkında ...6.İcra Müdürlüğünün 2011/15562 Esas sayılı dosyası ile başlatılan takibe itiraz edilmediğinden kesinleştiğini, alacağın ... plakalı aracın 09/09/2009 tarihinden itibaren takip tarihine kadar işlemiş 606 günlük yediemin ücreti olarak belirtildiğini, mahcuz malın kıymetinden daha yüksek yediemin ücreti talep edildiğini ileri sürerek, borçlu olmadığının tespitine, tahsil edilen ve edilecek olan alacağın istirdatına ve %40 kötü niyet tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -76,6 +82,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 17. HD 2015/9142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402719000)
+
 Davacılar vekili, davalı tarafa ait aracın, müvekili ....'a ait, ...yönetimindeki araca çarparak hasarlanmasına sebebiyet verdiğini, davalı sürücünün olayda tamamen kusurlu olduğunu, kusur ve hasarın belirlenmesi için tespit yaptırıldığını belirterek 1.500 TL'sı değer kaybı olmak üzere toplam 6.495 TL hasar bedeli, 177 TL çekici ücreti, 678,70 TL tespit masrafı, 164,65 TL noter ihtar masrafı olmak üzere toplam 7.515,35 TL'nın davalı ... şirketinden dava tarihinden, diğer davalılardan olay tarihinden işleyecek faiziyle tahsilini talep etmiştir.
 
 Davalılar ... ve ... vekilleri, kaza tutanağında da belirtildiği gibi, davacı sürücünün olayda tamamen kusurlu olduğunu, kusuru tespit raporunu kabul etmediğini, hasarın fahiş olduğunu belirterek davanın reddini savunmuştur.
@@ -87,6 +95,8 @@ Bu durumda davalı ...Ş'nin değer kaybı ve çekici ücreti giderinden, sigort
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, 2 nolu bentte açklanan nedenlerle davalılar ...Sigorta A.Ş, ... ve ....vekillerinin, 3 nolu bentte açıklanan nedenlerle davacılar vekili ile davalı ... ve.... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/5975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398224500)
 
 Davacı vekili, müvekkilinin otopark işletmeciliği alanında faaliyet gösterdiğini, davalının 108'i otomobil, 356'sı motosiklet olmak üzere çeşitli vasıf ve sayıda vasıtayı muhtelif tarihlerde çektirerek muhafaza edilmek üzere müvekkiline teslim ettiğini, müvekkilinin araçların muhafazası için çeşitli giderler yaptığını, ancak davalı tarafından ücretin henüz ödenmediğini ileri sürerek fazlaya ilişkin talep ve hakları saklı kalmak kaydıyla ve her vasıtanın otoparka çekilmesi için çekici ücreti ve muhafaza ücreti olmak üzere 7.500 TL'nin davalıdan her bir vasıta için tevdi ve çekme tarihinden itibaren işleyecek avans faizi ile birlikte tahsilinin talep ve dava etmiştir.
 
@@ -101,6 +111,8 @@ Bu durumda, davalı taraf akti ilişkinin tarafı olduğuna ve davacının araç
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 25.09.2014 gün 2013/12333 E, 2014/14616 K sayılı onama ilamının kaldırılarak, yerel mahkeme hükmünün davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/11522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106361600)
 
 Davacı vekili, davalı tarafın işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu aracın müvekkiline ait araca çarpması neticesinde müvekkilinin yaralandığını ve aracının ağır hasara uğradığını ve aracını kullanamadığını açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 5.000,00 TL maddi, 25.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -120,6 +132,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı M.. E.. vekilinin
 
 ## Yargıtay 17. HD 2014/929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106077500)
+
 Davacılar vekili, müvekkillerinden N.. Y..’nin kullandığı aracın, davalının malik ve sürücüsü olduğu araçla çarpışması sonucu trafik kazası meydana geldiğini, davalı aracında oluşan hasarın müvekkil aracının sigortasından karşılanmak üzere sözlü olarak anlaşıldığını, ancak davalı ve babasının müvekkillerinden cebir ve tehditle 10.000,00 TL bedelli senetli aldıklarını, bu senedin tamir servisine tamir masrafları ödendiğinde iade edilmek üzere teminat olarak verildiğini belirtip, hasarın sigorta şirketince ödenmesine rağmen servise bırakılan senedin davalı tarafından servisten alınarak icra takibine başlandığını bildirerek sigorta şirketi tarafından yapılan ödemelerin miktarının sorulması ile anılan senet nedeniyle müvekkillerinin davalıya borçlu olmadıklarının tespiti ile senedini ve icra takip dosyasının iptali ile kötü niyet tazminatına karar verilmesini istemiştir.
 
 Davalı vekili senedin davacılar tarafından kendi istekleriyle müvekkiline ait araçta meydana gelen değer kaybı ile tüm maddi ve manevi zararlar için verildiğini, teminat senedi olmadığını belirtip tanık dinlenmesine muvafakatleri olmadığını bildirerek davanın reddini savunmuştur.
@@ -134,6 +148,8 @@ Bu durumda mahkemece, öncelikle dava dışı A...Sigorta A.Ş. nezdinde davaya 
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/14791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748136900)
 
 Davacı, davalıların birinci sınıf yüzme havuzlu lüks bir site yapacaklarını afiş ve broşürlerle taahhüt etmesi üzerine bu sitede konut satışı için davalılarla 13.08.2006'da harici satış sözleşmesi imzaladıklarını, konut bedelinin 130.000,00 TL olarak kararlaştırıldığını, satış bedelinin 120.000,00 TL sını peşin ödediğini, kalan 10.000,00 TL sının da anahtar tesliminde ödeneceği, sözleşme tarihinden itibaren 24 ayda da teslim yapılacağının taahhüt edildiğini, davalıların konutun tamamlandığını ve tapusunu vereceklerini söylemeleri üzerine 10.000,00 TL bakiye borcu ödeyerek 16.06.2009'da tapuyu aldığını, ancak taahhüt edilen yüzme havuzunun bulunmadığını, yapının site şeklinde yapılmadığını, bina ve konutta bir takım eksiklikler olduğunu görünce ayıp ihbarı, bedel indirimi ve iadesi, geciken aylar için kira bedelini içeren ihtarname gönderdiğini, davalıların gereğini yapmadığını ileri sürerek, davalıların broşürlerde gösterilen nitelikte site yapmayı taahhüt ettiği halde yapmadığından ayıplı imal ve eksiklikler oranında bedel indirimi ile iadesi ve geç teslimden dolayı kira tazminatı olarak şimdilik 17.500,00 TL alacağın temerrüt tarihinden itibaren avans faiziyle davalılardan
 müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
@@ -150,6 +166,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenle, davalının diğer te
 
 ## Yargıtay 17. HD 2009/6864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871527700)
+
 Davacı vekili, müvekkilinin kullandığı araca, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın çarpması sonucunda müvekkilinin yaralandığını, çalışamadığını ve aracının hasar gördüğünü ileri sürerek, 5.000,00 YTL maddi ve 1.000,00 YTL manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekilleri ayrı ayrı davanın reddini savunmuşlardır.
@@ -163,6 +181,8 @@ Sigorta şirketi kazaya neden olan aracın Zorunlu Mali Sorumluluk Trafik Sigort
 SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacı vekilin diğer temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davacı vekilinin ve davalı ... vekilinin ve 4 numaralı bentte açıklanan nedenlerle davalı sigorta şirketi vekilinin temyiz itirazlarının kabulü ile hükmün davacı, davalı ... ve davalı Ankara Anonim Türk Sigorta A.Ş yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2008/5522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872600200)
 
 Davacı vekili, davalı yönetimindeki araç ile müvekkiline ait aracın çarpışması sonucu müvekkilinin aracında 14.750,-YTL tutarında hasar bedeli, 10.000,-YTL değer kaybı oluştuğunu, aracın servise çekilmesi için 250,-YTL harcama yapıldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik toplam 25.000,-YTL'nin olay tarihinden işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -179,6 +199,8 @@ Bu durumda mahkemece; dava ihbar edilen ... Sigorta AŞ.'nden poliçeye istinade
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün temyiz eden davalı yararına BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 25.11.2008 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2008/4727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870598100)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araca, davalıların maliki ve sürücüsü oldukları aracın çarparak hasara neden olduğunu ileri sürerek, sigortalısına ödenen 5.000 YTL tazminatın, ödeme tarihinden işleyecek yasal faiziyle birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 

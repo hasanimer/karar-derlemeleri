@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2021/1565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712766700)
+
 Davalı .... vekili, davanın reddini istemiştir.
 
 …
@@ -36,6 +38,8 @@ Eldeki davada, dava dışı Alman uyruklu kişinin 08.12.2014 tarihinde Manavgat
 Davacı tarafça dava dilekçesi ekinde tercümesi ibraz edilen toplam bilgilendirme hizmetleri başlıklı belgelerde fizyoterapi gideri ve yataklı tedavi hizmet bedellerine ilişkin ödemelerin onaylandığı, 08.12.2014 -25.10.2016 tarihi aralığı dönemi olarak belirtilmiş olmakla, ödeme tarihinin en geç 25.10.2016 tarihi olarak kabul edilmesi gerektiğinden ödeme tarihi olarak kabul edilen 25.10.2016 tarihinden itibaren iki yıllık süre geçtikten sonra eldeki davanın 06.11.2018 tarihinde açıldığı ,dava tarihi itibariyle 2 yıllık zamanaşımı süresinin geçirilmiş olması nedeniyle davalı ... tarafından süresinde zamanaşımı definde bulunulduğu gözönüne alınarak, davalı ... hakkındaki davanın zamanaşımı nedeniyle reddine karar verilmesi gerekirken, işin esasına girilerek yazılı şekilde karar verilmesi doğru görülmemiş, davalı ... vekilinin zamanaşımına yönelik istinaf itirazı haklı bulunmuştur.
 
 ## İstanbul BAM 40. HD 2021/1494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701568800)
 
 AŞ.'nin işleteni ve davalı ...'nin sürücüsü olduğu beton mikseri niteliğindeki ... plakalı kamyonun, 07/07/2011 tarihinde geçişin yasak olduğu saatte Boğaz Köprüsü yoluna girdiği, trafik denetlemede görevli davacı ve arkadaşları tarafından kendisine müdahale edildiği ve köprü gişelerine kadar birlikte gelindiği, bu esnada davacının, gerekli yasal işlemleri yapmak için aracın kapı basamağına çıktığı, davalı sürücüden belgeleri istediği ancak davalı sürücünün aracını sürerek kaçması nedeniyle davacının araçtan düşerek yaralandığı; Yargıtay 3. Ceza Dairesinin 10/05/2016 tarih ve 2015/31484 Esas ile 2016/11719 Karar sayılı ilamıyla onanmasına karar verilen İstanbul Anadolu 32. Asliye Ceza Mahkemesinin 23/01/2014 tarih ve 2011/399 Esas ile 2014/9 Karar sayılı kararıyla, davalı sürücü ...'nin, görevi yaptırmamak için direnme ve görevli polis memurunu olası kasıt ile nitelikli şekilde yaralamak suçlarından mahkumiyetine karar verildiği ve olayın oluşuna ilişkin maddi vakaların bu şekilde kesinleştiği kanısına varılmıştır. Somut uyuşmazlıkta, davalılar arasında zorunlu mali mesuliyet sigortacısı da bulunmaktadır.
 Sigorta hukuku 6102 sayılı Türk Ticaret Kanunu'nun 6. kitabında 1401 ve devamı maddelerinde, zorunlu sorumluluk sigortası ise 1483 ve devamı maddelerinde düzenlenmiştir. Bu durumda Türk Ticaret Kanunu'nda düzenlenen hususlardan olması nedeniyle mutlak ticari bir dava söz konusu olup, asliye ticaret mahkemesi görev alanı içinde bulunmaktadır (Yargıtay 17. Hukuk Dairesi'nin 26/09/2017 gün ve 2016/15755-2017/8206 sayılı kararı). Bu nedenle davalı ... AŞ. vekilinin bu yöne ilişkin istinaf iddia ve itirazında isabet bulunmamaktadır. 2918 sayılı KTK'nın 109/1. maddesinde "Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak 2 yıl ve her halde, kaza gününden başlayarak 10 yıl içinde zamanaşımına uğrar." hükmüne, yine aynı Kanun'un 109/2. maddesinde ise, "dava, cezayı gerektiren bir fiilden doğar ve Ceza Kanunu bu fiil için daha uzun bir zamanaşımı süresi öngörmüş ise bu süre maddi tazminat talepleri için de geçerlidir." hükmüne yer verilmiştir.
@@ -98,6 +102,8 @@ Antalya 1. Asliye Ticaret Mahkemesi'nin ...esas - ...karar sayılı, 29/09/2020 
 
 ## İstanbul BAM 9. HD 2021/1239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670391300)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -139,6 +145,8 @@ Yukarıda açıklanan nedenlerle, davalı ... vekilinin istinaf başvurusunun 61
 
 ## İstanbul BAM 8. HD 2021/1014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669084800)
+
 02.02.2007 kaza tarihinde davacıların içerisinde yolcu olarak bulunduğu davalı ...'nin ZMMS sigortacısı olduğu ... plaka sayılı araç ile davalı ... A.Ş'nin ZMMS sigortacısı olduğu ... plaka sayılı aracın çarpışması sonucu meydana gelen kazada davacıların yaralanarak malul kaldığı ve elde ki davayı açtıkları anlaşılmıştır. 1)2918 sayılı KTK'nın 109. maddesinde haksız fiil niteliğindeki trafik kazalarından doğan tazminat taleplerinin zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağı, davanın cezayı gerektiren bir fiilden doğması ve ceza kanununun bu fiil için daha uzun bir zamanaşımı süresi öngörmüş olması halinde, bu sürenin maddi tazminat talepleri içinde geçerli olacağı hüküm altına alınmıştır. 6098 Sayılı TBK'nın 72/1. (BK'nın 60/1.) maddesi, özellikle zamanaşımının başlangıç anını belirleyen bir düzenlemedir. Bu düzenlemeye göre tazminat istemi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten itibaren iki yılın geçmesiyle zamanaşımına uğrar.
 Burada, uygulamada "kısa süreli zamanaşımı" olarak adlandırılan süre söz konusu olup, sürenin başlangıcı sübjektif bir koşula bağlanmıştır. Çünkü, sürenin başlaması zarar görenin zararı ve tazminat sorumlusu kişiyi öğrenmesi gibi sübjektif bir koşulun gerçekleşmesi ile mümkündür. Mutlak nitelikteki "uzun süreli zamanaşımı"nın başlangıç tarihi ise zarar verici eylemin gerçekleştiği tarihtir. Buna göre, tazminat istemi her halde eylemin gerçekleştiği tarihten itibaren on yılın geçmesi ile zamanaşımına uğrar. Burada on yıllık sürenin başlangıç anı, zarar verici eylemin gerçekleştiği tarih gibi objektif bir koşula bağlanmıştır. Olağan zamanaşımı süresi iki yıllık olan kısa zamanaşımı süresidir. Diğer bir anlatımla iki yıllık zamanaşımı süresi on yıllık süre ile sınırlıdır. Zarar ve zararın sorumlusu olan kişi öğrenildiği takdirde davanın kısa zamanaşımı süresi içerisinde açılması gerekir.
 
@@ -153,6 +161,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve başlıkta yazılı 
 
 ## İstanbul BAM 9. HD 2021/805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655495600)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -166,6 +176,8 @@ Somut olayda, davacının dava dilekçesi ekinde sunmuş olduğu ve maluliyetini
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651071400)
 
 Davacı vekili dava dilekçesi ile;
 03/06/2013 günü... sevk ve idaresindeki .... plakalı aracın müvekkiline çarpması sonucu, müvekkilin malul-sakat kaldığını, kazanın ... plakalı aracın sürücüsünün kusur ile meydana geldiğini, kazaya kusuru ile sebebiyet veren ....plakalı aracın, kaza tarihi itibariyle geçerli bir zorunlu mali mesuliyet sigorta poliçesi bulunmadığından oluşan zararın davalının sorumluluğunda olduğunu, müvekkilin kaza neticesinde vücudunun çeşitli yerlerinde ağır şekilde yaralandığını, tedavilere rağmen eski sağlığına kavuşamadığını, malul ve sakat kaldığını, davalıya yapılan başvuru neticesinde bir miktar ödeme yapıldığını ancak eksik ve yetersiz hesaplama yapıldığını, ödeme sonrasında müvekkilin kazaya bağlı maluliyetinin arttığını, maluliyet oranında bir artma olduğu takdirde bu durum yeni bir olgu olduğunu artan miktar için ayrı bir dava açılabileceğini, artan maluliyet farkı için ayrıca manevi tazminatta istenebileceğini, beden gücü kayıp oranındaki her artış ayrı bir maddi olgu olduğunu, önceki iş görmezlikten bağımsız olarak tazmininin gerektiğini belirterek fazlaya dair dava ve talep haklarının HMK 107/1-2 maddeleri uyarınca ilerde dava harcının artırarak dava değerini yükseltme haklı saklı

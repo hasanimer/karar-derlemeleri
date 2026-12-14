@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020197600)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ A-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar nu
 
 ## İstanbul BAM 40. HD 2024/402 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019033200)
+
 HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Asıl dava, desteğin eşi ve oğlu tarafından açılan trafik kazasından kaynaklanan destekten yoksun kalma tazminatı, cenaze gideri tazminatı ile manevi tazminat istemine, birleşen dava desteğin anne ve babası için destekten yoksun kalma tazminatı ve manevi tazminat ile desteğin oğlu için destekten yoksun kalma tazminatı istemine ilişkindir. Somut olayda, davalı ... Sigorta AŞ'nin ZMS sigortacısı, davalıların murisi ...'ın maliki olduğu, davalı ...'nun idaresindeki ... plakalı araç ile 30/06/2015 tarihinde gerçekleşen tek taraflı trafik kazası sonucu araç içerisinde yolcu olarak bulunan davacıların desteği ...'ın vefat ettiği anlaşılmıştır. 1-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun incelenmesi; Davacılar desteğinin, davalıya 21/11/2014 - 21/11/2015 tarihleri arasında zorunlu mali sorumluluk sigortası ile sigortalı aracın işleteni olduğu ve araç içerisinde yolcu konumunda iken 30/06/2015 tarihinde meydana gelen tek taraflı kazada öldüğü dosya kapsamından anlaşılmıştır.
 Poliçenin, 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının yürürlük tarihinden önce 21/11/2014 tarihinde tanzim edildiği, Yargıtay HGK 2020/17-111 Esas 2020/422 Karar sayılı ilamında aracı kullanan işletenin tam kusuruyla meydana gelen kazada, işletenin ölümü nedeniyle talep edilen destek zararının, ölenin değil, üçüncü kişi durumundaki destek tazminatı isteklilerinin zararı olduğu, işletenin ve şoförün, ister kendi kusuru ister bir başkasının kusuru ile olsun salt ölmüş olması, destekten yoksun kalanlar üzerinde doğrudan zarar doğurup; bu zarar gerek Kanun gerek poliçe kapsamıyla teminat dışı bırakılmamış olmakla, davacıların hakkına, desteklerinin kusurunun olması etkili bir unsur olarak kabul edilemeyeceğinden, destekten yoksunluk zararından kaynaklanan hakkın sigortacıdan talep edilebileceği kabul edilmekle davalı sigorta şirketi vekilinin bu yöne ilişkin istinaf talebi yerinde görülmemiştir.
 
@@ -45,6 +49,8 @@ Poliçenin, 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçl
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)Asıl ve birleşen dava davacılar vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 35. HD 2024/394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019139000)
 
 Davacı vekili dava dilekçesinde; 05.07.2018 tarihinde müvekkili ...'in içinde yolcu olarak bulunduğu davalıya ZMMS ile sigortalı araç sürücüsünün kusuruyla meydana gelen trafik kazası nedeniyle müvekkili ...'in ağır şekilde yaralandığını, maddi ve manevi zarara uğradığını, müvekkilinin herhangi bir müterafık kusurunun bulunmadığını, dava konusu kaza sebebiyle müvekkilinin SGK tarafından karşılanmayan tedavi gideri olduğunu, dava konusu kazada müvekkili için Dokuz Eylül Üniversitesinden maluliyet raporu alındığını, maluliyet raporu için 12.03.2019'da 700,00 TL, 20.03.2019'da 215,00 TL ve 02.07.2019 tarihinde 1.200,00 TL olmak üzere toplam 2.115,00 TL masraf yapıldığını, bu masrafların da sigorta şirketi tarafından ödenmesi gerektiğini belirterek, fazlaya dair hakları saklı kalmak kaydıyla (kısmi dava) KTK Zorunlu Mali Sorumluluk Sigortasından müvekkili ... için şimdilik 10.000,00 TL faturalandırılamayan ve SGK tarafından karşılanmayan tedavi giderinin haksız fiil tarihinden (05.07.2018) itibaren ticari temerrüt (avans) faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 24/06/2022 tarihli dilekçesi ile talebini 163.661,11 TL olarak ıslah etmiştir.
 
@@ -64,6 +70,8 @@ işletilebileceği anlaşıldığından davalının tüm istinaflarına itibar e
 Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000453400)
 
 Davacı vekili, 15.08.2016 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç sürücünün neden olduğu tek taraflı kazası sonucu araçta yolcu olarak bulunan davacının eşi olan ...'in 13.03.2019 tarihinde vefat ettiğini belirterek HMK'nın 107. maddesi gereğince 10.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -91,6 +99,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca ESA
 
 ## Kayseri BAM 3. HD 2024/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985675700)
+
 Davacı vekili dava dilekçesinde özetle;... tarihinde sürücü ... sevk ve idaresindeki ve mülkiyeti ...'a ait ... A.Ş.tarafından sigortalı olan ...plakalı aracın idarelerine ait ekipmanlara çarparak zarar verdiğini ve 15.535,00 TL idare aleyhine maddi hasar meydana getirdiğini, söz konusu zarar miktarının idare personeli tarafından icmal tablosunda hesaplanarak bulunduğunu, davadan önce arabuluculuk başvurusu yapıldığını ancak anlaşmanın sağlanamadığını ileri sürerek; davanın kabulü ile, fazlaya ilişkin hakları saklı kalmak üzere 15.535,00 TL hasar bedelinin kaza tarihiden (sigorta şirketi yönünden temerrüte düştüğü tarihten) itibaren işleyecek yasal faizi ile davalılardan tahsiline, yargılama giderleri ve vekalet ücretinin davalılar üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
 
 Davalı...
@@ -108,6 +118,8 @@ Davalı...
 1-) Davalı...'un istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988890500)
 
 Davalı Kartepe Lojistik Taşımacılık Ticaret A.Ş. vekili cevap dilekçesinde özetle; müvekkili şirketin diğer davalı şirket Kalaycıoğlu ile hiçbir ilişkisinin bulunmadığını, nakliyeci firmanın müvekkili şirketin olmadığını, İpekyolu Yurtiçi Nakliye ve Nakliye Organizatörlüğü A.Ş. olduğunu, bu nedenle gerçekleşen kazada müvekkilinin hiçbir sorumluluğu ve kusuru bulunmadığını, Kartepe Lojistik A.Ş. ve İpekyolu Yurtiçi Nakliye ve Nakliye Organizatörlüğü A.Ş. arasında akdedilen 02/05/2016 tarihli nakliye sözleşmeye istinaden nakliyecisinin kendisine ait veya kiraladığı araçlarla WİNSA ve PİMAŞ ürünlerinin, kasetlerinin, iade ürünlerinin ve üretim için kullandığı hammadde ve materyallerinin WİNSA ve PİMAŞ'ın ...adresinde bulunan deposundan WİNSA ve PİMAŞ'ın Türkiye genelindeki müşterilerine ve/veya depolarına zamanında ve tam şekilde sevkiyatın ve müşteriler tarafından gönderilecek hasarlı ve/veya sağlam iadeler ile boş kasetlerin WİNSA ve PİMAŞ'ın belirteceği depoya ya da fabrikasına sevkiyatını ve teslimini sağlayacağını, sözleşmede belirtildiği üzere WİNSA' nın ürünü müşteriye giderken söz konusu kazanın gerçekleştiğini, bu taşımada nakliye hizmetininİpekyolu Yurtiçi Nakliye ve Nakliye
 Organizatörlüğü A.Ş.’nin alt işvereni Kalaycıoğlu Tarım Ürünleri Pazarlama Nakliye San. ve Tic.
@@ -132,6 +144,8 @@ verilmişse de verilen kararın eksik inceleme ve araştırmaya dayalı yanılg�
 
 ## İstanbul BAM 9. HD 2024/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989808600)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -150,6 +164,8 @@ Hukuk Dairesinin 2022/312 E. ve 2022/3685 K., 2021/13975 E. - 2022/7544 K. ve 20
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Gaziantep BAM 17. HD 2024/6 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993081400)
 
 Davacı vekili dava dilekçesinde; ............ plakalı araç (kamyonet) sürücüsünün yapmış olduğu tek taraflı kazada, araçta yolcu olan müvekkilinin yaralandığını, uzun bir tedavi sürecine rağmen neticede tam iyileşemeyerek kalıcı maluliyete uğradığını, ........ plakalı araç sürücüsünün kazada tam kusurlu olduğunu ve aracın ............ poliçesinin bulunmaması nedeniyle iş bu davayı ve tazminat taleplerini davalıya yönelttiklerini, davalıya dava açmadan evvel yazılı olarak başvurduklarını ancak ödeme yapılmadığını, arabuluculuk görüşmelerinden de netice alınamadığını iddia ederek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik sürekli işgöremezlik tazminatına ilişkin ............ TL'nin dava tarihinden işleyecek faiziyle birlikte davalıdan alınarak davacıya ödenmesine karar verilmesini talep ve dava etmiş, davacı taraf ........... tarihli dilekçesi ile dava değerini ............
 

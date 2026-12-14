@@ -46,6 +46,8 @@ Anayasa Mahkemesinin 09.10.2020 tarihli Resmi Gazete'de yayınlanan 17.07.2020 t
 
 ## İstanbul BAM 45. HD 2025/972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174136800)
+
 Davalı ...
 
 …
@@ -82,6 +84,8 @@ Somut olayda, davacının desteğinin kusuru sonucu meydana gelen trafik kazası
 
 ## İstanbul BAM 40. HD 2025/752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149216800)
+
 Sigorta AŞ ile davalı ... ve ...
 İhracat Sanayi Ticaret AŞ arasında ZMSS poliçesinin bağıtlandığı tarihte yürürlükte olan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının (KMAZMSSGŞ) B.4'üncü maddesinin "c"bendi uyarınca aracın, uyuşturucu madde veya ilgili mevzuatta belirlenen seviyenin üzerinde alkollü içki almış kişilerce veya aynı mevzuatta alkollü içki alamayacağı belirtilen kişilerce alkollü içki alınmak suretiyle kullanılması sırasında meydana gelen zararların sigortalıya rücü edilmesinin belirtilmesi karşısında, bu konulara yönelen istinaf nedenleri benimsenmemiş; hükme esas alınan bilirkişi raporunda yönetimindeki ... plakalı kamyonet cinsinden araçlar seyir hanide iken, aracın direksiyon hakimiyetini kaybederek yolun sağında park halindeki ... plakalı araca çarpan ve bu aracında çarpmanın etkisiyle park halindeki ... ve ... plakalı araçlara çarpmasına neden olan dava dışı sürücü ...'nun %100 oranında kusurlu olduğu; kurala uygun biçimde park etmiş olan ve alabilecekleri herhangi bir önlem bulunmayan ... ve ... plakalı araç sürücülerine yüklenecek kusur olmadığı; ... plakalı araçta oluşan hasar bedelinin 5.500 TL, ... plakalı araçta oluşan hasar bedelinin ise 37.855,95 TL
 olduğu belirtilmiş; böylece, davalıya ait araç ve davaya konu kazada zarar gören araçların konumları ve sürücülerinin davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranının yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının; ... ve ... plakalı araçlardan davaya konu kaza nedeniyle oluşan hasarın onarım bedelinin, araçların fotoğrafları, ekspertiz raporları, kolluk tarafından düzenlenen maddi hasarlı trafik kazası tespit tutanağı ve hasar gören araçların fotoğrafları da değerlendirilerek yöntemine uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişi raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -91,6 +95,8 @@ olduğu belirtilmiş; böylece, davalıya ait araç ve davaya konu kazada zarar 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... İhracat Sanayi Ticaret AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İzmir BAM 4. HD 2025/655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144521800)
 
 Davacı vekili dava dilekçesinde özetle; 07.12.2019 tarihinde, davalı ...
 
@@ -114,6 +120,8 @@ Davalı ... Tic. A.Ş. vekilinin tüm istinaf nedenleri yerinde görülmediğind
 
 ## İstanbul BAM 8. HD 2025/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135798700)
+
 Dava, trafik kazasına bağlı cismani zarar nedeniyle tazminat istemine ilişkindir.
 
 …
@@ -126,6 +134,8 @@ ZMMS Genel Şartları'nın A.6-h maddesinde; çalınan veya gasp edilen araçlar
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 14/09/2021 tarih ve 2016/532 Esas 2021/589 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144018300)
 
 Davacı vekili, 14.12.2015 tarihinde davalı şirketin sigortalısı, davacı sigorta şirketinin zorunlu mali sorumluluk sigortacısı olduğu ... plakalı aracın sürücüsü ...’un, ... idaresindeki ... plakalı araçla çarpışması sonucu meydana gelen trafik kazasında karşı araç sürücüsü ...'un yaralanması ve %7 maluliyeti oluşması nedeniyle 28.02.2017 tarihli sulh anlaşması ile zarar görene 06.03.2017 tarihinde 58.390,00 TL ödeme yapıldığını, davalıya ait araç sürücüsünün kaza sırasında 0,80 promil alkollü olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 58.390,00 TL tazminatın ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan rücuen tahsiline karar verilmesini talep etmiştir..
 
@@ -170,6 +180,8 @@ Antalya 4. Asliye Ticaret Mahkemesinin ... Esas, ... Karar sayılı 06/12/2021 t
 
 ## Sakarya BAM 3. HD 2025/556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125948600)
+
 Davalı vekili cevap dilekçesinde; Kazaya karışan ... Plaka sayılı aracın davalı Türk Nippon Sigorta A.Ş. nezdinde Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigorta Poliçesi ile sigortalı olduğunu, davalı şirket tarafından düzenlenen poliçenin meblağ sigortası olduğu sorumluluk sigortası olduğunu, ödenecek tazminatın Karayolları Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası Genel Şartları A 3.2 ye göre belirlendiğini, ödenecek bedelin buradaki sakatlık kalemlerindeki oranlara uygulanması sonucunda belirleneceğini belirterek davanın reddini talep etmiştir.
 
 …
@@ -186,6 +198,8 @@ Buna göre, Mahkemesince, Adli Tıp Kurumunun, Karayolu Yolcu Taşımacılığı
 Yanı sıra ilk derece mahkemesince, davacının maluliyet derecesinin tespiti bakımından esas alınan Kocaeli Üniversitesi Tıp Fakültesi Araştırma ve Uygulama Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen 02.07.2021 tarihli rapor ise Özürlülük Ölçütü ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümleri uyarınca düzenlenmiştir. Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası Genel Şartları A.3.2. maddesi uyarınca düzenlenmeyen bu rapora itibar edilerek hüküm tesis edilmesi de isabetli değildir.
 
 ## İzmir BAM 20. HD 2025/553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143905500)
 
 Davalı mirasçılar ... ve ... vekili cevap dilekçesinde özetle; müvekkilinin kusuru bulunmadığını, her ne kadar müvekkili davacıya ait ... plakalı araca park halindeyken çarpmış ise de, davacıya ait aracın nizami park halinde olmaması sebebiyle müvekkili söz konusu trafik kazasında kusursuz olduğunu, Karayolları Trafik Kanunu'nun 60/1-e maddesine göre dönemeçlerde duraklamak yasaklanmış ve 61/1-a maddesinde de duraklamanın yasak olduğu yerlerde park etmek yasaklandığını, kaza tutanağında da görüleceği üzere, kaza esnasında davacıya ait ... plakalı araç dönemeçte park halinde olduğunu, bu sebeple, müvekkiline atfedilebilecek bir kusur bulunmamakta olup davanın reddine karar verilmesi gerektiğini, davacı tarafça dosyaya ibraz edilen ekspertiz raporunu kabul etmediklerini, kaza tutanağından ve kazaya ait fotoğraflardan da anlaşılacağı üzere, müvekkili davacının park halindeki aracının arka tarafına çarptığını, ancak dosyaya sunulan ekspertiz raporunda aracın ön panjurunun da değiştirildiği belirtildiğini, kaza sebebiyle davacının aracının ön panjurunda hasar meydana gelmediğini, kesinlikle kabul manasına gelmemek üzere, bir an için müvekkilinin kusurlu olduğu kabul edilse dahi,
 yapılacak değer kaybı hesaplamasında ekspertiz raporunda belirtilen ön panjur hasarının hesaplamaya dahil edilmemesi gerektiğini, davacıya ait ... plakalı aracın sadece arka tamponu hasarlandığını, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları A6-0 fıkrasının yollamasıyla 1 nolu ekinin teminat dışında kalan halleri belirten 2nci maddesine göre “plastik tampon parça onarımları” değer kaybı hesaplamasından istisna olduğunu, buna göre, kaza sonrası davacının aracının arka tamponunda meydana gelen hasarlar değer kaybı hesaplamasına dahil edilmemesi gerektiğini savunarak, haksız davanın reddine, yargılama giderlerinin davacı taraf üzerinde bırakılarak lehe vekalet ücreti takdirine karar verilmesini talep etmiştir.
@@ -206,6 +220,8 @@ kurmak gerekmiştir.
 Davalılar ... Sigorta Şirketi ile ... ve ... vekillerinin İzmir 6. Asliye Ticaret Mahkemesi'nin 2021/73 Esas - 2022/478 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141639200)
 
 Davacılar vekili, 21.12.2021 tarihinde davalı ...'in işleteni, davalı ... şirketinin zorunlu mali sorumluluk sigortacısı olduğu, dava dışı ...'in idaresindeki ... plakalı aracın, yaya geçidi üzerinde yaya ...' a çarpması sonucu meydana gelen trafik kazasında davacı ...’nın eşi, diğer davacıların babası ...’un vefat ettiğini, Ankara 3.
 

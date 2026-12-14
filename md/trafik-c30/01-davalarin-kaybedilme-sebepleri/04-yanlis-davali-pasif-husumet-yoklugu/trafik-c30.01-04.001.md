@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2016/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233441800)
+
 Davalı ... şirketi vekili, davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma ve toplanan kanıtlara göre; 6111 sayılı Yasa'nın 59.maddesi ile tedavi giderlerini ödeme görevi Sosyal Güvenlik Kurumuna verildiği gerekçesi ile davanın husumetten reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
@@ -43,6 +45,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının reddi ile direnme kararın
 
 ## Yargıtay 10. HD 2026/908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204709600)
+
 Davalı ... Araç Kiralama ...
 
 …
@@ -58,6 +62,8 @@ Oysa davalı zarara yol açan aracı belirtilen ...taraftan önce Noterden yapı
 Davacılar vekili ile davalı ... Ltd. Şti. vekilinin davacılar yararına hükmedilen maddi tazminat alacağı yönünden yerinde görülmeyen tüm temyiz itirazlarının reddiyle 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2025/14889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197721400)
 
 Davacı vekili dava dilekçesinde; kaza tarihinde sigorta poliçesi olmayan aracın 27.02.2016 tarihinde dava dışı araçla karıştığı trafik kazası sonucu sigortasız araçta yolcu olarak bulunan müvekkilinin yaralandığını, geçici ve sürekli iş göremezliğe uğradığını, bakıcı giderinin oluştuğunu belirterek belirsiz alacak olarak 8.100,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş; talebini 107.042,01 TL’ye yükseltmiştir.
 
@@ -75,6 +81,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/13640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196010700)
+
 Davalı vekili cevap dilekçesinde; davanın zamanaşımına uğradığını, müvekkilinin kusuru bulunmadığını, icra takibine konu olan borcun dayanağı Samsun Asliye Ticaret Mahkemesinin 2016/332 E., 2021/221 K. sayılı ilamındaki davalılar için verilen karar incelendiğinde hükmedilen tazminattan davalıların müştereken ve müteselsilen sorumlu tutulmasına karar verildiğini, ancak davacı tarafın kötü niyetli şekilde müvekkilinden borcun tümünü rücu etmek istediğini, müvekkilinin bu borçtan sorumlu olduğu düşünülse bile açılan davanın tüm borcun müvekkilinden tahsili istemi ile açılmış bir dava olup müteselsil sorumluluk hükümleri gereğince müvekkilinin tüm borçtan sorumluluğunun bulunmadığını, 6098 sayılı Türk Borçlar Kanunu'nda yer alan müteselsil sorumluluğu düzenleyen maddeler gereğince rücu hakkından yararlanan müteselsil borçlunun, diğer borçlulara ifa ettiği kısmın tamamı için değil, her bir borçluya düşen kendi hissesi oranında başvurabileceğini, borçlulardan birinden alınamayan miktarı, diğer borçluların eşit olarak üstlenmekle yükümlü olduklarını, bu düzenlemedeki eşit olarak üstlenmenin müteselsil sorumlulukta “payları oranında üstlenmek” olarak anlaşılması gerektiğini, ayrıca
 müvekkiline açılan icra takibinde borcun dayanağı olan Samsun Asliye Ticaret Mahkemesinin 2016/332 E., 2021/221 K. sayılı ilamında diğer davalı olan ... üzerine Samsun İcra Müdürlüğü’nün 2022/28632 Esas sayılı dosyasında davacı tarafından araç haczi konulduğunu, davacının borcunun bu şekilde tahsil etmesinin mümkün olduğunu, bu hal mevcutken müvekkilinin tüm borçtan sorumlu tutulmasının hakkaniyetli olmayacağını belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -84,6 +92,8 @@ müvekkiline açılan icra takibinde borcun dayanağı olan Samsun Asliye Ticare
 Asliye Hukuk Mahkemesinin 16.04.2024 tarihli ve 2023/558 Esas, 2024/206 Karar sayılı ilamı ile; davacı ... tarafından ilamlı icra takibi dosyasına ödenen miktarın her üç borçluya eşit olarak dağıtılması gerektiği, buna göre toplam miktarın 3'e bölünmesi suretiyle 8.582,23 TL asıl alacak ve 248,88 TL işlemiş faizi olmak üzere toplam 8.831,11 TL üzerinden davanın kabul edilmesi gerektiği gerekçesiyle davalı ...'ın icra dosyasına yaptığı itirazın kısmen iptali ile takibin ... yönünden 8.582,23 TL asıl alacak ve 248,88 TL işlemiş faizi olmak üzere toplam 8.831,11 TL üzerinden devamına, fazlaya dair talebin reddine karar verildiği, verilen kararın yukarıda açıklandığı üzere doğru olmadığı, bu nedenle davalı ...'ın davaya konu olaydaki kusur oranının tespitine yer olmadığı kanaatine varılmıştır.
 
 ## Yargıtay 4. HD 2025/13380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188494600)
 
 Davacı vekili dava dilekçesi ile; bisiklet sürücüsü davacı ile davalının kullandığı motosiklet arasındaki 21.02.2008 tarihli kazada müvekkilinin malul kaldığını beyanla fazlaya ilişkin hakları saklı kalmak kaydı ile 5.000,00 TL maddi tazminat, 100.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek reeskont faizi ile birlikte manevi tazminat talebinden sigorta şirketi dışındaki davalılar sorumlu olmak üzere müştereken ve müteselsilen davalılardan tahsilini talep etmiş, 30.10.2023 tarihli dilekçesi ile dava değerini HMK'nın 107. maddesi gereği belirlenmesi talebi ile geçici iş göremezlik tazminatını 677,62 TL, sürekli iş göremezlik tazminatını 10.299,38 TL olarak artırmıştır.
 
@@ -105,6 +115,8 @@ Yukarıda (2) numaralı bentte açıklanan sebeple davalı ...'ın temyiz itiraz
 
 ## Yargıtay 4. HD 2025/10236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181963400)
+
 Davalılar ve vekilleri, davanın reddini savunmuştur.
 
 …
@@ -118,6 +130,8 @@ davacı lehine hükmedilen yargılama gideri ve vekalet ücretinden asıl davada
 Asıl davada davalılar ... ve ...'ın temyiz itirazının kabulü ile mahkeme kararının, hüküm fıkrasının (1) nolu bendine "asıl davada davalılardan ... ve ... hakkındaki davanın pasif husumet yokluğu nedeniyle reddine" cümlesinin eklenmesi, hüküm fıkrasının (3) nolu bendinde yer alan "giderinin" ifadesinden sonra gelmek üzere "... ve ... dışındaki" ibaresinin eklenmesi, hüküm fıkrasının (4) nolu bendinde yer alan "davalılardan" ifadesinden önce gelmek üzere "... ve ... dışındaki" ibaresinin eklenmesi, hüküm fıkrasının (5) nolu bendinden sonra gelmek üzere bent eklenerek (6) numaralı bent olarak "Davalılar ... ve ... davada kendilerini vekille temsil ettirdiklerinden 1.500,00 TL vekalet ücretinin davacıdan alınarak bu davalılara verilmesine" ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2025/1035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144803600)
 
 Davacı vekili dava dilekçesinde; 23.02.2019 tarihinde davacı yayaya davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın çarpması sonucu oluşan trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 5.100,00 TL sürekli iş göremezlik tazminatının davalının temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini 102.289,95 TL'ye yükseltmiştir.
 
@@ -136,6 +150,8 @@ Sonuç itibariyle, davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumlul
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/7312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110571400)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davalı ... hakkındaki davanın husumet yokluğundan reddine, diğer davalı ... mirasçıları yönünden açılan davanın kabulüne karar verilmiştir.
 
@@ -162,6 +178,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 4. HD 2024/4208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059661200)
+
 Davacı vekili dava dilekçesinde; davaya konu 05.11.2015 tarihi itibariyle trafik sigortası bulunmayan aracın davacının idaresindeki motosiklete çarpmasıyla oluşan kazada ağır biçimde yaralanan davacının iş göremez hale geldiğini, tedavi ve bakıcı gideri yapmak zorunda kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 42.000,00 TL. maddi tazminatın 03.03.2016 tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş; 25.07.2016 tarihli ıslah dilekçesiyle, maluliyet tazminatı taleplerini 242.411,65 TL'ye yükseltmiştir.
 
 …
@@ -177,6 +195,8 @@ Açıklanan vakıalar karşısında; davalı ... Hesabı'na trafik sigortasız a
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107414300)
 
 Davacı, 2013 yılı şubat ayında Opel marka araç satın aldığını, aracıyla 07.08.2013 tarihinde Kırklareli'den İstanbul istikametine giderken aracın hararet ikazı vermesi üzerine aracını güvenlik şeridine çektiğini ve aracın çekici ile servise getirildiğini, aracında yapılan kontrolde devir daim pompasının arızalandığının söylendiğini, ancak arızanın neden kaynaklandığı konusunda bilgi verilmediğini ve aracın 15.08.2013 ya da 16.08.2013 tarihinde teslim edileceğinin bildirildiğini, 15.08.2013 tarihinde servise gittiğinde aracının işlemlerinin tamamlanmadığını, sonradan aracın motorunun tamamen söküldüğünü öğrendiğini, ancak bu konuda servisin kendisine herhangi bir bilgi vermediğini, Opel Türkiye ile yaptığı görüşmelerde aracının değiştirilmesini veya ücretinin tarafına misli ile iade edilmesini talep ettiğini, ancak bu taleplerinin kabul edilmediğini, aracının garanti kapsamında olduğunu ve 23 gün yetkili serviste kaldığını ve birçok parçasının değişmesi dolayısıyla aracın orijinalliğinin bozulduğunu ve değer kaybına uğradığını ileri sürerek, ayıplı malın değiştirilmesine karar verilmesini istemiştir.
 
@@ -198,6 +218,8 @@ Noterliğinin 04.10.2013 tarih ve 8025 yevmiye sayılı ihtarnamesi gönderilere
 
 ## Yargıtay 4. HD 2023/8696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038060200)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl ve birleşen davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilmiştir.
 
 …
@@ -215,6 +237,8 @@ Somut olayda ;mahkemece bozmaya uyularak yapılan yargılama neticesinde asıl v
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle asıl ve birleşen davada davalı ... vekilinin, (3) numaralı bendinde açıklanan nedenlerle asıl ve birleşen davada davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/39 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777655700)
 
 Davacı vekili; davalıya ait aracın, müvekkili şirketin işlettiği otoyoldan ihlalli geçişi nedeniyle geçiş ücreti ve geçiş ücretinin 4 katı tutarındaki ceza tutarı toplamından ibaret alacağın tahsili amacıyla Bakırköy 7. İcra Müdürlüğünün 2020/345 sayılı dosyasından başlattıkları ilamsız takibe davalı/borçlu tarafından itiraz edilmesi nedeniyle takibin durdurulmasına karar verildiğini belirterek, vaki itirazın iptali ile takibin devamına, icra inkar tazminatına karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Gaziantep BAM 17. HD 2022/264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734396600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ....tarihinde yaya konumundayken bir aracın müvekkiline çarptığını, havanın yağışlı ve sisli olması nedeni ile çarpan aracı görmediğini, çarpan aracın müvekkiline yardım da etmediğini, müvekkilinin yaralandığını, kaza sonrasında müvekkilinin maddi tazminat talebinde bulunduğunu ve 4.253,00 TL ödeme yapıldığını, ancak gerçek zararının karşılanmadığını, müvekkilinin zararının karşılanması için şimdilik 200,00 TL (geçici ve kalıcı iş göremezlik) maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; hasar servisince yapılan inceleme sonucunda %6 maluliyet oranı dikkate alınarak ve %75 kusur indirimi kullanılarak hak sahibine gerekli ödemenin yapıldığını, davacının başkaca alacağının kalmadığını, müvekkili kurumun geçici iş göremezlik tazminatından sorumlu olmadığını, ilgili yerlerden gerekli raporların alınmasını ve müvekkili şirket adına açılmış olan davanın reddini talep etmiştir.
@@ -44,6 +46,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca esa
 
 ## İstanbul BAM 45. HD 2022/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739487400)
+
 Dava, sağlık sigortası poliçesi kapsamında trafik kazası sonucu ödenen tedavi giderinin rücuen tahsili istemine ilişkindir.
 
 …
@@ -60,6 +64,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-A)Davacının istinaf
 
 ## Adana BAM 3. HD 2022/186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720015300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın reddine karar verildiği anlaşılmıştır.
 
 …
@@ -71,6 +77,8 @@ KTK 111 maddesinde 2 yıl süre ile yapılan uzlaşmaların iptali talep edilebi
 İlk Derece mahkemesi kararı usul ve yasaya uygun olduğundan, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2022/141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717861900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, HMK'nın 114/i ve HMK 115 maddesi uyarınca dava şartı yokluğundan davanın usulden reddine karar verilmiştir.
 
@@ -87,12 +95,16 @@ Bu nedenle davacı vekilinin istinaf sebebi haklı bulunmuştur.
 
 ## İstanbul BAM 40. HD 2022/130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731714200)
+
 Nitekim otomobilde yolcu olarak bulunan ... adındaki kişi kollukta alınan anlatımında, davacının sürücü ...'e "bu kadar içme dedim, içtin" dediğini, şahısların alkollü olduklarını beyan etmiş, kolluk tarafından düzenlenen "Ölümlü/Yaralanmalı Trafik Kazası Tespit Tutanağı" içeriğinde sürücünün 0,42 promil oranında alkollü olduğu saptanmıştır. Böylece davacının alkollü olduğunu bildiği sürücünün idaresindeki araca bindiğinin anlaşılması karşısında, birlikte kusur nedeniyle sürekli iş göremezlik tazminatından %20 oranında indirim yapılması gerektiğinin gözetilmemesi yerinde olmamıştır. Diğer yandan takdiri indirim sebebi niteliğindeki hatır taşıması bulunduğu gerekçesiyle reddine karar verilen maddi tazminat talebi bakımından davacı aleyhine vekâlet ücretine hükmolunması da yerinde değildir. Davacı vekili tarafından 28/9/2021 tarihli dilekçe ile sulh protokolü uyarınca maddi tazminat taleplerinde ve maddi tazminata ilişkin istinaf talebinden feragat ettiklerini bildirmiştir.
 Bu itibarla davacı vekilinin hakkın özünden feragat etmediği de gözetilerek, dilekçe ekinde sunduğu "Sulh Protokolü, İbraname, Feragatname ve Makbuz" başlıklı belgeye göre hakkın özünden feragat edip etmediği sorularak, oluşacak sonuca göre karar verilmesinde zorunluluk bulunmaktadır.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin, ilk derece mahkemesinin davacı lehine hükmolunan geçici iş göremezlik tazminatına ilişkin kararına yönelik istinaf dilekçesinin HMK'nin 352/1-b maddesi gereğince reddine, 2-Davacı vekili ve davalı vekilinin istinaf başvurularının kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## Gaziantep BAM 17. HD 2022/94 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724871100)
 
 Davacılar vekili dava dilekçesinde özetle; ....... günü sürücü ... un davalı ... nezdinde sigortalı olan .... plakalı yolcu minibüsüyle geri geri manevra yaparken oynayan ...'yu aracın arka tekeriyle ezerek vefatına neden olduğunu belirterek, davcılar için 1.000,00'er TL maddi tazminat tutarının davalının temerrüt tarihinden itibaren işletecek yasal faiziyle birlikte tahsiline karar verilmesini talep etmiş, ayrıca 30.09.2016 havale tarihli bedel arttırım dilekçesi ile dava değerini arttırarak davacı ... için 4.126,96 TL Davacı ... için 8.482,58 TL maddi tazminatın yasal faizi ile tahsilini talep etmiştir.
 
@@ -137,6 +149,8 @@ Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 ma
 
 ## İstanbul BAM 9. HD 2021/2024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707450100)
+
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -153,6 +167,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin isti
 
 ## İstanbul BAM 8. HD 2021/1619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699783300)
+
 01/05/2014 kaza tarihinde asıl davanın davalılarının sürücüsü, maliki ve ZMM sigortacısı olduğu ... plaka sayılı aracın yaya olan asıl davanın davacısına çarpması sonucu asıl davanın davacısı ...'ün yaralanarak malul kaldığı, eldeki maddi ve manevi tazminat istemli asıl ve karşı davanın açıldığı, yargılama sırasında sigorta şirketi tarafından asıl davanın davacısına yaralanmasına dayanan maddi tazminat istemine mahsuben ödemede bulunulduğu, müteakip tarafların ibralaştığı ve yaralanan asıl davanın davacısının maddi tazminat istemlerinden feragat ettiği, ilk derece mahkemesi tarafından da maddi tazminat isteminin feragat nedeniyle reddine karar verildiği anlaşılmıştır. Asıl ve karşılık dava, trafik kazası nedeniyle maddi ve manevi tazminat talebine ilişkin bulunmaktadır. İstina edenlerin sıfatı ve istinaf nedenlerine göre yapılan incelemede;
 1-)Asıl davanın davacısının maddi tazminat yönünden davadan feragat etmesi ve sigorta şirketi, araç maliki ve araç sürücüsünü ibra etmesi, mahkemenin de maddi tazminat istemi yönünden davanın feragat nedeniyle reddine karar vermesi göz önünde tutulduğunda, davacı lehine bu yönü itibariyle vekalet ücreti ve yargılama giderlerine hükmedilmemesinde usule aykırılık bulunmamaktadır. Bu sebeple asıl davanın davacısının bu hususa temas eden istinaf istemi yerinde değildir. (HMK'nın 353/1-b/1.maddesi) 2-)Davalı sürücünün (asıl davanın davalısı ve karşı davanın davacısı ...) haksız fiil nedeniyle müteselsil olarak meydana gelen sonuçta asıl davanın davacısına karşı diğer davalı ile birlikte sorumlu bulunduğu gözönünde tutulduğunda onun yönünden davanın reddine karar verilmesinin hatalı olduğu anlaşılmıştır. Hal böyle olunca da istinaf edenlerin vekillerinin bu hususa temas eden istinaf istemi yerindedir. 3-)6098 sayılı Türk Borçlar Kanunu’nun 56/1. maddesine göre, hakimin olayın özelliklerini göz önünde tutarak manevi tazminat adı ile hak sahibi yararına takdir edeceği para tutarı adalete uygun olmalıdır.
 Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, malvarlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir.
@@ -162,6 +178,8 @@ Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleşti
 HÜKÜM: Gerekçe uyarınca; 1-) İstanbul 7. Asliye Ticaret Mahkemesi'nin 22/02/2021 tarih ve 2014/729 E., 2021/144 K. sayılı kararına karşı davacı ve davalı ... Ltd. Şti vekili tarafından yapılan istinaf talebinin HMK 353/1/b-2 maddesi uyarınca KISMEN KABULÜNE, 1/1-) İstinaf yasa yoluna başvuran davacı tarafından yatırılan 59,30-TL nispi karar ve ilam harcının istek halinde iadesine, İstinaf yasa yoluna başvuran davalı tarafından yatırılan 59,30-TL nispi karar ve ilam harcının istek halinde iadesine, 1/2-) İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, 1/3-) İstinaf yasa yoluna başvuran taraflarca istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2-)İstanbul 7. Asliye Ticaret Mahkemesi'nin 22/02/2021 tarih ve 2014/729 E., 2021/144 K. sayılı kararının KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2021/1545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720051800)
 
 Davalı vekili, davacıların yaptığı başvuru üzerine müvekkil şirket tarafından ödeme yapıldığını, ödemenin yetersiz olduğu yönünde ikinci bir başvuru yapılmaksızın huzurdaki dava ikame edilmiş olduğundan işbu davanın dava şartı yokluğu nedeniyle reddi gerektiğini, öte yandan davanın esasına girilecek ise destekten yoksun kalma tazminatına hükmedilecek olması ihtimalinde desteğin muhtemel bütün hak sahiplerinin araştırılarak paylarının ayrılmasının gerektiğini, emniyet kemeri takmayan müteveffanın zararın meydana gelmesinde müterafik kusurunun bulunduğunu, davacıların olay tarihinden itibaren reeskont faiz işletilmesi yönündeki taleplerinin doğru olmadığını savunarak davanın reddini istemiştir.
 
@@ -179,6 +197,8 @@ Mahkemece, davacıların velisinin dava dosyasına sunulan ibranamelere icazet v
 Davacılar vekilinin istinaf isteminin KABULÜ ile, yerel mahkeme kararının, HMK’nın 355, 353/(1)-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2021/1396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698335200)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 

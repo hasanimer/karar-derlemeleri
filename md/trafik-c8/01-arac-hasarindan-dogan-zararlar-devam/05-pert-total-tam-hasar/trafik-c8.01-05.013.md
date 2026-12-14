@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757995700)
+
 İcra Müdürlüğü' nün ... esas sayılı takibine yapılan itirazın 1.257,34.-EURO asıl alacak yönünden İPTALİNE, takibin bu tutara 3095 sayılı kanunun 4/a maddesi uyarınca devlet bankalarınca EURO cinsinden bir yıllık mevduat hesabına uygulanan en yüksek faiz oranı işletilmek suretiyle devamına, -Alacak likit olmadığından icra inkar tazminatı talebinin REDDİNE, karar verilmiştir. Karara karşı davalı ... Ltd. Şti vekili tarafından istinaf yasa yoluna başvurulmuştur.
 İstinaf nedenleri; yargılama sırasındaki davaya karşı koyma sebeplerine benzer olup, davacı tarafın aracında meydana gelen hasara ilişkin olarak, davacı tarafça dosyaya sunulan 21/08/2015 günlü hasar ekspertiz raporu doğrultusunda hesaplama yapıldığı, başkaca bir inceleme ve değerlendirme yapılmadan düzenlenen tek yönlü bu rapora itibar edilerek fahiş tamirat masrafına karar verilmesinin hatalı olduğu, ayrıca kusura ilişkin belirleme ve değerlendirmelerde de isabet bulunmadığı, kabule göre de hükme esas alınan bilirkişi raporunda davalı müvekkil şirketin sorumluluğu yönünde herhangi bir illiyet bağı bulunmadığı ve zarar tutarından davalı sigorta şirketinin sorumlu olduğu sonucuna varıldığı halde hem bilirkişi raporuna itibar edilip, hem de bilirkişi raporundaki bu yöndeki tespitin dikkate alınmaması sonucunda yazılı biçim ve şekilde diğer davalı sigorta şirketi ile birlikte sorumlulukları yoluna gidilmesinin doğru olmadığı, sonuç itibariyle açıklanan bu nedenlerle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir. İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;
 Dava; trafik kazası sonucunda oluşan araç hasar bedelinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali isteğine ilişkindir. Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle YTÜ Makine Fakültesi Otomotiv Anabilim Dalı Uzmanı olduğu anlaşılan Doç.
@@ -35,6 +37,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlık
 
 ## Kayseri BAM 3. HD 2022/417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734050900)
+
 2015/14895 K.sayılı ilamı)Bu durumda söz konusu ibraname altındaki imzanın taraflara ait olduğu ve davacıya bu ibraname gereğince davalı sigortaca 13.900,00 TL ödeme yapılmış olduğu hususunda taraflar arasında uyuşmazlık olmadığı dikkate alındığında, mahkemece dava konusu aracın ikinci el rayiç bedelinin 55.000,00 TL olarak kabul edilip, bundan yine tarafların mutabık kaldıkları 27.200,00 TL sovtaj bedelinin düşülmesi neticesinde (55.000,00 TL - 27.200,00 TL= 27.800,00 TL) kalan 27.800,00 TL'den davacıya yapılan 13.900,00 TL'nin mahsubu neticesinde (27.800,00 TL.-13.900,00 TL.=13.900,00 TL.) 13.900,00 TL. tazminata hükmedilmesi gerekirken, aracın ikinci el bedeli 57.000,00 TL kabul edilmek suretiyle fazlaca tazminata hükmedilmiş olması doğru görülmemiş olup, davalı vekilinin bu yöndeki istinafının yerinde olduğu kabul edilerek, HMK'nın 353/1b/2. maddesi uyarınca kararın kaldırılarak Dairemizce yeniden hüküm kurulması gerektiği görülmüştür.2918 Sayılı Karayolları Trafik Kanunu’nun ‘Doğrudan Doğruya Talep ve Dava Hakkı’ başlıklı 97. maddesinde (Değişik:
 14/4/2918 sayılı KTK'nın 111. maddesi uyarınca, tazminat miktarlarına ilişkin olup da yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten itibaren 2 yıl içinde iptal edilebilirler.
 
@@ -46,6 +50,8 @@ Dosya kapsamında hükme esas alınan 22/11/2019 tarihli bilirkişi raporuyla da
 10-) Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca dosyanın tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra İstinafa gönderilmesine veya arşive kaldırılmasına …
 
 ## İzmir BAM 11. HD 2022/323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734546900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacıya ait araçta toplam 19.966,60 TL hasar meydana geldiği, aracın piyasa değerinin 35.000,00 TL, sovtaj değerinin ise 20.000,00 TL olduğu, kaza sonrası oluşan hasar miktarının, araç rayicinin %50'sini aşması nedeniyle aracın ağır hasarlı olduğu ve pert-total işleme tabii tutulması gerektiği, aracın pert-total işleme tabi tutulması gerektiğinden araçta değer kaybı oluşmayacağı, davacının gerçek zararının 15.000,00 TL olduğu ve sigorta poliçesi kapsamında kaldığı, davalı aracın hususi araç olması nedeniyle dava tarihinden itibaren işleyecek yasal faize hükmedildiği gerekçesiyle davanın kısmen kabulü ile 15.000,00 TL araç hasarına ilişkin maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, davacının değer kaybına ilişkin talebinin reddine karar verilmiştir.
 
@@ -60,6 +66,8 @@ araçta değer kaybı olmayacağı belirtilmiştir. Davalı vekilince bilirkişi
 1-.Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730154000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kazanın oluşumunda davalıya sigortalı araç sürücüsünün %100 oranında kusurlu olduğu, kaza nedeniyle davacı aracında yedek parça, işçilik ve KDV dahil 54.946,85 TL'lik hasar meydana geldiği ancak aracın serbest piyasa 2. el rayiç emsal bedelinin ortalama 35.000,00 TL olması nedeniyle aracın tamiri için gereken masrafın aracın 2. el piyasa hasarsız rayiç emsal değerinden yüksek olması nedeni ile aracın tamirinin ekonomik olmadığı, aracın pert olduğu, otomobilin hasarlı hali ile pert-total (sovtaj) değerinin 10.000,00 TL olduğu, gerçek zararın 25.000 TL olduğu, kazanın poliçe süresi içerisinde gerçekleştiği, zarar miktarının poliçe limiti dahilinde kaldığı, davalı sigorta şirketinin poliçe kapsamında doğan zararlardan sorumlu olduğu, sigortalı aracın hususi olarak kullanılması nedeniyle yasal faiz talep edilebileceği gerekçesiyle davanın kabulüne, 25.000,00-TL maddi tazminatın dava tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 
@@ -78,6 +86,8 @@ Davacı tarafça kazadan sonra mahkemeden delil tespiti istenmesi sonucu davacı
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2022/288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827174800)
 
 Davacı vekili dava dilekçesinde; 06/07/2017 tarihinde, park halindeki aracına, sokaktan geri geri kontrolsüz şekilde çıkan davalı ... adına kayıtlı kamyonetin çarpması neticesinde maddi hasarlı trafik kazası meydana geldiğini, davalıya ait aracın diğer davalı ... A.Ş.'ye sigortalı olduğunu, kaza sebebiyle araçta değer kaybı oluştuğunu ileri sürerek fazlaya ilişkin dava ve talep hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL değer kaybı tazminatının dava tarihinden itibaren işleyecek olan yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile 6.691,36 TL değer kaybı tazminatının dava tarihinden itibaren işletilecek olan yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -131,6 +141,8 @@ Somut uyuşmazlıkta, davacının mülkiyetinde bulunan ... marka... model ... p
 
 ## İzmir BAM 11. HD 2021/1564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710255400)
+
 Dava, trafik kazasında hasarlanan aracın onarım bedeli ile araçta oluşan değer kaybının tahsili istemine ilişkindir.
 
 …
@@ -144,6 +156,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 40. HD 2021/1075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675379100)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava ve uyuşmazlık, trafik kazasından kaynaklanan araç hasar tazminatı, değer kaybı tazminatı ve ekspertiz ücretinin tahsili istemlerine ilişkindir. İlk Derece Mahkemesince;
 "Tüm dosya ve deliller birlikte değerlendirildiğinde, meydana gelen trafik kazasında davalı ... şitketi tarafından sigortalanan ... plakalı aracın sürücüsü ...'ın % 100 kusurlu olduğu, davalı ... şirketinin ZMMS sigortacısı olması nedeniyle oluşan hasardan sorumlu olduğu, yaptırılan bilirkişi incelemesine göre araçta oluşan hasar bedelinin 7.633,61-Euro, değer kaybı bedelinin 800,00-Euro olduğu yönünde görüş bildirildiği, bilirkişi tarafından onarımın yurtdışı rayiç değerlerine uygun olduğunun belirtildiği, hüküm kurmaya ve denetime elverişli raporun hükme esas alındığı, asıl alacak kalemlerinin hasar bedeli ve değer kaybı bedelinden oluştuğu, dava dilekçesi ile bu iki kalemin toplam bedelinin 8.433,61-Euro olarak belirtildiği, bilirkişi raporuna itibar edilerek mahkememizce bu iki bedele yönelik kabul edilen bedelin 8.247,80-Euro olduğu, ekspertiz ücretinin 1.052,20-Euro ve ihtar masrafının 166,11-TL olduğu, ekspertiz ücreti ve ihtar masrafının yargılama gideri olarak kabul edildiği, faiz başlangıcının davacı tarafın davalı tarafa başvuru tarihinden itibaren 8 iş günü sonrası olan 06/01/2016 tarihi olduğu, aracın yurt dışında onarılabilmesine ve yapılan masrafların hasar
 sorumlusundan talep edilebilmesine engel bir durumun bulunmadığı, poliçe limitiyle sınırlı biçimde sorumlu olan davalı ... şirketinin yargılama giderlerinden de limiti oranında sorumlu olduğu anlaşılmış olup açılan davanın kısmen kabulüne" gerekçesiyle, "Davanın kısmen kabul, kısmen reddi ile 7.447,80 Euro hasar bedeli ve 800,00 Euro değer kaybı bedeli olmak üzere toplam 8.247,80 Euro'nun davalıdan alınarak davacı tarafa verilmesine, hükmedilen alacağa temerrüt tarihi olan 06/01/2016 tarihinden itibaren 3095 sayılı yasanın 4/a maddesi gereğince faiz işletilmesine, asıl alacak, faiz, yargılama gideri, harç ve vekalet ücreti bakımından davalının poliçe limit dahilinde sorumlu tutulmasına," karar verilmiştir. Bu karara karşı, davacı vekili istinaf kanun yoluna başvurmuştur.
@@ -153,6 +167,8 @@ sorumlusundan talep edilebilmesine engel bir durumun bulunmadığı, poliçe lim
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-)Davacı vekilinin istinaf başvurusunun kabulü ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İzmir BAM 11. HD 2021/535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649368500)
 
 Davalı ... Sigorta vekili, müvekkili şirkete başvuru üzerine davacıya 01.07.2016 tarihinde 1.898,73 TL değer kaybı ödemesi yapıldığını, davacının gerçek zararının karşılandığını, müvekikili şirketten ikame araç bedeli talep edilmediğini, kusur durumunun tespiti gerektiğini, talep edilen miktarın fahiş olduğunu savunarak davanın reddini istemiştir.
 
@@ -168,6 +184,8 @@ Mahkemece alınan hasar bilirkişi raporunda; davacıya ait aracın ikinci el ot
 Davalı ... Sigorta A.Ş vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639364900)
 
 Mahkemece yapılan yargılama sonucunda; benimsenen bilirkişi raporu doğrultusunda; araçtaki değer kaybının 4.200,00-TL olduğunun belirlendiği, davalı ... şirketine değer kaybına ilişkin başvurunun 02/03/2017 tarihinde ulaştığı gözetildiği anlaşıldığından 300,00-TL'lik talep bakımından temerrüt halinin 20/03/2017 tarihinde oluştuğu görüşünden hareketle;
 "1-Davacının araç değer kaybına ilişkin talebinin KABULÜ ile, 4.200.-TL. maddi tazminatın, 300 TL'lik kısmının 20/03/2017 tarihinden itibaren, 3.900 TL'lik kısmının ıslahın yapıldığı 05/03/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine,2-Davacının yargılama giderleri içerisinde değerlendirilmesi gereken 354 TL ekspertiz ücreti isteminin reddine, 3-Davacının faizin türü ile ilgili isteminin reddine," karar verilmiştir.Karara karşı davalı ... vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; davacının, sigorta şirketi olmaması nedeniyle alacağın temliki sözleşmesine dayanarak görülmekte olan davayı açamayacağı gözetilerek, davanın dava şartı yokluğundan reddedilmesi gerekirken, bunun yapılmamış olmasının hatalı olduğu, ayrıca Sigorta Tahkim Komisyonu nezdinde görülerek sonuçlandırılan 2016/35471 sayılı tahkim dosyası kapsamında verilen kararın, değer kaybı başvurusuna ilişkin olması nedeniyle kesin hüküm niteliğini taşıdığının da göz ardı edildiği hususlarına yöneliktir.Dava, 09/10/2016 tarihinde meydana geldiği ileri sürülen trafik kazasında hasarlanarak değer kaybına uğradığı belirtilen ... plaka sayılı araç

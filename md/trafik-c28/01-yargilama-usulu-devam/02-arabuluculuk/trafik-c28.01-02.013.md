@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2022/1579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806476500)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -32,6 +34,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacılar vekilinin isti
 
 ## İstanbul BAM 8. HD 2022/1578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828035300)
+
 İlk derece mahkemesince yapılan yargılama neticesinde; görülmekte olan davada arabuluculuk dava koşulunun sağlanmaması nedeniyle davanın usulden reddine karar verilmiş, verilen karara karşı davacı vekili tarafından; görülmekte olan davda görevli mahkemenin Asliye Hukuk Mahkemesi olması nedeniyle ilk derece mahkemesince görevsizlik kararı verilmesi gerekirken, arabuluculuk dava şartının gerçekleşmediğinden bahisle davanın usulden reddine karar verilmesinin usul ve yasaya aykırı olduğu belirtilerek, yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur.İstinaf edenin sıfatı istinaf nedenleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme neticesinde;Görülmekte olan dava; trafik kazasında hasarlanan aracın kullanılamamasından kaynaklanan zararların tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.Kamu düzenine ilişkin olması nedeniyle, eldeki dava yönünden kararı veren ilk derece mahkemesinin davaya bakma hususunda görevli olup olmadığı hususu öncelikle irdelenmelidir.Dava tarihi itibariyle yürürlükte bulunan 6100 sayılı Türk Ticaret Kanunu'nun 5/1.maddesinde "Aksine hüküm bulunmadıkça, dava
 olunan şeyin değerine veya tutarına bakılmaksızın Asliye Ticaret Mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir" denilerek Asliye Ticaret Mahkemelerinin görev alanı sınırlandırılmıştır.Ticari davalar ise TTK'nın 4/1.maddesinde nispi ticari davalar ve mutlak ticari davalar olarak sayılmıştır.Bir davanın nispi ticari dava sayılması için TTK'nın 4/1.maddesinde belirtildiği gibi her iki tarafın tacir olması ve işin de her iki tarafın ticari işletmesi ile ilgili bulunması gerekir. Mutlak ticari davalar ise TTK'nın 4/1-a maddesinde her iki tarafın ticari işletmesi ile ilgili olup olmadığına bakılmaksızın Türk Ticaret Kanunu'nda düzenlenen hususlar ile yine TTK'nın 4/1.maddesi f fıkrasına kadar sayılan yasalarda belirtilen davalar olarak sayılmıştır.Somut olayda, davacı tarafa ait ... plaka sayılı araç ticari araçtır.
 
@@ -40,6 +44,8 @@ olunan şeyin değerine veya tutarına bakılmaksızın Asliye Ticaret Mahkemesi
 K A R A R/ Gerekçe uyarınca, 1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-a/3-4-6.madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2022/1517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825551000)
 
 Sigorta AŞ bakımından 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A maddesinin 2.fıkrasına göre dava açılmadan önce arabulucuya başvurup anlaşamama tutanağının aslının dava dilekçesine eklemek suretiyle davasını açtığı, diğer davalı sürücü ve işleten yönünden ise arabulucuya başvurulmadan dava açıldığı, ilk derece mahkemesince arabuluculuk dava koşulunun sağlandığı davalı ... Sigorta AŞ yönünden açılan davanın eldeki davadan tefrikine karar verildiği, davalı ... ve ... yönünden ise arabulucuya başvuru yapılmadan doğrudan dava açılması nedeniyle dava şartı yokluğundan davanın usulden reddine karar verildiği anlaşılmıştır. Türk Borçlar Kanunu'nun 49 ve devamı maddelerinde haksız fiil sorumluluğu, 2918 sayılı Karayolları Trafik Kanunu'nun 85.maddesinde de araç işletenin sorumluluğu düzenlenmiştir. Davalı ... hakkında KTK'nın 85.maddesi uyarınca araç işleteninin sorumluluğuna dayanılarak dava açılmış olup, anılan davalı tacir ve araçta ticari değildir. Hal böyle olunca da, uyuşmazlığın haksız fiilden kaynaklanıp TTK'da düzenlenen bir hususa ilişkin olmaması nedeniyle davalı işleten yönünden de nispi yada mutlak ticari davadan söz edilemez.
 Bu nedenle mahkemece davalı ... yönünden zorunlu arabuluculuğa ilişkin dava şartı yokluğundan davanın usulden reddine karar verilmesi doğru değildir. Davalı sürücü ...'e yönelik açılan dava TTK'nın 4.maddesinde sayılan ticari davalardan olmayıp uyuşmazlık, haksız fiil niteliğindeki trafik kazasından kaynaklanmaktadır. Bu durumda ilk derece mahkemesince davalılar ... ve ... hakkında açılan davanın ticari dava olmadığı ve zorunlu arabuluculuğa tabi davalardan da olmadığı gözetilmek suretiyle yargılamaya devam edilerek toplanan ve toplanacak delillere göre esas hakkında bir karar verilmesi gerekirken, yanılgılı değerlendirme ve yerinde olmayan gerekçeyle arabuluculuk dava koşulunun gerçekleşmemesi nedeniyle davanın usulden reddine karar verilmesi hatalı olmuştur. Bu nedenle davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinaf incelemesine konu kararının HMK'nın 353/1-a/4.maddesi hükmü gereğince kaldırılmasına karar verilmesi gerekmiş, aşağıda yazılı olduğu şekilde karar verilmiştir.
@@ -75,6 +81,8 @@ HMK'nun 353/1-a-4 maddesi ve bendi uyarınca ilk derece mahkemesi kararının KA
 
 ## İstanbul BAM 8. HD 2022/943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782643800)
+
 İlk derece mahkemesince yapılan yargılama neticesinde; toplanan tüm delillere, iddia, savunma ve dosya kapsamına göre; davacı tarafından 24.11.2019 tarihinde meydana gelen maddi hasarlı trafik kazasından kaynaklanan ... plakalı araçta meydana gelen değer kaybının tahsili için davalılar aleyhine açılan tazminat davasında, davalılar tarafından sunulan cevap dilekçelerinde ayrı ayrı zamanaşımı itirazında bulunulduğu, 2918 Sayılı KTK'nın 109.maddesinde “Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrar” hükmüne yer verildiği, davaya konu trafik kazasının 24.11.2019 tarihinde meydana geldiği ve 2 yıllık zamanaşımı süresi dolduktan sonra davacı tarafından 25.11.2021 tarihinde arabulucuya başvuruda bulunulduğu, bu suretle yasal iki yıllık zamanaşımı süresinin geçtiği görüşünden hareketle; davanın zaman aşımı nedeniyle reddine karar verilmiş, verilen karara karşı davacı vekili tarafından yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf başvuru nedenleri;
 İlk derece mahkemesince zamanaşımını durduran arabulucuya başvuru tarihinin yanlış belirlendiği, davacı ... adına Av. ... tarafından başvuru formunda da belirtildiği üzere, Avukat Portal Başvurusunun 24/11/2021 günü saat 23:25'te yapıldığı, vekaleten 24.11.2021 tarihinde yapılan arabuluculuk başvurusunun yasal zamanaşımı süresi içerisinde olduğu, arabuluculuk sürecinin tamamlandığı aynı gün eldeki davanın açıldığı, hal böyle olunca da zamanaşımı süresi içerisinde arabuluculuğa başvurulup dava açıldığı, bu nedenle de mahkemenin kararının hatalı olduğu, hususlarına ilişkindir. İstinaf edenin sıfatı, istinaf nedenleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme neticesinde; Eldeki dava; maddi hasarlı trafik kazasından kaynaklanan ... plakalı araçta meydana gelen değer kaybı bedelinin davalılardan tahsili istemine ilişkindir.
 
@@ -87,10 +95,14 @@ K A R A R/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf isteminin yukarıda a
 
 ## Kayseri BAM 3. HD 2022/941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766996100)
+
 2918 sayılı Karayolları Trafik Kanunun 99/1 maddesi ile Zorunlu Mali Mesuliyet Sigortasının Genel Şartlarının B-2 maddelerinde sigortacının zarar giderim yükümlülüğü, zararın ihbarı ve gerekli belgelerin sigortacıya bildirildiği tarihten itibaren 8 iş günü içinde zorunlu mali sorumluluk sigortasının poliçe limiti dahilinde tazminatı ödemekle yükümlü olup, bu sürenin sonunda ödeme yapılmadığı takdirde temerrüt gerçekleşeceği öngörülmüştür. Sigortacının kısmi ödeme yapması halinde ise, söz konusu ödeme tarihi temerrüt tarihi olarak esas alınacaktır. Davacı tarafça dava açılmadan önce istinaf yoluna başvuran ... A.Ş.'ye başvuru yapıldığı, başvurunun 13/02/2017 tarihinde sigorta şirketine ulaştığı sabittir. Sözkonusu başvuruya ... Devlet Hastanesi'nin Engelli Sağlık Kurulu raporu eklenmiş olup sigorta şirketi tarafından Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliğe göre alınmış sağlık kurul raporu eklenmediğinden başvurunun usulsüz olduğunu ileri sürülmektedir.
 Ancak başvuru sigorta şirketine 13/02/2017 tarihinde ulaşmasına rağmen sigorta şirketi tarafından 2918 sayılı Karayolları Trafik Kanunun 97. maddesi uyarınca 15 gün içerisinde yazılı olarak cevap vermeyip ancak arabuluculuk sürecinde 01/02/2019 tarihinde başvuru belgesine eklenen sağlık raporunun yeterli olmadığı bildirilmiş olduğundan temerrüt tarihinin 13/02/2017 tarihinden itibaren 8 iş gününden sonraki gün olan 24/02/2017 tarihi olarak tayin edilmesi ve maddi tazminatın tamamı yönünden bu tarihken itibaren yasal faize hükmedilmesi isabetlidir. Aksi yöndeki istinaf sebepleri yerinde görülmemiştir.Davalı ...
 
 ## İzmir BAM 20. HD 2022/938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775447400)
 
 Davacı vekili dava dilekçesinde özetle; davacı ...'in sevk ve idaresindeki ... plakalı aracı ile, Menemen istikametinden Karşıyaka istikametine otoyolda seyir halinde iken, Seyrek Kavşağı’nda, tali yoldan aniden önüne çıkan ...'in sevk ve idaresindeki .... plakalı araca çarpmamak için hamle yapmış ise de, aracın sürtmesiyle bariyerlere vurarak durabildiğini, meydana gelen kazada tüm kusurun ... plakalı araç sürücüsü ...’ne ait olduğunu, davalı ... A.Ş. adına kayıtlı olan aracın 62122865 s. poliçe ile davalı ... A.Ş. tarafından zorunlu trafik sigortası ile sigortalandığını, kaza sonrasında, İzmir 10.
 
@@ -113,12 +125,16 @@ Birleşen davada davalı ... A.Ş'nin Karşıyaka Asliye Ticaret Mahkemesi'nin 0
 
 ## İstanbul BAM 8. HD 2022/746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766165100)
+
 01.10.2018 tarihli ATK raporunda davacı ...'ın iş bu kaza nedeniyle sol ayak tıbia malleol kırığı meydana gelecek şekilde yaralandığı, opere edildiği, bu nedenle %3,3 malül kaldığı ve iyileşme süresinin kaza tarihinden itibaren 4 ay olduğu belirtilmiş olmakla, iş bu rapora davalı ... ve ... tarafından itiraz edilmemiş olmasına, iş bu davalılarca istinaf dilekçelerinde ileri sürülen davacı ...'ın kazadan 2 ay sonra askere gittiği yönündeki ispata muhtaç iddianın yargılama sırasında ileri sürülmeyip, ilk kez istinaf başvurusu sırasında ileri sürülmesi nedeniyle Dairemizce dikkate alınamayacak olmasına; eldeki dava zorunlu trafik sigortası aleyhine açıldığından mutlak ticari dava niteliğinde olup, ticari davalarda arabuluculuğun zorunlu hale getirildiği Yasa düzenlenmesinin yürürlük tarihi 01.01.2019 olmakla, somut olaya konu davada, dava tarihi 09.10.2017 olduğundan, 01.01.2019 tarihinden önce açılan iş bu dava yönünden dava tarihinde yürürlükte olmayan 6102 sayılı Türk Ticaret Kanununun 5. maddesine eklenen 5/A-1 maddesine göre arabuluculuk müessesine başvurunun zorunlu olmamasına; kazada davacı ... maluliyet oluşacak şekilde, davacı ... ise basit tıbbi müdahale ile giderilebilecek
 şekilde yaralanmış olup davacılar için bir miktar manevi tazminata hükmedilmesinde isabetsizlik bulunmamasına; kaza tarihi, kusur durumu, yaralanmaların niteliği, tarafların sosyal ve ekonomik durumların ve somut olayın özellikleri nazara alındığında davacılar için hükmedilen manevi tazminatın uygun olmasına göre; davalı ... vekilinin ve davalı ...'ın istinaf başvurularının 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ayrı ayrı esastan reddine karar vermek gerektiği sonuç ve kanaatine varılmıştır.
 
 HÜKÜM: /Gerekçe uyarınca; 1/Usûl ve yasaya uygun olan ve başlıkta yazılı bulunan Bakırköy 3. Asliye Ticaret Mahkemesi'nin 22/04/2019 tarih ve 2017/903 Esas, 2019/481 Karar sayılı kararına karşıdavalı ... vekili ve davalı ... tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1.maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761341600)
 
 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince, İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava, trafik kazasından kaynaklanan iş göremezlik tazminatı ve manevi tazminat istemine ilişkindir.
 Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle, ticari davalarda arabuluculuğun zorunlu hale getirildiği Yasa düzenlenmesinin yürürlük tarihi 01.01.2019 olup, somut olaya konu davada, dava tarihi 20/10/2014 olmakla, 01.01.2019 tarihinden önce açılan iş bu dava yönünden dava tarihinde yürürlükte olmayan 6102 sayılı Türk Ticaret Kanununun 5. maddesine eklenen 5/A-1 maddesine göre arabuluculuk müessesine başvurunun zorunlu olduğundan bahsedilemeyecek olmasına; dava konusu trafik kazasında bir kişi yaralanmış olmakla kaza tarihinde yürürlükte bulunan TCK'na göre ceza zamanaşımı 8 yıl olmakla, 18.10.2012 tarihinde meydana gelen kaza için dava tarihinde zaman aşımının dolmamış olmasına; kaza tespit tutanağı aksi sabit oluncaya kadar geçerli resmi belge olup, somut olaya konu trafik kazasının davalı ...'ın sürücüsü olduğu aracın hareket halindeki (park halindeki değil) diğer araca arkadan çarpması şeklinde meydana gelmiş olmasına, 14.06.2019 tarihli raporun kaza tespit tutanağı ile uyumlu, somut olayın özellikleri uygun, taraf ve yargı denetime uygun olmasına, davalı ...'ın kazanın meydana
@@ -130,6 +146,8 @@ Maddesi gereğince davacının zararından sigorta şirketi ile birlikte müşte
 HÜKÜM: Gerekçe uyarınca; 1-Usûl ve yasaya uygun olan ve başlıkta yazılı bulunan İstanbul 8. Asliye Ticaret Mahkemesi'nin kararına karşı davalı sigorta şirketi vekili ve davalı ... vekili tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1.maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Gaziantep BAM 17. HD 2022/304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744464300)
 
 Davacı vekili dava dilekçesinde özetle; ... tarihinde .... plakalı aracın müvekkili tarafından kullanılan ... plakalı motosiklete çarpması neticesinden müvekkilinin yaralandığını, kazanın meydana gelmesinde ... plakalı araç sürücüsünün kusurlu olduğunu, kaza anında aracın davalı sigorta şirketi uhdesinde sigortalı olduğunu, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydıyla 1 TL geçici, 3 TL sürekli ve 1 TL bakım bakıcı gideri olmak üzere toplam 5 TL maddi tazminatın davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiş, yargılama aşamasında talebini HMK'nın 107/2. maddesi gereğince 8.966,27 TL olarak arttırmıştır.
 
@@ -155,6 +173,8 @@ Bu açıklamalara göre, davacıların 200 TL dava değeri göstererek değer ka
 
 ## Trabzon BAM 4. HD 2021/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711184600)
+
 Davalı vekili cevap dilekçesinde özetle; davacının arabuluculuk dava şartını yerine getirmeden dava açtığını, ....... sadece bedensel zararlardan sorumlu olduğunu, kazanın müteveffanın kendi kusuru neticesinde meydana geldiğini, davacı tarafın avans faiz oranı ile birlikte hesaplama yapılması talebinin reddedilmesi gerektiğini, müvekkilin sorumluluğunun 13/07/2012 tarihinde geçerli olan teminat limiti ve aracın kusuru oranı ile sınırlı olduğunu beyan ederek davanın reddini istemiştir.
 
 …
@@ -176,6 +196,8 @@ AŞ'nin tüm yükümlülüklerinin ....... tarafından karşılanması gerektiğ
 
 ## İstanbul BAM 40. HD 2021/98 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627495000)
+
 Sulh Ceza Mahkemesinin 2012/413 Esas sayılı ceza dosyası üzerinden "...şimdi iyileştim, kazadan dolayı herhangi bir rahatsızlığım yoktur, herhangi bir şikayetim yoktur, şikayetimden vazgeçiyorum" şeklinde beyanda bulunduğuna göre zamanaşımı süresinin zararın ve failin öğrenildiği kaza tarihinden itibaren başlatılması gerekmektedir.Davaya konu trafik kazasının 23/04/2011 tarihinde meydana geldiği, eldeki davanın 01/10/2019 tarihinde açıldığı, buna göre kazada yaya olarak cismani zarara uğrayan davacının yaralanması aynı zamanda suç teşkil ediyor olması nedeniyle eylem tarihinde yürürlükte bulunan 5237 sayılı Ceza Kanunu gereğince uzamış zamanaşımı süresinin 8 yıl olduğu, olayda zamanaşımını kesen veya durduran bir sebep bulunmaması durumunda davanın zamanaşımına uğramış olacağı, ne var ki olayda zamanaşımı süresini kesen bir sebep bulunmadığı, ancak davacının dava öncesinde sigorta şirketine ve arabuluculuğa başvurduğu, davacının eldeki davayı açmadan önce 6704 sayılı Yasayla değişik 2918 sayılı KTK'nun 97. maddesi uyarınca sigorta şirketine başvurması gerektiği, sigorta şirketine başvurmadan eldeki davanın açılamayacağı, dolayısıyla olumsuz dava şartı teşkil eden sigortaya başvuru
 zorunluluğunun, zamanaşımı süresini durduran bir sebep olarak kabul edilmesi gerektiği, aksinin kabulü durumda Kanunda, BK 148. madde uyarınca kesin olarak düzenlenmiş ve tarafların anlaşmasıyla dahi kısaltılamayacak mahiyetteki zamanaşımı sürelerinin sigortaya başvuru ve sonrasındaki devam edecek işlemler süresince kısalması sonucunun doğacağı, bunun da kanuna uygun düşmeyeceği, kaldı ki bu kabul şeklinin BK 153/6. maddesine de uygun düştüğü karşısında sigortaya yapılan başvuru tarihi olan 06/03/2019 tarihi itibarıyla başvurunun zamanaşımı süresi içerisinde yapıldığı ve bu tarih itibarıyla zamanaşımı süresinin durması gerektiği, başvurudan sonuç alınmaması üzerine hemen akabinde arabuluculuğa başvurulduğu ve (155 sayılı Kanun ile 6325 sayılı Kanun'a eklenmesi kabul edilen 18/A maddesinin 15. bendi uyarınca arabuluculağa başvuru sureyi durdurur) arabuluculuk görüşmeleri sonucunda anlaşmazlık tutanağının düzenlendiği, anlaşmazlık tutanağının düzenlendiği tarih olan 21/06/2019 tarihinden itibaren zamanaşımı süresinin kaldığı yerden işlemeye başlayacağı, zamanaşımı süresinin duruduran sigortaya müracaat tarihi olan 06/03/2019 tarihinden itibaren zamanaşımı süresinin dolacağı
 23/04/2019 tarihi arasında 48 gün olduğu, buna göre davanın zamanaşımı süresinin kaldığı yerden başlayacağı tarih olan 21/06/2019 tarihinden itibaren en geç 48 gün içerisinde 08/08/2019 tarihine kadar davanın açılması gerektiği, ne var ki eldeki davanın bu süre geçtikten sonra 01/10/2019 tarihinde açıldığı, dolayısıyla davanın açıldığı tarih itibarıyla davanın zamanaşımına uğramış olduğu görülmektedir.Bu durumda ilk derece mahkemesince davanın zamanaşımı nedeniyle reddine karar verilmiş olmasında usul ve yasaya aykırılık bulunmamakta olup davacı vekilinin istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
@@ -183,6 +205,8 @@ zorunluluğunun, zamanaşımı süresini durduran bir sebep olarak kabul edilmes
 KARAR: Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi hükmü uyarınca davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2020/3381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593205700)
 
 Bu hali ile davacı yanın arabuluculuğa başvurmadan doğrudan dava açtığı, dava konusu tazminat talebi bakımından zorunlu arabuluculuğun söz konusu olduğu, birleştirme talep edilen dosyada ve iş bu dosyada davalı yönünden arabuluculuğa başvurulmadığından dava şartının gerçekleşmediği, bu hususun da hakim tarafından re'sen gözetilmesi gereken ve eksikliği giderilemeyecek bir konu olduğu, 6100 sayılı HMK 114/2 maddesi gereğince özel kanunlardaki dava şartlarının da incelenmesi gerekeceğinden HMK 115/2 maddesi gereğince davanın dava şartı yokluğundan usulden reddine karar verilmiştir.” gerekçesiyle davanın göreve ilişkin dava şartı eksikliği nedeniyle usulden reddine karar verilmiştir. İlk derece mahkemesi tarafından verilen karar karşı davacı vekili tarafından süresi içinde istinaf kanun yoluna başvurulmuştur. Davacı vekilinin istinaf sebepleri “ davadan önce arabuluculuğa başvurulduğu ve dava şartının gerçekleştiği halde mahkemenin aksine karar vermiş olmasıdır.
 Somut dava, davacının yolcu olarak bulunduğu ... plakalı okul servisi ile davalının sürücüsü olduğu ... plakalı aracın 23.06.2018 tarihinde çarpışması ile meydana gelen trafik kazası neticesinde ... plakalı okul servisi içerisinde yolcu olan davacı ...ın yaralandığı, kazada kusurlu olan aracın sahibi olan ... meydana gelen zarardan sorumlu olduğu, Beykoz 1. Asliye Ceza Mahkemesinin 2019/136 E. Sayılı dosyası ile yargılamanın devam ettiğini ve bu dosyadaki bilirkişi raporunda ... plakalı aracın sürücüsü olan ...’nin asli kusurlu olduğunun tespit edildiği iddiasıyla HMK 107. maddesi uyanrınca belirsiz alacak davası olarak şimdilik 1.000,00 TL tazminatın tahsili ve önce açılan dava ile birleştirilmesi talebi ile iş bu davanın açıldığı anlaşılmaktadır. Mahkemenin arabuluculuk dava şartı eksikliğinden usulden ret kararı verebilmesi için öncelikle görevli olması gereklidir. Göreve ilişkin dava şartı her zaman öncelikle ve mahkeme kendiliğinden incelenmelidir.
@@ -193,6 +217,8 @@ Davada ZMMS sigortacısı taraf değildir. Bu nedenle TTK 4. madde anlamında da
 HÜKÜM: Gerekçe uyarınca; 1-Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenle KABULÜ ile; istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.m.353/1-a/3 hükmü uyarınca KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2020/13 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700098300)
 
 Davalı ... vekili cevap dilekçesinde özetle; dava açılmadan önce müvekkil kuruma başvuru yapılmadığını, müteveffanın kendi kusuru ile vefatının teminat dışında olduğunu, müvekkil kurum aleyhine tazminat ödenmesine karar verilmesi halinde müteveffanın mirasçısı olan davacıya rücu edileceğinden davacının aynı zamanda borçlu konumuna geleceğini bu durumda alacaklı ve borçlu sıfatının birleşeceğini belirterek davanın reddini istemiştir.
 

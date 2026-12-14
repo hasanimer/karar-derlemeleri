@@ -195,6 +195,8 @@ Davalılar vekillerinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereği
 
 ## İstanbul BAM 8. HD 2026/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202973200)
+
 Davacı vekili dava dilekçesinde özetle; davalıların maliki ve ZMM sigortacısı bulunduğu ... plakalı aracın dava dışı sürücüsünün asli kusuru neticesinde meydana gelen ...../11/2015 günlü trafik kazasında, vekil edeni davasının ağır bir biçimde yaralanarak sakat kaldığını ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla (-belirsiz alacak) geçici ve kalıcı iş göremezlik zararına karşılık olarak 10,00-TL maddi tazminatın davalı işleten bakımından kaza tarihinden; davalı sigorta şirketi bakımından ise dava tarihinden işletilecek yasal faiziyle birlikte her iki davalıdan müştereken ve müteselsilen tahsiline karar verilmesini istemiş; 11/11/2019 günlü bedel arttırım dilekçesi ile de, maddi tazminata ilişkin istek miktarını 816.006,00-TL'ye çıkarttıklarını beyanla iş bu maddi tazminatın sigorta şirketinin sorumluluğu poliçe limiti olan 290.000,00-TL ile sınırlı olmak üzere her iki davalıdan alınarak müvekkiline verilmesini talep etmiştir.
 
 …
@@ -228,6 +230,8 @@ Davacı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN
 
 ## Kayseri BAM 3. HD 2026/474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199926700)
+
 Davalı ...A.Ş. vekili cevap dilekçesinde özetle: meydana gelen trafik kazasına konu ...plaka sayılı aracın müvekkili şirket nezdinde ... poliçe numarasıyla 13/12/2021 - 13/12/1022 tarihleri arasında ZMMS ile sigortalı olduğunu, poliçe limitinin araç başına 43.000,00 TL olduğunu, müvekkili şirketin meydana gelen kaza ile ilgili olarak ödeme yaptığını ve yapılan bu ödeme ile müvekkili şirketin sorumluluğu kalmadığını, kabul anlamına gelmemek kaydıyla yapılan ödemelerin poliçe limitinden düşülmesi gerektiğini, müvekkili şirket tarafından hasar gören araca yönelik ... hasar dosyası kapsamında 29/11/2022 tarihinde 78.389,90 TL ödeme yapıldığını, tarafların kusur oranlarının tespiti için dosyanın adli tıp kurumuna gönderilmesi gerektiğini, davacı taleplerinin fahiş olduğunu, davacıya ait aracın daha önce başka bir kazaya karışıp karışmadığı hususunun araştırılmasını, davacının taleplerinin haksız ve hukuki mesnetten yoksun, fahiş ve kabul edilebilir olmadığını belirterek davacının maddi tazminat taleplerinin reddine, yargılama giderlerinin davacı üzerinde bırakılmasına karar verilmesini talep ettiği görülmüştür.
 
 …
@@ -243,6 +247,8 @@ Dosya kapsamında davacıya ait aracın hasar bedeli ve değer kaybı zararını
 1-)Davalı ...Ltd. Şti.'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2026/413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195906400)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkili ... A.Ş.'nin davacı ile arasında herhangi bir satım akdi bulunmadığını, diğer yandan, satıcı ile üretici ya da ithalatçının müteselsil sorumluluğunun sadece 6502 sayılı Kanun'da tüketiciler lehine düzenlendiğini, dava konusu uyuşmazlıkta 6502 sayılı Kanunun uygulama alanı bulamayacağını, ayrıca, anılan müvekkili ile davacı arasında herhangi bir hizmet akdi de bulunmadığını, bu itibarla, imalatçı olan müvekkili firmanın müteselsil sorumluluğuna gidilemeyeceğinden, davanın husumet yönünden reddi gerektiğini, dava konusu aracın satıcısının, müvekkili şirket ...
 

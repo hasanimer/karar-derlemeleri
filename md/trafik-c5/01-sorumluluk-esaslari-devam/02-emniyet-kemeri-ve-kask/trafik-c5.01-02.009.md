@@ -208,6 +208,8 @@ Her ne kadar istinaf yasa yoluna başvuran davalılar tarafından müteveffa ...
 
 ## Adana BAM 3. HD 2026/815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198415000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile, 50.000,00 TL değer kaybı tazminatının davalı ... Sigorta A.Ş.'den (poliçe limiti ile sınırlı olmak kaydıyla) temerrüt tarihi olan ... tarihinden, davalı ...
 
 …
@@ -219,6 +221,8 @@ Belirtmek gerekir ki ödeme yapılan kişi zarar gören 3. kişi değil bizat ke
 Buna göre davalı ... Sigorta A.Ş'nin düzenlemiş olduğu poliçe kapsamında kaza tarihi itibarı ile maddi hasarlar için araç başına 50.000,00 TL teminat ile sınırlı sorumlu olduğu, davalı sigorta şirketinin söz konusu teminat limitinin tümünü ... tarihinde dava dışı kasko sigortası ... Sigorta A.Ş'ye ödediği, dolayısıyla söz konusu poliçe kapsamında teminat limitini tüketmiş olması nedeni ile ve teminat limitinin üzerinde sigorta şirketinin sorumluluğuna karar verilemeyeceğinden bu davalı yönünden davanın reddi gerekirken kabulü hatalı olmuştur. Bu yönü ile davalının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının yeniden hüküm kurulmak üzere kaldırılmasına karar verilmesi gerektiği kanaatinde olduğumdan dairemizin sayın çoğunluğuna iştirak etmemekteyim.
 
 ## İzmir BAM 4. HD 2026/801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201650800)
 
 Davalı ...vekili cevap dilekçesinde özetle;
 

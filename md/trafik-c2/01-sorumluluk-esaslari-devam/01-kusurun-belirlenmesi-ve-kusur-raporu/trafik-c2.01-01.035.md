@@ -44,6 +44,8 @@ Davacılar vekilinin istinaf başvurusunun kabulü ile ... . Ticaret Mahkemesi'n
 
 ## İzmir BAM 11. HD 2026/98 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190184400)
+
 Davalı .... A.Ş vekili, davanın zamaşımına uğradığını, müvekkili şirkete eksik evrakla başvurulduğunu, müterafik kusurun bulunması halinde bunun tenzili gerektiği, müvekkil şirketin kaza tarihi itibariyle yalnızca sürekli iş göremezlik tazminatından sorumlu olduğu, geçici iş göremezlik tazminatının sorumluluk kapsamında bulunmadığı, maluliyet oranının Adli Tıp Kurumu tarafından tespitinin gerektiği, faiz sorumluluğunun dava tarihinden itibaren yasal faiz olarak kabul edilmesi gerektiği, hatır taşıması indirimi talep ettikleri savunulmuştur.
 
 …
@@ -58,6 +60,8 @@ Tek bir olaya bağlı aynı haksız eylemden değişik hukuki nedenlerle sorumlu
 
 ## Ankara BAM 26. HD 2026/93 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194298700)
+
 Davacı vekili, 14.06.2021 tarihinde davacı ...’nın idaresindeki elektrikli bisiklet ile davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın karıştığı kazada davacının ağır şekilde yaralandığını, kazanın meydana gelmesinde sigortalı araç sürücüsünün asli ve tam kusurlu olduğunu, davacının geçici ve sürekli iş göremezliğe maruz kaldığını, bakıcı ihtiyacı olduğunu, davalı sigorta şirketine başvuru ve arabuluculuk aşamasından sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL geçici iş göremezlik tazminatı, 30.000,00 TL sürekli iş göremezlik tazminatı ve 100,00 TL bakıcı giderinin kaza tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, davacının maluliyetinin bulunmadığını, geçici iş göremezlik tazminatı ve bakıcı gideri talebinin poliçe teminatı kapsamında olmadığını belirterek davanın reddini savunmuştur.
@@ -71,6 +75,8 @@ Dosya içeriğinden 14.06.2021 tarihinde kaza tespit tutanağına göre sürüc�
 Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2026/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192658300)
 
 Davalı vekili cevap dilekçesinde özetle; davacının müvekkil şirkete eksik evrak ile müracaat ettiğini, başvuru neticesinde 2022 .. ... sayılı hasar dosyasının açıldığı, müvekkil şirketin istediği evraklar iletilmediğinden davanın reddi gerektiğini, dava dilekçesinde bahsi ... plakalı aracın müvekkil şirkete 17/02/2022-2023 tarihleri arasında ... numaralı poliçesi ile sigortalı olduğunu, şirketin 500.000,00 TL poliçe limitinin olduğunu, şirketin kusur oranında sorumluğunun olduğunu, kusur tespitinin yapılması gerektiğini, geçici iş göremezlik taleplerinin poliçe kapsamı dışında olduğunu, zamanaşımı süresi dolduğundan, arabuluculuk ve müvekkil şirkete başvuru şartı yerine getirilmediğinden davanın usulden reddini, geçici iş göremezlik, tedavi gideri, sürekli ve geçici bakıcı giderinin poliçe kapsamı dışında olması nedeniyle davanın reddini, tazminat hesaplanması halinde yapılacak hesaplamadan müterafik kusur ve hatır taşıması indirimi yapılmasını, müvekkil şirketin dava açılmasına sebebiyet vermediği için yargılama masrafı ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini savunmuştur.
 
@@ -96,6 +102,8 @@ Davacı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile, mahkemece verile
 
 ## Ankara BAM 26. HD 2026/80 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194743000)
+
 Davacı vekili, 18.08.2021 tarihinde davalı ... idaresinde olup uzun süreli kiralama sözleşmesi ile davalı Belediye bağlı davalı Şirketin işleteni olduğu, davalı Belediyenin adam çalıştıran olarak sorumlu olduğu, davalı sigorta şirketine zorunlu mali sorumluluk sigortalı olan iş makinesi ile davacıya ait kamyonun karıştığı trafik kazası meydana geldiğini, kaza ile ilgili düzenlenen kaza tespit tutanağının eksik ve hatalı olup iptalini talep ettiklerini, iş makinesinin karayoluna tecavüz ederek tam kusuruyla kazaya sebebiyet verdiğini, iş makinesinin karayolunda seyir izin belgesi olmadığını, kaza nedeniyle davacıya ait kamyonun hasar gördüğünü, ayrıca davacının kazanç kaybına uğradığını belirterek, kaza tespit tutanağının iptali ile kusur durumunun tespiti ile fazlaya ilişkin hakları saklı kalmak kaydıyla 500,00 TL hasar bedelinin tüm davalılardan, 500,00 TL kazanç kaybının sigorta şirketi dışındaki davalılardan olay tarihinden itibaren işleyecek yasal faizi ile müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalı ... Ltd.
@@ -116,6 +124,8 @@ raporların kaza tespit tutanağı, toplanan deliller ve kazanın meydana geliş
 Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/71 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191736400)
 
 İstinaf nedenleri;dosya kapsamında alınan bilirkişi raporu ile ATK Trafik İhtisas Dairesi tarafından düzenlenen kusur raporları arasında çelişkiler bulunduğu, ATK raporuna karşı yapılan itirazların mahkemece dikkate alınmadığı, kusur oranlarındaki çelişkinin giderilmesi gerektiği, kusurun tespit edilebilmesi için kaza yerinde keşif yapılması gerektiği, mahkemece eksik inceleme neticesinde verilen kararın kaldırılarak, davanın talep doğrultusunda kabulüne karar verilmesi gerektiğine yöneliktir.Dava, trafik kazasına bağlı cismani zarar sebebiyle tazminat isteğine ilişkindir.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; özellikle yargılama sırasında aldırılan 15/05/2021 tarihli ve 08/07/2021 tarihli bilirkişi raporu ile davalı sigorta şirketine sigortalı ... plakalı aracın sürücüsü ...'nın kusursuz olduğunun tespit edilmiş olmasına ve raporların kaza tespit tutanağına, kazanın oluşuna uygun, gerekçeli ve denetlenebilir olması nedeniyle raporlardaki tespite itibar edilerek davalıya sigortalı sürücünün kusuruz olması dolayısıyla davalı sigorta şirketinin
 sorumluluğunun bulunmaması nedeniyle davanın reddine karar verilmesinde isabetsizlik bulunmamasına göre davacı vekilinin istinaf başvurusunun HMK 353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
@@ -179,6 +189,8 @@ Davaya konu kazaya ilişkin düzenlenen kaza tespit tutanağında; davacının, 
 
 ## Ankara BAM 26. HD 2026/36 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191886900)
+
 Davacılar vekili; 22.07.2020 tarihinde, davacılar desteği ...’ın yolcu olarak bulunduğu, davalı ... idaresindeki, davalı sigorta şirketine zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı motosiklet ile davalı ... 'in sevk ve idaresindeki ... plakalı aracın çarpışması sonucu ...’ın vefat ettiğini, kazaya ilişkin Ankara 37. Ağır Ceza Mahkemesinde alınan kusur raporu ile kazanın meydana gelmesinde davalılardan ...'in asli kusurlu, davalı ...'ın tali kusurlu olduğunun tespit edildiğini, ... plakalı aracın sigorta şirketi olan dava dışı ...
 
 …
@@ -219,6 +231,8 @@ Mahkemece alınan kusur raporunda davalı sürücünün kazanın meydana gelmesi
 Davalılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2026/17 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186948000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı vekilinin tedavi gideri ve bakıcı gideri tazminatına ilişkin talebinin feragat nedeniyle reddine, davacının maddi tazminat yönünden davasının kabulü ile; 11.050,84 TL geçici işgöremezlik zararı ile 153.874,65 TL daimi iş göremezlik tazminatı olmak üzere toplamda 164.925,49 TL maddi tazminatın davalılar ... ve ... yönünden kaza tarihinden(23/04/2018) davalı sigorta şirketi ...
 

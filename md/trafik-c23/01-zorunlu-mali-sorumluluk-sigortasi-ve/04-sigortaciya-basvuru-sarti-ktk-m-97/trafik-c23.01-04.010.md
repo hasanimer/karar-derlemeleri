@@ -38,6 +38,8 @@ Dava, araç hasarı nedeniyle maddi tazminat talebine ilişkindir.
 
 ## İstanbul BAM 9. HD 2024/2175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101904500)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -51,12 +53,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 40. HD 2024/1978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122409300)
+
 Yukarıda açıklanan ilkeler ışığında, manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkında hüküm kurulurken, olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı, bu nedenle tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş biçimi ve tarafların kusur durumları göz önünde tutularak, 4721 sayılı Türk Medeni Kanunu'nun 4'üncü maddesinde belirtildiği gibi, hukuka ve hakkaniyete uygun sonuca varılmalıdır.Somut olay yukarıda açıklanan yasal düzenlemeler ve ilkeler ışığında değerlendirildiğinde, davacılar ile davalı sürücü ...'in dosya kapsamından anlaşılan sosyal ve ekonomik durumlarına, olayın meydana geliş biçimine, bilirkişi raporundan anlaşılan kusur oranlarına ve olayın meydana geldiği tarihe göre davacılar lehine hükmolunan manevi tazminatların yetersiz olduğu sonucuna varılmıştır.Diğer yandan dava dilekçesinde talep ettiği maddi ve manevi tazminatlara davaya konu kazanın meydana geldiği 9/4/2014 gününden itibaren faiz uygulanmasını talep eden, 28/9/2020 günü sunduğu ıslah dilekçesinde de 194.676,35 TL'ye yükseltiği maddi tazminata kaza tarihinden itibaren yasal faiz uygulanmasını isteyen davacı vekilinin, 6704
 sayılı Kanun'un 5'inci maddesiyle değiştirilen 2918 sayılı Karayolları Trafik Kanunu'nun 97'nci maddesinde öngörülen dava açılmadan önce sigorta kuruluşuna başvuruda bulunulması gerektiğine ilişkin dava şartının yürürlüğe girdiği 26/4/2016 tarihinden önce 27/4/2015 günü açılan eldeki davayı açmadan önce, davalı ...nı temerrüde düşürdüğünü kanıtlamadığı da gözetilerek, davalı ... aleyhine hükmolunan maddi ve manevi tazminatlara davaya konu kazanın meydana geldiği 9/4/2014 tarihinden itibaren, davalı ... aleyhine hükmolunan maddi tazminata ise davanın açıldığı 27/4/2015 tarihinden itibaren yasal faiz uygulanmasına karar verilmesi gerekirken, yazılı biçimde hüküm kurulmasında isabet görülmemiştir.
 
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:I-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## İzmir BAM 20. HD 2024/1971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119752000)
 
 Davalı ...
 
@@ -78,6 +84,8 @@ Davacı vekili ve davalı ... vekilinin istinaf itirazlarının KISMEN KABULÜ i
 
 ## Sakarya BAM 3. HD 2024/1922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083159100)
+
 Davalı ...Ş. vekili cevap dilekçesinde; dava konusu dava dışı ...nın kullandığı ... plaka sayılı aracın kusursuz olduğunu, öncelikle kusur oranlarının tespiti gerektiğini, Ak Sigorta A.Ş. tarafından ...
 
 …
@@ -94,6 +102,8 @@ Davadan önce, davacı eşe 2918 sayılı KTK 97.maddesi kapsamında, davalı ..
 
 ## İstanbul BAM 8. HD 2024/1909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090524500)
+
 Dava, trafik kazasına bağlı cismani zarar nedeniyle tazminat istemine ilişkindir.
 
 …
@@ -109,6 +119,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Davalı vekili tarafından yapılan
 
 ## İstanbul BAM 40. HD 2024/1789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120162200)
+
 Ayrıca HMK'nin ek 1. maddesinin 1. fıkrasında; "HMK'nin 341. maddesindeki parasal sınırın her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 04/01/1961 tarihli ve 213 sayılı Vergi Usul Kanunu'nun mükerrer 298. maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz." hükmünün yanı sıra, aynı maddenin 2. fıkrasında; "HMK'nin 341. maddesindeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktarın esas alınacağı" düzenlenmiş bulunmaktadır.Yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2022 yılı için HMK'nin 341/2. maddesindeki kesinlik sınırı 8.000 TL'dir.
 Somut uyuşmazlıkta, davacı ... için maddi tazminat yönünden 446,02 TL'nin, kararın verildiği 2022 yılı için öngörülen kesinlik sınırının altında kaldığından, davalı vekilinin İlk Derece Mahkemesince davacı ... yönünden verilen karar için HMK'nin 341. maddesi gereğince istinaf hakkı yoktur.Dava tarihi itibariyle 2918 sayılı Karayolları Trafik Kanunu'nun (KTK) 97. maddesinde yapılan değişiklik yürürlükte olup davacı tarafça dava tarihinden önce davalı sigorta şirketine başvurulduğu hususunda taraflar arasında bir ihtilaf bulunmamaktadır. Ancak davalı vekilince eksik belge nedeniyle işlem yapılamadığı belirtilmektedir. Davacı tarafça başvuru şartının yerine getirildiği sabit olup, eksik belge ile müraacat yapılmış olsa dahi başvuru koşulunun yerine geldiğinin kabulü gerekeceğinden bu yöndeki istinaf itirazının reddi gerekmiştir.
 Yeni Genel Şartların A.5.b. maddesinde tedavi süresine ilişkin geçici bakıcı gideri ve çalışma gücünün kısmen veya tamamen azalmasına bağlı giderler sağlık giderleri teminatı kapsamında olduğu ve bu teminatın da Sosyal Güvenlik Kurumunun (SGK) sorumluluğunda olduğu, bu nedenle sigorta şirketlerinin sorumluluğunun bulunmadığı açıklanmış ise de 6111 sayılı Yasa ile değişik KTK'nin 98. maddesinde SGK tarafından karşılanacak tedavi giderleri arasında geçici iş göremezlik ve geçici bakıcı gideri tazminatı sayılmamıştır.
@@ -119,6 +131,8 @@ Belgeli olmayan tedavi giderlerinden ve Kanun kapsamında olmayan tedavi giderle
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2024/1786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120588700)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -133,6 +147,8 @@ Eldeki davada olduğu gibi, TBK'nin 54. maddesi kapsamında çalışma gücünü
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İzmir BAM 20. HD 2024/1785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115964600)
 
 Davacı vekili dava dilekçesinde özetle; 27/12/2018 tarihinde sürücü ...'in sevk ve idaresindeki ... plakalı araç ile müvekkilinin sevk ve idaresindeki ... plakalı aracına çarpması neticesinde yaralamalı ve maddi hasarlı trafik kazası meydana geldiğini, davalı sigorta şirketinin ... plakalı aracın sigorta şirketi olduğunu, kazanın oluşumunda sigortalı araç sürücüsünün asli kusurlu olduğunu, müvekkilinin kazada yaralandığını, kazanın ardından müvekkilinin ...Hastanesinde tedavi gördüğünü ve patella kırığı ve tibia üst uç kırığı saptandığını, müvekkilinin daha sonra ... Hastanesi ve ...
 
@@ -170,6 +186,8 @@ KTK 97 maddesi uyarınca davadan evvel yazılı başvuru şartı sigorta şirket
 
 ## İstanbul BAM 9. HD 2024/1506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070411600)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -185,6 +203,8 @@ Dosya içerisindeki bilgi ve belgelere göre olayın oluş şekli, davacı deste
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere : I- Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun reddine, davalı ... istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/1487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070520400)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

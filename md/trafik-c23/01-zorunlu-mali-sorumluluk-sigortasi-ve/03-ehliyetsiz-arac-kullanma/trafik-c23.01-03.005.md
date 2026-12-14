@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2025/1392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156257500)
+
 Davalı vekili cevap dilekçesinde özetle; davacının rücu hakkının bulunmadığını, rücu şartları gerçekleşmediğinden ortada bir alacağın bulunmadığını, davada kusur oranlarının tam olarak belirlenmesi gerektiğini, davacı tarafça beyan edilen kusur oranının taraflarınca kabul edilmediğini, ödemelerin açık olmaması, rücu sebeplerinin oluşmaması ve kusur oranlarının bilinmemesi sebepleriyle alacağın belirsiz alacak olduğunu, belirsiz alacak sebebiyle icra inkar tazminatına hükmedilemeyeceğini, davacı tarafın aynı alacak iddiası ile ilgili İstanbul 1.
 
 …
@@ -45,6 +47,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 11/03/2025 tari
 
 ## Ankara BAM 26. HD 2025/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176787700)
+
 Davacı vekili dava dilekçesinde; 31.03.2013 tarihinde, davacı ...’in sevk ve idaresindeki araç ile seyir halindeyken, araç lastiğinin patlaması nedeniyle, direksiyon hakimiyetini kaybederek, uçuruma yuvarlanması sonucu, davacının yaralandığını, olaya ilişkin Giresun Cumhuriyet Başsavcılığı’nca soruşturma başlatıldığını, kazaya neden olan aracın, davalı ... şirketi tarafından, Karayolları Zorunlu Mali Sorumluluk Poliçesi’yle sigortalandığını, aracın lastiğinin patlamasının kazanın asıl nedeni olduğunu, ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 1.000,00 TL bakıcı giderinin ve 1.000,00 TL iş göremezlik zararının davalıdan tahsilini istemiştir.
 
 Davalı vekili cevap dilekçesinde; davalı şirkete ZMMS poliçesiyle sigortalı aracın, ehliyetsiz sürücüsü davacının, 31.03.2013 tarihinde yapmış olduğu tek taraflı kaza neticesinde malul olduğu iddiasıyla, maddi tazminat talepleriyle iş bu davanın ikame edildiğini, davacının başvurusunun haklı nedenle reddedildiğini, davacının davalı şirkete sigortalı aracın sürücüsü olması nedeniyle, sorumluluk sigortası kapsamında üçüncü kişi olarak kabul edilemeyeceğini, davacının %100 kusurlu olduğunu, savunarak davanın reddini istemiştir.
@@ -65,6 +69,8 @@ Dava konusu kazadan sonra düzenlenen kaza tespit tutanağından sürücü belge
 
 ## İstanbul BAM 8. HD 2025/1138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158088000)
+
 Maddesinde sigortacının sigortalıya rücu hakkı düzenlenmiş olup bu hüküm uyarınca sigortalının ehliyetsiz veya alkollü araç kullanması durumunda sigortacının sigortalısına rücu edebileceği, dava konusu olayda kazaya sebep olan davacı sigorta şirketinin sigortalısı aracın sürücüsü ...'ın yaşının küçük olması nedeniyle ehliyetsiz olduğu kaza yerine gelen polisler tarafından tutulan tutanakla sabit olduğu, bu durumda Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın B.4. maddesi uyarınca ZMMS'de sigortalı olarak görünen davalıya, 3. şahsa ödenen tazminatın rücu edilmesi şartlarının oluştuğu, her ne kadar davalı tarafından davaya karışan aracın uzun süreli kiraya verildiği, bu nedenle sorumluluğunun bulunmadığı iddia edilmiş olsa de kaza tarihini içerir ZMMS'nin incelenmesinde davalının sigorta ettiren olarak poliçede yer alması nedeni ile davalının sözleşmenin tarafı olarak sorumlu olacağının kabulünün gerektiği, hükme esas alınan bilirkişi raporunda davacının 3. kişiye ödediği miktarın gerçek zarara uygun olduğu tespit edildiğinden davanın asıl alacak bakımından kabulü ile alacağın yargılamayı gerektirmesi nedeniyle davacının icra inkar tazminatı
 talebinin reddine karar vermek gerektiği, davacı tarafından her ne kadar avans faizi talep edilmiş ise de davalının maliki olduğu aracın hususi olmasından dolayı asıl alacağa 3. kişiye yapılan ödeme tarihinden itibaren yasal faiz talep edilebileceği '' gerekçesiyle;Açılan davanın kısmen kabulü ile davalının ... sayılı takip dosyasında yapmış olduğu itirazın 31.000,00 TL asıl alacak, 1.750,44 TL işlemiş faiz yönünden iptali ile takip tarihinden itibaren asıl alacağa yasal faiz uygulanmak suretiyle takibin devamına, davacının fazlaya ilişkin talebinin reddine, Alacağın yargılamayı gerektirmesi nedeni ile davacının icra inkar tazminatı talebinin reddine karar verilmiş, davalı vekili tarafından; müvekkilinin aracının Ordu 5.
 
@@ -73,6 +79,8 @@ talebinin reddine karar vermek gerektiği, davacı tarafından her ne kadar avan
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Karar başlığında bilgileri yazalı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine …
 
 ## Ankara BAM 35. HD 2025/1126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168961100)
 
 Davacı vekili dava dilekçesinde; davalı “... Gaz Makina ve Hırdavat Sanayi Tic. Ltd.
 
@@ -98,6 +106,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi
 
 ## İstanbul BAM 8. HD 2025/1122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157615800)
+
 Üye.... tarafından düzenlenen raporda da; kazanın meydana gelmesinde araç sürücüsü ...'ın asli ve %75 oranında, müteveffa yaya ...' ın tali ve %25 oranında kusurlu olduğu, kazanın alkole bağlı olarak meydana geldiğinin söylenemeyeceği, kazanın münhasıran alkole bağlı olarak meydana gelmediği kanaatine varıldığının bildirildiği, nöroloji uzmanından alınan ek raporda da; kazanın münhasıran alkole bağlı olarak meydana gelmemiş olduğunun bildirildiği, nöroloji uzmanı ile trafik bilirkişilerinden aldırılan raporda, kazanın münhasıran alkolün etkisi ile meydana gelmediğinin tespit edildiği, meydana gelen zararın poliçe teminatı kapsamında kaldığı, davacının poliçe kapsamında ödemiş olduğu zarar için sigortalısına rücu hakkının bulunmadığı gerekçesi ile;'Davanın reddine" karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; davalının maliki olduğu, müvekkili şirkete zorunlu trafik sigortalı aracın 17.06.2016 tarihinde yaya ...'a çarparak ölümüne neden olduğunu ve araç sürücüsünün kaza mahallini terk ettiğini, ceza yargılamasında sigortalı araç sürücüsünün ehliyetsiz olduğu, alkol aldığı ve olay yerini terkettiğinin tespit
 edildiği, eldeki davanın olay yerini terk nedenine dayanmasına rağmen mahkemece bu hususta inceleme ve değerlendirme yapılmadığı, olay yerinin terk edilmesinin tek başına rücu sebebi olduğu, ispat yükü kendisine düşen davalı tarafça zorunlu sebeplerle kaza mahallinden ayrıldığının ispatlanamadığı, ceza dosyası kapsamı itibariyle sürücünün aşırı alkollü ve ehliyetsiz olduğunun anlaşılmasına rağmen kazanın münhasıran alkolün etkisi ile meydana gelmediği gerekçesi ile davanın reddine karar verilmesinin hatalı olduğu hususlarına ilişkindir.Dava, zorunlu trafik sigortası kapsamında hak sahibine ödenen tazminatın, sigortalıdan rücuen tahsiline yönelik itirazın iptali istemine ilişkindir. (1)Davaya dayanak İstanbul ...
 
@@ -121,6 +131,8 @@ Davalı ....
 Somut olayda davacı ... trafik kazası sonucu yaralanmış olup, zarara sebebiyet veren karşı tarafın kusurlu olması halinde uğradığı zararın tahsilini talep edebilecektir. Kusur oranının azlığı tazminat miktarının belirlenmesinde etken olup, ilk derece mahkemesince TBK'nın 52. maddesi yanlış yorumlanarak ve davacının ehliyetsiz olması ve tescilsiz motosikletle kazaya karışmasından dolayı manevi tazminatın şartlarının oluşmadığı şeklindeki yukarıda gösterilen yasa maddeleriyle uyumlu olmayan gerekçe ile davacı ...'nın manevi tazminat davasının tümden reddine karar verilmesi usul ve yasaya aykırı düşmüştür. Öte yandan kaza nedeniyle yaralanan davacı ...'ya manevi tazminat takdir edilmezken, aynı olay nedeniyle davacı anne ve baba yararına manevi tazminat takdir edilmek suretiyle de gerekçede çelişkiye düşülmüştür. Bu nedenle, davacı ...'nın lehine manevi tazminat takdir edilmesi gerektiğine yönelen istinaf talebinin kabul gerekir.
 
 ## İzmir BAM 11. HD 2025/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152264700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacının sigortalısı aracın sürücüsü olan dava dışı şahsın kaza tespit tutanağındaki veriler doğrultusunda, sürücü belgesi olmaksızın 2918 sayılı yasanın 84/h ve 57/b-4 maddesini ihlal etmek suretiyle ağır kusurlu olarak kazanın oluşuna sebebiyet verdiği, kaza sonucu meydana gelen zarar ile dava dışı sürücü belgesi olmayan davacının sigortalısı aracın sürücüsünün 2918 sayılı yasayı ihlal eden fiili arasında uygun illiyet bağının bulunduğu, sürücü belgesiz araba kullanmak suretiyle davacı sigorta şirketinin rücu hakkının bulunduğu, araçta 12.760,00-TL hasar meydana geldiği, davacı sigorta şirketi tarafından dava dışı zarar görenlere ödemek zorunda kaldığı tazminatı ödeme tarihinden itibaren faizi ile birlikte talep edebileceği, belirtilerek; davanın kısmen kabulüne, fazlaya ilişkin talebin reddine karar verilmiştir.
 
@@ -159,6 +171,8 @@ Somut olayda; davacı tarafça sigortalı araç sürücüsünün dava dışı ..
 
 ## İzmir BAM 11. HD 2025/447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126665600)
+
 Dava, işletenin hukuki sorumluluğu ve ZMMS poliçesi kapsamında ölümlü trafik kazası nedeni ile davacıların maddi ve manevi tazminat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne, fazlaya ilişkin talebin reddine karar verilmiştir.
 
 …
@@ -171,6 +185,8 @@ Maddesi ile atıf yapılan Karayolları Trafik Yönetmeliğince koruyucu ekipman
 Karşıyaka Asliye Ticaret Mahkemesinin 15/10/2024 gün ve 2023/63 Esas 2024/670 Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2025/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116721200)
 
 Davalı ... Sigorta vekili cevap dilekçesinde özetle; kusur ve maluliyet konularında adli tıp Kurumundan rapor aldırılması gerektiğini, gelir durumunun somut belgelerle ispatlanması gerektiğini, geçici işgöremezlik tazminatının teminat dışı olduğunu, kaza nedeniyle elde edilen gelirlerin mahsubunun gerektiğini beyan ederek davanın usulden ve esastan reddini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 6. HD 2024/1266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072986200)
+
 DAVACI VEKİLİ DAVA DİLEKÇESİNDE ÖZETLE: Müvekkili şirkete ait ... plakalı ... marka 2014 model aracın 21/01/2019 tarihinde arıza lambasının yanması nedeniyle davalı şirkete bırakıldığını, davalı şirket çalışanları tarafından araç test edilirken kaza yapıldığını, tek taraflı kazada kusurun davalı şirkete ait olduğunu, 24/01/2019 tarihli ihtarname ile araç değişiminin yapılması veya araç bedelinin ödenmesinin talep edildiğini, ancak taleplerinin kabul görmediğini, .... Asliye Ticaret Mahkemesi'nin ...
 
 …
@@ -44,6 +46,8 @@ A-Davanın KISMEN KABULÜNE, 40.000,00 TL değer kaybının davalıdan alınarak
 
 ## İstanbul BAM 9. HD 2024/1238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052213600)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -56,6 +60,8 @@ Dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uz
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin ... ile ... yönünden yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048334900)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -70,6 +76,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2024/695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028531900)
+
 Asıl ve birleşen dava; trafik kazası neticesinde meydana gelen ölüm olayına dayanılarak açılmış destekten yoksun kalma tazminatına ilişkindir.
 1-Dosya kapsamından; davacı tarafça açılan ilk davanın yargılaması sırasında PMF yaşam tablosu, prograsif rant uygulaması ve gelirin de asgari ücret olduğu varsayımıyla tam kusura göre düzenlendiği anlaşılan 19/12/2016 günlü aktüer bilirkişi raporunda davacının talep edebileceği destek zarar miktarının 35.831,58-TL olarak belirlendiği, davacı vekili tarafından hesaplamanın asgari ücrete göre yapılmış olmasının hatalı olduğu ileri sürülerek söz konusu rapora sadece bu yönüyle itiraz edildiği ve müteakip fazlaya ilişkin haklar saklı kalmak kaydıyla söz konusu bu rapor doğrultusunda bedel arttırımı cihetine gidildiği ve mahkemece de bedel arttırım dilekçesindeki talep doğrultusunda davanın kabulü ile 35.831,58-TL'nin 09/07/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verildiği, bu karara karşı davalı sigorta şirketi vekili tarafından istinaf yasa yoluna başvurulmadığı, davacı vekili tarafından da sadece tazminat hesaplamasında desteğin muhtemel gelirinin esas alınması gerekirken, gelirin asgari ücret olduğu kabul edilerek yapılan hesaplamanın hatalı olduğu ileri sürülerek istinaf yasa yoluna başvurulduğu;
 Dairece verilen kaldırma kararında da müteveffanın üniversite sınavını kazanması halinde mezuniyeti sonrasındaki döneme ilişkin olarak mesleğine uygun gelirinin hesaplamaya esas alınması gerekirken, bu yönde gerekli araştırma yapılmadan karar verilmesinin hatalı olduğuna işaret edilmek suretiyle kararın davacı taraf yararına kaldırıldığı anlaşılmaktadır. Kaldırma kararını müteakip yapılan yargılamada mahkemece; ÖSYM kayıtlarının istenildiği ve bu kayıtlara göre müteveffanın gerçekten de kazadan önce Çanakkale Üniversitesi 18 Mart Üniversitesi İktisadi ve İdari Bilimler Fakültesi İktisat bölümüne kayıt yaptırmayı hak kazandığı tespit edilmiştir.
@@ -79,6 +87,8 @@ Dairece verilen kaldırma kararında da müteveffanın üniversite sınavını k
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 12/10/2023 tarih ve 2018/1550 Esas - 2023/793 Karar sayılı kararına karşı davalı sigorta şirketi vekilinin istinaf başvurusunun yukarıda (2) sayılı bentte açıklanan nedenlerle KABULÜNE, öteki istinaf itirazlarının ise (1)sayılı bentte gösterilen sebeplerle REDDİNE, a-)İstinaf yasa yoluna başvuran davalı sigorta şirketi tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine, b-)İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c-)İstinaf yasa yoluna başvuran davalı sigorta şirketi tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin ise takdiren üzerinde bırakılmasına, 2-)İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 12/10/2023 tarih ve 2018/1550 Esas - 2023/793 Karar sayılı kararının HMK.m.353/1-b/2 hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/649 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035353300)
 
 Davacı vekili dava dilekçesinde; davalı sigorta şirketinin 10.03.2005 tarih 100172000 nolu poliçesi ile ZMMS teminatı altında bulunan aracın, 24.10.2005 tarihinde yaya olan müvekkili ...'ya çarpması sonucunda meydana gelen kaza neticesinde, 9 ay süre ile geçici iş göremez, 4 ay süre ile başka birinin yardımına muhtaç, %69 oranında da sürekli işgöremez hale geldiğinin Adalet Bakanlığı Adli Tıp Kurumu Başkanlığı 3. İhtisas Kurulu'nun 06.06.2022.11591 nolu raporunda tespit edildiğini, kazanın yargılamasını yapan Ankara 7. Sulh Ceza Mahkemesi 2019/3 Esas sayılı dosyasında, davalı trafik sigortasının teminatı altındaki araç sürücünün 3/5 oranında, davacının ise 5/8 oranında kusurlu olduklarının tespit edildiğini, Ankara 21.
 
@@ -120,6 +130,8 @@ Türk Borçlar Kanunu'nun 61. maddesi gereğince birden fazla kişi birlikte bir
 
 ## Ankara BAM 26. HD 2024/444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015355600)
+
 Davalı ... Sigorta AŞ vekili; davacı tarafça davalı şirket aleyhine işbu dava ile tarafları ve konusu aynı olan Sigorta Tahkim Komisyonunun 04.12.2019 tarih 2019.E.59531, 2019/99280 K.
 
 …
@@ -147,6 +159,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1 mad
 
 ## Ankara BAM 26. HD 2024/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012906300)
+
 Davacı vekili, 30.06.2012 tarihinde davalıların sürücüsü, işleteni ve zorunlu mali mesuliyet sigortacısı olduğu otobüsün, trenle çarpışması sonucu meydana gelen kazada, trende teşkil memuru olarak görev yapan davacının yaralandığını, sağ ayağının kesildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla davacının kaza tarihinden itibaren protez uygulanması sebebi ile yapmış olduğu toplam 17.131,75 TL protez tedavi giderinin ödeme tarihlerinden itibaren işleyecek avans faizi ile birlikte, davacının yaşam süresi boyunca her 5 yılda bir rutin olarak ileride değişecek banyo protezi de dahil olmak üzere tüm protez bedellerinin tazmini için şimdilik 1.000 TL tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 17.06.2021 tarihli dilekçesiyle HMK.m.180 uyarınca davayı tamamen ıslah ettiklerini belirterek ileride değişecek protez bedellerine yönelik talebi için açtığı davayı belirsiz alacak davasına dönüştürdüğünü beyan etmiş, davacının kaza tarihinden itibaren protez uygulaması sebebi ile yapmış olduğu toplam 17.131,75 TL protez tedavi giderinin ödeme tarihlerinden (600,00 TL'si için 25.01.2013, 4.750,00 TL'si için 10.05.2014, 6.000,00
 TL'si için 04.06.2016 ve 5.781,75 TL'si için 14.05.2018) itibaren işleyecek avans faizi ile birlikte davalılar...Sigorta AŞ, ...
 
@@ -169,6 +183,8 @@ Maddesi gereğince açılan kısmi davada zamanaşımının sadece talep edilen 
 
 ## İstanbul BAM 40. HD 2024/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026140800)
+
 Bu nedenle davacının iddia ettiği zararın dava tarihi itibarıyla miktar ve değerinin tam ve kesin olarak belirleyebilmesinin davacıdan beklenemeyeceği, dava dışı zarar görenlere yapılması gereken ve dolayısıyla rücu edilecek bedelin sunulacak deliller değerlendirilerek bilirkişi incelemesiyle tespit edilebileceği, bu nedenle, davacının davaya konu taleplerinin belirsiz alacak davasına konu olabilecek nitelikte olduğu anlaşılmakla HMK’nin 107. maddesine uygun olarak, aradaki hukuki ilişkiyi ve asgari bir miktar veya değeri belirtmek suretiyle dava açabileceği anlaşılmakla, davalı vekilin bu yöne değinen istinaf itirazlarının reddine karar verilmiştir. (Yargıtay Hukuk Genel Kurulu'nun 16.04.2019 tarih, 2017/17-1099 E. ve 2019/460 K. sayılı kararı) Bununla birlikte, KTK'nin 3. maddesinde, "İşleten: Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehin gibi hallerde kiracı, ariyet veya rehin alan kişidir.
 Ancak, ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiği ve araç üzerinde fiili tasarrufu bulunduğu ispat edilirse, bu kimse işleten sayılır." şeklinde tanımlanmıştır. Sigortacı, da poliçede tanımlanan motorlu aracın işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı, 2918 sayılı Karayolları Trafik Kanunu'na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder. Dolayısıyla davacının uzun süreli kiracı olması karşısında, doğan zarardan davacıya karşı İMSS sigortacısı davalı şirket sorumludur. Aracın uzun süreli kiralanmış olması bu sorumluluğu kaldırmayacaktır. Bu nedenle Mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik yoktur.
 
@@ -177,6 +193,8 @@ Ancak, ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikes
 A- Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulü ile Yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2024/164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998279100)
 
 Dava; trafik kazası neticesinde meydana gelen cismani zarara dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.
 

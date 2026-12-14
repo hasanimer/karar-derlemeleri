@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2019/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646611000)
+
 Davacı vekili, davalıların işleteni ve zorunlu mali sorumluluk sigortacısı olduğu araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada müvekkilinin yaralandığını, defalarca ameliyat olduğunu ve malul kaldığını açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 5.000,00 TL iş gücü kaybından doğan maddi tazminat ile 50.000,00 TL manevi tazminatın 04/08/2011 tarihinden itibaren ticari temerrüt (avans faiz oranı) faiziyle birlikte davalılardan (diğer olabilecek sorumluların kusurlarından müteselsilen sorumlu olmak kaydıyla ve davalı ... şirketinin sorumluluğu sadece maddi tazminat ve poliçe limitiyle sınırlı olmak üzere) tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile toplam 277.740,00 TL maddi tazminatın kaza tarihinden itibaren ticari temerrüt (reeskont avans) faiz ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalılar davanın reddini savunmuşlardır.
@@ -38,6 +40,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair t
 
 ## Yargıtay 17. HD 2018/12587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479702300)
+
 Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre;davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -51,6 +55,8 @@ Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4 kısmında sigortac�
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/11491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479512700)
 
 Davacılar vekili, müvekkillerinin desteğinin yolcusu olduğu araca, davalıların işleteni ve trafik sigortacısı olduğu araç sürücüsünün çarpması ile gerçekleşen kazada müvekkillerinin desteklerinin öldüğünü açıklayıp desteğin eşi için 100,00 TL maddi, 30.000,00 TL manevi tazminatın, desteğin çocukları için 25.000,00'er TL manevi tazminatın tahsiline karar verilmesini talep etmiştir.
 
@@ -66,6 +72,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı ... vekilinin tü
 
 ## Yargıtay 17. HD 2018/9934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488219000)
+
 Davalı ... vekili davanın reddini savunmuştur.
 
 …
@@ -79,6 +87,8 @@ Trafik kaza tesbit tutanağı ile dosya kapsamında aldırılan kusur raporu ara
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekili ve davalı ... vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin, (3) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/8980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461857900)
 
 Davacılar vekili, davalıya trafik sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada müvekkillerinin desteğinin öldüğünü, kaza ile oluşan zararların karşılanması amacı ile davalıya yapılan başvuruların sonuçsuz kaldığını açıklayıp 3.000,00 TL maddi tazminatın temerrüt tarihinden itibaren faiz ile tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini artırmıştır.
 
@@ -94,11 +104,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 17. HD 2018/8286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440385400)
+
 Karayolları Trafik Kanunu 91. ve 85. maddeleri ve Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının A-1. maddesine göre, aracın zorunlu mali sorumluluk sigortacısı davalı ... şirketi, işletenin üçüncü kişilere verdiği zararları teminat altına aldığından ve davacının da üçüncü kişi olmayıp ... sözleşmesinin tarafı olduğu gerekçesiyle davanın reddine dair karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
 
 Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 8 …
 
 ## Yargıtay 17. HD 2018/7746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432897400)
 
 Davacı vekili, müvekkili şirkete trafik sigortalı olup davalının maliki olduğu ... plaka sayılı araç ile meydana gelen trafik kazası sonucu aynı araçta yolcu olarak bulunan dava dışı ...isimli şahsın yaralandığını, kazadan hemen sonra sigortalı araç sürücüsünün olay yerini terk ettiğini, müvekkilinin 9.331,00 TL tazminatı dava dışı şahsa ödediğini, ayrıca tedavi gideri olarak 4.986,00 TL'yi hastaneye ödediğini, davalının kazada %100 kusurlu olduğunu, ödenen toplam 14.648,84 TL tazminatın davalıdan rücu için ... 20. İcra Dairesi'nin 2013/192 sayılı takip dosyası ile başlatılan icra takibine davalının yapmış olduğu haksız itirazının iptalini, davalı aleyhine icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -120,6 +134,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2018/7557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438925100)
+
 Davacı vekili, davalının maliki olduğu iş makinesinin trafik sigortasının şirketlerince yapıldığını, poliçe süresi içinde aracın tek taraflı kaza yaptığını ve araçta bulunan ... adlı kişinin öldüğünü, ölenin yakınları tarafından aleyhlerine açılan davada hükmedilen tazminatın icra takibine konu edildiğini, davacının icra takibi üzerine 175.722,00 TL. ödeme yapmak zorunda kaldığını, sigortalı iş makinesi G sınıfı ehliyetle kullanılacak araç olmasına rağmen davalıya ait araç sürücüsünün ehliyetinin E sınıfı olduğunu, yeterli ehliyetnameye sahip olmayan kişilerce aracın kullanılması nedeniyle davalıya rücu haklarının bulunduğunu belirterek davacının ödediği 175.722,00 TL'nin ödeme tarihi olan 10.10.2013'ten işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı ..., davacıya sigortalı iş makinesini ... Ltd.
@@ -136,6 +152,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sai
 
 ## Yargıtay 17. HD 2018/6905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432075200)
+
 Davacı vekili, 10.07.2012 tarihinde, davacı idaresindeki motosiklete, davalının trafik sigortacısı olduğu aracın çarpması sonucu meydana gelen trafik kazasında davacının sakat kaldığını, tespit edilemeyen araç sürücüsünün %100 oranında kusurlu olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile, 8.000,00 TL maddi tazminatın temerrüt tarihinden itibaren yasal faizi ile tahsilini talep etmiş, 38.240,73 TL olarak talebini ıslah etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -151,6 +169,8 @@ Dava konusu aracın davalı ... şirketi tarafından tanzim edilen trafik ... po
 SONUÇ: Yukarıda açıklanan nedenle davalı ... şirketi vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/5081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430804500)
 
 Davacı vekili, davalıya zorunlu trafik sigortalı aracın sürücüsü olan murisin tek taraflı trafik kazası nedeniyle vefat ettiğini, müvekkilinin murisin eşi olup destekten yoksun kaldığını beyanla, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL maddi tazminatın kaza/temerrüt/dava tarihinden işleyecek ticari/yasal faiziyle davalıdan tahsilini talep etmiş, ıslah dilekçesiyle talebini 78.684,06 TL'ye yükseltmiştir.
 
@@ -169,6 +189,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 11. HD 2018/4107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425587300)
+
 Davacı vekili; davalının aracı için trafik poliçesi düzenlediğini ancak primleri tahsil edemediğini, davalı hakkında başlatılan icra takibine haksız oalrak itiraz ettiğini ileri sürerek itirazın iptali ile %20 tazminata hükmedilmesini, takibin kaldığı yerden devamına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -185,6 +207,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu benttelerde açıklanan nedenlerle davalı vek
 
 ## Yargıtay 17. HD 2018/3220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453804600)
+
 Davacı vekili; davalıların kusurlu hareketi ile gerçekleşen kazada müvekkilinin yaralandığını ve malul kaldığını açıklayıp 25.000,00 TL maddi, 75.000,00 TL manevi tazminatın tahsiline karar verilmesini talep etmiştir.Davalılar kusura ve tazminat miktarına itiraz ederek davanın reddini savunmuşlardır.Mahkemece, toplanan delillere göre davanın kısmen kabulü ile 16.281,19 TL maddi, 6.000,00 TL manevi tazminatın tahsiline karar verilmiş; hüküm, davacı vekili, davalı ... vekili ile davalı ...Ş. vekilince temyiz edilmiştir.
 
 …
@@ -194,6 +218,8 @@ Manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkın
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin tüm, davacı vekili ile davalı ...Ş. vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekili ile davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/3194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453823400)
 
 Davacı vekili dava dilekçesinde; davacı şirket tarafından kasko sigortası ise sigortalı bulunan ... plakalı aracın 19.12.2012 tarihinde yol üzerinde bulunan su birikintisi nedeni ile kaza yaptığını, davalı idarenin yolda uyarıcı levha bulunmaması nedeni ile 6/8 oranında kusurlu olduğunu, idarenin kusuruna karşılık gelen 7.542,00 TL'nin ödeme tarihi olan 15.06.2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.Davalı vekili cevap dilekçesinde; idari yargının görev alanına girdiğini kusur ve hasarı kabul etmediklerini belirterek davanın reddini talep etmiştir.
 
@@ -207,6 +233,8 @@ Benzer bir uyuşmazlıkta aynı ilkeler Danıştay İdari Dava Daireleri Kurulun
 
 ## Yargıtay 17. HD 2018/2836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453355700)
+
 Davacılar vekili; davalının maliki bulunduğu aracın 28/01/2010 - 28/01/2011 tarihleri arasında müvekkili şirkete sigortalı iken daha önce alkollü araç kullanması nedeniyle sürücü belgesi iptal edilen davalı ...'nin sevk ve idaresindeki sigortalı araç ile 15/03/2010 tarihinde ...'ın maliki olduğu ... sevk ve idaresindeki araca çarparak hasara uğramasına sebep olduğunu, kazadan sonra tanzim edilen trafik kazası tespit tutanağına göre; sürücü ...'nin sürücü belgesinin alkollü araç kullanmaktan dolayı iptal edildiğinin not düşüldüğünü, davacı şirket tarafından hasara uğrayan araçta meydana gelen 17.500,00 TL hasar bedelinin 16/06/2010 tarihinde hak sahiplerine ödendiğini, davalı ...’nin sigorta poliçesi genel şartlarına aykırı davrandığını, bu nedenle davacı şirketin sigortalısına rücu hakkı doğduğunu, açıklanan nedenler ile tazminat tutarı olan 17.500,00 TL'nin ödeme tarihi olan 16/06/2010 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili; olayın trafik kaza zaptında gösterildiği şekilde cereyan etmediğini, kusur oranlarına itiraz ettiklerini, davanın reddini talep etmiştir.Mahkemece iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kısmen kabulüne, 4.778,37 TL'nin ödeme tarihi olan 16/06/2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine, dair karar verilmiş, hüküm davacı vekili, davalı vekili ve fer’i müdahil vekili tarafından temyiz edilmiştir.
@@ -218,6 +246,8 @@ Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekili ile fer’i müd
 
 ## Yargıtay 17. HD 2018/2735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/455065200)
+
 Davalı ... vekili cevap dilekçesinde; görevli mahkemenin Sulh Hukuk Mahkemesi olduğunu, haksız fiil tarihinden itibaren işleyen 2 yıllık zamanaşımı süresi geçildikten sonra açılan davanın zamanaşımı yönünden reddinin gerektiğini savunmuştur.
 
 …
@@ -226,6 +256,8 @@ Zorunlu Mali Sorumluluk Sigortası; motorlu bir aracın karayolunda işletilmesi
 Bu hale göre gerçek zarar zorunlu mali mesuliyet sigortasının teminat limitini aştığından davalı ... AŞ.’nin 1.200,00 TL'den sorumlu tutulması gerekirken yazılı biçimde hüküm kurulması doğru görülmemiştir.Yine, ZMMS genel şartlara göre, poliçe limitiyle sınırlı biçimde sorumlu olan davalı ..., yargılama giderlerinden de limiti oranında sorumludur. Zarar miktarının limiti geçmesi halinde sigortacı aleyhine hükmedilen miktara ilişkin yargılama giderlerinin tamamından değil, sadece poliçe limitinin tazminat miktarına oranına göre sorumlu olduğu gözetilerek, poliçedeki limiti oranında yargılama gideri, harç ve vekâlet ücretinden sorumlu tutulmasına karar verilmesi gerekirken; davalı sigortacının, yargılama giderlerinin tamamından diğer davalıyla birlikte müteselsilen sorumluluğuna karar verilmesi de hatalıdır.SONUÇ:Yukarıda açıklanan nedenlerle davalı ....
 
 ## Yargıtay 17. HD 2018/1421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416123300)
 
 Davacı vekili; 01/02/2013 tarihinde ... sevk ve idaresindeki ... plaka sayılı aracın müvekkilinin sevk ve idaresindeki ... plaka sayılı aracıyla çarpışması sonucu müvekkilinin yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 3.000,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.Davalı ... vekili; müvekkil şirketin sorumluluğunun poliçe limiti ile sınırlı olabileceğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -240,6 +272,8 @@ Karayolları Trafik Kanunu’nun 95/2. maddesi gereğince sigortacının tazmina
 Davalı ..., kazaya sebebiyet veren aracın 23.09.2012-23.09.2013 tarih aralığını kapsayan ... Sigorta A.Ş tarafından düzenlenen zorunlu mali mesuliyet poliçesi olduğunu beyan etmiştir. Davaya konu kaza 01.02.2013 tarihinde, poliçe vadesi içinde meydana gelmiştir. Davalı vekili, kazaya karışan aracın işleteninin 24.01.2013 tarihinde değişmiş olduğunu, kaza tarihi itibariyle geçerli bir zmms poliçesi olduğunu ve davalı şirketin sorumluluğu olmadığını iddia etmiştir.Bu durumda mahkemece davalı ... vekilinin, kaza tarihi itibarı ile geçerli bir trafik sigortası poliçesinin bulunduğuna dair savunması üzerinde durularak delillerin toplanması, 2918 sayılı Yasa ve ZMMS Genel Şartları ile tarafların iddia ve savunmaları değerlendirilerek sonucuna göre karar verilmesi gerekirken yazılı olduğu şekilde davanın kabulüne karar verilmiş olması doğru görülmemiştir.SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının, REDDİNE, (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409975900)
 
 Davacı vekili; ... plakalı aracın davalı ... adına kayıtlı olduğunu, müvekkili olan şirkete 14/06/2011 tarihli poliçe ile zorunlu mali maliyet sigortası ile sigortalı olduğunu, ... isimli 16 yaşındaki ehliyetsiz şahsın sigortalı ... plakalı araç ile tek taraflı kaza yapmış olduğunu, davalının sigortalı aracı yaşı küçük ehliyetsiz şahsa kullandırarak kazaya ve ölüme neden olması nedeniyle müteveffa ...'in anne ve babasına ödenen 33.755,00 TL destekten yoksun kalma tazminatının 24/02/2012 tarihinden itibaren işleyecek faizi ile birlikte alınarak müvekkili bulunduğu şirkete ödenmesine karar verilmesini talep etmiştir.
 

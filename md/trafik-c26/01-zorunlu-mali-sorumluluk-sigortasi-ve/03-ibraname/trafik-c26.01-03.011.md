@@ -52,6 +52,8 @@ Davanın açılması tarihinden önce, sigorta şirketi tarafından ibraname kar
 
 ## Ankara BAM 26. HD 2026/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205354900)
+
 Davalı ... vekili, kazanın meydana gelmesinde davalının kusurunun bulunmadığını, davalının kullandığı aracın işçi servisi olduğunu ve kaza anında otobüste 30-40 kişinin bulunduğunu, tanık olarak ifadelerine başvurulmadığını, kazanın meydana gelmesindeki kusur durumunu kabul etmediklerini, davalının yeşil ışıkta geçtiğini, diğer aracın ise ters yönden kavşağa girerek kazaya sebebiyet verdiğini, davacılar ... ve ...’nın tazminat taleplerinin yerinde olmadığını, talep edilen maddi ve manevi tazminat tutarlarının fahiş olduğunu belirterek davanın reddini savunmuştur.
 
 …
@@ -71,6 +73,8 @@ Somut olay yukarıda açıklanan Kanun hükümleri ve ilkeler doğrultusunda de�
 Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202918000)
 
 14/12/2015 tarihinde dava dışı sürücü ...'nin sevk ve idaresindeki ...plakalı otobüs ile ... caddesini takiben seyir halinde iken olay mahalline geldiğinde sağa dönüş yaptığı esnada aracının sağ ön tekerlek kısımları ile otobüs durağı önünde bulunan davacı yaya ...'nın ayağının üzerinden geçtiği kazanın meydana gelmesinde, dava dışı otobüs sürücüsünün %75 oranında, davacının ise %25 oranında kusurlu olduğu, kusura ilişkin ATK Trafik İhtisas Dairesi tarafından düzenlenen raporun objektif, gerekçeli, yeterli, denetime açık ve hüküm kurmaya elverişli olduğu, kaza tarihi itibariyle yürürlükte bulunan Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerin uygulanarak düzenlenen 23/03/2022 tarihli ATK raporuna itibar edildiği, buna göre davacının %4 oranında sürekli maluliyetinin bulunduğu, iyileşme süresinin 3 ay olduğu ve bakıcı ihtiyacı bulunmadığı, 30/05/2022 tarihli nitelikli hesaplama/aktüerya uzmanı bilirkişinin raporunda, davacının geçici ve sürekli iş göremezlik zararının ödeme tarihi itibariyle 42.827,66-TL olarak belirlendiği, dava öncesi davacı tarafça yapılan 42.393,00 TL ödeme ile davacının 42.827,66-TL zararı
 arasında KTK m.111/2 maddesi uyarınca fahiş fark bulunmadığı gerekçesi ile; "Davanın REDDİNE" karar verilmiş, karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.
@@ -121,6 +125,8 @@ gereği maluliyetin tespitinin yapılması gerektiğini, mevzuat değişikliği 
 Kaldırma kararına uygun olarak Anayasa mahkemesi kararları nedeniyle kaldırma kararında belirtilen, uygun yönetmeliğe göre düzenlenmiş maluliyet oranının ve buna göre güncel veriler de gözetilerek KTK 111. Madde kapsamında sigorta tarafından yapılan ödemenin ödeme tarihine göre yapılan hesabında yetersiz olduğunun görülerek güncel verilere göre yeniden yapılan hesapta ise PMF yaşam tablosu ve Progressif Rant sistemi baz alınarak tazminat miktarının belirlenmiş olmasına; sair itirazlara yönelik, Dairemizin önceki kaldırma kararında değerlendirilerek reddedilmiş olup yeniden incelenmesinin mümkün olmaması ile yeni itirazlar ileri sürülmesinin karşı taraf lehine oluşan usuli kazanılmış hakka aykırılık teşkil etmesine göre davalı sigortanın yerinde bulunmayan istinaf kanun yolu başvurusunun reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 9. HD 2026/447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202178900)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -176,6 +182,8 @@ Davacı . . vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca
 
 ## Ankara BAM 26. HD 2026/265 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198420700)
+
 Davalı vekili, davacının taleplerinin zamanaşımına uğradığını ve davanın zamanaşımı nedeniyle reddi gerektiğini, alacağın temliki nedeniyle aktif husumetin ispat edilmesi gerektiğini, geçerli bir temlik için geçerli bir sebebin bulunması gerektiğini, davacının temlik eden ile arasındaki hukuki sebebi oluşturan temel işlemi ve bu temel işlemin geçerliliğini de ispat etmesi gerektiğini, ekli yer alan ibranamede temlik sözleşmesinin içeriği ve imzasının kabul edilmediğini, ekte sunulan dekontlar uyarınca ödemeler yapıldığını ve bakiye teminat limitinin 2.383,00 TL olduğunu, faiz talebinin de yerinde olmadığını belirterek davanın reddini savunmuştur.
 
 …
@@ -209,6 +217,8 @@ Hukuk Dairesinin 2024/1861 esas-2025/8956 karar sayılı ilamı), 6098 Sayılı 
 Davacı vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkra (b-1) bendi gereğince istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2026/159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200829800)
 
 7251 sayılı Kanun'un 57. md. ile 5684 Sigortacılık Kanunu'na eklenen ve 28/07/2020 tarihi itibarıyla yürürlüğe giren ek 6/2. maddesi uyarınca "Tazminat alacağı, sadece hak sahibine veya avukatına ödenir ve birinci fıkrada belirtilen kişiler de dâhil olmak üzere hiç kimseye devredilemez." hükmüne yer verilmiştir. Ancak eldeki davada davacı alacağının bir kısmını, anılan yasal düzenlemeden önce noterde düzenlenen ve dava dilekçesine ekli belge ile 10/08/2016 tarihinde (dava tarihin olan 01/12/2016 tarihinden de önce) ... adlı kişiye temlik etmiştir. Bu nedenle davacı tarafça dosyaya sunulan temlikname (10/08/2016 tarihli) ile alacağın temlik edildiğinin kabul edilmiş olmasında isabetsizlik yoktur.Somut olayda, kazaya yol açan motosikletin silindir kapasitesinin 50 santimetreküpten fazla olduğunun mahkemece belirlenmesi ve bunun aksinin davalı tarafça ispat edilememesi karşısında davalı vekilinin bu yöndeki itirazının yerinde olmadığı kabul edilmiştir.
 Davacı vekili tarafından sunulan "İbraname, Feragatname ve Makbuz" başlıklı 03/10/2020 tarihli belgenin incelenmesinde, dava konusu kaza nedeniyle haklarından feragat ettiğini belirtildiği anlaşılmıştır.6098 sayılı TBK'nin 131 ve devamı maddelerinde düzenlenen ve borcun sona ermesi hallerinden biri olan ibra; borçluyu borcu ifa etmeden borçtan kurtarmak hususunda alacaklı ile borçlunun anlaşmasıdır. Diğer bir ifade ile ibra alacaklının borçlu ile yaptığı bir akit ile alacağından vazgeçerek borçluyu borçtan kurtarmasıdır.Nitekim TBK'nin 132. maddesinde ibra ve sözleşmenin düzenlenme biçimi; "Borcu doğuran işlem kanunen veya taraflarca belli bir şekle bağlı tutulmuş olsa bile borç, tarafların şekle bağlı olmaksızın yapacakları ibra sözleşmesiyle tamamen veya kısmen ortadan kaldırılabilir." biçiminde düzenlenmiştir. 2918 sayılı Karayolları Trafik Kanununun “Sorumluluğa ilişkin anlaşmalar” başlığını taşıyan 111. maddesinde ise “Karayolları Trafik Kanunu ile öngörülen hukuki sorumluluğu kaldıran veya daraltan anlaşmalar geçersizdir.

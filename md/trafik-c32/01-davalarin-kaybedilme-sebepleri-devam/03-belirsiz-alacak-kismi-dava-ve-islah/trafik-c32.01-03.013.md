@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/1898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957155500)
+
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı ile bakıcı gideri tazminatı istemine ilişkindir.
 
 …
@@ -35,6 +37,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Davalı vekilinin istinaf başvur
 
 ## İstanbul BAM 9. HD 2023/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945037100)
+
 Bağımsız eksper raporunun alacak miktarını tam ve kesin olarak belirleyebilir mahiyette olmadığını, değer kaybı alacağının, oluşup oluşmadığı, oluştuysa ne miktarda oluştuğunun bilirkişi incelemesi ile belirleneceğini, Mahkemenin kararı haksız ve hatalı olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, trafik kazası nedeniyle oluşan değer kaybı nedeni ile maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Açılan davada; HMK'nın 107.maddesine göre belirsiz alacak davası olduğu açıklanarak, fazlaya ilişkin hakları saklı kalmak üzere araçta meydana gelen değer kaybı nedeni ile tazminat talep edilmiştir.
 Yargıtay Hukuk Genel Kurulu'nun 16.04.2019 tarih, 2017/17-1099 E. ve 2019/460 K. sayılı kararında "Somut olay bakımından davacının belirsiz tazminat alacağı davasına konu ettiği; aracında oluşan değer kaybının varlığının ve miktarının belirlenebilmesi, ancak yargılama sırasında delilerin toplanıp değerlendirilmesinden yani HMK 107/2 maddesinde belirtildiği gibi tahkikatten sonra mümkün olabilecektir. Bir başka anlatımla değer kaybının miktarının tespiti bilirkişi incelemesini gerektirmektedir. Bu nedenle davacının iddia ettiği zararın dava tarihi itibariyle miktar ve değerinin tam ve kesin olarak belirleyebilmesinin davacıdan beklenemeyeceği kabul edilmelidir. Belirtilen nedenlerle, davacının davaya konu taleplerinin belirsiz alacak davasına konu olabilecek nitelikte olduğu ve dava tarihi itibariyle zararın miktar ve değerini tam ve kesin olarak belirleyebilmesinin davacıdan beklenemeyeceği anlaşılmakla HMK’nın 107. maddesine uygun olarak, aradaki hukuki ilişkiyi ve asgari bir miktar veya değeri belirtmek suretiyle dava açabileceği sonucuna varılmıştır.
 Bunun yanı sıra, somut olayda davacının iddia ettiği zararın varlığının ve miktarının tespiti açısından hukuki korunma sağlanması hususunda mahkemeye başvurmasında hâlihazırda korunmaya değer bir yararı bulunmaktadır.
@@ -46,6 +50,8 @@ Bir başka ifadeyle, davacı hakkına kavuşmak için bir mahkeme kararına muht
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/4. maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2023/1671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936549700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı ... davalılar ...
 
@@ -63,6 +69,8 @@ Sayın Çoğunluk tarafından; aracın belirlenen rayiç bedelinden, belirlenen 
 
 ## İstanbul BAM 40. HD 2023/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043798500)
+
 Dava, trafik kazası nedeniyle maddi tazminat istemine ilişkindir.
 
 …
@@ -75,6 +83,8 @@ Ancak; somut uyuşmazlıkta davacı ile davalı sigorta şirketi arasında KTK'n
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulü ile, Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2023/1652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947168000)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -92,6 +102,8 @@ Somut uyuşmazlıkta olay tarihi, kazanın oluş şekli, kusur durumu, davacın�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A- Davacılar vekili, davalı ... vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/1599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043541500)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... Sigorta AŞ'ye trafik sigorta poliçesi ile sigortalı davalı işleten ...Kiralama AŞ'ye ait davalı...in sevk ve idaresindeki ... plakalı aracın, müvekkiline ait ...plakalı araca çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, kaza sonrasında taraflarca tutulan Kaza Tespit Tutanağı, değişen ve onarılan parçaların incelenmesinde müvekkiline ait araçta büyük ölçüde maddi hasar meydana geldiğini, değer kaybının .... plakalı aracın trafik sigorta poliçesini tanzim eden ... Sigorta AŞ'den ve aracın Kasko (İhtiyari Mali Sorumluluk) Sigortası poliçesini tanzim eden ...
 
@@ -111,6 +123,8 @@ Ayrıca istinaf eden davalı sigorta şirketi yönünden poliçe teminat limitle
 
 ## İstanbul BAM 40. HD 2023/1416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043771100)
+
 Sigorta AŞ'yi her türlü hak, dava ve alacaktan tamamen ibra ettiğini kabul ettiğini, başvuranın feragat dilekçesi sunmayarak davaya devam etmesinin dürüstlük ve iyi niyet kurallarına aykırı olduğunu, hak düşürücü süre dolduktan sonra davanın ıslahının mümkün olmadığını, davacının maluliyet artışı iddiasını destekler nitelikte delil sunmadığını, davacının maluliyet artışı iddiası değerlendirilirken ödeme tarihi olan 29/12/2016 tarihinden sonra bir artış yaşanıp yaşanmadığının ve illiyet bağının tespitinin gerektiğini, karara dayanak alınan bilirkişi raporunda amir mevzuat hükümlerine ve kanuna aykırı değerlendirme yapıldığını, poliçe tanzim tarihi itibarıyla geçici iş görmezlik tazminatı ve tedavi giderinin poliçe kapsamında olmadığını, ilgili maddenin lafzından da açıkça anlaşılacağı üzere, zarar gören üçüncü kişinin tedavisine başlanmasından sürekli sakatlık raporu alınıncaya kadar ortaya çıkan geçici iş göremezlik ve geçici bakıcı giderleri ve tedaviyle ilgili diğer giderler sağlık gideri teminatı kapsamında olduğundan SGK tarafından karşılanması gerektiğini, sigorta şirketinin ve ...nın bu teminat kapsamında sorumluluğunun sona erdiğini belirterek istinaf kanun yoluna
 başvurmuştur.HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.1-2918 sayılı Karayolları Trafik Kanununun (KTK) 109. maddesinin 1. fıkrası uyarınca; motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrar. Aynı maddenin 2. fıkrasına göre de dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uzun bir zamanaşımı süresi öngörmüş bulunursa, bu süre, maddi tazminat talepleri için de geçerlidir.
 
@@ -126,6 +140,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ v
 
 ## İstanbul BAM 40. HD 2023/1411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043729500)
+
 Belirsiz alacak davasının zamanaşımına etkisi, alacağın tamamı bakımından dava açılmakla kesilmesi şeklinde cereyan eder.Somut uyuşmazlıkta; tazminata konu kazanın 15/08/2012 yılında gerçekleşmesine, davanın ise 27/09/2018 yılında belirsiz alacak davası olarak açılmasına ve davacı tarafın belirsiz alacak davası açmakta hukuki yararının bulunmasına göre, davalı vekilinin ıslah edilen miktara ve alacağa yönelik zamanaşımı itirazında isabet bulunmamaktadır. 2- Somut olayda, davalı sigorta şirketine 20/09/2018 tarihinde yazılı başvuruda bulunulduğu, KTK'nin 97.madddesindeki başvuru koşulunun yerine getirildiği anlaşılmış olmakla bu konudaki istinaf itirazı yerinde görülmemiştir.3-Başvuru şartına ve faizin başlangıç tarihine yönelik istinaf itirazına gelince; ... yönünden faizin başlangıç (temerrüt) tarihi belirlenirken, ilgililerce gerekli belgeler de ibraz edilerek ... Yönetmeliğinin 9, 14 ve 15. maddelerinde yazılı biçimde fona başvurulduğu halde ödeme yapılmamışsa başvuru tarihinden itibaren ...nın temerrüde düştüğünün kabulü gerekir.
 Gerekli belgeler ibraz edilmeksizin başvuruda bulunulmuş ya da hiç müracaat edilmemiş ise ...nın temerrüdünden bahsedilemeyeceğinden faiz başlangıcının dava tarihi olarak kabulü gerekir.Somut olayda, davalı ...na yapılan talep ve başvuru 20/09/2018 tarihi olup 8 iş günün eklenmesi ile bu tarihin dava tarihinden sonra olduğu, dolayısıyla temerrüddün dava tarihinden işletilmek üzere faize hükmedilmesinde isabetsizlik yoktur.4-Dairemizin 2020/165 E 2022/582 K sayılı kararında "Davacının destekten yoksun kalma tazminatı talebine dayanak olarak gösterdiği zarar; sürücünün ölümü sonucunda meydana gelmekle birlikte salt onun desteğinden yoksun kalınması olgusuna dayalı, mirasçılık sıfatıyla bağlı olmaksızın uğranılabilen bir zarardır. Sürücünün ölümü zararı doğuran olay olmakla birlikte, zarar doğrudan üçüncü kişi durumundaki destekten yoksun kalanlar üzerinde oluşmuştur.
 
@@ -134,6 +150,8 @@ Gerekli belgeler ibraz edilmeksizin başvuruda bulunulmuş ya da hiç müracaat 
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 35. HD 2023/1401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960114200)
 
 Davacı vekili dava dilekçesinde; müvekkil desteği ...’ın sevk ve idaresindeki kamyona maden ocağından almış olduğu yük ile ocaktan çıktığı esnada aracının direksiyon hâkimiyetini kaybedip şarampole devrilmesiyle ölümlü ve maddi hasarlı trafik kazası meydana geldiğini, kaza sebebiyle müvekkili ...'ın vefat ettiğini, aracın ...
 
@@ -160,6 +178,8 @@ Somut olayda; kaza tarihi 21/03/2009 olup, kısmi dava tarihi 09/05/2018, ıslah
 Davalı ... Sigorta A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/1070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936368700)
 
 Davacı vekili dava dilekçesinde; 11.08.2014 tarihinde davalılardan ...’a ait olup diğer davalı ...’in sürücüsü olduğu araç ile davacıya ait aracın çarpışması sonucu meydana gelen kazada davacıya ait aracın perte ayrıldığını belirterek şimdilik 1.000,00 TL araç hasar bedelinin temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini 15.375,00 TL olarak arttırmıştır.
 

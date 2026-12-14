@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2014/84 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106011800)
+
 Davacı vekili, zorunlu mali mesuliyet sigortalı davalıya ait iş makinası tarafından yapılan kaza sonucu araç içinde yolcu olarak bulunan kişinin vefatı nedeniyle mirasçılarına tazminat ödemek zorunda kaldıklarını belirtip kaza sırasında sigortalı araç sürücüsünün yeterli ehliyet belgesine sahip olmaması ve yolcu taşınması yasak olan iş makinesinde yolcu taşınması nedeniyle, vefat eden kişinin mirasçılarına ödenen 16.348,00 TL’nin 16.09.2009 ödeme tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, araç sürücüsünün kaza tarihinde yeterli sürücü belgesine sahip olduğunu, sadece idari işlemleri tamamlamadığı için belgesini alamadığını belirtip, kazanın yolcu taşıması nedeniyle meydana gelmediğini ve kendilerinden avans faizi istenmesinin yerinde olmadığını bildirerek davanın reddini savunmuştur.
@@ -37,6 +39,8 @@ Bu durumda mahkemece davalı sigortalıya ait araç sürücüsünün kaza sıras
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/17261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786462900)
 
 Davacı vekili, müvekkiline ait olan aracın ...’ın sevk ve idaresindeyken 04/08/2011 tarihli kazada hasarlandığını, aracın kasko sigortacısı olan davalının tazminat ödemediğini ileri sürerek, şimdilik 10,000,00 TL maddi zararın 04/08/2011 kaza tarihinden itibaren ticari reeskont faiziyle birlikte tahsilini talep ve dava etmiş, ıslah dilekçesi ile talebini 22.000 TL’ye yükseltmiştir.
 
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2013/14578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785237000)
+
 Davacı vekili, müvekkiline trafik sigortalı davalının maliki olduğu aracın dava dışı üçüncü. şahsın aracına çarpması sonucu hasarlanan aracın hak sahibine ödediği hasar giderinin sigortalı araç sürücüsünün kaza sırasında ehliyetsiz olması nedeniyle davalıdan tahsili için yapılan icra takibine vaki itirazın iptaliyle takibin devamına karar verilmesini istemiştir.
 
 Davalı vekili kusur ve hasara itiraz ederek, dava dışı karşı aracın maliki tarafından açılan dava sonucu müvekkilinin hasar bedelini ödemek zorunda kaldığını belirterek davanın reddini savunmuştur.
@@ -69,6 +75,8 @@ O halde mahkemece, trafik kazası sırasında davacıya zorunlu mali mesuliyet s
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle davacı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/12408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785592500)
 
 Davacı vekili, müvekkili tarafından trafik sigortalı olan aracın yaptığı kaza sonucu kazaya karışan üçüncü şahsın maddi hasarının müvekkili tarafından karşılandığını, ancak sigortalı davalının sigortalı aracı ehliyetsiz kullandığının ve tam kusurlu bulunduğunun tespit edildiğini, rücuen tazminatın tahsili için başlatılan takibe davalının itiraz ettiğini, itirazdan sonra bir kısım ödeme yaptığını ileri sürerek, takip alacağının 3.381,00 TL kısmına yapılan itirazın iptalini talep ve dava etmiştir.
 
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2013/10888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784395400)
+
 Dava, ZMSS sigortacısının ödediği tazminatın kendi sigortalısından rücuen tahsili istemine ilişkindir.
 
 …
@@ -93,6 +103,8 @@ Dava, ZMSS sigortacısının ödediği tazminatın kendi sigortalısından rücu
 Bir hukuki işlemin veya fiilin TTK'nın kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen bu kanunda düzenlenen hususlarla bir ticari işletmeyi ilgilendiren bir hukuki işlemin veya fiilin olması gerekir. Somut olayda, trafik kazası nedeniyle sigorta şirketi tarafından hak sahiplerine ödenen tazminatın aracın ehliyetsiz sürücü tarafından kullanılması sırasında kazanın meydana gelmesi ve zararın teminat dışı kalması sebebiyle sigortalıdan rücuen tahsili istemine ilişkin olduğu, davanın Türk Ticaret Kanunun 1483 vd. maddelerinde sayılan hususlardan olduğu anlaşılmaktadır. Bu durumda uyuşmazlığın Ticaret Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 17. HD 2012/12410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788504800)
 
 Davacı vekili, müvekkili şirkete trafik sigortalı, davalı ...'e ait aracın, sürücü belgesi olmayan davalı ...'in sevk ve idaresinde iken başka bir araca çarparak hasarlanmasına neden olduğunu, müvekkili tarafından karşı araç hasarı için 2.090 TL ödeme yapıldığını, sigortalı aracın ehliyetsiz kullanımı nedeniyle müvekkil şirketin rücu hakkının doğduğunu, bu nedenle ödenen 2.090 TL'nin davalılardan rücuan tahsili için başlattıkları icra takibine davalıların itiraz ettiğini bildirerek itirazın iptaline, takibin devamına ve davalıların %40 icra inkar tazminatı ödemesine karar verilmesini talep etmiştir.
 
@@ -110,6 +122,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalıların sair temy
 
 ## Yargıtay 10. HD 2012/10288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126223000)
+
 Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
 
 …
@@ -121,6 +135,8 @@ Kaza tarihinde ve sonrasında araç bu davalı adına kayıtlı ise de; işleten
 SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/9578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788164400)
 
 Davalı vekili, aracın kazadan önce satılması için galeriye bırakıldığını, galeri tarafından da dava dışı ...'e satıldığını, davalının sorumluluğunun bulunmadığını belirterek davanın reddini savunmuştur.
 
@@ -135,6 +151,8 @@ Diğer yandan, aynı kanunun 85.maddesine göre de, davalının işleten sıfat�
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/7808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794973100)
 
 Davacı vekili, davalıların reşit olmayan (10.4.1994 doğumlu) oğlu ...'in yönetimindeki araçla, müvekkiline kasko sigortalı araca çarparak hasarlanmasına sebebiyet verdiğini, küçük ...'ın olayda kusurlu olduğunu, 6.056 TL hasar bedelinin sigortalıya ödendiğini belirterek şimdilik 3.028 TL.nın TMK.nun 335.maddesi gereğince ödeme tarihinden işleyecek avans faizi ile davalılardan tahsilini talep etmiştir.
 
@@ -152,6 +170,8 @@ Adli Tıp Kurumu raporunda 29.3.2011 tarihli bilirkişi raporu irdelenmemiş ve 
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine, 2 ve 3 nolu bentlerde açıklanan nedenlerle davalı ...'e velayeten Hanım ve ...'in temyiz itirazlarının kabulü ile hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/5216 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787770900)
 
 Davacı vekili, davalının işleteni olduğu ve müvekkili şirkete trafik sigortalı aracın ehliyetsiz ve alkollü sürücü idaresinde iken 17.3.2010 tarihinde meydana gelen trafik kazasında hasara uğrayan karşı taraf aracı nedeniyle sigorta poliçesi gereğince tazminat ödendiğini ve davalıya rücu haklarının bulunduğunu ileri sürerek 4.867,00 TL.nın ödeme tarihinden itibaren avans faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -171,6 +191,8 @@ SONUÇ; Yukarıda (1) nolu bentte açıklanan nedenlerle, davalının yerinde g�
 
 ## Yargıtay 10. HD 2012/3799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631078900)
+
 Davanın yasal dayanağı 1479 sayılı Kanunun 63. maddesi olup; davalılara ait traktörü ehliyetsiz olarak kullanan sigortalının yayla yolunda traktörü devirerek sonucunda öldüğü anlaşılmaktadır. 2918 sayılı Karayolları Trafik Kanununun amacı; karayollarındaki mal ve can güvenliği yönünden trafik düzenini sağlamak ve trafik güvenliğini ilgilendiren tüm konularda alınacak önlemleri belirlemektir. Davalıların kendilerine ait traktörü ehliyeti olmayan sigortalıya vererek kullandırdığı ve kazanın meydana geldiği belirgindir. Ehliyetsiz kişiye traktörünü kullandırmak; bir ihmalin dolayısıyla kusurlu eylemin varlığını göstermektedir. Elbetteki tüm kusur davalılara ait değildir ancak; Borçlar Kanununun 41. vd maddeleri ile genel hukuk kurallarına göre ölümün meydana gelmesinde kusurlu eylemlerinin olduğu açıktır. Bu durumda; uzman bilirkişiden maddi olaya uygun kusur raporu alınarak sonucuna göre bir karar verilmesi gerekirken hatalı değerlendirme ve eksik inceleme sonucu yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
 
 …
@@ -178,6 +200,8 @@ Davanın yasal dayanağı 1479 sayılı Kanunun 63. maddesi olup; davalılara ai
 SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/4477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790112000)
 
 Davacı vekili, araç kiralama işiyle iştigal eden müvekkili şirkete ait, davalı ... şirketine kasko sigortalı aracın, davalı ...’e kiralandığını ve bu kişi tarafından kullanılırken karıştığı kaza sonucu pert total olduğunu belirterek, 16.000.00 TL hasar bedeli ve 500.00 TL iş gücü kaybının, kaza tarihinden itibaren işleyecek ticari faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -197,6 +221,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ... vekilinin 
 
 ## Yargıtay 17. HD 2011/3070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791899100)
+
 Davacı vekili, davalıya ait olup müvekkili şirkete zorunlu mali sorumluluk sigorta poliçesi ile sigortalı aracın karıştığı kaza nedeniyle üçüncü şahsa poliçe limiti dahilinde ödeme yapıldığını, davalının kaza sırasında sürücü belgesinin bulunmaması nedeniyle ZMSS poliçe genel şartları gereğince rücu hakkının doğduğunu belirterek 9.461,84 TL. tazminatın ödeme tarihinden işleyecek avans faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, araç sürücüsü... olarak belirtilmiş ise de sürücünün ... olduğunu ve ...’ın da sürücü sertifikasının bulunduğunu rücu şartlarının oluşmadığını, kusur oranı ve tazminat miktarını kabul etmediklerini davanın reddini savunmuştur.
@@ -214,6 +240,8 @@ SONUÇ; Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin di
 
 ## Yargıtay 17. HD 2010/5499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794970600)
+
 Davacılar vekili, davalı tarafa Zorunlu Mali Sorumluluk Sigortası ile sigortalı aracı kullanan dava dışı sürücünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak anne ... için 19.000 TL., baba ... için 1.000 TL. destekten yoksun kalma tazminatın kaza tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.Davacılar vekili ıslah ile maddi tazminat talebi miktarı toplamını bilirkişi raporu doğrultusunda baba yönünden 5.169,48 TL ye yükseltmiştir.
 
 Davalı ... vekili, davanın reddini savunmuştur.
@@ -230,6 +258,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 17. HD 2010/5186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793581900)
+
 Davacı vekili, davalıya ait aracı sürücü belgesiz olarak kullanan ...’ün yaya ...’a çarparak öldürmesi nedeni ile davacının aracın ZMSS'i olarak ölenin mirasçılarına müracaat üzerine 33.320 TL destekten yoksun kalma tazminatının ödediğini açıklayıp, fazlaya dair haklarını saklı tutarak 33.320 TL nin ödeme tarihi 5.4.2005 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı duruşmadaki beyanında, aracı kazadan önce noter aracılığı ile sattığını belirterek davanın reddini savunmuştur.
@@ -243,6 +273,8 @@ Davaya konu trafik kazası 20.9.2004 tarihinde meydana gelmiş, araç ise daval�
 SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının redddine, 2 numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/7088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871828800)
 
 Davacı vekili, müvekkilinin trafik sigortacısı olduğu aracın, ehliyetsiz sürücü yönetimindeyken meydana gelen kaza sonucunda hasar gören araç için müvekkilince tazminat ödendiğini, ödenen tazminatın sigortalı davalıdan rücuan tahsili için başlatılan icra takibinin davalının haksız itirazı ile durduğunu ileri sürerek, itirazın iptaline ve inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

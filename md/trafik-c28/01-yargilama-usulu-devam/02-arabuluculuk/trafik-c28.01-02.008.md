@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135714000)
+
 Madde gereği itirazın iptali davasının görülmesine cevaz veren 1 yıllık hakdüşürücü sürenin açıkça itiraz tebliği koşulunu aradığı gözetildiğinden ve davacıya itirazın tebliğ edildiğine ilişkin bilgi belge dosya içeresinde yer almadığından bu husustaki itiraza itibar edilmemiştir. Davalının ikinci zamanaşımı iddiası ise KTK 109 madde gereği öngörülen 2 yıllık zamanaşımı süresine ilişkin olup; TBK 154/2 kesilen zamanaşımı süresinin TBK 156/ 1 madde gereği yeniden işlemeye başlayacağı dava konusu olayda 29.09.2017 tarihinde yeniden işleyen zamanaşımı süresinin 29.09.2017 tarihinde dolacağı yönündedir.
 Davalının zamanaşımı itirazının incelenmesinde davacının 05.10.2017 harçlandırma tarihli takip talebi ile takibe giriştiği, ödeme emrinin borçluya 10.10.2017 tarihinde tebliğ edildiği, borçlu tarafından 12.10.2017 tarihinde borca ve fer'ilerine itiraz edildiği, takip talebi ile zamanaşımı süresinin kesilip ; yeniden işlemeye başlayacağı ; alacaklı davacı tarafından ise takip tarihinden sonra ilk kez 19.12.2019 tarihinde dava şartı olması nedeni ile arabulucuya müracaat edildiği , davacının halefiyete ilişkin tazminat talebini KTK 109 madde de öngörülen 2 yıllık süreden fazla dava ve takip etmediği anlaşıldığından davanın zamanaşımı nedeni ile usulden reddine..." şeklindeki gerekçeyle davanın zamanaşımı nedeniyle usulden reddine karar verilmiştir. Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. İstinaf nedenleri; davalı borçlunun icra dosyasına yaptığı itirazın taraflarına tebliğ edilmediği, itirazın iptali davası açma süresinin itirazın tebliğ edildiği tarihten başladığı, tebliğ edilmemiş olan dava açısından zamanaşımı süresinin başlamamış olduğu, ilk derece mahkemesince verilen kararın hatalı olduğu ve kaldırılması gerektiği hususuna yöneliktir.Dava;
 Kasko Sigorta Poliçesi kapsamında yapılan ödemenin zarar sorumlusundan rücuen tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
@@ -34,6 +36,8 @@ Bu nedenle borçlunun itirazı, alacaklıya tebliğ edilmediği sürece hak dü�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, Bakırköy 3. Asliye Ticaret Mahkemesi'nin 16/06/2020 tarih ve 2020/90 Esas 2020/304 Karar sayılı kararının HMK'nın 353/1-a/4.maddesi hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2025/481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147180800)
 
 Davalı ...
 
@@ -53,6 +57,8 @@ Yargıtay 4.HD 2023/12689 E. - 2024/4378 K., 2021/23273 E.- 2022/901 K., 2021/81
 Davalı ... Hayvancılık Turz. İnş. Nak. İhr. İth. San. ve Tic. Ltd. Şti. vekilinin İzmir 5. Asliye Ticaret Mahkemesi'nin 2019/366 Esas - 2022/488 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125657800)
 
 Davacı vekili 20.01.2022 tarihli ıslah dilekçesi ile; dava değerini 144.471,39 TL'ye yükseltmiş,, talep miktarının 15.000,00 TL'lık kısmı için kaza tarihinden, ıslahla artırılan 129.471,39 TL'lik kısmı için ıslah tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -79,6 +85,8 @@ Somut olayda; meydana gelen kaza sonucunda davacı yaralanmıştır. Kaza tarihi
 
 ## İzmir BAM 11. HD 2025/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119976800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı tarafın verilen kesin süreye rağmen özel dava şartı niteliğinde olan KTK 97. Maddesi kapsamında davalı sigorta şirketine başvuruda bulunmadığı belirtilerek; davanın dava şartı yokluğundan usulden reddine karar verilmiştir.
 
 …
@@ -97,6 +105,8 @@ Somut olayda; kazanın 10.11.2023 tarihinde meydana geldiği, dava tarihinin 22.
 
 ## Tekirdağ BAM 4. HD 2025/202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120006300)
+
 Davalı ....... vekili cevap dilekçesinde özetle; davacılar tarafından açılmış olan işbu tazminat davasında arabuluculuk dava şartı olduğunu, davacı taraflarca davalı müvekkili hakkında herhangi bir arabuluculuk görüşmesi yapılmadığını, dava şartı yokluğundan davanın reddine karar verilmesini talep ettiklerini, gerçekleşen trafik kazasında davacı motosiklet sürücüsü .......'ın kazayı önlemeye yönelik herhangi bir tedbir almadığını, kaza saatinde havanın karanlık olması nedeniyle KTK gereğince sürücülerin araçlarının ışıklarının belirtilen standartlarda yanması zorunlu iken davacı .......'ın kullandığı motosikletin ışıklarının olması gereken renkte değil mor renginde olduğunu, davacı tarafın dava dilekçesinde maddi tazminat ödemesini davalı ......'den aldığını belirttiklerini, bu nedenle davalı ........'nin davacılara ödemiş olduğu bedel dolayısıyla aynı olay, aynı zarar ve aynı talebe ilişkin olarak davacıların, diğer davalı ....... ile anlaştıklarından artık poliçe sahibi olan davalı .......'yu da ibra ettiğini, davacıların maddi tazminat taleplerinin reddine karar verilmesi gerektiğini, manevi tazminatın oldukça yüksek olduğunu, avans faizi talebinin hukuka aykırı olduğunu ancak
 yasal faiz talep edilebilir olduğunu beyanla iddia olunan vakıaları inkar ile davanın reddine hükmedilmesi gerektiğini savunmuştur.
 
@@ -111,6 +121,8 @@ Haksız fiilin unsurları; haksız/hukuka aykırı fiilin, trafik kazasının va
 Tüm bu açıklamalar kapsamında somut olayda; TMK 6 ve 7, KTK, TBK ile HMK 187-293. maddeleri gereğince ispat hususuna ve ispat kurallarına dikkat edilmiştir. Kazaya karışan araçların trafik kayıtları, tramer kayıtları, kaza tespit tutanağı, kroki, sigorta hasar dosyası, arabuluculuk dosyası, cezai soruşturma/kovuşturma dosyası dosyaya kazandırılmıştır. Hüküm kurmaya elverişli teknik inceleme yapılıp yapılmadığı re'sen denetlenmekle, bu kapsamda belirli, eksiksiz, tarafların iddia ve savunmaları ile toplanan delillerinin karşılandığı, kusur, maluliyet ve maddi zararın teknik olarak aktüer açıdan Mahkemece değerlendirildiği; İlk Derece Mahkemesi tarafından maddi-manevi tazminat taleplerine dair davanın kabulüne …
 
 ## Ankara BAM 35. HD 2025/148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118956000)
 
 Davacı vekili dava dilekçesinde; 11.06.2013 tarihinde davacı ...’e, evlerinin önünde mavi renkli, sepetli, plakası alınamayan bir motosikletlinin çarptığını ve yaralanmasına sebebiyet verdiğini, meydana gelen kaza ile ilgili Ankara Batı Cumhuriyet Savcılığı’nın 2013/16883 Hz. numarası ile soruşturma başlatıldığını ancak çarpan şahsın bulunamadığını, kaza nedeniyle davacı ...’nın vücudunda kırıklar oluştuğunu uzun süre yatağa bağımlı olarak hayatını sürdürdüğünü, başka birinin bakımına muhtaç kaldığını, zararların karşılanması için davalı ... başvuru yapıldığını ancak herhangi bir ödeme yapılmadığını belirterek, belirsiz alacak davasında tahkikat sonucunda davacının maddi zarar değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğu anda artırılmak üzere şimdilik, geçici iş göremezlik zararı için 100-TL, sürekli iş göremezlik zararı için 100-TL, bakıcı gideri için 100-TL, H.Ü.
 
@@ -138,6 +150,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1.
 
 ## Adana BAM 3. HD 2024/2585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077551400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın kabulü ile, 62.507,81 TL maddi tazminatın 26/12/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -152,10 +166,14 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince E
 
 ## İstanbul BAM 3. HD 2024/2242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063995400)
+
 Davacı tarafça dosyaya 04.08.2022 Tarihli Arabuluculuk Son Anlaşmama Tutanağı ibraz edilmiş olup,dava şartı eksikliği bulunmadığından bu yöne ilişkin davalı istinaf sebepleri yerinde görülmemiştir. Diğer istinaf sebeplerinin incelenmesiyle ; TBK m. 470 ve devamı maddelerinde düzenlenen eser sözleşmesi; yüklenicinin bir eser meydana getirmeyi, iş sahibinin de bunun karşılığında bir bedel ödemeyi üstlendiği sözleşmedir. Eser sözleşmesi, “iş sahibi” ile “yüklenici” arasında yapılan bir anlaşma uyarınca ve önceden kararlaştırılan belli bir bedel karşılığında, iş sahibinin denetimi ve gözetimi olmaksızın “bağımsız” bir çalışmayla bir nesnenin “yapımı veya bakımı-onarımı ya da üstlenilen bir işin yerine getirilmesidir. Eser sözleşmesinden kaynaklanan uyuşmazlıklarda, işin yapılıp teslim edildiğini ve iş bedeline hak kazanıldığını kanıtlama yükü yükleniciye, iş bedelinin ödendiğini ispat külfeti ise iş sahibine düşer. Somut olayda ;taraflar arasında araç tamirine dair yazılı bir sözleşme bulunmamaktadır. TBK’nın 12. maddesi uyarınca sözleşmelerin geçerliliği, kanunda aksi öngörülmedikçe, hiçbir şekle bağlı değildir.
 Eser sözleşmeleri de geçerliliği şekle bağlı olmayan sözleşmelerden olmakla sözlü, yazılı veya resmi şekilde akdedilebilirler. Ancak uyuşmazlık ve karşı tarafın hukuki ilişkiyi inkarı hâlinde eser sözleşmesinin varlığının da HMK'nın 200 ve devamı maddelerine göre ispatlanması gerekir. Dava konusu olayda ; cevap dilekçesi içeriği, servis kayıtları,faturalar ve diğer yazılı delillerle eser sözleşmesinin varlığı ispatlandığından,bu yönlere ilişkin istinaf sebepleri de yerinde görülmemiştir. Dosyadaki bilgi ve belgelere göre ; davacıya ait aracın davalı işyerinde 40.000,-km bakımının yapıldığı,sonrasında arızalanan aracın davalı servise çekici ile geterildiği,motor değişimi yapıldığı anlaşılmaktadır.Bu bakım/ onarım işleminin fen ve tekniğine uygun yapılıp yapılmadığı,kazanç kaybı oluşup oluşmadığı, araçta değer kaybına yol açıp açmadığı konularında uyuşmazlık bulunduğu anlaşılmaktadır. Tesbit dosyası kapsamında alınan bilirkişi raporunda ;
 
 ## İstanbul BAM 9. HD 2024/1908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094181100)
 
 Dosyada bulunan Ankara Cumhuriyet Başsavcılığı'nın 25/02/2025 tarihli Daimi Arama Kararında olay tarihi 15/12/2014 olarak belirtilmiştir. Arabuluculuk son tutanağında da trafik kaza tarihi 15/12/2014 olarak gösterilmiştir.Mahkemece 27/03/2024 tarihli celsede davacı vekilinden açıklama istenmiş, davacı vekili de kaza tarihinin 15/12/2014 olduğunun dava dilekçesinde sehven diğer tarihin yazıldığını beyan etmiştir.Somut uyuşmazlıkta yaralamalı trafik kazası 15/12/2014 tarihinde gerçekleşmiş, dava ise 12/04/2023 tarihinde açılmıştır. Davacının dava açtığı tarihte, kaza tarihinden dava tarihine kadar sekiz yıldan fazla bir süre geçtiği ve bu şekilde uzamış zamanaşımı süresinin de dolduğu görülmektedir.Davacının olay nedeniyle uğradığı zararın kapsamını öğrendiğini belirttiği Kahramanmaraş Sütçü İmam Üniversitesi Hastanesi'nden alınan 03/11/2022 tarihli raporun 8 yıllık uzamış zamanaşımı süresi içerisinde alındığı sabittir.
 Ancak davacı uzamış zamanaşımı süresi içerisinde dava açmadığı ve öğrenme tarihi uzamış zamanaşımı süresi içerisinde olduğu için KTK'nın 109/2. maddesindeki 2 yıllık zamanaşımı süresinin uygulanması olanağı da bulunmadığından İlk Derece Mahkemesince arabuluculukta geçen süre ve pandemi dönemi duraklama süreleri de dikkate verilen kararda isabetsizlik bulunmamaktadır.Bu nedenlerle; davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilmiştir.
@@ -163,6 +181,8 @@ Ancak davacı uzamış zamanaşımı süresi içerisinde dava açmadığı ve ö
 KARAR:Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/1837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090526200)
 
 A.Ş.'ye kiraya verildiğinin ve ruhsat sahibi ...şirketinin işleten olmadığının öğrenilmesi üzerine ...şirketinin davalı olmaktan çıkartılmasını talep ettikleri ve taleplerinin kabul edilerek ...şirketinin davalı olarak davaya katılmasına karar verildiği, yargılama sonucunda davanın kabul edilmesine rağmen taraf olmaktan çıkartılan ...lehine vekalet ücretine hükmedilmesinin hatalı olduğu hususuna ilişkindir. Davalı ...
 A.Ş. vekilinin istinaf nedenleri; trafik kazasına istinaden açılan maddi tazminat talebinin zorunlu arabuluculuğa tabi olmasına rağmen herhangi bir arabuluculuk görüşmesi yapılmaması nedeniyle davanın usulden reddine karar verilmesi gerektiği, kaza tespit tutanağı ile atfedilen kusuru kabul etmedikleri, sadece kaza tespit tutanağına dayanılarak tüm kusurun müvekkili tarafından kiralanan araç sürücüsüne verilmesinin hatalı olduğu, kusur durumunun bilirkişi aracılığı ile tespiti gerektiği, deliller sunulmadan ve tanıklar dinlenilmeden yokluklarında oluşturulan bilirkişi raporunun hüküm kurmaya elverişli olmadığı, tazminatı kabul etmemekle birlikte işletilecek faizin yasal olması gerektiği, HMK'nın 124/3 maddesi uyarınca taraf değişikliği yapılmasının hatalı olduğu, kazaya karışan aracın işleteninin müvekkili şirket olmadığı, mahkemece yeterli araştırma yapılmaksızın karar verildiği hususlarına ilişkindir.Dava, trafik kazasına bağlı araç hasarı nedeniyle değer kaybı ve kazanç kaybı istemine ilişkindir.
@@ -174,6 +194,8 @@ A.Ş. vekilinin istinaf nedenleri; trafik kazasına istinaden açılan maddi taz
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili ve davalı ... A.Ş. vekilinin istinaf taleplerinin yukarıda açıklanan nedenlerle KISMEN KABULÜNE, a/İstinaf yasa yoluna başvuran davacı ve davalı ... A.Ş. tarafından peşin olarak yatırıldığı anlaşılan istinaf karar ve ilam harçlarının talepleri halinde yatıran tarafa iadesine, b/İstinaf yasa yoluna başvuran taraflar tarafından, istinaf aşamasında yapılan diğer giderlerin ise takdiren üzerinde bırakılmasına, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, 2/Başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-b/2 madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2024/1690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090649400)
 
 TTK'nın 855. maddesinin birinci fıkrasında; bu kitap hükümlerine tabi taşımalarda, yolcunun bir kaza sonucu ölmesi veya bedensel bütünlüğü zedeleyen bir zarara uğraması hâlinde istem haklarının on yılda, diğer zararlarda ise bir yılda zamanaşımına uğrayacağı; ikinci fıkrasında, bu sürenin, eşya taşımasında eşyanın gönderilene teslimi, yolcu taşımasında yolcunun varma yerine ulaşması, eşyanın tamamen zayi olmuş veya yolcu gideceği yere ulaşamamış olması halinde ise eşyanın teslimi ve yolcunun ulaşması gereken tarihten itibaren işlemeye başlayacağı düzenlenmiştir. Maddenin beşinci fıkrasında ise eşyanın zayi olmasının, geç teslim edilmesinin veya hasara uğramasının taşıyıcının kasıtlı ya da pervasızca bir davranışından kaynaklanması halinde taşıyıcının sorumluluğun üç yılda zamanaşımına uğrayacağı düzenlenmiştir. Eldeki dava konusu hasar tek taraflı trafik kazası sonucu meydana gelmiş olup, taşıyıcının kastı veya ağır kusuru kanıtlanamadığından, işbu dava bir yıllık zamanaşımı süresine tabidir.
 Kaza sonucu hasara uğrayan emtianın 30.04.2019 tarihinde varış yerine ulaştığı tespit edilmekle, zamanaşımı süresi bu tarihten itibaren işlemeye başlamış olup, bir yıllık süre sonu 30.04.2020 tarihidir. Ancak 26.03.2020 tarihli Resmî Gazete’de yayımlanan 7226 sayılı kanunun geçici 1. maddesi ile;

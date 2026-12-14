@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/2342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984442900)
+
 Dosya kapsamından, 17/08/2019 tarihinde davacının yolcu olduğu otobüsün tek taraflı kazası sonucu yaralanması nedeniyle tedavi gideri ve manevi tazminat talep edildiği anlaşılmaktadır.KTK'nın 3. maddesinde, "İşleten: Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehin gibi hallerde kiracı, ariyet veya rehin alan kişidir. Ancak, ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiği ve araç üzerinde fiili tasarrufu bulunduğu ispat edilirse, bu kimse işleten sayılır." şeklinde tanımlanmıştır. Aynı Kanun'un 85/1. maddesine göre "Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar.
 " maddenin son fıkrasına göre ise "işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur." İşletenin bu sorumluluğu bir tehlike sorumluluğudur. 2918 sayılı KTK'nın 3. maddesinde işleten sıfatının belirlenmesinde şekli ve maddi ölçüt olmak üzere iki ayrı ölçüden yararlanılmıştır. Şekli ölçüye göre trafik sicilinde malik görülen kişi işletendir. Maddi ölçüye göre ise trafik sicilinde adı geçen kişinin önemi bulunmamakta olup önemli olan araç üzerindeki fiili hakimiyet, araçtan ekonomik yarar sağlama, masraf ve rizikolara katlanma gibi ölçütlerdir. İşletenin belirlenmesinde doktrin ve Yargıtay'ın kabul ettiği görüş maddi ölçüdür (Yargıtay 17. Hukuk Dairesinin 28/02/2019 tarih, 2016/6712 E. ve 2019/2237 K. sayılı kararı).Dosyada mevcut davalılar arasında yapılan kira ve devamındaki sözleşmede yetki belgesi süresince kira sözleşme süresi belirlendiği araç malikinin kazalarda, sigorta şirketinin karşılamadığı tazminatlardan ve yolcuların gideceği yere güvenle gitmesine kadar sorumlu olduğu belirtilmekle, aracın maliki olan davalı ... Tic.
 
@@ -36,6 +38,8 @@ Hukuk Dairesinin 27/03/2014 tarih, 2013/ 4616 E. ve 2014/4465 K. sayılı ilamı
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekili ve davalı ... Tic.Ltd. Şti. vekili vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2023/2183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980612800)
 
 ZMMS genel şartlarının A.6-h maddesinde; çalınan veya gasp edilen araçların sebep oldukları ve Karayolları Trafik Kanununa göre sigortalının sorumlu olmadığı zararların, aracın çalındığını veya gasp edildiğini bilerek binen kişilerin zarara uğramaları nedeniyle ileri sürülecek talepler ile çalan ve gasp eden kişilerin taleplerinin teminat dışında kaldığı düzenlenmiştir. Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; davalı sigorta şirketi tarafından, kazaya karışan sigortalı ... plaka sayılı aracın, çalınması veya gasp edilmesi eyleminin gerçekleşmesinde işletenin veya eylemlerinden sorumlu olduğu kişilerden birinin kusuru bulunmadığının ispat edilmesi gerekmesine rağmen işletenin veya eylemlerinden sorumlu olduğu kişilerin aracın gözetimi yönünden gerekli tedbirleri almış olduğuna dair herhangi bir iddiada bulunulmadığı gibi aracı fiilen elinde bulunduran ...'ın Ankara Bölge Adliye Mahkemesi 15.
 
@@ -65,6 +69,8 @@ Yukarıdaki açıklamalar uyarınca sigorta şirketi tarafından KTK 96 maddesi 
 
 ## İstanbul BAM 8. HD 2023/2080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981315100)
+
 08/09/2013 tarihinde meydana gelen davaya konu kazada davacının sigortalısına ait aracın sürücüsünün kusurunun bulunmadığı, davalı şirkete ait aracın sürücüsü davalı ...'nin ise %100 oranında kusurlu olduğu, davacı ... şirketi tarafından meydana gelen hasar için sigortalısına 24.10.2013 tarihinde 73.051,00-TL, hasar tazminatı ödendiği, davacı tarafından tanzim edilen kasko sigorta poliçesinin ... plakalı araca sigorta örtüsü sağladığı ve davacının ödeme yapmakla sigortalısının haklarına halef olduğu ve aktif husumet ehliyeti kazandığı, davalı ... AŞ tarafından hasara neden olan ... plakalı araç için ... teminatı sağlandığı, ... sigortasının zorunlu mali sorumluluk sigorta limitleri tükendikten sonra devreye gireceği, ... plakalı aracın kaza günü itibarı ile geçerli zorunlu mali mesuliyet trafik sigortacısı ... Sigorta şirketi tarafından limit tutarı olan 25.000-TL'nin davacıya ödendiği, sorumluluk limitinin tüketildiği, davalı ...
 AŞ nezdindeki poliçenin incelenmesinde maddi zararlarda ... limitinin 40.000,00-TL olduğu ve dava öncesinde 21.676,00-TL'lik ödemenin düşülmesinden sonra davalı ... şirketinin bakiye 40.000,00-21.676,00=18.324,00-TL bakiye limit ile sorumlu olduğu, davalı ... vekili tarafından her ne kadar kasko sigortacısının limitinin bulunduğundan dolayı davalı ... 'nin sorumluluğunun bulunmadığı yönünde itiraz edilmiş ise de davalı ...'nin kazaya karışan aracın maliki ve olay anında sürücüsü olması ve meydana gelen kazada % 100 oranında kusurlu olması sebebi ile kaza neticesinde meydana gelen hasardan sigorta şirketi ile birlikte müştereken ve müteselsilen sorumluluğunun bulunduğu, davalı ... 'nin davacının bakiye rücu alacağının tamamından, davalı ... şirketinin ise kalan limiti ile sınırlı olarak sorumlu olduğu, davalıların sorumlulukları ve hasar tazminatı göz önünde bulundurularak davanın davalı ... yönünden tam, davalı ... yönünden kısmen kabulü gerektiği'' gerekçesiyle, Davanın davalı ... yönünden tam, davalı ... yönünden kısmen kabulü ile, a)İstanbul Anadolu 8.
 
@@ -77,6 +83,8 @@ GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca,I-)Karar başlığında bilgileri y
 
 ## İstanbul BAM 9. HD 2023/2035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957229300)
+
 Sigorta A.Ş. kasko poliçesiyle sigortalı bulunan aracının otel görevlisine teslim edildikten sonra karıştığı trafik kazası sonucu gerçekleşen hasarın tahsiline ilişkindir. HMK'nın 1.maddesine göre göreve ilişkin kurallar, kamu düzenindendir. HMK'nın 114/1-c bendi ile mahkemenin görevli olması dava şartı olarak kabul edilmiş olup 115/1. maddesine göre de mahkeme dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır.28.05.2014 tarihinde yürürlüğe giren 6502 Sayılı Tüketicinin Korunması Hakkında Kanun'un 3/k bendinde ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişi "tüketici", 3/ı bendinde ise mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlem "tüketici işlemi" olarak tanımlanmıştır.
 Aynı Yasa'nın 73/1. maddesinde tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemelerinin görevli olduğu belirtilmiş, 83/2. maddesinde ise taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olması, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceğine değinilmiştir. Somut olayda, davacı sigorta şirketi nezdinde kasko poliçesi ile sigortalı bulunan aracın sigortalısının davacı olduğu, aracın hususi oto olduğu, davacının ...Tur. A.Ş. ait otel müşterisi olduğu görülmektedir. Bu doğrultuda açılan dava TTK'nın 4/1. maddesinde açıklandığı şekilde ticari dava niteliğinde değildir. Davalı gerçek kişi, 6502 sayılı Tüketicinin Korunması Hakkında Kanun’un 3.maddesinin k bendi kapsamında tüketici olduğundan ihtilafın çözümünde Tüketici Mahkemesi görevlidir.
 
@@ -85,6 +93,8 @@ Aynı Yasa'nın 73/1. maddesinde tüketici işlemleri ile tüketiciye yönelik u
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapılan istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/1936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973725100)
 
 Sulh Hukuk Mahkemesi'nin 2017/25 Değişik İş sayılı dosyası ile istihsal olunan bilirkişi raporunda, araçtaki hasarın 22 günde tamir edilebileceği, günlük araç mahrumiyet bedelinin 150.00-TL olduğu, bu sebeple de müvekkili şirketin toplam 3.300.00-TL araç mahrumiyet bedeli zararına uğrayacağının mütalaa olunduğu, ilk derece mahkemesince istihsal olunan bilirkişi raporunda ise araçtaki hasarın (4) günde giderilebileceği, toplam araç mahrumiyet bedelinin 600,00-TL olduğunun belirtildiği, raporlar arasındaki çelişki giderilmeden karar verilmesinin hatalı olduğu, ayrıca araç mahrumiyet bedeli olarak 3.300,00-TL talep edilmiş olup 600,00-TL'ye hükmedildiği, reddedilen tutar 2.700.-TL olmasına rağmen, diğer davalı lehine 2.740,00-TL avukatlık ücreti takdir edilmesinin hatalı olduğu, hususlarına ilişkindir. Davalı ... vekilinin istinaf başvuru sebepleri;
 Müvekkilinin aracı izinsiz alarak götürdüğünden bahisle bu kararın verildiği, bu iddianın gerçek dışı olduğu, davacı tanıklarının tamamen yanlı bir şekilde ifade verdikleri, müvekkilinin; olay günü satış müdürü ... yerinde olmadığı için güvenlikten izin alarak araç ile yakıt almaya çıktığı, yol çalışmasından dolayı yolunu kaybettiği ve kaza yaptığı, kesinlikle izinsiz olarak aracı almadığı, hiçbir kastı bulunmamasına karşı bu kazanın tüm sorumluluğunun kendisine yüklenmeye çalışılmasının hukuka hem de hakkaniyete aykırı olduğu, hususlarına ilişkindir. Dava, kasko sigortalı aracın trafik kazasında hasarlanması nedeniyle kaza yapan sürücü ve kasko sigortacısından araç hasar bedeli, değer kaybı ve araç mahrumiyet bedeli istemine ilişkindir.
@@ -101,6 +111,8 @@ Dolayısıyla da ilk derece mahkemesince davacı vekilinin 2.700,00-TL miktarın
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına yönelik davacı vekilinin istinaf başvurusunun yukarıda (2) nolu maddede açıklanan nedenlerle HMK'nın 346/1 ve 352.maddeleri uyarınca USULDEN REDDİNE, yukarıda (1) nolu maddede açıklanan sebeplerle davacı vekilinin, (3) no lu maddede açıklanan nedenlerle davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/1899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959733400)
 
 Dava, trafik kazasından kaynaklanan araç değer kaybı, araç mahrumiyet zararı ve manevi tazminat istemine ilişkindir.
 
@@ -119,6 +131,8 @@ davalılar yararına vekalet ücretine hükmedilmesinde bir hata yok ise de, de�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul 18. Asliye Ticaret Mahkemesi'nin 21/01/2020 tarih ve 2017/712 Esas 2020/28 Karar sayılı kararına karşı davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/1777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960036600)
 
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin rücuen tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

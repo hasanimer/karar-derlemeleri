@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2022/604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744190000)
+
 İlk Derece Mahkemesi Kararının Özeti: İlk derece mahkemesince yapılan yargılama sonunda; Davanın kısmen kabulü ile 120.113,53-TL sürekli iş göremezlik, 7.674,00-TL bakıcı gideri olmak üzere toplam 127.787,53-TL maddi tazminatın 13/12/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte ve poliçe limit olan 360.000,00-TL ile sınırlı olmak üzere davacı yararına davalıdan tahsiline, davacının geçici iş göremezlik şeklindeki maddi tazminat talebinin reddine dar karar verildiği görülmüştür.Taraflarca İleri Sürülen İstinaf Sebepleri: Davalı ...
 
 …
@@ -39,6 +41,8 @@ Dava, tazminat istemine ilişkindir.
 Ankara 17.Asliye Hukuk Mahkemesince; davalılar arasında zorunlu mali sorumluluk sigortacısı da bulunduğu, Sigorta Hukuku 6102 sayılı Türk Ticaret Kanununun 6. kitabında 1401 ve devamı maddelerinde, zorunlu sorumluluk sigortasının ise 1483 ve devamı maddelerinde düzenlendiği, Türk Ticaret Kanununda düzenlenen hususlardan olması nedeniyle mutlak ticari dava olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## İzmir BAM 20. HD 2022/493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749732000)
 
 Davalı vekili cevap dilekçesinde özetle; davacı delillerini taraflarına tebliğini talep ettikleri, sigorta şirketine başvuru olmadan davanın açıldığı, kusur yönünden İstanbul Adli Tıp Kurumundan rapor alınmasını, davacının zararı ispatlaması gerektiği, gerçek zararın talep edilebileceği, hasar yönünden hasar bedelinin fahiş talep edildiğini beyanla, davanın reddini talep etmiştir.
 
@@ -60,6 +64,8 @@ Davalı vekilinin İzmir 5. Asliye Ticaret Mahkemesi'nin 05/03/2019 tarihli, 201
 
 ## İstanbul BAM 45. HD 2022/464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755845200)
+
 Dosya içerisinde davacıya ait aracın zorunlu mali sorumluluk sigortasına ilişkin poliçe mevcut değildir. Zorunlu mali sorumluluk sigortası teminat limitinin aşılması durumunda ihtiyari mali mesuliyet sigorta poliçesine başvurabilir. İMMS , motorlu araç işleteninin ,bu aracın işletilmesinden dolayı KTK ve Genel hükümlere göre oluşan ve ZMMS limiti üzerinde kalan hukuki sorumluluğunu sigorta poliçesinde yazılı azami hadlere kadar sigorta güvencesi altına alan bir sigorta sözleşmesidir. İİMS kapsamının başlangıç noktası , ZMMS limitinin aşan kısımdır. Bu durumda Mahkemece öncelikle aracın kaza tarihi itibariyle zorunlu mali sorumluluk sigortası poliçesinin (ödemenin ... Sigorta A.Ş.
 Tarafından yapıldığı belirtilmekle ) örneği getirtilmeli ve ZMSS ve İMSS poliçe limitleri dahilinde, davalı sigorta şirketinin sorumluluk miktarları belirlenmeli, gerektiğinde KTK.’nun 96. maddesi uyarınca bilirkişiye proporsiyon (garame) hesabı yaptırılarak, ZMMS poliçesi teminat altına alınan miktar belirlendikten sonra davalının İMSS poliçesinden sorumlu olduğu miktarlar belirlenip, ZMMS yi, aşan tutar için davalıya rücu edebileceği gözetilerek, sonucuna göre bir karar verilmesi gerekirken, bu hususun hiç tartışılmadığı, bu yönüyle kararın eksik inceleme dayalı olduğu anlaşılmaktadır. Kusur oranına itirazlar yönünden yapılan inceleme: Haksız fiil sorumluluğu için, kural olarak failin kusuruna ihtiyaç vardır. Fakat bu kural, adaleti ve toplumsal düşünceleri her zaman tatmin etmemektedir. Sorumluluk, için mutlaka kusurun aranması bazı hâllerde modern tekniğin ve makineleşmenin icaplarına yabancı düşmektedir. Bu sebeple hukukun, esas prensibi olan kusur sorumluluğu yer yer zayıflamış hatta bazı hâllerde tamamen ortadan kalkarak yerini kusursuz sorumluluğa terk etmiştir. Tarihsel gelişim süreci içerisinde kusur sorumluluğundan kusursuz sorumluluğa kadar uzayan bir yol izlenmiştir.
 Sorumluluk hukukunda; kusura dayanan sorumluluk için genel bir kural bulunduğu hâlde, kusura dayanmayan sorumluluk hâlleri sınırlı bir şekilde düzenlenmiştir. Kusur sorumluluğunda bir zararı başkasına tazmin ettirmek, ancak zarar onun kusurlu bir fiilinden doğmuş ise mümkündür.
@@ -69,6 +75,8 @@ Sorumluluk hukukunda; kusura dayanan sorumluluk için genel bir kural bulunduğu
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ve davalılar tarafın istinaf başvurusunun KABULÜNE, 2-İstanbul 15. Asliye Ticaret Mahkemesi'nin, 2021/569 Esas, 2021/962 Karar sayılı ve 01/12/2021 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744237900)
 
 Davanın Kabulü ile; a)65.946,89 TL destekten yoksun kalma tazminatının temerrüt tarihi olan 11/11/2011 tarihinden itibaren işleyecek avans faizi ile davalıdan alınarak davacı ...'e verilmesine, b)7.864,52 TL destekten yoksun kalma tazminatının temerrüt tarihi olan 11/11/2011 tarihinden itibaren işleyecek avans faizi ile davalıdan alınarak davacı ...'e verilmesine karar verilmiş, verilen karara karşı davalı ... vekili tarafından yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. Davalı ... vekilinin istinaf başvuru sebepleri;
 Davanın 2 yıllık zamanaşımı süresi geçtikten sonra açıldığı, zamanaşımı itirazlarının kabul edilmemesinin hukuka aykırı olduğu, dava konusu kaza sonucu meydana gelen zararın sigorta teminatı kapsamında olmadığı, bahsi geçen sigortanın kapsamına giren bir kazadan söz edilebilmesi için ilgili kazanın karayolunda en az bir aracın karışarak ölüm, yaralama ve maddi zararla sonuçlanması gerektiği, somut olayda ise dava konusu kazanın, işyeri sınırlarına dahil olan bir şantiye bölgesinde gerçekleştiği, bu nedenle kazanın meydana geldiği alanın karayolu olmaması hasebiyle Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası kapsamında olmadığından davalı ... şirketinin sorumlu tutulamayacağı, bu nedenle verilen hükmün hukuka aykırı olduğu, kazanın meydana gelmesini kaçınılmaz kılan dava dışı işveren iken söz konusu kazadan müvekkili sigorta şirketi tarafından sigortalanan aracın sürücüsünün %100 kusurlu olduğu belirtilerek müvekkili şirketin sorumlu tutulmasının hukuka ve hakkaniyete aykırı olduğu, kusur oranlarının yeniden belirlenerek karar verilmesi gerektiği, daire farklı görüşte ise kabul anlamına gelmemekle beraber kazanın meydana gelmesinde asli kusurlu olmasa da müterafik kusuru
@@ -82,6 +90,8 @@ HÜKÜM/ Gerekçe uyarınca, 1/İstanbul 2. Asliye Ticaret Mahkemesi'nin 10/12/2
 
 ## İstanbul BAM 12. HD 2022/327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748613600)
+
 Dava, tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesine dayalı maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -94,6 +104,8 @@ Somut olayda; davacının hamileliğinin takibini yapan dava dışı sigortalı 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734095400)
 
 Davalı ... Şirketi vekili tarafından verilen 24/12/2015 tarihli dilekçe ile, sigorta genel şartları uyarınca davacıların destekten yoksun kalma tazminatı istemlerinin davalı şirket yönünden teminat dışında kaldığının belirtildiği, bu nedenle davanın reddinin istendiği görülmüştür.
 
@@ -113,6 +125,8 @@ Davaya konu trafik kazası, 30/07/2015 tarihinde davacıların murisi ...'ın ..
 
 ## İstanbul BAM 8. HD 2022/267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732181000)
+
 Davacının sigortalısına ödeme yaptıktan sonra TTK'nın 1472. maddesi hükmüne göre sigortalısının haklarına halef olarak dava açtığı, davanın sözleşmeden değil haksız fiilden kaynaklandığı bu nedenle eldeki davaya bakma görevinin Asliye Hukuk Mahkemesi'ne ait olduğu görüşünden hareketle; -davacının davasının HMK'nın 114/1-c maddesi kapsamında mahkememizin görevli olmaması sebebiyle HMK'nın 115/2 maddesi gereğince usulden reddine, -HMK' nın 20. maddesi gereğince gerekçeli kararın tüm taraflara tebliği ile kararın kesinleşmesinden itibaren yasal iki haftalık süre içinde talep edilmesi halinde dava dosyasının görevli Bakırköy Nöbetçi Asliye Hukuk Mahkemesi'ne gönderilmesine, - belirtilen iki haftalık süre içinde talepte bulunulmaması veya süresinden sonra talepte bulunulması halinde mahkememizce davanın açılmamış sayılmasına karar (ek karar) verileceğinin taraflarca bilinmesine karar verilmiş, karara karşı yasal süresi içerisinde davacı ... Sigorta A.Ş vekili tarafından istinaf kanun yoluna başvurulmuştur. Davacı vekilinin istinaf nedenleri:
 Halefiyete dayalı olarak açılan davalarda halef olunan ile davalı arasındaki ilişkinin niteliğini mahkemenin görevinin belirleyeceğini, somut olayda halef olunanın ve davalı sigortacının tacir olduğu, ayrıca davalılar arasında zorunlu trafik sigortacısının da bulunduğu, zorunlu sigortaların TTK 'da düzenlenmiş olması nedeni ile 6102 sayılı TTK'nın 4. maddesi kapsamında ticari dava olduğu, bu nedenle de görevsizlik kararının hatalı olduğu, hususlarına ilişkindir. İstinaf edenin sıfatı, istinaf nedenleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme neticesinde; Görülmekte olan dava; trafik kazasından kaynaklanan araç hasar bedelini sigortalısına ödeyen kasko sigortacısının; zarar sorumlusu araç işleteni, sürücüsü ve ZMM sigortacısı aleyhine, ödediği miktarın rücuen tahsili için başlattığı icra takibine itirazın iptali istemine ilişkindir. TTK'nın 1472.maddesinde düzenlenen halefiyet, yasal, sınırlı ve cüz’î halefiyet niteliğindedir.
 
@@ -121,6 +135,8 @@ Halefiyete dayalı olarak açılan davalarda halef olunan ile davalı arasındak
 HÜKÜM: Gerekçe uyarınca; 1-)İstinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesinin kararının HMK'nın 353/1-a/3. maddesi hükmü uyarınca kaldırılmasına …
 
 ## İzmir BAM 11. HD 2022/261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727844200)
 
 Davalı ... Sigorta A.Ş. vekili, hasarın belirlenmesi için ekspertiz çalışması yapılmasının davacı tarafından engellendiğini, aracın incelenmesine izin verilmediğini, kusur oranı için ...'dan rapor alınması gerektiğini, tespit raporunda onarım bedeli, işçilik beledinin yüksek hesaplandığını, tedarik parça iskontosunun uygulanmadığını savunarak davanın reddini istemiştir.
 
@@ -141,12 +157,16 @@ Davalı ... A.Ş. vekilinin istinaf başvurusunun KISMEN KABULÜ ile İzmir 1. A
 
 ## İstanbul BAM 8. HD 2022/69 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726262400)
+
 Sigorta A.Ş.tarafından düzenlendiği anlaşılan ve Fesih Zeyili-Vade Ortası Müşteri İsteği İle Noterden Satışlı (iade) başlığı taşıyan ...nolu poliçe gereğince aracın öncesinde de trafik sigortalı olduğu, önceki poliçenin aracın noter kanalı ile satıldığından bahisle ... Sigorta A.Ş.tarafından düzenlenen 06/09/2013 tarihli zeyilname ile poliçenin iptal edildiği, zeyilnamede feshin başlangıç tarihinin 30/08/2013 olarak belirtildiği anlaşılmaktadır. Zeyilnameye göre, sigorta poliçesinin fesih başlangıcının 30/08/2013 olduğu kabul edilse dahi, .. Sigorta A.Ş'nin sorumluluğu bu tarihten itibaren onbeş gün süre ile devam edecektir. Kaldı ki, zeyilnamenin düzenlenme tarihi 06/09/2013 olup, sigorta şirketinin tek taraflı olarak zeyilnamenin başlangıç tarihini 30/08/2013 olarak değiştirmesi, onbeş günlük sorumluluk süresinin başlangıcının 06/09/2013 olması durumunu değiştirmeyecektir. Zeyilname ile poliçenin feshine dair sigortacının fesih bildirimi esasen 06/09/2013 tarihidir. 2918 sayılı KTK'nın 94.maddesi gereğince; ...
 Sigorta A.Ş.nezdinde düzenlenen poliçe, 06/09/2013 tarihinden itibaren onbeş gün süre sonrasına kadar geçerli olacağına; bir an için fesih başlangıcının 30/08/2013 olduğu kabul edilse bile kazanın bu tarihten itibaren başlayacak onbeş günlük süre içerisinde gerçekleşmiş bulunmasına göre, davalı sigorta şirketinin yasal sorumluluk süresi henüz dolmadan meydana gelen kaza nedeniyle sorumlu tutulmasında ve yazılı biçim ve şekilde davalı ... Sigorta A.Ş 'ne yönelik davanın kabulüne karar verilmesinde, herhangi bir isabetsizlik tespit edilemediğinden davalı sigorta şirketi vekilinin istinaf başvurusunun HMK.m.353/1-b/1 hükmü uyarınca esastan reddi gerektiği sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir.
 
 HÜKÜM: Gerekçe uyarınca; 1-Yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı ... Sigorta A.Ş vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2022/53 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808187600)
 
 Davacı vekili dava dilekçesinde;
 25/01/2017 günü sürücü ...’ün sevk ve idaresindeki ... plakalı aracı ile davacı sürücü ...’ın sevk ve idaresindeki ... plakalı araca arkadan çarpması sonucu kaza meydana geldiğini, bu kazada davacı sürücünün yaralandığını, kazanın oluşumunda araçların kaza yerinden ayrılmaları nedeniyle kusur verme hususunda herhangi bir kanaat oluşmadığının ifade edildiğini, Tatvan Cumhuriyet Başsavcılığının 2017/623 Soruşturma numaralı dosyasında kazaya ilişkin olarak trafik görevlilerince ek kaza raporu tanzim edildiğini, bu rapora göre sürücü ... ile davacı sürücü ...’ın 2918 SK’nın 52/b. mad. kuralını ihlal ettiklerinin belirtildiğini, davacının kaza sonrası geçici iş gücü kaybı yaşadığı gibi, kalıcı olarak da maluliyet yaşadığını, davacının 1961 doğumlu olup, kaza tarihinde asgari ücretle çalışmakta olduğunu, yargılama sonucunda hesaplanacak olan geçici ve kalıcı iş göremezlik tazminatının buna göre hesaplanmasını, fazlaya dair talep ve dava hakları saklı kalmak kaydı ile şimdilik geçici iş göremezlik tazminatı için 600,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini, yine kalıcı iş göremezlik tazminatının maddi tazminat değerinin tam ve
@@ -172,6 +192,8 @@ Gerek diğer kurumlar ile Yargıtay Daireleri arasında tazminat hesabında birl
 KTK’nın 90. maddesindeki “Bu Kanun çerçevesinde hazırlanan genel şartlarda öngörülen usul ve esaslara tabidir.” bölümündeki “Bu Kanun çerçevesinde hazırlanan genel şartlarda” ibaresinin Anayasa’ya aykırı olduğu gerekçesiyle iptaline karar verilmekle; zarar hesaplanmasında ZMMS Genel Şartları ekindeki cetvellerin kullanılması mümkün olmadığından ve %1,8 teknik faiz bu cetvellerle getirildiğinden, artık uygulanması mümkün değildir. Bu nedenle aktüer raporunda %1,8 teknik faiz tatbik edilmesi doğru görülmemiş ise de, istinaf sebepleri ile bağlı olarak inceleme yapıldığından ve davacının sürekli iş göremezlik ödeneği hakkında istinaf talebinde bulunmadığından bu husus eleştirilmekle yetinilmiştir.
 
 ## Bursa BAM 13. HD 2022/45 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816848100)
 
 Davalı vekili cevap dilekçesinde, müvekkilinin rent a car işi yaptığını, Sude Rent A Car isimli araç kiralama firması olduğunu, işyerinin müvekkilinin verdiği vekalete istinaden eşi ... tarafından işletildiğini, aracın kiraya verildiği ...'in karıştığı kaza sonucu olay yerini terk etmesi nedeniyle verdiği zarardan işleten sıfatıyla müvekkilinin sorumlu tutulmaması gerektiğini davanın reddine karar verilmesini talep etmiştir.
 

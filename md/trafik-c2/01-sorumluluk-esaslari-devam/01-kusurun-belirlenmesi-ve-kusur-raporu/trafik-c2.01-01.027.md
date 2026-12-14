@@ -92,6 +92,8 @@ Davaya konu trafik kazasının oluşumunda, davalı sürücünün .. maddesi kap
 
 ## Ankara BAM 26. HD 2026/868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209948400)
+
 Davacı vekili, 06.06.2022 tarihinde davalıların sürücüsü ve işleteni olduğu araçlar ile davacıya ait aracın karıştığı zincirleme trafik kazası meydana geldiğini ve davacıya ait aracın hasar gördüğünü, kazanın meydana gelmesinde her iki sürücüsünün kusurlu olduğunun belirtildiğini, davacı şirkete ait araç sürücüsünün kusuru bulunmadığını, ekspertiz incelemesinde araçta 108.124,00 TL değer kaybı meydana geldiğinin belirlendiğini, davalıların zarardan sorumlu olduğunu, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek davacının aracında meydana gelen değer kaybı nedeniyle sonradan artırılmak üzere 108.124,00 TL’nin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalı ... vekili, davaya bakmaya asliye hukuk mahkemesinin görevli olduğunu, dava konusu taleplerin zamanaşımına uğradığını, dava konusu olayda iki kaza gerçekleştiğini, ikinci kazada davacıya ait araç sürücüsünün kusuru bulunmadığını, incelenmesi gereken iki kaza bulunduğunu, sigorta hasar dosyalarının temini ve ödeme bulunup bulunmadığının araştırılması gerektiğini belirterek davanın reddini savunmuştur.
@@ -108,6 +110,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 üste meydana gelen iki trafik kazası nedeni ile oluşan hasardan aracın ilk ve ikinci kazada ne oranda hasar aldığı tespit edilemediğinden her iki sürücünün eşit oranda sorumlu olacaklarının belirtildiği, kusur durumunun kaza tespit tutanağı, toplanan deliller ve kazanın meydana geliş şekline uygun olarak belirlendiği ve hükme esas alınmasında isabetsizlik bulunmadığı, gerekçeli, denetime ve hüküm vermeye elverişli bilirkişi raporunda davacıya ait 2015 model ... marka araçta Yargıtay uygulamalarına uygun olarak piyasa koşullarına göre yapılan hesaplamaya göre belirlenen değer kaybı esas alınarak 100.000,00 TL değer kaybı bedelinin tahsiline karar verilmiş olmasında hukuka aykırılık bulunmadığı, hükmün 1 numaralı bendinde hüküm altına alınan tazminat tutarının "100.000,00 TL" yerine "100.00,00 TL" şeklinde yazılmış olmasının mahallinde düzeltilebilecek maddi hata niteliğinde olduğu anlaşılmıştır.
 
 ## Ankara BAM 26. HD 2026/866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209944800)
 
 Davacı vekili, 20.04.2023 tarihinde davalıların sürücüsü, işleteni ve zorunlu mali sorumluluk sigortacısı olduğu ... plakalı araç ile davacının idaresindeki motosiklete çarpması sonucu meydana gelen lazada davacının yaralandığını, kaza tespit tutanağındaki kusur durumunun olayın oluş şekline uygun olmadığını, davacının kusursuz olduğunun ortaya çıkacağını, davalı sigorta şirketine başvuru ve arabuluculuk aşamasından sonuç alınamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL sürekli iş göremezlik tazminatı olmak üzere 200,00 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, 50.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile davalı ...’dan tahsiline karar verilmesini istemiştir.
 
@@ -129,6 +133,8 @@ manevra ile yolun sağına dönüş yapan otomobil ile dengesini kaybederek çar
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209944400)
 
 Davacı vekili, 11.11.2021 tarihinde davalıların sürücüsü ve işleteni olduğu ... plakalı araç ile davacı şirkete ait ... plakalı aracın karıştığı trafik kazası sonucunda davacıya ait aracın hasar gördüğünü, kazanın meydana gelmesinde davalı sürücünün kusurlu olup davacıya ait araç sürücüsünün kusursuz olduğunu, davacıya ait araçta 51.315,17 TL hasar meydana geldiğinin eksper raporu ile belirlendiğini ve sigorta şirketi tarafından hasar bedeline ilişkin ödeme yapıldığını, ancak değer kaybı taleplerinin teminat limitinin dolması nedeniyle Sigorta Tahkim Komisyonu kararıyla reddedildiğini, davalıların araç değer kaybından sorumlu olduğunu, davanın belirsiz alacak davası olarak açıldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL değer kaybı bedelinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan alınarak davacıya ödenmesine karar verilmesini istemiş, yargılama sırasında talebini 30.000,00 TL olarak artırmıştır.
 
@@ -171,6 +177,8 @@ Tarafından ZMMS poliçesi ile sigortalanan ... plakalı aracın, önünde aynı
 Davalılar.... ile ... Şirketi vekili ve davalı .... Şirketi vekilinin istinaf itirazlarının KISMEN KABULÜ ile, İzmir 2. Asliye Ticaret Mahkemesi'nin 2022/456 Esas ve 2023/18 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince ORTADAN KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209943800)
 
 Davalı vekili, davadan önce davacının eksik evrak ile davalı ... başvuruda bulunduğunu, kaza sırasında kask takmayan davacının müterafik kusurunun ve hatır taşımasının bulunup bulunmadığının araştırılması gerektiğini, tescilsiz araçların neden olduğu kazalardan dolayı davalı ...'nın sorumluluğunun bulunmadığını, geçici iş göremezlik ve bakıcı giderlerinden de sorumluluğun söz konusu olmadığını, davalının temerrüdü söz konusu olmadığından temerrüt tarihinden itibaren ticari faiz talep edilmesinin de haksız olduğunu belirterek davanın reddini savunmuştur.
 

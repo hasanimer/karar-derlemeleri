@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2009/7052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868811300)
+
 Davacı vekili dava dilekçesinde, davalıların malik, sürücü ve zorunlu mali sorumluluk sigortacısı oldukları aracın, müvekkilinin sevk ve idaresindeki araca tam kusurlu çarparak yaralanmasına neden olduğunu belirterek, fazlaya ilişkin haklar saklı kalmak üzere, iş gücü kaybından dolayı 7.000.00 YTL maddi tazminat ile 50.000.00 YTL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan (sigorta şirketi poliçe limiti ile sorumlu olmak üzere) müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, yargılama sırasında verdiği ıslah dilekçesi ile maddi tazminat talebini toplam 44.790.76 YTL’na yükseltmiştir.
 
 Davalı ... Nak.
@@ -42,6 +44,8 @@ tümcesinin yazılmasına ve hükmün düzeltilmiş bu şekli ile ONANMASINA ve 
 
 ## Yargıtay 17. HD 2009/5838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868064500)
+
 Davacı vekili dava dilekçesinde, davalıların işleteni, sürücüsü ve sigortacısı oldukları aracın müvekkili şirkete kasko sigortalı araçta hasara neden olduğunu ve hasar bedelinin sigortalılarına ödendiğini açıklayarak, kusura isabet eden 2.561,40.TL'nın ödeme tarihinden itibaren reeskont faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 23.11.2007 tarihli ıslah dilekçesi ile taleplerini 5.122,80.TL'na yükseltiklerini bildirmiştir.
 
 Davalı ... vekili, davanın reddini istemiş ve ıslah tarihi itibariyle zamanaşımı itirazında bulunmuş, davalı ...’da davanın reddini istemiştir.
@@ -57,6 +61,8 @@ Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın k
 SONUÇ:Yukarıdaki bentlerde açıklanan nedenlerle, davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/3103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868942200)
 
 Davacı vekili dava dilekçesinde, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu araçta yolcu olan müvekkilinin meydana gelen kaza sonucunda yaralandığının ileri sürerek, 1.000,00 YTL maddi ve 10.000,00 YTL manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiş, ıslah dilekçesi ile maddi tazminat talebini 8.637,00 YTL olarak ıslah etmiştir.
 
@@ -76,6 +82,8 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... vekili v
 
 ## Yargıtay 17. HD 2009/1872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870497500)
+
 Davacılar vekili dava dilekçesiyle, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacılar için 100‘er YTL den toplam 500 YTL destekten yoksun kalma tazminatı ile davacı eş ... için 16.000 YTL, diğer davacılar için 8.500’er YTL manevi tazminatın, kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen (davalı ... şirketinden sigorta poliçesi limiti ile sınırlı olarak ) tahsiline karar verilmesini talep etmiştir.Davacılar vekili ıslah ile maddi tazminat talebi miktarı toplamını bilirkişi raporu doğrultusunda ... için 3.430 YTL, ... için 698 YTL ye yükseltmiştir.
 
 Davalı ... şirketi vekili cevap dilekçesiyle, sorumluluklarının kusur oranında poliçe limiti ile sınırlı olduğunu, temerrüde düşürülmediklerini belirterek, davanın reddini savunmuştur.
@@ -94,6 +102,8 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... şirketi
 
 ## Yargıtay 17. HD 2009/1366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870264300)
+
 Davacının temyizi faiz başlangıç tarihine ilişkindir. Trafik kazaları haksız fiil niteliğinde olup tazminat borcu haksız fiil tarihinde muaccel olur. Başka bir ifade ile haksız fiillerde borcun muaccel hale gelmesi ihtarı gerektirmez. Bu durumda davacı tarafın ıslah yolu ile talep ettiği tazminata da talep ettiği gibi kaza tarihinden itibaren faiz yürütülmesi gerekir. Keza davacının ıslahtan önce talep ettiği tazminata da talebine itibar edilerek kaza tarihinden itibaren faiz yürütülmesi gerektiği halde yazılı biçimde hüküm kurulması doğru değildir." gerekçesi ile karar bozulmuş ise de, bu gerekçe usul ve yasaya uygun olmadığından bozma ilamınından çıkartılmasına, yerine aşağıdaki bozma sebebinin yazılmasına karar vermek gerekmiştir.
 
 …
@@ -101,6 +111,8 @@ Davacının temyizi faiz başlangıç tarihine ilişkindir. Trafik kazaları hak
 SONUÇ:Davalı ... A.Ş vekilinin karar düzeltme talebinin kabulü ile Dairenin 22.9.2008 gün 2008/2484-4216 sayılı bozma ilamının 1 nolu bendinin ilamından çıkarılmasına, yerel mahkemenin 7.2.2008 gün 2006/313-2008/13 sayılı hükmünün yukarıda açıklanan nedenlerle 1 nolu bendi uyarınca ve Dairenin yukarıda tarih ve nosu belirtilen önceki bozma ilamının 2 nolu bendi gereğince BOZULMASINA ve peşin alınan karar düzeltme harcının davalı ... A.Ş'ye geri verilmesine 12.3.2009 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2008/3518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876536900)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta, meydana gelen 7.561.95 YTL hasar bedelinin sigortalıya ödendiğini, davalı sürücünün olayda %75 oranında kusurlu bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik kaydıyla kusura isabet eden 5.671.46 YTL'nın davalı ... poliçe limitiyle sınırlı olmak üzere ödeme tarihinden işleyecek reeskont faizi ile davalılardan müşterek ve müteselsilen tahsilini talep etmiş; 10.11.2006 tarihli ıslah dilekçesi ile talebini 1.890.48 YTL artırarak 7.561.94 YTL'nın davalılardan tahsilini istemiştir.
 
@@ -119,6 +131,8 @@ Kaza 30.1.2004 tarihinde meydana gelmiş. 10.11.2006 tarihinde davacı taraf ıs
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükümün BOZULMASINA …
 
 ## Yargıtay 17. HD 2008/1892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870418900)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araca, davalıların maliki ve trafik sigortacısı olduğu aracın çarparak hasara neden olduğunu ileri sürerek, sigortalısına ödenen miktardan 1.668.75YTL'nin ödeme tarihinden işleyecek (avans) faiziyle birlikte davalılardan tahsilini talep etmiştir. Daha sonra bu miktarı ıslah ederek talebini 2.886.00YTL'ye çıkarmıştır.
 
@@ -220,6 +234,8 @@ Davacı vekili ile davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nı
 
 ## Adana BAM 3. HD 2026/1352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204799200)
+
 Davalı ... beyan dilekçesinde özetle; dava konusu kazanın meydana gelmesinde müvekkili ...'ın kusurunun bulunmadığını, kazanın davacının kusuru sonucu meydana geldiğini, davacının uğradığı maddi zararı kanıtlaması gerektiğini, bir maluliyet olmadığını, talep edilen manevi tazminat miktarlarının fahiş olup kabul etmediklerini beyanla davanın reddini talep etmiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kısmen kabulü ile; ıslaha karşı zaman aşımı itirazları da gözetilerek 6.454,00TL geçici iş göremezlik ve 28.881,00TL sürekli iş göremezlik tazminatı toplamı 35.335,00TL tazminatın sigorta şirketi yönünden poliçe limiti ile sınırlı olmak kaydıyla ve dava tarihinden itibaren, davalı ... yönünden kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin istemin reddine, 30.000,00TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsili ile davacıya verilmesine karar verildiği görüldü.
@@ -240,6 +256,8 @@ Davalı ... A.Ş. cevap dilekçesinde özetle; dava konusu trafik kazasının me
 27/10/2021 tarihinden işleyecek avans faiziyle davalı yandan tahsiline, fazlaya ilişkin istemin reddine yönelik verilen kararında Dairemizce bir isabetsizlik bulunmamıştır.
 
 ## İzmir BAM 4. HD 2026/1159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208372300)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın müvekkili şirkete ait araç ile ilgili ZMMS düzenleyen.... şirketine dava açılmadan önce başvurması gerektiğini, bu itibarla dava şartı yokluğu nedeniyle davanın reddine aksi halde davanın sözü edilen sigorta şirketine ihbarını talep ettiğini, eldeki davanın belirsiz alacak davası olarak nitelendirilemeyeceği ve bu şekilde dava açmasında hukuki yararın bulunmadığını, kazanın meydana geliş şekline göre .... plakalı aracın müvekkili şirkete ait araca arkadan çarptığı ve dolayısıyla asıl kusurlu olanın davacıya ait araç sürücüsünün olduğunu bildirerek davanın reddini savunmuştur.
 

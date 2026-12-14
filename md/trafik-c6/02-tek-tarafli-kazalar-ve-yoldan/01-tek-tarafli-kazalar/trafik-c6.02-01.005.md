@@ -53,6 +53,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 9. HD 2026/393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195765800)
+
 Maddesinde ise ;"Üye sigorta şirketleri, Merkez tarafından, hatalı olarak gönderildiği tespit edilen bilgileri gecikmeksizin düzeltmek ve düzeltme kayıtlarını en çok bir günlük gecikmeyle Merkeze iletmek zorundadır." düzenlemesi bulunmaktadır.Somut uyuşmazlıkta davacıya ait araçtaki hasarın davalı tarafça Sigorta Bilgi ve Gözetim Merkezine geç bildirilmiş olması nedeniyle aracı satın alırken hasarsız olarak aldığından değer kaybı talep edildiği anlaşılmıştır.Mahkemece hükme esas bilirkişi raporunda; ... plakalı motosikletin ilk olarak 28.02.2017 tarihinde dava dışı ... adına tescil edildiği ve bu kişinin 30.01.2018 tarihinde tek taraflı kazaya karıştığı, azayı kapsayan dönemde davalıya ... Poliçesi ile sigortalı olup sigortalısıyla anlaşmaları ve ibraname karşılığında 22.03.2018 tarihinde 25.000,00 TL hasar tazminat ödemesi yapıldığı, kaza hasar kayıtlarının 07.01.2021 tarihinde güncellendiği, davacının ... plakalı motosikletini 28.09.2018 tarihinde satın aldığında Tramer kayıtlarında hasar kaydının olmadığı tespit edilmiştir.
 Ancak raporda yargıtay içtihatlarına uygun fark yöntemine göre değer kaybı hesaplanmış ise de aracın değeri belirlenirken hangi emsallerin alındığı ve özellikleri açıklanmadan ve davacının aracı satın alırken hasarlı olup olmadığının yani gizli ayıp olup olmadığı yönünde tespit yapılmadan yapılan hesaplamanın hükme esas alınması doğru olmamıştır. Bu durumda mahkemece ek rapor alınarak sonucuna göre karar verilmesi gerekir.Ayrıca yargılama sırasında davalı tarafından davanın davacıya aracı satan kişi ile daha önceki maliklerine ihbarı talep edilmiş olmasına rağmen İlk Derece Mahkemesince bu talep hakkında herhangi bir karar verilmemiş, davalıya ilgili kişilere davayı ihbar etme imkanı tanınmamıştır.
 
@@ -61,6 +63,8 @@ Ancak raporda yargıtay içtihatlarına uygun fark yöntemine göre değer kayb�
 Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2026/358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204413100)
 
 Davalı vekili cevap dilekçesinde, davanın reddini savunmuştur.
 
@@ -71,6 +75,8 @@ Davalı vekili cevap dilekçesinde, davanın reddini savunmuştur.
 Somut olayda davacılar tek taraflı kazada cismani zarar nedeniyle yolcu olarak bulundukları minibüsün zorunlu trafik sigortacısı ve zorunlu karayolu taşımacılık sigortacısına karşı maddi tazminat davası açmıştır. Davacıların zorunlu karayolu taşımacılık sigortacısına başvurabilmesi için aracın ticari taşıması olması gerekir. Somut olayda ceza dosyasındaki beyanlardan, kaza yapan aracın sürücüsü dahil tüm yolcuların akraba olduğu, araçta gezme ve ziyaret amaçlı seyahat ettikleri, ücretli yolcu olmadıkları anlaşılmaktadır. Bu durumda, yukarıda açıklanan düzenlemeler çerçevesinde değerlendirme yapıldığında aracın zorunlu karayolu taşımacılık sigortacısı davalı ... ... AŞ yönünden davanın reddine karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi isabetli olmamıştır." şeklinde karar verilmiştir.
 
 ## İstanbul BAM 13. HD 2026/213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196764000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 08/11/2022 tarih ve 2021/379 Esas - 2022/740 Karar sayılı kararında; "Tüm dosya kapsamına göre ; davanın, nakliyat abonman sigorta poliçesine dayalı rücuen tazminata ilişkin icra takibine yapılan itirazın iptali istemine ilişkin olduğu, taraflar arasındaki ihtilafın davalının rücuen tazminat istemine konu edilen taşıma işinde taşıyıcı olup olmadığı, davalının tazmin yönünden sorumluluğunun bulunup bulunmadığı noktasında toplandığı, davalı ile dava dışı sigortalı şirket arasında düzenlenen herhangi bir taşıma senedi olmadığı,TTK'nın 856/2.
 
@@ -87,6 +93,8 @@ davacının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının 6
 Davacının istinaf başvurusunun KABULÜ ile;İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 08/11/2022 tarih ve 2021/379 Esas ve 2022/740 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2025/1857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172007500)
 
 Davalı .... Nak.
 
@@ -110,6 +118,8 @@ Mahkemece yapılan yargılama sonunda; "...Olay tarihinde yürürlükte bulunan 
 İncelenen kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b,1.maddesi gereğince ESASTAN REDDİNE.
 
 ## Ankara BAM 26. HD 2025/1598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186833300)
 
 Davacı vekili, 11.01.2022 tarihinde, davalı sigorta şirketine ihtiyari mali mesuliyet sigorta poliçesi ile sigortalı, ...
 
@@ -135,6 +145,8 @@ Davacı vekili, davalı ... Turizm vekili ve ... Sigorta Anonim Şirketi vekilin
 
 ## İstanbul BAM 8. HD 2025/1588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175076700)
+
 Davacı vekili dava dilekçesinde özetle; Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası bulunmayan ... plaka sayılı otobüsün, dava dışı sürücü ...'in uyuyakalması ve bunun sonucunda direksiyon hakimiyetini yitirmesi neticesinde 15/10/2008 tarihinde meydana gelen tek taraflı trafik kazasında sigortasız araçta yolcu olarak bulunan müvekkili ...'in yaralanarak bacağının koptuğunu, ...
 
 …
@@ -148,6 +160,8 @@ Bölge Müdürlüğü cevabi yazısından da anlaşılacağı üzere, kazaya seb
 1/İstanbul 14. Asliye Ticaret Mahkemesi'nin 24/06/2025 tarih ve 2022/484 Esas - 2025/503 Karar sayılı kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2025/1409 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157631300)
 
 Davacı vekili dava dilekçesinde; 27.04.2024 günü Aytur Turizm Taşımacılık Tic. Ltd. Şti.'ne ait, davalı ...'ın sevk ve idaresindeki ... plakalı yarım otobüsün devrilmesi sonucunda otobüsün içerisinde bulunan 13 yolcunun yaralandığını, kazada aracın içerisinde bulunan davacının yüzünde sabit eser sayılacak yaralar oluştuğunu, Pamukova CBS 2024/306 Soruşturma numaralı dosyasına alınan bilirkişi raporunda sürücü ...'ın asli kusurlu, davalı Aytur Turizm ...
 
@@ -171,6 +185,8 @@ Davalı . . A.Ş. vekili cevap dilekçesinde özetle; davacının belirsiz alaca
 
 ## Erzurum BAM 3. HD 2025/1349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187139300)
+
 Davalı taraf cevap dilekçesi sunmamıştır.
 
 …
@@ -183,6 +199,8 @@ Yukarıda yapılan açıklamalar ışığında somut olay değerlendirildiğinde
 
 ## Sakarya BAM 3. HD 2025/1336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157597300)
+
 Davalı Doğa Sigorta vekili cevap dilekçesinde; KTK 97 uyarınca sigorta şirketine kanunda belirtilen evraklar ile müracaat edilmediğini, kazazedenin zorunlu koltuk ferdi kaza sigortası genel şartları uyarınca belirlenmiş maluliyet raporunun dosyaya sunulmadığını, davalı şirketin gerekli araştırmayı yapmasının kasten engellendiğini, kusur tespiti için dosyanın ATK Trafik İhtisas Dairesi’ne gönderilmesini, davacının güncel maluliyet durumunun tespiti için Zorunlu Koltuk Ferdi Kaza Sigorta Poliçesi Yönetmelik hükümlerine uygun olarak sağlık kurulu raporunun alınmasını, tedavi gideri taleplerinin reddini, kusurun ve maluliyet oranının tespiti halinde, alanında uzman bilirkişilerce azami poliçe limitleri ve aktüeryal kurallar gözetilerek hesaplama yapılmasını, davalı şirket temerrüde düşmediğinden haksız faiz talebinin reddini, aksi takdirde dava tarihinden itibaren taraflar açısından yasal faiz uygulanmasını talep etmiştir.
 
 …
@@ -192,6 +210,8 @@ Dava, haksız eylemden kaynaklanan (trafik kazası) ölüm nedeni ile destekten 
 Davaya konu olayda, davacı ... ve davacılar desteği ... ...'un yolcu olarak bulunduğu şehirler arası yolcu otobüsünün karışmış olduğu tek taraflı trafik kazası nedeni ile yaralanmış/ vefat etmiş olduğu eldeki davanın, yaralanan davacı ve müteveffanın aile fertleri tarafından davacının içerisinde yolcu olarak bulunduğu otobüsün malikine, Genişletilmiş Kasko Filo Sigortacısı ve Zorunlu Koltuk Ferdi Sigortacısına karşı birlikte açıldığı anlaşılmaktadır.
 
 ## İzmir BAM 17. HD 2025/1284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163117600)
 
 Mahkemece yapılan açık yargılama sırasında 21.04.2025 tarihli ara kararda "...Davacılar vekili dava dilekçesi ve 07/04/2025 uyap tanzim tarihli dilekçesi ile, 20.10.2023 günü davacı ....'ın eşi ve diğer davacılar ... ve ....'ın annesi olan ... ...'ın, davalılardan ....'ın sevk ve idaresindeki ..... plakalı minibüse binmesiyle beraber .....'ın minibüsün kapısını kapatmadan, araç kapısı açık durumda uzun bir süre ilerlediğini ve aniden sola doğru sert manevra yapması neticesinde.......'ın minibüsten düştüğünü, düşme sonucu kafasını yere çarptığını ve hayatını kaybettiğini, davalı .....'ın bu eylemi nedeniyle Karşıyaka 6. Asliye Ceza Mahkemesinin 2023/782 E.
 
@@ -204,6 +224,8 @@ Bu açıklamalar uyarınca somut olayda; davacıların eşi ve annesi olan müte
 Karşıyaka Asliye Ticaret Mahkemesi'nin 2025/217 Esas sayılı dosyasında ihtiyati haciz talebinin kısmen kabulü yönünde verilen 21/04/2025 tarihli ARA KARARIN, dava dosyasının esası incelenmeksizin 6100 sayılı HMK’nın 355 ve 353/(1)-a-3 maddeleri gereğince RE'SEN KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2025/1264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171568600)
 
 Dava; davalı sigorta şirketi tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın tek taraflı trafik kazası yapması sonucunda araçta yolcu olarak bulunan davacının uğradığı cismani zarara bağlı 6098 sayılı TBK 54. maddesine dayalı olarak açılan maddi tazminat davasıdır.
 

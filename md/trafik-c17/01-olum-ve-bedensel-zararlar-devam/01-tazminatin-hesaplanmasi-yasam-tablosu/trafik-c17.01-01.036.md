@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2021/1661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695314800)
+
 Anayasa Mahkemesinin iptal kararından sonra sigorta şirketlerinin trafik kazalarından doğan tazminat sorumluluğuna öncelikle 2918 sayılı Karayolları Trafik Kanunu, Türk Borçlar Kanunu'nun haksız fiillere ilişkin hükümlerinin uygulanacağı, trafik sigortası kapsamındaki tazminatların belirlenmesinde artık trafik sigortası genel şartlarının belirleyici olmayacağı, genel şartların sadece Karayolları Trafik Kanunu ve Borçlar Kanunu'na aykırı olmayan hükümlerin uygulanabileceği, bu karardan sonra sigorta şirketlerinin sorumluluğunu azaltan genel şartların bir çok hükmünün uygulanamaz hale geldiği anlaşılmaktadır.Bu kapsamda açılan davalarda Borçlar Kanununun haksız fiile ilişkin hükümleri, Karayolları Trafik Kanunu hükümleri, genel şartların bunlara aykırı olmayan hükümleri ile Yargıtay'ın genel şartların yürürlüğe girmesinden önceki yerleşmiş içtihatları doğrultusunda uygulama yapılması gerekecektir.Yukarıdaki açıklamalar, incelenen dosyadaki tüm kayıt ve belgeler, yerel mahkemenin kabulü ve kararı, istinaf sebepleri ile resen incelenmesi ve değerlendirilmesi gereken kamu düzenine ilişkin hususlar birlikte incelenip değerlendirildiğinde;İlk derece mahkemesi kararının hükme esas aldığı
 bilirkişi raporu 14/05/2015 tarihli 29355 sayılı resmi gazetede yayınlanan ve 01/06/2015 tarihi itibarıyla yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca düzenlenmiş olup, az yukarıda açıklanan sebeplerle bu rapora dayanılarak istinafa konu kararın verilmesi yerinde olmamıştır. Bu suretle davacılar vekilinin bu hususa temas eden istinaf istemi yerindedir.2-)Dava, trafik kazası sonucunda meydana gelen ölüm olayına dayalı olarak açılmış destekten yoksun kalma maddi tazminatı isteğine ilişkin olup; talep konusu tazminatın belirlenmesi için temin edilen aktüer bilirkişi raporunda, muhtemel yaşam süresinin belirlenmesinde ve diğer hususlarda TRH 2010 tablosu ve 1.8 faiz yöntemine göre hesaplama yapıldığı, mahkemece de bu raporun hükme esas alındığı görülmüştür. Yargıtay 4. Hukuk Dairesinin 2021/1130 E.- 2021/2011 K.
 
@@ -33,6 +35,8 @@ Her ne kadar açıklanan içtihat değişikliği gereğince TRH 2010 Tablosunun 
 HÜKÜM : Gerekçe uyarınca,1-)Davacılar vekili tarafından yapılan istinaf başvurusunun kabulü ile İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 08/09/2020 tarih ve 2019/199 E. 2020/531 K. sayılı kararının HMK.nun 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686872500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -65,6 +69,8 @@ Bu durumda eldeki dosyada davalı sigorta şirketi tarafından tanzim edilen ZMM
 
 ## İstanbul BAM 40. HD 2021/1400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698365600)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
 2918 sayılı Karayolları Trafik Kanununun (KTK) 97'inci maddesi uyarınca; zarar görenin, zorunlu mali sorumluluk sigortasında öngörülen sınırlar içinde dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerekir. Sigorta kuruluşunun başvuru tarihinden itibaren en geç 15 gün içinde başvuruyu yazılı olarak cevaplamaması veya verilen cevabın talebi karşılamadığına ilişkin uyuşmazlık olması hâlinde, zarar gören dava açabilir veya 5684 sayılı Kanun çerçevesinde tahkime başvurabilir. Davalı sigorta şirketi tarafından gönderilen hasar dosyası içinde yer alan davacı vekiline atfen imzalı 29/06/2016 tarihli dilekçe de davacının trafik kazası nedeniyle uğradığı zararın ödenmesinin talep edildiği anlaşılmıştır. Bu itibarla 2918 sayılı KTK'nin 97'nci maddesinde öngörülen dava şartı niteliğindeki "sigorta kuruluşuna yazılı başvuruda bulunması" koşulunun gerçekleştiği anlaşılmaktadır. Bununla birlikte eksik belge ile başvurulması davacı aleyhine sonuç doğurmayacaktır. Bu itibarla, davalı vekilinin bu sebebe ilişkin istinaf nedeni yerinde görülmemiştir.
@@ -79,6 +85,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta AŞ v
 
 ## İstanbul BAM 40. HD 2021/1281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694095700)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -89,6 +97,8 @@ Somut olay yukarıda açıklanan yasal düzenlemeler ışığında değerlendiri
 HÜKÜM:Açıklanan Gerekçelerle: A- Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2021/1237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670322200)
 
 Dava, ölümlü trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -102,6 +112,8 @@ Sigorta A.Ş istinafı yönünden değerlendirme; Dosya kapsamından 12/04/2018 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun HMK'nın 352/1-b maddesi gereğince reddine, Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668723800)
 
 Dava yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -118,6 +130,8 @@ Buna göre zarara uğrayan, zarar doğuran eyleme razı olmuş veya kendisinin s
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668730200)
 
 Dava, ölümlü-yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -155,6 +169,8 @@ Sayılı 17/07/2020 tarihli kararı ile iptal edilmiş olması ve bu kapsamda si
 Davalı ...Ş. vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662933700)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

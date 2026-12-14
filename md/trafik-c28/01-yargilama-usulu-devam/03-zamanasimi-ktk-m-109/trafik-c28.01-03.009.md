@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2026/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201164500)
+
 Davalı vekili cevap dilekçesinde; belirsiz alacak davası şeklinde ikame edilen davanın usulden reddi gerektiğini, davacı tarafın dava dilekçesinin 2 numaralı maddesinde, taraflarına ait araçta meydana gelen ve talep konusu yaptıkları hasar bedelinin 79.331,40 TL, değer kaybının 10.465,00 TL ve 10 günlük de kazan kaybının olduğunu beyan ettiğini, miktarları da, İzmir 1. Sulh Hukuk Mahkemesi'nin 2022/....
 
 …
@@ -35,6 +37,8 @@ D.İş dosyası ile araçta meydana gelen hasar bedeli, değer kaybı ve kazanç
 
 ## İstanbul BAM 9. HD 2026/474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198517100)
+
 Asliye Ticaret Mahkemesi 2014/1114 E. sayılı davada da talep konusu protez bedeli olup alınan 14/06/2017 tarihli rapor ile tazminat tutarının belirli hale geldiğini, bu sebeplerle davanın belirsiz alacak davası olarak açılmasında hukuki yarar bulunmadığını, belirli alacak davası olarak ikame edilmesi gerektiğini, ıslah ile arttırılan taleplerin zamanaşımına uğradığını, protez bedelinin ............. ... poliçesi teminat kapsamında olmadığını, protez bedelinin karayolları trafik kanunu uyarınca ... sorumluluğunda olduğunu, maluliyetin tespitine esas alınan ATK raporunu kabul etmediklerini, Mahkeme tarafından kişinin maluliyetine ilişkin araştırma yapılmamış, protez ihtiyacının yalnızca karşı taraf vekilince sunulan evrak üzerinden değerlendirildiğini, kabul anlamına gelmemekle birlikte sigortalı aracın dava konusu kazanın meydana gelmesinde kusuru bulunmadığını, dosya kapsamında müterafik kusur araştırması yapılmasını talep ettiklerini, faize hatalı olarak hükmedildiğini, belirterek istinaf yasa yoluna başvurmuştur.
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. 13/09/2009 tarihinde dava dışı sürücü ... sevk ve idaresindeki... plakalı ticari yolcu taşımacılığı yapan otobüs ile direksiyon hakimiyetini kaybedip bariyerlere çarpması neticesinde tek taraflı meydana gelen trafik kazasında yolcu olan davacının yaralandığı, yaralanması nedeni ile protez giderinin tahsili için Ankara 11.Asliye Ticaret Mahkemesi 2014/1114 E. Sayılı dosyasında davalının Zorunlu Taşıma Sigortası Kapsamında açılan davada bakiye poliçe limiti üzerinden karar verildiği, eldeki davada o dosyada tespit edilen limitin üstünde kalan kısım için ... poliçesi tedavi gideri teminatından tahsili talep edilmiştir.
 
@@ -45,6 +49,8 @@ Kazaya ilişkin tutulan trafik kazası tespit tutanağında desteğin emniyet ke
 Sayılı dosyası ile davacının protez ihtiyacı olduğu tespit edilmiştir. Bu dosyadaki değerlendirmeler eldeki dosya tarafları için güçlü delil niteliğinde olduğundan mahkemece Ankara 11.Asliye Ticaret Mahkemesi 2014/1114 E. Sayılı dosyasındaki değerlendirme çerçevesinde karar verilmesinde isabetsizlik bulunmamaktadır. Dava tarihi itibariyle 2918 sayılı KTK'nın 97. maddesinde yapılan değişiklik yürürlükte olup, davacı vekilinin dava tarihinden önce davalı ... şirketine 07/10/2019 tarihinde başvurduğu ancak eksik belge verildiğinden işlem yapılamadığı, eksik belge ile müracaat yapılmış olsa dahi başvuru koşulunun yerine getirildiğinin kabulü ile başvuru tarihinden sonraki 8. işgününün sonu itibariyle 18/10/2019 tarihinde davalının temerrüde düşmüş olacağının gözetilerek karar verilmesi gerekirken gerekçesi açıklanmadan başvuru tarihinden çok önceki bir tarih olan 27/10/2014 tarihinden itibaren başlatılması doğru olmamıştır.
 
 ## İstanbul BAM 9. HD 2026/375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195584300)
 
 Buna göre, davacı işleten yönünden rücu hakkı kendi yükümlülüğünü tam olarak yerine getirdiği (hak sahiplerine ödemenin yapıldığı) tarihte doğmakta olup zamanaşımı da bu tarihte işlemeye başlayacaktır. TBK 154. maddesi zamanaşımının kesilmesi durumlarını belirtmiş, ikinci maddede gibi alacaklı dava veya defi yoluyla mahkemeye veya hakeme başvurmuşsa, icra takibinde bulunmuşsa zamanaşımının kesileceğini hüküm altına almıştır. TBK'nın 156. maddesine göre zamanaşımının kesilmesi ile yeni bir süre işlemeye başlar. Bu durumda davacı sigorta şirketi tarafından ödeme tarihinden itibaren iki yıllık süre içinde icra takibi başlatıldığına göre zamanaşımı süresi dolmamıştır.KTK'nın 109/3.maddesinde düzenlenen ceza (uzamış) zamanaşımı, sadece KTK'nın 109/2. maddesi gereğince motorlu araç kazalarından doğan maddi zararların haksız fiil sorumlularından tazmini talebi ile açılan davalar için öngörülmüştür.
 Oysa eldeki dava, haksız fiil faili aleyhine açılan bir tazminat davası olmayıp ... poliçesine dayalı olarak işleten tarafından sigorta şirketi aleyhine açılmış olduğundan KTK'nın 109/3. maddesindeki zamanaşımı hükmünün olaya uygulanması olanağı bulunmamaktadır.Bu nedenle, her ne kadar İlk Derece Mahkemesince somut olaya zamanaşımı bakımından uygulanması gereken 2918 sayılı KTK'nın 109/4. maddesi yerine KTK 109/3 maddesine göre değerlendirme yapılarak zamanaşımı nedeniyle davanın reddine karar verilmiş olması doğru olmamıştır..." gerekçesiyle kararın kaldırılmasına karar verilmiştir.Somut olayda, davacı işleten tarafından Sosyal Güvenlik Kurumu tarafından Bakırköy 31. İş Mahkemesinde 2013/222 Esas numaralı dosyası ile tahsiline karar verilen ilamın ... tarafından Bakırköy 15. icra Müdürlüğünün ... sayılı dosyası ile ilamlı icra takibi başlatıldığını ve tüm alacak miktarı faiz ve fer'ileri ile birlikte 115.626,10 TL olarak 16.12.2013 tarihinde ödeme yapıldığı, davalı aleyhine 16/04/2015 tarihinde 9. İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi başlatmıştır.Rücu davaları; gerçek zararının giderilmesi amacına yönelik olup, zenginleşmeye bir vesile teşkil etmemelidir.
@@ -58,6 +64,8 @@ Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkeme
 
 ## İstanbul BAM 9. HD 2026/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195788800)
+
 Kaza tarihi olan 26/12/2009 tarihi ile dava tarihi olan 25/12/2017 tarihi dikkate alındığında 8 yıllık ceza dava zamanaşımının dolmadığı anlaşılmaktadır. Davalı tarafın zamanaşımına yönelik istinaf iddia ve itirazı yerinde değildir. 18/04/2022 tarihli kusur raporunda; davalı sürücü ...'ın KTK 47/d - 84/b ve KTY 95/d - 157/a/2 maddelerinde açıklanan kusurları işlediği ve kazanın meydana gelmesinde asli ve %75 kusurlu olduğu; dava dışı sürücü ...'ın KTK 47/d ve KTY 95/d maddelerinde açıklanan kusurları işlediği ve kazanın meydana gelmesinde %25 kusurlu olduğunun belirtildiği; olayla ilgili ceza yargılamasının yapıldığı İstanbul Anadolu 8.Asliye Ceza Mahkemesi'nin 2010/297 Esas, 2012/756 Karar sayılı dosyasında hükme esas alınan İTÜ heyetinin raporuna göre kazanın meydana gelmesinde sanık ...'ın asli kusurlu olduğu; ...'ın tali kusurlu olduğunun belirtildiği, ceza dosyasının Yargıtay incelemesinden geçerek kesinleştiği anlaşılmakla, kesinleşen ceza dosyasında hükme esas alınan bilirkişi raporu ile uyumlu bilirkişi raporuna itibar edilmesinde bir isabetsizlik görülmemiştir.İstanbul 2.
 
 Adli Tıp İhtisas Kurulu'nun 18/08/2021 tarihli raporuna göre;
@@ -70,6 +78,8 @@ Davacı vekili ve davalı ... vekili vekilinin istinaf başvurusunun KABULÜ ile
 
 ## İzmir BAM 11. HD 2026/305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195072000)
+
 Dava, trafik kazası nedeniyle karşı aracın zorunlu mali sorumluluk sigortacısından bakiye hasar bedeli tazminatı istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -81,6 +91,8 @@ KTK'nın 111. maddesi uyarınca, tazminat miktarlarına ilişkin olup da yetersi
 Davalı vekilinin istinaf başvurusunun KABULÜ ile İzmir 1. Asliye Ticaret Mahkemesinin 12.07.2023 tarih 2022/515 Esas 2023/564 Karar sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2026/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198097900)
 
 Davalı vekili cevap dilekçesinde; 29/04/2021 kaza tarihinden 2 yıl geçmiş olmakla talebin zamanaşımına uğradığını, davacının zamanaşımı konusundaki ilamsız takip dayanağı mesnetsiz olup taleplerinin reddi gerektiğini, davacı tarafça tespit edilen tazminatın fahiş olduğunu, davacının gerçek zararının tespitinin gerektiğini, davalı şirketin söz konusu zarardan poliçe teminat limitleri dahilince sorumlu olduğunu, davayı kabul manasında olmamak üzere, faizin dava tarihinden itibaren yasal faiz olması gerektiğini bildirerek, davacının taleplerinin reddine karar verilmesini talep etmiştir.
 
@@ -97,6 +109,8 @@ Dosya kapsamındaki bilgi ve belgelerden; davada zamanaşımının söz konusu o
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2026/210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192957900)
 
 Davalı ... cevap dilekçesinde özetle; davacının dilekçesinde yer alan beyanları kabul etmediğini, davanın reddini talep ettiğini, ... tarihinde tarihinde sevk ve iradesindeki ... plakalı araçla seyir etmekteyken yaya geçidinin bulunmadığı yolun solunda okula gitmek için servis aracından inen ve karşıya geçmeye çalışan ...'ın her ne kadar kendisine çarpmaması için manevra yapsa da aracının sağ tarafına çarptığını, kazaya ilişkin polisler tarafından düzenlenen tutanakta asli kusurlu ...'ın bulunduğunu, bunun gerekçelerine bakıldığında asli kusurlu olmasının sebebinin yaya geçidinden geçmemesi ve servis aracının okulun önünde değil yolun karşısında indirmesi ve ...'ın sağını ve solunu kontrol etmeden kontrolsüz olarak yola çıkması olduğunu, asli kusurlu olduğu bu kadar açık ve netken davacıların bu hususta itiraz etmelerinin yerinde olmadığını, ayrıca tutanakta ve bilirkişi raporunda aleyhinde olan kısımları kabul etmediğini, kendisinin kesinlikle hız limitini aşmadığını, davacıların hakkında işten eve yorgun gittiğini, araçla seyir halindeyken telefonla görüştüğünü iddia ettiğini, davacıların bu iddialarının da doğru olmadığını, iş yerinin evine beş dakika mesafede olduğunu, ayrıca
 davacıların hiçbir iddiasını somut delil ve kanıta dayandıramadığı gibi telefonla görüştüğüne tanıklık edecek kişileri mahkeme dosyasına bildireceklerini belirtmelerine rağmen bu hususta da delil sunamadıkları gibi tanık da bildirmediklerini, bilirkişi raporundaki kaza gerçekleştikten sonra ...'ın 24 metre savrulduğunu ve kendisinin aracının da 30 metre sonra durabildiği tespitini ve iddiasını da kabul etmediğini, kaza sonrasında ...'ın aracın hemen yanına maksimum 4 ilerisine savrulduğunu, kendisinin ise hemen yanında durduğunu, fakat yolu trafiğe kapatmamak için orada bulunan insanların uyarısı ile aracı ileri aldığını, tutulan tutanakta aracın durduğu yer değil, trafiği kapatmamak için aldığı yer baz alınarak düzenlendiğini, davacıların, ...'ın yaya geçidini yaşı itibari ile bilemeyeceğini söyleyerek yaya geçidinden geçmemesinin suçunu da kendisine attığını, okul servisinin ...'ı okulun önünde indirmesi, servis annesinin ...'a okula kadar eşlik etmesi gerektiğini, ayrıca serviste bulunan servis annesi ...'ın öz annesi olduğunu, davacıların ...'ın kendisine gerekli özeni ve dikkati göstermediğini, bu yüzden ...'ın hayatını kaybettiğini söylediğini, ancak kendisinin gerekli özeni
@@ -118,6 +132,8 @@ Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcıl�
 
 ## İstanbul BAM 17. HD 2026/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194801800)
+
 Davalı... A.Ş.
 
 …
@@ -134,6 +150,8 @@ Zamanaşımı süresini düzenleyen 2918 sayılı KTK’nin 109/2. maddesinde da
 Somut olayda, davacı sigorta şirketi tarafından, sigortalısının trafik kazası sonucu yaralanması sebebiyle sağlık sigorta poliçesi uyarınca ödenen tedavi giderlerinin, sigortalının haklarına halef olarak davalı ...'dan tahsili talep edildiği için zamanaşımı süresinin KTK'nın 109/1. ve 2. maddesi uyarınca değerlendirilmesi gerekmektedir. Davacının sigortalısının yaralanmasıyla sonuçlanan trafik kazası cezayı gerektiren bir eylem niteliğinde olup, bu eylemle ilgili 5237 sayılı Türk Ceza Kanunu'nda öngörülen ceza zamanaşımı süresi 8 yıldır. Kaza tarihi olan tarihinden, davanın açıldığı tarihe kadar sekiz yıllık zamanaşımı süresinin henüz dolmadığı anlaşılmakla davalıların zamanaşımına yönelik istinaf sebebi yerinde görülmemiştir.
 
 ## Adana BAM 3. HD 2026/180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188240000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile; 57.556,55 TL tazminatın .... tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsil edilerek davacıya ödenmesine karar verilmiştir.
 

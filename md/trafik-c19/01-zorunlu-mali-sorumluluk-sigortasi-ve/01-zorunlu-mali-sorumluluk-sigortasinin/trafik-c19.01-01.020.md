@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203933100)
+
 Davacı vekili dava dilekçesinde özetle;14/03/2020 tarihinde müvekkile ait ... plakalı araç ile davalı sigortalı şirket ile sigortalanmış ... plakalı araç arasında maddi hasarlı trafik kazası meydana geldiğini, davalı sigorta şirketine yapılan başvuruya rağmen hasar bedelinin ödenmediğini, müvekkilinin alacağını ancak 30/05/2022 tarihinde icra kanalı ile tahsil edebiliğini, tahsil edilen faizin müvekkilinin zararını karşılamadığını, ülkedeki enflasyon ve alım gücünün düşmesi durumu göz önüne alınarak müvekkil yararına munzam zararı doğduğunu ileri sürerek, belirsiz olan munzam zararının şimdilik 500,00-TL'sinin davalıdan avans faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -85,6 +87,8 @@ Yine ... A.Ş. Tarafından, sigorta ettiren ... ve Sağlık hizmetleri A.Ş., si
 
 ## Ankara BAM 26. HD 2026/781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208831300)
+
 Davacı vekili, 24.11.2020 tarihinde davalı şirkete ait olup davacı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın ... plakalı araç ile karıştığı trafik kazası sonucunda davacı sigorta şirketi tarafından hasar gören araç sahibine Sigorta Tahkim Komisyonu kararına dayalı olarak ödeme yapıldığını, kazanın meydana gelmesinde sigortalı araç sürücüsü ...’ın %100 oranında kusurlu olup ayrıca kaza anında sahip olduğu sürücü belgesinin kazaya karışan aracı kullanmak için yeterli bulunmadığından 2918 sayılı Kanun’un 39/2. maddesi uyarınca ceza uygulandığını, davalının ödenen tazminattan sorumlu olup tahsili amacıyla Ankara 29. İcra Müdürlüğünün 2021/14134 Esas sayılı dosyası ile toplam 45.385,21 TL üzerinden başlatılan takibin itiraz üzerine durduğunu, arabuluculuk aşamasından sonuç alınamadığını belirterek Ankara 29.
 
 …
@@ -135,6 +139,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararı
 
 ## Diyarbakır BAM 6. HD 2026/682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207244500)
+
 İlk Derece Mahkemesince yapılan yargılama sonucunda; davalı tarafın davaya cevap dilekçesi ile süresi içinde zamanaşımı def'inde bulunduğu, davacının üçüncü kişiye ödeme yaptığı tarihten itibaren 2 yıl içinde sigortalısına rücu etmesi gerektiği, iki yıllık rücu zamanaşımı süresi ödemenin yapıldığı ..... tarihinden başlamakta olup, söz konusu tarih üzerinden 2 yıl içinde, ..... tarihinde icra takibinin açıldığı, icra takip tarihi olan ..... tarihinde zamanaşımı süresinin kesildiği, icra takibi borçlunun itirazı ile durduğundan, davacının en geç takip tarihinden itibaren 2 yıl içinde alacak veya itirazın iptali davası açması gerektiği, buna göre davacının dava açmak için son gününün ..... olduğu, davacının arabulucuya başvurduğu, sürecin ..... tarihinde başladığı, son tutanağın ..... tarihinde düzenlendiği, yani ara buluculuk sürecinin 52 gün sürdüğü, buna göre davacının işbu davayı açmak için son gününün ..... + 52 gün = ..... tarihi olduğu, oysa işbu davanın ..... tarihinde açıldığı, her ne kadar icra dosyasında borçlunun itiraz evrakı, davacıya tebliğ edilmemiş ise de itirazın iptali davası açmak için hak düşürücü sürenin başlamamasının, özel kanunda düzenlenen zamanaşımı
 süresinin işlemesine engel olmadığı gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmiştir.
 
@@ -151,6 +157,8 @@ Kanun koyucunun yapmadığı bir sınırlama, yorum yoluyla getirilmez.
 1-)Davacı vekilinin istinaf isteminin KABULÜNE, İlk Derece Mahkemesinin yukarıda anılan kararının 6100 sayılı HMK'nın 353(1)-a-4 maddesi uyarınca davacı tarafın istinafına atfen KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2026/660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202111200)
 
 Davacı vekili dava dilekçesinde özetle; 28/04/2017 tarihinde davalı şirkete trafik sigortası ile sigortalı ... plakalı çekici idaresindeki ... plakalı römorkun ... plakalı araçlarına çarpması sonucu dava konusu kazanın meydana geldiğini, sigortalı tarafından araçta meydana gelen hasarın ödenmesi için davacı şirkete başvuruda bulunulduğunu, hasara uğrayan sigortalı aracın incelenmesi neticesinde 5.866,59 TL'lik hasarın tespit edildiğini, işbu tutarın anlaşmalı servis ve tedarikçilere 22/05/2017 tarihinde ödendiğini, yapılan bu ödeme ile TTK.md. 1472 hükmü gereğince sigortacı davacı şirketinin sigortalısının kanuni halefi olduğunu, trafik kazası tespit tutanağında dava konusu kazanın meydana gelmesinde ... Plakalı çekici idaresindeki ...
 
@@ -182,6 +190,8 @@ Bundan ayrı, davalı sigorta şirketinin kazaya karışan aracın zorunlu trafi
 
 ## Ankara BAM 35. HD 2026/582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204428500)
+
 Davacı vekili dava dilekçesinde; davalı ... ... adına kayıtlı 16 ... plaka sayılı aracın 26/08/2021 tarihinde Orhangazi Tüneli içerisinde gabarisinin yüksek olması nedeniyle tünel içerisinde yer alan 8 adet şerit kontrol işareti ve 3 adet hız limit işaretine hızla çarptığını, kaza nedeniyle sinyalizasyonda kopma yaşandığını, davacı şirket tarafından inşa edilen tünele giriş öncesinde maksimum araç gabarisini gösterir trafik işaret ve levhaları bulunduğunu belirterek, davacı zararı olan 360.466,72 TL'nin kaza tarihinden itibaren işleyecek ticari faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalı ... Sigorta Anonim Şirketi vekili cevap dilekçesinde; zamanaşımı itirazlarının olduğunu, kazanın poliçe vade ve teminatında olup olmadığının ve trafik sigortasından talepte bulunan davacının eş zamanlı olarak sigortalıdan da talepte bulunup bulunmadığının tespit edilmesi gerektiği, davalının sorumluluğunun poliçe limiti dahilinde ve sigortalısının kusuru oranınında olduğunu, kusur durumunun tespitinin zorunlu olduğunu, faiz talebinin yasal faiz olması gerektiğini bildirerek, davanın reddine karar verilmesini istemiştir.
@@ -193,6 +203,8 @@ Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 Poliçe tanzim tarihi itibariyle Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMMS) kapsamında araç dışında diğer maddi varlıklara ilişkin teminat tutarının kaza başına maddi teminat tutarına eşit olarak düzenlenmiş olup, somut olayda, kaza sonucu bir araç değil Orhangazi Tüneli içerisindeki trafik levhaları hasar görmüştür. Bu durumda araç başına değil, kaza başına belirlenen teminat tutarının ödenmesi gerektiğine ilişkin Mahkeme kabulü yerindedir.
 
 ## Ankara BAM 26. HD 2026/581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205354700)
 
 Davacı vekili, 23.03.2023 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın davacıya ait ... plakalı araca çarparak hasar görmesine neden olduğunu, davacıya ait araçta meydana gelen hasar nedeniyle davalı sigorta şirketine yapılan başvuru sonucunda kaza tarihi ve saati nazara alındığında poliçenin geçerli olmadığı, geçerli poliçenin ... Sigorta AŞ poliçesi olduğu belirtilerek ödeme yapılmadığını, ancak kaza tarihi itibariyle aracın önceki maliki tarafından davalı sigorta şirketine düzenletilen poliçenin geçerli olduğunu, aracın 16.03.2023 tarihinde satıldığını, kazanın ise 23.03.2023 tarihinde gerçekleşip poliçenin 15 gün geçerli olduğunu, Ankara Batı 4.
 
@@ -228,6 +240,8 @@ Dava; davalı sigorta şirketi tarafından Karayolları Motorlu Araçlar Zorunlu
 
 ## Ankara BAM 26. HD 2026/533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204297600)
+
 Davacı vekili dava dilekçesinde özetle; davalı sigorta şirketine zorunlu mali mesuliyet sigorta poliçesi ile sigortalı davacı adına kayıtlı aracın karıştığı kaza sonucu ödenmek zorunda kalınan tazminatının rücuen tahsili talebi ile başlatılan icra takibinin kesinleştiğini, dava tarihinden önce 30.07.2025 tarihinde arabuluculuk başvurusu yapıldığını, davalının alkol raporunun eksik olması nedeni ile davacıdan tahsilat yapma amacında olduğunu, davacının kaza anında alkollü olmadığını, kaza sonra ambulans ile ... Şehir Hastanesine kaldırıldığını, davacının kaza anında alkollü olup olmadığını ispat yükünün davalıda olduğunu belirterek, davacının Ankara 3.
 
 …
@@ -248,6 +262,8 @@ Somut olay yukarıda açıklanan Kanun hükümleri ve ilkeler doğrultusunda de�
 Davacı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2026/522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193481200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacı tarafça ispatlanamayan davanın reddine karar verilmiştir.
 

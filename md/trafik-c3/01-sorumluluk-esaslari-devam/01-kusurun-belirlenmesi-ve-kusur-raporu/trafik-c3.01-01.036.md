@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898440000)
+
 Davalı ...
 
 …
@@ -40,6 +42,8 @@ Davalı ... Sigorta A.Ş. (Eski Ünvanı: ... Sigorta A.Ş.) vekilinin istinaf b
 
 ## İstanbul BAM 9. HD 2023/824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895882000)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -51,6 +55,8 @@ Bu durumda Mahkemece alınan kusur raporlarının kamera görüntüleri, hız du
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacılar vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2023/813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964530800)
 
 Davacılar vekili, 17.12.2017 tarihinde davalıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı dava dışı ...’ün sevk ve idaresindeki ... plakalı araçla davacılardan ...’in oğlu, ...’in eşi, ...’nın babası yaya ...’e çarpması sonucu ...’ın vefat ettiğini, Ankara 41 Asliye Ceza Mahkemesinin 2018/898 Esas sayılı dosyasının derdest olduğunu, desteğin özel bir şirkette 3.500 TL maaşla çalıştığını belirterek fazlaya ilişkin hakları saklı kalmak üzere her davacı için ayrı ayrı 250 TL olmak üzere toplam 1.000 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 23.12.2020 tarihli ıslah dilekçesi ile talebinin davacı anne ... için 22.078,65 TL’ye, baba ... için 23.119,75 TL’ye, eş ... için 97.587,88 TL’ye, çocuk ... için 20.321,91 TL’ye yükseltmiştir.
 
@@ -87,6 +93,8 @@ Tarafların kusur durumunun tespiti amacıyla dosyanın konusunda uzman makine b
 
 ## Ankara BAM 26. HD 2023/766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961822500)
+
 Davacı vekili; 17.11.2012 tarihinde davalılardan ... Sigorta AŞ’ne Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı, ...’a ait, ...’ın sevk ve idaresindeki ... plakalı araçla davacının oğlu ... ...’ün yolcu olarak bulunduğu ...’ın sevk ve idaresindeki tescilsiz ve plakasız motorsikletin çarpışması sonucu meydana gelen trafik kazasında davacının oğlu ...’nın vefat ettiğini, kaza sırasında her iki sürücünün de alkollü olduğunu, destek ile sürücü ... arkadaş olduğundan ve davalı ... asli ve tam kusurlu olduğundan savcılık aşamasında ...’dan şikayetçi olmadıklarını, davadan önce yapılan başvuru üzerine davalı ...
 
 …
@@ -108,6 +116,8 @@ Davalılar ... ve ... Sigorta AŞ vekillerinin istinaf başvurusunun ayrı ayrı
 
 ## Ankara BAM 21. HD 2023/752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898283400)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davada zamanaşımı süresinin dolduğunu, müvekkili şirketin poliçe ile teminat kapsamına alınan hasarlardan sorumlu olduğunu, davacının poliçe teminatı kapsamı dışında kalan tazminat talepleri yönünden müvekkilinin davada hasım sıfatına haiz olmadığını, davanın husumet nedeniyle reddinin gerektiğini, müvekkili şirkete sigorta edilen ... plakalı aracın karıştığı kazada uğradığı hasarın kaza anında davacı yana ait aracın sürücüsü ...'un davacı şirket çalışanı olmadığını, kendisinin aracı davacı şirket çalışanı ...'den bayram gezisi için aldığını, karşı araç sürücüsünün davacı yana ait aracın sürücüsünün kaza sonrasında aracın kiralık olduğunu söylediğini ve sonrasında yaralıların ambulans ile hastaneye kaldırıldığını belirttiğini, müvekkili şirket tarafından düzenlenen poliçede aracın kiralık araç olarak kullanılması durumunda meydana gelen hasarların poliçe limiti dışında kalacağının belirlendiğini, araç hasar onarım bedelinin 23.000,00 TL olduğunu davacının tazminat talebinin fahiş olduğunu belirterek davanın reddini istemiştir.
 
 …
@@ -124,6 +134,8 @@ Taraf vekillerinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğ
 
 ## İstanbul BAM 9. HD 2023/751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893445800)
+
 Mahkemece alınan kusur bilirkişi raporuna göre davalı sürücü ...'un olayın meydana gelmesinde %75 oranında, davacıların desteği yaya ...'un %25 oranında kusurlu olduğu belirlenmiştir. Hazırlık aşamasında 26/03/2018 tarihli İstanbul Anadolu C. Başsavcılığına hitaben düzenlenen bilirkişi raporunda davalı sürücü, %100 oranında ve tam kusurlu olduğu tespit edilmiş; Ceza Mahkemesinden alınan 02/06/2019 tarihli raporunda ise davacıların desteğinin tali, davalı sürücünün asli kusurlu olarak belirlenmiş, Ceza Mahkemesince asli kusurdan hüküm kurulduğu görülmüştür. Bu halde İlk Derece Mahkemesince hükme esas alınan kusur bilirkişi raporunun tanık beyanları, olay yerindeki kamera görüntüleri ve tüm dosya kapsamına göre düzenlendiği, ceza yargılaması sırasında alınan kusur raporları ile örtüştüğü ve olayın oluşuna uygun düştüğü kanaatine varılmıştır. Türk Medeni Kanunu'nun 185. madde hükmü gereğince, anne-baba birlikte çocukların bakımından sorumludur, aynı Yasa'nın 327. maddesinde ise “Çocuğun bakımı, eğitimi ve korunması için gerekli giderler ana ve baba tarafından karşılanır” denilmektedir.
 Her baba ve annenin çocuğunu belli bir yaşa kadar büyütmek, yetiştirmek ödevi olup çocuğun ölümü nedeni ile artık yapılması gerekmeyecek yetiştirme giderlerinin belirlenecek destekten yoksun kalma tazminatından düşülmesi (anne ve babadan birinin ya da her ikisinin çalışıp çalışmadığına ve hayatta olup olmadığına ilişkin ayrıksı durumlar da göz önüne alınarak) gerekmektedir. Yargıtay 4 ve kapatılan 17. Hukuk Dairesinin yerleşik içtihatlarına göre genel ilkelerine göre kural olarak anne ve baba çalışıyorsa anne ve babadan ayrı ayrı %5'er, anne çalışmıyorsa,sadece babadan %5 oranında yetiştirme gideri düşülmesi gerekmektedir. Yine Yargıtay 17. Hukuk Dairesinin 2018/2229 E. ve 2019/12253 K. sayılı kararında da vurgulandığı üzere "...Hayatın olağan akışına göre; trafik kazası sonucu davacıların küçük çocuğu ölmeseydi 18 yaşına gelmesi ile birlikte gelir elde edeceği ve ana ve babaya bakacağı muhtemeldir.
 
@@ -132,6 +144,8 @@ Her baba ve annenin çocuğunu belli bir yaşa kadar büyütmek, yetiştirmek ö
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş ile davalı ... vekili yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893508900)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -151,6 +165,8 @@ Sürücü ..., sevk ve idaresindeki kamyonet ile gece vakti aydınlatmanın olma
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903671400)
 
 Davacılar vekili dava dilekçesinde; 06.12.2017 tarihinde dava dışı sürücü ...'ın, sevk ve idaresindeki aracıyla, Ankara ili Çubuk ilçesinde seyir halinde olduğu sırada, park halinde yolun sağında duran ... plakalı araca daha sonra... plakalı EGO otobüsüne arkadan çarpması sonucu çift taraflı, ölümlü trafik kazası meydana geldiğini, meydana gelen trafik kazası sonucunda ...’ın sürücüsü olduğu araçta yolcu olarak bulunan ve davacıların oğlu olan ...'in vefat ettiğini, desteğin ölümü nedeniyle davacıların mağdur olduklarını, sürücü ...’ın sevk ve idaresindeki aracın Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta poliçesinin davalı şirket tarafından tanzim edildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile; davacı baba ... için 10.000,00TL, davacı anne ... için 10.000,00TL olmak üzere toplam 20.000,00 TL destekten yoksun kalma tazminatının 02.02.2018 tarihinden itibaren işleyecek ticari temerrüt (avans) faizi ile birlikte davalıdan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini davacı ... yönünden; 49.424,01 TL, davacı ... yönünden 60.921,76 TL olarak artırmıştır.
 
@@ -172,6 +188,8 @@ yapılmak suretiyle yazılı şekilde karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 40. HD 2023/692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897781500)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
 …
@@ -184,6 +202,8 @@ maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sigorta AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1 inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2023/692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890708300)
 
 Dava, yaralamalı trafik kazası nedeniyle manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

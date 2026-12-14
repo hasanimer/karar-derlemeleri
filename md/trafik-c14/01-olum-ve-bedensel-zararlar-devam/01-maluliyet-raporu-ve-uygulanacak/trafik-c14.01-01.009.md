@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/14 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850828800)
+
 Zarara neden olan eylem, aynı zamanda ceza kanunları uyarınca suç teşkil eden bir eylem oluşturuyor ve bu eylem için ceza kanunlarının öngördüğü zamanaşımı süresi daha uzun bir süre ise bu takdirde uygulanacak olan zamanaşımı süresi, o suçun bağlı olduğu ceza zamanaşımı süresidir. Ceza zamanaşımı süresinin başlangıç anı da zarar verici eylemin gerçekleştiği tarihtir. 2918 sayılı KTK'nın az yukarıda açıklanan madde hükümleri uyarınca, gözden kaçırılmaması gereken husus Yargıtay Özel Dairesinin bir çok içtihadından da anlaşılacağı üzere, ceza kanununda ön görülen daha uzun zamanaşımı süresinin, tazminat talebi ile açılacak davalar için de geçerli olabilmesi koşulu, sadece eylemin ceza kanununa göre suç sayılması halidir. Diğer bir ifade ile meydana gelen olayda ölüm veya yaralanma meydana gelmesi halinde, sonuç kimin eyleminden kaynaklanmış olursa olsun ceza kanununa göre suç sayılma hali gerçekleşmiş olur. Böyle olunca da uzamış (ceza) zamanaşımının uygulanabilmesi için eylemi gerçekleştiren fail hakkında soruşturma açılması veya mahkumiyetle sonuçlandırılmış bir ceza davası varlığı koşulu aranmayacaktır.
 Zira yasa koyucu, ceza zamanaşımı uygulaması bakımından sürücü ve diğer sorumlular bakımından bir ayrım yapmamış, kuralın tümü için geçerli olduğunu kabul etmiştir. (Bkn.Yargıtay 17. Hukuk Dairesinin 2016/19153 Esas ve 2019/8633 Karar sayılı ilamı) Hukuk Genel Kurulu kararları da bu yöndedir. Burada hatırlatılması gereken diğer bir hususta, 10 yıllık genel zamanaşımı süresi ile uzamış ceza zamanaşımı süresinin işlemeye başlama tarihinin kazanının gerçekleştiği tarih, KTK'nın 109. maddesinde düzenlenen 2 yıllık zamanaşımı süresinin ise zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten itibaren işlemeye başladığı hususudur. Yukarıdaki açıklamalardan sonra somut olaya gelince;
 
@@ -29,6 +31,8 @@ Zira yasa koyucu, ceza zamanaşımı uygulaması bakımından sürücü ve diğe
 Bundan ayrı davacının yaralanmasında gelişen/değişen durum olduğu kabul edilse dahi, davacının % 100 oranında meslekte kazanma gücünü kaybettiği yönündeki ATK 3.Adli Tıp İhtisas Kurulu tarafından düzenlenen 21/12/2011 tarihli raporla, davacı tarafça trafik kazasına bağlı yaralanmayla oluşan zararların kapsamı tam olarak 10 yıllık genel zamanaşımı süresi içerisinde öğrenilmiştir. Davacının zararlarının kapsamı bu tarih itibariyle tam olarak öğrenildiğine göre, davanında bu öğrenme tarihinden itibaren KTK'nın 109.maddesi kapsamında öngörülen 2 yıllık zamanaşımı süresi içerisinde açılması zorunludur. Hal böyle olunca da, davacı tarafından zararlarının kapsamının tam olarak öğrenildiği tarih ile dava tarihi arasında 2 yıllık zamanaşımı süresi geçmiş olduğu gibi davanın 10 yıllık genel zamanaşımı süresinin geçirilmesinden sonra açıldığı da sabit olduğundan, bu suretle davacının yaralanmasına bağlı varsa gelişen ve değişen durumun zamanaşımına bir etkisi olmayacağından, ilk derece mahkemesince davanın zamanaşımı nedeniyle reddi kararında bir isabetsizlik bulunmamaktadır.
 
 ## İstanbul BAM 9. HD 2022/2407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849633900)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -43,6 +47,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2022/2308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871083000)
+
 Sigorta Şirketi'nin ZMS sigortacısı ve davalı ...'un sürücüsü olduğu aracın Çengelköy Caddesi, Havuzbaşı İETT Durağı mevkiinde orta refüjden karşıya geçtiği esnada davacıya çarpması nedeniyle meydana gelen trafik kazası neticesinde davacının yaralandığı; eldeki davada davacı tarafça HMK'nın 107. maddesinde düzenlenen belirsiz alacak davası kapsamında güç kaybı zararı ve bakıcı gideri adı altında maddi tazminat ile 50.000 TL manevi tazminat talep edildiği ve Mahkemece yapılan yargılama neticesinde, yukarıda belirtildiği şekilde karar verildiği anlaşılmıştır. İlk Derece Mahkemesince karara dayanak yapılan Adli Tıp Kurumu Trafik İhtisas Dairesinin 31/07/2019 tarihli raporunda; kazanın meydana gelmesinde davalı sürücü ...'un %15, davacı yaya ...'ın %85 oranında kusurlu olduğu mütalaa edilmiştir. ATK raporunun yapılan incelenmesinde; raporun, HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, ceza dosyasında alınan kusur raporuyla örtüştüğü, raporun dosya kapsamına uygun, denetim ve hüküm kurmaya elverişli olduğu kanısına varıldığından, bu yöne ilişkin itirazlar yerinde görülmemiştir.
 İstanbul Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen ve Mahkemece karara dayanak yapılan 28/12/2018 tarihli raporda; dava konusu kaza nedeniyle davacının %2.1 oranında kalıcı maluliyetinin bulunduğu mütalaa edilmiştir. Raporun yapılan incelenmesinde; raporun, Adli Tıp Kurumu 3. İhtisas Kurulu tarafından, bedensel zararların tespitinde dikkate alınması gereken 11/10/2008 tarih ve 27021 sayılı Resmi Gazete'de yayımlanan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre düzenlenen 14/02/2018 tarihli rapor ile örtüştüğü, dolayısıyla raporlar arasında çelişki bulunmadığı kanısına varılmıştır. Bu nedenle, istinaf kanun yoluna başvuran taraf vekillerinin maluliyet raporuna yönelik itirazları yerinde görülmemiştir. Yine Mahkemece karara dayanak yapılan 02/01/2020 tarihli bilirkişi raporunda; davacının geçici iş göremezlik zararının 836,69 TL, sürekli iş göremezlik zararının 13.240,66 TL ve bakıcı gideri zararının 1.063,46 TL olduğu mütalaa edilmiştir.
 
@@ -52,6 +58,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A-Davalı ... Sigorta Şir
 
 ## İstanbul BAM 40. HD 2022/2292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869904900)
+
 Bilirkişi raporunun yapılan incelenmesinde; raporun HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, trafik kazası tespit tutanağı ile ceza dosyasında alınan ATK raporuyla örtüştüğü, denetim ve hüküm kurmaya elverişli ve yeterli olduğu kanısına varıldığından, bu yöne ilişkin itiraz yerinde görülmemiştir. Somut uyuşmazlıkta; Adli Tıp Kurumu İstanbul 2. Adli Tıp İhtisas Kurulunun 14/09/2021 tarihli raporunda; davacı ...'in kaza nedeniyle %3.3 oranında meslekte kazanma gücünden kaybetmiş sayılacağı ve iyileşme (iş göremezlik) süresinin kaza tarihinden itibaren 9 aya kadar uzayabileceği mütalaa edilmiştir. ATK raporunun yapılan incelenmesinde; raporun, dava konusu trafik kazasında uygulanması gereken yönetmelik olan "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği" hükümlerine göre düzenlendiği tespit edilmiştir. Bu nedenle, bu yöne ilişkin itirazlar yerinde görülmemiştir. Yine Mahkemece karara dayanak yapılan 28/02/2022 tarihli ek bilirkişi raporunda; davacı ...'in talep edebileceği güç kaybı tazminatının 23.561,76 TL olduğu mütalaa edilmiştir.
 Bilirkişi raporunun yapılan incelenmesinde; raporun HMK'nın 279. maddesinde aranılan koşullara uygun ve Dairemiz ile Yargıtay'ın yerleşik kararları doğrultusunda düzenlendiği, raporda bir hatanın bulunmadığı, kusur ve maluliyet oranının hesaplamada dikkate alındığı, raporun, denetim ve hüküm kurmaya elverişli ve yeterli olduğu kanısına varıldığından, bu yönlere ilişkin itirazlar kabule şayan görülmemiştir. Ayrıca, davanın belirsiz alacak davası olarak açıldığı dikkate alındığında; ıslah edilen miktarın zamanaşımına uğramasından söz edilemeyeceği; olayda iki kez ıslah yapılmadığı, ilk dilekçenin bedel artırım dilekçesi, ikinci dilekçenin ise ıslah dilekçesi olarak kabul edilmesi gerektiği, kazaya karışan aracın ruhsat kaydına göre ticari araç olması nedeniyle avans faize hükmedilmesinde isabetsizlik bulunmadığı anlaşılmıştır. Bu nedenle, bu yönlere ilişkin itirazlar da haklı görülmemiştir.
 
@@ -60,6 +68,8 @@ Bilirkişi raporunun yapılan incelenmesinde; raporun HMK'nın 279. maddesinde a
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Tic. AŞ vekili ile davalı ... Sigorta AŞ vekilinin istinaf başvurularının HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 40. HD 2022/2261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847819700)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
@@ -76,6 +86,8 @@ Alacağı doğuran sebebin esasen haksız eylemden kaynaklanmış olmasına gör
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekili ve davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının HMK'nin 353/1-b/1'inci maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 40. HD 2022/2245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847927100)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
@@ -97,6 +109,8 @@ B-Davacı ... vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar
 
 ## İstanbul BAM 9. HD 2022/2200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846220800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -110,6 +124,8 @@ Bu şekilde bir yaralanmaya maruz kalan ve tedavi gören davacının çocukları
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davacılar vekili, davalı ... Tic. Ltd. Şti. vekili, davalı ... vekili, davalı İETT İşletmeleri Genel Müdürlüğü vekilinin istinaf başvurularının REDDİNE, B-Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/2160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842572100)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -128,6 +144,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin yuka
 
 ## İstanbul BAM 40. HD 2022/2148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847060700)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -144,6 +162,8 @@ Hükme esas alınan ATK 3.İhtisas Kurulunun 30/06/2017 tarihli raporunda, tedav
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalılar ... vekili ve ... Sigorta AŞ vekilinin istinaf başvurularının HMK'nin 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
 
 ## Ankara BAM 26. HD 2022/2117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826984100)
 
 Davacı ...’ya velayeten ... vekili dava dilekçesinde; 06/04/2019 tarihinde meydana gelen... plakalı araçların karıştığı trafik kazası nedeniyle ... plakalı araçta yolcu olarak bulunan davacı ... ...'ün yaralandığını, kazanın meydana gelmesinde davacının bir kusurunun bulunmadığını, araçların davalı sigorta şirketlerine sigortalı olduğunu, davacının sürekli iş göremezliği olduğunu, bakıcı ihtiyacı doğduğunu beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 900,00-TL sürekli iş göremezlik, 100,00-TL bakıcı gideri olmak üzere toplam 1.000,00-TL tazminatın davalılardan müşterek ve müteselsilen tahsilini talep etmiştir.
 

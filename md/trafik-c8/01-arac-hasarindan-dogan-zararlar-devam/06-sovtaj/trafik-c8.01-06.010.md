@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/1853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959988100)
+
 Dava, trafik kazasından kaynaklı maddi hasar nedeni ile tazminat istemine ilişkindir.
 
 …
@@ -34,6 +36,8 @@ Açıklanan nedenlerle; davacıya ait araçta kaza nedeniyle oluşan hasar mikta
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Davalı sigorta şirketi vekili ve davalı ...şirketi vekilinin istinaf başvurularının yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 6. Asliye Ticaret Mahkemesi'nin 12/03/2020 tarih ve 2017/379 Esas 2020/288 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/1746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967844500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, hasar bedeli yönünden davanın kısmen kabulüne, fazlaya ilişkin talep ile değer kaybı yönünden açılan davanın reddine, karar verilmiştir.
 
@@ -52,6 +56,8 @@ tahsilini talep ettiklerini beyan ettiği anlaşılmakla, davacı vekili tarafı
 
 ## İstanbul BAM 40. HD 2023/1446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043644800)
+
 Dava, trafik kazasından kaynaklanan hasar tazminatı ve değer kaybı tazminatı istemine ilişkindir.
 
 …
@@ -62,6 +68,8 @@ Davacı vekili dava dilekçesinde 250 TL değer kaybı tazminatı da talep etmi�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Sigorta AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik 29/05/2023 tarihli istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 21. HD 2023/1237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945243500)
 
 Davalı vekili cevap dilekçesinde özetle; Davaya konu kazanın çift devre 2x3B 1272 MCM iletkenli 380 kV Gölbaşı Sincan E.İ. Hattı (Yenileme) tesisi işinde iletkenlerin demontajı esnasında vuku bulduğunu, müvekkili kurum ile ....A.Ş. arasında imzalanan 13/06/2018 tarihli ve H 298 refaranslı sözleşme ile 13.D03.1140 proje numarasıyla yer alan 2x3B 1272 MCM İletkenli 380 kv Gölbaşı - Sincan (YENİLEME) E.İ.Hattının anahtar teslimi esasıyla demontaj ve yapım işinin ihale edildiğini, sözleşme hükümleri gereğince yüklenici firma tarafından ...
 
@@ -87,6 +95,8 @@ El piyasa değerinin ise 263.976,00 TL, kasko ekspertiz raporuna göre 275.000,0
 
 ## İzmir BAM 11. HD 2023/959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910862200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, meydana gelen maddi hasarlı trafik kazasında davalı sigorta şirketi tarafından sigortalı araç sürücüsünün tam ve asli kusurlu olduğu, kazanın sigorta poliçesi teminat süresi içerisinde meydana geldiği, araçta oluşan hasarın 109.774,05-TL, rayiç değerinin 130.000,00-TL, sovtaj değerinin 54.500,0-TL olduğu, aracın ağır hasarlı olduğu ve pert - total olarak değerlendirilmesinin uygun olduğu, gerçek hasar bedelinin 75.500,00-TL olduğu, davalı ZMM sigortacıs tarafından 31.000,00-TL ödeme yapıldığı, belirtilerek; davalı ...
 
 …
@@ -99,6 +109,8 @@ Söz konusu raporlar arasında çelişki bulunması üzerine çelişkinin gideri
 Davalı ... A.Ş istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912228100)
 
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355 inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda:Dava, trafik kazasından kaynaklanan araç hasar tazminatı istemine ilişkindir.Olaydan sonra davacı sürücü ile davalı sürücü tarafından düzenlenen Maddi Hasarlı Trafik Kazası Tespit Tutanağı içeriğinde, davacı sürücünün yeşil ışıkta geçtiğini ileri sürdüğü, davalı sürücünün de yeşil ışığın yanmasıyla hareket ettiğini beyan ettiğini; hükme esas alınan bilirkişi raporunda ise, trafik kazası tespit tutanağı ile kaza yeri krokisi ve olay anına ilişkin video görüntüleri değerlendirilerek, olay mahallinin ışık kontrollü kavşak olduğu, video görüntülerine göre dava konusu aracın istikametinde ağacın üst kısmında bulunan trafik lambasının kırmızıdan yeşile döndüğünü, devamında dava konusu aracın kamera açısına girerek yeşil trafik lambasında kavşağa girdiği ve çarpışmanın gerçekleştiğinin görüldüğü, buna göre kendisine hitaben yanan kırmızı trafik lambasında kavşaktan geçiş yapan davalı sürücü ...'ın %100 oranında tam kusurlu, davacıya ait araç sürücüsü dava dışı ...'in ise kusursuz olduğu belirtilmiş; davacıya
 ait otomobilin geçmiş hasar kaydı irdelenerek, benzer araçların fiyatına göre kazadan önceki ikinci el ortalama fiyatının 112.000,00 TL olacağı, hasarlı haldeki kazalı fiyatının (sovtaj değeri) 64.500,00 TL, buna göre hasar bedelinin 47.500,00 TL olduğu, toplam hasar tutarının ise 69.996,81 TL olabileceği, buna göre kaza sonucu nedeniyle meydana gelen hasarı nedeniyle onarımının ekonomik olmayacağı, hasarın belirlenen teknik niteliklerine göre onarılması durumunda seyir güvenliği yönünden sakıncalı durumların ortaya çıkabileceği anlaşıldığından pert total kabul edilebileceği bildirilmiştir.
@@ -118,6 +130,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince es
 
 ## İstanbul BAM 40. HD 2023/732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897824200)
+
 Dava, trafik kazasından kaynaklanan maddi tazminatın tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -132,6 +146,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin yuk
 
 ## İstanbul BAM 9. HD 2023/703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890685100)
+
 İlk Derece Mahkemesince hükme esas alınan kusur bilirkişi raporunda" Kazanın oluşumunda ... plakalı aracı sevk ve idare eden ...'ın Karayolları Trafik Kanununun 47/1-d, 56, 52/1-B maddesi kuralına uymadığından %75 ; sürücü ... plakalı aracı sevk ve idare eden ...'in Karayolları Trafik Kanunu 59 ve 61. maddesi kuralına uymadığından %25 oranında kusurlu olduğunun" belirtildiği, kusura ilişkin bilirkişi raporunun olay yerine ilişkin çekilen fotoğraflara göre kazanın oluş şekli ve dosya kapsamına uygun olduğu anlaşıldığına göre kusur raporuna; Hasar bedelinin belirlenmesi için alınan bilirkişi raporuna davalının bir itirazının bulunmadığı, bilirkişi tarafından hasar miktarından sovtaj bedeli düşüldükten sonra davalının %25 kusuruna göre ödemesi gereken miktarın hesaplanmış olmasında isabetsizlik bulunmamaktadır. Davalının iddia ettiği şekilde hasarın davalının %25 kusur oranına isabet eden kısmından sovtaj bedelinin tamamının indirilmesi ile tazminatın belirlenmesi ise tazminatın belirlenmesine ilişkin ilkelere aykırıdır.
 
 …
@@ -139,6 +155,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin yuk
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900602600)
 
 Davacı vekili dava dilekçesinde özetle; ... plakalı araç ile müvekkiline ait ... plakalı araçların 02/01/2019 tarihinde trafik kazasına karıştıklarını, meydana gelen kazada müvekkiline ait araçta yüksek maddi hasar meydana geldiğini, meydana gelen kazada ... plakalı araç sürücüsünün asli ve tam kusurlu olduğunu, kusurlu aracın davalı tarafından ... poliçe nosu trafik sigortası ile sigortalı olduğunu, müvekkile ait araçta meydana gelen zararın ve değer kaybı zararının tazmini için davalı sigortaya başvuruda bulunulduğunu, hasar dosyası kapsamında bir kısım hasar ödemesinin yapıldığını yapılan ödemenin asıl zararı karşılamaya yetmediğini, sigorta şirketinin meydana gelen kaza nedeniyle gerçek zararı tazmin etmekle yükümlü olduğunu, açıklanan nedenlerle fazlaya ilişkin hak ve alacakları saklı kalmak kaydıyla 50 TL maddi hasara, 10 TL değer kaybına ilişkin tazminatın temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.
 
@@ -168,6 +186,8 @@ hasar bedeline KDV eklenmesinin yerinde olduğu, raporun sovtaj bedelinin tespit
 Davalı vekilinin İzmir 1. Asliye Ticaret Mahkemesinin 17/06/2020 tarihli 2019/243 Esas ve 2020/219 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890367000)
 
 HMK 353/1-b/2. maddesinde yargılamada eksiklik bulunmamakla beraber kanunun olaya uygulanmasında hata edilipte yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde düzeltilerek yeniden esas hakkında karar verileceği öngörülmüştür.O halde, Daire kaldırma kararından sonra alınan bilirkişi raporlarında, aydınlatmanın bulunduğu bir yolda seyir halinde olan davacıya sigortalı araç sürücüsünün önüne çıkan köpek nedeniyle ani manevra yapması neticesinde direksiyon hakimiyetini kaybederek yol kenar çizgisine iki metre içeride kalacak şekilde nizami bir biçimde banket içerisinde park etmiş olan davalı ...'ın sürücüsü olduğu çekiciye çarparak sebebiyet verdiği trafik kazasında, uygulamada tali kusur oranı olarak belirlenen %25 nispetinde değil, duraklama yaptığı esnada aracın dörtlülerini yakmamış olmasından mütevellit takdiren %10 oranında kusur izafe edilerek davacı tarafından sunulan ekspertiz raporunu destekler nitelikteki 14/10/2021 tarihli bilirkişi raporundaki sovtaj bedeli düşüldükten sonra kalan 28.900 TL hasar bedelinden kusura tekabül eden 2.890 TL tazminat üzerinden davanın kısmen kabulüne, fazlaya ilişkin istemin reddine, davalı sigorta şirketi yönünden davacı ile
 aralarında yapılan protokol hükümleri uyarınca temerrüdün müeyyidesi olarak 5 puan fazla faiz üzerinden aşağıdaki şekilde hüküm kurulmasına karar vermek gerekmiştir.

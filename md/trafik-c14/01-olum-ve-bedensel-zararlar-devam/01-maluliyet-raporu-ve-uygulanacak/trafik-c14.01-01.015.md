@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/1021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778921100)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -77,6 +79,8 @@ Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile; Ankara 2.
 
 ## İstanbul BAM 40. HD 2022/1005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780760900)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
 …
@@ -89,6 +93,8 @@ Olay nedeniyle Yenice (Çanakkale) Asliye Ceza Mahkemesinde görülen dava neden
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2022/994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776018500)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
@@ -103,6 +109,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Genel Müdür
 
 ## İstanbul BAM 40. HD 2022/990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782548000)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -115,6 +123,8 @@ ATK 3'üncü Adli Tıp İhtisas Kurulunun 13/5/2013 tarihli raporunda ise davac�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekili ile davalılar ... vekili ve İETT İşletmeleri Genel Müdürlüğü vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İzmir BAM 11. HD 2022/982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777122400)
 
 Davalı ... A.Ş. vekili, müvekkilinin dava konusu kaza nedeniyle davacıya 3.140,00 TL ödeme yaptığını, müvekkilinin davacının kazanç kaybından sorumlu tutulamayacağını, sigortalının kusur oranının tespit edilmesi gerektiğini, müvekkilinin poliçe limitiyle sınırlı olarak sorumlu olabileceğini, kabul anlamına gelmemek üzere dava tarihinden itibaren yasal faize hükmedilebileceğini savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -133,6 +143,8 @@ Davalı ... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-
 
 ## İstanbul BAM 40. HD 2022/982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776793900)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -146,6 +158,8 @@ Mahkemenin hükmüne esas aldığı bilirkişi raporunda davalı sürücü ... i
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekili ile davalı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 40. HD 2022/972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780752400)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
@@ -162,6 +176,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Sigorta AŞ v
 
 ## İstanbul BAM 8. HD 2022/919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784504700)
+
 HD.'nin güncel kararı gereği, ZMSS uygulanması gerektiğinden, özürlülük oranının tespiti için, özürlülük ölçütü, sınıflandırılması ve özürlülere verilecek sağlık kurulu raporları hakkında yönetmelik hükümlerine göre rapor alınması gerekirken, bu kapsamda alınmayan sakatlık raporunun hükme esas alınması hatalı olduğu, geçici işgöremezlik dönemi zararlarından SGK sorumlu olup bu talebinde reddi gerekirken kaza tarihi genel şartlarda yapılan değişiklikten daha sonra olduğundan genel şartlar somut olayda uygulanma kabiliyetine haiz olması nedeniyle bu yöndeki talebin de reddi gerekirken kabulü hatalı olduğu, kabul anlamına gelmemek kaydıyla, bakıcı gideri tazminat hesabının brüt ücret üzerinden değerlendirilebilmesi için, fiilen bakıcı tutulduğunun ve SGK priminin yatırıldığının ispat edilmesi gerektiği, kararın bu yönüyle de eksik incelemeye dayandığı, kabul anamına gelmemek kaydıyla, davacının maluliyetini tespit eder maluliyet raporunda bakım ihtiyacına yönelik rapor alınmadan kurulan hükmün hatalı olduğu, davacının maluliyetinin diz bölgesinde meydana gelen araz nedeniyle ortaya çıktığı, seyahat esnasında koruyucu elbise/dizlik kullanılmamasının bu zararın meydana gelmesine/zararın
 artmasına (diz fleksiyonu) sebebiyet verdiği, tazminattan müterafik kusur indirimi yapılması gerekirken kararda bu hususun tartışılmadığı, müvekkili kurum aleyhine mahkemece belirlenen ve dava tarihinden önceki bir tarihe denk gelen temerrüt tarihinden itibaren faiz işletilmesine karar verilmesinin de hatalı olduğu ve yeniden incelemeyi gerektirdiği hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazası nedeniyle geçici, sürekli iş göremezlik tazminatı ile bakıcı gideri istemine ilişkindir.
 
@@ -173,6 +189,8 @@ Sağlık giderlerin teminatı Sosyal Güvenlik Kurumunun sorumluluğunda olup, i
 HÜKÜM/ Gerekçe uyarınca; 1/İstanbul 15. Asliye Ticaret Mahkemesi'nin 21/05/2019 tarih ve 2016/1174 Esas 2019/533 Karar sayılı kararına yönelik davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 maddesi hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776389200)
 
 Görülmekte olan davada, davacılar ihtiyari dava arkadaşı durumunda bulunduğundan, kesinlik sınırı her bir davacı yönünden ayrı ayrı gözetilmelidir. Bu nedenle; davacı ... yönünden verilen karar kesin olup yasa yolu kapalı bulunduğundan, bu davacıya yönelik istinaf talebinin reddine karar verilmesi gerekmiştir. 2-Diğer davacılar bakımından verilen kabule ilişkin kararlara yönelik istinaf isteğine gelince;davalı sigorta şirketi vekili yargılama sırasında davacıların desteği olan sürücünün ölüm nedeninin trafik kazası olup olmadığının, diğer bir ifadeyle kaza ile ölüm arasında illiyet bağı bulunup bulunmadığının ATK raporuyla belirlenmesi gerektiğini ileri sürmüştür. Dosya arasında bulunan ve UYAP sisteminden mahkemesine gönderildiği belirlenen, Bolu Cumhuriyet Başsavcılığına ait "Kovuşturma Yapılmasına Yer Olmadığına"ilişkin 14/09/2015 gün 2015/1151-2015/4002 sayılı karar ve bu karar ekindeki Ankara Adli Tıp Kurumuna ait 30/06/2015 tarihli raporda 05/02/2015 tarihinde meydana gelen trafik kazasında hayatını kaybeden destek sürücü ...'in ölüm nedeninin "hipertrofik ve atherosklerotik kalp damar hastalığı" sonucunda meydana gelmiş olduğu açıklanmıştır.
 Bu durumda mahkemece davanın konusunu oluşturan ölüm olayının sebebi üzerinde durularak, ölümün trafik kazası sonucunda mı yoksa kalp damar hastalığı sonucunda mı gerçekleştiğinin araştırılıp değerlendirilmesi ve eğer ölüm olayının müteveffada var olan kalp damar hastalığı sonucunda gerçekleştiği kabul edilecek olursa, oluşan bu durumun Karayolları Trafik Kanununun 86.maddesinde sayılan davalı sigorta şirketinin sorumluluğunu sona erdiren mücbir sebep olarak kabul edilip edilmeyeceğinin değerlendirilmesi ve ondan sonra bir karar verilmesi gerekirken davalı yanın bu yöne ilişen savunmalarının gözetilmemesi ve değerlendirilmemesi isabetsizdir. (Emsal: Yargıtay 17.HD.'nin 2014/19088-2016/3058 Karar İlamı) Bundan ayrı davacılardan ... 01/04/1999, davacılardan ...'de 30/04/2000 doğumlu olup, yargılama sırasında reşit olduklarından dava ehliyeti kazanmışlardır. Bu durumda adı geçen davacıların kendisi ya da vekili aracılığıyla yargılamaları sürdürmeleri gerekir.

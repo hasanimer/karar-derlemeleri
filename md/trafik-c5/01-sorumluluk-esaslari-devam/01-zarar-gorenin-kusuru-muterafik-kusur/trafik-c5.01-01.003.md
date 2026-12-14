@@ -43,6 +43,8 @@ Davacı-birleşen dosya davacısı ile birleşen dosya davalıları .. Sigorta K
 
 ## Ankara BAM 35. HD 2023/639 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890774400)
+
 Davacı vekili dava dilekçesinde; 01/12/2015 tarihinde davacının içinde yolcu olarak bulunduğu ve dava dışı sürücü ...’un sevk ve idaresinde olan aracın seyir halinde olduğu sırada sürücünün direksiyon hakimiyetini kaybetmesi sonucunda trafik kazasının meydana geldiğini, dava konusu trafik kazasında davacının ağır yaralandığını, geçici ve kalıcı iş göremezliğe maruz kaldığını, bununla birlikte sürekli bakım ihtiyacı ve dolayısıyla bakıcı gideri ihtiyacının doğduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere 2.000,00 TL. bakıcı gideri tazminatının kaza tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini 290.000,00 TL olarak artırmıştır.
 
 Davalı vekili cevap dilekçesinde; davacıya kaza nedeniyle maluliyet tazminatının 30/12/2016 tarihinde ödendiğini, davacının imzaladığı ibraname gereği davalı sigortanın sorumluluğunun sona erdiğini, tedavi sırasındaki bakım giderinden sorumluluğun SGK’ya ait olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
@@ -96,6 +98,8 @@ sigorta şirketi tarafından davadan önce yapılan ödemenin güncellenmiş de�
 
 ## İstanbul BAM 8. HD 2023/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882095400)
+
 İhtisas Kurulu ile bilirkişi Dr. ...'un görüşünü irdeleyen, aralarındaki çelişkiyi giderici, denetime elverişli, açıklayıcı nitelikte rapor alınarak hasıl olacak sonuca göre bakıcı gideri talebine yönelik değerlendirme yapılması, Ayrıca davacı ...'in kaza tarihinde 8 yaşında olup gelir getiren bir işte çalıştığı iddia ve ispat edilemediği için geçici iş göremezlik tazminatı verilemeyecek ise de, hayatını sürdürebilmek için yaşıtlarına göre, daha fazla güç ve çaba harcayacağı ve bu nedenle efor kaybı zararı bulunup bulunmadığı, dolayısıyla da iyileşme süresi olarak belirlenen 9 aylık dönem için efor kaybı tazminatı isteyip isteyemeyeceği hususunun değerlendirilmesi gerekirken, bu hususa ilişkin herhangi bir değerlendirme ve gerekçeye yer verilmeksizin eksik inceleme ve yetersiz araştırma ile yazılı şekilde karar verilmesi isabetli değildir. (2) Davalı ... San. Ve Tic. AŞ vekilinin istinaf nedenlerine yönelik yapılan incelemede; Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde söz konusu olan müterafik kusur, 6098 sayılı TBK 52. maddesinde düzenlenmiştir.
 Mağdurun kusurunun zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması söz konusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılmasını da gerektirebilir. Somut olayda; davacı ...'in kaza tarihi itibariyle 8 yaşında olduğu anlaşılmakla birlikte kaza tespit tutanağının tüm sayfalarının dosya arasında bulunmaması nedeniyle oturduğu yer belirlenememiştir. 2918 sayılı Karayolları Trafik Kanunu'nun 78. maddesinde "belirli sürücülerin ve yolcuların, araçların sürülmesi sırasında koruyucu tertibat kullanmaları zorunludur... kullanma ve yolların özelliği gözetilerek hangi tip araçlarda sürücülerinin ve yolcularının şehiriçi ve şehirlerarası yollarda hangi şartlarda hangi koruyucu tertibatı kullanacakları ve koruyucuların nitelikleri ve nicelikleri ile emniyet kemerlerinin hangi araçlarda hangi tarihten itibaren kullanılacağı yönetmelikte belirtilir" düzenlemesi yapılmıştır.
 
@@ -108,6 +112,8 @@ AŞ. vekilinin yerinde görülen istinaf taleplerinin kabulü ile ilk derece mah
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacılar vekili ile davalı ... San. Ve Tic. AŞ. vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882585500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -122,6 +128,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2023/494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878503600)
+
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
 
 Dosya içeriğine, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde usul ve yasaya aykırı bir yön bulunmamasına ve özellikle 26/04/2016 tarihinde yayınlanarak yürürlüğe giren 6704 sayılı Kanunu'nun 5. maddesiyle değişik 2918 sayılı KTK'nın 97. maddesinde düzenlenen dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunmasına ilişkin dava şartının tamamlanabilir nitelikte olmasına ve yargılama sırasında davacı tarafça davalı sigorta şirketlerine başvurulmuş olmasına, bedensel zararın bir türü olan geçici iş göremezlik zararının davalı tarafın sorumluluğunda bulunmasına, dosya kapsamına alınan kazanın oluş şekli ile kaza tespit tutanağındaki belirlemeler ve ceza yargılamasında tespit edilen maddi olgulara uygun şekilde düzenlenen, denetime açık ATK Trafik İhtisas Dairesi raporu ile kusura ilişkin 18/02/2019 tarihli bilirkişi raporu arasında çelişki bulunmamasına, davacının yaralanmasının niteliği gözönüne alındığında emniyet kemeri takmadığının usulüne uygun ispat edilememesi nedeniyle müterafik kusur indirimi yapılmamasına göre ilk derece mahkemesinin kararında isabetsizlik bulunmadığından davalı taraf vekillerinin yerinde bulunmayan istinaf
@@ -130,6 +138,8 @@ taleplerinin HMK 353/1-b/1 gereğince esastan reddine karar vermek gerektiği so
 GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı ... Sigorta A.Ş. vekili ve davalı ... Sigorta A.Ş vekilinin istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880779300)
 
 Davacı vekili dava dilekçesinde özetle; 03.09.2015 tarihinde müteveffa muris...'ün de yolcu olarak bulunduğu davalı ... Sigorta A.Ş.'ye trafik sigortalı, .. sevk ve idaresindeki ... plakalı araç ile sigortasız ... sevk ve idaresindeki ... plakalı aracın çarpışması ile meydana gelen ölümlü trafik kazası neticesinde destek ...'ün vefat ettiğini, trafik tespit tutanağına göre ... plakalı araç sürücüsü ...'ın asli kusurlu diğer araç sürücüsü ...'nın ise tali kusurlu olduğunu, müteveffanın kaza tarihinde 16 babasının 43 annesinin ise 39 yaşında olduğunu belirterek fazlaya ilişkin dava ve talep hakları saklı kalmak kaydı ile ... ve ... için ... plakalı araç sürücüsü ...'ın kusuru nispetinde ...
 
@@ -147,6 +157,8 @@ Sigorta A.Ş.'ye trafik sigortalı, sürücü ... yönetimindeki ... plakalı ar
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sigorta A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2023/406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877963200) ⚠ Bedesten künyesindeki karar tarihi (16.03.2023) metindeki hüküm tarihiyle (15.03.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili dava dilekçesinde; 15.08.2016 tarihinde, davalı ...'in, sevk ve idaresindeki kamyonet ile davacı ...'ın sevk ve idaresindeki motorsiklete çarparak davacının ağır şekilde yaralanmasına sebebiyet verdiğini, trafik kazası tespit tutanağı ile davalının kazanın oluşumunda tam kusurlu olduğunun tespit edildiğini, kaza sonucu davacı ...'ın yapılan tüm tedavilere rağmen %98 engelli hale geldiğini, bu nedenle Kocaeli 1.
 
@@ -166,12 +178,16 @@ Kaza tespit tutanağında davacı sürücü ...'in kaza anında kaskının takı
 
 ## İstanbul BAM 40. HD 2023/302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879994800)
+
 Maluliyet raporuna yönelik istinaf itirazının incelenmesi; Mahkemece hükme esas alınan ATK 3. Adli Tıp İhtisas Kurulu'nun 08/03/2017 tarihli raporunda, davacının 05.04.2013 tarihinde geçirdiği araç dışı trafik kazasına bağlı arızası sebebiyle Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre %14.3 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme (iş göremezlik) süresinin kaza tarihinden itibaren 4 aya kadar uzayabileceği tespit edilmiştir. ATK raporunun incelenmesinde, tedavi sürecinde düzenlenen belgeler, raporlar değerlendirilerek kaza tarihinde yürürlükte olan yönetmelik hükümlerine göre düzenlendiği anlaşılmakla mahkemece hükme esas alınmasında isabetsizlik bulunmamaktadır. 2-Müterafik kusura yönelik istinaf itirazının incelenmesi;
 Tazminat hesabının karşı araç sürücüsünün kusuru oranında yapılması, müterafik kusur indiriminden ancak davacının yolcu olarak bulunduğu araç sürücüsünün yararlanabilmesi, dolayısıyla karşı araç sürücüsünün kusuru oranında hesaplama yapıldıktan sonra diğer araç sürücüsünün yararlanabileceği indirim sebebinin uygulanması mümkün olmadığından bu yöne ilişkin istinaf itirazı da yerinde görülmemiştir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 26. HD 2023/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887368800)
 
 Davacı vekili dava dilekçesinde; davalı sigorta şirketi tarafından ZMMS poliçesi düzenlenmiş olan aracın 09/02/2014 tarihinde karışmış olduğu trafik kazası sonucunda davacının daimi sakat kaldığını, trafik kazası tespit tutanağında kaza sırasında sürücü ve yolcunun aracın dışına fırlaması ve ağır yaralı olmaları, bilinçlerinin kapalı olmasından dolayı sürücünün kim olduğunun kesin olarak tespit edilemediğinin belirtildiğini, devamında yapılan ceza yargılaması sonucu ihdas edilen karar ile aracı davacının arkadaşı maktul...'in kullandığı daha muhtemel görünmektedir denilerek davacı hakkında beraat kararı verildiğini, anılan mahkeme kararı ile araç sürücüsü...'ün 8/8 oranında kusurlu olup, davacı yolcu konumunda olduğundan kusursuz olduğunu, davacı tarafından 11.02.2015 tarihinde sigorta şirketine maluliyet tazminatının ödenmesi için talepte bulunulduğunu ancak olumlu bir cevap alınamadığını, bu nedenle bir kez daha talebi mahkeme kararını dikkate alarak yinelediklerini ancak herhangi bir cevap verilmediğini, aktüer hesaplamasının asgari ücret üzerinden yapılmasını talep ettiklerini, davacı adına Sigorta Tahkim Komisyonuna yapılan başvuru neticesinde 2016/20306 Esas - 2016/33276
 Karar ile davanın adli yargıda açılmasının uygun olacağına karar verildiğini beyanla, fazlaya ait alacakları saklı kalmak kaydıyla şimdilik 5.000,00-TL tazminatın kaza tarihinden itibaren avans faizi ile birlikte davalıdan tahsilini talep etmiş; 30/05/2018 tarihli celsede 5.000,00-TL dava değerinin tamamının sürekli iş göremezlik tazminatı ilişkin olduğunu beyan etmiş; 14.01.2020 havale tarihli ıslah dilekçesi ile talebini toplam 268.000,00-TL’sına yükseltmiştir.
@@ -192,6 +208,8 @@ başka ifadeyle bu indirimlerin sonuca etkili olmamasına,bu nedenle davacının
 Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2023/254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056196600)
 
 Davalı vekili cevap dilekçesinde özetle; huzurdaki davanın zamanaşımı süresinde açılmadığını, dava açılmadan önce davacılar tarafından müvekkil şirkete başvuru yapılmadığını, murisin kazanın oluşumunda tam kusurlu olduğunu, bu nedenle davacıların tazminat hakkı bulunmadığını, müteveffanın, davacılara destek olduğu hususunun ispatlanması gerektiğini beyan ederek davanın reddini dilemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/2175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982353700)
+
 Bu halde, davacı davalı sigorta şirketinden manevi tazminat talep etmediği halde, davalı sigorta şirketi yönünden manevi tazminat talebinin reddi ile davalı sigorta şirketi lehine red vekalet ücretine hükmedilmesi doğru olmamıştır.c-)Somut olayda; kaza tarihi (2015), kusur durumu ( %75 davalı kusuru), davacının yaralanmasının niteliği, maluliyeti ve iyileşme süresinin uzunluğu, somut olayın özellikleri, tarafların sosyal ve ekonomik durumları ve paranın alım gücü hep birlikte nazara alındığında, manevi tazminatın amacının, zarara uğrayan kişinin duyduğu manevi acıyı bir dereceye kadar yumuşatmak, bozulan manevi dengeyi onarıp düzeltmek, bir teselli, bir savunma ve ruhu tatmin etmek olduğu, Hakimin manevi tazminat miktarını tarafların kusur oranlarına, sosyal ve ekonomik durumlarına ve adalete uygun olarak takdir etmesi gerektiği, takdir edilecek miktarın, manevi tazminatın tutarını etkileyecek özel hal ve şartlar da göz önünde tutularak, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olması gerektiği gibi davacılar lehine anılan ilkeler de dikkate alınarak manevi tazminatın takdir edilmesi gerekirken mahkemece somut olaya uygun
 düşmeyecek şekilde manevi tazminatın davacı için bir miktar az takdir edilmesi de doğru görülmemiştir.4-Dahili davalı SGK'nın istinaf itirazlarının incelenmesinde;Dahili davalı kurum SGK harçtan muaf olmakla, yerel mahkemece dahili davalı SGK'nın harçtan sorumlu tutulmamış olduğu göz önüne alındığında dahili davalı SGK vekilinin bu husustaki istinaf itirazı yerinde değildir.Ancak;2918 sayılı Kanun’un 98.maddesinde değişiklik yapan 6111 sayılı Kanun’un 59. maddesi ve geçici 1. maddesi ile, trafik kazası sebebiyle kazazedelerin sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı ve yine bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin de Sosyal Güvenlik Kurumu tarafından karşılanacağı hükme bağlanmıştır. Buna göre;
 
@@ -31,6 +33,8 @@ düşmeyecek şekilde manevi tazminatın davacı için bir miktar az takdir edil
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,I/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına yönelik davalı ... Şirketi vekilinin istinaf başvurusunun yukarıda (1) nolu bentte açıklanan nedenlerle HMK'nın 346/1 ve 352.madde hükümleri uyarınca USULDEN REDDİNE, yukarıda (2) nolu bentte açıklanan nedenlerle davalı ... vekilinin istinaf itirazlarının HMK 353/1.b-1 maddesi gereğince ESASTAN REDDİNE yukarıda (3) nolu bentte açıklanan nedenlerle davacılar vekilinin istinaf itirazlarının KABULÜNE; yukarıda (4) nolu bentte açıklanan nedenlerle dahili davalı SGK vekilinin istinaf itirazlarının KISMEN KABULÜNE; a/İstinaf eden davacılar tarafından peşin yatırılan 215 …
 
 ## İstanbul BAM 8. HD 2023/1948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972530700)
 
 Kazaya karışan aracın 17.03.2010 tarihinde sigortalıları olan ... tarafından ... satıldığı, yani araç işleteninin 17.03.2010 tarihinde satış sonucunda değiştiği, somut olayda uygulanması gereken Trafik Sigortası Genel Şartları'nın "İŞLETENİN DEĞİŞMESİ" başlıklı C.4 hükmünde, yeni işleten için poliçenin geçerlilik süresinin; işletenin değiştiği tarihten itibaren 10 gün ile sınırlandırıldığı, dava konusu kazanın ise, araç işleteninin değiştiği tarihten 15 gün sonra 01.04.2010 tarihinde meydana geldiği, müvekkili şirket nezdindeki ... nolu Trafik Sigorta Poliçesinin geçerliliğinin, yeni işleten için 27.03.2010 tarihinde (dava konusu trafik kazasından önce) sona erdiği, dolayısıyla müvekkili şirketin davacıya karşı Trafik Sigorta Poliçesi sebebiyle herhangi bir tazmin sorumluluğu bulunmadığı, bu nedenle davanın pasif husumet ehliyeti bulunmadığından reddi yerine kabulüne karar verilmesinin hatalı olduğu, hususlarına ilişkindir.Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı istemine ilişkindir.
 Taraflar arasındaki uyuşmazlıkta öncelikle çözüme kavuşturulması gereken husus; kazaya karışan aracın sigortalı tarafından kazadan önce satılmış ve kazanın da bu satıştan sonra meydana gelmiş olması durumunda, sigortacının meydana gelen sonuçtan sorumlu olup olmayacağı hususudur.2918 sayılı Karayolları Trafik Kanunu’nun 91–101.maddelerinde zorunlu mali sorumluluk sigortası düzenlenmiştir. Bu sigortanın amacı, trafik kazaları nedeniyle 3.kişilerin uğrayacakları zararların kolayca tazmin edilmesini sağlamaktır. Bu sigorta işleteni değil, aracı takip etmektedir. Zorunlu mali sorumluluk sigortası işletenin Karayolları Trafik Kanunu'nun 85/1. maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere yapılmaktadır.
@@ -44,6 +48,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukar
 
 ## İstanbul BAM 8. HD 2023/1818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959172800)
+
 Yönetmeliği'nin 9/1-ç hükmüne göre "Sigorta şirketinin malî bünye zaafiyeti nedeniyle sürekli olarak bütün branşlarda ruhsatlarının iptal edilmesi ya da iflası halinde ödemekle yükümlü olduğu maddi ve bedensel zararlar için" ...'na başvurulabileceği, 28/06/2011 tarihinde içinde yolcu olarak bulunduğu ... plakalı aracın yaptığı trafik kazası sonucu ...'un vefat ettiği, kızını kaybeden davacıya davalı ...'nın meydana gelen zararı tazminle yükümlü bulunması gerektiğinden, hükme elverişli görünen bilirkişi raporu doğrultusunda davanın kabulüne karar verilmesi gerekmiştir." gerekçesi ile; Davanın ıslah edilmiş hali ile KABULÜ ile 51.405,25.-TL 'nin dava tarihinden (28/12/2018) itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, verilen karar davalı vekili tarafından istinaf edilmiştir. Davalı vekilinin istinaf sebepleri;
 Dava tarihinden önce müvekkili kuruma gerekli belgelerle başvuru yapılmadığından, tazminat talebi için başvuru şartı yerine getirilmeden ikame edilen bu davanın usulden reddi gerekirken kabulünün hatalı olduğu, bu davadan ötürü müvekkili kurumun herhangi bir sorumluluğu bulunmadığı, ... plakalı aracın kaza tarihini kapsayan Trafik (ZMSS) Sigortası bulunduğu, bu hususun mahkemece de kabul edildiği, davanın ...
 
@@ -55,6 +61,8 @@ gerektiği düzenlenmiş, aynı değişiklikle sigorta kuruluşunun başvuru tar
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Davalı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 19. Asliye Ticaret Mahkemesi'nin 06/07/2020 tarih ve 2018/1255 Esas 2020/303 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2023/1731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954992700)
 
 Dava, trafik kazasından kaynaklanan araç hasarı, değer kaybı ve kazanç kaybı istemine ilişkindir.
 
@@ -72,6 +80,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı vekili tarafından yapıl
 
 ## İstanbul BAM 9. HD 2023/1651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946764600)
+
 Dava, yaralamalı ve maddi hasarlı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -85,6 +95,8 @@ Dava dilekçesinde davacı ... yönünden manevi tazminatın tüm davalılardan 
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-A-Davacılar vekili ile davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi manevi tazminat kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/1305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964222700)
 
 Dava, davacı sigorta şirketinin, sigortalısına ödediği tedavi gideri, iş göremezlik ödeneği ve diğer giderlerin, zarardan sorumlu olduğunu ileri sürdüğü davalılardan, rücuen tazmini istemine ilişkindir.
 
@@ -101,6 +113,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sanayi ve Tica
 
 ## İstanbul BAM 9. HD 2023/1238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917688700)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -116,6 +130,8 @@ Bu durumda kayıt maliki olan davalı şirket, aracı noter sözleşmesiyle uzun
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2023/1215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935712100)
 
 Dava, sigorta şirketinin trafik kazası nedeni ile sigortalısına yaptığı ödemenin rücuen tazmini amacıyla başlattığı icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -144,6 +160,8 @@ Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlar�
 Somut olayda Trafik polisleri tarafından düzenlenen kaza tespit tutanağına göre kazaya karışan .............. plakalı araç malikinin ..... ve poliçe numarasının ...... olduğunun belirtildiği, davalı sigorta şirketinin eski malikin zorunlu trafik sigortacısı olduğu, araç satışı sonrasında, kaza tarihinden 7 gün önce, yeni malik tarafından .......... İle ZMMS poliçe düzenlettiği, yeni işleten sözleşme yapıldığı anda davalının sorumluğunun sona erdiği, davacının kaza tespit tutanağındaki bilgilere rağmen hatalı olarak davalıya husumet yönelttiği, her ne kadar yargılama sırasında husumet yöneltilemeyeceği itirazı ileri sürülmese de, dava şartı olması sebebi ile her aşamada resen gözetilecek olması nedeniyle davanın pasif husumet yokluğundan reddi gerekmiştir.
 
 ## Ankara BAM 35. HD 2023/1119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935628100)
 
 Davacı vekili dava dilekçesinde; davalılardan ... adına trafikte kayıtlı olup, diğer davalı ...'nın kullandığı ve olay tarihi itibari ile trafik sigorta poliçesi düzenlenmediği için trafik sigortası poliçesi kapsamında oluşan zararları ödemekle yükümlü olduğu belirtilen ...'nın sorumluluğundaki ... plaka sayılı araç ile davacının içerisinde yolcu olarak bulunduğu ... plaka sayılı araçların 11/11/2018 tarihinde neden oldukları kaza sonucu davacının yaralandığını belirterek sürekli iş göremezlik zararı için 100,00 TL, geçici iş göremezlik zararı için 50,00 TL ve bakıcı gideri için 50,00 TL olmak üzere toplam 200,00 TL maddi tazminatın tüm davalılardan kaza tarihinden itibaren işleyecek avans faizi ile birlikte, 15.000,00 TL manevi tazminatın davalı gerçek kişilerden kaza tarihinden itibaren işleyecek yasal faiziyle birlikte tahsiline karar verilmesi istemiştir.
 

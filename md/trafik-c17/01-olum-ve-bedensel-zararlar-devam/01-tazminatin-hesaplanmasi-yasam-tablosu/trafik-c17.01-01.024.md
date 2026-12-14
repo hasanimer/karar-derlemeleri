@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866294100)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -41,6 +43,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekili ile dav
 
 ## İstanbul BAM 9. HD 2023/133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866781800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -54,6 +58,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş 
 
 ## İstanbul BAM 8. HD 2023/108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860824200)
+
 İlk derece mahkemesince yapılan yargılama sonunda; "Mahkememizce atanan aktüerya uzmanı bilirkişi tarafından sunulan bilirkişi raporunda yapılan hesaplamaların ve varılan sonucun hukuka ve hadiseye uygun olduğu, raporun denetime açık ve hüküm kurmaya elverişli olduğu anlaşıldığından bilirkişi raporundaki hesaplama doğrultusunda aşağıdaki şekilde davanın kabulüne ilişkin hüküm kurulmuştur." gerekçesi ile davanın KABULÜNE, 150.000,00-TL bakıcı tazminatının (tedavi giderinin) dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınıp davacıya verilmesine karar verilmiş, verilen karar davacı vekili tarafından süresinde istinaf edilmiştir. Davalı ... vekilinin istinaf başvuru sebepleri; 10/01/2009 kaza tarihi itibarıyla geçerli olan ve ceza yargılamasında uygulanan Ceza Kanunun da öngörülen ceza zamanaşımı süresinin dolmuş bulunduğu, ceza kanununda öngörülen zamanaşımı süresinin, her halde olay tarihinden itibaren işlemeye başladığı, kaldı ki, Yargıtay 17.
 Hukuk Dairesi’nin 2012/7710E.- 2013/4600K. sayılı kararı uyarınca da, "Süren tedavi bulunmadığı ve zararda gelişen bir değişiklik olmadığı sürece, rapor tarihinin öğrenme tarihi olamayacağı yönünde" karar verildiği, ayrıca davacı tarafın ıslah talebinde bulunduğu tarih ile olay tarihi arasında geçen süre göz önüne alındığında, ceza zamanaşımı süresi dolduğu, bu nedenle zamanaşımına uğrayan davanın reddi gerekirken kabulüne karar verilmesinin hatalı olduğu hususlarına ilişkindir.İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;Dava, trafik kazası sonucu yaralanma nedeniyle bakıcı gideri istemine ilişkindir. 2918 sayılı KTK.nun 109. maddesinde haksız fiil niteliğindeki trafik kazalarından doğan tazminat taleplerinin, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağı, davanın, cezayı gerektiren bir fiilden doğması ve ceza kanununun bu fiil için daha uzun bir zamanaşımı süresi öngörmüş olması halinde, bu sürenin maddi ve manevi tazminat talepleri içinde geçerli olacağı hüküm altına alınmıştır.
 
@@ -62,6 +68,8 @@ Hukuk Dairesi’nin 2012/7710E.- 2013/4600K. sayılı kararı uyarınca da, "Sü
 K A R AR/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/97 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862901800)
 
 Her ne kadar yeni ZMSS Genel Şartlar'ın A.5.b. maddesinde, tedavi süresine ilişkin geçici bakıcı gideri ve çalışma gücünün kısmen veya tamamen azalmasına bağlı giderlerin, sağlık giderleri teminatı kapsamında olduğu ve bu teminatın da Sosyal Güvenlik Kurumunun sorumluluğunda olduğu, bu nedenle sigorta şirketlerinin sorumluluğunun bulunmadığı açıklanmış ve Mahkemece de, bu gerekçe ile davacının bakıcı gideri tazminatı talebinin reddine karar verilmiş ise de; 6111 sayılı Kanun ile değişik 2918 sayılı Kanun'un 98. maddesinde Sosyal Güvenlik Kurumu tarafından karşılanacak tedavi giderleri arasında geçici iş göremezlik ve geçici bakıcı gideri tazminatı sayılmamıştır. Bu durumda, Sosyal Güvenlik Kurumunun sorumluluğu, alt norm düzeyindeki Genel Şartlar ile genişletilemeyeceğinden, sözü geçen ilgili Genel Şartlar'daki hükmün uygulanması mümkün değildir. Başka bir deyişle davacı vekilinin istinaf başvurusundaki iddia ve itirazlar yerindedir. O halde, Mahkemece, dosyada bulunan Adli Tıp Kurumu 2.
 İhtisas Kurulunun 02/10/2019 tarihli raporu da dikkate alınarak davacının bakıcıya muhtaç olup olmadığı yönünden ATK'dan ek rapor alınması, bakıcıya muhtaç olması halinde bakıcı gideri tazminatı yönünden aktüerya raporu alınması sonucunda, tarafların delillerinin değerlendirilerek bakıcı gideri tazminatı yönünden nihai bir kararın verilmesi gerekmektedir. Bu bağlamda; davacı vekilinin istinaf başvurusunun kabulüne, HMK'nın 353/1-a/6. maddesi gereğince İlk Derece Mahkemesi kararının kaldırılmasına, dosyanın yukarıda belirtilen şekilde işlem yapılmak üzere Mahkemesine gönderilmesine" karar verilmiştir. İlk Derece Mahkemesince Dairemizin kararı doğrultusunda ATK'dan ve aktüer bilirkişisinden raporlar aldırılmıştır. Mahkemece karara dayanak yapılan Adli Tıp Kurumu 2. İhtisas Kurulunun 21/04/2021 tarihli raporunda; davacının 26/12/2017 tarihinde geçirdiği trafik kazasına bağlı yaralanması nedeniyle, 11/10/2008 tarih ve 27021 sayılı Resmi Gazete'de yayımlanan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği'nin 15/a maddesi kapsamında başka birinin sürekli bakımına muhtaç olduğu;
@@ -72,6 +80,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin istinaf 
 
 ## İstanbul BAM 40. HD 2023/86 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869912000)
+
 TBK'nın 54. maddesi kapsamında açılan davalarda, maddede öngörülen meslekte kayıp oranının belirlenmesinde yargısal uygulamalarda, kaza tarihi itibarıyla ayırım yapılarak kaza tarihi 11/10/2008 tarihinden önce ise Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01/09/2013-01/06/2015 tarihleri arası Maluliyet Tespiti İşlemleri Yönetmeliği, 01/06/2015-20/02/2019 tarihleri arası Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmelik, 20/02/2019 tarihinden sonra Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri dikkate alınarak maluliyet raporu alınması gerektiği kabul edilmektedir. Mahkemece, belirtilen uygulama dışında, somut olayda kaza tarihi 17/02/2015 olmasına karşın, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre düzenlenen Adli Tıp Kurumu raporundaki meslekte kazanma gücü kaybı oranı dikkate alınarak düzenlenen aktüer raporunda hesaplanan tazminat miktarı benimsenerek karar verilmiştir.
 Eldeki davada olduğu gibi, TBK'nın 54. maddesi kapsamında çalışma gücünün azalmasından doğan kayıp nedeniyle açılan davalarda, beden ve ruh tamlığı ihlallerinin, zarar görenin sanatına veya mesleğine yapmış olduğu etkinin ve bunun oranının gözetilmesi ile belirlenmesi gerekir. 2918 sayılı kanunun 90. maddesinde zorunu mali sorumluluk sigortası kapsamındaki tazminatlar anılan kanunda öngörülen usul ve esaslara tabi olup ayrıca bu kanunda düzenlenmeyen hususlarda TBK'daki haksız fiillere ilişkin hükümlerin uygulanacağı öngörülmüştür. Davacının meslekte kazanma gücü kaybı oranının belirlenmesi bakımından (somut olayda) kaza tarihi itibarıyla yargısal uygulamalarda uygulanması kabul edilen (28/09/2021 tarihli R.G.'de yayımlanan Maluliyet ve Çalışma Gücü Kaybı Tespiti İşlemleri Yönetmeliği ile yürürlükten kaldırılan) Maluliyet Tespiti İşlemleri Yönetmeliği yürürlükte olduğu gibi, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği de yürürlüktedir.
 
@@ -80,6 +90,8 @@ Eldeki davada olduğu gibi, TBK'nın 54. maddesi kapsamında çalışma gücün�
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2023/83 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860803700)
 
 Dava; trafik kazası sonucunda meydana gelen bedensel zarara dayanarak açılmış maddi ve manevi tazminat isteğine ilişkindir.
 
@@ -93,6 +105,8 @@ indirime gidilmeksizin yazılı biçim ve şekilde karar verilmiş olmasında bi
 KARAR/ Gerekçe uyarınca; 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı ... Sigorta Şirketi vekili, davalılar ... ve ... Tic. Ltd. Şti vekili ve davacı vekili tarafından yapılan istinaf başvurularının HMK.m.353/1-b/1 hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Gaziantep BAM 17. HD 2023/58 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889293000)
 
 Davalı vekili cevap dilekçesinde özetle; usulüne uygun başvurunun yapılmadığını, arabuluculuğa başvurulmadığını, kalıcı dönem ile geçici dönem bakıcı giderinin teminat dışında olduğunu, sigortalının kusuru ve sigorta limitleriyle sorumlu olduklarını, genel şartlara göre uzman bilirkişi aracılığıyla asgari ücret üzerinden hesabın yapılması gerektiğini,bu nedenle davanın reddine karar verilmesini talep etmiştir.
 
@@ -108,6 +122,8 @@ Trafik kazasından kaynaklanan bedensel zararlara ilişkin tazminat hesaplamalar
 
 ## İzmir BAM 11. HD 2023/30 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848680200)
+
 İDM 'ce kaza tespit tutanağı ile SGK kayıtlarının getirtildiği, mahallinde bilirkişi refakatinde keşif yapıldığı, meydana gelen kazada sürücüsü, plakası ve araç maliki tespit edilemeyerek kaza mahallinden firar eden aracın sürücüsünün 2918 Sayılı Karayolları Trafik Kanununun Madde:84-h) ve Madde:57-b-4) kurallarına riayet etmediğinden ötürü bu trafik kazasının meydana gelmesinde %75 (Yüzdeyetmişbeş) oranında asli kusurlu, ... plaka numaralı motosiklet sürücüsü ... ’ in ise 2918 Sayılı Karayolları Trafik Kanununun Madde:52-a ve b) maddeleri ile, Madde:48 (Uyuşturucu, uyarıcı maddeleri almış olan sürücüler ile alkollü olan sürücülerin karayollarında araç sürmeleri yasaktır.) kurallarına aykırı davrandığından ötürü %25 (Yüzdeyirmibeş) oranında tali kusurlu olduğu, davacının maluliyetine ilişkin olarak Dokuz Eylül Üniversitesi Adli Tıp Anabilim Dalı Başkanlığı'ndan 03/05/2019 tarihli maluliyet raporunun alındığı, işbu raporda olay tarihi itibariyle geçerli bulunan "Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik" hükümleri gereğince kişinin özür oranının (sürekli iş göremezlik oranının) %4 olduğu, geçici iş göremezlik süresinin 90
 (doksan) gün olduğu, kırık sonucu meydana gelen sekel ile trafik kazası arasında illiyet bağının bulunduğunun rapor edildiği, aktüerya bilirkişisi tarafından TRH 2010 ve %1,8 teknik faiz uygulanmak suretiyle geçici ve sürekli işgöremezlik nedeniyle tazminat hesabının yapıldığı, her ne kadar bilirkişi tarafından %1,8 teknik faiz uygulanarak hesaplama yapılmış, oysa ki Yargıtay 17 H.D. ve 4. H.D. son dönemdeki kararlarında TRH 2010 Yaşam Tablosuna ve progresif rant metoduna göre tazminatın hesaplanması gerektiği (Yargıtay 4. H.D'nin 22.06.2021 tarih 2021/3089E, 2021/3441K) açıklanmış ise de istinafa gelenin sıfatına göre bu husus kaldırma nedeni yapılmamıştır.
 
@@ -119,6 +135,8 @@ Kazadan sonra Dokuz Eylül Üniversitesi Adli Tıp Ana Bilim Dalı Başkanlığ�
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2023/27 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847021700)
 
 Davacılar vekili asıl davaya ilişkin dava dilekçesinde özetle; 06.06.2016 tarihinde davalı ...İnşaat Madencilik Nakliyat ... Ltd.
 
@@ -139,6 +157,8 @@ Asıl ve birleşen davanın davacıları tarafından cenaze ve defin giderlerine
 Asıl ve birleşen dosya davacıları vekilinin istinaf kanun yolu başvurusunun kabulüyle Trabzon Asliye Ticaret Mahkemesinin 02.11.2021 tarih ve 2017/4 Esas, 2021/711 Karar sayılı kararının HMK'nun 353/(1)-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/18 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862063700)
 
 Mahkemenin hükmüne esas aldığı bilirkişi kurulu tarafından düzenlenen raporda; davalı sürücüler ... ve ...'ın yönetimindeki araçlar ile davacılar ... ve ...'ın desteği ölen ...'ın kaza sırasındaki konumları ve adları geçen davalı sürücülerin davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranlarının; yasal dayanaklarıyla birlikte, eylemler ile sonuç arasındaki nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığı anlaşılmış; aktüerya uzmanı bilirkişi raporunda ise davacıların destekten yoksun kalmalarından kaynaklanan zararının, 23/8/2011 günü meydana gelen trafik kazası bakımından Yargıtayın süreklilik taşıyan kararlarına uygun biçimde PMF 1931 Yaşam Tablosu esas alınarak ve buna göre destek ...'ın 64 yaşına kadar yaşayacağı, bir yıl süreyle zorunlu askeri hizmetini yerine getireceği kabul edilerek, davacıların desteği ölen ...'ın yaşı, destek süresi, kazanç durumu ile desteğin muhtemel süresi ve destek gelirinin paylaştırılması suretiyle, asgari ücret yönünden hüküm tarihine en yakın veriler esas alınarak, Kanuna ve Yargıtay'ın süreklilik gösterilen kararlarına uygun biçimde
 belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişiler kurulunun kusura ilişkin raporu ile aktüerya uzmanı bilirkişinin raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı kabul edilmiş, diğer yandan nüfus kaydı içeriğine göre 23/9/2005 doğumlu olup olayın meydana geldiği 23/8/2011 tarihi itibarıyla 5 yaşını doldurmuş olup da 6 yaşından küçük olduğu anlaşılan ölen ...'ın, nüfus kaydına göre 6/11/2007 tarihinde doğduğu anlaşılan kardeşi davacı ...'a ileride destek olacağının kanıtlanması olanağı bulunmadığından, davacı ...'ın açtığı destekten yoksun kalma tazminatı davasının reddine karar verilmesinde isabetsizlik görülmemiştir.

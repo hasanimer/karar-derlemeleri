@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2021/1186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688793800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dava konusu trafik kazasının oluşumunda davalı tarafça sigortalı araç sürücüsü ...'nın yüzde yüz oranında asli ve tam kusurlu olduğu, davacı araç sürücüsü ile dava dışı ... plaka sayılı araç sürücülerinin kazanın oluşumunda kusurunun bulunmadığı, davacının sevk ve idaresindeki ... plaka sayılı aracın kaza sebebiyle onarımının ekonomik olmayacak şekilde hasarlandığı, aracın kaza tarihi itibariyle ikinci el rayiç değerinin 40.000,00 TL, sovdaj değerinin ise 12.500,00 TL olduğu, davacı aracının hasarından kaynaklı 27.500,00 TL hasar bedeli zarar oluştuğu, bu miktarın ZMSS poliçesi limiti ve kapsamı dahilinde kaldığı gerekçesiyle davanın kabulü ile 27.500,00 TL hasar bedeli maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ dava konusu araçta bulunan hasarlı yedek parça saptamalarının ve değerlend
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2021/1078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685047600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı nezdinde sigortalı araç sürücüsünün % 100 oranında kusurlu olduğu, davacıya ait araç sürücüsünün kusuru bulunmadığı, kaza nedeniyle KDV dahil 35.382,00 TL hasar ve 5.000,00 TL değer kaybı oluştuğu, davalı tarafça toplam 31.000,00 TL olarak davanın ıslah edildiği, davalının 30.000,00 TL hasar, 1.000,00 TL değer kaybı talebinin kabulü gerektiği gerekçesiyle davanın kabulü ile 31.000,00 TL'nin(16.000,00 TL'sine dava tarihinden, 15.000,00 TL'sine ıslah tarihinden itibaren işleyecek reeskont faizi ile birlikte) davalıdan tahsiline karar verilmiştir.
 
@@ -51,6 +55,8 @@ Mahkemece Adli Tıp Trafik İhtisas Dairesinden alınan rapor benimsenerek hük�
 İzmir 1. Asliye Ticaret Mahkemesinin 17.07.2018 tarih 2016/276 E, 2018/718 K sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2021/996 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696210200)
 
 Davalı ... Ltd.
 
@@ -95,6 +101,8 @@ Tarafların ilk derece mahkemesince hükme esas alınan bilirkişi raporuna kar�
 
 ## İstanbul BAM 9. HD 2021/902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660376500)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -127,12 +135,16 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 40. HD 2021/723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670656100)
+
 HMK'nin 279'uncu maddesine uygun düzenlenen, somut olgulara dayanan ve yeterli gerekçeyi de taşıyan bilirkişiler tarafından düzenlenen raporun yangının nedenine ilişkin bölümünün hükme esas alınmasında hukuka aykırılık bulunmamaktadır.Zararın meydana geldiği tarihte yürürlükte olan 4077 sayılı Tüketicinin Korunması Hakkında Kanunun (TKHK) 4'üncü maddesi uyarınca ithalatçının ayıplı maldan sorumlu olması; davaya konu otomobilin satış ve teslim tarihi ile zararın ortaya çıktığı tarih arasında 4077 sayılı TKHK'nin 4'üncü maddesinde öngörülen iki yıllık zamanaşımı dolmadığı gibi, yukarıda açıklanan bilirkişi raporu ile açıklanan ayıbın basit bir gözlemle ve kolayca ortaya çıkabilecek olmaması nedeniyle gizli ayıp niteliği taşıması ve malın ayıplı olduğunun zararın gerçekleştiği anda öğrenilmesi nedenleriyle, davalı vekilinin pasif husumete, ayıp ve ihbar yükümlülüklerine, zamanaşımına ve üretimden kaynaklanan herhangi bir ayıp bulunmadığına ilişkin istinaf nedenleri yerinde görülmemiştir.Bilirkişiler tarafından dava dilekçesi ekinde dosyaya sunulan davaya konu otomobilin fotoğrafları, davacı ... şirketine düzenlenen ekspertiz raporu ile bilirkişiler tarafından saptanan onarım giderine
 göre; onarımının ekonomik olmadığı açıkça belli olan davaya konu otomobilin, hasara uğradığı tarihteki hasarsız halinin rayiç değerinden, sovtajının rayiç değeri çıkarılarak belirlenecek gerçek zarara hükmedilmesi gerekirken, değer kaybı ile birlikte onarım bedeline hükmedilmesi doğru olmamıştır.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun kabulü ile, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi gereğince kaldırılmasına …
 
 ## İstanbul BAM 14. HD 2021/564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653330200)
 
 Somut olayda, davacının dava dışı şirkete ait emtiaları karayolu nakliyat poliçesi ile sigortaladığı, sigortalı şirketin yurtdışındaki yabancı firmadan satın aldığı emtiaların, bir nolu davalı şirket aracılığı ile nakli hususunda anlaştıkları, bir nolu davalı şirketin, taşıma işinin karma taşıma işi olması nedeniyle taşıma işleri organizatörü sıfatına sahip ... niteliğinde olduğu, iki ve üç nolu davalıların ise konişmento düzenleyen akdi taşıyıcı sıfatları bulunduğu anlaşılmaktadır. Dosya içerisindeki ''Karayolu Emtia Nakliyat Sigorta Poliçesi'' isimli belgenin incelenmesinde; tanzim tarihinin 16.06.2015, yükleme tarihinin 16.06.2015, sigortacının ... A.Ş. olduğu, 3 adet jumbo ve listesi bulunan yedek parçaların karayolu nakliyat sigorta poliçesine konu edildiği, toplam bedelin 4.790.000 Euro olduğu, ... A.Ş.'nin borçlu sıfatıyla alacaklının ... İnşaat'a 291.500 Euro ödeme yaptığı, ...'a ait hesap hareketlerinden anlaşılmaktadır. Dosya içerisinde ''İbraname '' başlıklı belgenin incelenmesinde; ...
 A.Ş.tarafından tanzim edilen Karayolu Nakliyat Emtia Sigorta Poliçesi ile sigortalı olan rizikoda 27.07.2015 tarihinde meydana gelen hasara yönelik belirlenin tazminat alacağının 291.500 Euro olduğu hususunda tarafların mutabık olduklarını, iş bu tazminat bedelinin ...'dan nakden ve tamamen aldıklarını ve ...'ı ibra ettiklerini bildirir nitelikte ... yetkililerinin 27.11.2015 tarihli ibranamesi mevcuttur. ''Karayolu Emtia Nakliyat Sigorta Poliçesi''nin incelenmesinde; yükleri Cezayir Oran Limanından fiilen teslim alınmasında ve limandan çıkartılmasından sonra akabinde Cezayir Ülkesi sınırları içerisinde iç kara nakliyesi kapsamında taşımaya konu edildiği tespit edilmiştir. 20.11.2015 tarihli Karayolu Emtia Nakliyat Sigorta Poliçesi kati ekspertiz raporunun incelenmesinde; sigortalının ... İnşaat, yükleme tarihinin 16.05.2015, kalkış yerinin Cezayir Oran Liman varış yerinin Cezayir İntramar Gümrüklü sahası, nakil vasıtasının çekici ve dorse olduğu, trafik kaza tarihinin 27.07.2015 tarihi olarak gözüktüğü, satıcı firmanın Fillandiya'da mukim ..., alıcı firmanın ... olduğu görülmekle trafik kazası neticesi zarar ziyan bedeli olarak 297.308,67 Euro hesaplanmıştır.
@@ -148,6 +160,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 40. HD 2020/4144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628605000)
+
 Dava, trafik kazasından kaynaklanan araç hasar tazminatı, ikame araç bedeli ve manevi tazminat istemlerine ilişkindir.
 
 …
@@ -160,6 +174,8 @@ Davacı vekilinin manevi tazminat miktarına ilişkin itirazına gelince: Kazan�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-)Davalı ... vekilinin, maddi tazminata yönelik istinaf başvurusunun HMK'nın 352/1-b maddesi gereğince REDDİNE, B-)Davalı ... vekilinin, manevi tazminata yönelik istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/4075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619378800)
 
 Dava, poliçe genel şartlarına göre teminat dışı ödemenin rücuen sigortalıdan tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -176,6 +192,8 @@ Bu hususları değerlendirmeyen bilirkişi raporunun hükme esas alınması doğ
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/3681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601523200)
 
 Dava, trafik kazasından kaynaklanan rucuen tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -195,6 +213,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2020/543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/589979200)
+
 Dava, kasko sigorta poliçesinden kaynaklanan araç hasar tazminatı istemine ilişkindir.
 
 …
@@ -205,6 +225,8 @@ Araç hasar tazminatı miktarına yönelik istinaf iddia ve itirazına gelince H
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen Sigorta Tahkim Komisyonu/İtiraz Hakem Heyeti kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2019/1603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514482700)
 
 İstinaf edenin sıfatına, istinafın kapsam ve nedenine, dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, hükme esas alınan uzman bilirkişi Burçin Hasar tarafından düzenlenen tarihsiz bilirkişi raporunun olaya, oluşa ve Yargıtay uygulamalarına uygun denetlenebilir gerekçeler içermesine, bu raporun hükme esas alınmasında bir isabetsizlik bulunmamasına, bilirkişi raporu ile kazaya karışan araçtaki hasarın boyutu itibariyle aracın pert-total işlemine tabi tutulması gerektiğinin belirtilmesine, aracın kaza tarihi itibariyle rayiç değerinin 380.000,00-TL olduğunun tespit edilmesine, bu tespit doğrultusunda davacı vekilince davanın ıslah edilerek dain-i mürtehin ... A.
 Ş.'ye yapılan ödeme mahsup edildikten sonra geriye kalan 194.518,00-TL'nin tahsilinin istenmesine ve aracın pert sayılarak davalıya istendiği anda teslim edileceğinin belirtilmesine göre, tahkim komisyonunca 24/04/2017 tarihinde meydana gelen trafik kazasında pert-total olan aracın sovtajının (hurdası) davalı sigorta şirketi üzerinde bırakılarak aracın piyasa rayiç değerinden kalan 194.518,00-TL tazminatın 27/06/2017 tarihinden itibaren işleyecek avans faizi ile birlikte davalı sigorta şirketinden alınarak davacı tarafa verilmesinde usul ve yasaya aykırılık bulunmamakta olup, davacı vekilinin istinaf talebinin HMK 353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.

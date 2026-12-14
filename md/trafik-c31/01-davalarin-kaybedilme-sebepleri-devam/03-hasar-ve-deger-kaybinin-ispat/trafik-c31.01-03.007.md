@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2024/1560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099052400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacı şirket nezdinde, Ticari Paket Sigortası kapsamında sigortalı olan dava dışı ...
 
 …
@@ -37,6 +39,8 @@ Sigortacı halefiyete dayanarak rücu davasını zarar sorumlusu aleyhine yönel
 Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık görülmediğinden davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 20. HD 2024/1510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091090600)
 
 Davalı vekili cevap dilekçesinde özetle; davalı tarafın adresinin İstanbul olması sebebi ile mahkemenin yetkisiz olduğunu, davaya konu kazaya karışan ... plaka sayılı aracın müvekkili şirket nezdinde ... numaralı Trafik Sigorta Poliçesi ile 08/06/2020-2021 tarihleri arasında sigortalı olduğunu, davalı şirketin Karayolları Trafik Kanunun Zorunlu Mali Sorumluluk Sigorta Poliçesi gereğince dava konusu zararlara ilişkin olarak sorumluluğunun poliçe limiti (41.000,00 TL) ile sınırlı olduğunu belirterek davanın öncelikle usulden reddine, aksi halde davanın esastan reddine, her halde yargılama gideri ile vekâlet ücretinin karşı tarafa tahmiline karar verilmesini talep ettiği görülmüştür.
 
@@ -56,6 +60,8 @@ olduğu, mahkemece hükmedilen tazminatın kaza tarihindeki poliçe limiti içer
 Davalı vekilinin İzmir 3. Asliye Ticaret Mahkemesi'nin 15/02/2022 tarihli, 2021/600 Esas ve 2022/118 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/1421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089886200)
 
 Davacı vekili, asıl dosyada dava dilekçesinde, 24.10.2017 tarihinde davalıya ZMMS ile sigortalı otomobil ile davacı idaresindeki motosikletin çarpışması sonucu müvekkilinin yaralandığını, iş göremezlik ve maluliyetinin oluştuğunu, ... Sigorta Şirketine başvuru yapıldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile 100TL sürekli iş görmezlik maddi tazminatının temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş ıslah dilekçesi ile sürekli işgöremezlik tazminatı talebini 33.159,35 TL’ye yükseltmiştir.
 
@@ -86,6 +92,8 @@ Zorunlu Mali Sorumluluk Sigortası Genel Şartları’nın B.4.a maddesinde, taz
 
 ## İstanbul BAM 40. HD 2024/1106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064476200)
+
 19/6/2021 gün ve 31516 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7327 sayılı Kanun'un 18'inci maddesi ile KTK'nin 90'ıncı maddesinin 1'inci fıkrasına eklenen tümce ve fıkranın ise Anayasa Mahkemesi’nin 29/12/2022 gün ve 2021/82 (E) - 2022/167 (K) sayılı kararıyla Anayasa'ya aykırı olduğu gerekçesiyle iptaline karar verilmesi nedeniyle destekten yoksun kalma tazminatının hesaplamasının %1,8 teknik faiz uygulanarak yapılmasına ilişkin Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları ekindeki cetvellerin kullanılması ve destekten yoksun kalma tazminatının %2’yi geçmemek üzere belirlenen iskonto oranıyla hesaplanması olanağı bulunmadığının anlaşılması karşısında, davacının sürekli sakatlıktan kaynaklanan zararının, işleyecek (bilinmeyen) devre bakımından her yıl için gelirin %10 artırılıp %10 iskonto edilmesi esasına dayanan progressive rant yöntemi kullanılarak hesaplanmasının yerinde olduğu soncuna ulaşılmıştır. Mağdurun, makul bir insandan beklenen davranışta bulunmayarak zararın meydana gelmesinde veya artmasında etkili olmasına birlikte kusur denilmektedir. (Prof. Dr. M.Kemal Oğuzman, Prof. Dr. M.
 Turgut Öz, Borçlar Hukuku Genel Hükümler Genişletilmiş 11'inci bası, 2'nci cilt, sayfa 120) Zararın meydana gelmesinde veya artmasında zarar görenin de kusurunun bulunması halinde söz konusu olan birlikte (müterafik) kusur TBK'nin 52'nci maddesinde düzenlenmiştir. Buna göre zarara uğrayan, zarar doğuran eyleme razı olmuş veya kendisinin sebep olduğu durum ve koşullar zararın meydana gelmesine etki yapmış veya tazminat ödevlisinin durumunu diğer bir surette ağırlaştırmış ise, hâkim tazminat miktarını hafifletebilir. Zarar görenin birlikte kusurunun varlığının saptanması durumunda hesaplanan tazminattan; somut olayın özellikleri ile oluş biçimi ve zarar görenin zararın artmasına neden olan kusurlu davranışının sonuca etkisi değerlendirilerek, tazminattan uygun bir indirim yapılması gerektiği gerek öğretide gerekse Yargıtay İçtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır.
 
@@ -95,6 +103,8 @@ Davalı sigorta şirketi tarafından gönderilen hasar dosyasında yer alan ve d
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## Ankara BAM 26. HD 2024/850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043405200)
 
 Davacı vekili, 11.07.2022 tarihinde davalı ... idaresinde olup davalı sigorta şirketine ihtiyari mali sorumluluk sigortası ile sigortalı araç ile davacının idaresindeki aracın çarpıştığını, kazanın meydana gelmesinde davalı sürücünün tam kusurlu olduğunu, davacının kusuru bulunmadığını, kaza nedeniyle davacının, kaza anında araçta bulunan eşi ve çocuklarının uğradığı psikolojik zararlar için manevi tazminat talep edildiğini, davalının araçta bulunanların travma yaşamasına neden olduğunu, araçta bulunan çocuklarının uyku sorunları yaşadığını, iletişimden kaçtığını, araç kullanmaktan ve araca binmekten çekindiklerini, davacının kaza nedeniyle psikolojisinin bozulduğunu, davacı ve araçta bulunan tüm kişiler adına davacı lehine manevi tazminat talep ettiklerini, trafik kazalarından sonra en önemli sorunlardan birinin psikolojik travmalar olduğunu, araçta bulunanların kaza tarihinden ve tedavi süresinden bu yana geçirdiği evreler nedeniyle çektikleri ve çekecekleri sıkıntılar nedeniyle manevi tazminat talep edildiğini belirterek, davanın kabulü ile 10.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek faizi ile davalılardan alınarak davacıya verilmesine karar verilmesini
 istemiştir.
@@ -116,6 +126,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 mad
 
 ## Kayseri BAM 6. HD 2024/837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019946000)
+
 Taraflar arasındaki uyuşmazlık, davalıya kaskolu araç sürücüsünün kazadan sonra olay yerini terk etmesinin haklı sebebe dayanıp dayanmadığı ve kaza yerinin terki nedeniyle hasarın poliçe teminatı kapsamında olup olmadığı noktasında toplanmaktadır.Olay tarihinde geçerli olan KSGŞ'nın A.5.10. maddesinde, "zorunlu haller (tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma vb) hariç olmak üzere bu maddenin 5.4 ve 5.5 nolu bendlerdeki ihlaller nedeniyle, sürücünün kimliğinin tespit edilmesini engellemek için kaza yerinden ayrılma" denilmek suretiyle, maddede ifade olunan haller ile benzer haller dışında olay yerini terkin, zararın teminat dışı olmasına yol açacağı kabul edilmiştir Olay tarihinde geçerli olan KSGŞ'nın A.5.10. maddesinde, "zorunlu haller (tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma vb) hariç olmak üzere bu maddenin 5.4 ve 5.5 nolu bentlerdeki ihlaller nedeniyle, sürücünün kimliğinin tespit edilmesini engellemek için kaza yerinden ayrılma" denilmek suretiyle, maddede ifade olunan haller ile benzer haller dışında olay yerini terkin, zararın teminat dışı olmasına yol açacağı kabul edilmiştir.Bu
 ilkeler doğrultusunda somut olaya bakıldığında; kazanın 15.10.2022 tarihinde gerçekleştiği, davacıya ait aracın sürücüsünün aynı gün önce saat 05.34'te Acıbadem Hastanesine gittiği, muayene bulgularının bulunduğu, ardından saat 06.54'te Devlet Hastanesi'ne giriş yaptığı anlaşılmaktadır.Yukarıda anılan kanun hükümleri ve sigorta genel şartları gereği, kural olarak zararın teminat dışı olduğunu ispat yükü, davalı sigortacıda olup somut olayın özellikleri ve sürücünün zorunluluk nedeniyle olay yerinden ayrıldığı dikkate alındığında ispat yükünün, davalı sigortacıda olduğunun kabulü zorunludur.Kaza tarihinde yürürlükte bulunan Kasko Sigortası Genel Şartları'nın teminat dışı kalan zararlara ilişkin A.5 maddesinin 4 ve 5 ve 10 bentlerinde; ehliyetsiz ve alkollü araç kullanımı nedeniyle meydana gelen zararlar ile ehliyetsiz ve alkollü araç kullanan sürücünün kimliğinin tespitini engellemek için, zorunlu haller dışında, olay yerini terketmesi halinde hasarın teminat dışı kalacağı düzenlenmiştir.
 
@@ -127,6 +139,8 @@ Dosya kapsamına göre hasarın teminat kapsamında bulunduğu, davalının aksi
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 30/01/2024 tarih ve 2022/1248 E. - 2024/76 K. sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032072000)
 
 Davacı vekili dava dilekçesinde, davacı küçük ...’ın idaresindeki motosiklete davalıya ZMMS ile sigortalı aracın çarpması sonucunda davacının yaralandığını belirterek, belirsiz alacak olarak şimdilik 100TL geçici iş göremezlik zararı tazminatı, 100TL bakıcı gideri zararı tazminatı ile 3.800TL sürekli iş göremezlik zararı tazminatının davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiş, bedel artırım dilekçesi ve ıslah dilekçesi ile neticeten kalıcı işgöremezlik talebini 84.209,64TL’ye, bakıcı gideri talebini 4.201,40TL’ye yükseltmiştir.
 
@@ -149,6 +163,8 @@ Kaza tutanağından, davacının koruyucu tertibat ve kask takıp takmadığına
 
 ## Ankara BAM 35. HD 2024/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027914000)
+
 Davacı vekili dava dilekçesinde; 01.08.2014 tarihinde dava dışı sürücü ...’in direksiyon hakimiyetini kaybetmesi sonucu meydana gelen tek taraflı kazada, araç içinde yolcu olarak bulunan davacının kalıcı şekilde sakatlandığını, Develi Hatice Muammer Kocatürk Devlet Hastanesinin 28.01.2015 tarihli raporunda maluliyet oranının %98 olarak belirlendiğini, Develi Asliye Ceza Mahkemesinin 2015/423 esas sayılı dosyasında müvekkili aleyhine trafik güvenliğini tehlikeye sokma suçundan kamu davası açıldığını ancak beraat ettiğini, aracın ...'in annesine ait olduğunu ve davalı ...
 
 …
@@ -169,6 +185,8 @@ edilmemiştir.
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020131700)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

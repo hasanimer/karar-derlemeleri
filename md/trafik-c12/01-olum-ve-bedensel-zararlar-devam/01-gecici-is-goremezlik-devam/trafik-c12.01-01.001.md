@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201060000)
+
 Davacılar vekili dava dilekçesinde özetle; 29.09.2022 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı dava dışı ... yönetimindeki ... plakalı aracın önündeki aracı geçmek isterken ... yönetimindeki ... plakalı aracın şeridine girerek çarpması sonucunda çift taraflı yaralanmalı maddi hasarlı trafik kazası meydana geldiğini, kaza sonucu ... plakalı araçta yolcu konumunda olan davacı ...'ın yaralandığını, trafik kazası tespit tutanağına göre ... plakalı otomobil sürücüsü ...'ın kusurlu olduğunu, diğer araç sürücüsünün kazada herhangi bir kusurunun olmadığını, davalı sigorta şirketine başvuru yapıldığını ancak ödeme yapılmadığını belirtilerek, HMK'nın 107.
 
 …
@@ -43,6 +45,8 @@ Davacı vekili ve davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın
 
 ## İstanbul BAM 8. HD 2026/412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201268500)
+
 Davacı vekili dava dilekçesi ile; 07/10/2015 günü müvekkilinin yolcu olarak bulunduğu, dava dışı sürücü...'nın sevk ve idaresindeki ...plakalı aracın sürücünün direksiyon hakimiyetini kaybetmesi neticesinde meydana gelen tek taraflı trafik kazasında kalıcı maluliyeti doğacak şekilde yaralandığını, kazaya karışan aracın kaza tarihi itibariyle geçerli taşımacılık poliçesi bulunmadığını ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla (kısmi dava) 100,00-TL geçici iş göremezlik, 100,00-TL daimi maluliyet tazminatının kaza tarihinden itibaren, kabul görmediği takdirde dava tarihinden itibaren işleyecek ticari ya da yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiş, yargılama sırasında sunduğu dilekçe ile kalıcı maluliyet tazminatını 92.276,45-TL'ye artırdığını bildirerek yasal faizi ile tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -55,6 +59,8 @@ Kalıcı daimi iş göremezlik zararı 92.276,45-TL'nin dava tarihi 20/01/2016 t
 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201388700)
 
 Davacı vekili dava dilekçesinde; 08.03.2013 tarihinde, davalı ...
 
@@ -99,6 +105,8 @@ Davacı, asıl davaya konu ettiği sürekli iş göremezlik tazminatı, geçici 
 
 ## İstanbul BAM 8. HD 2026/379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197932400)
+
 Davacı vekili dava dilekçesinde özetle, 28.04.2016 tarihinde, davacının ... plakalı motorsiklet ile seyir sırasında plakasını alamadığı kırmızı renkli çekici (TIR) aracın çarpması neticesinde direksiyon hakimiyetini kaybederek soldaki bankete çarpması ve sürüklenmesi neticesinde yaralandığını, müvekkili davacının sakatlanması ile oluşan maddi zararının karşılanması amacıyla doğrudan ...
 
 …
@@ -114,6 +122,8 @@ Teknik Üniversitesinde görev yapan, konusunda uzman bilirkişiler tarafından 
 1/İstanbul .... Asliye Ticaret Mahkemesi'nin .../11/2025 tarih, 2022/. Esas - 2025/... Karar sayılı kararına yönelik olarak davalı ... vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2026/375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195584300)
 
 Buna göre, davacı işleten yönünden rücu hakkı kendi yükümlülüğünü tam olarak yerine getirdiği (hak sahiplerine ödemenin yapıldığı) tarihte doğmakta olup zamanaşımı da bu tarihte işlemeye başlayacaktır. TBK 154. maddesi zamanaşımının kesilmesi durumlarını belirtmiş, ikinci maddede gibi alacaklı dava veya defi yoluyla mahkemeye veya hakeme başvurmuşsa, icra takibinde bulunmuşsa zamanaşımının kesileceğini hüküm altına almıştır. TBK'nın 156. maddesine göre zamanaşımının kesilmesi ile yeni bir süre işlemeye başlar. Bu durumda davacı sigorta şirketi tarafından ödeme tarihinden itibaren iki yıllık süre içinde icra takibi başlatıldığına göre zamanaşımı süresi dolmamıştır.KTK'nın 109/3.maddesinde düzenlenen ceza (uzamış) zamanaşımı, sadece KTK'nın 109/2. maddesi gereğince motorlu araç kazalarından doğan maddi zararların haksız fiil sorumlularından tazmini talebi ile açılan davalar için öngörülmüştür.
 Oysa eldeki dava, haksız fiil faili aleyhine açılan bir tazminat davası olmayıp ... poliçesine dayalı olarak işleten tarafından sigorta şirketi aleyhine açılmış olduğundan KTK'nın 109/3. maddesindeki zamanaşımı hükmünün olaya uygulanması olanağı bulunmamaktadır.Bu nedenle, her ne kadar İlk Derece Mahkemesince somut olaya zamanaşımı bakımından uygulanması gereken 2918 sayılı KTK'nın 109/4. maddesi yerine KTK 109/3 maddesine göre değerlendirme yapılarak zamanaşımı nedeniyle davanın reddine karar verilmiş olması doğru olmamıştır..." gerekçesiyle kararın kaldırılmasına karar verilmiştir.Somut olayda, davacı işleten tarafından Sosyal Güvenlik Kurumu tarafından Bakırköy 31. İş Mahkemesinde 2013/222 Esas numaralı dosyası ile tahsiline karar verilen ilamın ... tarafından Bakırköy 15. icra Müdürlüğünün ... sayılı dosyası ile ilamlı icra takibi başlatıldığını ve tüm alacak miktarı faiz ve fer'ileri ile birlikte 115.626,10 TL olarak 16.12.2013 tarihinde ödeme yapıldığı, davalı aleyhine 16/04/2015 tarihinde 9. İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi başlatmıştır.Rücu davaları; gerçek zararının giderilmesi amacına yönelik olup, zenginleşmeye bir vesile teşkil etmemelidir.
@@ -144,6 +154,8 @@ zararı karşılamadığının hesaplanmasına, peşin ödemenin güncellenmiş 
 olan davalı şirketin diğer davalı sürücünün işleten olduğunu usulünce ispat edememesine, usule ve yasaya uygun gerektirici nedenlere, özellikle kanıtların toplanması ve değerlendirilmesinde bir usulsüzlük görülmemesine, mahkemenin ilamda yazılı şekilde ortaya koyduğu takdirine, mahkemenin değerlendirmesi ve vardığı neticede istinaf nedenleri yönüyle usul ve yasaya aykırı bir yön bulunmamasına, HMK’nin 355. maddesi kapsamında yapılan inceleme neticesinde istinaf başvurularının yerinde olmadığının anlaşılmasına göre HMK’nin 353/1-b-1 maddesi gereğince istinaf başvurularının esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 9. HD 2026/353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195754900)
 
 ATK'nın 08/06/2020 tarihli raporuna göre, davacının 22/04/2016 tarihinde geçirdiği trafik kazasına bağlı gelişen yaralanmasının, Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümleri kapsamında, tüm vücut engellilik oranının %0 olduğu, iyileşme süresinin kaza tarihinden itibaren 9 aya kadar uzayabileceği, iyileşme süresi içerisinde 1 ay süreyle başka birisinin yardımına ihtiyaç duyabileceği kanaatinin belirtildiği, olayla ilgili ceza yargılamasının yapıldığı İstanbul Anadolu 60. Asliye Ceza Mahkemesi'nin 2016/616 Esas sayılı dosyasında alınan 03.04.2017 tarihli trafik bilirkişisi raporuna göre; işleteni (uzun süreli kiralama sözleşmesine bağlı olarak) davalı ... ....
 A.Ş olan ve davalı sigorta şirketinin... poliçesi ile sigortalı ... plakalı araç sürücüsü davalı ...'in dava konusu trafik kazasının meydana gelmesinde asli kusurlu olduğu, davacının ise kusursuz olduğu hususunun belirtildiği, İlk Derece Mahkemesince bu raporun hükme esas alındığı anlaşılmıştır.Her ne kadar yeni Genel Şartların A.5.b maddesinde açıklanan sağlık giderleri teminatının ... sorumluluğunda olduğu düzenlenmiş ise de KTK 98. maddesinde ...'nun sorumlu olduğu tedavi giderleri açıkça sayılmıştır. Bu giderler kapsamında geçici iş göremezlik tazminatının bulunmadığı açıktır. Bu doğrultuda poliçenin ve genel şartların tarafı olmayan ...'yı yasal düzenleme olmaksızın tüm sağlık gideri teminatı kapsamındaki tazminat kalemlerinden sorumlu tutmak mümkün olmayacaktır. Ayrıca sigorta şirketleri tarafından poliçe bazında KTK 98. maddesindeki sayılanlar kapsamında ...'ya katkı payı aktarımı yapıldığı nazara alındığında, KTK 98.madde kapsamı dışında sağlık giderleri teminatı içinde kalan tazminat kalemlerine ilişkin sigortalıdan alınan prim ücretleri sigorta şirketlerinin uhdesinde kalmaktadır.

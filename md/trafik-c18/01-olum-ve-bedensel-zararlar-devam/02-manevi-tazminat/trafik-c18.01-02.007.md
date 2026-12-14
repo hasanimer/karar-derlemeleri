@@ -170,6 +170,8 @@ Dava; davalı ... şirketi tarafından Karayolları Motorlu Araçlar Zorunlu Mal
 
 ## İstanbul BAM 9. HD 2026/767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201316200)
+
 Davacılar vekili dava dilekçesi ile; ölümlü ve maddi hasarlı trafik kazası nedeni ile maddi tazminat talebi ile birlikte davalılar ... ile ...'nın menkul ve gayrimenkul malları ile üçüncü kişilerdeki hak ve alacakları üzerine ihtiyati haciz konulmasına karar verilmesini talep etmiştir.Mahkemece 06/01/2026 tarihli ara karar ile; "İhtiyati haciz talebinin reddine" karar verilmiştir. Bu ara karara karşı davacılar vekili istinaf başvurusunda bulunmuştur.
 
 …
@@ -181,6 +183,8 @@ Bu itibarla dosya kapsamından haksız eylemin gerçekleştiği anlaşılmakla b
 
 ## İstanbul BAM 8. HD 2026/681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205834400)
+
 02.12.2025 tarihli ara karar ile, dava konusunun para alacağı olduğu, ihtiyati tedbir konulması istenilen malvarlığının uyuşmazlık konusu olmadığı, ihtiyati haciz istemi yönünden, davada talep edilen maddi tazminat miktarı itibariyle ihtiyati haczin koşullarının oluşmadığı gerekçesi ile;"Davacı vekilinin ihtiyati haciz ve ihtiyati tedbir talebinin REDDİNE" karar verilmiş, ara karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; verilen ara kararın usul ve yasaya aykırı olduğu, uyuşmazlık konusunun menkuller ve gayrimenkuller olmamasının ihtiyati tedbir talebinin reddi için gerekçe olmayacağı, ihtiyati tedbirin amacının etkin hukuki himaye sağlamak olduğu, davacı yararına, yargılamanın sonunda verilecek hükmün gerçekleşmesini temin eder nitelikte ihtiyati tedbir kararı verilmesi gerekirken talebin reddine karar verilmesinin hukuk ve hakkaniyete aykırı olduğu, ihtiyati tedbir taleplerinin kabulü gerektiği hususlarına ilişkindir.Dava, trafik kazasına bağlı cismani zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.HMK'nun 389. maddesinde, mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin
 önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebileceği düzenlenmiştir.
 
@@ -189,6 +193,8 @@ Bu itibarla dosya kapsamından haksız eylemin gerçekleştiği anlaşılmakla b
 2/Başlıkla bilgileri yazılı bulunan ilk derece mahkemesinin davacı vekilinin ihtiyati haciz isteminin reddine dair 02/12/2025 tarihli ara kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 4. HD 2026/618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199343600)
 
 İlk Derece Mahkemesince verilen kararda özetle; davalı ... ’un adına kayıtlı olan ... plakalı motosikleti, olay tarihi olan 18.10.2015 tarihinde, oğlu olan dava dışı ... ’a verdiği, davalı ... ’ın, ... ’un haberi olmadan gizlice anahtarı alıp motosikleti çalıştırıp gittiği ve yaya kaldırımında bulunan davacı ... ’e çarparak kazaya karıştığı, davalı ... ’un motosikletin çalınması olayı ile ilgili olarak İzmir Cumhuriyet Başsavcılığı’na şikayetçi olması üzerine davalı ... hakkında kullanma hırsızlığı suçundan açılan davada İzmir 36.
 
@@ -205,6 +211,8 @@ Davalı ... vekili istinafa cevap dilekçesinde özetle; davacı tarafın istina
 Bilindiği üzere, olay tarihinde yürürlükte bulunan 6098 Sayılı TBK'nun 49. maddesi gereğince kusurlu ve hukuka aykırı bir fille başkasına zarar veren bu zararı gidermekle yükümlüdür. Aynı Kanunun 50/1.fıkrası gereğince zarar gören zararını ve zarar verenin kusurunu ispat yükü altında olup, aynı Kanunun 56. maddesine göre; bedensel bütünlüğün zedelenmesi durumunda zarara uğrayana ve ölüm halinde ölenin yakınlarına da manevi tazminat olarak uygun bir miktar paranın ödenmesine karar verilebilir. İşleten de, 2918 Sayılı KTK'nun 3 ve 85.maddesi gereğince zarardan sürücü ile birlikte müteselsilen sorumludur.
 
 ## Ankara BAM 26. HD 2026/578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205335000)
 
 Davacı vekili, 15.11.2018 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı otobüsün, motosiklet ile seyir halinde olan davacıya çarparak ağır şekilde yaralanmasına neden olduğunu, manevi tazminat talebine ilişkin Eskişehir 2.
 

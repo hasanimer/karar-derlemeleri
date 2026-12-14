@@ -40,6 +40,8 @@ Bu nedenle ilk derece mahkemesince sigorta genel şartlarına göre davacının 
 
 ## Sakarya BAM 7. HD 2021/2243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737602200)
+
 Davalı vekili cevap dilekçesinde özetle; Davacı tarafın iddia ve talepleri hakkın kötüye kullanılması mahiyetinde olup, iddia ve taleplerin kabulünün mümkün olmadığını, davacının 14.466,80 TL tamir masrafı ve 185.000,00 TL araç satış bedeli olmak üzere toplam 199.466,80 TL’nin ödenerek aracın iadesi taleplerin usul ve yasaya uygun olmadığını, müşteri ... ile 2. el araç satış danışmanı ... birlikte dava konusu araçla test sürüşü yaptıklarını, müşteri aracı beğenerek aldığını, aracın çalışır durumda ve arızasız olarak teslim edildiğini, binek araçlarda garanti süresi 7 yaş veya 150.000 kilometre olduğunu, dava konusu aracın garanti kapsamında olmadığını, açıklanan nedenlerden dolayı davanın reddini talep etmiştir.
 
 …
@@ -61,6 +63,8 @@ Ancak davaya konu aracın model ve özellikleri, satım anında ayıplı parçal
 
 ## İstanbul BAM 9. HD 2021/2214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717419500)
+
 Dava, maddi hasarlı trafik kazası nedeniyle değer kaybına ilişkin maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -71,6 +75,8 @@ Karar tarihinde uygulanması gereken 2019 yılı AAÜT'nin 3/2.maddesi gereğinc
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2021/2008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705096900)
 
 Davalı ... Sigorta A.Ş vekili cevap dilekçesinde özetle; davacının aracnının hasarı nedeniyle ödeme yapıldığını ve davacı vekilinin araç değer kaybı talebi nedeniyle kalan poliçze teminatının tamamının ödendiğini, müvekkil şirketin bakiye poliçe teminatı kalmadğını belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -87,6 +93,8 @@ Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının “Sigortanın Kapsamı�
 Buna göre davalı sigorta şirketinin düzenlemiş olduğu poliçe kapsamında kaza tarihi itibarı ile maddi hasarlar için araç başına 33.000,00 TL teminat ile sınırlı sorumlu olduğu, davalı sigorta şirketinin söz konusu teminat limitinin tümünü 28.430,71 TL hasar ödemesi ve 4.569,00 TL değer kaybı olarak davacıya ödediği ödeme dekontlarından anlaşılmıştır. Bu nedenle söz konusu poliçe kapsamında teminat limitini tüketmiş olması nedeni ile sorumluluğu kalmadığı anlaşıldığından bu davalı yönünden davanın reddi gerekirken kabulü hatalı olmuştur. Bu yönü ile davalı sigorta şirketinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının yeniden hüküm kurulmak üzere kaldırılmasına karar vermek gerekmiştir.
 
 ## İzmir BAM 6. HD 2021/1866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682500200)
 
 Somut olayda; Dava, haksız fiile dayalı tazminat davasıdır. Davacıya ait hususi otomobil ile davalıya ait aracın çarpışması sonucu, kaza tespit tutanağında davalının %100 kusurlu olması nedeni ile davacıya ait araçtaki değer kaybı istenmiştir. Davacının tacir olmadığı, taraflar arasında ticari ilişki bulunmadığı, davacıya ait hususi araçta meydana gelen zararın tahsili için dava açıldığı anlaşılmakla haksız fiil hükümlerine göre uyuşmazlığın Asliye Hukuk Mahkemelerince görülüp sonuçlandırılması gerekir.
 
@@ -108,6 +116,8 @@ Yukarıda ayrıntılı biçimde yapılan açıklamalar çervesinde somut olay de
 
 ## İzmir BAM 11. HD 2021/1584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712075600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; kazanın oluşumunda sigortalı araç sürücüsünün %100 oranında asli ve tam kusurlu olduğu, davacı aracında, onarımı ekonomik olmayacak şekilde hasar oluştuğu, aracın hasarsız ikinci el piyasa değerinin 16.000,00 TL, sovdaj değerinin 8.000,00 TL, oluşan davacı zararının ise 8.000,00 TL olduğu gerekçesiyle davanın kabulüne, 8.000,00 TL hasar bedeli tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 
 …
@@ -119,6 +129,8 @@ Dava dilekçesinin içeriğine göre, her ne kadar, ilk derece mahkemesince hasa
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700146500)
 
 Kullanıldıktan sonra 88.577 km'de hasarın ortaya çıktığı bunun da arızanın satıştan önce de araçta var olduğunu gösterdiği bu yönüyle de gizli ayıbın mevcut olduğu, 2.ci bilirkişi heyet raporunda aracın teknik ve ticari yönden pert durumunda olduğu ve hasar tutarının 53.000 TL. Olup ilave değer kaybının olmayacağı yönündeki bilirkişi rapor içeriği ve servis kayıtlarından satıma konu aracın gizli ayıplı olarak satıldığı, aracın teknik ve ticari yönden pert durumunda olduğu yönündeki bilirkişi tesbiti nedeniyle emtiadan beklenen faydanın sağlanamayacağı anlaşılmakla, davacının TBK'nın 227. Maddesinde belirlenen seçimlik haklarını kullanabileceği davacının talebinin özetle sözleşmeden dönme olduğu, bilirkişi raporundaki tesbitler gözetildiğinde davacının seçimlik hakkının ve mahkeme tespitinin yerinde olduğu anlaşılmakla, ilk derece mahkemesince kurulan hüküm gerekçesinde davalı vekilinin istinaf nedenleri de karşılanmış olmakla; ilk derece mahkemesince verilen kararda yasa ve usule aykırılık bulunmadığı gibi kamu düzenine aykırılık da görülmediğinden, davalı vekilinin aksi yöndeki ayıba, ayıp ihbarına ve sözleşmeden dönmeye yönelik istinaf sebepleri yerinde görülmemiştir.
 Davaya konu aracın kullanımından kaynaklı davacı alıcı yarar sağlamış ise de davalı satıcıda satış bedelini tahsil edip parayı kullandığından mal bedelsiz para faizsiz ilkesinin gözetilmesi gerekir. Buna göre Mahkemece satış bedelinin tenziline karar verilmemesi yerinde olup davalı vekilinin istinaf sebebi yerinde görülmemiştir. (Yargıtay 19. Hukuk Dairesinin 2016/7292 Esas- 2017/1640 Karar sayılı kararıda benzer mahiyettedir.) Dava konusu araç üzerinde, rehin, haciz, kaydı olup olmadığı mahkemece araştırılmadığı tesbit edilmekle beraber bu yönde davalı tarafçada somut bir delil ibraz edilmediği görülmekle bu yöndeki istinaf sebebi yerinde görülmemiştir. Tarafların tacir olduğu, tacirlerin yaptığı satışlarında ticari işletmeleri ile ilgili olup ticari iş olduğundan hükmedilen alacağa avans faizi hükmedilmesi yerinde olup aksi yöndeki istinaf sebebi yerinde görülmemiştir.
@@ -149,6 +161,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE; HMK.nın 353/1.a.6 maddesi
 
 ## Kayseri BAM 3. HD 2021/1543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702614700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi Tarafından "...davacının aracının 14/11/2018 tarihinde meydana gelen trafik kazası sonucu maddi hasar gördüğü ayrıca araçta değer kaybı zararı oluştuğu, kazanın oluşumuna sebebiyet veren ... plaka sayılı aracın kaza tarihi itibariyle davalı ... şirketinin ZMMS poliçesi kapsamında teminat altına aldığı, doğrudan zararlar kapsamında araçtaki değer kaybının davalı ... şirketinden talep edilebileceği, ayrıca sürücü ve işleten konumundaki diğer davalıların da aynı zarardan müteselsilen sorumlu oldukları dikkate alınarak davanın dava dilekçesi doğrultusunda kabulüne karar verilmiştir.
 
 …
@@ -165,6 +179,8 @@ Hukuk Dairesinin yerleşik içtihatlarında, değer kaybının, araçların mode
 
 ## İzmir BAM 11. HD 2021/1540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708856400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre ; 07.05.2018 tarihli hüküm vermeye elverişli, gerekçeli, yeterli, inandırıcı ve dosya kapsamına göre de uygun olan bilirkişi raporundan, davalı sürücünün kazanın oluşumunda 5 100 kusurlu olduğu ve davacıya ait araçta 5.000,00 TL değer kaybı meydana geldiğinin anlaşıldığı gerekçesiyle, davanın kabulüne, 5.000,00 TL değer kaybının dava tarihi olan 30/03/2016 İtibaren işleyecek yasal faizi ile müştereken ve müteselsilen davalılardan tahsil edilerek davacıya ödenmesine, karar verilmiştir.
 
 …
@@ -176,6 +192,8 @@ Hukuk Dairesinin yerleşik içtihatlarında, değer kaybının, araçların mode
 Davalı ... Sigorta vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Bursa BAM 5. HD 2021/1524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709382300) ⚠ Bedesten künyesindeki karar tarihi (10.11.2021) metindeki hüküm tarihiyle (11.11.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı vekili cevap dilekçesi ile; hak düşürücü süre ve zamanaşımı itirazlarının bulunduğunu, dava konusu araçta nitelik ve standartlarına aykırılık teşkil eden ve araçtan yararlanmayı engelleyen bir arıza ya da ayıp bulunmadığını, davacı şirketin aracın 5 yıldan fazla bir süre kullanıp üzerinden ticari kazanç sağladıktan sonra hiçbir şekilde kullanıma engel olmayan bir sorun varlığı iddiasını bahane etmek suretiyle araç bedel iadesi talebiyle haksız kazanç elde etme gayreti içinde olduğunu, 2011 yılında satın alınan araç ile katedilen yol ve yapılan km'lerde dikkate alındığında iddia edilen şikayet ile ilgili olarak onarım yapılmış olduğunu, davacının araçtan yararlanmasını engelleyen bir durumun mevzubahis olmadığı ve davacı tarafın iyi niyet kuralları çerçevesinde hareket etmediği açıkca gözüktüğünü, davanın dava konusu ithat eden ve müvekkile satan .....'ye ihbar edilmesini talep edilmesi gerektiğini, bu nedenlerle davanın hüsnüniyet kaidelerine açıkça aykırı talep ve iddialarının zamanaşımına ve hakdüşümüne uğramış olması ve muayene ve ihbar sürelerinin kaçırılmış olması sebebiyle davanın reddine, aracın üretimden kaynaklanan herhangi bir ayıbı olmadığı ve aracın yenisiyle
 değiştirilmesinin şartları olmadığından davanın reddine, mahkeme masrafları ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
@@ -194,6 +212,8 @@ Ancak; ilk derece mahkemesince alınan ve hükme dayanak gösterilen iki adet bi
 Yine kemirgenden kaynaklı hasar olduğu değer kaybının 800,00 TL olduğu rapor edilmekle buna ilişkin dayanak malzeme ve işçilik ücretleri bakımından herhangi bir değerlendirme yapılmamıştır.Bu yüzden mahkemece, üniversitelerin otomotiv bölümünde görevli öğretim görevlisi uzman bilirkişi heyetinden, araçta meydana gelen arızanın tam ve kesin olarak ortaya konulması, varsa söz konusu arızanın gizli ayıp teşkil edip etmediği, kullanıcı hatasından kaynaklanıp kaynaklanmadığı, araçtan elde edilen faydayı azaltıp azaltmadığı hususlarında denetlenebilir rapor aldırılması gerekirken açıklanan nedenlerle belirtilen hususlara aykırı kendi içerisinde çelişik raporlarla karar verilmesinde hukuki yönden isabet bulunmamakta olup bu nedenlerle ilk derece mahkemesinin kararının 6100 sayılı HMK. 353/1-a-6 maddesi gereğince kaldırılarak dosyanın yerel mahkemeye iadesine dair aşağıdaki şekilde karar verilmiştir.
 
 ## Ankara BAM 24. HD 2021/1515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716968400)
 
 Davacı vekili dava dilekçesinde, iadesi istenen bedelin 5.076,00 TL olduğunun açıkça belirtildiğinden olmayan talepler yönünden davanın reddine karar verilmesinin hatalı olduğunu, değer kaybına yönelik talebi yönünden usulüne uygun olarak açılmış bir dava olmadığı anlaşıldığından verilen ret kararının taleple bağlılık ilkesine ayrılık oluşturduğunu, kısmi dava açtıklarını, dava dilekçesinde kullanılan "şimdilik" kelimesi ile ifade edilen HMK'daki kısmi dava olduğunu, kısmi dava ile amaçlananın ise talep konusunun niteliği itibarıyla bölünebilir olduğu durumlarda, sadece bir kısmının ileri sürülmekte olduğunu ve sadece bir kısmını ileri sürüldüğünden dava dilekçesinde bu durumun ifade edildiğini, ancak dava dilekçesinde bahsedilmeyen talep nedeniyle mahkemenin ret kararı vermesinin hatalı olduğunu beyan ederek, kararının kaldırılarak, talepleri doğrultusunda hüküm kurulmasını talep etmiştir.
 
@@ -215,6 +235,8 @@ Dava; trafik kazasından kaynaklı değer kaybı ve hasara ilişkin maddi ve man
 
 ## İzmir BAM 11. HD 2021/1282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694639300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dava dilekçesi ekinde sunulan arabuluculuk son tutanağının incelenmesinde davacı vekilinin yalnızca davacı aracında meydana gelen değer kaybı ve araç mahrumiyet zararı istekleri için zorunlu arabuluculuk yoluna başvurduğu, dava dilekçesinde talep ettiği hasar bedeli yönünden ise arabulucuya başvurmadığından bu talep yönünden açılan dava tefrik edilerek eldeki esas numarasına kaydedildiği, 6325 sayılı yasanın 18/A-2. bendi uyarınca arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddileceği gerekçesiyle davacının araç hasar bedeline yönelik davasının dava şartı yokluğundan usulden reddine karar verilmiştir.
 
 …
@@ -231,6 +253,8 @@ Zira arabuluculuk, tarafların mahkeme yoluna başvurmadan uyuşmazlıkları bir
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2021/1075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675379100)
 
 GEREĞİ DÜŞÜNÜLDÜ: Dava ve uyuşmazlık, trafik kazasından kaynaklanan araç hasar tazminatı, değer kaybı tazminatı ve ekspertiz ücretinin tahsili istemlerine ilişkindir. İlk Derece Mahkemesince;
 "Tüm dosya ve deliller birlikte değerlendirildiğinde, meydana gelen trafik kazasında davalı ... şitketi tarafından sigortalanan ... plakalı aracın sürücüsü ...'ın % 100 kusurlu olduğu, davalı ... şirketinin ZMMS sigortacısı olması nedeniyle oluşan hasardan sorumlu olduğu, yaptırılan bilirkişi incelemesine göre araçta oluşan hasar bedelinin 7.633,61-Euro, değer kaybı bedelinin 800,00-Euro olduğu yönünde görüş bildirildiği, bilirkişi tarafından onarımın yurtdışı rayiç değerlerine uygun olduğunun belirtildiği, hüküm kurmaya ve denetime elverişli raporun hükme esas alındığı, asıl alacak kalemlerinin hasar bedeli ve değer kaybı bedelinden oluştuğu, dava dilekçesi ile bu iki kalemin toplam bedelinin 8.433,61-Euro olarak belirtildiği, bilirkişi raporuna itibar edilerek mahkememizce bu iki bedele yönelik kabul edilen bedelin 8.247,80-Euro olduğu, ekspertiz ücretinin 1.052,20-Euro ve ihtar masrafının 166,11-TL olduğu, ekspertiz ücreti ve ihtar masrafının yargılama gideri olarak kabul edildiği, faiz başlangıcının davacı tarafın davalı tarafa başvuru tarihinden itibaren 8 iş günü sonrası olan 06/01/2016 tarihi olduğu, aracın yurt dışında onarılabilmesine ve yapılan masrafların hasar

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/5 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131055100)
+
 Davacılar vekili dava dilekçesinde; davalının işleteni ve sürücüsü olduğu aracın davacıların desteği ... idaresinde bulunan araca çarpması sonucunda desteğin vefat ettiğini, olayda davalı ...’un 5/8 oranında kusurlu olduğunu, yoldan kaynaklanan kusurun ise 3/8 olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL maddi tazminat talep etmiş, ıslah dilekçesi ile talebini müvekkili ... için 222.752,14 TL, ... için ise 62.470,55 TL’ye artırmıştır.
 
 Davalı ... vekili cevap dilekçesinde; kusur oranı ve tazminat miktarını kabul etmediklerini, ıslah dilekçesinin zamanaşımı süresi dolduktan sonra verildiğini belirterek davanın reddini savunmuştur.
@@ -41,6 +43,8 @@ Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Öz
 
 ## Yargıtay HGK 2024/80 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018778800)
+
 Davacılar vekili dava dilekçesinde; davalıların sürücüsü, eski ve yeni işletenleri olduğu aracın müvekkillerinden ...ve ...'in oğlu olan ve yaya olarak bulunan müvekkili ...'a çarparak yaralanmasına sebebiyet verdiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkili ... için 500,00 TL maddi ve 10.000,00 TL manevi, müvekkilleri ...ile ... için ise ayrı ayrı 2.500,00 TL manevi tazminatın kaza tarihi olan 07.02.2004 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiş; 17.10.2012 tarihli dilekçe ile maddi tazminat talebini 21.852,99 TL'ye artırmıştır.
 
 Davalı ... cevap dilekçesinde; maliki olduğu aracı kazadan önce ... vekili ...
@@ -54,6 +58,8 @@ Bu kapsamda, özel kanun niteliğinde olan 2918 sayılı Kanun'un 109 uncu madde
 Görülmektedir ki, 818 sayılı Kanun'un 60 ıncı maddesi ile 2918 sayılı Kanun'un 109 uncu maddesinin ikinci fıkrası zamanaşımı süresinin başlangıcı yönünden birbiriyle uyumlu olmakla birlikte, zamanaşımı süresi yönünden birbirlerinden ayrılmaktadır. Trafik kazalarından doğan tazminat talepleri bakımından zamanaşımı süresi 818 sayılı Kanun'un 60 ıncı maddesine göre bir yıl; 2918 sayılı Kanunun 109 uncu maddesinin ikinci fıkrasına göre ise iki yıl olarak düzenlenmiştir.
 
 ## Yargıtay HGK 2021/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681582700)
 
 Davacılar vekili 17.01.2013 harç tarihli dava dilekçesinde; müvekkillerinin desteği Ferit'in davalıya sigortalı araçta bulunduğu sırada tek taraflı olarak meydana gelen kazada vefat ettiğini belirterek destekten yoksun kalma nedeni ile fazlaya dair haklarını saklı tutarak her bir davacı için 3.000TL’er olmak üzere toplam 9.000TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte tahsilini talep etmiştir.
 
@@ -71,6 +77,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2020/1001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638312000)
+
 Davacı vekili 12.11.2013 harç tarihli dava dilekçesinde; Kars 2. İcra Dairesinin 2012/1146 E. sayılı dosyasında yapılan icra takibinde davalının 04.11.2012 tarihli itiraz dilekçesi ile borca ve ferilerine itiraz etmesi üzerine takibin durduğunu, yapılan itirazda herhangi bir neden belirtilmediği gibi itirazın da haklı bir yanı bulunmadığını ileri sürerek takibe vaki itirazın iptaline, takibin devamına, davalının %40 icra inkâr tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
 …
@@ -87,6 +95,8 @@ Dava, kasko sigorta poliçesi kapsamında sigortalıya ödenen tazminatın rücu
 Bu açıklamalardan, sonra asıl uyuşmazlık konusu olan, davacının 01.04.2010 tarihli takibin yenilemesi talebinin ve icra dairesince bu talebin reddine ilişkin olarak verilen 05.05.2010 ret kararının 818 sayılı Borçlar Kanunu’nun (BK) 136/2 maddesi uyarınca 2918 sayılı Karayolları Trafik Kanunu’nun (KTK) 109/2. maddesindeki iki yıllık zamanaşımını kesen bir muamele olarak sayılıp sayılamayacağı hususu tartışılarak çözüme kavuşturulmalıdır. Bunun için de takip hukuku ile zamanaşımı arasındaki ilişki ve BK’da yer alan hükümler irdelenmelidir.
 
 ## Yargıtay HGK 2020/982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638471500)
 
 Davacılar vekili 31.03.2015 harç tarihli dava dilekçesinde; müvekkillerinin desteğinin sevk ve idaresinde bulunan sigortasız motosiklet ile 02.10.2006 tarihinde yaptığı kaza sonucu vefat ettiğini, kazanın desteğin kendi kusurundan kaynaklandığını, müvekkillerinin destekten yoksun kalan üçüncü kişi sıfatıyla zamanaşımı süresi içinde dava açtıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile eş ... için 2.000,00TL ve diğer davacılar için 1.000,00'er TL olmak üzere toplam 5.000,00TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek ticari faizi ile davalıdan tahsiline karar verilmesini talep etmiş iken; 22.10.2015 havale tarihli ıslah dilekçesi ile dava değerini toplam 57.500,00TL’ye yükseltmiştir.
 
@@ -110,6 +120,8 @@ Davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının açık
 
 ## Yargıtay HGK 2020/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638475000)
+
 Davacı vekili 07.12.2012 harç tarihli dava dilekçesinde; müvekkilinin desteği ...’ın sürücüsü olduğu araç ile 30.07.2008 tarihinde yaptığı tek taraflı kazada vefat ettiğini, aracın davalı tarafından trafik sigorta poliçesi ile sigortalandığını, müvekkilinin destekten yoksun kalan üçüncü kişi olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -126,6 +138,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2019/421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520320200)
+
 Davalı vekili, zamanaşımı süresinin geçtiğini belirterek davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma ve toplanan kanıtlara göre; murisin sürücüsü olduğu araçla yaptığı tek taraflı kazada öldüğü, tek taraflı kazalarda 2918 sayılı KTK 109/II. fıkrasında belirtilen uzamış ceza zamanaşımı süresinin uygulanamayacağı, 109/I. fıkrasında düzenlenen 2 yıllık zamanaşımı süresinin uygulanması gerektiği gerekçesiyle davanın reddine karar verilmiş; karar davacılar vekili tarafından temyiz edilmiştir.
@@ -139,6 +153,8 @@ Söz konusu yasa hükmü, ceza zamanaşımının uygulanabilmesi için sadece fi
 S O N U Ç : Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2010/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77179900)
 
 Davalı sigorta vekili cevap dilekçesinde, istiap haddinin aşılması nedeniyle rizikonun teminat dışında kaldığını, ancak gerçek zararın istenebileceğini savunarak davanın reddini istemiş, ıslah dilekçesine karşı da, zamanaşımı definde bulunmuştur.
 
@@ -186,6 +202,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/16907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203646700)
+
 Davacı vekili dava dilekçesinde; motosiklet sürücüsü davacının 23.09.2007 tarihinde davalı ...'in maliki olduğu tarlada anız yakılması ve yolun solunda duraklama halinde olan davalı sürücü .......'na ait kamyonetin sol ön tarafına çarpması neticesi müvekkilinin malul kaldığını, kazada tarla sahibinin anız yakılması ile birinci dereceden kusurlu olduğunu, tutanakta her ne kadar kamyon sürücüne kusur verilmemiş ise de dar bir yolda duraklama yapılması, anız nedeni ile yol görüşünün de kısıtlı olması değerlendirildiğinde kazaya etken olduğunu, kazanın davalıların kusuru nedeni ile meydana geldiğini, davacının malul kaldığını manen acı çektiğini beyanla fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL maddi tazminatın sigorta şirketi bakımından dava tarihi, diğer davalılar bakımından olay tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsili, 10.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan olay tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsilini talep etmiş, 10.06.2024 tarihli dilekçe ile sürekli iş göremezlik tazminatı talebini 754.854,86 TL olarak ıslah etmiştir.
 
 …
@@ -204,6 +222,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 4. HD 2025/15975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205730400)
+
 Davacılar vekili dava dilekçesinde; davacı ...'ın çocuğu ve diğer davacıların kardeşi olan ...'in davalıya sigortalı motosiklette üçüncü kişi konumunda iken 23.05.2010 tarihinde meydana gelen tek taraflı kazada vefat ettiğini, müteveffanın inşaatlarda yevmiyeli işçi olduğu ve aylık 1.678,60 TL geliri bulunduğunu, vefatı ile davacıların destekten yoksun kaldıklarını beyanla belirsiz alacak davası olarak ikame ettikleri davada şimdilik anne ... için 3.000,00 TL, özürlü kardeş ... için 3.000,00 TL, kardeş ... için 3.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş; 12.09.2022 tarihli talep artırım dlekçesiyle talebini davacı ... için 109.704,67 TL, davacı ... için 7.221,59 TL, davacı ... için 10.573,74 TL olmak üzere toplam 127.500,00 TL'ye yükseltmiştir.
 
 …
@@ -219,6 +239,8 @@ Motorlu araç kazalarında tazminat yükümlülerinin birbirlerine karşı rücu
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazının kabulü ile mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/14323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189980300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -236,6 +258,8 @@ Yukarıda (3) numaralı bentte açıklanan sebeplerle davalı ... vekilinin, (4)
 
 ## Yargıtay 4. HD 2025/13166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190836100)
+
 Davalı ... vekili cevap dilekçesinde; dava konusu kazaya karışan aracın davalı şirket tarafından 01.04.2015-2016 vadeli Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalandığını, dava konusu kazaya karışan aracın yolcu taşımacılığı yapan bir ticari minibüs olduğunu, Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta Poliçesinin sürekli ve geçici iş görmezlik zararının karşılanmasında birinci sırada sorumluluğu bulunduğunu, ancak Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası limitlerini aşan zararlarda diğer poliçelerin sorumluluğunun söz konusu olabileceğini, aracın taşımacılık poliçesi bulunmasa dahi, taşımacılık poliçesi limitleri dahilinde Güvence Hesabı'nın sorumlu olduğunu, tarafların kusur durumunun belirlenmesi gerektiğini, hatır taşıması ve davacının müterafik kusuru nedeniyle indirim uygulanması gerektiğini ve avans faizi talebinin yerinde olmadığını belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -249,6 +273,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Yukarıda (2) numaralı bentte açıklanan sebeplerle davalı ... Genel Müdürlüğü vekilinin temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının 6. numaralı bendinde yer alan ''davalı ... Genel Müdürlüğü 32.188,00 TL’sinden'' sözcük dizisi çıkarılarak yerine ''davalı ... Genel Müdürlüğü 30.498,00 TL’sinden'' yazılmak suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2024/6943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114964600)
 
 Davacı vekili dava dilekçesinde; 07.12.2004 tarihinde dava dışı ... idaresindeki zorunlu mali sorumluluk sigortası bulunmayan aracın davacının yolcu olarak bulunduğu motosiklete çarpması sonucu davacıda %19 oranında maluliyet oluştuğunu, kazanın dava dışı sürücünün kusuruyla meydana geldiğini ileri sürerek fazlaya ilişkin haklarını saklı tutmak kaydıyla 1.000,00 TL iş göremezlik tazminatının temerrüt tarihinden itibaren yasal faiziyle birlikte tahsilini talep etmiş; 02.09.2014 tarihli ıslah dilekçesiyle talebini 12.041,34 TL'ye yükseltmiştir …
 
@@ -267,6 +293,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 10. HD 2024/4195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038110300)
+
 Davacı Kurum vekili dava dilekçesinde özetle; Kurum sigortalısı ...'nın 29.08.2005 tarihinde iş kazası geçirerek bu kaza sonucunda vefat ettiği, sigortalının hak sahiplerine 37.333,86 TL peşin sermaye değerli gelir bağlandığı, olay nedeniyle Demirci Asliye Ceza Mahkemesince alınan bilirkişi raporunda davalı ...'nün 8/4 oranında asli kusurlu, davalı ...'ın 8/2 oranında tali, sigortalı ...'nın ise 8/2 oranında tali kusurlu olduğunun tespit edildiği iddiasıyla kusur ve miktar yönünden fazlaya ilişkin talep ve dava haklarının saklı kalmak kaydıyla 3.733,40 TL'nin tahsis tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -284,6 +312,8 @@ Eldeki dosyada; bağlanan aylığın tahsis onay tarihi 10.12.2009 tarihi olup, 
 Davalı vekilinin tüm, davacı Kurum vekilinin diğer temyiz itirazlarının reddi ile temyiz olunan Mahkeme kararının hüküm fıkrasının (9) numaralı bendinde yer alan "17.900,00" rakamı silinerek yerine "10.266,81" rakamının yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2024/3822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106859200)
 
 Davacı vekili dava dilekçesinde; davalılardan ...'ın sevk ve idaresindeki aracın 29.05.2010 tarihinde tek taraflı trafik kazasına karıştığını, kazada ...'ın tam kusurlu olduğunu, araçta yolcu olarak bulunan ...'in yaralandığını, tedavi rehabilitasyon ve iş kaybı nedeniyle davacı şirketin ...'in tedavisi ile ilgili olarak 3.141,74 Euro ödeme yaptığını belirterek ödenen miktarın ödeme tarihinden itibaren reeskont faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 

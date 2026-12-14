@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Gaziantep BAM 17. HD 2022/474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743365900)
+
 Davalı vekili cevap dilekçesinde; dava konusu kazaya karışan ....plakalı, ......adına kayıtlı araç......poliçe numarası ile ......tarihleri arasında müvekkili şirket nezdinde .... ile teminat altına alındığını, kusur oranlarının belirlenmesi amacıyla ......kusur raporu aldırılmasını, ve zararını tespiti nedeniyle tazminat hesaplaması için aktüerya bilirkişisinde rapor aldırılmasını, davaya yönelik tüm beyanlarımız dikkate alınmak suretiyle şartların varlığı halinde sigortalı araç sürücüsü ve işletenine rücu hakkımız saklı kalmak kaydıyla davanın reddine, yargılama giderleri ile vekâlet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 İlk derece mahkemesince, davanın kabulüne, 310.000,00 TL'nin ... tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacı ...'e velayeten annesi ... ve babası ...'e verilmesine karar verilmiştir …
@@ -39,6 +41,8 @@ Yargıtay yerleşik içtihatlarına göre, "bakıcı gideri tedavi gideri kapsam
 Davalı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2022/338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833438700)
 
 Davacı vekili dava dilekçesinde; davacının içinde yolcu olarak bulunduğu, davalı ...’in işleteni, davalı ...’in sürücüsü olduğu, davalı ... Sigorta A.Ş.’ye ZMMS poliçesi ile sigortalı araç ile davalı ...’in işleteni ve sürücüsü olduğu, davalı ...
 
@@ -61,6 +65,8 @@ SGK'nın hangi tedavi giderlerinden sorumlu olduğu, SGK tarafından karşılana
 
 ## Ankara BAM 35. HD 2022/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826072200)
+
 Davacı vekili dava dilekçesinde; 30/07/2015 tarihinde yolun karşısına yaya olarak geçmek isteyen müvekkiline davalı ... idaresindeki trafik sigortasız aracın çarpması sonucu meydana gelen trafik kazasında müvekkilinin yaralandığını, geçici ve daimi iş göremezliğinin meydana geldiğini, ayrıca bakıcı ve bakım gideri yaptığını, kazaya karışan aracın sigortası olmadığını bu sebeple de zararlarından ...'nın ve davalı araç sürücüsün sorumlu olduğunu ileri sürerek ve fazlaya ilişkin haklarını saklı tutarak 100,00 TL maddi tazminatın davalılardan, 20.000,00 TL manevi tazminatın ...'dan kaza tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 …
@@ -78,6 +84,8 @@ düzenlenmiş olup, sorumluluğunun kanunda belirtilen giderlerle sınırlı olm
 
 ## Sakarya BAM 7. HD 2022/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729706400)
+
 Davalı ... vekili cevap dilekçesinde özetle; Kocaeli 4 İş Mahkemesinde görülen 2012/406 esas sayılı davanın zarar göreni ...tarafından, Davacı ...Ş, davalı ... ile davalı ... Temizlik Nakliyat İnşaat ve Ticaret Ltd.
 
 …
@@ -94,6 +102,8 @@ Davacı vekilinin cevap ve katılma yoluyla istinaf dilekçesinde özetle; daval
 
 ## İstanbul BAM 45. HD 2022/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737074900)
+
 Şti.'ne ait olan ... plakalı çekici ve ... plakalı taşınır ve diğer mal varlığı üzerine dava değeri ile sınırlı kalmak üzere ihtiyati tedbir niteliğinde ihtiyati haciz konulması talep edildiğini, davacı müvekkil şirket lehine hükmedilecek olası tazminatın davlılardan tahsilinin imkansız kalmaması ve mağduriyete sebebiyet verilmemesi açısından ... Tic. Ltd. Şti.'ne ait ... plakalı çekici ve ... plakalı dorse taşınır ve şirketin diğer mal varlığı üzerine dava değeri ile sınırlı kalmak üzere ihtiyati haciz konulması hukuken mümkün olduğunu, dolayısıyla, yerel mahkeme tarafından talebimizin reddine yönelik oluşturulan ara karar hukuken hatalı olduğunu, Söz konusu kaza nedeniyle meydana gelen tüm tedavi giderleri öncelikle ... Sigorta A.Ş. tarafından sağlık sigorta poliçesi kapsamında karşılandığını, müvekkil şirket ise ... Sigorta A.Ş. tarafından poliçe kapsamında ... için ödenen tüm tedavi giderlerini ...
 Sigorta A.Ş.’ne geri ödeyerek halefiyet ilkesi gereğince sigorta şirketinin rücu hakkını temlik aldığını, ilgili temlik sözleşmesi, tedavi ve ilaç ücretlerine ilişkin düzenlenen faturalar, ameliyat raporları, kaza tutanağı dava dilekçesi ekinde mahkemeye ibraz edildiğini, dava konusu kazada davalı ...'ın sürücüsü olan diğer davalı ...'in de % 100 kusurlu olduğu dosya kapsamında mevcut 13.10.2021 tarihli ATK raporu ile tespit edildiğini, bu sebeple, dava konusu alacağın tamamının davalılardan tahsil edileceği aşikar olup, ihtiyati haciz talebinin reddine karar verilmesi usul ve yasaya aykırı olduğunu ileri sürmüştür Dava, trafik kazası nedeniyle yapılan tedavi masraflarının, kazada kusurlu olduğu iddia edilen araç sürücüsü, işleteni ve ZMM sigortacısı olan davalılardan tazmini istemine ilişkindir. Uyuşmazlık, ihtiyati haciz talebinin reddine yönelik verilen kararın usul ve esas yönden hukuka uygun olup olmadığı noktasında toplanmıştır. 2004 Sayılı İİK'nın 257 ve devamında ihtiyati haciz düzenlenmiştir. İhtiyati haciz şartları 257. Maddede, 258. Maddede ise ihtiyati haciz kararına yer verilmiştir. 258.
 Maddenin ilk fıkrasında alacaklının alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek deliller göstermeye mecbur olduğu ifade edilmiştir.
@@ -103,6 +113,8 @@ Maddenin ilk fıkrasında alacaklının alacağı ve icabında haciz sebepleri h
 HÜKÜM:Gerekçesi Yukarıda Açıklandığı Üzere; 1-Davacı tarafın istinaf başvurusunun gerekçe yönünden KABULÜ ile İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2020/636 Esas sayılı dosyasında verilen 21/12/2021 tarihli ihtiyati haciz talebinin reddine yönelik ara kararının HMK'nın 353/1.b.2. maddesi uyarınca KALDIRILMASINA ve YENİDEN KARAR VERİLMESİNE …
 
 ## Ankara BAM 35. HD 2022/70 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814627600)
 
 Davacı vekili dava dilekçesinde; 30/09/2014 tarihinde, davalı ...’in sürücüsü, davalı ...’in maliki olduğu ve davalı sigorta şirketi tarafından ZMMS ile sigortalı aracın, yolun karşısına yaya olarak geçmekte olan müvekkiline çarparak yaralanmasına neden olduğunu, ayrıca kaza nedeniyle dişlerinin zarar görmesi nedeniyle implant tedavisi olması gerektiğini, kazanın meydana gelmesinde davalı araç sürücüsünün kusurlu olduğu ve zararlarından sorumlu olduğunu, davalıya müracaat etmesine rağmen zararlarının karşılanmadığını ileri sürerek fazlaya ilişkin haklarını saklı tutarak, iş göremezlik, ekonomik geleceğin sarsılması, yardımcı gideri tazminatı, sağlık masrafı vs olmak üzere 100,00 TL maddi tazminatın tüm davalılardan ve 20.000,00 TL manevi tazminatın sigorta şirketi haricindeki davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
@@ -156,6 +168,8 @@ Davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca
 
 ## İstanbul BAM 8. HD 2021/1977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711026100)
+
 MANEVİ TAZMİNAT YÖNÜNDEN TALEBİN KISMEN KABULÜ İLE; -40.000,00 TL manevi tazminatın davalılar ..., Müflis ... AŞ ve ... Ltd. Şti'den kaza tarihi olan 08/12/2002 tarihinden itibaren işleyecek yasal faizi ile ve müteselsilen alınarak davacıya verilmesine karar verilmiş, verilen karara karşı dahili davalı SGK vekili tarafından yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. Dahili davalı SGK vekilinin istinaf sebepleri:
 Müvekkili kurum aleyhine hüküm kurulmasının usul ve yasaya aykırı olduğu, müvekkil kuruma karşı dahili dava yoluyla husumet yöneltilmesi hukuka aykırı olup usulen bu yolla dava ikamesi halinde davanın reddinin gerektiği, kaldı ki davacı tarafından 08/12/2002 tarihinde meydana gelen trafik kazası nedeniyle sarf olunduğu ileri sürülen tedavi giderleri zamanaşımı süresi içerisinde talep edilmediğinden sözkonusu alacak iddiası zamanaşımına uğramış olup müvekkil aleyhine hüküm kurulamayacağı, dosyada SUT alanında uzman bir bilirkişiden rapor alınıp tedavi giderleri yönünden detaylı inceleme yapılması gerekir iken bu alanda uzman olmayan kişilerden rapor alınarak karar verilmesinin hatalı olduğu, yapılan hesaplamanın hatalı ve hukuka aykırı olduğu, müvekkili kurum yönünden manevi tazminat talebinin reddi ve red doğrultusunda lehlerine vekalet ücreti tesis edilmesi gerektiği, bu yönleriyle de yerel mahkeme kararının hatalı olduğu, hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazası nedeniyle tedavi giderleri ve manevi tazminat istemine ilişkindir.
 08/12/2002 tarihinde davalılardan ... AŞ'nin düzenlediği "..." esnasında ...'nın sevk ve idaresindeki ... plakalı otobüsün karıştığı kazada davacının ATK raporunda tespit edildiği üzere maluliyet oluşmayacak ve iyileşme süresi kaza tarihinden itibaren 3 aya kadar uzayabilecek şekilde yaralandığı, davacının tedavi giderleri ile manevi tazminat istemiyle turu düzenleyen, sürücü, aracın ZMM Sigortacısı ile otobüsün maliki hakkında bu davayı açtığı anlaşılmıştır. 25/02/2011 tarihinde yürürlüğe giren ve 2918 sayılı KTK'nun 98.maddesinde değişiklik yapan 6111 sayılı yasanın 59.madde maddesinde "trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanacağı"; Kanun'un geçici 1. maddesinde de "Bu Kanun'un yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağı, sözkonusu sağlık hizmet bedelleri için bu Kanun'un 59.
@@ -168,6 +182,8 @@ HÜKÜM: Gerekçe uyarınca; 1-)Usul ve yasaya uygun olan ve başlıkta yazılı
 
 ## İstanbul BAM 40. HD 2021/1916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722083000)
+
 25.2.2011 tarih, 27857 sayılı Resmi Gazete'de yayımlanan 6111 Sayılı Kanun'un 59.maddesi ile 2918 sayılı Kanun'un 98'inci maddesinin uyuşmazlığı ilgilendiren kısmı" Trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın genel sağlık sigortalısı sayılanlar için belirlenen sağlık hizmeti geri ödeme usul ve esasları çerçevesinde Sosyal Güvenlik Kurumu tarafından karşılanır. (Ek cümle: 4/4/2015-6645/60 md.) Ancak, Sosyal Güvenlik Kurumu, bu kapsama girenler yönünden genel sağlık sigortalısı sayılanlar için belirlenen sağlık hizmetlerine ilave sağlık hizmetlerini belirler, protez ve ortezler için farklı birim fiyatı tespit eder. Bu sağlık hizmetleri sağlık uygulama tebliğindeki istisnai sağlık hizmetleri kapsamına dâhil edilmez.
 Trafik kazalarına sağlık teminatı sağlayan zorunlu sigortalarda; sigorta şirketlerince yazılan primlerin ve ...nca tahsil edilen katkı paylarının % 15’ini aşmamak üzere, münhasıran bu teminatın karşılığı olarak Hazine Müsteşarlığınca sigortacılık ilkeleri çerçevesinde maktu veya nispi olarak belirlenen tutarın tamamı sigorta şirketleri ve 3/6/2007 tarihli ve 5684 sayılı Sigortacılık Kanununun 14'üncü maddesinde düzenlenen durumlar için ... tarafından Sosyal Güvenlik Kurumuna aktarılır. Söz konusu tutar, ilgili sigorta şirketleri için sigortacılık ilkelerine göre ayrı ayrı belirlenebilir. Aktarım ile sigorta şirketlerinin ve ...nın bu teminat kapsamındaki yükümlülükleri sona erer..." şeklinde düzenlenmiştir. Yine söz konusu Kanun'un geçici 1/2. maddesinde de "Bu kanunun yayımlandığı tarihten itibaren 6 ay içinde Sağlık Bakanlığı Trafik Hizmetleri Döner Sermaya İşletme Müdürlüğünün trafik kazalarından kaynaklanan tedavi giderlerinin tahsili için kurduğu sistem mevcut haliyle Sosyal Güvenlik Kurumuna devredilir. Trafik Hizmetleri Döner Sermaya İşletme Müdürlüğünün tasfiyesine ilişkin iş ve işlemler aynı tarih itibariyle Sağlık Bakanlığınca gerçekleştirilir" düzenlemesi mevcuttur.
 
@@ -177,6 +193,8 @@ Somut olayda, davanın zamanaşımı süresi içerisinde açıldığı, davacın
 KARAR: Yukarıda açıklanan gerekçe ile; A)1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1 maddesi hükmü uyarınca davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 9. HD 2021/1882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704254300)
 
 Dava, yaralamalı trafik kazası nedeniyle ödenen maddi tazminatın rucuen istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -193,6 +211,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## Adana BAM 3. HD 2021/1862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699095300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kısmen kabul ve kısmen reddi ile; geçici işgöremezlikten doğan 500,00 TL maddi tazminatın, 1.500,00 TL manevi tazminatın kaza tarihi olan ...... tarihinden itibaren işleyecek yasal faizi ile birlikte davacıya verilmesine, fazlaya ilişkin talebinin reddine, davacının davalılardan ... Sigorta A.Ş'ye yönelik manevi tazminat talebi bakımından, davanın husumet yokluğu sebebiyle reddine karar verilmiştir.
 
 …
@@ -200,6 +220,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 ..... günlü trafik kazasında davacının yaralandığı, fonksiyonel araz bırakmadan iyileşmiş olduğundan davacının sürekli maluliyetinin söz konusu olmadığı, ancak iyileşme süresinin kaza tarihi olan ..... gününden itibaren 1 aya kadar uzayabileceği, davacı tarafça tedavi gideri zararı bakımından da tazminat talep edilmiş ise de yasa gereği trafik kazasında yaralananların tedavi giderinin SGK tarafından karşılanması gerektiği, davacı tarafça kurumca karşılanan tedavi gideri dışında bu konuda ayrıca masraf yapıldığına yada yapılması gerektiğine dair herhangi bir delil ibraz edilmediğinden 4721 sayılı TMK'nın 6.maddesi, 6100 sayılı HMK'nın 190/1.maddesi ve 6098 sayılı TBK'nın 50/1.maddesi uyarınca ispat yükü üzerinde bulunan davacının tedavi gideri zararı bulunduğunu kanıtlayamadığı anlaşılmıştır. Bu nedenle talebin reddine karar verilmesi yerinde görülmekle davacı vekilinin bu yöndeki istinaf sebebinin reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 16. HD 2021/1693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684789200)
 
 …
 

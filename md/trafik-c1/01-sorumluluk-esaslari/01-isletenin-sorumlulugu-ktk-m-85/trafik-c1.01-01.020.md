@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2022/1970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817942800)
+
 Davacı vekili; 11.12.2014 tarihinde davalı ... Sigorta Şirketi tarafından zorunlu mali sorumluluk sigortası ile sigortalanan ... plakalı araç ile davalı ... Sigorta A.Ş. tarafından zorunlu mali sorumluluk sigortası ile sigortalanan ... plakalı aracın çarpışması sonucunda ... plakalı araçta yolcu olarak bulunan davacı ...'ın yaralandığını belirterek HMK.nın 107/2. maddesi gereğince davalılar kusur oranına göre davalı ...
 
 …
@@ -48,10 +50,14 @@ Davacı vekili, davalı ... Sigorta A.Ş. vekili ve davalı ... Sigorta Şirketi
 
 ## Kayseri BAM 3. HD 2022/1935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838210500)
+
 A.Ş.'ne yönelik açılan davanın pasif husumet yokluğundan reddedilmesi gerekirken usulden reddine karar verilmesi doğru değildir. Ancak davacı tarafından .... A.Ş.'nin işleten sıfatıyla sorumluluğunun devam ettiğine ilişkin istinaf başvuru sebebi haklı bulunmamıştır. Ne varki davacı tarafça trafik kaydına güvenilerek davalı ..... A.Ş. hakkında işleten olduğu inancıyla dava açıldığından 3.kişilerin kira sözleşmesinden haberdar olmaları beklenemeyeceğinden hakkında dava açılmasına sebebiyet veren ..... A.Ş. lehine vekalet ücretine hükmedilmemesi ve yaptığı yargılama giderlerinin üzerinde bırakılması gerekirken yazılı olduğu gibi vekalet ücretine karar verilmesi ve yargılama giderinin davacıdan tahsiline karar verilmesi isabetli görülmemiştir. (Yargıtay 17. Hukuk Dairesi'nin 2013/10570 Esas, 2014/10824 Karar Sayılı İlamı) Açıklanan sebeplerle davacı vekilinin bu kapsamdaki istinaf sebebi yerindedir.
 Dosya kapsamında yer alan 28/08/2019 tarihli kök rapor ile 08/07/2021 tarihli ek raporda ve İstanbul Teknik Üniversitesi öğretim üyelerinden oluşan üç kişilik bilirkişi heyetinden alınan 21/11/2021 tarihli raporunda ayrıntılı olarak açıklandığı üzere tramer kayıtlarına göre aracın daha önce geçirdiği 5 kaza bulunduğu, yaşı olay tarihinde 18, kilometresi 255.390 olup her üç faktör de değerlendirildiğinde aracın ekonomik ömrünü doldurduğu, orijinalliğinden bahsedilemeyeceği ve bu kaza sonucunda değer kaybının olmayacağı tespit edildiğinden davacı vekilinin değer kaybına ilişkin istinaf başvuru sebepleri de haklı görülmemiştir. Davacı vekili 10/04/2019 tarihli dilekçesinde davaya konu ettiği 5.300,00-TL belirsiz alacağın 10,00-TL'sinin ödemenin geç yapılmasından kaynaklanan zarar olduğunu belirtmiş olup 10/11/2021 tarihli bedel arttırım talebinde de davasını belirli hale getirmiş ve ödemenin geç yapılamasından kaynaklanan zarar kalemi için talebinin 10,00-TL olduğunu bildirmiştir.
 
 ## İstanbul BAM 8. HD 2022/1917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847973400)
 
 Dava; trafik kazası sonucunda meydana gelen ölüm nedenine dayanılarak açılmış destekten yoksun kalma tazminatı isteğine ilişkindir.
 
@@ -67,6 +73,8 @@ isteme hakkına sahip olduğu konusunda duraksama bulunmadığına göre; daval�
 HÜKÜM/ Gerekçe uyarınca; 1-Yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi tarafından, davacı ... ve davacı ... lehine hüküm altına alınan destekten yoksun kalma tazminatına ilişkin hüküm bölümüne yönelik olarak, davalı ... Sigorta A.Ş vekili tarafından yapılan istinaf başvurusunun HMK'nun 341/2, 346/1 ve 352.madde hükümleri uyarınca USULDEN REDDİNE, 2-Yukarıda başlıkta yazılı bulunan ilk derece mahkemesi tarafından, davacı ... lehine hüküm altına alınan maddi tazminata ilişkin hüküm bölümüne yönelik olarak, davalı ... Sigorta A.Ş vekili tarafından yapılan istinaf başvurusunun ise HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 4. HD 2022/1844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805235000)
 
 Davalı ... vekili cevap dilekçesinde özetle; Davaya konu trafik kazasının gerçekleştirildiği müvekkilinin üzerine kayıtlı ... plaka sayılı aracın KTK zorunlu Mali Sorumluluk Poliçesi kapsamında sigortalı olduğundan maddi zararlar bakımından sorumluluk ... 'ye ait olduğunu, aracın 06/04/2011 başlangıç tarihi ve 06/04/2012 bitiş tarihi olmak üzere 1 yıl süre ile ... tarafından sigortalı olduğunu, zorunlu mali sorumluluk sigortacısının yaralanan kimselerin ilk yardım, muayene ve kontrol veya bu yaralanmadan ötürü ayakta hastane, klinik ve diğer yerlerdeki tedavi giderlerinin sigorta teminatı kapsamında olduğunu, bu nedenlerle müvekkili hakkında açılan tazminat davasının reddine karar verilmesini talep etmiştir.
 
@@ -85,6 +93,8 @@ Zira bunların sebep oldukları zararlarda, kusurun bulunup bulunmadığı ya da
 
 ## İstanbul BAM 9. HD 2022/1771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816761000)
+
 Dava, kasko sigorta poliçesine dayanarak tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -98,6 +108,8 @@ Mahkemece, işin esasına girilip iddia ve savunma doğrultusunda inceleme ve de
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/1727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840528200)
 
 Ne var ki trafik kazası haksız fiil niteliğinde olup, kaza tarihinde yürürlükte bulunan 6098 sayılı TBK'nın "Haksız Fiillerden Doğan Borç İlişkileri" başlıklı bölümünde yer alan 49/1 madde hükmünden de anlaşılacağı üzere, kusurlu ve hukuka aykırı bir fiille başkasına zarar veren bu zararı gidermekle yükümlüdür. Bu itibarla haksız fiile dayalı tazminat davalarında araç işleteni, sürücüsü ve sigortacısının sorumluluğu yoluna gidilebilmesi için, az veya çok bir kusurun varlığı ya da hukuka aykırı bir fiil mevcut olmalıdır. Yani kusur ve hukuka aykırı bir fiil olmadan haksız fiilden kaynaklanan sorumluluk da olmaz.Bu açıklamalardan sonra somut olaya dönüldüğünde, davalı sigorta şirketi nezdinde ZMM sigortalı bulunan ... plaka sayılı araç sürücüsü ...'ın kazanın meydana gelmesinde kusursuz olduğu sabit olup, mahkemenin kabulü de bu yöndedir.
 Kaldı ki davacı tarafça da bu yöndeki tespit ve belirlemelere karşı konulmamıştır.Hal böyle olunca mahkemece, 2918 sayılı KTK'nın 85. madde hükmü kapsamında işletenin haksız fiilden kaynaklanan hukuki sorumluluğunu, aynı yasanın 88.maddesi uyarınca üstlenen davalı sigorta şirketi aleyhine açılan davanın reddine karar verilmesi gerekirken, haksız fiile dayalı hukuki sorumluluk ilkelerinin göz ardı edilmesi neticesinde yazılı biçim ve şekilde davacı ... tarafından açılan davanın kısmen kabulüne karar verilmiş olması isabetsizdir.Ancak bu yanılgının giderilmesi, yeniden yargılama yapılmasını gerektirmediğinden; davalı sigorta şirketi vekilinin istinaf başvurusunun açıklanan nedenlerle kabulü ile ilk derece mahkemesince verilen kararın HMK m. 353/1-b/2 hükmü kapsamında kaldırılmasına ve istinaf yasa yoluna başvuru konusu yapılmayan hususlar nedeniyle taraflar yararına oluşan usulü kazanılmış haklar ile harcın da kamu düzeninden olduğu gözetilerek, düzeltilmek suretiyle yeniden esas hakkında karar verilmesi gerektiği sonuç ve kanaatine varılarak aşağıdaki biçimde hüküm tesis edilmiştir.
@@ -124,6 +136,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE; HMK.'nın 353/1.a.6 maddes
 
 ## İstanbul BAM 8. HD 2022/1588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830724400)
+
 Dava; trafik kazası sonucunda meydana gelen ölüm olayına dayanarak açılmış maddi ve manevi tazminat isteğine ilişkindir.
 
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle, yargılama sırasında davalı sigorta şirketi ile davacılar arasında maddi tazminata ilişkin olarak akdedilen ibraname ve sulh anlaşması doğrultusunda yapılan ödemeler nedeniyle, taraflar arasındaki maddi tazminata ilişkin eldeki uyuşmazlığın sona erdirildiği anlaşıldığından, eldeki davanın konusunu oluşturan maddi tazminata yönelik taleplerin konusuz kaldığına ilişkin kabul şeklinde istinaf edenin sıfatına göre usul ve yasaya aykırı bir yön bulunmadığı gibi, konusuz kalma ile sonuçlanan bir davada HMK'nın 341/1 madde hükmü gereğince, eldeki davayı açmakta davacıların haklı olduğu gözetilerek, davalı taraf yararına vekalet ücreti takdir edilmemiş olmasında da bir yanılgı tespit edilemediğine ve manevi tazminata ilişkin talepler bakımından sigorta şirketi tarafından poliçe limiti ile sınırlı şekilde yapılan ödemenin hüküm altına alınan manevi tazminatların miktarının belirlenmesinde gözetilmiş olduğu anlaşılmış bulunmasına, ayrıca kazanın oluş şekli, tarihi, kusur durumu, davacılar ile ölenin yakınlıkları ve yaşları, ölümün karşılaşılabilecek en ağır
@@ -133,6 +147,8 @@ HÜKÜM/ Gerekçe uyarınca; 1- İstanbul Anadolu 5.Asliye Ticaret Mahkemesi'nin
 
 ## İstanbul BAM 8. HD 2022/1583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828044600)
+
 Görevsizlik kararı veren Asliye Hukuk Mahkemesi'nce ve istinaf incelemesine konu kararı veren ilk derece mahkemesince yargılamaya devam edilmesine rağmen arabuluculuk hususunda her hangi bir ihtarat yapılmadığı, gerekli ihtarat yapılmadan davanın usulden reddine karar verilmesinin usul ve yasaya aykırı olduğu, yerleşik yargısal içtihatlar gereğince arabuluculuk tutanağının sunulması için mahkemece ihtarat yapılması, arabuluculuk tutanağını sunmak üzere kesin süre verilmesi gerektiği, ancak somut olayda yerel mahkeme tarafından oluşturulan tensip zaptı yahut görülen duruşma celselerinde herhangi bir ihtarat yapılmaksızın ve süre verilmeksizin usulden red kararı verildiği, ayrıca istinaf kanun yoluna başvuru yapılmadan önce arabuluculuk kurumuna da başvuru yapıldığı ve anlaşamama tutanağının dosyaya sunulduğu, açıklanan sebeplerle ilk derece mahkemesinin kararının hatalı olduğu, hususlarına ilişkindir. Davalı ... Limited Şirketi vekilinin istinaf nedenleri; Gerek İstanbul Anadolu 32.
 Asliye Hukuk Mahkemesi'nin 2019/609 esas sayılı davasında, gerekse görülmekte olan davada dava konusu kazaya karışan araç, araç sürücüsü, işleteni ve kanundan doğan sorumlu kişi veya kişilerin hiçbirinin müvekkili şirket olmadığının mahkemeye bildirildiği ve bu husus davacının da kabulünde olduğu, bu nedenle müvekkili aleyhine açılan davanın husumet yokluğundan reddine ve müvekkili yararına yargılama giderleri ile ücreti vekalete hükmedilmesi gerekirken bunun yapılmamış olmasının hukuka aykırı olduğu, hususlarına ilişkindir. İstinaf edenlerin sıfatı istinaf nedenleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme neticesinde; Görülmekte olan dava; trafik kazasında hasarlanarak pert total hale dönüştüğü iddia edilen araç nedeniyle uğranılan zararların (değer kaybı, araç kiralama masrafları, çekici ücreti vb) tazmini istemine ilişkindir. İlk derece mahkemesince, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu kapsamında arabulucuya başvurulmadığı görüşünden hareketle, bu yöndeki dava koşulunun gerçekleşmemesi nedeniyle davanın usulden reddine karar verilmiş, davacı vekili ile davalılardan ...
 
@@ -141,6 +157,8 @@ Asliye Hukuk Mahkemesi'nin 2019/609 esas sayılı davasında, gerekse görülmek
 H Ü K Ü M/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf başvurusunun yukarıda (1) nolu maddede açıklanan nedenlerle istinaf başvurusunun HMK'nın 353/1-b/1.maddesi gereğince reddine, yukarıda 2 nolu maddede açıklanan nedenlerle kabulü ile istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/4.maddesi hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2022/1544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817158400)
 
 Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası meblâğ sigortası niteliğini taşıdığından; sigortacı sigorta ettirilen kişinin zarara uğraması durumunda, somut zarar ne olursa olsun, sigorta sözleşmesinde belirlenen tutarı (meblâğı), başka bir deyişle, sigorta poliçesinde yazılı olan “sigorta bedelini” eksiksiz ve tam ödemek zorundadır.Zarar sigortasında sigortacının ödeyeceği tutar, “sigorta değeri” ya da “sigorta poliçesinde yazılı tutar” olmayıp, sigortalının ya da üçüncü kişinin uğradığı “zararın tutarı”dır. Meblâğ sigortasında ise, sigortacı, sigorta ettirilen kişinin zarara uğraması durumunda, somut zarar ne olursa olsun, sigorta sözleşmesinde belirlenen tutarı (meblâğı), başka bir deyişle, sigorta poliçesinde yazılı olan “sigorta bedelini” eksiksiz ve tam ödemek zorundadır.
 Açıklanan bu durumun bir sonucu olarak Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası poliçesinden tahsil edilen meblağın, zarar sigortası niteliğini taşıyan ve 2918 sayılı Karayolları Trafik Kanunu (KTK) uyarınca motorlu araç işletenlerine yüklenen hukuki sorumluluk için düzenlenen Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) ile karşılanan miktardan mahsup edilmesine olanak bulunmamaktadır.Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendirildiğinde; 4925 sayılı Karayolu Taşımacılık Kanununun 18'inci maddesinde öngörülen Zorunlu Karayolu Taşımacılık Malî Sorumluluk Sigortasının kaza tarihinden önce yürürlükten kalkmış olması, ZMSS'nin zarar sigortası, Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortasının ise meblağ sigortası olması, böylece ZMSS ile Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası arasında sıralı ilişki bulunmadığının anlaşılması karşısında, davalı ...
@@ -168,6 +186,8 @@ Davacı vekili, müvekkili sigorta şirketinin zorunlu mali mesuliyet sigortası
 Bu halde, trafik sigortası olmayan araçlar yönünden tazminat ödeme yükümlülüğü olan ... Hesabı, ... Hesabı Yönetmeliği'nin 9/b ve 16/a. maddeleri uyarınca ödediği tazminatı, zorunlu trafik sigortasını yaptırmayan araç işleteninden ve zarardan sorumlu olan kusurlu araç sürücüsünden isteyebilecek olup bu doğrultuda dava açılmış bilirkişi raporu alınmış olup icra dosyası dava dışı belediye tarafından ödendiğinden esas hakkında karar verilmesine yer olmadığına karar verilmiş olupdavalı zarar gören 3. kişi sıfatıyla tazminat alacaklısı olmakla birlikte aynı zamanda müteveffanın mirasçısı sıfatıyla zarar nedeniyle borçlu bulunduğundan davanın açılmasına sebep olduklarından yargılama gideri ve vekalet ücretinden sorumludurlar bu nedenle itirazın reddi gerekmiştir.
 
 ## İzmir BAM 11. HD 2022/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818566800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, her iki araç üzerindeki hasarın birbiri ile uyumsuz ve gerçeğe aykırı, kazanın anlaşmalı ve danışıklı olduğunu ispatlar nitelikte delilin ileri sürülmediği, taraflar arasında düzenlenen tutanağın yasal açıdan aksi ispat edilinceye kadar geçerli belge olarak kabul edildiği, bu nedenle taraflar arsında tutulan tutanağa göre tarafların kusur durumunun tespiti gerektiği,... plakalı araç sürücüsü ...'ın asli kusurlu olduğu, davacı sürücü ...'in atfı kabil kusuru bulunmadığı, ... plakalı aracın davalı ... şirketinde 24/02/2014- 24/02/2015 tarihleri arasında geçerli olmak üzere ZMMS sigorta poliçesi ile sigorta kapsamına alındığı, poliçe limitinin 26.800,00-TL olduğu, ... plaka sayılı otomobilde 6.088,80-TL hasar oluştuğu ve dava konusu ... plakalı otomobilin tamiri sonucunda 1.000,00-TL değer kaybı meydana geldiği, bu miktarın sigorta poliçe limiti dahilinde kaldığı, davacının davayı açmakta hukuki yararının olduğu, davalı ... şirketinin sigortalısının vermiş olduğu zarardan sigortalının kusur oranında sorumlu olduğu kanaatine varılarak, değer arttırım dilekçesi de gözetilerek davacının davasının kısmen kabulü ile 6.088,88-TL hasar

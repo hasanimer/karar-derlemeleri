@@ -45,6 +45,8 @@ Davalı ... ... ... AŞ vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanun
 
 ## İstanbul BAM 40. HD 2021/1998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719201500)
+
 Adli Tıp Kurumu 3'üncü Adli Tıp İhtisas Kurulunun 22/1/2018 tarihli raporunda davacı ...'nın 16/7/2015 günü geçirdiği yaralanması araz bırakmamış olduğundan sürekli maluliyet tayinine mahal olmadığı, iyileşme süresinin 6 aya kadar uzayabileceği, 12/7/2017 tarihli raporunda ise davacı ...'nın 16/7/2015 tarihinde geçirdiği trafik kazasına bağlı yaralanmasının araz bırakmadığından maluliyet tayinine yer olmadığı, iyileşme süresinin 3 aya kadar uzayabileceği bildirilmiştir.
 Mahkemenin hükmüne esas aldığı Adli Tıp Kurumu Trafik İhtisas Dairesinin raporunda, davalı sürücü ... ile davacı sürücü ...'nın yönetimindeki araçların kaza sırasındaki konumları ve adları geçen sürücülerin davranışları irdelenerek, davalı sürücünün olayın meydana gelmesindeki kusur oranının yasal dayanaklarıyla birlikte, eylemler ile sonuç arasındaki nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığı anlaşılmış; aktüerya uzmanı bilirkişi raporunda, davacıların uğradığı zararın Adli Tıp Kurumu 3'üncü Adli Tıp İhtisas Kurulu raporunda belirtilen iyileşme sürelerine göre hesaplandığının anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan aktüerya uzmanı bilirkişinin raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı anlaşıldığından, bu konulara ilişkin istinaf dilekçelerinde ileri sürülen istinaf nedenleri isabetli kabul edilmemiştir.
 25/2/2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 13/2/2011 tarihli 6111 sayılı Kanunun 59'uncu maddesi ile 2918 sayılı Karayolları Trafik Kanununun (KTK) 98'inci maddesi değiştirilmiş, buna göre 6111 sayılı Kanunun 59'uncu maddesinde "trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanacağı" düzenlemesine;
@@ -74,6 +76,8 @@ Davalı ... ... vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun
 
 ## İstanbul BAM 9. HD 2021/1843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701295600)
+
 Eyleme uyan taksirle yaralama suçunun ceza davası zamanaşımı süresi 5237 sayılı Türk Ceza Kanunu'nun 66/1-e maddesine göre 8 yıl olduğundan açılan dava 8 yıllık dava zamanaşımı süresine tabidir. Somut olayda; davacının 22.10.2008 tarihinde meydana gelen kazada yaralandığı, davalı sürücü ... hakkında Nevşehir 1. Asliye Ceza Mahkemesinin 2013/398 Esas 2013/462 karar sayılı karar ile taksirle yaralama suçundan mahkumiyetine karar verildiği görülmektedir. Dava dilekçesi anlatımda davacının yaralanması nedeni ile gelişen durum olduğuna yönelik bir durumdan söz edilmemiştir. Davaya konu trafik kazasının aynı zamanda 5237 sayılı TCK'nun 89/1 maddesinde düzenlenen ve taksirle yaralama olarak tanımlanan cezayı gerektiren eylem niteliğinde bulunması, bu eylemle ilgili ceza davasının TCK'nun 66/1-e maddesi uyarınca sekiz yıllık zamanaşımı süresine tabi olması; 2918 sayılı KTK'nun 109/2 maddesi uyarınca bu sürenin görülmekte olan maddi tazminat davası için de geçerli olması; Davanın olay tarihi üzerinden sekiz yıl geçtikten sonra 21/11/2016 tarihinde açılmış olması karşısında, somut olayda uzamış ceza zamanaşımının gerçekleştiği açıktır. Davalı ...
 Sigorta A.Ş. vekilinin zamanaşımına değinen istinaf itirazı yerindedir. Dosyada aldırılan 19/09/2018 tarihli kusur ve aktüer bilirkişi raporunda, davacı sürücü ...' in 25 oranında tali, ... plakalı aracın sürücüsü davalı ...' ın % 75 oranında asli kusurlu olduğu görüşü açıklanmış, ATK 3. Adli Tıp İhtisas Kurulunun 09.01.2015 tarihli raporunda kazalı davacının geçirmiş olduğu trafik kazası nedeniyle meslekte kazanma gücünde azalma oranının % 4,1, iyileşme süresinin 2 ay olduğunun belirtildiği açıklanarak hesaplama yapılmıştır.Davalı ... Sigorta AŞ istinafı açısından; KTK 98. maddesinde SGK'nun sorumlu olduğu tedavi giderleri açıkça sayılmıştır. Bu giderler kapsamında geçici iş göremezlik tazminatının bulunmadığı açıktır. Bu doğrultuda poliçenin ve genel şartların tarafı olmayan SGK'yı yasal düzenleme olmaksızın tüm sağlık gideri teminatı kapsamındaki tazminat kalemlerinden sorumlu tutmak mümkün olmayacaktır.
 
@@ -86,6 +90,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş.
 
 ## İstanbul BAM 40. HD 2021/1795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722459000)
+
 Dava trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -95,6 +101,8 @@ maluliyet oluşmayacak şekilde yaralandığı, aynı gün taburcu edildiği, da
 
 ## İstanbul BAM 8. HD 2021/1790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702298400)
+
 05/03/2015 tarihinde meydana gelen yaralamalı trafik kazasının oluşumunda davalı ... şirketi tarafından trafik sigortası ile sigortalı ... plaka sayılı kamyonet sürücüsü ...'in kazanın oluşumunda %75; davacının ise %25 oranında kusurlu bulunduğu; davacının geçirmiş olduğu trafik kazası sonucu yaralanmasından dolayı iyileşme süresinin (geçici iş göremezlik) olay tarihinden itibaren 3 ay olduğu ve maluliyet (sürekli iş göremezlik) oranınında %21 olduğunun saptandığı ve tazminat uzmanı hesap bilirkişisinden alınan raporda yapılan hesaplama neticesinde davacının geçici tam iş görememezlik tazminat alacağının 2.135,40-TL sürekli iş göremezlik tazminatı alacağının ise 120.139,70-TL olduğu, toplam olarak belirlenen 122.275,10-TL iş görememezlik tazminatının davalı ... şirketi yönünden poliçe limiti kapsamında bulunduğu; davacının, sürücü/işletenin kusuru ile oluşan zararın sorumluluğunu üstlenen davalı trafik sigortacısından bu zararını tazminini TBK.54, K.T.K.
 85 ve 91 maddeleri ile Zorunlu Mali Sorumluluk Sigortası genel şartlarının A.1 maddeleri hükmü kapsamında talep edebileceği, dava açılmadan önce davalı ... şirketine başvuru yapıldığına dair her hangi bir delilin dosyaya sunulmadığı, davacı tarafından dava tarihinden itibaren yasal faiz talep edildiği, davalı ... şirketinin dava ile temerrüte düştüğü, davacı yanın bedel arttırım dilekçesinde de talebinin bu yönde olduğu dikkate alınarak davanın kabulü ile dava ve talep arttırım dilekçeleri birlikte değerlendirilerek 122.275,10-TL (geçici ve sürekli iş görememezliğe ilişkin) maddi tazminatın 20/05/2015 dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiş ve aşağıdaki şekilde hüküm kurulmuştur. " denilmek suretiyle; "-Davanın kabulü ile, dava ve bedel arttırım dilekçeleri doğrultusunda 122.275,10-TL (geçici ve sürekli iş görememezliğe ilişkin) maddi tazminatın 20/05/2015 dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, " karar verilmiştir. Karara karşı davalı ... şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.
 
@@ -103,6 +111,8 @@ maluliyet oluşmayacak şekilde yaralandığı, aynı gün taburcu edildiği, da
 HÜKÜM: Gerekçe uyarınca; 1-Davalı ... şirketi vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 25/09/2018 tarih ve 2017/393 E. - 2018/867 K. sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2021/1774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695824000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacının maddi tazminat davasının reddine, manevi tazminat davasının kısmen kabulü ile; 10.000,00 TL manevi tazminatın kaza tarihi olan ... tarihinden itibaren işleyecek yasal faiz ile davalılar ..., ..., ... ve ... müşterek ve müteselsilen tahsili ile davacıya ödenmesine karar verilmiştir.
 
@@ -115,6 +125,8 @@ Dava, trafik kazası nedeniyle meydana gelen yaralanmadan kaynaklı maddi ve man
 Somut olayda ... tarihinde meydana gelen trafik kazasında davacının yaralandığı, davacının kaza nedeni ile maluliyetinin bulunmadığı, 3 ay iyileşme süresinin olduğu, alınan kusur raporlarına göre trafik kazasının meydana gelmesinde davalı sürücü ...'ın %90 oranında asli kusurlu, davacının ise kusurunun bulunmadığı anlaşılmıştır. Buna göre tarafların belirlenen ekonomik sosyal durumları, kusur oranları, kaza ve davanın tarihi, davacının yaşı, yaralanmasının niteliği, paranın satın alma gücü, TMK 4 maddesindeki hakkaniyet ilkesi birlikte değerlendirildiğinde hükmolunan manevi tazminatın yeterli ve yerinde olduğu anlaşılmış, davalılar vekilinin manevi tazminatın miktarına yönelik istinaf taleplerinin reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 40. HD 2021/1752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716503600)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
@@ -132,6 +144,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ... ve ... Lim
 
 ## İstanbul BAM 9. HD 2021/1728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699490000)
+
 12.09.2015 tarihinde davalı ...'nun sevk ve idaresindeki, davalı sigorta şirketinin ZMMS sigortacısı, diğer davalının ise işleteni olduğu ... plakalı aracın yaya olan davacıya çarpması ile gerçekleşen trafik kazası neticesinde, davacının yaralandığı ve bu yaralanma nedeniyle maddi ve manevi tazminat talep edildiği anlaşılmaktadır. Trafik kazası sonucu bedensel bütünlüğü ihlal olan kişide oluşan zararın, zaman içerisinde niteliği ve kapsamı yönünden bir farklılık oluşuyorsa "gelişen durumun" varlığından söz edilir. Dolayısıyla gelişen durum söz konusu olduğunda, gelişen durumun sona ermesinden itibaren zamanaşımı süresi içerisinde dava açılabilecektir. Davacı vekili, dava dilekçesinde, kaza nedeniyle davacı müvekkilinin % 24 oranında maluliyeti oluştuğunu belirterek sürekli iş göremezlik tazminatı talep etmiş, gelişen durum nedeniyle talep de bulunmamıştır. ATK İhtisas Kurulunca düzenlenen 07/08/2018 tarihli maluliyet raporunda davacı ...'nın 13.09.2015 tarihli trafik kazası sebebiyle % 14,1 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme süresinin olay tarihinden itibaren 4 aya kadar uzayabileceği tespit edilerek bildirilmiştir.
 Sonuç olarak artan maluliyet için dava dilekçesinde talep olmadığı ve itiraz dilekçesi ile artan maluliyet nedeni ile tazminat talep edilmesi olanaklı olmadığından İlk Derece Mahkemesince gelişen durum varlığı konusunda araştırma yapılmamış olmasında usul ve yasaya aykırılık yoktur. Davacı, dava açmadan önce davalıya başvurmuş olup davalı tarafından davacıya 30/03/2017 tarihli ibraname uyarınca 19/04/2017 tarihinde 88.478,00 TL ödeme yapılmıştır. Mahkemenin hükme esas aldığı bilirkişi raporunda, davacılar için toplam 117.183,90 TL tazminat hesaplanmış ve hesaplanan bu tazminattan, davalının daha önce ödediği bedel güncellemeye yapılarak düşülmüştür.
 
@@ -143,6 +157,8 @@ Bu nedenle davalı sigorta şirketi bakımından kaza tarihinden itibaren işlem
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/1653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695319600)
 
 Davacının; ... plakalı aracın müvekkil şirket nezdinde motorlu araçlar zorunlu mali mesuliyet sgorta poliçesi ile sigortalı olduğundan bahisle maluliyet tazminatı talep ettiğini, zararın zorunlu taşıyıcı mali mesuliyet sigortası teminatı kapsamında olduğunu, müvekkili şirketin sorumluluğunun olmadığını, karakoyu zorunlu taşımacılık mali sorumluluk sigorta poliçesinin ... A.Ş'de olduğunu, talebin öncelikle bu poliçeden karşılanması gerektiğini belirterek, davanın reddine karar verilmesini talep etmiştir.Açılmış olan dava üzerine ilk derece mahkemesi tarafından yapılan yargılama neticesinde;-Maddi tazminat yönünden davanın kabulü ile, toplam 30.574,93 TL geçici ve sürekli iş göremezlik zararının davalılar ... Tic Ltd Şti ile ... yönünden kaza tarihi olan 12/02/2006 tarihinden, diğer davalı ... AŞ yönünden 05/07/2013 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,-Manevi tazminat yönünden davanın kısmen kabul kısmen reddi ile, 5.000,00 TL manevi tazminatın davalılar ... Tic Ltd Şti ile ... yönünden kaza tarihi olan 12/02/2006 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ...
 Tic Ltd Şti ile ...'dan müştereken ve müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiş, verilen karara karşı ... A.Ş vekili tarafından yasal süresi içerisinde istinaf yasa yoluna başvurulmuştur.Davalı ... vekilinin istinaf sebepleri; Davaya konu trafik kazasının İstanbul İlinden Erzurum İline yapılan yolcu taşıması sırasında gerçekleşmiş olup kaza nedeniyle davacı tarafın taleplerinin Karayolu Taşıma Kanunu kapsamında değerlendirilip meydana gelen zararın öncelikli olarak Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortasından karşılanması gerekirken, aracın ZMMS sigortacısı müvekkili şirket aleyhine kurulan hükmün hatalı ve hukuka aykırı olduğu, mahkemenin aksi kanaatte olması halinde maluliyet raporuna itirazları değerlendirilmeksizin hüküm kurulduğundan kurulan hükmün eksik incelemeye dayalı olduğu, Adli Tıp Kurumu 3.

@@ -46,6 +46,8 @@ Davacılar vekilinin ve davalı ... vekilinin ilk derece mahkemesi kararına ili
 
 ## İstanbul BAM 8. HD 2025/1005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152842700)
+
 Dosya içindeki bilgi ve belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle davalı ... tarafından kusur durumunun hatalı belirlendiği ileri sürülmüş ise de davacının ZMM sigortacısı bulunmayan, ... plaka sayılı araçta yolculuk etmekte iken geçirdiği trafik kazasının oluşumunda kusurlu olduğundan söz etmek olanaklı bulunmadığından, kazanın oluşumunda kendisi dışında kalan kişi veya kişilerin kusur oranlarının ne olduğu hususunun müteselsil sorumluluk ilkesi göz önüne alındığında esasen davacıyı ilgilendiren bir durum olmadığı gibi, konusunda uzman Adli Tıp Kurumu Trafik İhtisas Dairesi'nce düzenlendiği anlaşılan 10/12/2019 günlü kusur raporundaki kazanın oluş şekli ile kusur durum ve oranlarının ne olduğuna ilişkin belirleme ve değerlendirmelerin dosyaya oluşa uygun, denetlenebilir gerekçeler içermesi ve bu belirlemelerin kazadan sonra kolluk kuvvetlerince düzenlendiği anlaşılan kaza tespit tutanağındaki tespitler yanında, olayla ilgili olarak Hatay 1.
 Ağır Ceza Mahkemesi'nde görülen 2014/273 Esas sayılı ceza yargılamasına ilişkin dava dosyasında temin edilen bilirkişi raporuyla da örtüşmesi karşısında hükme esas alınmasında herhangi bir isabetsizlik tespit edilememesine; Bundan ayrı; davacının uğradığı maluliyete ilişkin olarak, davacının kazadan sonra geçirmiş olduğu tüm tedavi evraklarının değerlendirilmesi neticesinde, kaza tarihinde yürürlükte bulunan "Maluliyet Tespit İşlemleri Yönetmeliği" hükümleriyle "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği" ekindeki cetveller dikkate alınmak suretiyle, davacının yaralanmasının niteliğine göre aralarında radyoloji uzmanı ve ortopedi travmatoloji uzmanı bulunan doktor bilirkişilerin katılımı ile Adli Tıp Kurumu 2. İhtisas Kurulunca düzenlendiği anlaşılan 25/10/2019 günlü heyet raporunun yeterli ve geçerli nitelik taşıması karşısında hükme esas alınmasında da herhangi bir yanılgı mevcut bulunmamasına; Ayrıca;
 
@@ -71,11 +73,15 @@ Davalı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN
 
 ## İstanbul BAM 8. HD 2025/974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154849800)
+
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle; davacı tarafça davadan önce davalıya başvurulmuş ve hatta bir miktar kısmi ödemenin davacı tarafa yapılmış olması göz önüne alındığında davalıya başvuru koşulunun gerçekleşmiş olmasına, davalının geçici iş göremezlik ve geçici bakıcı giderinden sorumlu olmasına, davalının Adli Tıp Kurumunca hazırlanan 29/01/2021 tarihli maluliyet raporuna itiraz etmemiş olmasına, 06/05/2022 tarihli bilirkişi heyet raporunun kusura dair tespitinin, kazanın oluş şekline, dosya kapsamına uygun, kaza sonrası kolluk tarafından alınan ifadeler ile uyumlu, denetime ve hüküm vermeye elverişli olmasına göre hükme esas alınmasında usul ve yasaya aykırılık bulunmamasına, güvence hesabı yönünden mahkemece faiz başlangıç tarihinin temerrüt tarihi olarak belirlenmesinde hata olmamasına göre, davalı vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152466900)
 
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir.
 
@@ -94,6 +100,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 1. Asliye Ticaret Mahke
 
 ## İstanbul BAM 40. HD 2025/927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154794100)
+
 ATK Trafik İhtisas Dairesi tarafından düzenlenen 28/12/2018 gün ve 7569 sayılı raporda yönetimindeki ... plakalı kamyonet ile olay mahalli kavşağa girmeden önce bölünmüş yol üzerinde seyreden araçları dikkate alması ve duramayacak biçimde yaklaşmış araçlara ilk geçiş hakkını vermesi gerekirken, bu hususlara uymayan kontrolsüz bir şekilde bölünmüş yola girerek kazaya neden olduğu anlaşılan davalı sürücü ...'nın %75 oranında asli; yönetimindeki ... plakalı otomobille, kavşağa asgari hızla, tetikte yaklaşmayan davacı sürücü ...'in ise %25 oranında tali kusurlu olduğu belirtilmiş; böylece davalı sürücü ...'nın yönetimindeki kamyonet ile davacı sürücü ...'in yönetimindeki otomobilin kaza sırasındaki konumları ve sürücülerinin davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranlarının yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının anlaşılması karşısında, dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan ATK Trafik İhtisas Dairesi raporunun hükme esas alınmasında hukuka
 aykırılık bulunmadığı kabul edilmiş; davacının, davaya konu trafik kazasında yaralanmasından kaynaklanan sürekli sakatlık oranının, 5/7/2018 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 4 sayılı Cumhurbaşkanlığı Kararnamesinin 2'nci maddesi uyarınca adlî tıpla ilgili konularda bilimsel ve teknik görüş bildirmek görevi bulunan ATK 2'nci İhtisas Kurulunun 30/10/2019 gün ve 22728 sayılı raporuyla Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre, anılan kurulun 12/2/2021 gün ve 2454 sayılı raporuyla da Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre yöntemine uygun biçimde belirlendiğinin anlaşılması karşısında bu konuya yönelen istinaf nedenleri benimsenmemiştir.
 
@@ -108,6 +116,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ v
 
 ## İstanbul BAM 8. HD 2025/916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150830400)
+
 Ağır Ceza Mahkemesinin 2017/162E sayılı dosyasında taksi şöforü olduğunun açıkça anlaşıldığı, İstanbul Şoförler Esnaf Odası ve Birleşik Taksi Şoförleri Derneği'nden olası emsal kazançlara dair cevabi yazı dosyamız arasına kazandırılarak destek hesabı yaptırıldığı, her ne kadar Adli Tıp Kurumu'nun 04/08/2016 tarihli raporunda sürücü ...’in %30 kusurlu olduğu, Sürücü ...’ün %60 kusurlu olduğu, yolcu ...'in %10 kusurlu olduğu belirtilmiş ise de kusur değerlendirilmesinde yolcu konumunda bulunanlara kusur atfedilemeyeceği anlaşıldığından dosya yeniden ATK ya gönderilmiş Adli Tıp Kurumu'nun 11/03/2021 tarihli ek raporunda Sürücü ...’in %35 oranında kusurlu olduğu, sürücü ...’ün %65 oranında kusurlu olduğunun belirtildiği, iş bu rapor dosya kapsamına uygun ve karar vermeye elverişli olduğundan hükme esas alındığı, mahkememizce hüküm tarihine en yakın güncel verilere dayanılarak hazırlanan 24/06/2024 tarihli aktüer bilirkişi raporuna itibar edildiği, davacıların desteği ...'in yolculuk sırasında emniyet kemeri takması zorunlu olup, müteveffanın emniyet kemeri takmadığı yolculuğu sırasında meydana gelen trafik kazasında araç dışına fırlaması akabinde öldüğü olayda tedbirsizliği ve
 kurallara aykırı hareket ettiği dosya kapsamından anlaşıldığı, dolayısıyla davacıların desteğinin TBK'nın 52. maddesi uyarınca müterafık kusurlu olduğunun kabulünün gerektiği, yerleşmiş Yargıtay içtihatlarına göre müterafık kusur halinde %20 oranında kusur indirimi yapılmasının benimsendiği, her bir davacı yönünden sonuç tazminattan ayrı ayrı indirim cihetine gidildiği, hatır taşıması yönünden ise; müteveffa ...'in, dava dışı ...'in sevk ve idaresinde olan ... plakalı araçta yolcu olarak seyahat ederken kazanın meydana geldiği, müteveffa ... ile dava dışı sürücü ...'in arkadaş olduğu, taşımanın, taşınanın menfaatine olduğu, tüm dosya kapsamından ve ceza dosyası içeriğinden anlaşılmış olup yalnızca davalı ...Sigorta cevap dilekçesinde hatır taşıması savunmasını ileri sürüldüğü anlaşılmakla ...Sigorta AŞ aleyhine hükmedilecek maddi tazminattan %20 oranında hatır taşıması indirimi yapılması gerektiği, ancak davacı ..., oğul ... ve ...yönünden hesaplanan tazminat miktarından %20 hatır taşıması yapılsa dahi davalı ...Sigorta AŞ'nin sigorta teminat limiti ile sorumlu olduğundan sigorta teminat limiti kapsamında tazminattan sorumlu tutulduğu,TTK'nun 5.
 
@@ -116,6 +126,8 @@ kurallara aykırı hareket ettiği dosya kapsamından anlaşıldığı, dolayıs
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/İstanbul 14. Asliye Ticaret Mahkemesi'nin 26/09/2024 tarih ve 2023/500 Esas 2024/607 Karar sayılı kararına karşı yukarıda (1) nolu bentte açıklanan nedenlerle davalı sigorta şirketleri vekillerinin tüm, birleşen dosya davacıları ... ve -ölü-...tereke temsilicisi vekilinin sair istinaf itirazlarının ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155817600)
 
 Davacı vekili dava dilekçesinde; 20.04.2020 tarihinde davacının, sevk ve idaresindeki aracı ile seyir halinde olduğu sırada kavşaktan kontrolsüzce ve geçiş üstünlüğü kurallarına aykırı şekilde geçiş yapan sürücü ...'in sevk ve idaresindeki traktör ile çarpışması sonucu meydana gelen kazada davacının ağır şekilde yaralandığını belirterek, HMK md. 107 uyarınca kalıcı iş göremezlik bedeli olarak 9.800,00 TL, geçici iş göremezlik bedeli olarak 100,00 TL, bakıcı gideri tazminatı olarak 100,00 TL olmak üzere toplam 10.000,00 TL maddi tazminatın kaza tarihinden itibaren değişen oranlarda avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile geçici bakıcı gideri tazminatı talebini 4.414,50 TL, sürekli iş göremezlik tazminatı talebini 410.000,00 TL olarak artırmıştır.
 
@@ -139,6 +151,8 @@ raporun çelişki olarak da addedilemeyecek olmasına, mahkemece hükme esas al�
 
 ## İstanbul BAM 8. HD 2025/896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149836300)
+
 Dairemize hitaben sunduğu 16/03/2023 günlü dilekçe ile de; Sağlık Bakanlığı Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi'ne ait 02/03/2023 günlü ekteki Sağlık Kurulu raporundan da anlaşılacağı üzere müvekkilinin eldeki davaya konu kaza tarihine çok yakın bir tarihte (26/08/2017) fiil ve ceza ehliyetine sahip bulunmadığının tespit edildiğini, her ne kadar Sulh Hukuk Mahkemesi'nce müvekkilinin rapor tarihi itibariyle kısıtlanmasına gerek olmadığı kabul edilmiş ise de, bu durum geçmişteki fiil ehliyeti yokluğunu ortadan kaldırmayacağından son sunulan rapor doğrultusunda davanın müvekkili yönünden reddine karar verilmesini talep etmiştir.
 Dava; trafik kazası neticesinde meydana gelen araç hasarına dayanarak açılmış, maddi tazminat isteğine ilişkindir.Davacı yabancı şirkete ait ... plaka sayılı araçla, davalı ...'nın maliki olduğu ... plaka sayılı aracın karıştığı 17/07/2017 günlü çift taraflı trafik kazasında ... plaka sayılı aracın hasarlandığı, aynı zamanda iş bu aracın sürücüsünün ve eşinin de yaralandığı, kazaya sebebiyet veren araç sürücüsünün ... plaka sayılı aracı sevk ve idare eden davalı ... olduğu ve talep konusu olayla ilgili olarak Gökçeada Asliye Ceza Mahkemesi nezdinde görülerek yasa yolu denetiminden de geçmek suretiyle 04/04/2022 tarihinde kesinleşen 2017/218 Esas-2021/71 Karar sayılı ceza yargılamasına ilişkin dava neticesinde, ... plaka sayılı araç sürücüsü olan sanık ...'in tam kusurlu olduğu kabul edilerek cezalandırılması cihetine gidildiği ve ... plaka sayılı araçta kaza anında araç sürücüsünden başka ... isimli çocuğun bulunduğu ve bu kişinin araç malikinin oğlu olduğu dosya kapsamından ve UYAP sorgusundan anlaşılmakta olup; somut olayda kazaya sebebiyet veren araç maliki davalı, fiil ehliyetine sahip olmadığını ve aracının bu durumdan yararlanılarak bilgisi ve rızası dışında alındığını ileri
 sürerek; işleten sıfatı bulunmadığını savunmaktadır.İşleten tanımı 2918 sayılı Karayolları Trafik Kanunu'nun 3. maddesinde “Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehni gibi hallerde kiracı, ariyet veya rehin alan kişidir.
@@ -151,6 +165,8 @@ Yani kazayı yapan aracı kullanan kişi başka bir kişi olsa bile aracın üç
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı ... vekili vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle kabulü ile, İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 25/05/2021 tarih ve 2018/1326 Esas - 2021/394 Karar sayılı kararının HMK'nın 353/1-a/4-6 madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2025/873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153878600)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 

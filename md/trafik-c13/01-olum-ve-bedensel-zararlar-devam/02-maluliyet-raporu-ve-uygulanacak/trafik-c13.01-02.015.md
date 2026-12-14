@@ -86,6 +86,8 @@ Davalı ... vekili ve davalı ... Sigorta A.Ş. vekilinin istinaf başvuruların
 
 ## İstanbul BAM 9. HD 2026/805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202983700)
+
 Davacı vekili dava dilekçesinde özetle; 29.10.2017 tarihinde plakası ve sürücüsü tespit edilemeyen araç sürücüsünün asli ve tam kusuru ile yaya olarak yol kenarında bekleyen müvekkiline çarpması sonucu müvekkilinin basit tıbbi müdahale ile giderilemeyecek şekilde yaralandığını, dava konusu kazaya sebebiyet veren aracın plakasının tespit edilememiş olması nedeni ile ...'nın zarardan sorumlu olduğunu, müvekkilinin zararının tazmini için davalı tarafa yapılan müracaat ettiğini ancak bazı evraklar eksik olduğundan ödeme yapılmadığını belirterek 6100 sayılı HMK md.107 gereği fazlaya ilişkin her türlü hakları saklı kalmak kaydıyla şimdilik 5.000,00-TL iş göremezlik tazminatının kaza tarihi itibariyle yürürlükte bulunan trafik sigortası poliçesi kapsamında azami poliçe teminatı limitleri ile sınırlı olmak üzere temerrüt tarihinden itibaren ticari avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.Davalı vekili cevap dilekçesinde davanın reddini istemiştir.Mahkemece yapılan yargılama sonucunda; "Davanın kabulü ile;
 22.854,17-TL maddi tazminatın (19.350,00-TL sürekli iş göremezlik ve 3.504,17-TL geçici iş göremezlik) dava tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine" karar verilmiştir.
 

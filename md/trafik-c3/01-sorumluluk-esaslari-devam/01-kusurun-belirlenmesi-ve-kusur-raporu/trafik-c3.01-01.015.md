@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/1733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099455500)
+
 Davalı ... Sigorta A.Ş vekili cevap dilekçesinde özetle; Karayolları Trafik Kanunu gereğince başvuru şartı yerine getirilmeden dava açıldığını, kabul anlamına gelmemek kaydıyla kazadan kaynaklanan sürekli maluliyetin illiyet bağının Adli Tıp Kurumunca tespitinin gerektiğini, müvekkilinin sorumluluğunun kusur ve gerçek zararla sınırlı olduğunu bildirerek, davanın reddini savunmuştur.
 
 …
@@ -47,6 +49,8 @@ Müterafik kusura yönelik taraflar vekillerinin istinaf itirazlarının değerl
 
 ## Ankara BAM 26. HD 2024/1709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111575700)
+
 Davacı vekili, 07.06.2011 tarihinde davacının yolcu olarak bulunduğu ... plakalı araç sürücüsü ...'ın direksiyon hakimiyetini kaybetmesi nedeniyle meydana gelen tek taraflı trafik kazası sonrasında araç dışına çıktığı sırada, davalı ... şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın davacıya çarpması sonucu meydana gelen trafik kazasında, davacının ağır yaralanarak geçici ve kalıcı iş göremezliğe maruz kaldığını, meydana gelen kazada davacının hiçbir kusuru bulunmadığının kaza tespit tutanağı ile sabit olduğunu, davalı ... şirketi tarafından davadan önce kısmi ödeme yapıldığını ancak ödemenin eksik ve yetersiz olduğunu belirterek, HMK'nın 107. maddesi gereğince şimdilik 2.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 09.07.2014 tarihli dilekçe ile talebini 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL bakıcı gideri, 1.800,00 TL sürekli iş göremezlik tazminatı olarak açıklamış, 28.03.2016 tarihli dilekçesi ile maddi tazminat talebini 73.758,28 TL arttırarak rapor gibi 124.188,28 TL olarak tahsili talepli bedel arttırım dilekçesi sunmuş, 28.08.2017 tarihli
 dilekçe ile bedel arttırım dilekçesini 100,00 TL geçici iş göremezlik talebini 6.002,55 TL'ye, 100,00 TL olan bakıcı gideri talebini 4.153,95 TL'ye, 1.800,00 TL olan sürekli iş göremezlik tazminatı talebini 65.201,78 TL'ye yükselttiğini açıklamış, 09.02.2021 tarihli dilekçe ile sürekli iş göremezlik tazminatı talebini 137.136,86 TL 'ye yükselttiğini belirterek, 6.002,55 TL geçici iş göremezlik zararı ve 4.153,95 TL bakıcı gideri olmak üzere toplam 147.293,40 TL olarak ıslah etmiştir.
 
@@ -68,6 +72,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 
 
 ## İstanbul BAM 40. HD 2024/1679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109137800)
+
 2918 sayılı Karayolları Trafik Kanunu (KTK)’nin 2. maddesi uyarınca, kamunun yararlandığı tüm yollar karayolu tanımı içindedir. Bu açıdan karayolunda taşıt trafiğine kamu yönetimince izin verilip verilmemesi önemli olmayıp fiilen bu amaçla kullanılması yeterlidir. Yine karayolu zemininin asfalt, beton, taş veya toprak olması arasında herhangi bir fark bulunmamaktadır. Bu açıdan köy, orman, dağ, tarla ve yayla yolları da karayoludur. Davacının aracının kazanın gerçekleştiği inşaat sahasına ulaşabilmesi için mutlak surette inşaat sahasına bağlanan bir yolu kullanması gerektiğine göre 2918 sayılı yasanın uygulanması yerindedir.Davaya konu kazanın, inşaat sahası içerisinde meydana geldiği, hükme esas alınan kusur bilirkişi raporunun iş güvenliği uzmanınca hazırlanan olay tutanağı, kazanın oluş şekli ve dosya kapsamına uygun olduğu anlaşıldığına göre kusur raporuna ilişkin istinaf itirazları yerinde değildir.KTK'nin 99. maddesine göre, ZMSS Genel Şartları ile belirlenen belgeler ile birlikte sigorta kuruluşuna başvuru tarihinden itibaren 8 iş günü içinde sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır.
 Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalı ZMMS sigortacısının temerrüt faizinden sorumlu olduğunun kabulü gerekir.Somut olayda kazaya sebep olan aracın, davalı işleten şirkete ait davalılara sigortalı olduğuna göre kabul edilen hasar tazminat tutarlarına avans faiz uygulanmasında usul ve yasaya aykırılık yoktur.2918 sayılı Karayolları Trafik Kanunu’nun 91/1. maddesinde, “İşletenlerin, bu Kanun'un 85/1. maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur.”; 85/1. maddesinde “Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün ünvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar.”;
 
@@ -79,6 +85,8 @@ Bu nedenle, Mahkemesince davalı genişletilmiş kasko sigortacısı ...
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davalı... Sigorta Şirketi vekili ile davalı ... AŞ vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## Ankara BAM 26. HD 2024/1674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109143700)
 
 Davacı vekili; 12.06.2015 tarihinde, davalıların işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu... plakalı aracın davacının idaresinde bulunan ... plakalı motosiklete çarpması sonucu davacının yaralandığını, kazanın meydana gelmesinde davalı sürücünün kusurlu olduğunu belirterek belirsiz alacak davası olarak açtıkları davada fazlaya ilişkin hakları saklı kalmak üzere 1.000,00-TL maddi tazminatın tüm davalılardan olay tarihinden işleyecek yasal faizi ile, 100.000,00-TL manevi tazminatın araç sürücüsü ve sahibinden olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiş, 17.02.2018 tarihinde verilen dilekçe ile maddi tazminat istemi 212.302,98-TL olarak artırılmıştır.
 
@@ -124,6 +132,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b
 
 ## Ankara BAM 26. HD 2024/1654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107098200)
+
 Davacı vekili, 31.01.2020 tarihinde davalıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı dava dışı ...’ın sevk ve idaresindeki ... plakalı araçla neden olduğu zincirleme trafik kazasında ... plakalı araç sürücüsü davacının yaralandığını ve malul kaldığını, davalı sigortalı araç sürücüsünün asli ve tam kusurlu olduğunu, Bolu Cumhuriyet Başsavcılığının 2020/1157 sayılı hazırlık dosyasıyla soruşturma başlatıldığını, ...
 
 …
@@ -136,6 +146,8 @@ Bu hale göre kaza tespit tutanağı, Bolu Cumhuriyet Başsavcılığının haz�
 sayılı dosyası da istenerek kazanın birden fazla kaza olarak değerlendirilip değerlendirilmeyeceği açıklığa kavuşturularak davacının yaralanmasına neden olan kaza nedeniyle kazaya karışan tüm sürücü ve varsa başka kişi ve kurumların kusurlarının belirlenmesi amacıyla ... veya ... Genel Müdürlüğü gibi kuruluşlardan seçilecek bilirkişi heyetinden tüm kusur raporlarının değerlendirildiği çelişkileri giderici ayrıntılı, gerekçeli ve denetime açık kusur raporu alınıp sonucuna göre karar verilmesi gerekirken eksik inceleye dayalı hüküm tesisi isabetli görülmemiştir.
 
 ## Ankara BAM 26. HD 2024/1645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107081100)
 
 Davacı vekili, 17.12.2015 tarihinde davalılardan ...
 
@@ -154,6 +166,8 @@ kapasitesi 50 santimetreküpten fazla olan sepetli veya sepetsiz iki veya üç t
 
 ## Ankara BAM 26. HD 2024/1625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106872700)
+
 Davacı vekili, 30.06.2021 tarihinde davacı şirkete ait olup dava dışı ...’nin idaresindeki ... plakalı araç ile davalı ...’ın işleteni olduğu, ... idaresinde ve davalı ...AŞ’ye zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın çarpışması sonucunda meydana gelen kazada davacıya ait aracın hasar gördüğünü, davalı ... AŞ’nin davacıya ait aracın kasko sigortacısı olduğunu, kazanın meydana gelmesinde davalı sürücüsünün %100 oranında kusurlu olduğunu, ekspertiz raporu ile hasar bedeli, değer kaybı ve ikame araç bedelinin tespit edildiğini, davalı ... AŞ tarafından taleplerinin reddedildiğini, diğer davalılar aleyhine Ankara 18.
 
 …
@@ -170,6 +184,8 @@ AŞ'ye kasko sigortası ile sigortalı ... plakalı araç ile davalı ...'a ait 
 Davalılar ... ile ... vekili ve davalı ...AŞ vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/1618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077287500)
 
 Sigorta A.Ş’nin dava konusu maddi tazminat talebine ilişkin sorumluluğunu yerine getirdiğinden usuli kazanılmış hak sebebiyle aleyhe hükmedilen fazlaca vekalet ücretinin ve yargılama giderinin kabulünün mümkün olmadığını belirterek istinaf yasa yoluna başvurmuştur. Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Mahkemece ilk verilen hükmün istinaf edilmesi üzerine Dairemizin 20/03/2023 tarih, 2022/2024 Esas ve 2023/46 Karar sayılı kararı ile " ...Mahkemece ilk verilen hükmün istinaf edilmesi üzerine Dairemizin 23/02/2021 tarih, 2019/288 Esas ve 2021/308 Karar sayılı kararı ile kusur yönünden kararın kaldırılmasına karar verilmiştir. Davalılar vekilinin hesap bilirkişi raporuna ilişkin istinaf taleplerinin Daire kararımız ile değerlendirildiği anlaşıldığından aynı yöne ilişkin istinaf talebi değerlendirilmemiştir. İlk Derece Mahkemesince;
 Dairemiz kararı doğrultusunda ceza mahkemesi dosyasının sonucu beklenmiş, sonucuna göre bilirkişi raporu aldırılmış, ilk kararın davacı tarafından istinaf edilmemesi nedeni ile usuli kazanılmış haklar gözetilerek davalı lehine olan ilk hükümde kabul edilen kusur raporuna göre karar verilmiş olmasında isabetsizlik bulunmadığından davalılar vekilinin istinaf itirazı yerinde görülmemiştir... TBK'nın "manevi tazminat" başlıklı 56/2.maddesi ve 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı çerçevesinde, somut uyuşmazlıkta olay tarihi, kazanın oluş şekli, kusur durumu ile tarafların dosyaya yansıyan ekonomik ve sosyal durumları, yukarıda açıklanan ilkelerle birlikte dikkate alındığında mahkemece belirlenen manevi tazminat miktarlarının, manevi tazminat müessesinin amacına ve hakkaniyete uygun, yeterli ve makul olduğu kanaatine varıldığından manevi tazminata ilişkin istinaf itirazı yerinde görülmemiştir. Dosya kapsamına davalı ...

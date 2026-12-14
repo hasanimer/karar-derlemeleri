@@ -46,6 +46,8 @@ Davacı .. Sigorta A.Ş. vekilinin istinaf başvurusunun kabulü ile . .. Asliye
 
 ## Ankara BAM 21. HD 2025/1165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181827800)
+
 Davacı; dava dışı sigortalı ... Seyahat ve Turizm Hizmetleri Ltd.
 
 …
@@ -65,6 +67,8 @@ Sigorta rücu davalarında, zamanaşımı, halefiyet ilkesine göre sigorta etti
 Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2025/1133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139099200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın reddine karar verildiği görüldü.
 
@@ -102,6 +106,8 @@ Davacı vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayıl�
 
 ## İzmir BAM 4. HD 2025/970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144503300)
+
 Davalılar vekili cevap dilekçesinde özetle;Salihli 1. İcra Dairesi'nin 2016/2884 Esas sayılı dosyasında, müvekkili ve aracın sigortası yapan ...
 
 …
@@ -122,6 +128,8 @@ Rücu ilişkisinde kasten zarar veren ihmali ile zarar verene oranla daha yükse
 İzmir 6.Asliye Ticaret Mahkemesi'nin 2019/172 Esas - 2022/427 Karar sayılı, 16/05/2022 tarihli kararının 6100 Sayılı HMK'nun 353/1 fıkra (a-6) bendi gereğince ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2025/959 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158257900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacının sigortalısı ...'ın Türk vatandaşı olduğu, trafik kazasından yaralanmasından kaynaklı tedavi giderinden SGK sorumlu olup davalı işleten ve sigorta şirketinin sorumluluğu bulunmadığı, Alman vatandaşı olan ...'ın tedavi giderinden ise davalılar işleten ve sigorta şirketinin sürücünün kusuruna isabet eden oranda zarardan sorumlu olduğu, ancak davalı sigorta şirketinin ... için 16/09/2005 tarihinde 40.000,00 TL ödediği, yine ... için de aynı tarihte 33.104,00 TL ödediği, yapılan ödemeler nedeniyle davacı sigorta şirketinin sigortalılarına halef olamayacağı, aksinin kabulü halinde mükerrer ödeme söz konusu olacağı gerekçesiyle davanın reddine karar verilmiştir.Karar yasal süresinde davacı vekili tarafından istinaf edilmiştir.
 
@@ -145,12 +153,16 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 
 ## İstanbul BAM 8. HD 2025/896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149836300)
+
 Diğer bir anlatımla, bir davanın yargılaması sırasında taraflardan birinin ölümü halinde mirasçılarının mevcut usul hukuku ilişkisine halef oldukları kabûl edilmek gerektiğinden ve ölüm olgusu ile yasal taraf değişikliğinin meydana gelmiş olduğundan davanın ölen kişinin mirasçıları tarafından ya da onlara karşı yürütülebilmesi için davadan usulen haberdar edilmeleri gerekir.Hal böyle olunca; ilk derece mahkemesince öncelikle yargılama sırasında hayatını kaybettiği anlaşılan davalı ...'nın yasal mirasçılarının usulüne uygun şekilde davaya dahil edilmelerinin sağlanılması, taraf teşkiline ilişkin eksiklikler ikmal edildikten sonra, davalı ... mirasçı/mirasçılarına müteveffanın olay tarihinde fiil ehliyetine haiz olmamasından yararlanarak aracının hırsızlandığına ilişkin iddiası bakımından varsa diğer delillerin sunulabilmesi için mehil ve imkan verilmesi ve ondan sonra toplanan ve toplanacak deliller değerlendirilerek, 2918 sayılı KTK'nun 107.madde koşullarının istinaf yasa yoluna başvuran davalı müteveffa araç maliki lehine gerçekleşip gerçekleşmediğinin belirlenmesi ve varılacak tüm hukuki sonuçların nedenleriyle ret ve üstün tutulması konusunda taraflar nezdinde ve yasa yolu
 denetimine imkan sağlayacak şekilde gerekçe yazılmak suretiyle taraflar arasındaki uyuşmazlık hakkında bir karar verilmesi gerektiğinden, ilk derece mahkemesince verilen kararın HMK.m.353/1-a/4-6 hükmü uyarınca kaldırılmasına ve yargılamanın devamı sırasında ölen davalı ... mirasçılarının davaya katılımı sağlandıktan sonra yukarıda açıklanan biçimde yargılama ve değerlendirme yapılarak uyuşmazlık hakkında (kazanılmış haklara halel gelmeyecek biçimde) yeniden bir karar verilmek üzere dosyanın mahkemesine gönderilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı ... vekili vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle kabulü ile, İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 25/05/2021 tarih ve 2018/1326 Esas - 2021/394 Karar sayılı kararının HMK'nın 353/1-a/4-6 madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2025/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150897400)
 
 İstasyonu içinde olması sebebi ile sürücü ...’ın çalışma alanına girmemek için aniden sola doğru manevra yaparak akaryakıt pompasına çarpması sonucu tek araçlı maddi hasarlı trafik kazasımeydana gelmiş bu nedenle akaryakıt servis istasyonları sigorta poliçesi ile sigortalının davacıya karşı açtığı dava sonucu ödediği zararı tam kusurlu olduğunu iddia ettiği davalı ZMMS sigortacısı ve işleteninden rücuen tazmin talep edildiği anlaşılmıştır.Mahkemece hükme esas alınan heyet bilirkişi kusur raporunda; kazanın oluşumunda... plakalı aracın sevk ve idare eden ...'ın kazayı önleme adına gereken özen ve dikkati göstermediğini, kazanın oluşumunda aracın hızının etkili olduğunu ve kazaya sebebiyet verdiğini, zamanında gerekli fren tertibatını kullanıp şeridinde kalması gerekirken etkin fren ve direksiyon tedbirine başvurmadığını, idaresindeki araç ile önce refüj sonrasında sabit bir cisme çarpmasıyla kazanın oluşmasına kaza ile birlikte hasar ve zararların meydana gelmesine sebebiyet verdiğini ve ...'ın 1. derece asli kusurlu (%75) olduğunu, yolların yapım, bakım, onarım tamirat ve tadilat kısımlarından sorumlu ilgili kurum/kuruluşların bakım sürecinde kazanın oluşumunda yeteri kadar önlem
 almadığından (%25) tali kusurlu olduğu tespit edilmiştir.Davacıya karşı açılan Siirt 2.Asliye Hukuk Mahkemesinde keşif sonucu alınan bilirkişi raporu ile kaza tespit tutanağında da aynı doğrultuda kusur belirlemesi yapıldığından kusura ilişkin istinaf itirazı yerinde görülmemiştir.KTK'nın 85 ve 91. maddelerindeki düzenlemeler gereğince trafik kazası sonucu oluşan maddi zararlardan işleten, sürücü ve trafik sigortacısı zarar görene karşı müteselsilen sorumludur. Zarar gören davacı, TBK'nın 162 ve 163. maddesi gereğince müteselsil sorumluların hepsine karşı dava açabileceği gibi bunlardan sadece birine karşıda tazminat davası açabilir.Davalı ... zarara sebebiyet veren aracın işleteni olduğuna göre aleyhine dava açılmasında usul ve yasaya aykırılık bulunmadığından bu yöndeki istinaf itirazının reddine karar verilmiştir.
@@ -164,6 +176,8 @@ A.Ş. yönünden davanın zamanaşımından reddi yerine yazılı şekilde kabul
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:A- Davalı ... vekilinin istinaf başvurusunun reddine,Davacı vekili ile davalı ... A.Ş. vekilinin vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146372000)
 
 6102 Sayılı TTK'nın 1472. maddesi uyarınca sigorta şirketi tarafından sigortalısına ödenen tazminatın haksız fiile sebebiyet verdiğini, davalılardan rücuen tahsili isteminden kaynaklandığını, davacının halefiyet ilkesi gereği, yerine geçtiği kişiye, haksız fiilden dolayı ödediği (rücuen) tazminat isteminin ticari bir dava olmadığından, davanın genel hükümlere göre asliye hukuk mahkemesinde görülüp sonuçlandırılması gerektiğini, 2918 sayılı KTK'nın uygulama alanının, karayollarında ve kanunda belirtilen karayolu dışında kamuya açık alanlarda sebep olunan zararlarla sınırlı olduğunu, yasa gereği, havada, denizde, demiryolunda meydana gelen zararlar ile özel mülkiyete tabi bir arazinin içinde bulunan ve kamunun yararlanmasına açık olmayan yollarda, tarlada, bahçede motorlu araç işletilmesinin sebep olduğu zararlarda KTK'nın 85. maddesinin 1. fıkrasının uygulanmasının olası olmadığını,bu nedenle, davacı tarafın, karayolu dışında meydana gelmiş olan yani poliçe teminatı kapsamında olmayan kazaya yönelik istemlerinin, poliçe özel ve genel şartların aykırı olduğunu, yerel mahkemece, müvekkili sigorta şirketinin herhangi bir sorumluluğundan bahsedilemeyeceğinin göz ardı edildiğini, alacak
 tutarının fahiş olduğunu, faiz başlangıç ve oranının da usul ve yasaya aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur.HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığının incelenmesinde;Dava, kasko sigorta poliçesi ile sigortalı ... plakalı aracın, 16.10.2019 tarihinde meydana gelen trafik kazasında hasara uğraması nedeniyle dava dışı sigortalısının zararını ödeyen sigorta şirketinin 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesi uyarınca ödediği tazminatın davalının kusurlu olduğu iddiası ile rücuen tahsili için başlatılan takibe itiraz üzerine itirazın iptali istemine dayanmaktadır.Dava tarihi itibarı ile yürürlükte bulunan 6102 sayılı TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın; bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.

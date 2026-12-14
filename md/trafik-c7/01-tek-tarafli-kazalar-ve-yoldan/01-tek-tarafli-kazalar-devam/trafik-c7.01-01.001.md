@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/1952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966873400)
+
 2022/672 K. sayılı ve 18.05.2022 tarihli emsal kararı gereğince istinaf talebinin kabulü ile kararın kaldırılarak davanın reddine karar verilmesi gerektiğini, davacı tarafça dava öncesinde müvekkil şirkete başvuru yapılmadığını, İlk derece mahkemesi tarafından ise 01.02.2023 tarihli duruşmada davacı vekiline müvekkil şirkete başvuru yapılması için 2 haftalık süre verildiğini ve bu süre içerisinde davacı tarafından müvekkil şirkete başvuru yapıldığını, sonrasında ise başvuru şartının yerine getirildiği gerekçesi ile yargılamaya devam olunarak hüküm kurulduğunu, Karayolları Trafik Kanununun 97.
 Maddesi açık ve emredici olduğunu, Mahkemece HMK'nun 115/2. maddesi gereğince tamamlanabilir dava şartı olarak kabul edilmesi ve davacı tarafa başvuru yapılması için süre verilmesi yasanın açık ve emredici hükmüne hukuka aykırı olduğunu, dava şartı yokluğundan davanın reddine karar verilmesi gerektiğini, hükme esas alınan aktüerya raporlarına itirazlarının değerlendirilmeden hüküm tesis edildiğini, sürekli maluliyet hesaplamasının, TRH 2010 tablosu, %1,8 teknik faiz esas alınarak yapılması gerekirken TRH 2010 - progresif rant esas alınarak yapılan ve hükme esas alınan aktüerya raporu usul ve yasaya aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur.
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Mahkemece ilk verilen hükmün davacılar vekili ile davalı vekili tarafından istinaf edilmesi üzerine Dairemizin 22/10/2020 tarih, 2018/3266 Esas ve 2020/3755 Karar sayılı kararı ile "...Davacılar vekilinin 01/11/2017 tarihli duruşmada imzalı beyanı ile "davacı ... yönünden davamızı takip ediyoruz.
@@ -37,6 +39,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 12. HD 2023/1835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962970600)
+
 …
 
 : Dava; davacı tarafından nakliyat blok sigorta poliçesi ile sigortalanan fiili taşıyıcı tarafından taşınan emtianın, tek taraflı trafik kazasında hasarlanması sonucunda akdi taşıyıcıya ödenen hasar bedelinin, fiili taşıyıcının taşıyıcı sorumluluk sigortacısı olan davalıdan rücuen tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir. TTK'nın 1472. maddesi uyarınca; sigortacının, sigortalısının haklarına halefiyet hakkının gerçekleşebilmesi için, sigortacının hukuken geçerli bir sigorta poliçesi teminatı kapsamında sigortacısına tazminat ödemiş olması ve sigortalının zarar sorumlusuna karşı dava hakkına sahip olması gerekir. Sigortacı; ancak, sigortalısının meydana gelen zarardan dolayı üçüncü kişilere karşı dava hakkı varsa bu hakka, ödediği bedel oranında halef olacaktır.
@@ -48,6 +52,8 @@ Bu durumda zarara neden olan sigortalı fiili taşıyıcı ... veya akdi taşıy
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/1516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936507200)
 
 Müteveffanın babasının hayatta olduğunun müteveffanın nüfus kayıt örneğinden anlaşıldığını, hali hazırda müteveffanın hesaplanan gelirinin tümünün davacılar ve davacı olmayan çocuk arasında pay edildiğini, destek payları belirlenirken davacı olsun-olmasın tüm hak sahipleri gözetilerek destek hesabı yapıldığını, aksi halde hatalı olacağını, bu yönüyle inceleme yapılmadığından hesap raporunun hatalı olduğunu, garame hesabının hatalı yapıldığını, davacı vekilinin 07.02.2017 tarihli ıslah dilekçesi dikkate alınmadan rapor uyarınca hüküm kurulduğunu, herhangi bir hesap hatası olmasa dahi davanın ... için kısmen kabul edilmesi gerektiğini, dolayısıyla yargılama giderinin oranlanmalı ve karşı vekalet ücretine hükmedilmesi gerektiğini, müteveffa davacı ...'nın miras oranlarının hatalı tespit edildiğini, gerekçeli kararda anne ... için 1/2 kardeşi ... için 3/4 oran verildiğini ve hatalı olduğunu, yeni bir bilirkişiden rapor alınması gerektiğini, emniyet kemeri takılmaması nedeniyle müterafik kusur indirimi yapılmasını talep ettiklerini belirterek istinaf yasa yoluna başvurmuştur.
 Dava ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Mahkemece ilk verilen hükmün istinaf edilmesi üzerine Dairemizin 17/02/2022 tarih, 2020/2008 Esas ve 2022/282 Karar sayılı kararı ile "... davacı ...'ın mirası reddetmeyen mecburi dava arkadaşları olan davacı olarak dosyada taraf olamayan ...'nın davada yer almalarının sağlanması ve HMK'nın 77/1. maddesi uyarınca mirasçıların vekaletnamelerini sunması için vekile süre verilmesi gerekirken işlem yapılmaksızın eksik inceleme ile karar verilmesi doğru olmamıştır.Mahkemece davalı vekilinin aşamalarda alınan bilirkişi raporlarına itirazları kapsamında destek ...'ın anne ve babasının kaza tarihi itibariyle sağ olup olmadığının tespiti yönünden nufus kaydının dosya içerisine alınmadan, eşi ve çocukları için destek tazminatına karar verilmiştir.
@@ -72,6 +78,8 @@ Bu açıklamalardan sonra istinaf itirazının incelenmesinde; davalı sürücü
 
 ## İstanbul BAM 40. HD 2023/1213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943830100)
+
 Dava, kasko sigorta sözleşmesinden kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -82,6 +90,8 @@ Kural olarak zararın teminat dışı olduğunu ispat yükü, davalı sigortacı
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Erzurum BAM 3. HD 2023/1161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914515800)
 
 Davalı vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.
 
@@ -103,6 +113,8 @@ Davacı vekilinin istinaf isteminin KABULÜ ile, Erzurum Asliye Ticaret Mahkemes
 
 ## İzmir BAM 20. HD 2023/1050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911158000)
+
 Mahkemece; "Asıl davada; davacının, davalı ...
 
 …
@@ -110,6 +122,8 @@ Mahkemece; "Asıl davada; davacının, davalı ...
 Dosya kapsamındaki kayıt ve belgelerin incelenmesinde, 28/10/2012 tarihinde dava dışı ...'ın sürücüsü olduğu ... plakalı aracın seyir halinde iken meydana gelen tek taraflı trafik kazası sonucunda araçta yolcu olarak bulunan davacının yaralandığı, ATK 3. İhtisas Dairesinin 22/07/2016 tarihli raporuna göre davacının %100 oranında sürekli iş göremezliğe uğradığı, maluliyet raporunun kaza tarihinde yürürlükte bulunan yönetmelik hükümlerine göre usulüne uygun tanzim olunduğu, yargılama sırasında kusur raporu alınmadığı, kaza tespit tutanağına göre dava dışı ...'ın asli kusurlu olduğu, bu hususun taraflar arasında çekişmesiz olduğu, davacının kaza sonrası alınan kan ve idrar örneğinde esrar maddesinin bulunduğunun tespit edildiği anlaşılmıştır.
 
 ## İzmir BAM 11. HD 2023/1029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913886000)
 
 Destek sürücünün kusuru neticesinde vefat etmesi durumunda, açılan tazminat davalarında trafik güvenliğini tehlikeye sokma suçunu oluşturacağı, zamanaşımı süresinin 8 yıl olduğuna ilişkin, Dairemizce verilmiş kararlar bulunmakta ise de, Yargıtay 4. Hukuk Dairesi'nin 14.09.2021 tarih 2021/3883 E. - 2021/4669 K. sayılı ilamında;
 Sigorta Tahkim komisyonunun, tek taraflı kazada desteğin ölümüyle meydana gelen eyleminin TCK’nin 179. maddesinin ikinci paragrafında tanımlanan trafik güvenliğini tehlikeye sokma suçunu oluşturduğundan, TCK'nın 66/1-e maddesi uyarınca 8 yıllık zamanaşımı süresine tabi olduğu ve bu nedenle davanın zamanaşımı nedeniyle reddine ilişkin verdiği kararı, davaya konu trafik kazası sonucunda davacının desteğinin vefat ettiği, bir kişinin ölümüyle sonuçlanan söz konusu trafik kazası 5237 sayılı TCK'nin 85/1. maddesi kapsamında bir fiil niteliğinde olup, davacıların sürücü olan desteğinin vefat etmiş olması ve murisin kusurlu olmasının sonuca etkili olmayacağı, yasa koyucunun amacının Karayolları Trafik Kanunu uyarınca tehlike sorumluluğunu doğuran olaylarda sorumlulara karşı daha uzun zamanaşımı süresi içerisinde yönelmeyi sağlamak olduğu, buna göre eylem için kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 85/1 ve 66/1-d maddelerinde öngörülen ceza zamanaşımı süresi 15 yıl olduğu gerekçesiyle kaldırılmıştır.
@@ -135,6 +149,8 @@ Asıl ve birleşen dosyalarda davacı vekilinin istinaf başvurusunun ESASTAN KA
 
 ## İstanbul BAM 8. HD 2023/662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892580600)
+
 85/1 maddesinde, “Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar.”; 85/son maddesinde ise, “işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur.” hükümlerine yer verilmiş, Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının A-1. maddesinde de, “Sigortacı bu poliçede tanımlanan motorlu aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermesinden dolayı 2918 sayılı Karayolları Trafik Kanunu’na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder” şeklinde ifade edilmiştir.
 Yukarıda açıklanan madde hükümlerinden, Zorunlu Mali Sorumluluk Sigortası'nın; motorlu bir aracın karayolunda işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına neden olması halinde, o aracı işletenin zarara uğrayan 3. kişilere karşı olan sorumluluğunu belli limitler dahilinde karşılamayı amaçlayan ve yasaca yapılması zorunlu kılınan bir zarar sigortası türü olduğu anlaşılmaktadır. Motorlu araçların işletilme tehlikesine karşı, zarar gören üçüncü şahısları korumak amacıyla getirilmiş olan bu düzenleme ile öngörülen sorumluluğun bir kusur sorumluluğu olmayıp, sebep sorumluluğu olduğu, böylece araç işletenin sorumluluğunun sebep sorumluluğunun ikinci türü olan tehlike sorumluluğuna ilişkin bulunduğu öğretide ve yargısal içtihatlarla kabul edilmektedir.
 
@@ -144,6 +160,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri ya
 
 ## İstanbul BAM 8. HD 2023/638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884825700)
+
 Müvekkilinin aracı kiralarken; aracın kiralık araçlar için yapılan kasko sigortası kapsamında sigortalandığı bilgisini alarak kiraladığı, yapılan kasko sigortası kapsamında araçta oluşan zararın sadece yine kasko sigortasını yapan diğer davalı şirketçe tazmini yönünden karar verilmesi gerekirken yerel mahkemece bu yapılmayarak kasko sigortası güvencesine rağmen müvekkilinin de oluşan zarardan sorumlu tutmasının hatalı ve haksız olduğu, bu konuda mahkemenin gerekçesinin de hatalı olduğu hususlarına ilişkindir.Dava, trafik kazasından kaynaklanan hasar tazminatı istemine ilişkindir. Davacıya ait ... plaka sayılı aracın 01/05/2016 tarihinde dava dışı ... A.Ş'ye 12 ay süreyle kiraya verildiği, firmanın aracı davalı sigorta şirketi nezdinde Kasko Filo Sigorta Poliçesi ile sigorta yaptırdığı ve sigortalı olarak davacı şirketin gösterildiği, söz konusu aracın dava dışı ...
 A.Ş tarafından 26/08/2017- 06/09/2017 tarihleri arasında davalı ...'a kiraya verilerek teslim edildiği, 29/08/2017 tarihinde davalı sürücü ...'ın yönetimindeki ... plaka sayılı araçla seyir halinde iken direksiyon hakimiyetini kaybederek aracının ön kısımları ile orta adaya çarpması sonucu meydana gelen tek taraflı trafik kazasında hasara uğradığı, aracın kaza tutanaklarıyla birlikte hasarlı şekilde davacıya teslimedildiği, davalı sigorta şirketine yapılan başvuruya rağmen hasarın kaza saati itibariyle şüpheli olması gerekçesiyle karşılanmadığı, davacı tarafça aracın onarıldığı, onarım bedelinin davalılardan tahsili istemiyle sürücü ve aracın kasko sigortacısı aleyhine eldeki davanın açıldığı, anlaşılmıştır. Davacı ile davalı sigorta şirketi arasında arasında 08/03/2017 başlangıç ve 21/03/2018 bitiş tarihli Filo Sigorta Poliçesi bulunduğu gerek tarafların, gerekse ilk derece mahkemesinin kabulünde bulunduğu, davaya konu kazanın ise 29/08/2017 tarihinde meydana geldiği anlaşıldığından sigorta poliçesini kapsamaktadır. Araç hasar bedeli ile ilgili e-fatura dava dışı kiracı ...
 
@@ -152,6 +170,8 @@ A.Ş tarafından 26/08/2017- 06/09/2017 tarihleri arasında davalı ...'a kiraya
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı ... Sigorta A.Ş vekili ile davalı ... vekilinin istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü uyarınca ayrı ayrı esastan reddine …
 
 ## Ankara BAM 26. HD 2023/590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947886300)
 
 Davacı vekili, 08/06/2013 tarihinde dava dışı sürücü ...'in sevk ve idaresindeki ... plakalı aracı ile seyir halindeyken direksiyon hakimiyetini kaybetmesi sonucu tek taraflı trafik kazasının meydana geldiğini ve kazada araç içinde yolcu olarak bulunan 2007 doğumlu ...'in vefat ettiğini, olayla ilgili Kahta Asliye Ceza Mahkemesi'nin 2013/305 Esas, 2013/402 Karar sayılı dosyasında görülen kamu davasında alınan bilirkişi raporunda sanık sürücü ...'in asli ve tam kusurlu olarak tespit edildiğini ve vefat edenin sanığın kızı olması sebebiyle ceza verilmesine yer olmadığına karar verildiğini, kazada vefat eden ...'in davacının kızı olup kaza tarihinde 5 yaşında olduğunu, davacının kızının vefatı nedeniyle destekten yoksun kaldığını, kazaya neden olan ... plakalı aracın davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı olduğunu, dava açılmadan önce sigorta şirketine başvuru yapılmış olmasına rağmen herhangi bir ödeme yapılmadığını ileri sürerek fazlaya ilişkin haklan saklı kalmak kaydıyla 1.000,00TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini istemiş, yargılama sırasında talebini 87.315,73TL’ye
 artırmıştır.

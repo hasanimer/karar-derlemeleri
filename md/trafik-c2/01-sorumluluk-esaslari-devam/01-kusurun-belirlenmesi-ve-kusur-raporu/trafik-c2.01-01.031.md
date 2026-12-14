@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202402400)
+
 Davacı vekili dava dilekçesinde özetle;17/02/2018 günü davalı ...'in kontrolündeki ... plakalı aracı kontrolsüz ve süratli bir şekilde kullanması ve kırmızı ışıkta geçerek kural ihlal etmesi nedeniyle karşıdan karşıya kontrollü bir şekilde geçen yaya ...'ya çarpması ile meydana gelen trafik kazasında ölüm nedeniyle, tüm davacılar için ayrı fazlaya ilişkin hakları saklı tutarak davacı ... için 100,00-TL, davacı... için 100,00-TL, destekten yoksun kalma tazminatının, davacı ... için 150.000,00-TL, çocukları için ayrı ayrı 150.000,00-TL olmak üzere toplam 300.000,00-TL, davacı ...için 100.000,00-TL, davacı... için 100.000,00-TL, davacı...için 100.000,00-TL olmak üzere toplam 750.000,00-TL manevi tazminatın davalılardan tahsiline (sigorta şirketinden maddi ve manevi tazminat taleplerinin poliçe ve yasal sorumluluk sınırlarıyla sınırlı olduğunun kabulüne) karar verilmesini talep ve dava etmiştir.
 
 …
@@ -38,6 +40,8 @@ Hakimin bu takdir hakkını kullanırken, tarafların sosyal ve ekonomik durumla
 olacağı kanaatine varılmıştır. İhtiyari dava arkadaşı olan davacıların her birinin ayrı ayrı manevi tazminat talebinde bulunmuş olması, her birinin davasının diğerinden bağımsız olması ve aralarında ihtiyari dava arkadaşlığı bulunanların usul ekonomisi ilkesi dikkate alınarak birlikte dava açtıkları durumda da esasen birden fazla dava olduğu dikkate alınarak; her bir davacı yönünden lehine hükmedilen tazminat miktarına göre ayrı ayrı vekalet ücreti verilmesi gerekir (Benzer yönde Yargıtay 17 Hukuk Dairesinin 25/11/2019 2017/5605 E. 2019/11036 K.). Mahkemece bu doğrultuda karar verilmiş olmasında isabetsizlik bulunmamaktadır.
 
 ## Ankara BAM 35. HD 2026/566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204697200)
 
 Davacı vekili dava dilekçesinde; 31.08.2020 tarihinde davacının motorlu bisikleti ile seyir halinde olduğu sırada davalı ...’ın sevk ve idaresindeki aracın davacıya çarpmasıyla meydana gelen kazada davacının yaralandığını belirterek, şimdilik, 25,00 TL sürekli iş göremezlik tazminatı, 25,00 TL geçici iş göremezlik tazminatı, 25,00 TL tedavi gideri ve 25,00 TL bakıcı gideri tazminatı olmak üzere toplam 100,00 TL maddi tazminatın davalı sürücü yönünden olay tarihinden davalı sigorta şirketi yönünden temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline, 600.000,00 TL manevi tazminatın davalı ...’dan tahsiline karar verilmesini istemiş, ıslah dilekçesi ile maddi tazminata ilişkin dava değerini bakıcı gideri yönünden davalı sigorta şirketi yönünden 410.000,00 TL poliçe limiti ile sınırlı olmak kaydıyla, 8.829,00 TL yine davalı sigorta şirketi yönünden 410.000,00 TL poliçe limiti ile sınırlı olmak kaydıyla, 2.329,00 TL geçici iş göremezlik ve 2.977.815,87 TL sürekli iş göremezlik tazminatı olmak üzere toplam 2.980.145,13 TL olarak artırmış, tedavi giderine ilişkin talepleri yönünden davadan feragat ettiğini bildirmiştir.
 
@@ -120,6 +124,8 @@ Denizli 1. Asliye Ticaret Mahkemesi'nin ... Esas - ... Karar sayılı, 18/07/202
 
 ## İstanbul BAM 8. HD 2026/557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205831000)
+
 Davacılar vekili dava dilekçesinde özetle; davalı ... AŞ. nezdinde ZMMS Poliçesiyle sigortalı ...plakalı aracın 08/02/2019 tarihinde müteveffa ... sevk ve idaresinde iken meydana gelen trafik kazasında ...'ın hayatını kaybettiğini, davalı tarafa başvuruda bulunulmasına rağmen ödeme yapılmadığını, müvekkillerinin 3. kişi konumunda olduklarını, davacıların salt mirasçı değil 3.kişi konumunda olduklarından tazminat talebinde bulunabileceklerini beyanla, (HMK.m.107) vefat eden ...'ın desteğinden yoksun kalan davacılar için destekten yoksun kalma zararının miktarının tespiti ile 20/12/2019 tarihinden itibaren işleyen ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir. Davalı vekili cevap dilekçesinde özetle; ...plakalı aracın müvekkil sigorta şirketi nezdinde....
 
 Poliçesi ile teminat altında olduğunu, ancak davacıların desteğinin sigortalı araç sürücüsü olduğu ve kazanın oluşumunda tam ve asli kusurlu olması nedeni ile müvekkili sigorta şirketinin desteğin kusuruna denk gelen maddi tazminat talep -lerinden sorumlu olmadığını beyanla, davanın reddine karar verilmesini talep etmiştir.İlk derece mahkemesince yapılan yargılama neticesinde;
@@ -134,6 +140,8 @@ O halde görülmekte olan davada yanlar arasındaki uyuşmazlık; desteğin tam 
 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204368600)
 
 Davacılar vekili, 16.06.2021 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı 06 ... ... plakalı aracın karşıdan karşıya geçmeye çalışan ve yaya konumunda olan davacıların desteği ... ...'ye çarparak ölümüne neden olduğunu, desteğin kaza tarihinde 60 yaşında olduğunu, desteğin eşi ... ...'nün, çocuğu ... ...'nün, annesi ... ...'nün ve aynı evde kalıp destek gördüğü üvey kızı ... ...'nün destekten yoksun kaldıklarını, davalı sigorta şirketine başvurudan ve arabuluculuk aşamasından sonu alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere her bir davacı için ayrı ayrı 100,00 TL olmak üzere toplam 400,00 TL destekten yoksun kalma tazminatının poliçe limiti ile sınırlı olmak üzere ve kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verilmesini istemiş, 04.12.2022 tarihli bedel artırım dilekçesi ile davacı ... ... için talebini 140.707,86 TL, davalı ... ... için talebini 43.869,74 TL ve davacı ... ... için talebini 17.543,97 olmak üzere toplam 202.122,57 TL'ye yükselttiğini bildirmiş,
 04.03.2024 tarihli ıslah dilekçesi ile dava ve bedel artırım dilekçelerinde talep edilen destekten yoksun kalma tazminatı tutarlarının davacı ... ... için 288.744,88 TL, davalı ... ... için 116.461,266 TL ve davacı ... ... için 24.793,894 TL olmak üzere toplam 430.000,00 TL olarak ıslah etmiştir.
@@ -177,6 +185,8 @@ HD 13/02/2025 T, 2024/11202 E, 2025/2473 K sayılı BAM kararları arasındaki u
 Davacı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## Adana BAM 3. HD 2026/498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193470500)
 
 Davalı vekili cevap dilekçesinde; davacının talebini açık bir şekilde belirtmesi gerektiğini, davanın yetkisiz mahkemede açıldığını, sigortalı araç sürücüsünün dava konusu kazanın meydana gelmesinde herhangi bir kusuru bulunmadığından haksız davanın reddinin gerektiğini, müvekkili sigorta şirketinin sorumluluğunun sigortalısının kusuru oranında olduğunu, motosiklet sürücüsünün aniden dönüşe kalktığını ve hız kurallarına riayet etmeyerek kazaya sebebiyet verdiğini, davacının başvuru şartını yerine getirmediğini, geçici iş göremezlik tazminatı, geçici bakıcı ve tedavi gideri trafik poliçesi teminatı dışında yer aldığını, davacının müterafik kusurunun bulunduğunun tespiti halinde tazminat tutarından indirim yapılması gerektiğini, davanın yetkili İstanbul mahkemelerine gönderilmesine, sigortalı araç sürücüsünün kazanın meydana gelmesinde kusuru bulunmadığından haksız davanın reddine, dava şartı yokluğu nedeniyle davanın reddine, davacının faize ve faiz başlangıcına ilişkin taleplerinin reddine, yargılama giderleri ve vekalet ücretinin davacıya yüklenmesini karar verilmesini talep etmiştir.
 

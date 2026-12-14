@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2026/654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203735000)
+
 Hak sahiplerinin bakiye ömürleri daha önceki yıllarda 1931 tarihli PMF cetvellerine göre saptanmakta ise de gerçek zarar hesabı özü itibariyle varsayımlara dayalı bir hesap olup, gerçeğe en yakın verilerin kullanılması esastır. Bu nedenle TRH 2010 yaşam tablosuna göre bakiye ömür sürelerinin belirlenmesi güncel veriler ve ülkemiz gerçeklerine daha uygun olduğundan tazminat hesaplamasında TRH 2010 yaşam yönteminin kullanılması gerekir. ( Yargıtay 4. HD'nın 03.01.2022 tarih ve 2021/9412 E - 2022/3622 K., 17. HD'nin 23.03.2021 tarih ve 2020/6173 E. - 2021/3121 K.) Anayasa Mahkemesi'nin 17.07.2020 tarih- 2019/40-2020/40 sayılı kararı ile; KTK'nun 90. maddesindeki "bu Kanun çerçevesinde hazırlanan genel şartlarda öngörülen usul ve esaslara tabidir" bölümündeki "bu Kanun çerçevesinde hazırlanan genel şartlarda" ibaresinin Anayasa'ya aykırı olduğu gerekçesiyle iptaline karar verilmiştir. Bu nedenle; işgücü kaybı tazminatı hesabında, yeni ZMSS Genel Şartları ekindeki cetvellerin kullanılması mümkün olmadığından ve %1,8 teknik faiz uygulaması da anılan cetvellerle getirildiğinden artık uygulanamaz. (Yargıtay 4.
 HD 22.06.2021 tarih 2021/3089 E., 2021/3441 K.) Aynı şekilde, yeni genel şartlar zamanında düzenlenen poliçelerde yeni genel şartlardaki hesaplama tekniği uygulanamayacağı için tazminat hesabında eski uygulamalardaki gibi progresif rant yönteminin kullanılması ile bilinmeyen (işleyecek) devredeki gelirlerin her yıl için % 10 artırılıp % 10 iskonto edilmesi icap etmektedir. (Yargıtay 17. HD'nin 24.02.2021 tarih ve 2019/3292 E. - 20121/1848 K). Somut olayda, hükme esas alınan aktüer raporunda TRH 2010 tablosu kullanılmak ve % 10 artırım % 10 iskonto yöntemi uygulanarak davacı yan tazminat hesabının yapılmış olması karşısında belirtilen yönlerden davalı vekilinin istinafının yerinde olmadığı kabul edilmiştir.
 
@@ -59,6 +61,8 @@ mahkemesinin ilamda yazılı şekilde ortaya koyduğu takdir, değerlendirmesi v
 HMK’nin 353/1-b-1 maddesi gereğince davalılar vekillerinin istinaf başvurusunun ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 9. HD 2026/634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202104200)
 
 E cetveline göre %13.1 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme süresinin olay tarihinden itibaren 4 aya kadar uzayabileceği belirtilmiştir.Dosya kapsamından İlk Derece Mahkemesince alınan 07/03/2022 tarihli ATK raporunun istinaf talep eden davacı vekiline HMK 281. maddesi gereğince ihtarat içeren tebligat ile tebliğ edildiği halde davacı vekilinin süresi içerisinde rapora itiraz etmediği anlaşılmaktadır. Bu durumda HMK'nın 281. maddesi çerçevesinde ATK raporunda tespit edilen maluliyet oranı davalı lehine usuli kazanılmış hak oluştuğu gibi HMK'nın 357/1. maddesi gereğince Bölge Adliye Mahkemesince re'sen göz önünde tutulacaklar dışında İlk Derece Mahkemesinde ileri sürülmeyen iddialar ve savunmalar dinlemeyeceğinden ATK raporunun denetime elverişli olmadığına ilişkin istinaf itirazı yerinde görülmemiştir.Davacının aynı olayla ilgili açtığı ve kesinleşen İstanbul 12.
 
@@ -113,6 +117,8 @@ Davalı ... ... AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk der
 
 ## Ankara BAM 26. HD 2026/593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205178300)
+
 Davacı vekili dava dilekçesinde özetle; 02.08.2016 tarihinde davacının sevk ve idaresindeki ... plakalı motosiklete davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ...’un sevk ve idaresindeki ... plakalı araçla çarpması sonucu davacının yaralandığını ve malul kaldığını, davacının kusursuz olduğunu, davalıya 09.09.2016 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek, HMK'nın 107. maddesine göre şimdilik 20.000-TL sürekli ve geçici iş göremezlik tazminatının kaza tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 13.02.2020 tarihli bedel arttırım dilekçesi ile 1.000,00-TL geçici işgöremezlik tazminatının 9.093,21-TL’ye, 19.000,00-TL sürekli işgörmezlik tazminatını 215.307,39-TL olarak belirlemiş, ıslah dilekçesi ile geçici iş göremezlik tazminatı talebini 9.093,21TL, sürekli iş göremezlik tazminatı talebini 310.000,00TL olarak ıslah etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; ... plakalı aracın 30.05.2016 - 30.05.2017 tarihleri arasında davalı şirket nezdinde zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olup sorumluluklarının gerçek zarar, sigortalının kusuru oranında poliçe limiti ile sınırlı olduğunu, davacının dava öncesi başvuru üzerine % 18 maluliyet oranına göre ödeme teklifinde bulunmalarına rağmen davacı tarafından geri dönüş yapılmadığından ödeme yapılamadığını, bu nedenle davalının yargılama gideri ve vekalet ücretinden sorumlu tutulamayacağını, kabul anlamına gelmemek üzere kusur ve maluliyet yönünden ATK’dan, zarar yönünden aktüer bilirkişiden rapor alınması gerektiğin, dava tarihinden yasal faiz istenebileceğini belirterek, davanın reddine savunmuştur.
@@ -144,6 +150,8 @@ Adli Tıp Kurumu İhtisas Kurulları tarafından düzenlenen davacıların malul
 Asıl ve birleşen dosya davacılar vekilinin, davalı ... vekilinin ve davalı .... Ltd. Şti. vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının HMK'nin 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
 
 ## Ankara BAM 35. HD 2026/563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206018500)
 
 Davacı vekili dava dilekçesinde; 08.05.2022 tarihinde davacının bisikleti ile seyir halinde olduğu sırada sürücü ...’ın sevk ve idaresindeki otomobilin kavşağa hızlı bir şekilde girerek davacıya çarpması sonucu meydana gelen kazada davacının yaralandığını, sürücü ... tarafından sevk ve idare edilen aracın kaza tarihini kapsayan ZMMS poliçesinin davalı şirket tarafından tanzim edildiğini belirterek, HMK'nın 107/2 maddesi uyarınca sürekli iş göremezlik tazminatı olarak 199.800,00 TL, geçici iş göremezlik tazminatı olarak 100,00 TL ve geçici bakıcı gideri tazminatı olarak 100,00 TL olmak üzere toplam 200.000,00 TL maddi tazminatın kaza tarihinden itibaren değişen oranlarda avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 21.01.2025 tarihli talep artırım dilekçesi ile, sürekli iş göremezlik tazminatı taleplerini ZMSS Kişi Başına Sakatlanma ve Ölüm Teminatı kapsamında 500.000,00-TL, geçici iş göremezlik tazminatı taleplerini ZMSS Kişi Başına Sağlık Giderleri Teminatı kapsamında 76.670,34-TL ve geçici bakıcı tazminatı taleplerini ZMSS Kişi Başına Sağlık Giderleri Teminatı kapsamında 10.399,20-TL olarak artırdıklarını belirtmiştir.
 

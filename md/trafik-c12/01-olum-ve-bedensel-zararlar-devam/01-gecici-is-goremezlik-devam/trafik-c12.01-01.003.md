@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2026/166 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191665600)
+
 Davacı ... tarafından Davalı ... A.Ş, ... A.Ş ve ... A.Ş hakkında açılan davada maddi tazminat taleplerinin reddine karar verildiğinden, Avukatlık Asgari Ücret Tarifesi uyarınca 4.080,00- TL. nispi vekalet ücretinin davacı ...'ndan tahsili ile kendini vekil ile temsil eden Davalı ... A.Ş ve ...
 A.Ş.'ne ödenmesine" karar verilmiş, karara karşı davacılar vekili ve katılma yolu ile davalı ....şirketi vekili tarafından istinaf kanun yoluna başvurulmuştur.Davacılar vekilinin istinaf nedenleri; müvekkillerinin, davalı ... şirketi ile yaptıkları sulh görüşmeleri neticesinde yapılan ödemeye binaen manevi tazminat isteminden feragat etmiş olmaları nedeniyle manevi tazminata ilişkin olarak davalılar yararına vekalet ücretine hükmedilmesinin hatalı olduğu, geçici iş göremezliğe ilişkin taleplerinin müvekkili ...'in geçici iş göremezlik süresince bir işte çalıştığına dair belge sunulmadığı gerekçesi ile reddedilmesinin hatalı olduğu, müvekkili ...'in tedavi süresince daha fazla efor sarf edecek olması nedeniyle iyileşme dönemine ilişkin tazminat taleplerinin kabulü gerektiği hususlarına ilişkindir.Katılma yolu ile davalı ....şirketi vekilinin istinaf nedenleri; manevi tazminat talebinden feragat edilmesi ve diğer davalı ile müvekkili şirket arasında ihtiyari dava arkadaşlığı bulunması nedeniyle müvekkili lehine ayrı vekalet ücreti takdiri gerektiği hususuna yöneliktir Dava, trafik kazasına bağlı cismani zarar nedeniyle tazminat istemine ilişkindir.Bilindiği üzere;
 HMK'nın 1.maddesine göre görev kuralları, kamu düzenine ilişkindir.HMK'nın 114/1-c bendi ile mahkemenin görevli olması dava şartı olarak kabul edilmiş olup 115/1. maddesine göre de mahkemece dava şartlarının mevcut olup olmadığının, davanın her aşamasında kendiliğinden araştırılacağı hükme bağlanmıştır.28/11/2013 tarihli Resmi Gazete'de yayımlanan ve 28/05/2014 tarihinde yürürlüğe giren 6502 sayılı “Tüketicinin Korunması Hakkında Kanun”un (TKHK) 2. maddesinde kanun'un kapsamı “bu kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar.” şeklinde açıklanmıştır.
@@ -33,6 +35,8 @@ A.Ş arasında taşıma sözleşmesi bulunduğundan ve bu sözleşmede davacıla
 1/Davacılar vekili ile davalı ... A.Ş vekilinin istinaf başvurusunun yukarıda açıklanan nedenle kabulü ile başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/3.madde hükmü gereğince kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2026/166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190551100)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -47,6 +51,8 @@ Yine geçici iş göremezlik, ... tarafından ödenen geçici işgöremezlik mik
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191857500)
 
 Davacı vekili dava dilekçesinde; 12.06.2022 tarihinde davalının sigortalısı ... plakalı aracın sürücüsü Çankırı ilinde alkollü şekilde araç kullanırken Çayyolu Sokak ve Bayramlar Sokak kesişimine geldiğinde zorunlu olarak sağa dönüş yapması gerekirken bordürlü orta refüjü geçerek müvekkilinin içerisinde olduğu ... plakalı araca yandan çarparak müvekkilinin yaralanmasına ve malul kalmasına sebebiyet verdiğini, dava dışı ...'ün olay günü alkollü şekilde araç kullandığını ve yol ayrımına geldiğinde alkolün ve hızın etkisiyle refüjü aşarak müvekkilinin içerisinde olduğu araca çarptığını, dava dışı sürücü ...'ün kazanın meydana gelmesinde asli kusurlu olduğu ve müvekkilinin içerisinde olduğu aracın sürücüsünün kusursuz olduğunun Çankırı 2.
 
@@ -91,10 +97,14 @@ Bu nedenle davacı vekilinin geçici iş göremezlik tazminatı yönünden karş
 
 ## İstanbul BAM 40. HD 2026/64 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200803400)
+
 İlk derece mahkemesince; asıl ve ıslah ile açılan davanın kabulü ile ... için geçici iş göremezlik maddi zararın 1.579,56 TL, sürekli iş göremezlik maddi zararı 136.532,41 TL, Kandıra Taşdelen için geçici iş göremezlik 8.911,31 TL sürekli iş göremezlik maddi zararı 106.393,48 TL olmak üzere toplam 253.416,76 TL'nin 02/10/2017 tarihinde itibaren işleyecek yasal faiz işletilmek suretiyle davalıdan tahsili ile davacıya verilmesine karar verilmiştir.Bu karara karşı davalı vekili; çelişkili maluliyet raporlarına istinaden hüküm kurulmasının hatalı olduğunu, TRH Yaşam Tablosu üzerinden %1,8 teknik faiz uygulanarak rapor alınması gerekirtiğini, davacıların sadece sürekli iş göremezlik tazminatı talep edilmiş olmasına rağmen geçici iş göremezlik tazminatına hükmedilmiş olmasının taleple bağlılık ilkesine aykırı olduğunu, davacının zararının kaza tarihi itibarıyla yürürlükte olan mevzuat hükümlerine göre belirlenmesi gerektiğini, geçici iş göremezlik tazminat taleplerinin sağlık giderleri kapsamında kabul edilerek teminat kapsamı dışında bırakıldığını, sağlık gideri ve tedavi giderlerinin müvekkili şirketin herhangi bir sorumluluğu kalmayıp tüm sorumluluğun ...'da olacağını, faizin hatalı
 hükmedildiğini, müvekkili şirketin temerrüde düştüğünü belirterek istinaf kanun yoluna başvurmuştur.6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan yaralanma nedeniyle maddi tazminat talebine ilişkindir.Davacılar vekili fazlaya ilişkin hakları saklı kalmak kaydıyla, her iki davacı için iş görmezlik tazminatı talep etmiş, geçici ve kalıcı maluliyet ayırımı yapmamıştır. Bu durumda davacıların sadece kalıcı maluliyet tazminatı talep ettiklerini kabul etmek olanağı bulunmayıp geçici maluliyet isteğinin de bulunduğu kabul edilmelidir.
 
 ## İstanbul BAM 8. HD 2026/47 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188169300)
 
 Davacılar vekili dava dilekçesinde özetle;
 22/12/2013 tarihinde davalı ...'in sevk ve idaresindeki ... aracın hakimiyetini kaybetmesi sonucu müvekkilleri ... ve ...'a ve yanlarında bulunan ...'a çarpması ile meydana gelen trafik kazası neticesinde müvekkilleri... ve ...'nin uzun süre yoğun bakım tedavisi ve yataklı tedavi gördüğünü, ...'ın ise vefat ettiğini, kazanın meydana gelmesinde davalı sürücü ...'in asli ve tam kusurlu olduğunu, müvekkillerinin herhangi bir kusurunun bulunmadığını, müvekkillerinin zararı ile ilgili olarak ...Sigorta A.Ş'nin ödeme yaptığını, tazminat miktarı belirlenebilir olduğunda sigorta şirketi tarafından yapılacak ödemenin düşüleceğini, kaza neticesinde müvekkillerinin iş göremezliği oluştuğunu, müvekkillerinin kardeş ve akrabaları olan ...'ın vefatı ve kendi tedavi süreçleri nedeniyle manevi olarak zarara uğradıklarını ileri sürerek fazlaya dair hak ve talepleri saklı kalmak kaydıyla (belirsiz alacak) şimdilik müvekkilleri ... ve ... için ayrı ayrı 1.000,00-TL olmak üzere toplam 2.000,00-TL maddi, ... lehine 100.000,00-TL, ... lehine 100.000,00-TL, ... lehine 50.000,00-TL, ...lehine 50.000,00-TL olmak üzere toplam 300.000,00-TL manevi tazminatın olay tarihinden itibaren işleyecek faizi ile
@@ -136,6 +146,8 @@ Davalı ... vekili ile davalı ...vekilinin yukarıda esas ve karar numarası ya
 
 ## Ankara BAM 26. HD 2026/25 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193245200)
+
 Davacı vekili, 24.09.2021 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın tek taraflı olarak yaptığı kazada araçta yolcu olarak bulunan davacının ağır şekilde yaralandığını, davacının geçici ve sürekli iş göremezlik durumunun tespitini talep ettiklerini, davalı sigorta şirketine başvurudan sonuç alınamadığını, tam kusuru dayanılmadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek 1.000,00 TL geçici iş göremezlik tazminatı ve 100.000,00 TL sürekli iş göremezlik tazminatı olmak üzere toplam 101.000,00 TL maddi tazminatın temerrüt tarihi olan 06.11.2021 tarihinden itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında sürekli iş göremezlik tazminatı talebini 430.000,00 TL olarak artırmıştır.
 
 Davalı vekili, davaya bakmaya İstanbul Anadolu mahkemelerinin yetkili olduğunu, davacı tarafça davadan önce usulüne uygun başvuru yapılmadığından davanın usulden reddi gerektiğini, kusur ve maluliyete ilişkin olarak Adli Tıp Kurumundan rapor alınmasını talep ettiklerini, davalı sigorta şirketinin sorumluluğunun poliçe limiti ile sınırlı olup davacının kazada müterafik kusuru bulunduğunu belirterek davanın reddini savunmuştur.
@@ -163,6 +175,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi karar�
 Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2025/2342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170120900)
 
 K A R A R İstanbul Anadolu 29. İş Mahkemesince ''...haksız fiilden kaynaklandığı, sosyal güvenlik hukukundan kaynaklanmadığı belirgin olup, bu yönde, davada 5510 sayılı Kanunun uygulama yeri bulunmadığı gibi, uyuşmazlığın 5510 sayılı Kanunun uygulanmasından kaynaklandığını ortaya koyacak başka bir hüküm de mevcut değildir....'' gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu19. Asliye Hukuk Mahkemesince, "... davalı sigorta şirketi tacir sıfatına haizdir, her ne kadar Anadolu 29. İş Mahkemesi 2017/925 esas, 2019/235 karar nolu ilamıyla Asliye Hukuk Mahkemelerinin görevli olduğu doğrultusunda hüküm kurmuşsa da, sigortaya ilişkin hükümler Türk Ticaret Kanununda yer almaktadır. Bu nedenle eldeki uyuşmazlığı çözmede mahkememiz görevli değildir. Ticaret mahkemeleri görevlidir...." gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu 13. Asliye Ticaret Mahkemesi ise, ".. Bütün bunlara göre olayın mutlak ve nispi ticari dava kapsamında kalmadığı, özel düzenlemelere bağlı olarak ticaret mahkemesinin görevine de girmediği aşikardır.
 Bu kapsamda mahkememizin görevli olmadığı davaya bakma görevinin ilk görevsizlik kararını veren İş Mahkemesine ait olduğu..." gerekçesiyle görevsizlik yönünde karar vermitir.Dava, trafik kazası nedeniyle davacı kurum sigortalısına ödenen geçici iş göremezlik tazminatının kazaya sebebiyet verdiği iddia olunan araç işleteni ve zorunlu mali mesuliyet sigortacısından tahsili (itirazın iptali) istemine ilişkindir.Müteselsilen sorumlu tutulmaları istenen araç işleteni ve sigorta şirketi olan davalılar arasında ihtiyari dava arkadaşlığı bulunduğu hususu tartışmasızdır. Davanın hukuki sebebi haksız fiildir. Davalılardan biri sigorta şirketi olduğundan ve sigorta hukuku da TTK da düzenlendiğinden ötürü her iki davalıya karşı birlikte görülüp sonuçlandırılması gereken davada görevli mahkeme asliye ticaret mahkemesidir.

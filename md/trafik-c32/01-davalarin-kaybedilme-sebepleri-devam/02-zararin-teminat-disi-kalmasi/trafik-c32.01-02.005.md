@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208830800)
+
 Davalı ... Sigorta AŞ vekili, cevap dilekçesinde; Dava konusu trafik kazasına karışan aracın davalı şirkete Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet (Trafik) Poliçesi ile sigortalı olduğunu ve sorumluluklarının da sigortalı araç sürücüsünün kusuru oranında 100.000,00 TL poliçe limiti ile sınırlı olduğu, ... no'lu dosya kapsamında alınan ekspertiz raporu neticesinde davacı ...'e 09.11.2022 tarihinde 100.000,00 TL hasar tazminatının ödendiğini ve sorumluluklarının kalmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -62,6 +64,8 @@ Ancak meydana gelen trafik kazasında davacının kaza nedeniyle zarar gören ar
 
 ## İzmir BAM 11. HD 2026/718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206579300)
+
 Dosya kapsamından; 6100 Sayılı HMK'nınn 266. vd. maddeleri gereğince çözümü özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verilir, hükmüne yer verilmiştir. Sonucu açık ve belli durumlar ayrık olmak üzere, trafik kazalarında hasarın tespiti de uzman bilirkişi aracılığıyla yapılmalıdır. Somut olayda asıl dava, davacının kasko sigorta poliçesini düzenleyen davalı şirketten aracında meydana gelen hasarın tazmini istemine dair olduğu anlaşılmakla, dosya kapsamı gereği, uzmanlık isteyen bir konuda HMK'nın 266. maddesi gereğince uyuşmazlık konusu hususta teknik uzmanlığı bulunan bilirkişiden rapora alınarak sonucuna varılması gerekir. İlk derece mahkemesince dosya kapsamında hasar bilirkişisinden rapor alınmış olup, raporda kaza ile hasarın uyumsuz olduğunun tespit edildiği ve davacının dava konusu kazanın teminat dahilinde olduğuna dair başkaca bir karşı delil de göstermediği, mahkemece alınan raporun davacı tarafça dava öncesinde İzmir 8.
 Sulh Hukuk Mahkemesinin 2021/42 Değişik İş sayılı dosyasından alınan 22/03/2021 tarihli bilirkişi raporuyla uyumlu olduğu, her iki bilirkişi raporunda da araçta oluşan hasarın iddia olunan kazada gerçekleşmeyeceğinin belirlendiği dikkate alındığında dairemizce de objektif, bilimsel hüküm kurmaya ve denetime elverişli bulunan bilirkişi heyeti raporuna göre teminat dışı kaldığı ispat edilen hasarla ilgili olarak yazılı şekilde karar verilmesinde bir hukuka aykırılık görülmemiştir.
 
@@ -70,6 +74,8 @@ Sulh Hukuk Mahkemesinin 2021/42 Değişik İş sayılı dosyasından alınan 22/
 Asıl ve birleşen dosya davacıları vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201863000)
 
 Davacı vekili, 06.05.2019 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ... adına kayıtlı, ... sevk ve idaresindeki ... plakalı aracın davacı yaya ...'a yol kenarında kasten çarpması sonucu meydana gelen trafik kazası neticesinde sağ ayağının kırıldığını ve platin takıldığını, sol ayak topuğunun kırıldığını ve vida takıldığını, kazadan sonra düzenlenen kaza tespit tutanağında, kazanın meydana gelmesinde sigortalı araç sürücüsü ...'ın, 2918 sayılı Karayolları Trafik Kanununu 52/1-b maddesi gereğince, aracın hızını, aracın yük ve teknik özelliklerine göre görüş, yol, hava ve trafik durumunun gerektirdiği şartlara uymadığından ve 81/1-d maddesi gereğince, kazayı yetkili ve görevli memurlara bildirmek, bunlar gelinceye kadar veya bunların iznini almadan kaza yerinde ayrılmamak kuralını ihlâl ettiğinden kusurlu olduğunun tespit edildiğini, kasten yaralama suçu ile ilgili olarak Akyurt Cumhuriyet Başsavcılığının 2019/1244 soruşturma sayılı dosyasının derdest olduğunu, davalı sigorta şirketine yaptıkları yazılı başvurudan sonuç alınamadığını, arabuluculuk aşamasında anlaşamama tutanağı düzenlendiğini belirterek, fazlaya ilişkin
 hakları saklı kalmak kaydıyla, 400,00 TL geçici iş göremezlik, 500,00 TL kalıcı iş göremezlik ile 100,00 TL tedavi ve bakım gideri olmak üzere 1.000,00 TL maddi tazminatın kaza tarihinden itibaren en yüksek mevduat faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesini istemiş, yargılama sırasında geçici iş göremezlik tazminatı talebini 8.083,60 TL, sürekli iş göremezlik tazminatı talebini 128.671,00 TL, tedavi ve bakıcı gideri talebini 2.558,40 TL olarak ıslah etmiş, Bam kaldırma kararından sonra da sürekli iş göremezlik tazminatı talebini 283.557,00TL olarak ıslah etmiştir.
@@ -91,6 +97,8 @@ ilişkin istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 14. HD 2026/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205370100)
+
 Dava, davacılara ait aracın dava dışı taşıyıcı şirket tarafından taşınması sırasında meydana gelen hasar bedelinin taşıyıcının sigortacısı davalıdan tahsili istemine ilişkindir.
 
 …
@@ -102,6 +110,8 @@ Taşıyıcının sorumluluktan kurtulmasında genel sebepler ve özel sebepler a
 Ayrıca, davalı vekili, poliçe özel şartları gereğince sefere başlamadan önce yük taşıma detaylarının bildirilmemesi nedeniyle hasarın teminat dışında olduğunu savunmuş ise de, mahkeme gerekçesinde de belirtildiği üzere davaya konu taşıma işi, karayollarında yasal izinle ve belgesi alınmış ağır tonajlı, geniş çaplı ve gabari dışı taşımalara ilişkin ağırlık veya boyutları bakımından bölünmeyen özel yük kapsamında değerlendirilemeyeceğinden hasarın teminat dışı olduğu yönündeki istinaf sebebi yerinde görülmemiştir. Bu açıklamalara göre davalı vekilinin istinaf başvuru sebepleri yerinde görülmediğinden, istinaf başvurusunun reddine karar vermek gerekmiştir.Davacılar vekilinin istinaf başvurusu yönünden yapılan incelemede; Dava konusu alacak, bilirkişi incelemesi ile tespit edilebileceğinden likit nitelikte değildir. Bu sebeple mahkemece icra inkâr tazminatı talebinin reddine karar verilmesinde usul ve yasaya aykırılık görülmemiştir.Davacılar, konteyner hasar bedeli için ödeme tarihinden itibaren faiz işletilmesi gerektiğini araç hasar bedeline ise kaza tarihinden itibaren faiz işletilmesi gerektiğini, bu kabul edilmez ise Bakırköy 2.
 
 ## İstanbul BAM 8. HD 2026/177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191752700)
 
 …
 
@@ -116,6 +126,8 @@ gözetilerek taraflar yararına usuli kazanılmış hakların gözetilip gözeti
 Davacılar vekili ve davalı ... Şirketi vekilinin istinaf başvurularının yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 6. Asliye Ticaret Mahkemesi'nin 07/12/2023 tarih ve 2021/72 Esas - 2023/853 Karar sayılı kararının HMK'nın 353/1-a/4-6 madde hükümleri uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194915100)
 
 Davacılar vekili dava dilekçesinde; 16.06.2018 tarihinde davalı ...’ın sevk ve idaresindeki davalı ... Sigorta AŞ tarafından zorunlu mali mesuliyet poliçesi ile sigortalı ... plakalı araç ile davacı ...'ün idaresinde bulunan ...
 
@@ -137,6 +149,8 @@ Davacılar vekilinin, davalı ... Sigorta AŞ vekilinin ve davalı ... vekilinin
 
 ## İstanbul BAM 8. HD 2026/88 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189383200)
+
 Bu rücu hakkı, kaynağını halefiyet ilkesinden almamakta, sözleşme ve yasa gereği sigorta ettirene karşı defi hakkı bulunan sigortacı, bu hakka dayanarak kendi sigortalısına dönebilmesi kuralından kaynaklanmaktadır.6102 sayılı TTK'nın 1409/1. maddesi uyarınca, sigortacı geçerli bir sigorta ilişkisi kurulduktan sonra oluşan rizikolardan sorumlu olduğu gibi aynı maddenin 2. fıkrası hükmüne göre, kural olarak rizikonun teminat dışında kaldığına ilişkin iddianın sigortacı tarafından kanıtlanması gerekmektedir.
 Olayın sigortalının ihbar ettiği şekilde değil de sigortacının iddia ettiği şekilde gerçekleşmesi halinde ise, bu oluş şeklinin Zorunlu Mali Mesuliyet Sigortası Genel Şartlarının B.4. maddesinde sayılan teminat dışında kalan hallerden olması gerekmekte olup, sigorta şirketinin rücu edebileceği tazminat tutarı, sigortalı araç sürücüsünün kusur oranına ve zarar görenlerin gerçek zararına göre belirlenir.01.06.2015 tarihinden önce düzenlenen zorunlu trafik sigorta poliçelerine ilişkin olarak meydana gelen trafik kazalarında o dönem yürürlükte bulunan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4 maddesinde sigortacının işletene rücu nedenleri arasında sigortalı aracın sürücüsünün kaza sonrası olay yerinden ayrılması sayılmamıştır. Dolayısıyla 01.06.2015 tarihinden önce düzenlenen zorunlu trafik sigorta poliçelerine dayalı olarak zarar gören hak sahiplerine ödemede bulunan sigorta şirketi salt olay yerini terk nedenine dayalı olarak kendi akidine rücu edemeyecektir.
 Ancak 01.06.2015 tarihinden sonra düzenlenen zorunlu trafik sigorta poliçeleri nedeniyle bedensel hasarlı trafik kazası sonucu zarar gören hak sahiplerine ödemede bulunan zorunlu trafik sigortacısı, kendi akidi olan sigortalısına karşı Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4 maddesine göre olay yerini terk nedeniyle rücu davası açabilecektir. Zira, 01.06.2015 tarihinde yürürlüğe giren Genel Şartların B.4 maddesinde ifade edilen haller ile benzer zorunlu haller dışında olay yerini terkin, içe rücu sebebi olduğu kabul edilmiştir.
@@ -149,6 +163,8 @@ Dairemizin artık yerleşik hale gelen uygulamaları da bu yöndedir.Somut olayd
 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, Bakırköy 7. Asliye Ticaret Mahkemesi'nin 2025/1045 Esas sayılı dosyası kapsamında alınan 24/11/2025 tarihli ihtiyati haciz talebinin reddine ilişkin ara kararının HMK'nın 353/1-a/6 madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 14. HD 2026/53 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190260800)
 
 Davacı vekili, dava dilekçesinde özetle; davalı tarafından 01.11.2018 başlangıç tarihli ve bir yıl vadeli ... ... Poliçesi ile sigorta örtüsü altına alınan loder makinesinin 30.09.2019 günü yol yapım çalışması sırasında yuvarlanarak kullanılamaz hâle geldiğini, aracın yuvarlanmasında müvekkilinin kusuru bulunmadığını, sigortacıya yapılan başvurunun usulsüz şekilde reddedildiğini, poliçe bedelinin 538.632,38 TL olduğunu ileri sürerek, şimdilik 25.000,00 TL'nin yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -164,6 +180,8 @@ Sigortalı makinenin 30.09.2018 tarihinde yuvarlanarak hasara uğradığı gör�
 HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 9. HD 2025/2195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185036200)
 
 Dava, maddi hasarlı trafik kazası nedeniyle dava dışı araç için yapılan ödemenin, sigortalıdan rücuen tahsili için yapılan icra takibine itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

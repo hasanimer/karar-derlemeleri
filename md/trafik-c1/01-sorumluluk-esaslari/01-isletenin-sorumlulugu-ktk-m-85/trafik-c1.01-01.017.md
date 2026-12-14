@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 3. HD 2024/2103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095533900)
+
 Davalı Neova Sigorta A.Ş. vekili cevap dilekçesinde; davacılara ödenen tazminatların dikkate alınması ve garame paylaşım usulüne göre bakiye poliçe limiti üzerinden mahsup edilmesi gerektiğini, davacılar tarafından destekten yoksun kalma sebebiyle şirketlerine yapılan başvuru sonucunda ........... numaralı hasar dosyası açıldığını, alınan uzman görüşü sonrasında tespit edilen sigortalısı araç sürücüsünün kusuru ve müteveffanın kaza tarihindeki gelir durumuna göre davacılar için babaya 110.629,93-TL anneye 120.069,18 TL, toplamda 230.699,00-TL tazminat hesaplanarak bu tutarın davacılara 31.12.2021 tarihinde ödendiğini, kaza tarihi itibariyle ZMMS sigortası poliçe teminat limitinin 430.00,00 TL olduğunu, şirket tarafından yapılan ödemeler mahsup edildiğinde davaya konu trafik kazası açısından bakiye poliçe teminatının 199.301,00 TL olduğunu, davacı ile müvekkil sigorta şirketi arasında herhangi bir ticari iş ilişkisi de bulunmadığından sigorta poliçesinden kaynaklanan uyuşmazlığa yasal faiz işletilmesi ve faizin en erken dava tarihinden başlatılması gerektiğini beyanla, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -36,6 +38,8 @@ Dairemizce istinaf sebepleriyle sınırlı olarak yapılan inceleme ve tüm dosy
 davacı vekilinin bu hususa ilişkin istinaf başvurusunun kabulü gerekmiştir.
 
 ## Adana BAM 3. HD 2024/2094 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068461600)
 
 Davalı ... Sigorta vekili tarafından sunulan cevap dilekçesi ile; davanın görevsiz mahkemede açıldığı, davacı tarafından davalı sigorta şirketi ibra edilmiş olup, davacının taleplerinin karşılandığını, davacının talebine konu tedavi giderinin sigorta poliçesi teminatı dışında olduğunu, sigortalı araç sürücüsünün tam kusurlu olduğu yönündeki iddiaları kabul etmediklerini bu nedenle açılan davanın reddine karar verilmesini talep etmiştir.
 
@@ -72,6 +76,8 @@ Bu nedenle Karayolları 3. Bölge Müdürlüğü .... plakalı aracın trafik si
 
 ## İstanbul BAM 40. HD 2024/1849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113188200)
+
 AŞ lehine, kısmen reddedilen manevi tazminat talebi yönünden vekâlet ücretine hükmedilmemesinin doğru olduğu sonucuna ulaşılmıştır.Diğer yandan, davacı ile davalı ...'nın dosya kapsamından anlaşılan sosyal ve ekonomik durumlarına, ATK 2'nci İhtisas Kurulunun 20/11/2019 gün ve 23724 sayılı raporuna göre Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre 20/10/2017 günü geçirdiği trafik kazasına bağlı gelişen yaralanmasının tüm vücut engellilik oranının %4 olacak ve iyileşme süresinin kaza tarihinden itibaren 4 aya kadar uzayabilecek biçimde yaralandığı anlaşılan davacının yaralanmasının ağırlığına, olayın meydana geliş biçimine, bilirkişilerin raporundan anlaşılan kusur oranlarına ve olayın meydana geldiği tarihe göre davacı lehine hükmolunan manevi tazminat miktarında isabetsizlik bulunmadığı kabul edilmiştir.Ancak, dava dosyasına getirtilen poliçelerin incelenmesinde, davalı ...Şirketine ait ... plakalı kapalı kasa kamyonet cinsinden aracın, davalı ...
 AŞ'ye 20/6/2017 başlangıç, 20/6/2018 bitiş tarihleri arasında geçerli 50.000 TL limitli ... ve manevi tazminat teminatı içeren genişletilmiş kasko poliçesiyle; davalı ...
 
@@ -83,6 +89,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:I-Davalı ... AŞ vekili il
 …
 
 ## Ankara BAM 35. HD 2024/1519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097248600)
 
 Davacılar vekili dava dilekçesinde; 03.10.2020 tarihinde davalı sigorta şirketine trafik sigorta poliçesiyle sigortalı, davalı ...
 
@@ -107,6 +115,8 @@ Davalı ... Otomotiv A.Ş. ve davalı ... Sigorta A.Ş. vekilinin istinaf talepl
 
 ## Ankara BAM 35. HD 2024/1338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085676800)
+
 Davacı vekili dava dilekçesinde; müvekkili ...'un 18/05/2012 tarihinde, davalı ...'ın kullandığı, davalı ...'ya ait diğer davalı sigorta şirketi tarafından ZMMS kapsamında sigortalı araçla çarpışıp trafik kazası geçirerek beli kırılacak şekilde yaralandığını, kaza ile ilgili olarak Eskişehir 4.
 
 …
@@ -127,10 +137,14 @@ Dahili davalı ... vekilinin yerel mahkeme kararına yönelik istinaf başvurusu
 
 ## İstanbul BAM 8. HD 2024/1074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050469900)
+
 2918 sayılı Kanun'un 87 nci maddesinin birinci fıkrası yollamasıyla 6098 sayılı Kanun'un 51 inci maddesi uyarınca hatır için karşılıksız yolcu taşıma veya aracı kullandırmada genel hükümlere göre tazminattan uygun bir indirim yapılması, doktrinde ve Yargıtay içtihatlarında benimsenmiş ve yerleşmiştir.Hatır için yolcu taşıma veya aracı kullandırmadan söz edebilmek için, ölen veya yaralananın bir menfaat karşılığı olmaksızın taşınması veya aracın kullanılması, diğer bir deyişle taşıma veya kullanmada ölen veya yaralananın menfaatinin bulunması gerekir. Bu nedenle taşıma veya kullanmada işletenin veya eylemlerinden sorumlu olduğu kişilerin bir menfaatinin bulunması hâlinde hatır taşımasından söz edilemez. Bu bakımdan hatır ilişkisinin değerlendirilmesinde taşıma veya kullanmanın kimin menfaatine olduğunun belirlenmesi önemlidir. Taşıma veya kullandırma, ekonomik yarar için olabileceği gibi ortak toplumsal değerler nedeniyle de olabilir. Ancak yakın akrabaların ve eşin taşınmasında bir menfaatten söz edilemeyeceği için hatır için taşımadan da bahsedilemez. Hâkim, gerekçesini kararında tartışmak ve nedenlerini göstermek koşuluyla tazminattan mutlaka indirim yapmak zorunda da değildir.
 Somut olayda; davalı sigorta şirketi vekilince davaya cevap ve itiraz dilekçelerinde hatır için taşıma def'inde bulunulmuştur. Kaza nedeniyle yürütülen soruşturma aşamasında kazanın ardından verdikleri ifadelerden davacı, davalı sürücü ve araçta bulunan diğer yolcular ... ve ...'ın arkadaş olup piknik yapmak amacıyla Gebze'ye doğru yola çıktıkları, mesire alanında birlikte alkol aldıkları, dönüşte gece saat 23.40'ta kazanın meydana geldiği anlaşılmaktadır. Davacının, davalı şirkete sigortalı araçta yolcu olarak bulunduğu ve sürücü ... ile arkadaş oldukları sabit olup davacının taşıma için arkadaşına ücret ödemesinin hayatın olağan akışına aykırı olduğu kabul edilmelidir.
 
 ## İstanbul BAM 14. HD 2024/1044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048761900)
 
 Somut olaydaki taşıma, sigortalıya ait tekstil emtiasının kara yoluyla yurt içinde taşınmasına ilişkin olup, TTK'nın taşımaya ilişkin 850 ve devamı maddelerinin uygulanması gerekir. Belirtilen maddeye göre taşıyıcı, taşıma sözleşmesi ile eşya veya yolcu taşıma işini veya her ikisini üstlenen kişidir. Somut olayda, davalı şirketin taşıyıcı olup olmadığı ile sigortalı ile davalı arasında geçerli bir taşıma sözleşmesi ilişkisinin kurulup kurulmadığının değerlendirilmesi gerekir. Davalı ile sigortalı arasında yazılı şekilde düzenlenmiş bir taşıma sözleşmesi bulunmamaktadır. Ancak taşıma sözleşmesinin geçerli olabilmesi için, herhangi bir şekil şartı bulunmamaktadır. Bu durumda TBK'nın 1. maddesi gereğince tarafların iradelerinin karşılıklı ve birbirlerine uygun olarak açıklamalarıyla taşıma sözleşmesinin kurulacağı kabul edilmelidir. Taşıma sözleşmesinin tacir yardımcıları tarafından da kurulmaları mümkündür. TBK'nın 547 vd.maddelerinde ticari temsilci, ticari vekil, tacir yardımcıları düzenlenmiş olup, TBK'nın 552. maddesinde diğer tacir yardımcılarının, ticari işletmeyi doğrudan ilgilendiren bu tür işlemleri yapabilecekleri düzenlenmiştir.
 Bu durumda, dava dışı araç maliki ...'nın davalı şirketi temsile yetkisinin bulunup bulunmadığının ve bu kişi aracılığıyla davacı şirketle sözleşme yapılıp yapılmadığının değerlendirilmesi gerekir. Davacı tarafından sunulan taşıt kartı ve Yargıtay 11.HD'nin 2013/636-2024/7707 E.K. sayılı kararı, taşıma sözleşmesine ilişkin olmayıp 2918 sayılı Kanun'un 85. maddesinde düzenlenen işleten sıfatının belirlenmesine ilişkindir. Anılan yasada kara yolunda faaliyet gösteren aracın oluşturduğu tehlikelerden, aracı doğrudan veya dolaylı olarak işleten kişilerin sorumlu tutulması amaçlanmıştır. Bu nedenle, taşıt kartının başlı başına taşıma sözleşmesinin kurulduğunu karine teşkil edip etmediğinin değerlendirilmesi gerekir. Taşıma sözleşmesinin davalı şirket adına yapıldığını gösteren herhangi bir kanıt bulunmamaktadır. Araç sahibi olan taşımacının, kendisine ait bir araçta, başka bir kişiye ait yetki belgesinini bulundurarak, kendisi adına taşıma sözleşmesi yapmasını engeller nitelikte TTK'da herhangi bir hüküm bulunmamaktadır.
@@ -140,6 +154,8 @@ Bu durumda, dava dışı araç maliki ...'nın davalı şirketi temsile yetkisin
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Sakarya BAM 7. HD 2024/955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041001500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı sigorta şirketi arasında ... plakalı BMW marka, 2018 model 3L 320 D dizel otomatik vites trafiğe çıkış tarihi 05/07/2018 olan sıfır araç için ... poliçe numaralı genişletilmiş sigorta poliçesinin düzenlendiğini, müvekkilinin şirkete ait araçla 14/03/2019 tarihinde karışmış olduğu kazada ağır hasarlanması nedeniyle genişletilmiş kasko poliçesine istinaden müvekkilinin 14/03/2019 tarihinde davalı sigorta şirketine başvurduğunu, bunun akabinde davalı şirket tarafından ... sayılı numara ile anılan hasar dosyası oluşturulduğunu, davalı sigorta şirketinin müvekkili aracındaki hasarı tespit maksadıyla eksper olarak ...'ı atadığını, eksper ...'ın talep ettiği ya da beklediği herhangi bir evrak olmamasına rağmen raporunu 08/05/2019 tarihinde hazırladığını, eksperin yaklaşık 2 ayda raporunu hazırladığını, bu sürede müvekkilinden veya tamirhaneden beklediği bilgi ve belge olmadığını eğer var ise bu hüküm gereği ispatlaması gerektiğini, ekspertizin davalı sigorta şirketine raporunu 7 gün değil, hukuka aykırı bir şekilde 52 günde verdiğini, davalı esperin müvekkili sigortalınını hakkını korumayarak araç mahrumiyet bedel kaybını
 arttırdığını, eksperin hiçbir zaman taraflı ve ön yargılı şekilde davranarak işini icra etmeyeceğini, davalı eksperin mesleğinin bağımsızlığı ve tarafsızlığına inandığını ve üstüne düşen görevi yerine getirmediğini, tarafsızlığını koruyamadığını, davalı esperin işine değil davalı sigorta şirketine sadık kaldığını, eksperin raporu geç hazırlamasından dolayı müvekkiline yapılan ödeme süresinin de geciktiğini, davalı sigorta şirketinin dava konusu müvekkil şirkete ait ... plakalı araç için, araca pert işlemi uygulayarak aracın kazalı halini devralıp toplamda araç bedeli olarak 24/05/2019 tarihinde, 265.000,00 TL ödeme yaptığını, sıfır yaş ve sıfır kilometredeki trafiğe tescil tarihi ile sigorta poliçesi düzenleme tarihi arasında sürenin 30 günü geçmediğini, ilk ruhsat sahibinin değişmemiş ve araç kullanım şekli hususi şekil hususi, kamyonet veya minibüs olan aracın 12 aylık poliçe süresi içerisinde meydana gelen bir kasko hasarı nedeniyle tam hasarlı sayılması durumunda ödenecek tazminat miktarının, aracın marka model tip aksesuar gibi özellikleri aynı olan yenisinin piyasada ilan edilmiş olan anahtar teslim satış fiyatı üzerinden belirleneceğini ancak araç için ödenecek tazminatın
@@ -160,6 +176,8 @@ Dava; genişletilmiş kasko poliçesi kapsamında davalı sigorta şirketi taraf
 
 ## İstanbul BAM 45. HD 2024/952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055079800)
+
 Dava, otoyol geçiş ücreti ödenmeksizin geçiş yapıldığı iddiası ile geçiş ücreti ve ceza tutarının tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -173,6 +191,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İstanbul BAM 45. HD 2024/858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040303200)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece "Taraflar arasındaki uyuşmazlık, Davacı tarafından davalı aleyhine başlatılan İst. Anadolu ...
 
 …
@@ -185,6 +205,8 @@ Mahkemece hatalı gerekçe ile davanın reddine karar verilmesi doğru olmamış
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacı tarafın istinaf başvurusunun KABULÜ ile, 6100 sayılı HMK'nın 353/1.b.2 bendi uyarınca İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 25/02/2021 tarihli 2017/838 E. 2021/169 K. sayılı kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİS EDİLMESİNE …
 
 ## Ankara BAM 35. HD 2024/566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020289600)
 
 Davacı vekili dava dilekçesinde, 02/01/2016 tarihinde, davalının sigortalısı olan araç ile davacıya ait aracın karıştığı trafik kazasında müvekkilin sakat kaldığını, kazaya kusuru ile sebebiyle veren aracın kaza tarihi itibariyle Zorunlu Mali Mesuliyet Sigortasının davalı şirket tarafından yapıldığını, maluliyet tazminatının ödenmesine ilişkin başvurusunun haksız olarak reddedildiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 400,00 TL geçici, 4.500,00 TL daimi iş göremezlik, 100,00 TL bakıcı gideri tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -201,6 +223,8 @@ Sürücünün trafik kazasının oluşmasında kusurlu bulunması durumunda zara
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 14. HD 2024/407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011926800)
 
 Dava, trafik kazası nedeniyle araçta oluşan hasar bedeli ve değer kaybı tahsili istemine ilişkindir.
 

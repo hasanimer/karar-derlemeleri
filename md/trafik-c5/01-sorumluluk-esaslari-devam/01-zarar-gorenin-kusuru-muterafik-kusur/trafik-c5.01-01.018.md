@@ -36,6 +36,8 @@ Yukarıda belirlenen müterafik kusur ve hatır taşıması indiriminin, tespit 
 
 ## İstanbul BAM 8. HD 2018/1587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477740300)
+
 Sigorta AŞ.nin ZMM sigortacısı olduğu ...plaka sayılı çekici ile ... plaka sayılı römorka arkadan çarpması sonucu davacıların desteği...'in hayatını yitirdiği, geriye davacılar desteğin babası ..., annesi ..., eşi..., oğlu ... ile kızı ...'in kaldığı anlaşılmıştır.Dava, trafik kazası nedeni ile destekten yoksunluk maddi tazminatı ile manevi tazminat isteminden ibarettir.Davacılar vekilinin istinaf talepleri yönünden yapılan değerlendirmede; müterafik kusur yönünden yapılan %20 indirim ile hatır taşıması yönünden yapılan %20 oranında yapılan indirimin usule ve yasaya ve Yargıtay uygulamalarına uygun olduğu, vekalet ücreti hesaplanmasında herhangi bir hata olmadığını, reddedilen manevi tazminatlar yönünden vekalet ücreti konusunda hükmedilmesinin uygun olduğundan davacılar vekilinin istinaf taleplerinin HMK.353/1-b/1 maddesi uyarınca reddine,Davalı ... vekilinin istinaf talepleri yönünden yapılan değerlendirmede; müterafik kusur yönünden yapılan %20 indirim ile hatır taşıması yönünden yapılan %20 olmak üzere %40 oranında yapılan indirimin usule ve yasaya ve Yargıtay uygulamalarına uygun olduğu, SGK undan yapılan ödemelerin destekten yoksun kalma tazminatından indirilemeyeceği, bu
 davalı vekilinin 23/11/2015 tarihinde cevap dilekçesi ile birlikte delil liste verdiği ve tanık deliliğine dayandığı ancak tanık ismi bildirmediği, ilk derece yargılama sırasında ileri sürülmeyen hususların istinaf aşamasında ileri sürülemeyeceği, dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre bu davalının istinaf taleplerinin HMK.353/1-b/1, 357/1 maddesi uyarınca reddine,Davalı ...
 
@@ -44,6 +46,8 @@ davalı vekilinin 23/11/2015 tarihinde cevap dilekçesi ile birlikte delil liste
 ceza olmadığı gibi, malvarlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir. O halde, tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerektiği kadar olmalıdır. 22/06/1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde, takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar açıkça gösterilmiştir. Bunlar, her olaya göre değişebileceğinden; hakim, bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir. Dava konusu olayda, kazanın meydana geldiği tarih, kusur durumu, ölen destek ...'in yaşı, tarafların, dosyaya yansıyan ekonomik ve sosyal durumları, olay tarihindeki paranın alım gücü, manevi tazminatın bir sebepsiz zenginleşme aracı olmaması ile yukarıda açıklanan ilkeler göz önünde tutulduğunda; Mahkemece takdir edilen manevi tazminat miktarı yerindedir. Bu nedenle davacılar vekili ile davalı ... vekilinin manevi tazminata ilişkin istinaf taleplerinin 6100 Sayılı HMK 353/1-b/1 maddesi gereğince esastan reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 8. HD 2018/1024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441894300)
 
 Davacı vekili dava dilekçesi ile; 04/05/2012 tarihinde davacının kullanmakta olduğu motosiklete arkadan gelen ...'nin sevk ve idaresindeki tescilsiz ve sigortasız motosikletin çarpması şeklinde meydana gelen kaza sonucu 9 Eylül Üniversitesi Uygulama ve Araştırma Hastanesince düzenlenen 28/03/2016 tarihli raporda belirtildiği üzere %17.2 oranında malûl kaldığını, davalı Güvence Hesabına yapılan başvurunun reddedildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00-TL malûliyet tazminatının davalıdan tahsiline karar verilmesini talep etmiş, 25/11/2016 tarihli ıslah dilekçesi ile talebini 59.948,00-TL'ye yükseltmiştir.
 
@@ -61,6 +65,8 @@ Usul ve esas yönünden hukuka uygun bulunan 17/04/2017 tarih ve 2017/İ.771-201
 
 ## İstanbul BAM 8. HD 2018/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407469500)
+
 Davalı sigorta şirketi vekili cevabında özetle; vekil edeni şirket nezdinde ZMSS poliçesi ile sigortalı bulunan ... plaka sayılı aracın sürücüsü ...'ın kusuru neticesinde 19/01/2013 tarihinde meydana gelen çift taraflı trafik kazasında hayatını kaybetmesi nedeniyle, davacıların taleplerinin teminat dışı olduğunu, eğer sorumlulukları yoluna gidilecek olursa kazaya karışan araç sürücülerinin kusur oranlarının dikkate alınmasını istediklerini belirterek davanın reddine karar verilmesini savunmuştur.
 
 Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; davalı sigorta şirketi nezdinde zorunlu trafik sigortası ile sigortalı bulunan ... plaka sayılı aracın sürücüsü olan ve davacıların desteği bulunan ...'ın 19/01/2013 tarihinde meydana gelen çift taraflı trafik kazasında tali kusurlu olarak hayatını kaybettiğini, ölenin desteğinden yoksun kalan davacıların üçüncü kişi konumunda bulundukları, bu durumda davalı sigorta şirketinden uğradıkları destek zararı için tazminat talep etme hakları bulunduğu, ölen destek ...'ın olay sırasında kask takmadığının belirlenmesi nedeniyle, müterafik kusur indirimi yapılması gerektiği görüşünden hareketle benimsenen hesap bilirkişi raporu doğrultusunda davanın kısmen kabulü ile davacı .... için 39.785,88 TL, davacı ... için 11.897,71 TL olmak üzere toplam 51.683,59 TL destekten yoksun kalma tazminatının 28/07/2016 tarihinden işleyecek yasal faizi ile birlikte davalı sigorta şirketinden tahsiline karar verilmiş; davalı sigorta şirketi vekilinin ve davacılar vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine yaptıkları itiraz üzerine, itiraz hakem heyetince davalı sigorta şirketinin itirazlarının reddine, davacıların müterafik kusur indirimine
@@ -72,6 +78,8 @@ Davalı ... Sigorta A.Ş vekilinin,Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti
 
 ## İstanbul BAM 8. HD 2018/319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397399300)
+
 İstinaf nedenleri; davacının, müteveffanın nikahsız eşi olduğunun usulüne uygun şekilde kanıtlanamadığı, nikahsız eş olduğu kabul edilse dahi nikahlı eş gibi değerlendirilemeyeceğinden belirlenecek tazminattan indirim yapılması gerekirken bunun yapılmamış olmasının yanlış olduğu; kazanın 10/11/2015 tarihinde meydana gelmesi nedeniyle destekten yoksun kalma zararının 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarındaki düzenlemelerde dikkate alınarak belirlenmesi gerekirken bu konudaki itirazların göz ardı edilmesi sonucunda eski uygulamalara uygun şekilde düzenlenen hesap bilirkişisi raporunun hükme esas alınmasının isabetsiz bulunduğu; bundan ayrı tüm itiraz ve isteklerine rağmen olayın gerçekleşmesinde sigortasız araç sürücüsü ile destek sürücünün kusur oranlarının ne olduğu konusunda rapor alınmadan sigortasız araç sürücüsünün tam kusurlu olduğu görüşünden hareketle verilen kabul kararının doğru olmadığı; beyin kanaması sonucunda ölen desteğin kask takmadığının kabul edilmesiyle müterafik kusur indirimi yapılması gerekirken bunun yapılmamış olmasının da hatalı olduğu ve kabule göre de; başvuru sahibi vekili
 yararına hükmedilen vekalet ücretinin usul ve yasaya aykırı şekilde belirlendiği hususlarına yöneliktir.
 
@@ -80,6 +88,8 @@ yararına hükmedilen vekalet ücretinin usul ve yasaya aykırı şekilde belirl
 Davalı Güvence Hesabı vekilinin istinaf talebinin yukarıda (1) ve (2) sayılı bentlerde gösterilen nedenlerle KABULÜNE, istinaf talebine konu Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 17/01/2017 gün ve 2016/İ.3605 -2017-/İHK.141 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/5 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392808500)
 
 Davalı ... vekili ise cevabında; olay sırasında vekil edeni arkadaşı olan müteveffanın sürücünün alkollü olduğunu bilerek araca bindiğini ve emniyet kemeri takmadığını, dolayısıyla ölüm olayı meydana gelmesinde kusurlu bulunduğunu, ayrıca olaya karışan başka araçlarında bulunması nedeniyle tüm kusurun vekil edeninde olmadığını ileri sürerek davanın reddine karar verilmesini savunmuştur.
 

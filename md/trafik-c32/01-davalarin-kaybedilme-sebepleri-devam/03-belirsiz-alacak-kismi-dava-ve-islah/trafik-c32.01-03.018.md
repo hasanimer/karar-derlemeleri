@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2022/80 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733351700)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava ve uyuşmazlık; 818 sayılı BK'nın 46. ve 47 ( 6098 sayılı TBK'nın 54. ve 56). maddeleri kapsamında yaralamalı trafik kazasından kaynaklanan maddi ve manevi tazminat istemlerine ilişkindir. İlk Derece Mahkemesince;
 "İddia, savunma, bilirkişi raporu, emsal nitelikteki yargıtay içtihatları ve tüm dosya kapsamı birlikte değerlendirildiğinde; taraflar arasındaki uyuşmazlığın trafik kazası nedeniyle yaralanmaya bağlı sürekli iş göremezliğe yönelik maddi tazminat ve manevi tazminat istemine ilişkin olduğu, alınan ve hüküm kurmaya elverişli bulunan bilirkişi raporuna göre, davacının talep edebileceği sürekli iş göremezliğe ilişkin maddi tazminat miktarının 85.786,14 TL olduğu, yukarıdaki Yargıtay kararlarında da vurgulandığı üzere davacı dava dilekçesinde açıkça sürekli iş göremezliğe ilişkin maddi tazminat talebinde bulunduğundan daha sonra ıslah yolu ile bilirkişilerce hesaplanan geçici iş göremezliğe yönelik tazminatı talep edemeyeceği, bu nedenle mahkememizce davacının davasının maddi tazminat yönünden sadece sürekli iş göremezliğe yönelik tazminat miktarı olan 85.786,14 TL bakımından kısmen kabul edilip, geçici iş göremezliğe yönelik ıslah ile istenen davacı talebinin reddine karar verildiği, yine yukarıda alıntılanan yargıtay kararlarında vurgulandığı üzere davacı taraf açıkça teselsül hükümlerine dayalı olarak müteselsil sorumlu her iki davalıdan talepte bulunduğundan maddi tazminatın
 davalıların kusurlarına göre değil, teselsül hükümlerine göre tamamına hükmedildiği, duruşmada karar verilip hüküm fıkrası oluşturulduktan sonra ancak gerekçeli karar yazılmadan önce hüküm fıkrasının 1 nolu bendinde kabul edilen tazminat miktarı olarak 88.977,92 TL belirtilmiş ise de, bu miktarın 85.786,14 TL olması gerektiği, zira 88.977,92 TL bilirkişi raporunda geçici iş göremezliğe ilişkin tazminat kalemininde dahil edilerek bulunan ve davacı tarafça da ıslah ile artırılan toplam miktar olduğu, kısa kararda da açıkça anlaşıldığı üzere davanın kısmen kabulüne denildiği halde, davacının talebinin tamamını içeren 88.977,92 TL'nin açık bir hesap hatası olduğu, bu hususa ilişkin mahkememizce HMK 304/1. maddesi gereği henüz hüküm taraflara tebliğ edilmediğinden, maddi hatanın düzeltilmesi(tashih şerhi) şerhi düzenlenerek, maddi hatanın düzeltildiği ve maddi hatanın düzeltilmesi şerhinin gerekçeli kararımızın eki sayıldığı, gerekçeli kararımızın "hüküm" kısmında bir nolu bendinde maddi tazminat miktarının 85.786,14 TL olarak düzeltilerek "Davacının davasının kısmen kabulüne, 85.786,14 TL maddi tazminatın davalılardan müteselsilen tahsili el davacıya verilmesine, fazlaya ilişkin
@@ -32,6 +34,8 @@ talebin reddine, tarafların ekonomik sosyal durumu, yol yapım şirketi olan da
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... AŞ. vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İzmir BAM 4. HD 2021/2656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711964500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 27/01/2016 tarihinde davalıdan yeni .... model bir araç satın aldığını, aracın Çeşme trafiğini .... plakasına kaydedildiğini, Çeşme de yetkili servisin bulunmaması nedeniyle periyodik bakımlarının Çeşme'de yaptırıldığını, aracın vites kutusunda 4.vitese geçerken ses yapmaya başladığını, bu arızanın giderilmesi ve 80.000 km periyodik bakımının yapılması için davalıdan istendiğini, aracın önceki periyodik bakımlarının yetkili serviste yapılmadığı gerekçesiyle arızanın garanti kapsamı dışında olduğu belirtilerek 02/06/2018 tarihli 106832 ve 106833 seri numaralı faturalar karşılığında müvekkilinden 5.700,01 TL tahsil edildiğini, müvekkilinin aracı 02/06/2018 tarihinde teslim alarak Çeşme'ye döndüğünü, ancak 1.vitese geçerken ses yaptığını, geri vitese takıldığında çok zor çıktığını, bunun üzerine telefonla servisle görüştüklerini, 05/06/2018 günü aracın servise gönderildiğini, vitese zor geçmesinin normal olduğu söylenerek bir işlem yapılmadığını, Çeşme'ye dönmek üzere yola çıkıldığında Karaburun gişeleri yanında aniden motor arızası yaparak yolda kaldığını, yeniden servise çekiciyle götürüldüğünü, serviste aracın yatak sardığının
 tespit edildiği, bu arızanın önceki periyodik bakımlarının yetkili serviste yapılmamasından kaynaklandığının iddia edildiğini, aracın servisten çıktıktan sonra tahminen 250 km yol yapıldığı dikkate alındığında motor arızasının yetkili servisten kaynaklandığının ortaya çıktığını, İzmir 5.ATM'nin 2018/427 D.iş dosyasından yapılan tespitte vites kutusunun garanti kapsamı içinde onarılması yolundaki tespit dışında diğer kısımlarına itiraz edildiğini, aracın garanti süresinin dolmadığını, 20.000, 40.000 ve 60.000 kmlik periyodik bakımlarının yetkili servis dışında yaptırılmış olsa dahi bu bakımlardan vites kutusuyla ilgili olarak yapılacak bir işlem olmadığını, servisin onarıma başlamadan evvel bedellerin ödeneceğine veya ibra edildiğine dair belge talep edildiğini, davalı firmaya göre yetkili serviste yapılmayan bakımlarda kullanılan yağın araca uygun olmaması nedeniyle arızanın meydana geldiğini, belge alınmakta ısrar edilmesi üzerine aracın .... ünvanlı yetkili servise çekilip onarımlarının burada tamamlandığını, aracın turbosu ve komple motor bloğunun değiştirildiğini, .... ve tespit bilirkişisinin raporuna göre araçtaki arızanın turbo kaynaklı yağsızlıktan kaynaklandığının tespit
@@ -50,6 +54,8 @@ olmadığını, bilirkişi raporuna göre araçta meydana gelen arızanın turbo
 25.802,26-TL motor hasar bedeli ve 4.656,59-TL vites şanzıman bedeli olmak üzere toplam 31.958,85-TL nin 10.000,00-TL si bakımından taleple bağlı kalınarak dava tarihinden, 21.958,85-TL bakımından ise ıslah (değer arttırım) tarihi olan 12/02/2019 tarihinden itibaren, 3095 sayılı yasanın 2/2 maddesi uyarınca TCMB nin önceki yılın 31 Aralık gününde uyguladığı kısa vadeli avans işlemlerindeki faiz oranı üzerinden işleyecek faiziyle birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
 
 ## İstanbul BAM 9. HD 2021/2308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720995300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -94,6 +100,8 @@ Yukarıda açıklanan nedenlerle, davalı vekilinin istinaf başvurusunun 6100 S
 
 ## İstanbul BAM 9. HD 2021/1789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700803300)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -110,6 +118,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin isti
 
 ## İstanbul BAM 8. HD 2021/1356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689514400)
+
 Açılmış olan dava üzerine ilk derece mahkemesi tarafından yapılan yargılama neticesinde; kaza yapan aracın hususi araç olup, davacının hatır taşıması nedeniyle araçta bulunduğu, taşımanın karşılıksız olduğu bu sebeple bilirkişi raporunda belirlenen tazminattan %20 oranında hatır taşımacılığı indirimi yapılması gerektiği, davalının davacıya ödeme yaptığı tarih olan 18/03/2016 tarihinde temerrüde düştüğü, aracın hususi araç olması nedeniyle yasal faize hükmedilmesi gerektiği, tazminatta takdiri indirim yapılmış olması nedeniyle ıslah edilen miktara göre reddedilen kısım için davalı taraf lehine vekalet ücretine hükmedilemeyeceği ve yargılama giderlerinin de paylaştırılamayacağı görüşünden hareketle; -Davanın kısmen kabulü ve kısmen reddine, davacı için 96.051,68 TL tazminattan %20 oranında indirim yapılmak suretiyle bulunan 76.841,344 TL tazminatın, dava tarihi olarak 27/04/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı taraftan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiş, verilen karara karşı davacı vekili tarafından yasal süresi içerisinde istinaf yasa yoluna başvurulmuştur.
 Davacı vekilinin istinaf sebepleri; mahkeme tarafından yapılan yargılama ile resen %20 hatır taşıması indirimi yapılmasının usul ve yasaya aykırı olduğu, zira davalı sigorta şirketinin vermiş olduğu cevap dilekçesinde hatır taşıması indirimi yapılması talebinin bulunmadığı, bu durumun lehlerine kazanılmış hak oluşturduğu, davalı tarafından hatır taşıması indirimi talebi olmamasına ve ispat yükü kendisinde olan davalının hatır taşıması olgusunu ispatlayamamasına rağmen yerel mahkeme tarafından hatır taşıması indirimi yapılmasının usul ve yasaya aykırı olduğu, yine avans faizine hükmedilmemesinin de hatalı olduğu, hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazası nedeniyle maddi tazminat istemine ilişkindir.
 
@@ -118,6 +128,8 @@ Davacı vekilinin istinaf sebepleri; mahkeme tarafından yapılan yargılama ile
 HÜKÜM: Gerekçe uyarınca; 1-)İstanbul 9. Asliye Ticaret Mahkemesi'nin 11/12/2018 tarih ve 2016/458 E. 2018/903 K. sayılı kararına karşı davacı vekilinin istinaf isteminin yukarıda açıklanan sebeple HMK'nın 353/1/b-2. maddesi uyarınca KABULÜNE, diğer istinaf isteminin esastan reddine (HMK'nın 353/1-b/1.maddesi) a-Yatırılan karar ve ilam harcının istek halinde davacıya iadesine …
 
 ## İzmir BAM 11. HD 2021/1300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697406900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı sigorta şirketinin kaza başına araç hasar bedeli sorumluluk tutarının 33.000,00 TL olduğu ve hasar bedelinin 20.395,00 TL'nin ödendiği, bakiye 12.605,00 TL sorumluluk limiti kaldığı, 28.03.2018 tarihinde 12.802,37 TL ödeme yapılmakla davalının sigorta limitinin dolduğu, alınan bilirkişi raporunda toplam değer kaybı 8.185,12 TL olarak belirlendiği, davacı vekili bilirkişi tarafından belirlenen değer kaybı bedelinin kendilerine yapılan değer kaybı ödemesinden daha az olduğunu bildiği halde davasını ıslah ettiği dolayısıyla dava tarihinden sonra ödeme yapılmasına rağmen ve dava konusuz kaldığı halde davacının davasını ıslah etmesi nedeniyle davanın reddi gerektiği ancak başlangıçta davacının talep ettiği 100,00 TL'lik değer kaybı alacağı ile ilgili olarak davalının vekalet ücreti ve yargılama giderinden sorumlu tutulması icap ettiği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -134,6 +146,8 @@ Dava açıldıktan sonra yapılan ödemeyle dava konusuz kalmış, ödeme tarihi
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2021/988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670314200)
 
 Dava, trafik kazasından kaynaklanan hasar bedeli ve değer kaybı tazminatı istemine ilişkindir.
 

@@ -41,6 +41,8 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## Ankara BAM 26. HD 2022/1302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778397300)
+
 Davacı vekili dava dilekçesinde; 20/05/2016 tarihinde müvekkilinin sevk ve idaresindeki motosiklet ile davalı tarafından ZMMS ile sigortalı aracın çarpışması sonucunda yaralamalı ve maddi hasarlı trafik kazasının meydana geldiğini, bu kaza neticesinde müvekkilinin ağır yaralandığını, müvekkilinin kaza ile ilgili herhangi bir kusurunun olmadığını, davalı tarafından sigortalı aracın sürücüsünün asli kusurlu olduğunu, müvekkilinin kaza tarihinde 22 yaşında oluğunu ve engelli kaldığını, müvekkilinin zararlarından davalının sorumlu olduğunu ileri sürerek, fazlaya ilişkin haklarını saklı tutarak 900,00 TL iş göremezlik tazminatı, 100,00 TL bakıcı gideri olmak üzere 1.000,00 TL maddi tazminatın davalı sigorta şirketinden tahsiline karar verilmesini istemiştir.
 
 …
@@ -75,6 +77,8 @@ Trafik Bilirkişi ...’ün mahkememize sunmuş olduğu 12/12/2020 tarihli kusur
 
 ## İzmir BAM 20. HD 2022/1183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785961500)
+
 Davacı vekili dava dilekçesinde özetle; maliki davalı ... A.Ş, sürücüsü diğer davalı ... olan ... plakalı aracın davalı ...
 
 …
@@ -94,6 +98,8 @@ A.Ş lehine vekalet ücreti takdir edilmesinin yerinde bulunmasına göre, davac
 
 ## İstanbul BAM 9. HD 2022/1169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766281100)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -109,6 +115,8 @@ Hükme esas alınan Ege Üniversitesi Tıp Fakültesi Hastanesi'nce tanzim edile
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Bursa BAM 13. HD 2022/1164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809984300)
 
 Davalı Mapfre Genel Sigorta A.Ş vekili cevap dilekçesinde, müteveffanın içinde bulunduğu kazaya karışan ... plaka sayılı aracın müvekkili sigorta şirketine ZMMS poliçesi ile sigortalı olup kaza tarihi itibari ile şahıs başına azami 310.000,00 TL poliçe limiti ile sigortalı ... adına sigortalı bulunduğu, davacıların müracaatı üzerine hasar dosyası açılarak konu değerlendirildikten sonra davacıların banka hesabına 09/06/2016 tarihinde davacı ... için 20.158,14 TL, Nurdan ... için 35.636,63 TL olmak üzere toplam 55.794,77 TL tutarında tazminat ödemesi yapıldığı, yapılan bu hesaplamanın kabul edilerek 09/06/2016 tarihinde bizzat davacılara ödendiği ve müvekkili sigorta şirketinin bu tutarlardan ibra edildiği, müvekkili sigorta şirketinin başkaca bir ödeme yükümlülüğü kalmadığı, ancak mahkemece bu konuda inceleme ve hesaplama yapılacak olur ise maddi tazminat hesabından müvekkili sigorta şirketince yapılan ödemenin güncellenerek hesap edilecek maddi tazminat tutarından indirilmesi gereceği, müteveffanın destek olduğu anne ve babaya gelirlerinden ayrılabilecek payın en fazla % 10 olarak kabul edilebileceği, tazminat hesabının asgari ücret düzeyinden yapılması gerektiği, yine hatır
 taşıması sebebi ile % 25 oranında indirim yapılması gerektiği ve faizin dava tarihinden işletilmesi gerektiği poliçe teminat limitlerinin göz önünde bulundurulması gerektiğinden bahisle davanın reddine karar verilmesini talep ve beyan etmiştir.
@@ -128,6 +136,8 @@ Davacılar vekilinin istinaf talebinin KABULÜ ile Bursa 1. Asliye Ticaret Mahke
 
 ## Bursa BAM 13. HD 2022/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809982600)
+
 Davalı ... vekili cevap dilekçesinde, ... plakalı vasıtanın davalı ... şirketine 07.03.2019/2020 tarihleri arasında 73067882 sayılı Trafik Poliçesi ile sigortalı olduğunu, anılan poliçeye göre hasar tarihi itibarı ile maddi hasarlarda araç başına teminat 39.000,00.- TL ile sınırlı ise de 11/7/2017 tarih ve 30121 sayılı Resmi Gazetede yayımlanan Karayolları Trafik Kanunu Yönetmeliği değişikliğine göre sigorta şirketi tarafından ödenecek değer kaybı tutarı hiçbir surette maddi teminat limitinin %15’ini aşamayacağını, teminat dışı hallerden biri söz konusu ise talebin reddine karar verilmesi gerektiğini, kabul anlamına gelmemekle birlikte değer kaybı istemi ile talep edilen miktar da fahiş olduğunu, genel şartların ekinde değer kaybı hesabının eksper tarafından hangi kriterlere göre belirlenmesi gerektiği ifade edilmiş olup, tazminat hesabının buna göre yapılması gerektiğini, bu nedenlerle teminat dışında kalan istemin ve fahiş istemin reddi ile yargılama giderlerinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -143,6 +153,8 @@ Araçta kaza sebebiyle oluşacak değer kaybı, aracın kaza sonrası onarımın
 
 ## Bursa BAM 13. HD 2022/1136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809987900)
+
 Davalı ...vekili cevap dilekçesinde, öncelikle görülmekte olan dava zamanaşımına uğradığını, bu nedenle davanın zamanaşımı nedeniyle reddini, usule ilişkin olarak da huzurdaki davada arabuluculuk dava şartının yerine getirilmediğinin tespiti halinde davanın usulden reddini, esasa ilişkin olarak da müvekkil şirketin sorumluluğu sigortalısının kusuru ve poliçe limiti ile sınırlı olduğunu, kazaya karışan ... plakalı araç davalı şirket nezdinde 23/07/2018/2019 başlangıç ve bitiş tarihi ile ZMMS ile sigortalı olduğunu, davalı şirketin bu poliçedeki maddi zararlara ilişkin teminat limiti ise kaza tarihinden itibaren araç başına 36.000,00 TL olduğu, davacı tarafa 26/02/2019 tarihinde 2.950,47 TL değer kaybı tazminatı ödendiğini, yine 16/12/2018 tarihli kaza nedeniyle karşı yan aracında 5.830,60 TL hasar meydana geldiği ve hazar tazminatının tamamı ödenmek suretiyle zarar tazmin edildiğini, yapılan tüm bu ödemelerle birlikte davalı şirketin sorumlu olduğu teminat limiti 27.218,93 TL' ye düştüğünü, bu nedenle açılan davanın reddini talep etmişlerdir.
 
 …
@@ -156,6 +168,8 @@ Mahkemece, davanın kabulü ile 6.500,00 TL değer kaybı tazminatının davalı
 Araçta kaza sebebiyle oluşacak değer kaybı, aracın kaza sonrası onarımından sonraki değeri ile hasarsız değeri arasındaki farkı ifade eder (Yargıtay 17 HD 2016/966 E - 2016/5728 K sayılı ilam). Anayasa Mahkemesi'nin 09/10/2020 tarihli 2019/40 E.-2020/40 K. sayılı ilamıyla, 2918 sayılı KTK 90 maddesinin 1. cümlesindeki ''...ve bu kanun çerçevesinde hazırlanan genel şartlarda...' ibaresi ve 2. Cümlesindeki ''...ve genel şartlarda...'' ibaresi iptal edilip, yürürlüğü durdurulmuş olduğu, 7327 sayılı Kanun 18. Maddesi ile 09/06/2021 tarihinde, 2918 sayılı KTK 90/1 maddesi 1. Cümlesinden sonra eklenen ''a)Değer kaybı tazminatı, aracın; piyasa değeri, kullanılmışlık düzeyi, hasara uğrayan parçaları ile hasar tutarı dikkate alınarak'' ibaresi de göz önüne alındığında değer kaybının bu kriterlere göre hesaplanacağı,başka bir ifade ile aracın kaza öncesi rayiç değeri ile onarım sonrası rayiç değeri arasındaki fark, kaza sonucu oluşan değer kaybıdır.
 
 ## İzmir BAM 20. HD 2022/1131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789305100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket nezdinde ZMMS poliçesi ile sigortalı olan ... plaka sayılı aracın 03/12/2015 tarihinde dava dışı sürücü ... tarafından ehliyetsiz ve alkollü olarak sevk ve idare edilmekte iken %100 kusurlu olarak ... plakalı araca arkadan çarpması sonucunda ...'in vefat ettiğini, kazada vefat eden mirasçıları tarafından müvekkil şirkete yapılan destekten yoksun kalma tazminatı talepli başvuruya istinaden hasar dosyası açıldığını, 92.265,00-TL tazminatın 29/04/2016 tarihide poliçe limiti kapsamında destekten yoksun kalanlara ödendiğini, tazminat ödeyerek poliçeden kaynaklanan sorumluluğu yerine getiren müvekkilinin sigorta sözleşmesinin karşı akidi olan davalı sigortalısına rücu etme hakkına sahip olduğunu belirterek dava konusu aracın trafik kaydına ve davalının mal varlıklarına ihtiyati tedbir konulmasını, davalıya ödenen 92.265,00-TL'nin 29/04/2016 tarihinden itibaren işleyecek olan avans faizi ile birlikte hasiline yargılama giderleri ve vekalet ücretinin davalıya yükletilmesine karar verilmesini talep etmiştir.
 
@@ -196,6 +210,8 @@ Gerek 04.04.2017 tarihli kaza tespit tutanağı, gerekse 18.02.2019 tarihli bili
 Davalı ... ... AŞ. vekili istinaf başvurunun HMK.nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/1109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782665500)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

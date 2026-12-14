@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2024/1584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033407700)
+
 Bilirkişi makine mühendisi ..., makine mühendisi ..., makine mühendisi ... tarafından düzenlenen 15/07/2020 tarihli bilirkişi heyet raporunda; davaya konu aracın motorunun alttan gelen darbe sonucu önceden hasar almış olduğu, oluşan hasarın kullanımdan kaynaklandığı,alınan servis hizmetleri ile ilişkili olmadığı,aracın üretim kaynaklı ayıplı olmadığı,,davacı ...'a ait, ... şasi numaralı, ... marka, ... plakalı, hususi kamyonetin üretim kaynaklı ayıplı olmadığı, 17/08/2017 tarihinde motorunda meydana gelmiş arızanın kullanımdan kaynaklandığı, davalı taraftan alınan servis hizmetleri ile ilişkili olmadığı, kullanım kaynaklı meydana gelmiş arızada davacının garanti kapsamında bedelsiz onarım talebinde bulunamayacağı, hasarın aslına uygun biçimde makul onarım süresinin bir hafta olduğu, yetkili servis eliyle gerçekleştirilen onarım sonucunda aracın değer kaybına uğramayacağı ve 17/08/2017 tarihli motor arızasının onarımının ilgili tarihte yetkili servis eliyle 17.064,20 TL bedel karşılığında gerçekleştirilebileceği bildirilmiştir.
 Bilirkişi makine mühendisi ..., makine mühendisi ..., Makine mühendisi ... tarafından düzenlenen 10/12/2020 tarihli bilirkişi heyet raporunda ;davacı ...'a ait ... Marka ... plaka sayılı hususi kamyonet motorunun 22/06/2017 tarihinde meydana gelen ve motorun rektifiye olması ile onarılan arızanın 4. Biyel muylu yatağında yağlama zaafiyeti sonucu meydana geldiği, bu arızanın davalı ... İnş. San. Ve Tic. Ltd. Şti'nin yetkili servis olarak verdiği servis hizmetlerinden kaynaklanmadığı; davacının kullanımı sırasında motoru yağsız ve susuz kullandığı yönünde delil ve tespit olmadığı, bu nedenle sadece bir biyel muylu yatağındaki yağlama zaafiyetinin kullanım hatasına bağlanmasının mümkün olmadığı,aracın henüz garanti kapsamında olması sırasında, bir muylu yatağında meydana gelen yağsızlık sonucu oluşan hasardan garanti kapsamında üreticinin sorumlu olduğu,aracın garanti dışı olarak dava dışı ... Otomotiv-Yetkili ...
 
@@ -30,6 +32,8 @@ Bilirkişi makine mühendisi ..., makine mühendisi ..., makine mühendisi ..., 
 İş sayılı dosyası incelendiğinde ;Makine mühendisi tarafından düzenlenen rapor incelendiğinde; aracın alt tarafının tümseğe çarpması sonucu servise götürülen aracın ,motorun yağsız kaldığını, motorda yatak sarma olayının servis yetkililerince aracın iyice kontrol edilememesi sebebi ile gerçekleştiğini ,bu sebeple servis elemanlarının kusurlu olduğu bildirilmiştir.
 
 ## Ankara BAM 26. HD 2024/1547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101318300)
 
 Davacılar vekili, 10.10.2019 tarihinde davalının zorunlu mali sorumluluk sigortacısı olduğu ... plakalı aracın davacıya ait ... plakalı araca çarptığını, meydana gelen trafik kazası neticesinde, davacılara ait aracın hasarlandığını, davacılara ait ... plakalı araca arkadan çarpan sigortalı araç sürücüsü her ne kadar olay yerini terk etmiş ise de çarpmanın etkisi ile ... plakalı araçtan ayrılan araç plakasının kaza mahallinde kaldığını, bu hususun polis memurlarınca tutanak altına alındığını, araçta oluşan hasarın tespiti için bağımsız bir sigorta eksperinden alınan raporda davacılar zararının 7.052,59 TL olduğunun tespit edildiğini, bu zararın sigorta şirketi tarafından karşılanması gerektiğini, kaza nedeniyle aracın ikinci el piyasasında değer kaybedeceğini belirterek 3.000,00 TL değer kaybı tazminatı talep ettiğini, sigorta eksperine, yapılan KDV dahil 290,00 TL ekspertiz ücretinin sigorta şirketi tarafından karşılanması gerektiğini, bu nedenlerle fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik; 7.052,59 TL hasar bedeli , 3.000,00 TL değer kaybı ve 290,00 TL ekspertiz ücreti olmak üzere toplam 10.342,59 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -49,6 +53,8 @@ kazandırılması gerektiğinin bildirildiği, eksikliklerin tamamlanması sonra
 
 ## İstanbul BAM 8. HD 2024/1536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078257600)
+
 Davaya konu ... plakalı aracın 2015 model ...marka ... ... model olduğu, kaza tarihinde 81.369KM'de olduğu, aracın hasarlı ve onarım aşamasındaki resimleri incelendiğinde, aracın ön tamponu, motor kaputu, sol ön çamurluk, sol ön teker, sol ön şase ucu, sol sis lambası kısımlarından hasarlı olduğu, davacı tarafından dosyaya sunulan mütalanın kazadan 2 yıl sonra düzenlendiği ve kaza tarihindeki fiyatları dikkate almadığı görülerek bu uzman mütalaasına itibar edilmeyerek ve diğer hususlarda göz önünde bulundurularak, aracın onarımı için gerekli olan parçaların bedelinin 19.066,68 TL olacağı, işçilik bedelinin 2.105,00TL olacağı, KDV dahil toplam bedelin 24.982,58TL olacağına (bilirkişi raporunun 7 ve 8 sayfalarında ayrıntılı olarak yer verilen tabloda ifade edildiği üzere) kanaat edilmiş ve davalı tarafından 08/05/2018 tarihinde, davacıya yapılan 11.316,81TL hasar ödemesi de düşülmek suretiyle davacının, davalıdan 13.665,77TL hasar bedeli talep edebileceğine karar verilmiş ve talep edilen miktara her iki aracında ticari araç olması nedeniyle sigorta şirketinin ödeme yaptığı tarih olan 08/05/2018 tarihinden itibaren avans faizi uygulanmasına karar verilmiş ve aşağıdaki şekilde hüküm
 kurulmuştur." gerekçesiyle; davanın kabulüne karar verilmiştir.Karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; ıslah ile arttırılan tutar zamanaşımına uğradığı halde, bu hususun karar yerinde gözetilmemiş olmasının usul ve yasaya aykırı olduğu ve kabule göre de avans faizine hükmedilmesinin hatalı bulunduğu, hususlarına yöneliktir.Dava; trafik kazası neticesinde meydana gelen, araç hasarına dayanılarak açılmış, maddi tazminat isteğine ilişkindir.1-Dosya kapsamından, davalı sigorta şirketi nezdinde ... sigortalı bulunan, ... plaka sayılı aracın sebebiyet verdiği, 02/03/2018 günlü maddi hasarlı trafik kazasında, davacıya ait aracın hasarlandığı, davacı tarafça sigorta şirketine yapılan başvuru neticesinde kendisine 08/05/2018 tarihinde 11.316,81-TL hasar ödemesi yapıldığı, müteakip davacı tarafça kazada hasarlanan araçta oluşan gerçek hasar bedelinin 37.959,04-TL olduğunun, bağımsız ekspertiz raporu ile belirlendiğinden bahisle bu miktarın ödenmesi talebiyle davalı sigorta şirketine 21/02/2020 günlü ihtarname gönderildiği, bu ihtarnameden sonuç alınmaması üzerine de zorunlu arabuluculuğa başvurulduğu ve arabuluculuk başvurusunun
 anlaşmazlıkla sonuçlanması üzerine de, eldeki davanın açıldığı anlaşılmakta olup, açıklanan bu hususlarda taraflar arasında da herhangi bir uyuşmazlık bulunmamaktadır.
@@ -58,6 +64,8 @@ anlaşmazlıkla sonuçlanması üzerine de, eldeki davanın açıldığı anlaş
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1-İstanbul 18. Asliye Ticaret Mahkemesi'nin 29/12/2020 tarih ve 2020/269 Esas - 2020/736 Karar sayılı kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun yukarıda (2) sayılı bentte açıklanan KABULÜNE, öteki istinaf itirazlarının ise (1) sayılı bentte gösterilen sebeplerle REDDİNE, a-)İstinaf yasa yoluna başvuran davalı sigorta şirketi tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,c-)İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, d-)İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin ise takdiren üzerinde bırakılmasına, 2-)İstanbul 18. Asliye Ticaret Mahkemesi'nin 29/12/2020 tarih ve 2020/269 Esas - 2020/736 Karar sayılı kararının HMK.m. 353/1-b/2 hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2024/1450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096785300)
 
 Davacı vekili, 16.01.2021 tarihinde davalıların sürücüsü işleteni ve zorunlu mali mesuliyet sigortacı olduğu ... plakalı aracın geri manevra yaptığı sırada arkası ile davacıya ait ... plakalı araca çarpması ile davacının aracında 13.088,90 TL’lik hasar meydana geldiğini, davalı sigorta şirketine 23.03.2021 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla kısmi dava olarak şimdilik 500 TL değer kaybının 31.03.2021 temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -88,6 +96,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile; ilk derece mahkemesi karar�
 
 ## İzmir BAM 20. HD 2024/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071743000)
+
 Davacı vekili dava dilekçesinde özetle; 26.09.2020 tarihinde davalı sigorta şirketine sigortalı, davalı ...’nun adına kayıtlı, sevk ve idaresindeki, ... plakalı aracı ile ... plakalı aracın çarpışmasının etkisi ile, direksiyon hakimiyetini kaybederek, İzmir Çiğli Evka-5 Mahallesi 8925 Sokak’ta park halinde bulunan müvekkiline ait ... .../... marka-model araca çarpması ve bu çarpmanın etkisi ile müvekkilinin aracının yanında bulunan ağaca çarpması neticesi davacıya ait aracın ağır hasar gördüğünü, düzenlenen tutanakta davalı ...'nun asli ve tam kusurlu olduğunu kabul ve ikrar ettiğini, diğer davalı ...
 
 …
@@ -111,6 +121,8 @@ Davalı ... Sigorta A.Ş. vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 14/
 
 ## İstanbul BAM 12. HD 2024/1341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066559600)
+
 …
 
 : Dava, davacı tarafından nakliyat abonman sigorta poliçesi ile sigortalı iş makinesinin, taşıma sırasında meydana gelen trafik kazası sonucunda hasara uğraması nedeniyle oluşan zararın rücuen tazmini istemiyle başlatılan takibe vaki itirazın iptali istemine ilişkindir. Davaya konu taşıma güzergahının Türkiye sınırları içerisinde bulunması nedeniyle, somut uyuşmazlığın çözümüne 6102 sayılı TTK hükümleri esas alınacaktır. TTK'nın 1472. maddesi uyarınca; sigortacının, sigortalısının haklarına halefiyet hakkının gerçekleşebilmesi için sigortacının hukuken geçerli bir sigorta poliçesi teminatı kapsamında sigortacısına tazminat ödemiş olması ve sigortalının zarar sorumlusuna karşı dava hakkına sahip olması gerekir. Sigortacı; ancak, sigortalısının meydana gelen zarardan dolayı üçüncü kişilere karşı dava hakkı varsa bu hakka ödediği bedel oranında halef olacaktır.
@@ -127,6 +139,8 @@ Davacı emtia nakliyat sigortacısı tarafından ise muafiyet poliçesinde muafi
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul 10. Asliye Ticaret Mahkemesi'nin 2019/529 Esas - 2021/705 Karar sayılı 27/09/2021 tarihli kararının, HMK'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın kabulüne …
 
 ## Ankara BAM 35. HD 2024/1300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080041000)
 
 Davacılar vekili dava dilekçesinde; 09.12.2021 tarihinde davalı sigorta şirketine sigortalı ... plakalı araç sürücüsü ...'in tali yoldan ana yola çıkarken müvekkili ...'nun maliki olup sürücü ... idaresindeki ... plakalı araca kusurlu olarak çarparak müvekkiline ait aracın hasarlanmasına ve değer kaybına uğramasına neden olduğunu, müvekkiline ait araçta meydana gelen hasar ve değer kaybının tahsili için davalı sigorta şirketine başvuru yapıldığını ancak taraflarına herhangi bir ödemenin yapılmadığını belirtilerek, davalı sigorta şirketinden şimdilik 1.000,00 TL hasar bedeli ile 1.000,00 TL değer kaybının temerrüt tarihinden itibaren işleyecek ticari faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 

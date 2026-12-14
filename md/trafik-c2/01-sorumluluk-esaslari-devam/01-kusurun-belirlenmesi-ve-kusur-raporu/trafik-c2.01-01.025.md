@@ -81,6 +81,8 @@ B-))Kayseri 2. Asliye Ticaret Mahkemesi'nin 2025/956 Esas sayılı dosyası üze
 
 ## Sakarya BAM 3. HD 2026/1028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207033900)
+
 Davacı vekili dava dilekçesinde; 10.12.2018 tarihinde davalı ...'nın tam kusuru ile yaya olan müvekkili ...'ye çarptığını ve yaralanmasına neden olduğunu beyan ederek; 1.000,00 TL maddi ve 50.000,00 TL manevi tazminatın, davalı sigorta şirketi maddi tazminattan sorumlu olmak üzere müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... cevap dilekçesinde; kazada kusuru olmadığını, kimsenin kendi eylemine ve kendi kusuruna dayanarak bir hak elde edemeyeceğini, soruşturma dosyasında kovuşturmaya yer olmadığına dair karar verildiğini, dolayısıyla davanın reddine karar verilmesini talep etmiştir.

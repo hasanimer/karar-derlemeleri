@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2023/931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905064200)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın dava şartı olan gerekli başvuruyu yapmadığını, arabuluculuk dava şartı bulunmadığından davanın usulden reddi ile değer kaybı oluşmadığını, hasar bedelinin ödendiğini, kusurun davacıda olduğunu, faiz başlangıç talebinin yerinde olmadığını bildirerek, davanın usulden ve esastan reddine karar verilmesini talep ettiği görülmüştür.
 
 …
@@ -43,6 +45,8 @@ Davalı vekilinin İzmir 6. Asliye Ticaret Mahkemesi'nin 30/11/2020 tarihli 2019
 
 ## İstanbul BAM 8. HD 2023/805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896406600)
+
 Anayasa Mahkemesi'nin 2020/40 sayılı ilamının, Anayasa Mahkemesi kararlarının geriye yürümeyeceği ilkesi uyarınca eldeki davaya uygulanamayacağı, tazminat hesabının 01/06/2015 tarihinde yürürlüğe giren genel şartlara göre TRH 2010 yaşam tablosu uygulanılarak ve 1,8 teknik faiz uygulanmak suretiyle maluliyet raporunun geçerli yönetmelik hükümleri dikkate alınarak düzenlenmediği ve hükme esas alınamayacağı, davacının hastanede yattığı 5,03 aylık süre boyunca bakımının hastane personeli tarafından yapılması nedeniyle bakıcıya ihtiyacı olmadığı ve yanında refakatçi bulunması durumunda masrafların SGK tarafından karşılandığı, geçici iş göremezlik ve bu döneme ait bakıcı gideri zararlarının teminat kapsamında bulunmadığı, zararın haksız fiilden kaynaklanması nedeniyle avans faiz işletilmesinin hatalı olduğu hususlarına ilişkindir. Dava, trafik kazasından kaynaklı cismani zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 Maluliyete ilişkin alınacak raporların 11/10/2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik, 01/09/2013 tarihinden sonra Maluliyet Tespiti İşlemleri Yönetmelik, 01/06/2015 tarihi ile 20/02/2019 tarihleri arasında Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik, 20/02/2019 tarihinden sonra da Erişkinler İçin Engellilik Değerlendirilmesi Hakkındaki Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir. Somut olayda; kazanın 25.04.2017 tarihinde meydana geldiği anlaşılmakla davacının iş göremezlik oran ve süresinin kaza tarihi itibariyle yürürlükte olan Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre belirlenmesi gerekmesine rağmen Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik hükümlerine göre düzenlenen ATK 2. Adli Tıp İhtisas Kurulu raporu dikkate alınarak yazılı şekilde karar verilmesi isabetli değildir.
 
@@ -51,6 +55,8 @@ Maluliyete ilişkin alınacak raporların 11/10/2008 tarihinden önce Sosyal Sig
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı ... Sigorta A.Ş vekili ve davalı ... San. ve Tic. Ltd. Şti. vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1 a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2023/735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894933700)
 
 Davalı vekili cevap dilekçesinde özetle; davanın konusunun davalının kardeşi ...'a hatır için verdiği aracı sevk ve idare ederken kendi kusuru ile yaptığı kaza sonrası, gittiği hastanede tedaviyi kabul etmemesi ve 15 dakika sonra geçirdiği kalp krizi nedeniyle vefat etmesine istinaden, destekten yoksun kalanların sigorta poliçesinin tarafı ve huzurdaki davacı sigorta şirketinden dava yolu ile tahsil ettikleri bedelin, sürücünün alkollü olması nedeniyle tarafımızdan rücuen tahsiline ilişkin olduğunu, öncelikle kazanın gerçekten alkolün etkisi neticesi gerçekleştiğini, keza teminat dışı kalan halin sabit olduğunu bir an için kabul etsek dahi davacı sigorta şirketinin dönem itibariyle sorumlu olduğunu bildiği, tazminatı ödemeyerek talebi dava konusu ettirmesi neticesinde oluşan yargılama giderleri, vekalet ücretleri ve faizden tarafımızın sorumlu tutulması hakkaniyete sığmadığını, sigorta şirketlerinin para politikaları gereği, satın aldığı riskin gerçekleşmesi halinde ödemesi gereken tazminatları ödemeyerek topladıkları primleri yasal faiz üzerindeki oranlarla nemalandırarak ödemeden kaçındıkları herkesin bildiğini, sigorta şirketinin üst bentte bahsettikleri yargılama giderleri ve
 faiz dışındaki bedel için dahi tarafımıza rücu hakkını kullanabilmesinin ön şartı, kazanın sırf alkolün etkisiyle meydana geldiğini, kazada başka unsurların etkisinin olmadığını ispatı olduğunu, sırf kaza sonrası yapılan otopside sürücünün kanında 0.50 promil üzerinde alkol tespit edilmesi sigorta şirketine rücu hakkı vermediğini, sürücünün kanında yasal sınırın üzerinde alkol bulunması sigortacıya rücu hakkı vermemekte kazanın başka hiçbir etken olmasızın sadece ve sadece alkolün etkisiyle gerçekleşmiş olması gerektiğini, kaza mahallinde beton şirketinin olmasının da beton şirketlerinin etrafa yaydığı toz açısından yolun durumunu ayrıca kötüleştiren bir etken olduğunu, kazanın meydana geldiği yer, ilimizde kötü bir şöhrete sahip olup aynı yerde bir çok kaza meydana geldiğinden Kocaeli Büyükşehir Belediyesi mevcut köprüyü yıkarak ve yerine daha geniş bir köprü yaparak 02/09/2011 tarihinde hizmete açtığını, beraber kaza ile olay arasında illiyet bağı bulunmadığını, müteveffanın davalının kardeşi olup kazada aldığı yaralar neticesi ölmediğini, kazada tek zarar gören ... ise ve illiyet bağı da mevcut ise bu kazada zamanaşımı süresi 2 yıl olacağını belirterek, haksız açılan davanın
@@ -69,6 +75,8 @@ Asliye Ticaret Mahkemesi’nin 2016/610 E 2018/773 K sayılı dosyasındaki dava
 İcra Dairesi 2019/1513 E sayılı dosyasına 21.02.2019 tarihinde 106.370,63-TL ödenmesinin davalıyı ilgilendiren bir husus olmadığı, ilam gereği başlatılan takip miktarı dışında kalan kısımdan davalının sorumlu tutulmasının hatalı olacağı, davalının takip toplamı 91.536,64-TL den sorumlu olacağı kanaatine varılarak( İstanbul Bölge Adliye Mahkemesi 10.06.2021 tarihli 2019/1000 E, 2021/960 K sayılı ilamı), davacının zarar gören üçüncü kişilere Ankara 9.
 
 ## Ankara BAM 26. HD 2023/589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947889700)
 
 Davacı vekili; 30.03.2016 tarihinde davacı ...’nün kızı ...’nün sevk ve idaresindeki ... plakalı araç ile yaptığı kaza sonucunda vefat ettiğini ve aracın 01.06.2015 tarihli poliçe ile davalı Şirkete zorunlu mali sorumluluk sigortası ile sigortalı olduğunu, ...’nün annesi ... ve kardeşi ...’ye maddi ve manevi desteği bulunduğunu, yaşanan bu olay nedeniyle davacıların destekten yoksun kaldığını, davalı Şirkete 26.05.2016 tarihinde müracaatta bulunulduğunu ve talebin reddedildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla davacı ... için 5.000,00 TL, davacı ... için 5.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faizi ile tahsiline karar verilmesini istemiş, yargılama sırasında ... yönünden talebini 51.172,47 TL’ye artırmıştır.
 
@@ -106,6 +114,8 @@ gören üçüncü kişi olması nedeniyle zarar bedelinin olay tarihinde yürür
 
 ## İstanbul BAM 8. HD 2023/498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878515000)
+
 ZKTMS sigortası genel şartları A.5.b maddesi gereği yolcu bileti bulunmayan kişilerin taleplerinin teminat kapsamı dışında olduğunu, davacının, sigortalı araç sürücüsünün akrabası olduğu ve hostes koltuğunda seyahat ettiği, zarardan sorumluluğun ZMM sigortacısına ait olduğu, zararın teminat kapsamı dışında olduğuna ilişkin beyanları mahkemece savunmanın genişletilmesi olarak kabul edilerek dikkate alınmamış ise de yasal mevzuatın uygulanmasının kamu düzeninden olduğu ve resen dikkate alınması gerektiği hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir. Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası, 4925 sayılı Karayolu Taşıma Kanunu’nun “Sorumluluk ve Sigorta” başlıklı bölümünde düzenlenmiş olup; Kanunun 17. maddesinde: “Şehirlerarası ve Uluslararası yolcu taşımacıları, duraklamalar dahil olmak üzere kalkış noktasından, varış noktasına kadar geçecek süre içinde meydana gelecek bir kaza nedeniyle yolcunun ölümü, yaralanması ya da eşyanın zarara uğramasından dolayı sorumludurlar” açıklaması yapıldıktan sonra, 18. maddesinde:
 “Taşımacılar, yolcuya gelebilecek bedeni zararlar için bu Kanunun 17. maddesinden doğan sorumluluklarını sigorta ettirmek zorundadırlar” denilmiştir. 4925 sayılı Karayolu Taşıma Kanunu ile Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası Genel Şartları hükümlerine göre, taşımacının sorumluluktan kurtulabildiği durumlarda, onun yolculara karşı sorumluluğunu üstlenmiş olan sigortacı da sorumluluktan kurtulmuş olacaktır. Yani sorumluluk sigortalarında (Trafik Sigortasında ve Taşımacılık Sigortasında) sigortacı, sigorta ettirenin (taşımacının-işletenin) hukuki sorumluluğunu üstlenmiş bulunduğundan, sürücü kusursuz ise, sigortacı tazminat ödemez. Kaza tarihi itibariyle yürürlükte bulunan Karayolu Taşımacılık Kanunu'nun 36/5.maddesinde "Yolcular için ayrılmış ve numaralandırılmış olan oturma yerlerinin dışında yolcu taşınamaz" düzenlemesine ve yine 37/5.maddesinde de aynı şekilde "Yolcular için ayrılmış oturma yerlerinin dışında yolcu taşınamaz" düzenlemesine yer verilmiştir.
 
@@ -114,6 +124,8 @@ ZKTMS sigortası genel şartları A.5.b maddesi gereği yolcu bileti bulunmayan 
 GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca,1/Davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882317500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 26.01.2014 tarihinde davalının sigortalısı olduğu aracın içerisinde yolcu olarak bulunduğu sırada geçirdiği kaza neticesinde yaralandığını, geçici ve sürekli iş göremezliğe uğradığını belirterek fazlaya ilişkin haklarını saklı tutarak 500,00 TL geçici, 500,00 TL sürekli iş göremezlik olmak üzere 1.000,00 TL'nin dava tarihinden itibaren ticari faiziyle tahsiline karar verilmesini istemiş, ıslah dilekçesi ile 92,323,65TL sürekli işgöremezlik ve 7.788,12TL geçici işgöremezlik tazminatı talep etmiştir.
 
@@ -130,6 +142,8 @@ Kaza tarihi 2014 yılında yürürlükte bulunan ZMMS Genel Şartları’nın te
 ZMMS Genel Şartları’nın A.6-h maddesinde; çalınan veya gasp edilen araçların sebep oldukları ve Karayolları Trafik Kanununa göre sigortalının sorumlu olmadığı zararların, aracın çalındığını veya gasp edildiğini bilerek binen kişilerin zarara uğramaları nedeniyle ileri sürülecek talepler ile çalan ve gasp eden kişilerin taleplerinin teminat dışında kaldığı düzenlenmiştir.
 
 ## Ankara BAM 35. HD 2023/432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883532800)
 
 Davacı vekili dava dilekçesinde; 19/06/2016 tarihinde davalı tarafından ZMMS ile sigortalı araç ile karşı istikametten gelmekte olan müvekkili ...'in idaresindeki aracın çarpışması sonucu çift taraflı yaralamalı trafik kazası meydana geldiğini, kazanın meydana gelmesinde davalı tarafından sigortalı aracın kusurlu olduğunu, davacının Antalya Atatürk Devlet Hastanesi'nin 01/06/2017 tarih ve ... sayılı engelli sağlık kurulu raporu ile özür oranının %13 olarak tespit edildiğini, davacının özür oranının daha yüksek olduğunu, davalı sigorta şirketine tazminat talebiyle başvurulduğunu ancak sigorta şirketi tarafından yasal süre içerisinde ödeme yapılmadığını ileri sürerek, fazlaya ilişkin haklarını saklı tutarak geçici ve kalıcı iş gücü kaybı için 200,00 TL'nin kaza tarihinden itibaren avans faizi ile birlikte davalıdan tahsilini istemiştir.
 
@@ -171,6 +185,8 @@ Genel Şartlar A.6. maddesinin (c) bendinde “İlgililerin, sigortalının soru
 Bu itibarla, 2918 Sayılı Yasanın 91. maddesinde işletenin 85/1 maddesi kapsamında oluşan sorumluluğu yönünden ZMSS yaptırmasına ilişkin zorunluluk bulunması, 2918 Sayılı Yasanın 85/1 maddesi kapsamını dışındaki zararlar yönünden ise kanunda ZMSS yaptırılmasına ilişkin emredici hüküm bulunmamasına göre, işletenin sorumluluğunda olmayan zararların sigorta teminatı kapsamında olmayacağıda genel şartlar ile belirlenebilir. Bu nedenle Genel Şartlar'da işletenin sorumluluğu kapsamında olmayan hususun, teminat kapsamı dışında olduğunun belirtilmesi ve bu hususta sigortanın teminat sağlamamış olması, sigorta yapılması zorunlu olan zararları ve sorumlulukları daraltmadığından kanuna aykırı olmadığından, Genel Şartlar'da açıkça belirtilen ve bu nedenle poliçe kapsamında olmayan hususlarda sigortanın sorumluluğuna gidilemeyeceğinden, mahkemece davanın reddine karar verilmesi gerekirken kabul kararı yanlıştır.davalının istinafı yerindedir.Davalının istinaf talebinin kabulüne karar verilerek tazminata hükmedilmesi usul ve yasaya aykırıdır. (YARGITAY Hukuk Genel Kurulu 2020/(17)4-191 E, 2021/514 K, Yargıtay 17. Hukuk Dairesi 2019/3490 E. 2020/4957 K.)
 
 ## Ankara BAM 35. HD 2023/387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882308400)
 
 Davacı vekili dava dilekçesinde; 31/12/2016 tarihinde, davalı tarafından ZMMS ile sigortalı aracın, müvekkilinin sevk ve idaresindeki motosikletin sağ yan kısımlarına çarpması neticesinde yaralamalı ve maddi hasarlı trafik kazasının meydana geldiğini, müvekkilinin vücudunun çeşitli yerlerinde çok sayıda kırık olduğunu, ağır yaralandığını, geçici ve kalıcı iş göremezlik olduğunu ve bakıcı ihtiyacı doğduğunu sigorta şirketine müracaat etmesine rağmen ödeme yapılmadığını, zararlarından davalının sorumlu olduğunu ileri sürerek, fazlaya ilişkin haklarını saklı tutarak sürekli iş göremezlik tazminatı olarak 2.500,00-TL, geçici iş göremezlik tazminatı olarak 1.000,00-TL, bakıcı gideri olarak 500,00-TL olmak üzere toplam 4.000,00-TL'nin kaza tarihi olan 31/12/2016 tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

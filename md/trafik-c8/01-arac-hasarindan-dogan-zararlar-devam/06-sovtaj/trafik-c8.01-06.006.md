@@ -45,6 +45,8 @@ Antalya 3. Asliye Ticaret Mahkemesi'nin ... Esas - ... Karar sayılı, 25/11/202
 
 ## İzmir BAM 11. HD 2026/334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196396900)
+
 Davacı vekili 24/05/2023 tarihli bedel arttırım dilekçesinde dava dilekçesinde talep edilen 3.000,00 TL'nin ZMMS poliçesi kapsamında 2.990,00 TL'sinin bakiye hasar bedeli, 10,00 TL'sinin değer kaybı bedeli; İMMS poliçesi kapsamında talep edilen 100,00 TL'nin ise 90,00 TL'sinin bakiye hasar bedeli ve 10,00 TL'sinin değer kaybı istemine ilişkin olduğunu belirterek 2.990,00 TL bakiye hasar bedelinin ZMMS poliçesi kapsamında, ZMMS poliçesi teminat limitini aşan 47.000,00 TL bakiye zararın İMMS poliçesi kapsamında davalı ... A.Ş.'den temerrüt tarihlerinden itibaren işleyecek ticari temerrüt(avans) faizi ile tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -71,6 +73,8 @@ Davalı ... Sigorta A.Ş. vekilinin ve davalılar ... ve ... vekilinin ilk derec
 
 ## Sakarya BAM 3. HD 2025/2131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181708700)
+
 Davalı Türkiye Sigorta vekili cevap dilekçesinde; yetkili mahkemenin Istanbul mahkemeleri olduğunu, poliçede azami teminat limitinin yazılı olmasının bu miktarın mutlak surette ödeneceği anlamına gelmediğini, halef olarak sorumlu tutulan sigortacının ancak gerçek zararı teminat limiti ile sınırlı olduğunu, zararın tespiti için uzman görüşü gerektiğini, davalı sigorta şirketine başvuru yapılmadığını, davanın açılmasına davalının sebebiyet vermediğini, bedeni zarara ilişkin olarak iddia edilen sakat kalma yaralanma arasında nedenselliğin olup olmadığının tespitinin önemli olduğunu, sağlık hizmeti bedellerinin SGK tarafından karşılandığını, ekspertiz ücreti talebini de kabul etmediklerini beyan ederek davanın reddini talep etmiştir.
 
 …
@@ -82,6 +86,8 @@ Dava, trafik kazası sonucu meydana gelen araç değer kaybı ve hasar bedeli is
 Hükme esas alınan zarar hesabına yönelik bilirkişi raporunda, dosya kapsamına sunulan kaza sonrası resimlere ve taraflarca sunulan diğer belgelere göre davacının aracının tamiri ekonomik bulunmadığından pert/totale ayrılması gerektiği kanaatine varılmıştır.Bilirkişi raporunda aracın pert/total kabulü ile aracın kaza sonrası hasarlı satış değerinin (sovtaj) kaza tarihindeki ikinci el rayiç değerinden düşülerek davacının gerçek zararının hesaplanması yöntemi ile raporda belirlenen aracın rayiç değeri ile sovtaj değerinin piyasa koşullarına uygun bulunduğundan ,ayrıca davacının KTK 97. Maddesi gereğince davalı sigorta şirketine davadan önce başvuru yaptığından davalı vekilinin anılan yönlere değinen istinaf itirazlarının da reddi gerekmiştir.
 
 ## Ankara BAM 21. HD 2025/1793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190655400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili adına kayıtlı ... plakalı çekici ve ... plakalı römork'un davalı sigorta şirketince sigortalı olduğunu ve 13/03/2022 tarihinde tek taraflı maddi hasarlı trafik kazası sebebi ile hasarlandığını, kaza tespit tutanağında KTK 52/1-a tali kusur ihlali nedeni ile gerçekleştiğini, davalı sigorta şirketince çekici ve dorse için hasar dosyası açıldığını, hasar bedelleri yönünden ödeme yapılmadığını, kdv dahil ve iskontosuz hesaplama yapılmak üzere hasar bedelinin tazminini talep ettiklerini, davalı sigorta şirketinin 28/04/2022 tarihinde temerrüde düştüğünü, arabuluculuk sürecinde anlaşma sağlanamadığını iddia ederek fazlaya ilişkin hakları saklı kalmak kaydı ile ... plaka sayılı römorka ilişkin olarak 270.000,00 TL, ... plaka sayılı çekiciye ilişkin olarak 50.000,00 TL olmak üzere toplam 320.000,00-TL 'nin temerrüt tarihi olan 28/04/2022 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 
@@ -107,6 +113,8 @@ Ankara 1. Asliye Ticaret Mahkemesi'nin 19/02/2024 tarih 2023/106 Esas 2024/90 Ka
 
 ## İzmir BAM 11. HD 2025/1785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182367000)
+
 Davalı vekili, istinafa cevap dilekçesi ile davacının istinaf dilekçesinin reddini talep etmiştir.
 
 …
@@ -126,6 +134,8 @@ Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## Erzurum BAM 3. HD 2025/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187130500)
+
 Davalı vekili cevap dilekçesinde özetle; davanın zamanaşımına uğradığını, zamanaşımı nedeniyle davanın reddi gerektiğini, davacıya ait aracın davaya konu kazadan daha öncesinde bir kazaya karışıp karışmadığının ve aynı bölgeye hasar alıp almadığının tespiti gerektiğini, davacıya ait aracın aynı yerde birden fazla hasarın olması, araç geçmişinde 3 ve daha fazla hasar olması halinde değer kaybının oluşmayacağı için belirtilen hususların tespiti gerektiğini, sigortalı aracın kazanın oluşumunda kusurunun bulunmadığını, ret talebinin kabul edilmemesi halinde kabul anlamına gelmemek kaydıyla davaya konu talepler yönünden bilirkişi incelemesi, kusur raporu ile bakiye teminat limiti gözetilerek hüküm kurulması gerektiğini, davanın kabulü halinde dava tarihinden itibaren yasal faize hükmedilmesini, yargılama giderleri, vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
 …
@@ -144,6 +154,8 @@ Dosyadaki belgeler, kararın dayandığı deliller, duruşma sürecini yansıtan
 
 ## İzmir BAM 11. HD 2025/1596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180686700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, sigorta poliçesinde yer alan kiralık araç bildirme klozunda 1774 sayılı yasanın ilgili maddeleri gereğince, araç kiralama faaliyetlerinin kolluk kuvvetlerine bildirme zorunluluğunun bulunduğu, ancak aracı kiralayan kişinin kolluk kuvvetlerine bildirilmediği, bu haliyle kira süresince ilgili poliçe teminatının geçersiz olduğu, bu haliyle sigortanın kaza sebebiyle oluşan zarardan dolayı poliçeden kaynaklı olarak sorumluluğunun bulunmadığı, davalı tarafın ilgili kira sözleşmesinden meydana gelecek zarardan sorumluluğunun bulunmadığına ilişkin hüküm olduğunu, buna güvenerek aracı kiraladığını, kimlik bildirmemeden kaynaklı olarak sorumluluğun davacıda olduğunu, bu yönüyle kendisine bir sorumluluk yüklenemeyeceğini beyan ettiği, davacı taraftan kira sözleşmesinin istendiği ancak kesin süre içerisinde sunmadığı, bu yönüyle davacı tarafın davalının beyanlarının aksini ispat edemediği, kimlik bildirmemeden dolayı zararın poliçe kapsamı dışına çıkmasında davacı tarafın kusurlu ve sorumlu olduğu, davalının bu konuda bir ihmalinin bulunmadığı anlaşılmakla davanın reddine karar verilmiştir.
 
 …
@@ -161,6 +173,8 @@ konusu olaydaki gibi orandan hasar miktarına göre aracın pert olarak kabul ed
 
 ## İstanbul BAM 13. HD 2025/1554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173509400)
+
 Dr. ... tarafından tanzim edilerek dosyaya sunulan kök bilirkişi raporunda incelenmesinde özetle;
 "...sigortalı kiraz emtiasında meydana gelen hasarın , nakliye aracının trafik kazası yapması neticesiyle meydana geldiği, ekspertiz raporunda yer alan fotoğraflardan görüldüğü üzere kirazların plastik kasalar içine yerleştirildiği, kasaların üst üste istiflendiği, kasaların yeterli derecede sabitlenmemesinden dolayı çarpanın etkisiyle sarsıldığı, özellikle üstlerde bulunan kasaların yerlerinden oynadığı , alttaki kasalarda olan kirazların ise kirazın yumuşak , kolayca ezilebilecek bir meyve olmasından dolayı hasarlandığı, ekspertiz raporunun 5684 sayılı Sigortacılık Kanunu gereğince bağımsız eksperler tarafından düzenlendiği, bağımsız eksperlere itibar edilmesi gerektiği, ekspertiz raporuna göre toplam 10.000 kg hasara konu kiraz cinsi emtianın 8.080 kg'nın kaza mahallinde zayi olduğu, kurtarılabilen 1.920,00 kg malın sovtaj olarak değerlendirildiğinin belirtildiği görüşüne katılındığı, bu durumda davalıların sovtaj değeri düşüldükten sonra hasarlanan emtianın değeri olan 32.236 TL'den sorumlu oldukları, bu miktara 16.07.2014 tarihinden itibaren avans faizinin işletilmesi gerektiği...." şeklinde tespitler yapılmış, davalı yanca kök rapora itiraz edilmesi sonucu, kök rapora olan
 itirazlarının değerlendirilmesi amacıyla bilirkişi heyetinden ek rapor alınmasına karar verilmiş, bilirkişi heyeti tarafından tanzim edilerek mahkememize ibraz edilen 1. Ek raporun incelenmesinde özetle; "Hasarın hem taşıyıcının azami dikkat yükümlülüğünü yerine getirmeyerek 8/8 suçlu bulunduğu trafik kazasına sebebiyet vermesinden, hem de gönderenin gönderiyi doğru sabitlememesinden kaynaklandığı, toplam 10.000 kg. Kiraz emtiasının 35.000,00 TL tutarındaki müstahsil makbuzunun dava dosyasında yer aldığı, sigortalı ...'ın ... Sigorta A.Ş. Nezdinde 07/06/2014 başlangıç, ... poliçe nolu Nakliyat Emtea Sigorta Poliçesi ile sigorta poliçesi ile 10.000 kg. Kiraz emtiasını 35.000,00 TL bedelle sigortalattığı, dava dosyasında yer alan müstahsil makbuzları ile örtüştüğü" şeklinde görüş ve kanaat bildirildiği, 1. Ek rapora yapılan davalı itirazlarının değerlendirilmesi sonucu, bilirkişi heyetinden 2.
@@ -170,6 +184,8 @@ itirazlarının değerlendirilmesi amacıyla bilirkişi heyetinden ek rapor alı
 Davalı ... vekilinin istinaf başvurusu konusuz kaldığından karar verilmesine yer olmadığına,2-Davacının istinaf başvurusunun KABULÜ İLE, İstanbul 8. Asliye Ticaret Mahkemesi'nin 14/09/2020 tarih ve 2014/1216 Esas 2020/385 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/1533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173471300)
 
 Dava, maddi hasarlı trafik kazası nedeniyle tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -186,10 +202,14 @@ Davalı ... .... ve ... Geliştirme Merkezi Tur. Gıda İnş. ve Tic. Ltd. Şti.
 
 ## İstanbul BAM 8. HD 2025/1357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174254700)
+
 Zira aslolan araç zarar bedelinin tamamen karşılanmasıdır. Bu nedenle sigortalıdan seçimlik hakkının sorulması, aracın hurdasının kimde bırakılacağı hususunun sigortalının tercihine göre belirlenmesi, aracın hurdasının sigortacıya bırakılması yönünde tercihte bulunulması halinde sigortalının Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.2.2.3. maddesi gereğince Karayolları Trafik Yönetmeliğinin kendisine yüklediği yükümlülükleri yerine getirmesi gerekir.Somut olaya bakıldığında; davacı vekili aracın hurdasının davalı ... şirketine verilmesini talep ederek maddi tazminat talebinde bulunmuş, hükme esas alınan bilirkişi raporunda aracın tamirinin ekonomik olmadığı, hurdaya ayrılmasının uygun olduğu belirtilmiştir. Yukarıda anlatılanlar ışığında bakıldığında, davacı taraf aracın hurdasını/sovtajını açıkça kabul etmedikçe hurdanın davacıda kalacağının kabulü ile karar verilmesi doğru görülmemiştir.
 Buna göre aracın hurdasının davalı ... şirketinde kalacağı gözetilerek karar verilmek üzere de hükmün bozulmasına karar vermek gerekmiştir.Davalı ... şirketinin tazminat hesabına yönelik temyiz itirazının incelenmesinde,4.Davacı ... vekili, davacının meydana gelen kaza nedeni ile malul kaldığını açıklayıp iş göremezlik talebinde bulunmuştur. Mahkemece tazminat hesabına yönelik olarak alınan raporda davacının gelirinin rapor tarihindeki asgari ücrete oranı esas alınarak tazminat hesabı yapılmış, mahkemece de anılan rapor hükme esas alınarak karar verilmiştir. Varılan sonuç dosya kapsamına uygun düşmemektedir.818 sayılı BK'nın 46 ncı maddesi, çalışma gücünün azalmasından ya da yitirilmesinden doğan zararları, haksız fiil sorumluluğu kapsamında tazmini gereken zararlar arasında düzenlemiştir. Davacı taraf da bu düzenleme gereği, davaya konu kazadaki yaralanması sebebiyle bilirkişi raporu doğrultusunda zararın tamamını talep etmiştir.
 
 ## İstanbul BAM 40. HD 2025/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171937300)
 
 Davacı vekili dava dilekçesinde özetle; davalıların zorunlu mali sorumluluk (ZMS) sigortacısı ve sürücüsü olduğu ... plakalı aracın 28/04/2019 günü davacıya ait yabancı plakalı (...) araca çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, Almanya'da ikamet eden davacının ziyaret için Türkiye'de bulunduğunu, kaza sonrası alınan ekspertiz raporuna göre müvekilinin uğradığı zararın 14.489 Euro olduğunu, yargılama giderlerinden olan ekspertiz giderinin ise 2.008,96 Euro olduğunu belirterek müvekkilinin maddi zararının 14.489 Euro olduğunun tespitine ve davalılardan müştereken ve müteselsilen aynen tahsiline, aynen tahsilinin mümkün olmaması halinde fiili ödeme günündeki Merkez Bankası döviz satış kuru üzerinden hesaplanacak Türk Lirası karşılığı olarak tazminine, davalı sigorta şirketi açısından temerrüt tarihi olan 02/08/2019 tarihinden itibaren, davalı sürücü açısından kaza tarihinden itibaren 3095 sayılı Kanunun 4/a maddesi uyarınca faiz işletilmesine karar verilmesini talep etmiştir.Davalı ... vekili cevap dilekçesinde davanın reddini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900480500)
+
 Davacılar vekili dava dilekçesinde;
 13/07/2018 günü tarihinde davacının içinde yolcu olarak bulunduğu ve sürücüsü davacının halası ... olan aracın seyri sırasında sürücü davalı ... yönetiminde, davalı ... adına kayıtlı, davalı sigorta şirketi tarafından ZMMS poliçesiyle sigortalı araçla çarpışması sonucu meydana gelen kazada davacının yaralandığını, belirterek davacının belgesiz tedavi masrafları, iş göremezlik ve bakım tazminatı ve kaza nedeniyle mahrum kaldığı fazla çalışma kazancı için şimdilik 100,00 TL ((50 TL si belgesiz tedavi gideri, 20 TL si sürekli işgöremezlik, 20 TL si geçici işgöremezlik ve 10 TL'si bakıcı giderine ilişkin olmak kaydıyla) maddi tazminatın davalılardan (davalı sigorta şirketi temerrüt tarihinden poliçe limiti ile sorumlu olmak kaydıyla) müteselsilen tahsiline, 10.000,00 TL manevi tazminatın davalı gerçek kişilerden olay tarihinden itibaren işleyecek yasal faizi ile birlikte müteselsilen tahsiline karar verilmesini talep etmiş, 29.12.2020 tarihli ıslah dilekçesi ile geçici bakım giderine ilişkin talebini 1.603,12 TL, geçici işgöremezlik tazminatı talebini 13.475,28 TL, belgesiz tedavi giderleri ve ulaşım giderine ilişkin talebini 554,00 TL olarak artırmıştır.
 
@@ -47,6 +49,8 @@ alınmasıyla yazılı şekilde karar verildiği anlaşılmıştır.
 Davalılar ... ve ... vekilinin istinaf başvurularının ayrı ayrı KABULÜ ile; Ankara 8. Asliye Ticaret Mahkemesi tarafından verilen 04/03/2021 tarihli 2019/205 Esas - 2021/134 Karar sayılı kararının, HMK’nın 353/1-a-6.maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890774400)
 
 Davacı vekili dava dilekçesinde; 01/12/2015 tarihinde davacının içinde yolcu olarak bulunduğu ve dava dışı sürücü ...’un sevk ve idaresinde olan aracın seyir halinde olduğu sırada sürücünün direksiyon hakimiyetini kaybetmesi sonucunda trafik kazasının meydana geldiğini, dava konusu trafik kazasında davacının ağır yaralandığını, geçici ve kalıcı iş göremezliğe maruz kaldığını, bununla birlikte sürekli bakım ihtiyacı ve dolayısıyla bakıcı gideri ihtiyacının doğduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere 2.000,00 TL. bakıcı gideri tazminatının kaza tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini 290.000,00 TL olarak artırmıştır.
 
@@ -85,6 +89,8 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## Ankara BAM 35. HD 2023/635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898193100)
+
 Davacı vekili dava dilekçesinde;
 28.12.2015 tarihinde davalı sigorta şirketi tarafından ZMM sigorta poliçesi düzenlenen araç sürücüsü ...’in, sevk ve idaresindeki otobüs ile seyri sırasında tek taraflı yaralamalı trafik kazası gerçekleştiğini,bahse konu tek taraflı trafik kazası sebebiyle kazaya karışan belediye otobüsünün içinde yolcu konumunda bulunan davacının ağır şekilde yaralandığını , davalı sigorta şirketi tarafından 25.07.2016 tarihinde davacıya 24.116,00 TL maddi tazminat ödemesi yapıldığını,ancak yapılan bu ödemenin yetersiz olduğunu belirterek fazlaya ilişkin her türlü hakları saklı kalmak üzere şimdilik geçici iş göremezlik tazminatı için 50,00 TL, sürekli iş göremezlik tazminatı için 50,00 TL, bakıcı giderleri için 50,00 TL ve SGK tarafından karşılanmayan zorunlu tedavi giderleri için 50,00 TL olmak üzere toplam 200,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalı sigorta şirketinden tahsiline karar verilmesini talep etmiş,ıslah dilekçesi ile, geçici iş göremezlik tazminat talebini 10.578,45TL,sürekli iş göremezlik tazminat talebni 114.480,66TL,SGK tarafından karşılanmayan tedavi gideri talebini 5.000,00TL, bakıcı gideri talebini 14.796,86TL olarak
 artırmıştır.
@@ -111,6 +117,8 @@ Davalı vekilinin istinaf talebinin HMK.nın 353/1-a-6 maddesi gereğince KABUL�
 
 ## Ankara BAM 26. HD 2023/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950765700)
+
 Davacı vekili, 10.04.2016 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı dava dışı ...'in idaresindeki aracın seyir halindeyken direksiyon hakimiyetini kaybetmesi sonucu meydana gelen tek taraflı kazada araçta yolcu olarak bulunan davacının yaralandığını, araç sürücüsünün kusurlu olduğunu belirterek HMK'nın 107. maddesi gereğince şimdilik 30.000,00 TL geçici ve sürekli işgöremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesi talep etmiş, yargılama aşamasında geçici işgöremezlik tazminatı talebini 30.737,90 TL'ye, sürekli işgöremezlik tazminatı talebini 253.028,77 TL'ye yükseltmiştir.
 
 Davalı sigorta şirketi vekili, davalının sigortalısının kusuru oranında ve poliçe limitiyle sınırlı olarak sorumlu olduğunu, geçici işgöremezlik ve tedavi giderinden SGK’nın sorumlu olduğunu, SGK tarafından yapılan ödeme varsa tenzili gerektiğini savunarak, davanın reddini istemiştir.
@@ -128,6 +136,8 @@ Dava trafik kazasında yaralanmadan kaynaklanan geçici ve sürekli iş göremez
 Davalı sigorta şirketinin zorunlu mali sorumluluk sigortası genel şartları kapsamına göre sorumluluğunun belirlenmesi halinde ise, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları 14 Mayıs 2015 gün 29355 sayılı Resmi Gazete'de yayınlanarak 01 Haziran 2015 tarihinde yürürlüğe girmiştir. Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının A.5.c Maddesinde, "Sürekli Sakatlık Teminatı: Üçüncü kişinin sürekli sakatlığı dolayısıyla ileride ekonomik olarak uğrayacağı maddi zararları karşılamak üzere, bu genel şart ekinde yer alan esaslara göre belirlenecek teminattır. Kaza nedeniyle mağdurun tedavisinin tamamlanması sonrasında yetkili bir hastaneden alınacak özürlü sağlık kurulu raporu ile sürekli sakatlık oranının belirlenmesinden sonra ortaya çıkan bakıcı giderleri bu teminat limitleri ile sınırlı olmak koşuluyla sürekli sakatlık teminatı kapsamındadır. Söz konusu tazminat miktarının tespitinde sakat kalan kişi esas alınır.
 
 ## İstanbul BAM 9. HD 2023/574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886295500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -149,6 +159,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ... ve ... vek
 
 ## Kayseri BAM 3. HD 2023/567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875053000)
+
 Davalı ... cevap dilekçesinde özetle; ceza dosyasında kusurun davacıya verildiğini, davalının olayda kusurlu olmadığını, davacının olaya kaçınılmaz şekilde sebep olduğunu, davacının da daha önce benzer bir trafik kazası geçirdiğini, maluliyete bu kazanın sebep olabileceğini, iş gücü kaybının tespiti gerektiğini, manevi tazminat talebinin haksız olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -160,6 +172,8 @@ reddine karar verilmiş olması doğru görülmemiş olup, davacı vekilinin bu 
 
 ## İstanbul BAM 8. HD 2023/547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879626100)
+
 İstinaf nedenleri; maluliyete ilişkin belirlemenin, 01/06/2015 tarihinde yürürlüğe giren ZMM Sigortası Genel Şartlarında yapılan değişiklik gözetilerek, Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre yapılması gerekirken, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerinden yararlanılarak düzenlenen ATK raporunun hükme esas alınmasının hatalı olduğu, kaldı ki hükme esas alınan ATK raporunda davacının bakıcı gideri ihtiyacı içerisinde olduğu belirtilmediğinden lehine bakıcı gideri tazminatına hükmedilmiş olmasının da doğru bulunmadığı, keza kusur yönünden ATK'dan bir rapor alınmadan sonuca ulaşılmış olmasının da isabetsiz bulunduğu, ayrıca davacı ... emekli olup, geçici iş göremez olduğu dönemde emekli maaşı almaya devam etmesi nedeniyle herhangi bir kazanç kaybına uğramayacağından, geçici iş göremezlik tazminatına hükmedilmiş olmasının ve yasal faiz yerine avans faizine hükmedilmesinin de hatalı olduğu hususlarına yöneliktir. Dava; trafik kazası neticesinde meydana gelen cismani zarara dayanarak açılmış maddi tazminat isteğine ilişkindir.
 1-Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi önem arzetmektedir. Söz konusu bu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan mevzuat hükümleri dikkate alınarak yapılması gerekmektedir. (Bknz. Yargıtay 4.
 
@@ -168,6 +182,8 @@ reddine karar verilmiş olması doğru görülmemiş olup, davacı vekilinin bu 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı ... şirketi vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883381300)
 
 Davacı vekili dava dilekçesinde; 27/04/2016 tarihinde müvekkilinin yolcu olarak bulunduğu, davalı tarafından ZMMS ile sigortalı aracın karıştığı kaza neticesinde yaralandığını, maluliyetinin meydana geldiğini, zararlarından davalının sorumlu olduğunu, davalı sigorta şirketine yapılan başvuru üzerine 11.540,00 TL ödeme yapılmış ise de ödemenin zararını karşılamadığını ileri sürerek, fazlaya ilişkin hakları saklı kalarak 30,00 TL kalıcı iş göremezlik, 30,00 TL geçici iş göremezlik, 20,00 TL tedavi gider, 20,00 TL bakıcı gideri alacağının kaza tarihi itibari ile olmazsa davalının ödeme yaptığı tarih itibari ile işlemiş avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

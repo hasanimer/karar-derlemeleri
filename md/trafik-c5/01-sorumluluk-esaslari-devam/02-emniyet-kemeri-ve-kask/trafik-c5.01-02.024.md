@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2024/856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054257400)
+
 Dava, trafik kazasından kaynaklanan hasar tazminatı talebi istemine ilişkindir.
 
 Dosya kapsamından; davacının maliki, davalının ise kasko sigortalısı olduğu aracın, 04/12/2018 tarihinde gerçekleşen çift taraflı kazada hasarlandığı; eldeki davada davacı tarafça, araç hasarının onarım bedelinin talep edildiği anlaşılmıştır. 11/6/2013 gün ve 28674 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6487 sayılı Kanun'un 19. maddesi ile değiştirilen KTK'nin 48. maddesinin 1. fıkrası uyarınca uyuşturucu veya uyarıcı maddeleri almış olan sürücüler ile alkollü olan sürücülerin karayolunda araç sürmeleri yasaktır. Aynı maddenin 6. fıkrası gereğince yapılan tespit sonucunda, 1.00 promilin üzerinde alkollü olduğu tespit edilen sürücüler hakkında ayrıca 5237 sayılı Türk Ceza Kanunu'nun (TCK) 179. maddesinin üçüncü fıkrası hükümleri uygulanır. TCK'nin 179. maddesinin 3. fıkrasına göre de alkol veya uyuşturucu madde etkisiyle ya da başka bir nedenle emniyetli bir şekilde araç sevk ve idare edemeyecek halde olmasına rağmen araç kullanan kişi aynı maddenin 2. fıkrası hükmüne göre cezalandırılır.
@@ -53,6 +55,8 @@ Mahkemece yapılan yargılama sonunda; davanın kabulü ile ....... TL değer ka
 
 ## İstanbul BAM 13. HD 2024/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042909000)
+
 Diğer taraftan; önemli menfaat elde edilmesi koşuluna yönelik olarak güncel ve emsal Yargıtay uygulamalarını içeren, bilimsel tespitler yönünden gerekçeli ve denetime açık olan ve sigortacılık alanında uzman bilirkişiler tarafından düzenlenen hükme de esas alınan 26/03/2021 tarihli ek raporda vurgulandığı üzere; acentenin ürettiği poliçelerin büyük oranda oto sorumluluk ve kasko poliçelerinden kaynaklandığı, davacı acentenin çoğunluklu olarak sigortacının sözleşme yapmayı ret edemeyeceği ve fiyat odaklı zorunlu trafik sigortası ve kasko poliçelerine aracılık ettiği, daha karlı olarak nitelendirilebilecek hayat, sağlık, mühendislik ya da sorumluluk poliçelerinin ise yok denecek kadar az olduğu, bu bağlamda acentenin portföyünün sigorta şirketi bakımından ekonomik bir değer arz etmediği, sigorta sözleşmesi feshedildikten sonra elde edilen primlere ve komisyon tutarına göre bu poliçelerin 26 farklı acente tarafından gerçekleştirildiği, bu halde mevcut müşterilerin acentenin ekonomik portföyünde bulunan kişiler olmayıp, davalı sigorta şirketlerinin marka ve güven duygusuna dayalı sigorta şirketlerinin müşterileri oldukları, nihayetinde sigorta sözleşmesinden feshinden sonra davalıların
 önemli menfaat elde etmedikleri anlaşıldığından davacının denkleştirme tazminatına yönelik taleplerinin yasal koşullar da oluşmadığından reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur."gerekçesi ile, davanın reddine, davalılar yargılama sırasında kendisini bir vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 3/2 ve 13/1-4. maddesi uyarınca maddi (denkleştirme) tazminat istemli davanın tamamen reddine karar verilmiş olması sebebiyle tarifenin ikinci kısmının ikinci bölümünde belirlenen 4.080,00 TL maktu vekalet ücretinin davacıdan alınarak davalılara verilmesine, karar verilmiş ve karara karşı davacı ve davalılar vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -61,6 +65,8 @@ Diğer taraftan; önemli menfaat elde edilmesi koşuluna yönelik olarak güncel
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041647600)
 
 Davacı vekili, 29.04.2021 tarihinde davalıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı araçla davacıya ait ...plakalı aracın karıştığı kazada davacının aracında değer kaybı oluştuğunu, davalıya 13.07.2021 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek HMK’nın 107 maddesi gereğince fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100 TL değer kaybının kaza tarihinden itibaren işleyecek ticari temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 25.01.2022 tarihli bedel arttırım dilekçesi ile talebini 34.200 TL’ye yükseltmiştir.
 
@@ -87,6 +93,8 @@ Davalı ... AŞ vekilinin istinaf başvurusunun KABULÜ ile; HMK’nın 353/1-a-
 
 ## İstanbul BAM 9. HD 2024/794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038455100)
+
 Dava, ölümlü trafik kazası nedeniyle manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -104,10 +112,14 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekili, daval�
 
 ## İstanbul BAM 37. HD 2024/724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004818400)
+
 K A R A R Dava, itirazın iptaline ilişkindir. Asliye Hukuk Mahkemesince, "... davacı tarafın ve davalı tarafın ticari şirket olduğu, davacının sigorta faaliyetinden davalının ise araç kiralama faaliyeti kapsamında kazanın meydana geldiği, bu yönüyle tarafların ticari iş ve işlemleri ile bağlantılı olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir. Asliye Ticaret Mahkemesi ise, "...Davacının, sigortalısı ile olan poliçe de dava dilekçesinde açıklandığı gibi ZMMS poliçesi değil kasko poliçesidir. Kasko poliçesi TTK' da düzenlenmediğinden huzurdaki uyuşmazlık mutlak ticari dava kapsamında da değildir. Ticari iş karinesi mahkemenin görevinin belirlenmesinde uygulanmaz. Tüm bunlara göre mahkememiz huzurdaki davada görevli olmayıp görevli mahkeme İstanbul 14. Asliye Hukuk Mahkemesi'dir. ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.Yargıtay İçtihadı Birleştirme Genel Kurulunun, 3 Temmuz 1944 tarih ve 5746 sayılı Resmî Gazetede yayımlanan 22.3.1944 tarih ve 37 E. - 9 K. sayılı kararında halefiyet "sigortacının sorumlu kişi aleyhine açacağı dava sigorta poliçesinden doğan bir dava değildir. Bu nedenle, halefiyet davası bir ticari dava sayılamaz.
 Bu dava, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur" şeklinde vurgulanmaktadır. Somut olayda, uyuşmazlık, 6102 sayılı TTK'nın 1472. maddesi uyarınca sigorta şirketi tarafından "Kasko Poliçesi" kapsamında sigortalısına ödenen tazminatın, trafik kazasının meydana gelmesinde kusurlu bulunan kişilerden rücuan tahsili isteminden kaynaklanmaktadır. Davacı sigorta şirketi ise de, halefi olduğu dava dışı sigortalının tacir olduğuna dair dosyaya yansıyan bir bilginin bulunmadığı, aracın hususi araç olduğu anlaşılmakla davanın genel hükümler uyarınca Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 9. HD 2024/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027222800)
 
 Dosya kapsamından davalı nezdinde ZMMS poliçesi ile sigortalı ... plakalı aracın, davacı tarafından kasko sigortası ile sigortalanan ... plakalı araca 26.05.2020 tarihinde çarpması ile meydana gelen trafik kazasında ... plakalı aracın hasara uğradığı, davacı sigorta şirketi tarafından poliçe kapsamında sigortalısına yapılan ödeme sonrasında, yapılan ödemenin, 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesine göre rücuen tahsili için başlatılan icra takibe davalı borçlunun itirazı üzerine itirazın iptalinin talep edildiği anlaşılmaktadır. Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür (4721 sayılı Türk Medeni Kanunu m. 6/1). 4721 sayılı Kanun’un bu hükmü 6100 sayılı Kanun’un 190. maddesinin birinci fıkrasında bir başka biçimde yinelenmiş olup; “İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir” denilmiştir. Kendisine ispat yükü düşmeyen taraf, karşı (kendisine ispat yükü düşen) tarafın iddiasını (olguyu) ispat etmesini bekleyebilir.
 Kendisine ispat yükü düşen taraf iddiasını ispat edemezse, diğer (ispat yükü düşmeyen) tarafın onun iddiasının aksini ispat etmesine gerek yoktur; o olgu ispat edilememiş (yani dava bakımından yok) sayılır. Diğer taraf, ispat yükünü taşıyan tarafın iddiasının doğru olmadığı hakkında delil sunabilir. Karşı ispat faaliyeti için delil sunan taraf, ispat yükünü üzerine almış sayılmaz (HMK m. 191/1). İspat yükü kendisine düşen taraf bir vakıayı ispat ettikten sonra, artık ispat yükü aksini iddia eden karşı tarafa geçer. Bunun üzerine karşı tarafın o olgunun doğru olmadığını veya başka bir olgu nedeniyle hükümsüz kaldığını ispat etmesi gerekir. Somut uyuşmazlıkta; Kazaya karışan araç sürücüleri tarafından düzenlenen 26/05/2020 tarihli kaza tespit tutanağında ... plakalı araç sürücüsünün duramayıp ... plakalı araca arkadan çarptığı, ... plakalı araç sürücüsünün ise ... plakalı aracın kendi aracına arkadan çarptığı belirtilmiştir.
@@ -120,6 +132,8 @@ Başka bir ifadeyle sigortalı aracın ön kısmında olduğu ve poliçe kapsam�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038060700)
 
 Davacı vekili, 09.01.2012 tarihinde davacının yolcu olarak bulunduğu dava dışı ...’un sevk ve idaresindeki ... plakalı araçla ...’ın sevk ve idaresindeki ... plakalı aracın karıştığı kazada davacının yaralandığını ve malul kaldığını, Özürlü Sağlık Kurulu raporu gereğince davacının özür oranının %28 olarak belirlendiğini, kazaya karışan her iki aracın da davalıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olduğunu belirterek HMK’nun 107. maddesi gereğince fazlaya ilişkin hakları saklı tutarak 500 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilinin talep etmiş; 28.03.2019 tarihli dilekçesi ile talebinin 200 TL’sinin sürekli iş göremezlik tazminatı, 200 TL'sinin geçici işgöremezlik tazminatı, 100 TL’sinin tedavi ve bakıcı gideri olduğunu açıklamış, 14.01.2022 tarihli ıslah dilekçesi ile sürekli iş göremezlik tazminatı talebini 68.980, 56 TL’ye yükseltmiştir.
 
@@ -145,6 +159,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi gereğince ES
 
 ## Ankara BAM 35. HD 2024/682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032072000)
+
 Davacı vekili dava dilekçesinde, davacı küçük ...’ın idaresindeki motosiklete davalıya ZMMS ile sigortalı aracın çarpması sonucunda davacının yaralandığını belirterek, belirsiz alacak olarak şimdilik 100TL geçici iş göremezlik zararı tazminatı, 100TL bakıcı gideri zararı tazminatı ile 3.800TL sürekli iş göremezlik zararı tazminatının davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiş, bedel artırım dilekçesi ve ıslah dilekçesi ile neticeten kalıcı işgöremezlik talebini 84.209,64TL’ye, bakıcı gideri talebini 4.201,40TL’ye yükseltmiştir.
 
 Davalı vekili cevap dilekçesinde, ceza dosyasında uzlaştırmanın gerçekleştiğini, bu nedenle zarardan sorumlulukları kalmadığını, başvuru dava şartının yerine getirilmediğini, sigortalılarının kusurunun bulunmadığını, kusur ve iş göremezlik durumu ile sosyal güvenlik kurumu ödemesinin olup olmadığının tespitinin ve tazminat hesabının kayıtlı aktüer tarafından yapılması gerektiğini, geçici iş göremezlik ve bakıcı gideri zararından sorumlu olmadıklarını, temerrüt koşullarının oluşmadığını belirterek, davanın reddine karar verilmesini talep etmiştir.
@@ -165,6 +181,8 @@ Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat iste
 Kaza tutanağından, davacının koruyucu tertibat ve kask takıp takmadığına dair bir belirlemenin bulunmadığı, ancak ehliyetsiz olduğu yönünde tespit bulunduğu, kaza nedeniyle davacının sağ femur orta kırığı olacak şekilde yaralanması ve maluliyetinin de bu kırıktan kaynaklı oluşan sekeller nedeniyle belirlenmesi karşısında davacının müterafık kusuru bulunduğunun ispatlanamadığı, kaldı ki yaralanma ile kask takmama eylemi arasında illiyet bağının da bulunmadığı, yine geçici bakıcı gideri zararının TBK'nın 54 ve KTK'nın 91. maddesine göre ZMMS kapsamında bulunduğu anlaşıldığından bu hususlara yönelik istinafın da yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 8. HD 2024/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021669100)
 
 14/06/2022 tarihli kaza sonrası müvekkili tarafından sigortalı araç için alınan eksper raporuna göre araç değerinin 575.000,00-TL olduğu, Kasko Genel Şartları ve taraflarca imza altına alınmış Sigorta Poliçesi kapsamında davacı ile; belirlenen araç değerinden 408.300,00-TL sovtaj bedeli düşülerek davacıya 166.300,00-TL ödenmesi hususunda mutabakata varıldığı, davacının; bu tutarın ödenmesi şartıyla müvekkili şirketi dava konusu kazadan doğacak tüm talepler yönünden mutlak surette gayri kabili rücu olmak üzere ibra ettiği, somut olayda KTK'nın 111.maddesinin uygulanma yeri bulunmadığı, ödenen maddi hasar tazminatı ile ödenmesi gereken maddi hasar tazminatı arasında fahiş nispette fark yok ise, ödemeye dair anlaşmanın geçerli olduğu, yerel mahkeme tarafından hükme esas alınan bilirkişi raporunda hesaplanan araç rayiç değerinin fahiş hesaplandığı, sundukları emsallerin gözetilmediği, internet üzerinden yapılan rayiç değer tespitinin hukuka aykırı olduğu ve delil niteliğinin bulunmadığı, davacının faiz taleplerinin haksız ve hukuka aykırı olduğu, hususlarına ilişkindir. Dava: kasko sigorta poliçesi kapsamında tazminat istemine ilişkindir. Dosyada yapılan incelemede;
 14/06/2022 günü ... plakalı araç ile, davalı nezdinde sigortalı ... plakalı aracın karıştığı trafik kazası neticesinde; sigortalı aracın pert olduğu, davacı tarafından sigorta şirketine yapılan başvuru üzerine açılan hasar dosyası kapsamında, sigortalı aracın rayiç değeri 575.000,00-TL kabul edilip, pert halde 408.300,00-TL satılması (24/06/2022 tarihli ve ... yevmiye no lu araç satış sözleşmesi) nedeniyle sovtaj bedeli de 408.300,00-TL kabul edilerek aradaki fark olan 166.300,00-TL nin ödenmesine karar verildiği ve davacıya ödemenin yapıldığı (06/07/2022 tarihli dekont), davacının; kesin mutabakatname, ibraname, feragatname, makbuz başlıklı belge ile davalı sigorta şirketini ibra ettiği, davacının müteakip araç bedelinin ve dolayısıyla ödemenin eksik olduğunu belirterek, görülmekte olan davayı açtığı anlaşılmıştır. Toplanan delillerin ilk derece mahkemesinin kararı ve gerekçesi ile birlikte, istinaf başvuru nedenleri de göz önüne alınarak incelenmesi ve değerlendirilmesi neticesinde;

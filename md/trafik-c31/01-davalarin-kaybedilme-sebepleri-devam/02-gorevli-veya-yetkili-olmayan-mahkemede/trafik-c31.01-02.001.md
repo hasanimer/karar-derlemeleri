@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2015/2366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329231100)
+
 Davalı vekili, kazaya neden olduğu ileri sürülen çukur ve toprak yığınına hangi kurum veya kişinin neden olduğunun belirsiz olduğunu, müvekkiline husumet yöneltilemeyeceğini ileri sürerek davanın reddini savunmuştur.
 
 Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulüne, 11.899,20 TL tazminatın 24/09/2010 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
@@ -34,6 +36,8 @@ Davacıya zorunlu trafik sigortalı aracın, yol üzerindeki çukur ve toprak y�
 Mahkemelerin görevi ancak kanunla belirlenir. Ve kamu düzenini ilgilendiren kurallardan olup, yargılamanın her aşamasında istek üzerine yada re'sen gözetilmesi gerekir. Mahkemenin direnme kararı yerindedir. Onanması gerekirken, bozulmasına dair sayın çoğunluğun değerli görüşüne katılmıyorum.
 
 ## Yargıtay 4. HD 2024/3435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063429700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -55,6 +59,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 4. HD 2024/1847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114553500)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -75,6 +81,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2023/2488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983813800)
+
 Davacılar vekili dava dilekçesinde; davalıların sürücüsü, maliki ve zorunlu trafik sigortacısı olduğu aracın tek taraflı trafik kazası yapması sonucu araçta yolcu olarak bulunan murisin vefat ettiğini, davacıların murisin eşi ve çocukları olduğunu, destekten yoksun kaldıklarını, elem ve acı çektiklerini iddia ederek, fazlaya ilişkin hakları saklı kalmak kaydıyla her bir davacı için 1.000,00’ er TL destekten yoksun kalma tazminatı ve davalı eş için 200.000,00 TL, çocuklar için 100.000’er TL manevi tazminatın (davalı ... şirketi manevi tazminattan sorumlu değil) kaza tarihinden işleyecek yasal faiziyle davalılardan müştereken ve müteselsilen tahsilini talep etmiş, 16.12.2019 tarihinde verdiği ıslah dilekçesi ile davalılardan sürücü açısından davacı eş ... için maddi tazminat talebini 8.547,43 TL’ ye, davacı çocuk ... için maddi tazminat talebini 92.329,79 TL’ ye, davacı çocuk ... için maddi tazminat talebini 123.502,29 TL’ ye yükseltmiştir.
 
 …
@@ -90,6 +98,8 @@ Yargıtay (Kapatılan) 17. Hukuk Dairesi'nin bozma ilamında; açılan davada da
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle davacılar ... ve ...' in temyiz itirazlarının kabulü ile hükmün adı geçen davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/4245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498416100)
 
 Davacılar, müşterek çocuklarının geçirdiği trafik kazası nedeniyle vefat etmesi sonucu yasal haklarının korunması için davalı avukata vekalet verdiklerini, davalı avukat tarafından açılan tazminat davasında hüküm altına alınan alacağın tahsili için başlatılan icra takibi sonucu dosyada tahsilat yapılmasına rağmen kendilerine ödeme yapılmadığını, alacağın tahsili için başlatılan icra takibinin itiraz üzerine durduğunu ileri sürerek, itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesini istemiştir.
 
@@ -108,6 +118,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenle davalının karar düzeltme
 
 ## Yargıtay 17. HD 2018/8114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449786000)
+
 Davalılar, davanın reddini savunmuştur.
 
 …
@@ -119,6 +131,8 @@ Başkanlığı'nın trafik güvenliği açısından hemzemin geçitte yapması g
 Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince işlem yapılmış olmasına; davalı ... Genel Müdürlüğü'nün zarardan sorumlu olmadığının, daha önce temyiz incelemesinden geçerek kesinleştiği dikkate alındığında, bu yöne ilişkin temyiz itirazlarının incelenmesinin mümkün olmamasına; birlikte zarara neden olanların, zarar görene karşı müteselsilen sorumlu olduğu ve davacılar desteğinin kazaya karışan araçta yolcu olması itibariyle kazada kusurunun bulunmadığı gözetildiğinde, davalı ... vekilinin bu yöne ilişkin temyiz itirazlarının yerinde görülmemesine; haksız fiil esasına dayalı sorumluluğu bulunanların, haksız fiil tarihi itibariyle, zararın tamamı bakımından mütemerrit olması nedeniyle, hükmedilen tazminatların tamamına kaza tarihinden faiz işletilmesinde bir usulsüzlük bulunmamasına göre; davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay 17. HD 2016/755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172213000)
 
 Davacı vekili, davalının zorunlu mali mesuliyet sigortacısı olduğu aracın müvekkili küçük ......'a çarparak yaralanmasına sebebiyet verdiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL maddi tazminatın davalıdan 09.05.2015 kaza tarihinden itibaren işleyecek yasal faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -141,6 +155,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2015/481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183821300)
+
 Davacı vekili, müvekkiline zorunlu mali mesuliyet sigorta sözleşmesi ile sigortalı, davalıya ait aracın dava dışı üçüncü kişinin aracıyla çarpışması sonucu dava dışı araçta meydana gelen hasar bedelini anılan aracın hak sahiplerine ödediklerini belirtip, kaza sırasında sigortalı araç sürücüsünün alkollü ve ehliyetsiz olması nedeniyle dava dışı aracın hasarı için ödenen 2.518,00 TL’nin 01.11.2013 ödeme tarihinden işleyecek avans faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 …
@@ -156,6 +172,8 @@ Dava konusu olayda, davacı trafik sigortacısı tarafından zarar gören dava d
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2013/1094 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/245264100)
 
 Dava, ölümlü trafik kazasına dayalı maddi ve manevi tazminat istemine ilişkindir.
 
@@ -222,6 +240,8 @@ Karşıyaka Asliye Ticaret Mahkemesince verilen 29.09.2023 gün ve 2021/692 Esas
 
 ## İstanbul BAM 8. HD 2025/982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154846700)
+
 Dosya da davanın İstanbul Ticaret Mahkemesinde açılmasını gerektirecek herhangi bir özel yetki kuralının olmadığı ve davanın HMK 6/1 maddesi uyarınca genel yetki kuralı gereğince davalının ikameti olan Konya Asliye Ticaret Mahkemesinde açılması gerektiğinden genel yetki kuralı gereği davalının yerleşim yeri mahkemesi olan Konya Asliye Ticaret Mahkemesinin yetkili olduğu sonucuna varılmıştır." gerekçesiyle; Mahkememizin YETKİSİZLİĞİNE, dava dilekçesinin yetkisizlik nedeniyle reddine, yetkili mahkemenin Konya Nöbetçi Asliye Ticaret Mahkemesi olduğuna, hüküm kesinleştiğinde ve talep halinde dava dosyasının yetkili Konya Nöbetçi Asliye Ticaret Mahkemesine gönderilmesine, karar verilmiştir.Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.
 İstinaf nedenleri; haksız fiilden doğan davalarda zarara uğrayanın yerleşim yeri mahkemelerinin de yetkili olduğu, müvekkilinin merkez adresi Sarıyer/İstanbul olup, yetkili mahkemelerin İstanbul Mahkemeleri olduğu, yetkisizlik kararı verilmesinin usul ve yasaya aykırı olduğu, kararın kaldırılarak dosyanın esası hakkında inceleme yapılması için ilk derece mahkemesine gönderilmesine karar verilmesi gerektiğine yöneliktir.Dava, trafik kazasından kaynaklanan maddi zararın tahsili istemine ilişkindir.6100 sayılı HMK'nın 6.maddesi gereğince genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir.6100 sayılı HMK'nın 16. maddesinde "Haksız fiilden doğan davalarda haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir." düzenlemesini benimsemiştir. Bir davada birden fazla genel ve özel yetkili mahkeme varsa, davacı bu mahkemelerden herhangi birinde dava açmak hususunda seçimlik hakka sahiptir.
 Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede dava açarsa, ancak o zaman seçme hakkı davalı tarafa geçer. Somut olayda; kaza tespit tutanağına göre trafik kazası Tuzla/İstanbul ilinde meydana gelmiştir. Davalıların yerleşim yeri Konya ve Karanan olup, dosyadaki bilgi ve belgelere göre davacının adresi ... Mahallesi, ...
@@ -245,6 +265,8 @@ Davalı vekili cevap dilekçesinde özetle; dava her ne kadar Bursa Asliye Ticar
 Bu durumda mahkemece; öncelikle davalı tarafın yetki itirazının değerlendirilmesi, Davacı sigorta şirketinin sıfatı ve 2918 sayılı KTK'nın 110 madde hükümleri gereği davacının Şube veya merkezi araştırılması, yukarıdaki yasal düzenlemeler ışığında davalı tarafın yetki itirazı yerinde görülmesi halinde yetkisizlik kararı verilmesi, mahkemenin yetkili olduğunun kabulü halinde ise davanın esası incelenerek karar verilmesi gerekir.
 
 ## İzmir BAM 11. HD 2023/1391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940447800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamı birlikte değerlendirilerek davanın kısmın kabulüne karar verilmiştir.
 

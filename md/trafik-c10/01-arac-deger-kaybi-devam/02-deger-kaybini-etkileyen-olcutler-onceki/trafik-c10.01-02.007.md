@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2019/3983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544855000)
+
 Esas sayılı dosyasına yapmış oldukları yetki itirazının davalı ...'nin yerleşim yeri dikkate alınarak, İİK 50 ve HMK 7 maddeleri gereğince iptaline, 2-Davalılar tarafından Beykoz İcra Müdürlüğü'nün ... esas sayılı dosyasında borca yönelik yapmış oldukları itirazın;7.250 TL asıl alacak, 145 TL işlemiş faiz ve asıl alacağı takip tarihinden itibaren işletilecek yasal faiz yönünden iptali ile, takibin aynen devamına, 9.50 TL işlemiş faiz yönünden talebin Reddine, Davalılar ... ve ....Ltd.Şti'nin asıl alacak, işlemiş ve işletilecek faizden, davalı ....'nin asıl alacak ve işletilecek faiz yönünden müştereken ve müteselsilen sorumlu tutulmasına, Davalı ...'nin 154,50 TL lik faize yapmış olduğu itirazın iptaline yönelik açılan davanın İspatlanamamış olması nedeni ile Reddine,3-Alacağın yargılama ile belirlenmiş olması nedeni ile icra inkar tazmninatı talebinin Reddine," karar verilmiştir.Karara karşı davalılardan ...San.Tic.Ltd.Şti. vekili Av.... tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; takip konusu alacağın nedeni olan trafik kazası oluşumunda, davalı araç sürücüsünün kusurlu olmadığı, bu nedenle de işleten sıfatı ile vekil edenin sorumluluğu yoluna
 gidilemeyeceğinin, kaldı ki mahkemenin davalı tarafa ibraz ettiği ekspertiz raporunda kusur ve zarara ilişkin belirlemeleri esas almasının doğru olmadığı, değer kaybı zararından sigorta şirketi sorumlu olduğu halde, vekil edenin sürücü ve sigorta şirketi ile birlikte sorumlu tutulmasının da isabetsiz bulunduğu, ayrıca dosya kapsamında temin edilen ve oluşan değer kaybı zararı ile kusur durumunu belirleyen bilirkişi raporunun da yetersiz ve geçersiz rapor niteliğinde olduğu hususlarına yöneliktir.Dava; trafik kazası sonucunda meydana gelen araç değer kaybı zararının giderilmesi amacıyla başlatılan takibe vaki itirazın iptali isteğine ilişkindir.İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;
 
@@ -31,6 +33,8 @@ kusur sorumlularının tamamına veya birkaçına ya da sadece birine karşı da
 HÜKÜM: Gerekçe uyarınca;1-Usul ve esas yönünden hukuka uygun olan ve başlıkta yazılı bulunan mahkeme kararına yönelik olarak davalı ... San.Tic.Ltd.Şti. vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2019/3343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525585500)
 
 Dava, trafik kazasından kaynaklanan hasar, değer kaybı ve mahrumiyet zararı nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

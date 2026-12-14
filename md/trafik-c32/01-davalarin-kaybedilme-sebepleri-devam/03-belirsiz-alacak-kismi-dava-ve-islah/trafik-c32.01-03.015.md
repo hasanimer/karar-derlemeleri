@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887445200)
+
 Marka, ... model, ... motor numaralı, ... şasi numaralı çekicinin davacı tarafça 30/09/2016 tarihinde 220.363,61 TL. Bedel ile sıfır olarak davalı ... A.Ş.' den satın alındığı, aracın motorundan ses geliyor şikayeti ile davacı tarafından 06/08/2018 tarihinde yetkili servis ... A.Ş'ye müracat ettikleri, yetkili servis tarafından yapılan tetkik neticesinde motor blok değişimi gerektiğinin ancak parça temini yapılamadığından garanti kapsamında onarım yapılmasının teklif edildiği, davacının onarım işlemini değil parça değişim işlemini istediğinden onarım işlemine onay verilmediği ve davacının işlem yaptırmadan aracı kendi imkanları ile servisten aldığı, dava tarihinden önce davacı tarafça davalılar ile ihbar olunan şirkete Üsküdar ... Noterliğinden çekilen 05/10/2018 tarih ... yevmiye sayılı ihtarname ile; ayıp ihbarı ile aracın parça değişiminin yapılması ile aracın kullanılmamasından dolayı gelir kaybı, çekici masrafı ve servis bedeli açıklaması ile 43.500 TL nın ödenmesini, aksi halde sözleşmeden cayma hükümlerince aracın iade alınarak satış bedelinin de iade edilmesi ihtaren talep edilmiştir.
 Davalılar yargılama aşamasında verdikleri cevap dilekçeleri ile; ayıbın süresi içerisinde bildirilmediğini, ayrıca dava tarihi itibariyle TBK 231.m. uyarınca 2 yıllık zamanaşımı süresinin dolmuş olduğunu ileri sürerek zamanaşımı definde bulundukları, mahkemece 25/06/2019 tarihinde yapılan ön inceleme duruşmasının ara kararı ile zamanaşımı itirazının esas hükümle birlikte değerlendirilmesine karar verildiği, davacı tarafça verilen 18.02.2020 tarihli ıslah dilekçesine karşıda davalılar tarafından zamanaşımı definde bulundukları halde mahkemece verilen karar gerekçesinde davalıların gerek dava gerekse ıslah dilekçesine yönelik zamanaşımı defilerine ilişkin olarak olumlu veya olumsuz bir değerlendirme yapılmadığı anlaşılmıştır. Oysa HMK 142.m. uyarınca tahkikata başlanmadan önce zamanaşımı defi hakkında karar verilmelidir, mevcut delil durumu itibariyle bu aşamada değerlendirilmesi mümkün değilse en azından işin esası hakkında karar verilmeden önce değerlendirilmesi gerekmektedir.
 
@@ -34,12 +36,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## İstanbul BAM 8. HD 2023/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879626900)
+
 Dava konusu edilmeyen bir şeyin ıslah yoluyla davaya ithaline ve dava konusu haline getirilmesine yasal açıdan olanak bulunmamaktadır ( HGK'nun 26.09.2011 tarih, 2011/1-364 E.- 2011/453 K.sayılı ilamı). Bu durumda, yargılaması devam eden bir dava içinde ıslah ile ikinci bir davanın açılması olanağı bulunmamaktadır. Davacı isterse dava dilekçesini tamamen ıslah ederek dava konusunu değiştirebilirse de yeni dava konusu, önceki dava konusunun yerine geçer ve yine tek bir dava söz konusu olur. Dolayısıyla ıslahla, dava konusu olmayan bir istemin dava kapsamına alınması mümkün değildir. Somut olayda, davacılar vekili tarafından dava dilekçesinde manevi tazminat yönünden de kaza tarihinden itibaren yasal faiz istemi mevcut olup ıslah dilekçesi ile faizin avans faizi olarak değiştirilmesi ve ilk derece mahkemesince kazaya yapan aracın ticari otobüs olduğu dikkate alınarak avans faizine hükmedilmesinde bir isabetsizlik bulunmadığından, davalılar vekilinin bu hususlara yönelik istinaf itirazları yerinde bulunmamıştır.
 2-Davalılar ..., ... ve ... kazaya karışan aracın malikleri olup KTK'nın 85. maddesi gereği zarardan müşterek ve müteselsil sorumlu olduklarından ve olay haksız fiil olup alacak olay tarihinde muaccel hale geldiğinden, davalılar vekilinin faizi başlangıç tarihine yönelik itirazlarının da reddi gerekmiştir. 3-Davacılar vekili tarafından maddi tazminat taleplerinden feragat edildiğinden, kendilerini vekille temsil ettiren davalılar lehine vekalet ücretine hükmedildiğinden, davalılar vekilinin buna yönelik istinaf itirazlarının da reddi gerekmiştir. Sonuç olarak, davacılar vekilinin yukarıda açıklanan nedenlerle istinaf başvurusunun kabulüne, davalılar ..., ... ve ... vekilinin 1, 2 ve 3 nolu bentlerde belirtilen hususlarla ilgili istinaf itirazlarının reddine, HMK.nun 353/1-b/2 maddesi gereğince kararın kaldırılmasına, kararın kaldırılmasına sebep olan hatalı uygulamanın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, yeniden hüküm kurulmasına karar verilmesi gerektiği sonuç kanaatine varılmıştır.
 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Yukarıda başlıkta yazılı bulunan ilk derece mahkemesi kararına karşı davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b/2 maddesi gereğince KABULÜNE, davalılar ..., ... ve ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE a/İstinaf yasa yoluna başvuran davacılar tarafından peşin olarak yatırılan nispi istinaf karar ve ilam harçlarının talep halinde kendilerine İADESİNE …
 
 ## İstanbul BAM 8. HD 2023/435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876204000)
 
 B-Birleşen davada istenen maddi tazminat talebinin KABULÜNE; 1-a)Davacı ... için 123.778,95 TL , b)Davacı ... için 106.960,84 TL destekten yoksun kalma zararının davalılar ..... şirketi, ... ve …
 
@@ -57,6 +63,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca; 1-Yukarıda başlıkta yazılı ilk
 
 ## İzmir BAM 11. HD 2023/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867554900)
+
 Davalı ...
 
 …
@@ -73,6 +81,8 @@ Belirlenen kusur oranlarının kaza tespit tutanağı ile ve dosya kapsamı ile 
 
 ## İstanbul BAM 8. HD 2023/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866263000)
+
 Davayı; delil bildirme yönünde ıslah talebinde bulunmalarına rağmen, ıslah talepleri değerlendirilmeden ve bilirkişi ücretini yatırmaları hususunda yeniden süre verilmeden, davanın reddine karar verilmesinin hatalı olduğu, hukuk hakimi ceza yargılamasında ki kusur tespiti ile bağlı değil ise de, kazaya ilişkin başlatılan savcılık soruşturma dosyası ve kovuşturma dosyasında ki kusur raporları da delil olarak bildirildiği halde, bu raporlar değerlendirilmeden, davanın reddine karar verilmesinin usul ve yasaya aykırı olduğu, kaldı ki kusur raporu alınmasının yasal zorunluluk olmadığı, mahkemece kusur tespitinin yapılabileceğinin gözetilmediği, olayda tarafların kusuru bulunduğu gibi aracın işleteni, sahibi ve sürücüsünün kusursuz sorumluluğunun bulunduğu ve bu yönüyle de kusur durumlarının tespit edilemediği gerekçesiyle davanın reddine karar verilmesinin usul ve yasaya aykırı olduğu, karar ve ek kararın kaldırılarak davanın kabulüne karar verilmesi gerektiği, hususlarına ilişkindir.Eldeki dava; trafik kazasına bağlı cismani zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.Dosyada yapılan incelemede; davacı vekilinin de katıldığı 22/06/2022 tarihli duruşmada, karayolları
 fen heyetinden oluşan 3'lü bilirkişi heyeti kurulundan kusur raporu alınmak üzere Ankara Nöbetçi Asliye Ticaret Mahkemesi'ne talimat yazılmasına, bilirkişilere 1.000,00'er TL ücret takdirine, takdir edilen bilirkişi ücreti ile 200,00 TL bilirkişi tebliğ gideri, talimat gideri ve bilirkişi raporunun taraflara tebliğ gideri olmak üzere toplam 3.200,00 TL'nin 2 haftalık kesin süre içerisinde davacı vekilince mahkeme veznesine depo edilmesine, aksi taktirde 01/10/2011 tarihinde yürürlüğe giren 6100 sayılı HMK’nın 324. maddesi gereğince bilirkişi deliline dayanmaktan vazgeçmiş sayılacağı hususunun davacı vekiline ihtarına karar verildiği, davacı vekili tarafından sunulan 08/11/2022 tarihli dilekçede, müvekkilinin ekonomik durumunun uygun olmaması nedeniyle ara kararda belirtilen masrafları karşılayamadığını, dava dilekçesindeki talepler aynı kalmak şartıyla delil bildirme suretiyle davalarını ıslah ettiklerini belirterek, ıslah taleplerinin kabulü ile davacının daimi ve geçici iş göremezlik yaşadığı trafik kazasının meydana gelmesinde tarafların kusur durumları ve oranlarına ilişkin ATK Trafik İhtisas Dairesi'nden, aksi durumda mahkemece seçilecek bilirkişilerden rapor alınmasına karar
 verilmesini talep ettiği, icra olunan 09/11/2022 tarihli duruşmada, duruşmaya katılan davalılar vekillerinin, davacı tarafa yeniden süre verilmesi istemine muvafakat etmediklerini bildirdikleri, ilk derece mahkemesince de, mevcut delil durumuna göre davacının davasının ispat edemediği gerekçesiyle davanın reddine karar verildiği, olaya ilişkin ceza yargılamasında (Bakırköy 31.Asliye Ceza Mahkemesi'nin 2021/233 esas, 2022/371 karar sayılı ve 30/06/2022 tarihli kararı) trafik kazasının meydana gelmesinde davalı sürücünün kusurunun bulunmadığı yönündeki ATK Trafik İhtisas Dairesi'nin 28/03/2022 tarihli raporunun hükme esas alınarak davalı sürücünün beraatına karar verildiği, Bakırköy Cumhuriyet Başsavcılığı tarafından yapılan soruşturmada Adli Trafik Bilirkişisinden alınan 26/08/2020 tarihli raporda; trafik kazasının gerçekleşmesinde davalı sürücü ...'in asli kusurlu, davacının kusursuz olduğu yönünde görüş açıklandığı, anlaşılmıştır.
@@ -82,6 +92,8 @@ verilmesini talep ettiği, icra olunan 09/11/2022 tarihli duruşmada, duruşmaya
 GEREĞİ DÜŞÜNÜLDÜ /Açıklanan nedenlerle, 1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun kabulü ile kararın kararın HMK.m.353/1-a/6.maddesi hükmü uyarınca kaldırılmasına …
 
 ## İzmir BAM 11. HD 2023/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864305200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, bilirkişi raporunda davalı şirket tarafından sigortalanan ... plakalı aracın sürücüsü dava dışı ...’ın kazanın meydana gelmesinde KTK'nın 67-b maddesindeki “Yönetmelikte belirtilen şartlar dışında geriye dönmek veya geriye gitmek yasaktır.
 
@@ -94,6 +106,8 @@ GEREĞİ DÜŞÜNÜLDÜ /Açıklanan nedenlerle, 1/Bilgileri karar başlığınd
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869111300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -112,12 +126,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2023/108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860824200)
+
 Olağan zamanaşımı süresi, iki yıllık kısa zamanaşımı süresidir. Diğer bir anlatımla iki yıllık zamanaşımı süresi on yıllık süre ile sınırlıdır. Zarar ve zararın sorumlusu olan kişi öğrenildiği takdirde davanın kısa zamanaşımı süresi içerisinde açılması gerekir. Zarar veren eylemin işlenmesinden itibaren on yıl geçtikten sonra zarar ve zararı veren kişi öğrenilmiş olsa bile tazminat istemi, zamanaşımı def'î ile karşılaştığında reddedilir(Yargıtay Hukuk Genel Kurulu 20/12/2017 tarih ve 2017/3-2786 E., 2017/2016 K. Sayılı kararı). TBK'nın 72/1. (BK'nın 60/2.) maddesinde düzenlenen üçüncü süre ise "ceza zamanaşımı süresi"dir. Zarara neden olan eylem, aynı zamanda ceza kanunları uyarınca suç teşkil eden bir eylem oluşturuyor ve bu eylem için ceza kanunlarının öngördüğü zamanaşımı süresi daha uzun bir süre ise bu takdirde uygulanacak olan zamanaşımı süresi, o suçun bağlı olduğu ceza zamanaşımı süresidir. Ceza zamanaşımı süresinin başlangıç anı da zarar verici eylemin gerçekleştiği tarihtir.
 Bu açıklamalar ışığında somut olaya dönüldüğünde; davacının %100 malul kalacak şekilde yaralanması ile sonuçlanan trafik kazasının 10/01/2009 tarihinde meydana geldiği, davanın 26/05/2015 tarihinde 8 yıllık ceza zaman aşımı süresinin açıldığı, davacının bedel arttırım talebini 12/02/2019 tarihinde yaptığı, görülmekte olan davanın HMK'nun 107.maddesinde tanımını bulan belirsiz alacak davası niteliğinde olduğu ve dava açılmakla talep konusu tüm alacak bakımından zaman aşımınının kesileceği belirgin bulunduğundan, davalı vekilinin istinaf başvurusunun HMK'nun 353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerektiği kanaatine varılmıştır.
 
 K A R AR/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## Sakarya BAM 3. HD 2023/41 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853191500)
 
 Davalı vekili 10.06.2020 tarama tarihli süresinde olmayan cevap dilekçesinde; davalı şirketin yerleşim yeri itibariyle İstanbul Anadolu Mahkemelerinin yetkili olduğunu, davanın zamanaşımına uğradığını, meydana gelen kazada sigortalı araç sürücüsünün kusurunun belirlenmesinde hayati önemi olan hususların yeniden değerlendirerek Adli Tıp Kurumu Trafik İhtisas Dairesi’nce bilirkişi incelemesi yaptırılmasını, dava konusu kaza sırasında rücuya ilişkin bir durumun mevcut olup olmadığının araştırılmasını, öncelikle usule ilişkin itirazlarının kabulü ile davanın usulden reddini, aksi halde esasa ilişkin itirazları kapsamında davanın reddine karar verilmesini talep etmiştir.
 
@@ -133,6 +151,8 @@ Haksız eylem faili, ihtar ve ihbara gerek olmaksızın, zararın doğduğu anda
 
 ## İstanbul BAM 9. HD 2022/2289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848130200)
+
 Dosya kapsamından, 05/04/2014 tarihinde davalı şirket adına kayıtlı ve diğer davalı ... AŞ tarafından ZMMS ile sigortalanan ... plakalı aracın davalı ...'nun sevk ve idaresinde iken, davacının yolcu olarak bulunduğu dava dışı ...'nın kullandığı ... plakalı araca çarpması ile meydana gelen trafik kazasında davacının yaralanması nedeniyle davalı sürücünün kusuru ile sınırlı olmak kaydıyla maddi manevi tazminat talep edildiği anlaşılmaktadır. Birleşen dosyada ise davacı vekili dava dilekçesi ile; "İstanbul 18. Asliye Ticaret Mah. 2015/491 E. sayılı dosyasında daha önce davamızı ıslah ettiğimiz ve aynı davada tekrar ıslah yapılamayacağı ise HMK 176/2 "(2) Aynı davada, taraflar ancak bir kez ıslah yoluna başvurabilir." maddesinin bir sonucudur. Bu nedenle 24.01.2020 tarihli bilirkişi ek raporu ile davalıların sorumlu tutulacağı miktar olan %20 kusur oranı ile orantılı olarak 5.576,43 TL tutarı ve 27.03.2018 tarihli ıslah dilekçemiz ile 4.092,44 TL'ye ıslah edilince taleplerimizde eksik kalan 1.483,99 TL maddi tazminat için işbu davayı açma ve işbu davanın İstanbul 18. Asliye Ticaret Mahkemesi 2015/491 Esas sayılı dosyasında birleştirilmesini talep etme zarureti hasıl olmuştur.
 " şeklindedir. HMK'nın 341/2. maddesine göre miktar veya değeri üçbin Türk Lirasını geçmeyen mal varlığı davalarına ilişkin kararlar kesindir. Yeniden değerleme oranındaki artış sonucu somut olayda yerel mahkeme hükmünün verildiği 2020 yılı için HMK'nın 341/2. maddesindeki kesinlik sınırı 5.390,00 TL olacaktır. Bu halde, davanın kabul edilen maddi tazminat miktarı karar tarihine göre uygulanması gereken 2020 yılı için öngörülen kesinlik sınırının altında kaldığından tarafların İlk Derece Mahkemesince verilen karara karşı HMK'nın 341/4.fıkrası gereğince istinaf hakkı yoktur. Yerel mahkemece, kanun yolunun açık olduğunun belirtilmesi de sonuca etkili değildir. Bu nedenle davacı vekilinin istinaf başvurusunun HMK'nın 352/1-b maddeleri gereğince reddine karar verilmiştir. Yargıtay 17.
 
@@ -141,6 +161,8 @@ Dosya kapsamından, 05/04/2014 tarihinde davalı şirket adına kayıtlı ve di�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-a-Davacı vekilinin maddi tazminata yönelik istinaf başvurusunun HMK'nın 352/1-b maddesi uyarınca REDDİNE, b-Davacı vekilinin manevi tazminata ilişkin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/2213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846693300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

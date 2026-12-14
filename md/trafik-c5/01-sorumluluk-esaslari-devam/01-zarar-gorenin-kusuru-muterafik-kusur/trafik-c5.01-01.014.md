@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660032600)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -40,6 +42,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-a) Feri müdahil ... vek
 
 ## İstanbul BAM 9. HD 2021/821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657728100)
+
 Dava, ölümlü - yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -57,6 +61,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... A.Ş. vekili 
 …
 
 ## İstanbul BAM 9. HD 2021/521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647430000)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -77,6 +83,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... ve ... vekili
 
 ## İstanbul BAM 8. HD 2021/431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639377800)
+
 Sigorta kuruluşunun başvuru tarihinden itibaren en geç 15 gün içerisinde başvuruyu yazılı olarak cevaplamaması veya verilen cevabın talebi karşılamadığına ilişkin uyuşmazlık olması halinde, zarar gören dava açabilir veya 5684 sayılı Kanun çerçevesinde tahkime başvurabilir." Söz konusu madde ile dava açmadan önce zorunlu mali sorumluluk sigorta şirketine başvuru yapılması dava şartı haline getirilmiştir.14/05/2015 tarihli 29355 sayılı Resmi Gazetede yayınlanarak 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.2.maddesinin 3.paragrafı ile aynı genel şartların C.7.maddesi başlığı ile birlikte 02/08/2016 gün 29789 sayılı Resmi Gazetede yayınlanarak yürürlüğü giren düzenlemeyle değiştirilmiş ve genel şartların Ek 6.maddesinde de tazminat ödemesinde istenilecek belgelerin neler olduğu açıklanmıştır. Genel şartların B.2.maddesinin 3.paragrafındaki değişiklik "Sigortacı; hak sahibinin, kaza veya zararın tespit edilebilmesi için bu genel şartlar ekinde yer alan gerekli tüm belgeleri sigortacının merkez veya şubelerinden birine ilettiği tarihten itibaren 8 iş günü içinde tazminatı hak sahibine öder.
 Sigortacının kendisine iletilen belgelere haklı olarak itiraz etmesi veya kendisinin hak sahibinden ya da başka bir kurumdan haklı olarak yeni bir belge talep etmesi halinde söz konusu süre, yeni talep edilen belgenin sigortacının merkez veya şubelerinden birine iletilmesinden sonra başlar. Sigortacı, hak sahibinden münhasıran hak sahibinin tazminat hakkını etkileyen bilgi ve belgeleri talep edebilir. " şeklindedir.Somut olaya dönüldüğünde, taraflar arasında dava açılmadan önce ...na yazılı şekilde başvuruda bulunulduğu konusunda bir uyuşmazlık bulunmamaktadır. Taraflar arasındaki uyuşmazlık; başvuru sırasında bazı belgelerin ibraz edilmemiş olması halinde, başvurunun geçersiz olduğu diğer bir ifadeyle bu durumun başvuru şartının yerine getirilmemesi halini oluşturup oluşturmayacağına ilişkindir.Az yukarıda açıklanan KTK'nın 97.madde hükmü uyarınca, dava şartı haline getirilen husus dava açılmadan önce sigorta şirketine yazılı başvuruda bulunulması gereğidir.
 
@@ -91,6 +99,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve başlıkta yazılı 
 
 ## İstanbul BAM 9. HD 2021/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639433200)
+
 Dava, yaralamalı trafik kazası nedeniyle sürekli bakım gideri istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -104,6 +114,8 @@ Ancak poliçe teminatının 100.000,00 TL olması sebebi ile poliçe teminatı i
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634606300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -121,6 +133,8 @@ Eksik olduğu bildirilen maluliyet oranını gösterir sağlık kurulu raporunun
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekili ile davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631342800)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

@@ -119,6 +119,8 @@ KTK'nın 98/1 ve 99/1. maddeleri ile Zorunlu Mali Sorumluluk Sigorta Poliçesi G
 
 ## İzmir BAM 4. HD 2026/801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201650800)
+
 Davalı ...vekili cevap dilekçesinde özetle;
 
 …
@@ -130,6 +132,8 @@ Yargıtay kararları gereğince müterafik kusura ilişkin savunma bir def’i o
 İlk derece mahkemesince taraflarca gösterilen delillerin toplanmasında, değerlendirilmesinde esas ve usul bakımından hukuka aykırılık bulunmadığı ve taraf vekillerinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkrası (b-1) bendi uyarınca istinaf başvurularının AYRI AYRI ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2026/741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206620100)
 
 Davacı vekili 30.03.2023 tarihli ıslah dilekçesi ile 1.000,00 TL olan taleplerini 125.444,00 TL artırarak toplam 126.444,00 TL destekten yoksun kalma tazminatının kaza tarihi olan 22.01.2021 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesini talep etmiştir.
 
@@ -148,6 +152,8 @@ Dosyada bulunan Manisa CBS'nın 2021/1101 soruşturma nolu dosyadan verilen taki
 Manisa Asliye Ticaret Mahkemesinin 27.09.2023 tarih 2022/459 E. - 2023/525 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2026/613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202189200)
 
 Davacılar vekili dava dilekçesinde özetle; ZMSS poliçesi bulunmayan ...plakalı motosikletin, sürücü ... ... sevk ve idaresindeyken, 03/05/2015 tarihinde tek taraflı kaza yaptığını, motosiklette yolcu olarak bulunan davacıların murisi ...'ın vefat ettiğini, müvekkillerinin desteklerinden yoksun kaldıklarını, destekten yoksun kalma tazminatı talebi ile davalıya başvurduklarını, davalı tarafça kısmi ödeme yapıldığını, ancak bu ödemenin yetersiz olduğunu iddia ederek fazlaya ilişkin haklarının saklı tutulması koşuluyla, her bir davacı için 1.000,00 'er TL'den olmak üzere toplam 2.000,00 TL destekten yoksun kalma tazminatının olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -210,6 +216,8 @@ Sayılı ilamı) değerlendirildiğinden aksi yöndeki istinaf itirazının yeri
 İlk derece mahkemesinin hükmü usul ve esas yönünden hukuka uygun bulunduğundan davalı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2026/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202197700)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilleri...'in eşi ve ...'ın babası ...nın 08/01/2009 tarihinde ... plakalı motosikletine ... plakalı kamyonun çarpması sonucu vefat ettiğini, müvekkiller adına tüm maddi ve manevi alacakları hususunda davalıya ihtarname keşide edildiğini, davalı sigorta şirketinin murisin kazada % 100 kusurlu olması nedeniyle talebi reddettiğini, müvekkili...'in kendisi ve çocuklarının masrafını karşılayacak maddi imkanı bulunmadığını, yaşanan bu kazadan sonra müvekkillerinin mağdur olduğunu beyanla fazlaya ilişkin hakların saklı kalmak kaydıyla şimdilik toplam 30.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihi olan 24/03/2016 tarihinden itibaren yasal faiziyle beraber davalıdan tahsilini talep ve dava etmiştir.
 

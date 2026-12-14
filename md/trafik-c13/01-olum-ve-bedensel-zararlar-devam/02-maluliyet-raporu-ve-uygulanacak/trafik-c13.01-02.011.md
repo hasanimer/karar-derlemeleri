@@ -135,6 +135,8 @@ hükme esas alınan raporda karar tarihine en yakın asgari ücret verilerinin u
 
 ## Adana BAM 3. HD 2026/1625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208967800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın reddine karar verilmiştir.
 
 …

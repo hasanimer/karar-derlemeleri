@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2022/1785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827372600)
+
 2918 sayılı KTK'nın 85. maddesi uyarınca motorlu bir aracın karayolunda işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına neden olması halinde o aracı işleten zarara uğrayan 3. kişilere karşı tehlike sorumluluğu esasına göre sorumludur. 2918 sayılı Kanunun 86. maddesinde ise, bu Kanun’un 85. maddesinde düzenlenen sorumluluktan kurtulma ve sorumluluğu azaltma koşullarına yer verilmiştir.
 Bu düzenlemelere göre, araç işleteni veya araç işleteninin bağlı bulunduğu teşebbüs sahibi, kendisinin veya eylemlerinden sorumlu tutulduğu kişilerin kusuru bulunmaksızın ve araçtaki bozukluk kazayı etkilemiş olmaksızın kazanın bir mücbir sebepten veya zarar görenin veya üçüncü kişinin ağır kusurundan ileri geldiğini ispat ederse sorumluluktan kurtulabilecek; sorumluluktan kurtulamayan işleten veya araç işleticisinin bağlı olduğu teşebbüs sahibi ise kazanın oluşunda zarar görenin kusurunun bulunduğunu ispat ederse, hakim, durum ve şartlara göre tazminat miktarını indirebilecektir.Meydana gelen kazada araç sürücüsünün hiç kusurunun bulunmaması halinde kaza ile araç sürücüsünün sorumluluğu arasında uygun illiyet bağı ortadan kalkmış olacağından, 2918 sayılı KTK 86. maddesi uyarınca işletenin dolayısıyla işletenin sorumluluğunu üstlenen zorunlu mali mesuliyet sigortacısının sorumluluğu da ortadan kalkacaktır. (Yargıtay 4. Hukuk Dairesi'nin E:2021/14785, K:2021/3429 sayılı kararında da aynı yönde kabul ve açıklamalara yer verilmiştir.)Somut olayda; 23/09/2020 günü saat 13:40 sıralarında sürücü ... sevk ve idaresindeki ... plakalı otomobil ile ...
 Bulvarını takiben ... istikametinden Otogar istikametine seyri sırasında geldiği olay yerinde aracının ön sağ köşe kısımları ile kendisiyle aynı yönde seyir halinde olan sürücü ... idaresindeki ... plakalı otomobilin sol arka kapı kısımları ile çarpışması akabinde ... plakalı otomobilin savrularak orta refüjde bulunan ağaca çarpması neticesinde davacıların desteği ... 'ın ölümüyle sonuçlanan trafik kazası meydana gelmiştir.
@@ -33,6 +35,8 @@ Bu itibarla; dava konusu trafik kazasında, ... plaka sayılı araç sürücüs�
 eki mahiyetindeki görevlilerce çekilmiş ... plakalı araca ait kaza yeri fotoğraflarının incelenmesinde ... plakalı aracın sol yan arka kısımlarında, özellikle sol arka kapıda derin göçük olduğu görülmektedir. Dolayısıyla davacılar vekilinin aksi yöndeki istinaf itirazları haklı bulunmamıştır.Netice itibariyle; davalı aleyhine açılan maddi tazminat davasının ilk derece mahkemesince reddine karar verilmesinde hukuka aykırılık bulunmadığından, davacıların yukarıda anılan hususlara değinen istinaf istemleri yerinde görülmemiştir.6100 sayılı HMK'nın 353/1-b-1 maddesinde belirtilen koşulların varlığı halinde, incelenen ilk derece mahkemesine ait dava dosyasındaki kararın usul ve esas yönünden hukuka uygun olduğunun anlaşılması durumunda istinaf incelemesi sırasında istinaf talebinin esastan reddine karar verileceği düzenlenmiştir. Bu durum istinaf incelemesi sırasında duruşma yapılmadan karar verilebilecek haller kapsamında yer almaktadır.Hal böyle olunca yukarıda açıklanan nedenler ve tüm dosya içeriğine göre; istinaf başvurusunda bulunanın sıfatı ve istinaf nedenleriyle sınırlı olarak yapılan inceleme üzerine; ilk derece mahkemesince taraflarca gösterilen delillerin toplanmasında …
 
 ## Adana BAM 3. HD 2022/1768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804300800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacının davalı aleyhine açtığı maddi tazminat davasının ıslah ile birlikte kabulü ile, davacı ... için 260.226,71 TL, davacı ... için 32.958,57 TL, davacı ... için 14.991,46 TL destekten yoksun kalma tazminatı olmak üzere toplam 308.176,74 maddi tazminatın temerrüt tarihi olan 11/09/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte poliçe limiti ile sınırlı olmak şartı ile (miktar poliçe limiti dahilinde) davalıdan tahsili ile davacı ...’e kendi adına asaleten, diğer iki davacı adına velayeten verilmesine karar verildiği görüldü.
 
@@ -53,6 +57,8 @@ Dava konusu olayın bir iş-trafik kazası olduğu, 2918 sayılı Karayolları T
 
 ## İstanbul BAM 40. HD 2022/1763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824875700)
+
 KTK 109. maddesi uyarınca 2 yıllık zamanaşımı süresinde dava açılmadığından davanın zamanaşımı yönünden reddi gerektiğini, asıl kusurlu olan tarafın davacı olduğunu, kaza sonrası davacının, Osmaniye Devlet Hastanesi'ne götürüldüğünü ve davacının herhangi bir hayati tehlikesinin olmadığı ve BTM ile giderilebilir lezyon ve bulgularının olduğunun saptandığını, bu rapora rağmen yerel mahkemece tazminata hükmedildiğini, takdir edilen manevi tazminatın fahiş olduğunu belirterek, ilk derece mahkemesinin kararının kaldırılmasını talep etmiştir. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.Dosya istinaf incelemesi için dairemize gönderildikten sonra davacı vekili 15/09/2022 tarihli dilekçesiyle davadan vazgeçtiğini beyan ederek, vazgeçme sonucu davanın açılmamış sayılmasına karar verilmesini talep etmiş, Dairemizce HMK 123. maddesi uyarınca davalılara tebligat çıkarılmış ise de davalılar geri alma beyanına açıkça rıza göstermediklerinden davacı vekilinin geri alma beyanına itibar edilmemiş ve davacı vekilinin ve davalı ... vekilinin istinaf itirazlarının incelenmesine geçilmiştir. Dosya kapsamından, 30/04/2015 tarihinde, davalı ... nezdinde trafik sigorta poliçesi ile sigortalı, davalı ... yönetimindeki ... plakalı araç ile davacının yönetimindeki elektrikli bisiklete çarpması sonucu gerçekleşen trafik kazasında davacının yaralandığı anlaşılmış, mahkemece alınan 24/10/2019 tarihli Çukurova Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Adli Tıp Kurul Raporunda davacıda meydana gelen yaralanmaların meslekte kazanma gücünde kayıp oluşturmadığı, olay tarihli mevcut yaralanmalar nedeniyle geçici işgöremezlik için öngörülen sürenin 15 gün olduğu tespit edilmiştir.
 1-Davalı ... vekilinin zamanaşımına yönelik istinaf itirazının değerlendirilmesi;
@@ -65,6 +71,8 @@ Somut olayda; trafik kazası 30/04/2015 tarihinde meydana geldiğinden davacın�
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekili ile davalı ... vekilinin istinaf başvurularının HMK'nin 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 9. HD 2022/1756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815590000)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -81,6 +89,8 @@ Müteselsil sorumluluğa ilişkin TBK'nın 162/1.maddesine göre müteselsil bor
 B-Davalı ... Sigorta şirketi vekili ile davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2022/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804252500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece 27/07/2022 günlü ara karar ile; davacı vekilinin ihtiyati haciz talebinin reddine karar verilmiştir.
 
@@ -100,6 +110,8 @@ Hatay 6. Asliye Hukuk Mahkemesinin Mersin 1. Asliye Ticaret Mahkemesinin 2022/..
 
 ## İzmir BAM 20. HD 2022/1721 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827944500)
+
 Davalı vekili cevap dilekçesinde özetle; yetkili mahkemenin İstanbul Anadolu Mahkemeleri olduğunu, yetki itirazlarının bulunduğunu, davacının müvekkili şirkete başvurusu üzerine tazminat hesabı yapılabilmesi için maluliyet raporunun talep edildiğini, davacı tarafça belgelerin ibraz edilemeden dava açıldığını bu nedenle müvekkili şirkete yapılan başvurunun değerlendirilemediğini bildirerek, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -115,6 +127,8 @@ Davaya konu trafik kazasının, 24/08/2015 tarihinde, davacının sevk ve idares
 Davalı vekilinin istinaf kanun yolu başvurusunun KISMEN KABULÜ ile; İzmir 3. Asliye Ticaret Mahkemesi'nin 15/10/2019 tarihli 2017/334 Esas ve 2019/966 Karar sayılı hükmünün HMK'nın 355. ve 353/(1).a.6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/1691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828076700)
 
 Davacı vekili dava dilekçesinde özetle;
 15/04/2012 günü sürücü ...'nın sevk ve idaresindeki davalı kurum tarafından Yeşilkart sorumluluğundaki... plaka sayılı aracın şerit üzerinde yakıtı bittiği için müvekkili ... tarafından iteklenen, sürücülüğünü ise ...'ün yaptığı ... sayılı araca çarpması sonucunda yaralamalı trafik kazası meydana geldiğini, müvekkilinin kazada herhangi bir kusurunun bulunmadığını, kaza sonucu müvekkilinin sakat kaldığını ve çalışamaz hale geldiğini, müvekkilinin zararlarının kusur ve aktüerya bilirkişileri tarafından hesaplanacağından belirsiz alacak davası açma zorunluluğu doğduğunu, davalıların her birine ayrı ayrı başvurulduğunu, ...nın zarara karşılık 45.604,87 TL ödeme yaptığını, söz konusu ödemenin az olup ibranamenin iptali gerektiğini, diğer davalının ise başvuruyu reddettiğini ileri sürerek, fazlaya ilişkin dava ve talep hakları saklı kalmak kaydı ile belirsiz alacak davası olarak davacı için kalıcı sakatlıktan doğan güç ve efor kaybı nedeniyle 1.000,00 TL ve geçici iş göremezlik sebebiyle 100,00 TL maddi tazminatın başvuru tarihinden itibaren işleyecek ticari faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
@@ -141,6 +155,8 @@ Taraf vekillerinin istinaf itirazlarının KABULÜ ile, İzmir 1. Asliye Ticaret
 
 ## İzmir BAM 20. HD 2022/1684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828002100)
+
 Davalı ...
 
 …
@@ -160,6 +176,8 @@ Dosya kapsamındaki bilgi ve belgelerin incelenmesinde; trafik kaza tespit tutan
 Davacı vekili ile davalı ... A.Ş. vekilinin istinaf itirazlarının KABULÜNE; İzmir 5. Asliye Ticaret Mahkemesi'nin 2017/385 Esas - 2018/1198 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Diyarbakır BAM 4. HD 2022/1673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830114000)
 
 Davacı vekili ... tarihinde sunduğu dava dilekçesinde, .... tarihinde davacı müvekkillerinden ....sevk ve idaresi altında bulunan ....plakalı traktörün yolun kendisine ayrılmış olan sağ şeridine römorkta buluna diğer davacılar ile birlikte ....'e doğru hareket ederken, davalı siorta tarafından ZZMS sigorası ile sigortalı, .... sevk ve idaresinde uluann ....plakalı trın arkadan çarpması neticesinde meydana gelen trafik kazasında müvekkillerinin yaralandıklarını, kazada asli kusurlu olanın .... olduğunu ileri sürerek, HMK 107 ye göre belirsiz alacak davası olarak her bir davacı için şimdilik 1000'er TL olmak üzer 4000 TL maddi tazminat ile, davacı.... için 40.000 TL, davacı ... için 20.000 TL, davacı ...için 10.000 TL olmak üzere toplam 70.000 TL manevi tazminatın olay tarihindne itibetran işleyecek yasak faizi ile birlik davalardan müşeterek ve mğteselsilen tahsilini talep etmiş, ve dava neticesinde hak kaybına uğramamak ve kararın ifasının imkansız hale gelmemesi adına ayrıca davalıların mal kaçırma ihtimaline binaen davalılar adına kayıtlı ve kazaya karışan araç olan ... plakalı tır ile bunmun dışında mahkemece tespit edileek olan taşınır, taşınamz mallar üzerine ihtiyati haciz
 şerhinin teminatsız olarak konulmasını talep etmiştir.

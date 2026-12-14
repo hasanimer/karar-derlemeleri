@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2021/627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657830800)
+
 Ticaret AŞ'nin maliki olduğu ... plaka sayılı araç sürücüsü ...'in, önceden teknik olarak belirlenmiş hızın gerekli şartlara uygunluğunu sağlanmasına, banket kullanımı kural ve yasaklarına ilişkin emredici trafik kurallarını ihlal etmesi ve yasal limitlerin üzerinde alkollü olması nedeniyle %100 oranında asli ve tamamen kusurlu olduğu; kazadaki oluş ve sürücünün alkol düzeyi birlikte dikkate alındığında, alkolün etkisi yanında, sürücü ...'in değinilen kural ihlali, dikkatsizliği ve tedbirsizliğinin kazanın meydana gelmesinde etkili olduğundan, kazanın oluşmasında münhasıran alkolün etkili olmadığını bildirmişlerdir. 2918 sayılı Karayolları Trafik Kanununun (KTK) 91/1'inci maddesinde, “İşletenlerin, bu Kanunun 85 inci maddesinin birinci fıkrasına göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur”.
 Aynı Kanunun 85/1'inci maddesinde; bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yararlanmasına yahut bir şeyin zarara uğramasına sebep olursa, araç işletenin bu zarardan sorumlu olacağı belirtilmiş, anılan Kanununun 85'inci maddesinin son fıkrasında maddesinde ise,“ işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur.” hükmüne yer verilmiş, dava konusu rizikonun gerçekleştiği ve ZMSS poliçesinin akdedildiği tarihte yürürlükte bulunan Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının (KZMSSGŞ) A-3'üncü maddesinde sigortanın kapsamı, “Sigortacı bu poliçede tanımlanan motorlu aracın işletilmesi sırasında üçüncü şahısların ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı 2918 sayılı Karayolları Trafik Kanunu’na göre sigortalıya düşen hukuki sorumluluk çerçevesinde bu Genel Şartlarda içeriği belirlenmiş tazminatlara ilişkin talepleri, kaza tarihi itibariyle geçerli zorunlu sigorta limitleri dahilinde karşılamakla yükümlüdür” biçiminde ifade edilmiştir.
 Görülmektedir ki ZMSS, araç işleteninin üçüncü kişilere verdiği zararlardan doğan sorumluluğunu sigorta güvencesi kapsamına almaktadır.
@@ -32,6 +34,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 40. HD 2021/262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665917200)
+
 Yargıtay 17.Hukuk Dairesi ve Dairemizin yerleşik kararlarında belirtildiği üzere; zorunlu mali sorumluluk sigortası; motorlu bir aracın karayolunda işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına neden olması halinde, o aracı işletenin, zarara uğrayan 3. kişilere karşı olan sorumluluğunu belli limitler dahilinde karşılamayı amaçlayan ve yasaca yapılması zorunlu kılınan bir sorumluluk sigortası türüdür. Bu sebepledir ki, sigorta şirketinin sorumluluğu, sigortalı araç sürücüsünün kusuru oranında ve poliçe limitiyle sınırlıdır. Zira, kanunun emredici hükmü gereği yaptırılan zorunlu trafik sigortalarında sigortacı, işletene düşen hukuki sorumluluğu teminat altına aldığına göre, ancak işletenin sorumlu olduğu oranda zarardan sorumlu olacaktır. İşletene hukuken yükletilemeyen zarardan, onun sorumluluğunu teminat altına alan sigortacının sorumlu tutulması da mümkün değildir. KTK'nın 86/1. maddesi gereği ise, işletenin eylemlerinden sorumlu olduğu kişilerin kusursuzluğu oranında sorumluluğunun kalkacağı açıktır. Somut uyuşmazlıkta;
 İlk Derece Mahkemesince karara dayanak yapılan 04/01/2018 tarihli bilirkişi raporunda; dava konusu kazanın meydana gelmesinde ... plakalı aracın sürücüsü ...'nun %100 oranında kusurlu olduğu, davalı nezdinde ZMSS poliçesi ile sigortalı bulunan ... plakalı aracın işleteni-sürücüsü ...'ın kusurunun bulunmadığı mütalaa edilmiştir. Yine Yargıtay 12.Ceza Dairesinin 06/04/2016 tarihli ve 2016/905 Esas - 2016/5717 Karar sayılı kararıyla onanmasına karar verilerek kesinleşen Yalova 1.Asliye Ceza Mahkemesinin 03/12/2014 tarihli ve 2014/342 Esas - 2014/607 Karar sayılı kararında, kazanın meydana gelmesinde ... plakalı araç sürücüsü ...'nun, yüksek promil alkollü olması, hatalı sollama yapması ve şerit tecavüzünde bulunması nedeniyle tam kusurlu olduğu ve eyleminin bilinçli taksir olarak nitelendirildiği anlaşılmıştır. Ayrıca İlk Derece Mahkemesi kararının gerekçesinde de, davalı nezdinde ZMSS poliçesi ile sigortalı bulunan ... plakalı araç sürücüsü ...'ın, kazanın meydana gelmesinde kusurunun bulunmadığı yönünde tespit yapılmıştır.
 
@@ -40,6 +44,8 @@ Yargıtay 17.Hukuk Dairesi ve Dairemizin yerleşik kararlarında belirtildiği �
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-)Davalı vekilinin istinaf başvurusunun kabulü ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2021/256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629296400)
 
 Her ne kadar dava konusu taleplerin teminat dışı olması sebebiyle davayı kabul anlamına gelmese de müvekkili şirkete sigortalı aracın işleteni ...'a ihbar edilmesine, huzurdaki davada sigortalı araç sürücüsü müteveffa ...'un kaza anında 1,87 promil alkollü olması sebiyle iş bu dava sonucu tazminata hükmedilmesi halinde işletene rücu hakkını saklı tutuklarını, davacıların 19/10/2015 tarihinde meydana gelen trafik kazası nedeniyle vefat eden muris ...'un desteğinden yoksun kaldıkları ididasıyla maddi tazminat davası açılmış olduğunu, bu davanın hukuku dayanaktan yoksun olduğunu, ... plakalı aracın müvekkili şirket nezdinde ... numaralı Karayolları Motorlu araçlar ZMMS (trafik) sigorta poliçesi ile 20/07/2015-20/07/2016 tarihleri arasında ... adına sigortalı olduğunu, kusur oranıyla sınırlı olmak üzere kaza tarihi itibariyle kişi başı azami teminatın 290.000,00-TL olduğunu, ...'un sigortalı araç sürücüsü olup kazada asli kusurlu olduğunu, 01/06/2015 tarihinde yürürlüğe giren Zorunlu Mali Sorumluluk Sigorta Poliçesine göre teminat dışı olduğunu, davacının taleplerinin 14/05/2015 tarihinde 29355 sayılı Resmi Gazetede yayımlanan Trafik Poliçesi Genel Şartları ile açıkça teminat dışı
 bırakıldığını, kazanın yürürlük tarihinden sonra 19/10/2015 tarihinde meydana geldiğini, davanın reddi gerektiği , kusur durumunun tespiti için Adli Tıp Kurumundan rapor alınması gerektiğini, davayı kabul anlamına gelmemekle birlikte müvekkili şirketin dava tarihinden itibaren faizden sorumlu olduğunu, avans faiz talebinin haksız olduğunu, açıklanan nedenlerle fazlaya ilişkin dava ve talep hakları saklı kalmak kaydıyla davacı taleplerinin 01/06/2015 tarihli trafik sigortası genel şartlarına göre teminat dışı kalması nedeniyle davanın reddine, huzurdaki dava sonucunda müvekkili şirket sigortalısına rücu hakkı doğacağından sigortalı ...'a ihbarına, Adli Tıp Kurumundan kusur raporu alınmasına, haksız ve hukuki dayanaktan yoksun davanın reddine, karar verilmesini istemiştir. Mahkemece yapılan yargılama sonunda "Dava, hukuki niteliği itibariyle trafik kazasına dayalı olarak açılan destekten yoksun kalma tazminatı talebine yöneliktir.
@@ -54,6 +60,8 @@ MUHALEFET ŞERHİ Görülmekte olan davada, davacı taraf davalı sigorta şirke
 
 ## İstanbul BAM 8. HD 2020/530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579332200)
+
 Dava, trafik kazasından kaynaklanan geçici ve kalıcı iş göremezlik tazminatı isteğine ilişkindir.
 
 …
@@ -67,6 +75,8 @@ Hukuk Dairesinin 06/12/2018 gün ve 2016/2599 Esas, 2018/11822 Karar sayılı i�
 HÜKÜM: Gerekçe uyarınca; 1-Yukarıda başlıkta yazılı bulunan ilk derece mahkemesi kararına karşı davalı ... Sigorta A.Ş. vekili tarafından yapılan istinaf itirazlarının yukarıda (2) sayılı bentte gösterilen nedenle KABULÜNE, davalının öteki istinaf itirazlarının ise yukarıda (1) sayılı bentte açıklanan nedenlerle REDDİNE, 2-İstinaf yasa yoluna başvuran davalı tarafından peşin olarak yatırıldığı anlaşılan 750,50-TL istinaf karar ve ilam harcının talep halinde davalı ... Sigorta A.Ş'ne İADESİNE, 3-İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine YER OLMADIĞINA, 4-Davalının istinaf aşamasında yaptığı diğer giderlerin takdiren üzerinde bırakılmasına, 5-İstinaf istemine konu olan ve başlıkta yazılı bulunan Kocaeli 1.Asliye Ticaret Mahkemesinin 19/12/2017 gün ve 2019/259 E, -2019/721 sayılı kararının HMK.m.353/1-b/2 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2020/360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577364600)
 
 Dava, kasko sigortasından kaynaklanan alacak istemine ilişkindir.
 
@@ -85,12 +95,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 8. HD 2020/147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570798700)
+
 Taşıtın uyuşturucu maddeler veya Karayolları Trafik Kanunu uyarınca yasaklanan miktardan fazla içki almış kişiler tarafından kullanılması sırasında meydana gelen zararlar” düzenlemesi karşısında %100 kusurlu olup 1.00 promil ve üstü alkollü sürücülerin emniyetli araç sevk ve idare edemeyecek durumda olmaları nedeniyle meydana gelen zarar münhasırlık raporu aranmadan sigorta teminatı kapsamı dışında sayılacak olmasına, somut olayda davacının davalı sigorta şirketince iddia edildiği üzere 0,53 promil alkollü olduğu kabul edilse dahi bu miktarın kazanın münhasıran alkolün etkisiyle meydana gelmiş olduğunun kabul edilmesine olanak bulunmamasına, bu anlamda talebin teminat kapsamında bulunmasına, davalı sigorta şirketince yaptırılan ekspertiz raporu ile araçta meydana gelen hasarın belirlenmiş olması dikkate alındığında bilirkişi raporu alınmadan söz konusu ekspertiz raporu esas alınarak karar verilmesinde bir usûlsüzlük bulunmamasına, araca pert işlemi uygulanmasının gerektiğinin tespit edilmesi halinde gerekli belgelerin sigorta şirketine ibraz edilmesi gerekmekte ise de hasar tazminatı, ilgili belgeler ibraz edilmeden ödenmeyeceğinden bu hususun hükmün infazı aşamasında da dikkate
 alınabilecek nitelikte bulunmasına, 5684 sayılı Kanunun 30/17.maddesi gereğince davacı lehine tam vekâlet ücretine hükmedilmesinde bir yanlışlık bulunmamasına göre davalı sigorta şirketi vekilinin istinaf talebinin HMK.353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerekmektedir.
 
 HÜKÜM: Gerekçe uyarınca; 1-Davalı ... Sigorta A. Ş. vekili tarafından, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 11/12/2017 tarih ve 2017/İ.4941-2017/İHK-5165 sayılı kararına karşı yapılan istinaf talebinin HMK 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2019/3732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548515000)
 
 Dava, tek taraflı trafik kazasından kaynaklanan iş gücü kaybı maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -106,10 +120,14 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 3. HD 2019/1101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510664800)
+
 GEREĞİ DÜŞÜNÜLDÜ:Dava, davacıya zorunlu mali sorumluluk sigorta poliçesi ile sigortalı araç sürücüsünün promil alkollü olarak, bir başka araca çarpıp hasara uğramasına sebebiyet verdiği, bu hasarın karşı yana ödendiği, ancak, kendi sigortalısının, sigorta genel şartlarına aykırı alkollü araç kullanması nedeniyle, bu hasarın ödenmesinden dolayı rücuen kendi sigortalısına karşı açılan tazminat davasıdır.Görüldüğü üzere sigortalı-sigortacı arasında, trafik kazası sonucu ödenen bedelin, sigorta şartlarına aykırı davranıştan dolayı iadesi amacıyla açılan bir dava sözkonusudur.Hakimler ve Savcılar Kurulu Birinci Dairesinin 25/10/2018 tarihli ve 1666 sayılı İstanbul Bölge Adliye Mahkemeleri işbölümüne ilişkin kararı gereğince "Sigortalının kendi trafik kasko sigortasına, trafik sigortasının da kendi sigortalısına karşı açtığı tazminat davaları ile yolcu taşıma ilişkisi dâhil sigortanın taraf olduğu her türlü cismani ve maddi zararlı trafik kazalarından doğan davalar nedeniyle verilen hüküm ve karar"a karşı istinaf inceleme görevinin 8. ve 9.
 Hukuk Dairesi'ne ait olduğu belirlendiğinden, dairemizin bu istinaf başvurusunu incelemeye görevli olmadığı kanaatiyle dosyanın İstanbul Bölge Adliye Mahkemesi 8. veya 9. Hukuk Dairesine gönderilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 40. HD 2019/824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577690900)
 
 Dava, trafik kazasından kaynaklanan ölüm nedeniyle destekten yoksun kalma tazminatı talebine ilişkindir.
 
@@ -117,6 +135,8 @@ HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin
 Davalı vekilinin davacı ... bakımından verilen hükme karşı istinaf talepleri değerlendirildiğinde; Dosya kapsamında bulunan hazırlık soruşturması ifade tutanaklarında davacılar desteğinin içerisinde bulunduğu araç sürücüsü dava dışı sürücü ve ... isimli diğer bir kişinin birlikte alkol alarak araca bindikleri anlaşılmaktadır. Bu halde desteğin sürücüsünün alkollü olduğunu bildiği araca binmek suretiyle müterafik kusurlu olduğu kabul edilerek tazminattan müterafik kusur indirimi yapılması gerektiği halde yapılmadığı; yine dosya kapsamından sürücü ...'in arkadaşı olan desteğin olay günü gezmek amacıyla araçta yolcu konumunda bulunurken kazanın meydana geldiği, bu durumda hatır taşıması indirimi yapılması gerekirken yapılmadığı anlaşıldığından, davalı vekilinin bu yönlere ilişen istinaf itirazlarının kabulüne karar verilmesi gerekmiştir. Buna göre davacı ... için takdir edilen tazminattan % 20 müterafik kusur ve % 20 hatır taşıması indirimi olmak üzere toplam % 40 indirim yapılarak HMK'nın 353/1-b/2 maddesi gereğince aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 8. HD 2019/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497792100)
 
 1.83 promil alkollü olduğunun, kazanın araç sürücüsünün alkollü olmasından kaynaklandığının tespit edildiğini, KTK 48. maddesi ve Kasko Sigorta Genel Şartlarının 5.5 maddesi gereğince talebin teminat harici olması nedeniyle reddine karar verildiğini belirterek münhasıran alkolün etkisiyle meydana gelen kaza nedeniyle tazminat talebinin teminat dışı olduğunu, talebin reddine karar verilmesini istemiştir.Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; aralarında nörolog bilirkişinin de bulunduğu 2 kişilik bilirkişi heyetinden temin edilen rapor doğrultusunda kazanın meydana gelmesinde davacıya ait sürücüsü .... %75 oranında kusurlu olduğu, diğer araç sürücüsü .... %25 oranında kusurlu olduğu, alınan alkolün olayda münhasıran etkili olmadığı, kusur oranına göre belirlenen 48.750,00-TL hasar bedelinin davalı sigorta şirketinden tahsiline karar verilmesi gerektiği görüşünden harekle, davacının talebinin kısmen kabûlüne, 48.750,00-TL hasar bedelinin 21/07/2016 tarihinden itibaren işleyecek avans faiziyle birlikte davalı ....
 A.Ş'den alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiş, karara karşı davalı sigorta şirketi vekilince yapılan itiraz üzerine, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince itirazın reddine karar verilmiş; karara karşı davalı sigorta şirketi vekilince süresi içerisinde istinaf yoluna başvurulmuştur.Davalı sigorta şirketi vekilinin istinaf sebepleri; davacıya ait araç sürücüsünün kaza sırasında 1.83 promil alkollü olduğu, kazanın alkolün etkisiyle meydana gelmiş olması nedeniyle KTK 48. maddesi ve Kasko Sigortası Genel Şartları 5/5 maddesi gereğince talebin teminat harici olduğundan, talebin reddine karar verilmesi gerekirken kabûlüne karar verilmesinin hatalı olduğu hususlarına ilişkindir.İstinaf incelemesi dairemiz tarafından 26/06/2018 tarihinde yapılmış olup yapılan değerlendirmede;Dava; trafik kazası nedeniyle araç hasar bedelinin davalı kasko sigorta şirketinden tahsili talebine ilişkin bulunmaktadır.

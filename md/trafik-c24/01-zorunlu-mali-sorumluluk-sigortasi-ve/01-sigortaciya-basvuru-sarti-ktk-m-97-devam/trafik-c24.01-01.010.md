@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2018/1488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438374300)
+
 Davacı vekili 29.05.2017 tarihli dava dilekçesinde, dava dışı sigortalı...’a ait ... adlı işletmenin müvekkili sigorta şirketine “ Süper Kobim Paket Poliçesi “ ile sigortalı olduğunu, sigortalı işyeri önünde meydana gelen zincirleme kaza sonucu davalı sigorta şirketine sigortalı davalı ..’e ait ... plakalı aracın sigortalı işyeri camına ve doğramalarına çarparak hasar verdiğinin tespit edildiğini, hasar bedeli 2.999,60 TL nin müvekkili sigorta şirketi tarafından sigortalıya ödendiğini, alacağın tahsili amacı ile İstanbul ... İcra Müdürlüğünün... Esas sayılı dosyası ile icra takibi başlatıldığını takibin haksız itiraz sonucu durduğunu iddia ederek icra takibine karşı yapılan İtirazın iptali ile takibin devamına ve %20 den aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -39,6 +41,8 @@ Kanun çerçevesinde tahkime başvurabilir “ düzenlemesi getirilmiştir.Mahke
 İstanbul 1. Asliye Ticaret Mahkemesinin 2017/510 Esas, 2018/31 Karar ve 22.01.2018 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/1331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449843000)
 
 Davacı vekili dava dilekçesinde özetle; vekil edenine ait ... plaka sayılı aracın; davalı ... A.Ş.nezdinde Zorunlu Trafik Sigortalı olan ve davalı ...'ın maliki ...'un da sürücüsü bulunduğu,... plaka sayılı aracın kusuru neticesinde 03/11/2016 tarihinde meydana gelen trafik kazasında hasarlanarak, değer kaybına uğradığını belirterek, fazlaya ilişen haklar saklı kalmak kaydıyla vekil edenine ait araçta meydana gelen değer kaybına karşılık olmak üzere 1.000,00-TL tazminatın tüm davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -60,6 +64,8 @@ Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan 
 
 ## İstanbul BAM 8. HD 2018/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407469900)
+
 Dava, trafik kazası sonucunda meydana gelen beden gücü kaybı zararının giderilmesi isteğine ilişkindir.
 
 …
@@ -72,6 +78,8 @@ Davalı Güvence Hesabı vekilinin istinaf talebinin yukarıda açıklanan neden
 
 ## İstanbul BAM 8. HD 2018/183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561784100)
+
 Noterliğinin 30/05/2011 tarih ve ... yevmiye no'lu vekâletnamesinde ... vekil olarak tayin edildiği, ... tarafından da araçta meydana gelen değer kaybının tahsili talebinin düzenlenen temlik sözleşmesi ile davacıya temlik edildiği, vekâletname ve temliknamenin kanunun aradığı şartları haiz olmasına rağmen asıl davanın dava şartı yokluğu nedeniyle reddine karar verilmesinin hatalı olduğu, birleşen davada kaza tarihinin 26/04/2015 olduğu, değer kaybı zararının tahsili talebiyle 10/04/2017 tarihinde sigorta şirketine ihtarname gönderildiği, sigorta şirketine başvuru yapılması nedeniyle zamanaşımının durması nedeniyle zamanaşımı süresi dolmadan açılan davanın zamanaşımı nedeniyle reddine karar verilmesinin hatalı olduğu hususlarına ilişkindir.Asıl dava ile birleşen dava 06/04/2015 ve 26/04/2015 tarihlerinde meydana gelen kazalarda hasara uğrayan araçların değer kaybı zararı ve değer kaybının belirlenmesi için yaptırılan ekspertiz ücretlerinin davalı sigorta şirketinden tahsili talebine ilişkin bulunmaktadır. 1)Asıl davada davacı taraf kazaya karışan ve maliki ... olan ... plâkalı araçta meydana gelen değer kaybı ile ekspertiz ücretini talep etmiştir.
 Davacı taraf ... tarafından düzenlenen Beşiktaş .... Noterliğinin 30/05/2011 tarih ve.... yevmiye no'lu vekâletnamesi ile ... vekil olarak tayin edildiği, ... tarafından da temlikname ile araçtaki değer kaybı ve diğer taleplerin kendisine temlik edildiğini ileri sürmektedir. Ancak Beşiktaş ... Noterliğinin 30/05/2011 tarih ve ... yevmiye no'lu vekâletnamesi incelendiğinde ... plâkalı araçta meydana gelmiş veya gelecek değer kaybı zararı ile ekspertiz ücretinin tahsili talebiyle ilgili olarak .... vekil tayin edildiğine ilişkin bir ibare bulunmadığı gibi, vekil olunan ... temlik yetkisi verildiğine dair bir düzenleme de yer alamamaktadır.
 
@@ -83,6 +91,8 @@ Yargıtay 11. Hukuk Dairesinin 10/01/2017 tarih ve 2015/12222 Esas, 2017/148 Kar
 HÜKÜM: Gerekçe uyarınca;1- Usul ve yasaya uygun bulunan İstanbul 18. Asliye Ticaret Mahkemesi'nin 15/12/2017 tarih ve 2017/469 E., 2017/1060 K. Sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun HMK 353/1-b(1) maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479319000)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat isteğine ilişkindir.
 
@@ -98,6 +108,8 @@ Ancak bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden i
 İstinaf istemine konu ve başlıkta yazılı İstanbul Anadolu 4, Asliye Ticaret Mahkemesi'nin 18/04/2017 gün ve 2014/662-2017/456 sayılı kararının KALDIRILMASINA;
 
 ## İstanbul BAM 16. HD 2018/49 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394235600)
 
 Davalı vekili, davanın TTK'nun 1472.maddesi uyarınca halefiyete dayalı olarak açıldığını, olayda KTK'nun 109/4 maddesinin tatbik imkanının bulunmadığını, alacağın zamanaşımına uğradığını, zira kazanın 12/08/2011'de meydana gelip, dava tarihi olan 12/08/2013'de zamanaşımının dolduğunu, davanın ise 23/10/2014 'de açıldığını bildirerek davanın reddini istemiştir.
 

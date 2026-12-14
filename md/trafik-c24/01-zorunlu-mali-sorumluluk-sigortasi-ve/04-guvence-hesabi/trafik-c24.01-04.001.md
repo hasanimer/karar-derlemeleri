@@ -47,6 +47,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının değiş
 
 ## Yargıtay HGK 2024/136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018820100)
+
 Davacı vekili dava dilekçesinde; davalı tarafından sigortalanan araç sürücüsünün 10.11.2009 tarihinde direksiyon hâkimiyetini kaybetmesi sonucunda meydana gelen kazada araç içerisinde yolcu olarak bulunan müvekkilinin sol bacağını diz altından kaybettiğini, Ankara 2.
 
 …
@@ -63,6 +65,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2024/75 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038531500)
+
 Davacılar vekili, müvekillerinin desteği ...’un 24.12.2015 tarihinde kullandığı araçta direksiyon hakimiyetini kaybetmesi sonucu meydana gelen tek taraflı trafik kazasında vefat ettiğini, kaza tarihinde aracın trafik sigortası bulunmaması nedeniyle davalının müvekillerine destekten yoksun kalma tazminatı ödemekle yükümlü olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla her bir davacı için 500,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş; 06.02.2017 tarihli ıslah dilekçesi ile talebini 290.000,00 TL’ye yükseltmiştir.
 
 …
@@ -78,6 +82,8 @@ Kaza tarihi itibarı ile aracın zorunlu malî sorumluluk sigortası yaptırılm
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire kararında belirtilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717255900)
 
 Davacı vekili dava dilekçesinde; davalı şirkete ... Mali Sorumluluk Sigortası ile sigortalanan, diğer davalının işleteni olduğu araç içinde yolcu olarak bulunmakta iken meydana gelen kazada yaralanan dava dışı ...'ın müvekkiline sigortalı olduğunu, müvekkili tarafından sigortalısına yaralanma nedeniyle tedavi, bakım ve geçici işgöremezlik tazminatı için 20.646,17Euro ödeme yapıldığını, ödenen bedelin rücu amacıyla davalı ...Ş.’ye başvurulmasına rağmen davalı şirket tarafından 4.670Euro ödeme yapıldığını ileri sürerek kalan 15.976,17Euro’nun kaza tarihinden itibaren işleyecek ticari faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -101,6 +107,8 @@ Davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2021/514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686691400)
+
 Davacılar vekili 26.08.2015 tarihli dava dilekçesinde; 05.07.2015 tarihinde müvekkillerinin oğlu ...’in sevk ve idaresinde bulunan ve zorunlu trafik sigortası olmayan araçla yaptığı tek taraflı trafik kazasında vefat ettiğini, müvekkilleri adına destekten yoksun kalan üçüncü kişi sıfatıyla dava açtıklarını ileri sürerek her bir davacı için 1.500,00’er TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 10.05.2016 tarihli talep artırım dilekçesi ile maddi tazminat miktarını toplam 59.170,72TL’ye yükseltmiştir.
 
 …
@@ -121,6 +129,8 @@ Motorlu taşıt işletilmesi sebebiyle üçüncü kişilerin zarara uğraması h
 
 ## Yargıtay HGK 2021/103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660636400)
+
 Davacı ... (SGK/Kurum) vekili dava dilekçesinde; davalı şirket işçisi ...’nın 11.02.2009 tarihinde geçirdiği kazada 28.09.2012 tarihinde kontrol kayıtlı olmak üzere %100 oranında sürekli iş göremez hâle geldiğini, sigortalının işverene ait işi görmek için kullandığı kamyonun yolda damperinin açılması ve açılan damperin köprüye çarpması sonucu meydana gelen bu kazanın 09.06.2011 tarihli kontrol memuru inceleme raporunda iş kazası olduğunun tespit edildiğini, bu nedenle dava dışı sigortalıya davacı Kurum tarafından gelir bağlandığını ayrıca tedavi gideri harcanıp geçici iş göremezlik ödemesi yapıldığını, bu suretle Kurumun zarara uğradığını, öte yandan sigortalı tarafından davalı şirkete karşı maddi ve manevi tazminat istemiyle İzmir 4.
 
 …
@@ -136,6 +146,8 @@ Tedavi giderleri kapsamında, sigorta şirketlerinin ve Güvence Hesabının, s�
 Bir (1) numaralı uyuşmazlık yönünden davalı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2020/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602861300)
 
 Davacılar vekili 07.02.2014 havale tarihli dava dilekçesinde; davacıların desteği ...’in 04.04.2013 tarihinde sevk ve idaresindeki aracın takla atması sonucu meydana gelen tek taraflı trafik kazasında vefat ettiğini, aracın zorunlu trafik sigortası bulunmadığından davalı ...’nın zararı karşılaması gerektiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla toplam 2.000,00TL destekten yoksun kalma tazminatının olay tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş iken; ıslah dilekçesi ile talebini yükseltmiştir.
 
@@ -159,6 +171,8 @@ Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay de
 
 ## Yargıtay HGK 2020/357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615815300)
+
 Davacı vekili 12.04.2012 harç tarihli dava dilekçesinde; zorunlu mali sorumluluk sigortası bulunmayan traktörün, müvekkilinin sevk ve idaresindeki motosiklete çarpması sonucu meydana gelen kazada müvekkilinin yaralandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00TL geçici ve 7.000,00TL sürekli iş göremezlik tazminatının dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -181,6 +195,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2019/524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520386400)
+
 Karayolları Trafik Kanunundaki mali mesuliyet sigortası yaptırmaya ilişkin zorunluluğa rağmen sigorta yapılmaması halinde; işletenin hukuki sorumluluğunu üzerine alan Güvence Hesabının yukarıda belirtildiği şekilde aktarım olması halinde sorumluluğu ortadan kalkacaktır. Ancak bu haktan zorunlu mali mesuliyet sigortasının yaptırmayan araç işleteni ve şoförünün yararlanamayacaktır.
 
 …
@@ -188,6 +204,8 @@ Karayolları Trafik Kanunundaki mali mesuliyet sigortası yaptırmaya ilişkin z
 Uyuşmazlığın III. beninde belirtilen hususlar yönünden davacı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA karar düzeltme yolu kapalı olmak üzere …
 
 ## Yargıtay HGK 2018/1354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469949300)
 
 Davalı ... vekili; poliçe priminin ödenmemesi nedeniyle poliçenin daha sonra iptal edildiğini, kaza tarihi itibariyle geçerli bir sigorta poliçesi bulunmadığını bildirerek davanın reddini savunmuştur.
 
@@ -206,6 +224,8 @@ Karayolları Zorunlu Araç Trafik Sigortası Genel Şartları” C.1. maddesine 
 SONUÇ: Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115137500)
 
 Açıklanan maddi ve hukuki olgular ışığında, davalı güvence hesabının, sigortalıya ödenen geçici iş göremezlik ödeneği yönünden, kusur karşılığı ile poliçe limiti kapsamında sorumluluğunun bulunduğu gözetilerek, mahkemece, yeniden yapılacak değerlendirme sonucuna göre karar verilmelidir.
 

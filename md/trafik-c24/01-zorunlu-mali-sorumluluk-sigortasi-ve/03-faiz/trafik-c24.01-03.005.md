@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2026/69 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191765500)
+
 İstinaf nedenleri;aynı kaza nedeniyle İstanbul Anadolu 11 Asliye Ticaret Mahkemesi'nde görülerek sonuçlanan dosyada müvekkili sigorta şirketi yönünden kurulan hüküm ile eldeki davada kurulan hükümde ... poliçe teminat limitinin aşıldığı, bu durumun davacı bakımından sebepsiz zenginleşmeye yol açacağı, teminat limiti hususunda alanında uzman bir bilirkişiden rapor alınarak tespit yapılması gerektiği, müvekkili şirket tarafından aynı kaza nedeniyle başka başvuruculara ödeme yapılmış olması nedeniyle poliçe limitinin ne kadar kaldığının müvekkili şirkete sorulması gerektiği, kabul anlamına gelmemekle birlikte kabul edilen faiz cinsinin de yasal faiz olması gerekirken avans faize hükmedilmiş olmasının da usul ve yasaya aykırı olduğu mahkemece verilen kararın kaldırılması gerektiğine yöneliktir.Dava; trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ile manevi tazminat istemine ilişkindir.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; İstanbul Anadolu 11.
 ATM 2022/256 Esas 2023/905 Karar sayılı dosyası ile müteveffa ..., anne ve babası tarafından destekten yoksun kalma tazminatı ile manevi tazminat, kardeşi ... tarafından manevi tazminat talep edilmiş olmakla, ilama dayanak bilirkişi raporunda payların doğru belirlendiği ve desteğin eşi ... lehine hesap edilen tazminat gözetilerek gerek ... poliçesi kapsamında gerekse ... kapsamında garamaten hesap yapılmış olması gözetilerek Yerel Mahkemece davacı ... yönünden sigorta şirketinin her iki sorumluluk bakımından da bakiye poliçe limiti kapsamında sorumlu tutulmuş olmasında hukuka aykırılık olmamasına, ...Sigortasının yasal düzenleme gereği 1.000.000,00 TL olarak kabul edilmiş olmasında hata olmamasına ve davalı sigorta şirketi tarafından düzenlenen ... sözleşmesinde sorumluluğun kaza başına veya kişi başına olduğu hususunda açıklık bulunmadığından Mahkemece sigortalı lehine yorum yapılarak teminat limitinin kişi başına olduğunun kabul edilmesinde hata görülmemesine, sigortalı aracın kullanım amacının ticari olmasına göre tazminata avans faiz işletilmesinde isabetsizlik bulunmamasına göre davalı vekili tarafından yapılan istinaf başvurusunun reddine karar verilmesi gerekmiştir.
 
@@ -30,6 +32,8 @@ ATM 2022/256 Esas 2023/905 Karar sayılı dosyası ile müteveffa ..., anne ve b
 Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı ... Anonim Şirketi tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2026/68 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189298400)
 
 Mahkemece davacıların manevi tazminat taleplerinin tam kabulü ile kaza tarihi olan 20/10/2017 tarihinden itibaren yasal faiz işletilmesine karar verilmesinin usul ve yasaya aykırı olduğunu, yerleşik uygulamalar gözetildiğinde hüküm tarihindeki ülkenin ekonomik koşulları, paranın satın alma gücü şeklinde bir kriterin bulunmadığı, manevi tazminatın amacının kişilerin mal varlığına yönelik bir artırım veya eksiltime sebep olmak olmadığı, bu haliyle paranın alım gücü ve ekonomik koşulların manevi tazminatın belirlenmesinde rol alamayacağı, mahkemece olay tarihi ve dava tarihi dikkate alınmadan kanunda ve uygulamada bulunmayan ülkenin ekonomik koşulları ve paranın alım gücü gibi soyut gerekçelerle fahiş miktarda talep edilen manevi tazminat miktarının kabulüne karar verilmesi hakkaniyete uygun olmadığını, kaza tarihi olan 20/10/2007 tarihinde davacılar tarafından talep edilen manevi tazminat miktarı fahiş olduğunu, yargılamanın uzamasının müvekkili şirkete yüklenebilecek bir kusur olmadığını belirterek istinaf yasa yoluna başvurmuştur.Dava, ölümlü ve yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından 20.10.2007 tarihinde sürücü ...'nın sevk ve idaresindeki ... plakalı beton kamyonunun kendisine kırmızı ışık yanmasına rağmen kırmızı ışık ihlali ile hızlı bir şekilde kavşağa girerek ... yönetimindeki... plakalı araca çarpması ile meydana gelen trafik kazasında ... plakalı araçta yolcu olarak bulunan ... ile sürücü ...'ın vefat etiği, yolcular..., ... ve ...'ın yaralandığı, davacıların ...'ın vefatı nedeniyle manevi tazminat, ... ve ...'ın yaralanması nedeniyle tedavi gideri ve manevi tazminat talep ettiği anlaşılmıştır.Bakırköy 12. Ağır Ceza Mahkemesinin 2008/48 Esas sayılı dosyası ile yapılan yargılamada alınan kusur raporuna göre ... Plakalı araç sürücüsü ...'nın asli kusurlu, diğer sürücülerin kusursuz olduğunun tespit edilmiştir.
@@ -60,6 +64,8 @@ Faiz türü yönünden, davalı aleyhine avans faizine hükmedilebilmesi için t
 
 ## Adana BAM 3. HD 2025/2547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181022900)
+
 Dava, trafik kazası nedeniyle araçta oluşan hasar bedeli ve değer kaybı tazminatı talebine ilişkindir.
 
 …
@@ -68,6 +74,8 @@ Somut olay, trafik kazası nedeniyle maddi tazminat talebine ilişkin olup sigor
 Diğer yandan davalı vekilince her ne kadar ancak yasal faiz talep edilebileceği ileri sürülmüş ise de mahkemece yasal faize hükmedilmiş olduğu anlaşılmakla davalı vekilinin bu yönlü istinaf başvurusunun reddi gerekmiştir.
 
 ## İstanbul BAM 8. HD 2025/1973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187305000)
 
 Davacı vekili dava dilekçesinde özetle; davalı şirkete ait ve müvekkili şirket tarafından Zorunlu Mali Mesuliyet Sigortası ile poliçeli ...plaka sayılı araç sürücüsünün ... plaka sayılı araca çarptığını ve maddi hasarlı trafik kazası meydana geldiğini, meydana gelen trafik kazası neticesinde ... plaka sayılı araçta kaza nedeni ile oluşan hasar miktarı 29.320,69 TL'nin müvekkili şirket tarafından zarar görene ödendiğini, davacıya sigortalı araç sürücüsünün olay yerini terk ettiğini, bu nedenle Karayolları Motorlu Araçlar Trafik sigortası Genel Şartlarının” B.4-F maddesi ihlal edilmiş olduğundan müvekkili şirketin sigortalı davalıya rücu hakkının doğduğunu, ödenen hasar bedelinin rücuen tahsili amacıyla İstanbul 12.İcra Müdürlüğü’nün ... esas sayılı dosyası ile davalı aleyhine takip başlatıldığını ancak davalı tarafından takibe itiraz edildiğini beyanla itirazın iptaline, takibin devamına, davalı aleyhine %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.Davalı vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.İlk derece mahkemesince yapılan yargılama neticesinde; a-İş bu asıl davanın kabulü ile davalının İstanbul 12.
 
@@ -86,6 +94,8 @@ Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece 
 
 ## İstanbul BAM 8. HD 2025/1830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183422300)
+
 Davacı vekili dava dilekçesinde özetle: müvekkili nezdinde Zorunlu Mali Mesuliyet (trafik) Sigorta Poliçesi ile sigortalı ... plakalı aracın, 09/04/2011 tarihinde karıştığı tek taraflı kazada, aracın alkollü sürücüsü ...'ın vefat ettiğini, ölenin mirasçılarına müvekkili şirket tarafından 01/07/2015 tarihinde 122.207,00-TL destekten yoksun kalma tazminatı ödemesi yapıldığını, müvekkili şirketin sigortalısına rücu hakkı bulunduğunu ileri sürerek, 122.207,00-TL'nin ödeme tarihi olan 01/07/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini, talep ve dava etmiştir.Davalı vekili cevap dilekçesinde özetle, müvekkili davalının ...Kiralama ismi altında Denizli' de uzun ve kısa süreli araç kiralama işi ile ilgili faaliyet gösterdiğini, kazaya karışan aracın müvekkili tarafından 01/04/2011 tarihli Uzun Süreli Oto Kiralama Sözleşmesi ile dava dışı ...
 
 …
@@ -99,6 +109,8 @@ Rücuya konu ödemenin dosyada alınan bilirkişi raporu ile 122.207,00-TL olara
 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı tarafların avukatlarının istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 8. HD 2025/1764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179021600)
 
 Davacı vekili dava dilekçesi ile; müvekkilinin, 17.03.2015 tarihinde karşıya geçmeye çalıştığı sırada, davalı ...'un sevk ve idaresindeki ... plaka sayılı araç ile seyir halinde iken ters istikamete girmek suretiyle çarpması neticesinde yaralandığını, ceza yargılaması sırasında alınan bilirkişi raporu ile müvekkilinin kazanın meydana gelmesinde kusursuz olduğunun tespit edildiğini, müvekkilinin ayağının iyileşme olanağının bulunmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.000,00-TL maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiş, yargılama aşamasında sunduğu 01.11.2021 tarihli dilekçe ile, müvekkilinin geçici iş göremezliği için 5.316,21-TL, sürekli iş göremezliği için 80.507,78-TL, tedavi gideri için 1.418,21-TL olmak üzere toplam 87.242,20-TL'nin olay tarihinden itibaren işleyecek yasal faizi ile davalılardan ortaklaşa ve zincirleme olarak tahsiline karar verilmesini talep etmiştir.Davalı ... şirketi vekili cevap dilekçesi ile, davanın reddini savunmuştur.Davalı ... vekili cevap dilekçesi ile, davanın reddini savunmuştur.
 
@@ -114,6 +126,8 @@ Davacı vekili dava dilekçesi ile; müvekkilinin, 17.03.2015 tarihinde karşıy
 1/İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 16/12/2021 tarih ve 2016/58 Esas 2021/899 Karar sayılı kararına karşı davalı ... vekilinin istinaf başvurusunun yukarıda (2) nolu bentte açıklanan nedenlerle KISMEN KABULÜNE, (HMK.m.353/1-b/2)a/İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 16/12/2021 tarih ve 2016/58 Esas- 2021/899 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/1681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177387300)
 
 Davalı ...
 
@@ -153,6 +167,8 @@ Somut olaya döndüğümüzde, mahkemece, ...tarihli celsede verilen kısa karar
 
 ## Adana BAM 3. HD 2025/1379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145723200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulüyle; 12.842,00 TL değer kaybından kaynaklanan maddi tazminatın yasal faiziyle birlikte 23/11/2021 tarihinden itibaren davalıdan alınarak davacıya ödenmesine karar verildiği görüldü.
 
 …
@@ -164,6 +180,8 @@ Dava, maddi hasarlı trafik kazası nedeniyle araçtaki değer kaybının tazmin
 Davaya konu 17.03.2021 tarihinde meydana gelen trafik kazasında davalı sigorta şirketinin trafik sigortacısı olduğu aracın ticari taksi plakalı araç olduğu, buna bağlı olarak haksız fiilden kaynaklanan iş bu tazminat davasından kaynaklanan sorumluluğunun da ticari nitelikte bir iş olduğu dikkate alındığında, hükmedilmesi gereken faiz türünün avans faiz olması gerekirken yazılı şekilde hükmedilmiş olması hatalı görülmekle, davacı vekilinin bu husustaki istinaf başvurusu haklı bulunmuştur.
 
 ## Kayseri BAM 3. HD 2025/1356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166146400)
 
 Davacı vekili; ... tarihinde meydana gelen ... plakalı aracın ... mahallesinde çarşı istikametine giderken yolun karşısına geçmek isteyen 13 yaşındaki müvekkili ...'a çarparak yaralamalı trafik kazası meydana geldiğini, meydana gelen kaza neticesinde Davalı ... hakkında Develi CBS nezdinde soruşturma açıldığını, kazada müvekkiline atfı kabil bir kusur bulunmadığını, ...'ın sevk ve idaresindeki ... plakalı aracın ... nolu poliçe ile davalı ... tarafından sigortalandığını ileri sürerek; fazlaya ilişkin taleplerinin saklı kalmak kaydı ile müvekkil için 1.000,00 TL maddi tazminatın kaza tarihi olan ...tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen 40.000,00 TL manevi tazminatın ... kaza tarihinden itibaren tahsili ile müvekkiline ödenmesine karar verilmesini talep etmiştir.
 

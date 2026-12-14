@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878628700)
+
 İşadamları Derneği'nin cevabi yazısına göre müvekkili ile emsal nitelikte iş yapan sanayicinin aylık gelirin ortalama 10-15 bin civarında olduğunun bildirildiği, gelirin tanık dahi her türlü delil ile ispatlanabileceği, tanık beyanları dikkate alınmaksızın asgari ücret üzerinden hesaplama yapılmasının hatalı olduğu, müvekkilinin eşinin çalışmadığı, müvekkilinin kimseden yardım almadan tek başına evinin geçimini sağladığı, vergi bakımından gelirin düşük gösterilmesinin vergi mevzuatını ilgilendirdiği, kazanç kaybında dikkate alınamayacağı, müvekkilinin ticari defterleri ve vergi beyannameleri incelenerek kazancının belirlenmesinin hatalı olduğu, müvekkilinin gelirinin sunulan deliller ve tanık beyanları dikkate alınarak belirlenmesi ve buna göre kazanç kaybının hesaplanması gerektiği hususlarına ilişkindir.Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.Davacı ...'nin, kaza sonucu çalışma gücünde oluşan azalma nedeniyle uğradığı zarar, geleceğe ilişkin olduğundan, davacının gelirinin usul ve bu husustaki yargısal içtihatlara uygun olarak belirlenmesi önem kazanmaktadır.Somut olayda; mahkemece hükme esas alınan aktüer bilirkişi
 raporunda; gelirin tespitinde vergilendirilmiş geliri ispatlayan belgelerin dikkate alınması gerektiği, mali müşavir bilirkişi tarafından düzenlenen rapora göre davacının sabit veya devamlı gelirinin bulunduğuna dair bir belge ibraz edilmediği gerekçesi ile asgari ücret üzerinden hesaplama yapıldığı, mali müşavir bilirkişi tarafından düzenlenen raporda; davacının ... San ve Tic. LTD ŞTİ'nin %50 hissedarı olduğu,adı geçen şirketin vergi beyannamelerine göre 2011 yılında zarar ... Ticaret Ltd. ŞTİ'de ise %100 hissedar olduğu, söz konusu şirketin de vergi beyannamelerine göre 2012 yılında zarar ettiğinin belirtildiği görülmüş, davacı tarafın istinaf dilekçesinde bildirdiği Merter Sanayi ve İşadamları Derneği'nin cevabi yazısının dosya içeriğinde bulunmadığı anlaşılmıştır.
 
@@ -30,6 +32,8 @@ raporunda; gelirin tespitinde vergilendirilmiş geliri ispatlayan belgelerin dik
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı ... vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875171700)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -48,6 +52,8 @@ A-Davalı vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar num
 
 ## İstanbul BAM 40. HD 2023/142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862932700)
+
 Dava, trafik kazasından kaynaklanan değer kaybı tazminatı ve araç mahrumiyet tazminatı istemine ilişkindir.
 
 2918 sayılı Karayolları Trafik Kanununun (KTK) 91/1'inci maddesinde, “İşletenlerin, bu Kanunun 85'inci maddesinin 1'inci fıkrasına göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur”.
@@ -64,6 +70,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davacı vekilinin istina
 
 ## İstanbul BAM 9. HD 2022/1756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815590000)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -79,6 +87,8 @@ Müteselsil sorumluluğa ilişkin TBK'nın 162/1.maddesine göre müteselsil bor
 B-Davalı ... Sigorta şirketi vekili ile davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/1252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785728300)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -106,6 +116,8 @@ Davacı ... .... A.Ş. vekili ile davalı ... ... Nakl. Tic. ve San. Ltd. Şti. 
 
 ## Kayseri BAM 3. HD 2022/757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748520700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİİlk derece mahkemesince yapılan yargılama sonucunda; "...Kazanç kaybı nedeniyle davalılar... Sigorta A.Ş. ve ...
 
 …
@@ -119,6 +131,8 @@ Davacı tarafın gelir beyannameleri incelenerek hesaplama yapılmasında bir is
 
 ## Kayseri BAM 6. HD 2022/739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744091100)
+
 Davalı ... vekili cevap dilekçesinde özetle; Mahkemenin yetkisiz olduğunu, davacı ile davalı arasında hiçbir alım satım ilişkisinin olmadığını, kendisinin tek sorumluluğunun garanti kapsamında olduğunu, bedel iadesi ve araç değişimi taahhütlerinin bulunmadığını, süresinde yapılmış bir ayıp ihbarının olmadığı, garanti verilmesi halinde ayıp ihbar yükümlülüğünün ortadan kalkacağını, davacının onarım hakkını kullandığını, talebin hak ve menfaatler dengesine aykırı olduğunu, araçtan elde edilen faydanın dikkate alınması gerektiğini, araç bedelinin fatura rakamından ibaret olduğunu, araçta hasar incelemesinin yapılması ve borçtan ari iadesinin zorunlu olduğu ile davanın reddini talep etmiştir.
 
 …
@@ -128,6 +142,8 @@ hükmün , kişilik haklarını koruyan TMK 24 ve devamı hükümlerine atıf ya
 iş emirlerinin haricinde de aracın tamir için teslimleri düşünüldüğünde mağdur olunmadığını söyleminin -ispatlanamadığından bahsetmenin hayatın olağan akışına ters olduğunu, müvekkili firmanın mali portresi ilgili vergi dairesinden bilgi alınabilir-sorulabilir olduğunu, çalıştırdığı işçi miktarının da ilgili Çalışma ve Sosyal Güvenlik İl Müdürlüğünden bilgi alınabilir-sorulabilir olduğunu, aracın kullanılmadığı dönemlerde müvekkili firmanın alternatif araçları kullarımak zorunda bırakıldığını, sevkiyatın geciktiğini, hakkı sahibine teslim edip, müvekkili firmanın manevi zararının giderilmesi gerektiğini, manevi zararın bir kişinin kişiliğinde zarar verici fiille meydana gelen olumsuz etkilenme olduğunu, müvekkili firmanın olumsuz etkilendiğini, ortada zararın mevcut olduğunu, illiyet bağının kurulduğunu, davalıların kusurlu olduğunu, mahalli mahkemece garanti süresinin üzerinde kalan süre yönünden yapılan hesaba göre 2.200,00.TL.ikame araç bedelinin ... ile ...
 
 ## İstanbul BAM 9. HD 2022/647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748463000)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -143,6 +159,8 @@ Hukuk Dairesinin yerleşik içtihatlarına uygun olarak davalının işleteni ol
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ...vekilinin istinaf başvurusunun HMK 352/1-b maddesi uyarınca REDDİNE, B-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751676400)
 
 Davalı ... A.
 
@@ -160,6 +178,8 @@ kaleminin düşülmesi sonucu oluşturulan aylık net gelir-gider özetine göre
 Davacı vekili ve davalı ... Müdürlüğü vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 20/12/2018 tarihli 2017/210 Esas ve 2018/1382 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2022/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742287500)
 
 Dava, harici araç satışından kaynaklı alacak istemine ilişkindir.
 

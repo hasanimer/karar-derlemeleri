@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 3. HD 2025/1964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177434500)
+
 Davacı vekili dava dilekçesinde;
 24.06.2023 tarihinde davalı ... 'un kullandığı 71... plakalı araç ile davacının kullandığı 54... plakalı aracın çarpışması sonucu maddi hasarlı trafik kazası meydana geldiğini, davalı Quick Sigorta A.Ş'nin 71... plakalı aracın ZMMS (trafik) sigortacısı, davalı ...'in ise ruhsat sahibi olduğu, anılan kaza nedeniyle davacıya ait araçta oluşan hasar sebebiyle maddi tazminat için davalı Quick Sigorta A.Ş.’ye başvuruda bulunulduğunu ve sigorta tarafından hasar dosyasının açıldığını, her ne kadar SBM kusur değerlendirmesi neticesinde 71... plakalı araç sürücüsünün kusurlu olmadığını, 54... plakalı araç sürücüsünün tamamen kusurlu olduğu belirtilmiş olsa da işbu tespitin hatalı olduğunu, davacıya ait araçta meydana gelen hasar nedeniyle değer kaybı bedelinden davalıların müştereken ve müteselsilen (sigorta şirketi poliçe limiti dahilinde) sorumlu olduklarını, ikame araç bedeli taleplerinden ise araç sürücüsü ve maliki olan davalıların sorumlu olduklarını, değer kaybı kaza nedeniyle oluşan hasardan kaynaklandığından ötürü bu zararın da davalılar tarafından karşılanması gerektiğini, davacıya ait araçta oluşan değer kaybına ilişkin bilirkişi incelemesi yapılmasını talep ettiklerini,
 davacının, trafik kazası sonrasında aracının tamir için serviste kaldığı sürede aracından yararlanamadığını, Yerleşik Yargıtay kararlarında da belirtildiği üzere araç sahibinin aracından yoksun kaldığı süre boyunca makul bir tazminata hak kazandığını, onarım süresince kullanılamayan araçtan dolayı kazada kusuru bulunan araç sürücüsü ve ruhsat sahibinin sorumlu olduğunu, tüm bu nedenlerle; fazlaya ilişkin hakları saklı kalmak kaydıyla, HMK 107 uyarınca Mahkemece toplanacak deliller nazara alınarak, trafik kazası nedeniyle davacının aracında oluşan şimdilik;10,00.-TL değer kaybı bedelinin davalılar ... ve ... bakımından kaza tarihinden itibaren, davalı sigorta şirketinden ise (teminat limitleriyle) temerrüt tarihinden itibaren işletilecek avans faizi ile davalılardan müştereken ve müteselsilen tahsilini, fazlaya ilişkin haklar sakla kalmak üzere, HMK 107 uyarınca Mahkemece toplanacak deliller nazara alınarak, trafik kazası nedeniyle müvekkilin aracında oluşan hasar sebebiyle şimdilik; 10,00-TL ikame araç bedelinin kaza tarihinden itibaren işleyecek yasal faizi ile davalılar ... ve ...'den (sigorta şirketi hariç) müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
@@ -41,6 +43,8 @@ Dava, çift taraflı maddi hasarlı trafik kazası nedeniyle değer kaybı ve ar
 
 ## İstanbul BAM 8. HD 2025/1843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180732400)
+
 Davacı vekili dava dilekçesi ile; müvekkili şirketin maliki olduğu ... plaka sayılı aracın, diğer davalıların maliki ve sürücüsü olduğu ... plaka sayılı aracın 04/09/2019 tarihinde arkadan çarpması ile hasara uğradığını, araçta 36.652,36-TL hasar ve 44.270,00-TL değer kaybı oluştuğunun belirlendiğini, dava dışı trafik sigortacısı tarafından değer kaybına ilişkin olarak 2.350,00-TL ödemede bulunulduğunu, ruhsat sahibi olarak davalı şirketin müvekkilinin zararından sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile (kısmi dava) 5.400,00-TL değer kaybı zararının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiş, yargılama aşamasında sunduğu 31/05/2021 tarihli dilekçesi ile; tazminat taleplerini 37.650,00-TL'ye artırdıklarını bildirmiştir.Davalı ...
 
 …
@@ -54,6 +58,8 @@ herhangi bir kroki çizilmeden tutanağı imzaladığı ve bilirkişi tarafında
 1/İstanbul 2. Asliye Ticaret Mahkemesi'nin 21/12/2021 tarih ve 2020/222 Esas 2021/902 Karar sayılı kararına karşı davalı... vekili ile davalı ... Oto Kiralama Turizm ve Ticaret Anonim Şirketi vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜNE, (HMK.m.353/1-b/2)a/İstinaf yasa yoluna başvuran davalı ... Oto Kiralama....A.Ş. ve... tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran taraflar tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin yeniden kurulacak hükümde dikkate alınmasına,2/İstanbul 2. Asliye Ticaret Mahkemesi'nin 21/12/2021 tarih ve 2020/222 Esas- 2021/902 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2025/1837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177983600)
 
 Davalı ... A.Ş vekili cevap dilekçesinde özetle; davanın yetkisiz mahkemede açıldığını, dava konusu aracın ticari kullanım amacı ile satın alındığını, genel yetkili mahkemenin dava gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğunu, müvekkili şirketin faaliyet adresinin "... Mah. ...
 
@@ -76,6 +82,8 @@ Yine dosyaya gelen Sigorta Bilgi ve Gözetim Merkezinin 29.09.2023 havale tarihl
 
 ## İzmir BAM 11. HD 2025/1806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184644200)
+
 İnceleme konusu dosyada Dairemiz kaldırma kararından önceki aşamada yapılan yargılamada birden fazla rapor kazandırılmakla birlikte davanın yukarıda belirtilen şekilde kısmen kabulüne karar verilmekle birlikte davacı aracının bu kazadan kaynaklı 2.906,20 Euro hasara uğradığı, davalı sigorta tarafından yapılan ödemenin ödeme tarihi itibariyle Euro karşılığının düşülmesi ile karşılanmamış 281,30 Euro hasarının bulunduğu değerlendirilmekle bu yönden hasara ilişkin istemin kısmen kabulüne, talep konusu değer kaybına yönelik fazlaya dair istemin reddine karar verilmekle birlikte ekspertiz ücreti yönünden olumlu ya da olumsuz bir değerlendirme yapılmadığı görülmekle dairemizce yukarıda belirtilen şekilde yeniden inceleme ve değerlendirme yapılmasına yönelik kaldırma kararı verilmekle birlikte mahkemece İTÜ Trafik Kürsüsünde görevli bilirkişi heyetinden alınan 10.01.2025 tarihli rapor kapsamında davanın kısmen kabulü ile bu sefer araçtaki hasarın 6.276,23 Euro olduğunun kabulü ile bu tutardan ödeme miktarı Euro karşılığının düşülmesi ile karşılanmamış 4.123,59 Euro hasarın bulunduğu, talep konusu 1.000 Euro değer kaybı isteminin yerinde olduğu gibi ekspertiz ücreti yönünden ise 993,12
 Euro'luk kısmının yargılama giderinden kabul edilerek davalılardan tahsiline yönelik hüküm kurulduğu görülmüş ise de İDM'ce hükme esas alınan 10.01.2025 tarihli raporun dairemiz kaldırma ilamını karşılamadığı, davacı aracının kazadan evvelki ikinci el piyasa rayiç değerinin raporda belirtilmediği göz önüne alındığında araçtaki hasarın aracın pert olarak kabul edilmesine sebebiyet verecek miktarda olup olmadığının belli olmadığı gibi tamirinin ekonomik olup olmadığı yönünden ayrıntılı ve gerekçeli bir değerlendirme içermediği, önceki kazandırılan raporlar arası çelişki ve itirazların giderilmesine yönelik kaldırma ilamında ayrıca bir değerlendirme yapılmakla birlikte çelişki ve itirazların giderilme sebebinin de raporda ayrıntılı ve net olarak belirtilmediği, bununla birlikte aracın tamiri ekonomik ise ve aracın değer kaybına uğradığı kanaatine varılması halinde gerçek değer kaybının kazadan evvelki ve sonraki piyasa rayiç değeri arasındaki fark kadar olacağından değer kaybı bedelinin belirlenmesine yönelik kazadan sonraki ikinci el piyasa rayiç değerinin de belirtilmediği, dolayısıyla kaldırma ilamı sonrası kazandırılan ve mahkemece hükme esas alınan raporun kaldırma ilamına göre
 hazırlanmadığı ve bu nedenle denetlemeye elverişli olmadığı gibi hüküm kurmaya da elverişli bulunmadığı değerlendirilmekle mahkemece belirtilen şekilde rapor aldırılması gerekirken kaldırma ilamını karşılamayan şekilde alınan rapor karşısında aksi yönde yapılan inceleme ve değerlendirme yerinde görülmemiştir.
@@ -85,6 +93,8 @@ hazırlanmadığı ve bu nedenle denetlemeye elverişli olmadığı gibi hüküm
 İzmir 2. Asliye Ticaret Mahkemesinin 25/02/2025 tarihli, 2024/841 esas ve 2025/193 karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/1774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183155900)
 
 Dava, trafik kazasından kaynaklı bakiye değer kaybı ve araç mahrumiyet zararı talebine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
@@ -120,6 +130,8 @@ Davacı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN
 
 ## İstanbul BAM 9. HD 2025/1772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178652700)
+
 Davacı vekili dava dilekçesinde özetle; 19/07/2020 tarihinde müvekkiline ait ... plakalı motosiklete, davalı ... Sigorta nezdinde trafik sigortası yapılmış olan ... plakalı aracın %100 kusurlu olarak çarpması sonucunda sigortalı araçta hasar meydana geldiğini, davalı sigorta şirketine başvuru yapıldığını ancak başvurunun reddedilmesi üzerine Tahkim Komisyonu'na başvurulduğunu, başvurunun görev yönünden reddedildiğini belirtilerek, fazlaya ilişkin haklar saklı kalmak kaydıyla belirsiz olan hasar bedelinin şimdilik 5.000,-TL'lik kısmının muaccel olduğu 30/10/2020 tarihinden bu yana işleyecek faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.Davalı ...
 
 …
@@ -140,6 +152,8 @@ Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkeme
 
 ## Erzurum BAM 3. HD 2025/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187130500)
+
 Davalı vekili cevap dilekçesinde özetle; davanın zamanaşımına uğradığını, zamanaşımı nedeniyle davanın reddi gerektiğini, davacıya ait aracın davaya konu kazadan daha öncesinde bir kazaya karışıp karışmadığının ve aynı bölgeye hasar alıp almadığının tespiti gerektiğini, davacıya ait aracın aynı yerde birden fazla hasarın olması, araç geçmişinde 3 ve daha fazla hasar olması halinde değer kaybının oluşmayacağı için belirtilen hususların tespiti gerektiğini, sigortalı aracın kazanın oluşumunda kusurunun bulunmadığını, ret talebinin kabul edilmemesi halinde kabul anlamına gelmemek kaydıyla davaya konu talepler yönünden bilirkişi incelemesi, kusur raporu ile bakiye teminat limiti gözetilerek hüküm kurulması gerektiğini, davanın kabulü halinde dava tarihinden itibaren yasal faize hükmedilmesini, yargılama giderleri, vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
 …
@@ -152,6 +166,8 @@ Dava; davalı sigorta şirketi tarafından Karayolları Motorlu Araçlar Zorunlu
 
 ## İzmir BAM 11. HD 2025/1666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181324800)
+
 Bu açıklamalar ışığında somut olay değerlendirildiğinde; HMK'nun 355. maddesi uyarınca istinaf nedenleriyle sınırlı olarak yapılan istinaf incelemesi sonucunda, davacınını yurt dışında ikamet etmekte olup, yabancı plakalı aracıyla Türkiye'ye geldiğinde kazaya karıştığı, kazadan sonra ikamet ettiği ülkeye giderek aracın hasar ve değer kaybı bedelini tespit ettirdiği, mahkemece bilirkişi heyetinden alınan bilirkişi raporunda davacıya ait aracın Almanyadaki rayiç değeri, hasar ve değer kaybı bedeli tespit edilerek, sigorta şirketi tarafından yapılan ödemenin, ödeme tarihindeki Euro kuru üzerinden Türk Lirasına çevrilerek hasardan mahsup edilmesinde ve mahkemece ekspertiz ücretinin yargılama giderlerinden olması nedeniyle bu ücretin yargılama giderlerine eklenerek davanın kabul ve red oranına göre davalı taraftan tahsiline karar verilmesinde isabetsizlik bulunmadığı değerlendirilmiştir.
 
 …
@@ -159,6 +175,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde; HMK'nun 355. m
 Davacı vekili ve davalı ..... Şirketi vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/1428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178150800)
 
 Davacı vekili dava dilekçesinde; 24/09/2022 tarihinde davalı şirkete ait ... plakalı aracın sürücüsü ... sevk ve idaresindeki araçla İvedik caddesi istikametine geçerken, müvekkil şirkete ait olan ve sürücü ...'in sevk ve idaresindeki ... plakalı araca Kılıçaslan istikametine seyrderken çarparak trafik kazasına sebebiyet verdiğini, kaza anında tutulan tutanakta da belirtildiği üzere sürücü ... ... plakalı araç ile 1940. Caddeyi takiben İvedik istikametinden gelerek Kılıçaslan Caddesi kavşağından sola dönüş yapıp kırmızı ışıkta beklediğini, yeşil ışığın yanması ile harekete geçerek seyrini sürdürürken, o esnada 1940.
 

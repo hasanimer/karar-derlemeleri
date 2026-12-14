@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076688100)
+
 13/02/2020 tarihinde 110.000 km kullanım mesafesinde iken soğutma sistemi arızası ile servis girişi yapan aracın tekrardan aynı arıza ile 117.318 km ve 123.997 km kullanım mesafelerinde servise başvurduğu, davalı servisin arızanın kök nedenini tespit edemediği ve arızayı kalıcı olarak gideremediği, arızanın silindir kafa contasının termal gerilmeye maruz kalmasından kaynaklandığı, arızanın erken safhada temel müdahale ile sıvı kaybının ortadan kaldırılması neticesinde kapsamlı onarım ihtiyacının ortaya çıkmadan önlenebileceği ve servise otomobilin önceki iki seferde soğutma arızası uyarısı ile getirildiği hususları birlikte değerlendirildiğinde 10/02/2020 tarihinde 110.000 km kullanım mesafesinde alınan servis hizmetinin ve 25/03/2020 tarihinde 117.318 km kullanım mesafesinde alınan servis hizmetlerinin ayıplı olduğu, ayıplı hizmet nedeniyle motorun kullanılamaz hale geldiği tespit edilmiştir. Bu durumda davalı ...A.Ş.'nin davacıya karşı ayıplı servis hizmetinden dolayı sorumludur. Ne var ki davacıya servis hizmeti veren davalı ...A.Ş.'ye karşı ayıptan kaynaklanan ücretsiz onarım talebi ile ilgili dava yöneltilmemiştir. Davacı dava dilekçesi ile sadece satıcı ...
 A.Ş.'ye karşı ileri sürdüğü bedelsiz değişim talebini ıslah dilekçesi ile her iki davalı yönünden ücretsiz onarım olarak değiştirmiş ise de bu husus TBK'nın 227. maddesi gereğince hakimin takdir hakkı kapsamında düzenlenmiştir. Dava dilekçesinde davalı ...A.Ş. yönünden talep edilmeyen bir hususun ıslah dilekçesi ile davalı ...A.Ş.'ye teşmil edilmesi mümkün değildir. Aynı şekilde dava dilekçesi ile talep edilmeyen onarımdan kaynaklı değer kaybı talebinin ıslah yolu ile davaya dahil edilmesi mümkün değildir. Dolayısıyla usulüne uygun bir şekilde açılan dava bulunmadığından bu talepler hakkında karar verilmesine yer olmadığına dair karar verilmesi gerekir. Bununla birlikte davacının dava konusu arıza için 10/02/2020 tarihli ayıplı servis hizmeti nedeniyle 378,13-TL, 25/03/2020 tarihli ayıplı servis hizmeti nedeniyle 642,12-TL olmak üzere toplam 1020,25-TL masraf yaptığı anlaşıldığından davanın bu kısım yönünden kabulü gerekir.
 
@@ -33,6 +35,8 @@ Davacıya 03/09/2020 tarihine kadar ücretsiz araç tedarik edildiği hususunda 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl ve birleşen davada davacı vekilinin istinaf başvurusunun HMK'nin 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/1010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045937500)
 
 Davacı vekili dava dilekçesinde özetle; 30/06/2018 tarihinde ... İli ... İlçesi ...
 
@@ -57,6 +61,8 @@ aşağıdaki şekilde hüküm kurmak gerekmiştir.
 
 ## İstanbul BAM 12. HD 2024/994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050789700)
+
 Dosyada mevcut 24/06/2019 tarihli rapora göre "motorda yanma kesintisi konulu veri sapması" arızasının üretimden kaynaklı gizli ayıp niteliğinde olduğunun tespit edildiği, farklı bir bilirkişi heyetinden alınan 26/06/2020 tarihli bilirkişi heyeti raporunda da arızanın "subapa gayd sarması", "subabın tırnaktan kurtulması", "kaynak bölgesinden kırılması" şeklindeki üç olasılıktan birinden kaynaklandığı, gizli ayıp niteliğinde olduğu, davacının ihmalinden ve kusurundan kaynaklanan bir arıza söz konusu bulunmadığı, arızanın kısmen/komple motor bloku tamir veya motor ile değişimi ile giderilebileceği denetime elverişli bir şekilde belirlenmiştir.
 Arızanın henüz 31.387 km'de iken meydana geldiği, dosyadaki bilirkişi raporlarında da belirtildiği üzere yapılacak onarım işlemi sonrasında aracın orijinal halini kaybedeceği, değerinde ciddi anlamda düşme söz konusu olacağı, mevcut motor numarasının iptal edilmek suretiyle yeni bir motor numarası verilerek ve yeniden tescilinin gerekeceği dikkate alındığında, davacıdan sıfır km olarak aldığı aracı bu şekilde kullanmasının beklenemeyeceği, ayıpsız benzeri ile değişim hakkının kullanılmasının tarafların hak ve menfaatleri gözetilerek aşırı bir dengesizliğe neden olmayacağı, buna bağlı olarak aracın benzeri ile değişimi yerine ücretsiz onarım veya satış bedelinden indirim yapılması şartlarının oluşmadığı sonucuna varılmaktadır. Ayrıca, davalı tarafça aracın davacıya teslim edildiği tarihten iade edileceği tarihe kadar kullanımdan kaynaklanan yararların dikkate alınması gerektiği ileri sürülmekte ise de satış bedelinin de davalı satıcının uhdesinde ve tasarrufuna açık bulunduğu (Yargıtay 19. Hukuk Dairesi'nin 09/02/2014 tarihli, 2013/6084 E.2014/3237 K; 17/05/2012 tarihli 2011/13713 E.
 2012/8309 K. sayılı içtihadı) dikkate alındığında davalıların aksi yöndeki istinaf nedeni yerinde görülmemiştir.İkame araç temini nedeniyle uğranılan maddi zarar yönünden; dava konusu araçta ortaya çıkan ayıp nedeniyle davacının araç ihtiyacı doğacağı ve bu süreçte ikame araç masrafı yapmak zorunda kalacağı açıktır.
@@ -67,6 +73,8 @@ Bu nedenle kararda aracın sıfır km olmasına dair bir ifadeye yer verilmesi m
 HÜKÜM: Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038117700)
 
 14.01.2019 tarihli bilirkişi heyet raporunda; kazanın meydana gelmesinde davacıya ait araç sürücüsünün tamamen kusurlu olduğu, davalı ...'nın kusuru bulunmadığı kanaatine varıldığının bildirildiği, ATK Trafik İhtisas Dairesi tarafından düzenlenen raporda ise; davalı sürücünün asli ve %80 oranında, davacıya ait araç sürücüsünün ise tali ve %20 oranında kusurlu olduğu kanaatine varıldığının bildirildiği, 30.12.2019 tarihli hesap bilirkişisi tarafından düzenlenen raporda; davacının pert olan kamyonu nedeniyle araç mahrumiyet süresinin 4 ay olarak kabul edildiği takdirde, kazanç kaybının kusur indirimi neticesinde 23.680,78-TL olduğu, bu tutar hesaplanırken amortisman, yakıt vb. giderlerin indirilmesi gerekmesine rağmen dosyada bu bilgiler yer almadığından tazminat tutarından indirim yapılamadığı, araçtan mahrum kalınan sürede asgari ücret ile şoför çalıştırıldıysa bu süredeki şoför çalıştırma maliyetinin kusur indirimi sonrası 8.261,31-TL olduğu kanaatine varıldığının bildirildiği, ATK raporunda, kaza mahallinin dönel kavşak olarak kabulü ile düzenlenen rapordaki kusur dağılımın hatalı olduğu, olay yeri krokisinde belirtilen kavşağın yapısı ve trafik ışıklarının dikkate alınması
 neticesinde kaza mahallinin dönel kavşak olmadığının tespit edildiği, mahkemece de ATK raporuna itibar edildiği, hesap bilirkişisi tarafından düzenlenen rapor doğrultusunda davanın kısmen kabulüne, alacağın likit olmaması nedeniyle icra inkar tazminatı talebinin reddine karar vermek gerektiği kanaati ile; "1-Davanın KISMEN KABUL KISMEN REDDİ ile davalının Büyükçekmece ... İcra Müdürlüğünün ... esas sayılı takip dosyasına yapmış olduğu itirazın 29.500,00 TL asıl alacak, 499,75 TL işlemiş faiz olmak üzere toplam 29.999,75 TL bakımından kısmen iptali ile takibin bu değer üzerinden aynen devamına, fazlaya ilişkin talebin reddine, 2-Davacının icra inkar tazminatı talebinin alacağın likit olmaması nedeniyle reddine" karar verilmiş, karara karşı davalılar vekilince istinaf kanun yoluna başvurulmuştur.
@@ -87,6 +95,8 @@ Araç Yoksunluk Tazminatı (Araç Mahrumiyet Bedeli) Yargıtay uygulamalarında 
 
 ## İstanbul BAM 13. HD 2023/1758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961574000)
+
 Bilindiği üzere, konusuz kalan kısım yönünden yargılama giderleri ve vekalet ücretleri taktir edilirken dava açılırken mevcut olan haklılık / haksızlık durumu nazara alınır. Dava açılırken gösterilen harca değer esas 279.525,00 TL olup, bunun 47.000,00 TL'si kiralama bedeline özgüllendiği için hasar bedeli olarak istenen miktar 232.325,00 TL'dir. Ancak bilirkişi incelemesiyle hasar bedeli sovtaj miktarı düşüldükten sonra 171.580,00 TL ( onarım bedeli olarak ) tespit edildiğinden hasar bedeli yönünden haklılık oranı 171.580,00 TL / 232.325,00 TL'dir. Bu sebeple hüküm oluşturulurken de ikame araç talebinden ötürü reddedilen 2.360,00 TL ve onarım bedelinden haksız görülen 60.745,00 TL toplamı olarak 63.105,00 TL'nin reddedildiği nazara alınmak suretiyle vekalet ücretine hükmedilmiş, yargılama gideri de bu miktar nazara alınmak suretiyle orantılama metoduyla belirlenmiştir.
 Davacı vekilinin ikame araç bedelini de talep ettiği nazara alınarak bu hususta uzman bilirkişilerin tespitleri nazara alınmış, makine mühendisi bilirkişinin verdiği raporda onarım süresinin 45 gün olduğu, teklif alınması içinde 15 günlük ön hazırlık gerekeceği nazara alınarak toplam onarım süresinin 2 ay olduğu ve mahrumiyet zararının KDV dahil 44.840,00 TL olduğu tespit edildiğinden bu miktar üzerinden talebin kabulü cehiyetine gidilmiş; İşlemiş faize hükmedilirken sürücü işleten için faizin haksız fiil tarihinden başlayacağı, sigorta şirketi için ise ihbarın 10/11/2017'de gerçekleştiği, buna 8 iş günü eklendiğinde temerrütün 21/11/2017 tarihinde başlayacağı nazara alınmak suretiyle ancak zararın trafik kazasından meydana gelmesi sebebiyle yasal faiz uygulanmak suretiyle hüküm oluşturulup, aşağıdaki karar tesis edilmiştir. ..."gerekçesi ile, Davanın ...
 
@@ -95,6 +105,8 @@ Davacı vekilinin ikame araç bedelini de talep ettiği nazara alınarak bu husu
 HÜKÜM: Yukarıda açıklanan nedenlerle; A-Davalılardan ...'nun istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/1712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966283500)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... şirketine zorunlu mali mesuliyet sigortası ile sigortalı, davalı ... Başkanlığı adına kayıtlı ... plakalı 2016 model ... marka araç, 12.07.2019 günü saat 17.20’de davalı ...’ın sevk ve iradesinde İzmir Karşıyaka ilçesi sınırlarında müvekkiline ait ...
 
@@ -143,6 +155,8 @@ Davalı ... vekili ve davacı vekilinin istinaf başvurusunun KABULÜ İLE; Anka
 
 ## Ankara BAM 35. HD 2023/795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909343300)
+
 Davacı vekili dava dilekçesinde; 08/10/2017 tarihinde davacıya ait olup olay tarihinde davacının eşinin sürücülüğünü yaptığı araca, davalı sürücünün alkollü şekilde kullandığı araç ile çarpması sonucunda davacıya ait aracın hasar gördüğünü, davalı sigorta şirketinin aracın trafik sigortacısı olduğunu belirterek, davacıya ait aracın hasar bedeli, aracın yetkili servis olan ... otoparkında durması sebebiyle servise ödenen otopark ücreti,araçta meydana gelen değer kaybı ve aracın kaza sonrası kullanılamaması nedeniyle meydana gelen zarara ilişkin şimdilik 100,00 TL maddi tazminatın ve 2.000,00 TL manevi tazminatın kaza tarihinden itibaren işletilecek mevduata uygulanan en yüksek faiz oranı üzerinden davalılardan tahsiline karar verilmesini talep etmiş,açıklama dilekçesi ile 100,00 TL olan maddi tazminat talebinin 40 TL’sinin araç değer kaybına, 40 TL’sinin araç tamir masrafına,10 TL’sinin otopark ücretine, 10 TL’sinin aracın kullanılamamasından doğan zarara ilişkin olduğunu belirtmiş, ıslah dilekçesi ile talebini hasar bedeline ilişkin olarak 10.252,34 TL ve otopark ücretine ilişkin olarak 300,00 TL olarak artırmıştır.
 
 Davalı sigorta şirketi vekili cevap dilekçesinde, davanın reddini istemiştir.
@@ -164,6 +178,8 @@ Buna göre mahkemece öncelikle hükme esas alınan bilirkişi raporunda davacı
 Davacı vekilinin istinaf başvurusunun KABULÜ İLE; Ankara 4. Asliye Ticaret Mahkemesi tarafından verilen 18/12/2020 tarih, 2018/101 Esas – 2020/808 Karar sayılı kararın, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890294200)
 
 Dava, ayıplı araç satışından kaynaklanan aracın misli ile değiştirilmesi ve aracın kullanılmamasından kaynaklı zararın tahsili, aracın değiştirilmesi talebinin kabul edilmemesi halinde değer kaybı istemine ilişkindir.
 
@@ -197,6 +213,8 @@ Yine yargılama sırasında hakkında davadan feragat edilen ... Sigorta A.Ş. t
 Denizli Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 09/07/2020 tarihli kararının 6100 Sayılı HMK'nun 353/1 fıkra (a-6) bendi gereğince ESASI İNCELENMEDEN KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918682000)
 
 Dava; ticari satım sözleşmesi kapsamında ayıplı olarak teslim edildiği iddia oluna kamyon'un ayıbının giderilmesi için ödenen bedelin istirdadı ile tamir süresince mahrumiyet zararının tahsili istemine ilişkindir.
 

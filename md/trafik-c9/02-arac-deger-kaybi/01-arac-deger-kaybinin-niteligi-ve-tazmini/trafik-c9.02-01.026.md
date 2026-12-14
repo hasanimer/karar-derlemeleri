@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/1735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955036100)
+
 Mahkemece yapılan yargılama sonucunda; ''... olayın meydana gelmesinde davalıya sigortalı araç sürücüsünün tam kusurlu olduğu, davalının zararı karşılamak zorunda olduğu, hasar bedelinin ek raporda hesaplandığı, yapılan hesaplamanın denetlenebilir ve hüküm kurmaya elverişli olduğu, davacının, davalı sigorta şirketinden talep edebileceği hasar tazminatının 14.700,00 TL olduğu, aracın raporda tespit edildiği üzere daha önce defalarca kaza yaptığı ve bu kazalar sonucu aracın değer kaybına uğramayacağı anlaşılığından değer kaybına yönelik talebin reddine karar vermek gerektiği,davacının ıslah ile hasar bedeline ilişkin talebini artırdığı, bu bedelinde ıslah ile artırılan miktar üzerinden kabulünün gerektiği, davacı taraf hasar bedeli ve değer kaybı yanı sıra ekspertiz ücreti de talep etmiş olup, ekspertiz ücreti yargılama gideri olarak talep edilebileceğinden 250,00-TL ekpertiz ücretinin yargılama giderleri kısmında değerlendirmeye alındığı ''gerekçesiyle, Davanın KISMEN KABULÜNE, 14.700,00 TL hasar bedelinin temerrüt tarihi olan 18/11/2017 tarihinden itibaren yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, Değer kaybı talebinin reddine, karar verilmiştir.
 Karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri: davalı vekili, müvekkili şirket tarafından atanan ekspere araç fiziken gösterilmediğinden hasar dosyasının sonuçlandırılamadığını, bu nedenle davanın reddi gerektiğini, davacının taleplerinin fahiş olduğunu, davacının sunduğu ekspertiz raporunu kabul etmediklerini, müvekkili şirketin ekspertiz ücretinden sorumlu olmadığını, müvekkili şirketin sadece anlaşmalı servislerde yapılan onarım, tedarik ve işçilik bedellerinden sorumlu olabileceğini, araç geçmişte de kazalı olduğundan orjinal parçalarla onarılamayacağını, orjinal parçaların hasar bedeli tespitinde esas alınmasının hatalı olduğunu, hesabın trafik sigortası genel şartlarına göre yapılması gerektiğini, başvuru tarihinden itibaren faiz işletilmesinin de hatalı olduğunu belirterek kararın kaldırılmasını istemiştir.
 
@@ -30,6 +32,8 @@ Karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## Ankara BAM 35. HD 2023/1732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983588800)
 
 Davacı vekili dava dilekçesinde; 27/07/2020 tarihinde saat 17.40 civarında müvekkili davacı ...'ın sevk ve idaresindeki aracın olay yerinde sola dönüşünde kendisine hitap eden trafik ışıkları yeşil yanarken karşı istikametten düz seyir halinde gelen davalı tarafından sigortalı aracın müvekkilinin aracına çarptığını, müvekkilinin aracının dışında çizikler ve derin göçükler meydana geldiğini, çok sayıda değişen ve boyanan parça bulunduğunu, aracın daha önce herhangi bir kazaya karışmadığını, kazada tarafların %50-%50 kusurlu olduğu beyan edilse de aslında müvekkilinin kusursuz olduğunu, ancak müvekkiline %50 hasar bedeli dahi ödenmediğini ileri sürerek, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla 100-TL’nin kaza tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -52,6 +56,8 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 sa
 
 ## İzmir BAM 11. HD 2023/1533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950388000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece dosya üzerinde yapılan inceleme neticesinde 19.07.2023 tarihli gerekçeli ara karar ile talebin yargılamayı gerektirdiği sonuç ve kanaatine varılarak ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -63,6 +69,8 @@ Somut olayda, tarafların kusur durumunu, davacı aracındaki değer kaybı olup
 İhtiyati hacze talep eden davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/1531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985940600)
 
 Dava, trafik kazasından kaynaklanan hasar tazminatı, değer kaybı tazminatı ve manevi tazminat istemine ilişkindir.
 
@@ -77,6 +85,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... vekilinin y
 
 ## İzmir BAM 11. HD 2023/1395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946357400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece 31.08.2023 tarihli ek gerekçeli kararla, davalı adına kayıtlı aracın uyuşmazlık konusu olmaması nedeniyle ihtiyati tedbir talebinin reddine, ihtiyati haciz konusunda ise bu yöndeki talep yapılacak yargılama neticesinde belirleneceğinden İİK 257 maddesi gereğince koşulları oluşmadığından reddine karar verilmiştir.
 
 …
@@ -89,6 +99,8 @@ Somut olayda, davacı aracında değer kaybı oluşup oluşmadığı, oluşmuş 
 
 ## İstanbul BAM 43. HD 2023/1199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976845500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dosyadaki delillerin birlikte değerlendirilmesinde hatalı yakıt doldurulması sonucu aracın motor aksamında meydana gelen hasarın davalı tarafından giderildiği sabittir. Yapılan tamiratın aracın kaportasına ilişkin olmayıp kullanılarak eskiyen parçaların orijinal yenileri ile değiştirilmiş olması nedeniyle araçta herhangi bir değer kaybı bulunmadığı aksine aracın değerinde artış olduğu sonucuna varılmış davacının değer kaybına ilişkin tazminat talebinin reddine karar verilmiştir.
 
 …
@@ -100,6 +112,8 @@ Mahkemece alınan bilirkişi raporunda, yapılan parça değişikliği ile arac�
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/1143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984831500)
 
 Davalı ... vekili, açılan davanın usul ve yasaya, yargı kararlarına aykırı olduğunu, dava açılmadan önce başvuru yapılmadığından dava şartı yokluğundan reddine karar verilmesi gerektiğini, davacının hayatın olağan akışına uygun olarak malullüğü bulunmayan herhangi bir şahsa nazaran motosiklet kullanırken kask, dizlik ve koruyucu giysi kullanmadığını, bu sebeple zararlandırıcı olaya sebebiyet verdiği gibi, zararlandırıcı neticenin de artmasına neden olduğunu, davacı yanın faiz başlangıç tarihi yönünden taleplerinin de usul ve yasaya uygun olmadığını belirterek davanın reddini savunmuştur.
 
@@ -119,6 +133,8 @@ Davalı ... vekili ve davalı ... AŞ vekilinin istinaf başvurusunun KABULÜ İ
 
 ## Adana BAM 3. HD 2023/1105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905117600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı vekilinin ihtiyati tedbir ve ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -135,6 +151,8 @@ Buna göre geçici hukuki korumalardan olan ihtiyati tedbire karar verilebilmesi
 
 ## Kayseri BAM 6. HD 2023/1105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908345300)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE: Müvekkilinin 9 büyük markanın Kayseri ve bölge yetkili bayii olarak ticaret yaptığını, müvekkilinin bahse konu otomobilin ne imalatçısı ne de ithalatçısı olmaması bakımından husumet düşmediğini, dosya arasına sunulan tespit raporunu delil olarak kabul etmediklerini, araç 5000 km bakımına geldiğine bu şikayetlerden bahsedilmediğini, sadece park sensörü ve kapı eşiği takımına ilişkin yapılan işlemlerin mevcut olduğunu bu işlemlerin de hortumlarla ilgisi olmadığını, aracın müvekkili servisten çıktığında 5000 km'de arıza verdiğinde ise 7635 km'de olduğunu savunarak davanın reddine, yargılama giderleri ve vekalet ücretinin davacı taraf üzerinde bırakılmasını talep etmiştir.
 
 …
@@ -147,6 +165,8 @@ Bu durumda, ilk derece mahkemesince yukarıda belirtilen Yargıtay kararı ve uy
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 19/01/2023 tarih ve 2021/846 E - 2023/21 sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974991300)
 
 Davacı vekili, 10.05.2019 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı dava dışı ... idaresindeki ... plakalı araç ile davacının idaresindeki ... plakalı aracın çarpışması sonucunda meydana gelen kazada davacıya ait aracın hasar gördüğünü, düzenlenen kaza tespit tutanağının olayın oluş şekline uygun düşmediğini, davacının %100 kusurlu olarak belirlendiğini, trafik uzmanı mütalaasına dayanılarak kusur oranına itiraz ettiğini ve zararının karşılanmasını istediğini ancak ödeme yapılmadığını, kaza sonucunda davacının aracında hasar ve değer kaybı oluştuğunu, ayrıca eksper raporu için ödeme yaptığını ileri sürerek, kazada tarafların kusur durumunun bilirkişi marifetiyle tespitine, fazlaya ilişkin hakları saklı kalmak kaydıyla 8.427,58 TL hasar bedelinin başvuru tarihi olan 01.07.2019 tarihinden itibaren işleyecek yasal faizi ile, değer kaybının nedeniyle 4.500,00 TL’nin ve eksper ücreti 800,00 TL’nin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında değer kaybı talebini 4.794,75 TL, olarak ıslah etmiştir.
 
@@ -174,6 +194,8 @@ Davalı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi karar�
 
 ## İstanbul BAM 13. HD 2023/661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887445200)
+
 Ayıp iddiasını kabul anlamına gelmemekle birlikte araçta motor değişikliği ile yeni motor takılması aracın kullanım ömrünü uzatacaktır. Mevcut durumda araçta değer kaybı değil değer artışı gündeme gelecektir. Birikişi raporunda ise aksine değerlendirme ile değer kaybı hesabı yapılmış olup mezkur hesabın kabulü de mümkün değildir." İleri sürerek davanın reddine, yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -181,6 +203,8 @@ Ayıp iddiasını kabul anlamına gelmemekle birlikte araçta motor değişikli�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun KABULÜ ile; İstanbul 5. Asliye Ticaret Mahkemesi'nin 24/11/2020 tarih ve 2018/1169 Esas - 2020/722 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2023/569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886260500)
 
 Dava, trafik kazası nedeniyle araçta oluşan değer kaybının tazmini istemine ilişkindir.
 
@@ -195,6 +219,8 @@ Sigorta A.Ş'nin ZMM sigortacısı olduğu ... plakalı araç sürücüsünün %
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Yukarıda başlıkta yazılı bulunan ilk derece mahkemesi kararına karşı davacı vekili, davalı ... Sigorta vekili, davalı ... vekili ve ... Sigorta vekilinin tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KISMEN KABULÜNE ve KISMEN REDDİNE, a/İstinaf yasa yoluna başvuran davacı vekili, davalı ... Sigorta vekili, davalı ... vekili ve ... Sigorta vekili tarafından peşin olarak yatırılan nispi istinaf karar ve ilam harcının talep halinde kendilerine İADESİNE, b/İstinaf eden taraflar tarafından, istinaf aşamasında yapılan diğer giderlerin ise takdiren üzerilerinde BIRAKILMASINA, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine YER OLMADIĞINA, 2/İstinaf istemine konu olan İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 03/11/2020 gün ve 2014/1682 Esas - 2020/537 Karar sayılı kararının HMK'nın 353/1-b/2 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2023/545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874914100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk derece mahkemesi tarafından yapılan yargılama sonucunda;
 "...toplanan deliller, alınan bilirkişi raporu, mahkememizce toplanmış usulüne uygun deliller olarak değerlendirilmiş buna göre, ... tarihinde meydana gelen çift taraflı maddi hasarlı trafik kazası sonucu davacı adına trafikte kayıtlı ... plaka sayılı motosikletin dava dışı ... 'un sevk ve idaresinde iken tam kusurlu olan ... plaka sayılı otomobil sürücüsü dava dışı ... 'ın kural ihlali sonucu maddi hasar gördüğü, bu maddi hasarın dosya kapsamında sunulan araca ilişkin fotoğraflar hasar dosyası ve alınan bilirkişi raporuna göre 14.290,00-TL tutarında olduğu, davacının ıslah ile bu tutar üzerinden araç hasar bedeli şeklindeki maddi zararların tazminini talep ettiği, yine bilirkişi raporu doğrultusunda davacıya ait motosiklet de araç değer kaybı şeklinde maddi zararların bulunmadığı, zira söz konusu motosikletin 19 yaşında olup ekonomik ömrünü dolmuş olduğu anlaşılmakla davacının davasının kısmen kabulü ile ıslah ile arttırılan tutar üzerinden araç hasar bedeli şeklindeki zararının tazminine, araç değer kaybı şeklindeki maddi tazminat talebinin reddine karar verilmiş ve aşağıdaki gibi hüküm tesis edilmiştir.
@@ -211,6 +237,8 @@ Bu haliyle; ilk derece mahkemesi tarafından kurulan hükmün ve yapılan yargı
 1-)Davalı ...Ş vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875390600)
 
 Davalı ve davalı şirket yetkilisi ...'ın İstanbul 2.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/1862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091849600)
+
 Hukuk Genel Kurulu'nun 2014/17-28 E.- 2015/1745 K. sayılı ve 24.06.2015 tarihli ilamında da belirtildiği üzere; geçici süreyle geldiği Türkiye'de aracı hasara uğrayan davacının, tamirin yapılacağı yeri belirleme konusunda seçim hakkının bulunması ve aracını Türkiye'de tamire zorlanamayacağı, yabancı ülkede tamiri seçmiş olması halinde ise o ülkedeki tamir bedellerinin tahsilini talep etme hakkının bulunduğu..." gerekçesiyle; - Davanın KISMEN KABULÜ ile, 1.507,00 Euro hasar bedelinin davalı sigorta şirketi yönünden 14/02/2019 tarihinden, diğer davalılar yönünden 15/08/2018 tarihinden itibaren 3095 sayılı yasanın 4/a maddesi uyarınca devlet bankalarının Euro ile açılmış 1 yıl vadeli mevduat hesabına ödediği en yüksek faiz oranın da faiz işletilmek suretiyle davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine, Fazlaya ilişkin istemin reddine, karar verilmiştir.Karara karşı davacı vekili, davalı sigorta şirketi vekili ve diğer davalılar vekili tarafından ayrı ayrı istinaf yasa yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; halefiyet ilkesi gereğince müvekkili tarafından sigortalısına yapılan ödemenin talep doğrultusunda davalı taraftan tahsiline karar
 verilmesi gerekirken, aracın pert total olduğu yönündeki isabetsiz değerlendirme neticesinde düzenlenen bilirkişi raporunun hükme esas alınması suretiyle eksik tazminata hükmedilmiş olmasının doğru olmadığı, kabule göre de hükme esas alınan bilirkişi raporunda sigortalının Türkiye'de yaptığı onarım masraflarının 2.349,43-TL olduğu belirtildiği halde bu giderin dahi hüküm altına alınmamış olmasının hatalı bulunduğuna ilişkindir.Davalı sigorta şirketi vekilinin istinaf nedenleri; vekil edeni sigorta şirketine yapılan başvuru neticesinde davacı tarafa ait araçta oluşan gerçek hasar bedeli ödendiği ve bu suretle de poliçeden kaynaklı tüm sorumluluk yerine getirildiği, bakiye bir zarar mevcut bulunmadığı halde yazılı gerekçeyle davanın kısmen kabulüne karar verilmesinin usul ve yasaya aykırı olduğu, kabule göre de aracın onarıldığını gösterir bir fatura ibraz edilmediğinden hasar bedeline KDV eklenmesinin de doğru olmadığına yöneliktir.Davalılar ... ve ... vekilinin istinaf nedenleri ise; kusur durum ve oranının hatalı belirlendiği, ayrıca davalı sigorta şirketi tarafından yapılan ödeme ile oluşan gerçek zarar giderildiği ve bakiye bir zarar mevcut olmadığı halde fahiş zarar miktarı
 belirleyen bilirkişi raporunun hükme esas alınmasının hakkaniyetten uzak olduğu, davacı talebinin Türk Lirası olarak hesaplanması aksi halde de haksız fiilin gerçekleştiği tarihte geçerli olan kur esas alınarak TL karşılığı üzerinden davanın kabulüne karar verilmesi gerekirken yazılı biçimde hüküm tesis edilmesinin de isabetsiz bulunduğu, bu nedenlerle ilk derece mahkemesince verilen kararın kaldırılarak davanın reddi yönünde hüküm tesis edilmesi gerektiğine yöneliktir.Dava; trafik kazası neticesinde oluşan araç hasar bedelini sigortalısına ödeyen sigortacının, sigortalısına ödediği tazminatı zarar sorumlusu olduğunu ileri sürdüğü kişilerden rücuen tahsili isteğine ilişkin olup; yabancı plakalı araçlarda onarım, aracın kayıtlı olduğu ülkede yapılmışsa zarar bu ülkede katlanılan giderlere göre belirlenmelidir.Hasar gören yabancı plakalı aracın ülkemizde tamir ettirilmesi zorunluluğu yoktur.Hasarlı hali ile yurt dışına çıkıp orada tamir ettirilmesi durumunda o ülkedeki onarım giderlerinin esas alınması gerekir.
@@ -32,6 +34,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukar�
 
 ## Sakarya BAM 5. HD 2024/1755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093398700)
+
 Dava, İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) istemine ilişkindir.
 
 …
@@ -39,6 +43,8 @@ Dava, İtirazın İptali (Haksız Eylemden Kaynaklanan Zarar Nedeniyle) istemine
 Somut olayda; dava konusu zorunlu mali sorumluluk sigortasından kaynaklanan ihtilaf olup davacı sözleşmenin tarafı olan sigortacı davalı ise sigortalıdır bu durumdaki uyuşmazlıklarda kendi akidine karşı rücu talepli ilişkide görevli mahkeme şayet sigortalı 6502 sayılı kapsamda tüketici ise Tüketici Mahkemesi şayet taraf tüketici değil ise görevli mahkeme Asliye Ticaret Mahkemesidir her ne kadar Asliye Ticaret Mahkemesi tarafından 22.03.1944 tarih 37 Esas ve 9 Karar sayılı 03.07.1944 tarihli resmi gazetede yayımlanan Yargıtay içtihadı birleştirme kararı dikkate alınmışsa da bu içtihadı birleştirme kararı sigortacının sigortalı haklarına halef olarak açtığı rücu davaları için söz konusu olup taraflar arasındaki sigorta sözleşmesinden kaynaklanan itilaflarda bu içtihadı birleştirme kararının uygulaması söz konusu olmayıp sigortalı ve sigortacı arasındaki ilişki sözleşmesel olup davaya bakma görevi Asliye Ticaret Mahkemesi kapsamında olup;
 
 ## İstanbul BAM 17. HD 2024/1560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099052400)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacı şirket nezdinde, Ticari Paket Sigortası kapsamında sigortalı olan dava dışı ...
 
@@ -56,6 +62,8 @@ Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık gö
 
 ## İstanbul BAM 9. HD 2024/1534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073951300)
+
 Asliye Hukuk Mahkemesi’nin 2016/273 E., 2019/498 K. Sayılı dosyasında açılan dava sonucunda davacı verilen karara istinaden .... Sayılı dosyasına yapılan 13.253,10 TL sinin davalıdan tahsili talep edilmiştir. Balıkesir 2. Asliye Hukuk Mahkemesinin 2016/273 E. sayılı dosyasının incelenmesinde; 12.11.2015 tarihinde meydana gelen trafik kazası sonucu ...’un ölümü nedeniyle davacılar ...., ...tarafından destekten yoksun tazminatı talepli maddi ve manevi tazminat, kardeşleri ...., ....için manevi tazminat talep edildiği, davalıların ... A.Ş., ..... AŞ., dahili davalıların.... AŞ., ....., ihbar olunanın ... AŞ. olduğu, yargılama sonucunda 16/10/2019 tarih 2016/273 Esas ve 2019/498 Karar sayılı karar ile davacı .... için 1.474,10 TL, davacı .... için 11.779,87 TL maddi tazminatın ..... AŞ. ve ....'tan kaza tarihinden itibaren işleyecek yasal faizi ile müştereken ve müteselsilen tahsiline karar verilmiştir. Dosya da bulunan ihbar olunan ... A.Ş vekili tarafından ihbar dilekçesine karşı verilen beyan dilekçesinde Ankara 4.Asliye Ticaret Mahkemesi'nin 2015/813 Esas ve 2016/268 Karar sayılı dosyası bildirilerek beyanda bulunmuştur. Aynı trafik kazasına ilişkin Ankara 4.
 Asliye Ticaret Mahkemesi'nin 2015/813 Esas 2016/268 Karar sayılı dosyasında davacılar ... , ... tarafından ... plakalı aracın ... poliçesi sigortacısı olan ... A.Ş. aleyhine destekten yoksun kalma maddi tazminat davası açılmıştır. Yargılama sırasında taraflar arasında 11/03/2016 tarihli ibraname ve feragatname başlıklı belge ile 85.770,00 TL toplam miktar üzerinde mutabık kalındığı, ödenen tazminat ile sigorta, araç maliki ve sürücüsünü tamamen ve katiyen gayri kabili rücu ibra edildiğini, Ankara 4. Asliye Ticaret Mahkemesinin 2015/813 Esas dosyasından feragat edileceği belirtilmiş, davacılar vekilinin feragat etmesi üzerine 10/05/2016 tarihinde 2016/268 Karar sayılı kararı ile davanın feragat nedeni ile reddine karar verilmiştir.Müteselsil sorumluluğa ilişkin hukuki sonuçlar TBK'nun 61, 62, 106, 155, 162, 163, 166, 168. maddelerinde düzenlenmiştir. Türk Borçlar Kanunu hükümleri uyarınca müteselsil sorumluluğun bazı hukuki sonuçları vardır.
 
@@ -67,6 +75,8 @@ Hukuk Dairesinin 28/11/2019 tarih, 2019/3589 E. ve 2019/11257 K. sayılı karar�
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere :A-a-) Davacı vekilinin istinaf başvurusu hakkında karar verilmesine yer olmadığına, b-)Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2024/1466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073759300)
 
 Bunun dışında müteakip taşıyan hanesi boş bırakılmış, dava dışı sigortalı üst taşıyıcı ... firması hamule senedinde yer almamıştır. Diğer taraftan davacı ... şirketinin sigortalısının üst taşıyan sıfatına sahip olduğu, davalı ...A.Ş.'nin alt, diğer davalı ...Ltd. Şti'nin ise fiili taşıyan olduğu dikkate alındığında davacı ... şirketinin dava dışı sigortalısı ... firmasının kendi akidi konumunda olan davalı ...A.Ş.'ye açtığı bu davada davalı ...A.Ş.'nin pasif husumet ehliyetine sahiptir. Bu nedenle mahkemece davanın davalı ...A.Ş. yönünden pasif husumet yokluğu nedeniyle reddine karar verilmesi doğru olmamıştır. Dava konusu emtiaların trafik kazası sonucu zarara uğrayarak alıcılarına teslim edilememiş olması nedeni ile maddede yer alan "Bilerek kötü hareket" veya bu yönde kusurlu sayılabilecek bir durum mevcut olmadığından davanın CMR'nin 32.maddesi gereğince 1 yıllık zamanaşımı süresi içinde açılmış olması gerekmektedir.
 Yine maddede, yazılı talepte bulunulması durumunda taşımacının bunu yazılı bildiri ile geri çevirip ona ilişkin belgeleri de iade edinceye kadar zaman aşımını erteleyeceği, talebin alındığını, cevap verildiğini ve belgelerin gönderildiğini ispat yükünün ileri süren tarafa ait olacağı öngörülmüştür. Diğer taraftan CMRnin 39/4 maddesi uyarınca taşımacılar arasındaki davalarda zamanaşımının ya bu anlaşma gereğince ödenmesi gereken tazminatın miktarını tayin eden son mahkeme kararı tarihinden yahut da böyle bir karar yoksa, ödeme tarihinden itibaren başlayacağı düzenlenmiştir. Davacı ... şirketi tarafından dava konusu icra takibi, sigortalısı üst taşıyan ... firmasına halefiyeten başlatılmıştır. Somut olayda, davalılarca kendilerine davacı ... şirketi veya sigortalı tarafından yapılan başvuru bulunmadığını, bu nedenle davanın zamanaşımı süresi içerisinde açılmadığını ileri sürmüşlerdir.Buna karşılık davacı ... şirketi tarafından davalı ...Ltd. Şti'ne 22/08/2012 tarihinde rücu belgesi e-posta yoluyla gönderilmiş, bahse konu e-postanın karşı tarafça okunduğuna dair rapor ibraz edilmiştir.
@@ -81,6 +91,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## Adana BAM 3. HD 2024/1339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029197400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece davanın reddine karar verilmiştir.
 
 …
@@ -93,6 +105,8 @@ Buna göre mahkemece bu gerekçelerle davanın reddine karar verilmiş olmasınd
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Diyarbakır BAM 6. HD 2024/1211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023480500)
 
 Davacı vekili; davalının işleteni ve sigorta ettireni olduğu ve müvekkili şirkete trafik sigortalı .... plakalı minibüsün ... tarihinde bir trafik kazasına karışarak ...’un vefatına, ...’nun maluliyetlerine sebebiyet verdiğini, mağdur şahısların müvekkili şirkete başvurması üzerine... mirasçılarına ...tarihinde ...TL destekten yoksun kalma tazminatı, ...’a 10/03/2020 tarihinde 142.468,95 TL maluliyet tazminatı ve stopaj, ...’ya 30/03/2020 tarihinde 167.760,82 TL maluliyet tazminatı ödendiğini, kaza ile ilgili olarak düzenlenen kaza tespit tutanağından, sigortalı araç sürücüsü ...’un (B) sınıfı ehliyet sahibi olduğu, ancak sigortalı minibüsü kullanmak için (D.1) sınıfı ehliyet gerektiğinin anlaşıldığını, müvekkili şirketle davalı arasında akdedilen trafik sigorta poliçesi ve poliçenin eki niteliğindeki Genel Şartların B.4.b maddesi hükmüne göre, sigortalı araç sürücüsünün ehliyetsiz veya yetersiz ehliyete sahip olması halinde, ödemede bulunan sigortacının sigortalısına rücu edebileceğini, bu bağlamda alacağın rücuen tahsili için Tarsus İcra Müdürlüğü’nün ...
 
@@ -114,6 +128,8 @@ Yukarıda anılan ilke ve esaslar çerçevesinde somut olay değerlendirildiğin
 
 ## İstanbul BAM 12. HD 2024/1134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051222100)
+
 …
 
 : Dava, davacı tarafından emtia nakliyat sigorta poliçesi ile sigortalanan emtianın kara yolu taşıması sırasında meydana gelen trafik kazasında hasara uğraması nedeniyle sigortalıya ödenen hasar bedelinin taşıyıcı ve sorumluluk sigortacısı olan davalılardan tahsili istemine ilişkindir. Davaya konu taşıma Türkiye-Moldova arasında gerçekleştiğinden, somut uyuşmazlığın CMR Konvansiyonu hükümlerine göre çözümü gerekmekte olup, sigorta hukukundan kaynaklanan halefiyet ve rücu konularında ise 6102 sayılı TTK hükümleri esas alınacaktır. TTK'nın 1472. maddesi uyarınca; sigortacının, sigortalısının haklarına halefiyet hakkının gerçekleşebilmesi için sigortacının hukuken geçerli bir sigorta poliçesi teminatı kapsamında sigortacısına tazminat ödemiş olması ve sigortalının zarar sorumlusuna karşı dava hakkına sahip olması gerekir. Sigortacı; ancak, sigortalısının meydana gelen zarardan dolayı üçüncü kişilere karşı dava hakkı varsa bu hakka ödediği bedel oranında halef olacaktır. CMR Konvansiyonunun 17/1. maddesinde, taşıyıcının yükü teslim aldığı andan teslim ettiği ana kadar doğan ziya, hasar ve gecikmelerden sorumlu olduğu düzenlenmiştir.
@@ -127,6 +143,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## Ankara BAM 26. HD 2024/1051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072488200)
+
 Davalı sigorta şirketi vekili asıl ve birleşen davaya cevap dilekçesinde; dava konusu kazaya karışan ... plakalı otobüsün 16.07.2015-16.07.2016 tarihleri arasında 310.000 TL limitle davalı şirkete zorunlu mali sorumluluk sigorta poliçesi ile sigortalı olup sorumluluğun poliçe limitiyle sınırlı olduğunu, olaya karışan aracın otobüs olması ve şehirler arası yolcu taşımacılığı yapması nedeniyle öncelikle sorumluluğun aracın Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta Poliçesini düzenleyen sigorta şirketinde olduğunu, bu poliçenin bulunmaması halinde Güvence Hesabı’na müracaat edilmesi gerektiğini, davalı şirketin sorumluluğunun karayolu taşımacılık mali sorumluluk sigorta poliçesinin kaza tarihindeki teminat limiti olan tutar üzerindeki miktar için geçerli olduğunu, hesaplamanın yeni Trafik Sigortası Genel Şartları gözetilerek yapılması gerektiğini, kazanın haksız fiilden kaynaklanması nedeniyle yasal faiz talep edilebileceğini belirterek asıl ve birleşen davanın reddini istemiştir.
 
 …
@@ -138,6 +156,8 @@ Kaza yapan aracın Zorunlu Karayolu Taşımacılık Sigortasının bulunmaması 
 Ancak Zorunlu Taşımacılık Zorunlu Mali Sorumluluk Sigortasından dolayı sorumluluğun doğabilmesi için kazaya karışan araç için Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası yaptırılmasının zorunlu olup olmadığının tespiti gerekir. Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası yapılmaması nedeniyle Güvence Hesabına başvurulması için öncelikle taşımanın Karayolu Taşıma Kanunu kapsamında ve TTK düzenlemelerine göre yolcu taşıma olması gerekmektedir.
 
 ## İstanbul BAM 8. HD 2024/961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036937700)
 
 K A R A R Dosyada yapılan incelemede; görülmekte olan trafik kazasından kaynaklanan tazminatın rücuen tahsili için başlatılan icra takibine itirazın iptali istemli davada ilk derece mahkemesince yapılan yargılama neticesinde; 2014/2127 esas, 2016/1001 karar sayılı ve 28/12/2016 tarihli kararla davanın kısmen kabulüne karar verildiği, karara karşı istinaf yasa yoluna başvurulması üzerine istinaf incelmesinin Dairemizce yapılarak 2017/2312 esas, 2019/3952 karar sayılı ve 28/11/2019 tarihli kararla istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine karar verildiği, müteakip temyiz üzerine Yargıtay 4.Hukuk Dairesi'nin 2021/16342 esas, 2022/321 karar sayılı ve 13/01/2022 tarihli kararıyla ilk derece mahkemesinin kararının bozulmasına karar verilerek dosyanın ilk derece mahkemesine gönderilmesine karar verildiği, ilk derece mahkemesince Yargıtay 4.Hukuk Dairesi'nin bozma kararı gereğince yapılan yargılama neticesinde verilen karara karşı istinaf yasa yoluna başvurulması üzerine dosyanın dairemize gönderildiği anlaşılmıştır. Bu durumda;
 Yargıtay 4.Hukuk Dairesi'nin bozma kararı gereğince yapılan yargılama neticesinde verilen karara kaşı yasa yolu temyiz yasa yolu olduğundan, dosyanın temyiz incelemesi yapılması için Yargıtay 4.Hukuk Dairesi'ne gönderilmek üzere ilk derece mahkemesine geri çevrilmesine karar verilmesi gerekmiştir.

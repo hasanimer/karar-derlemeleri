@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2022/1317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805860400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından; "...Maddi tazminat davasının kabulü ile; 9.306,85-TL geçici iş göremezlik tazminatı ile 230.377,60-TL kalıcı iş göremezlik tazminatı olmak üzere toplam 239.684,45-TL tazminat bedelinin davalı ... ile ...’dan olay tarihi olan 14/11/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte, davalı...
 
 …
@@ -42,6 +44,8 @@ Sigorta kuruluşunun başvuru tarihinden itibaren en geç 15 gün içinde başvu
 
 ## İstanbul BAM 40. HD 2022/1251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786738600)
+
 Davacı taraf, dava açmadan önce davalı kuruma müracaat ederek dilekçesine ekli kaza tespit zaptı, hastane dosyası nüfus kayıt örneği, kimlik fotokopisi şeklindeki belgeler kapsamında zararının karşılanmasını talep etmesi üzerine kendisinden, tüm vücut fonksiyon kayıplarının değerlendirildiği sağlık kurulu raporu ibrazının istenilmesi sonrasında, evrak ikmal edilmeden eldeki davanın açıldığı görülmektedir. Sözü geçen yasa maddesi uyarınca 15 gün içerisinde talebin karşılanmaması halinde dava açılabileceğine ve tüm arazların değerlendirildiği sağlık kurulu raporunun da ancak kaza tarihinden itibaren 1 yıl sonra düzenlenebileceğine göre, talebin yasal süre içerisinde karşılanmadığından bahisle dava açma hakkının doğduğunun kabulü gerekir. Dava öncesinde başvuru şartının yerine getirilmediğine ilişkin istinaf itirazında isabet bulunmamaktadır. Davaya konu kazaya karışan aracın maliki ... olarak gözükmektedir. Kaza yapan araç sürücüsü ise davacının babası olan ...'dır.
 Hal böyle iken 3. kişi konumunda bulunan ve gerçekleşen kazada herhangi bir nedenle rücuya esas sorumluluğu bulunmayan davacının zararının karşılanması durumunda alacaklı borçluluk sıfatının birleşmesini gerektiren bir durum bulunmamaktadır. Davaya konu trafik kazasında davacı tarafın kusuru bulunmamaktadır. Davalı ...nın araç sürücüsünün kusuruna bağlı olarak zararın tamamından davacıya karşı müteselsilen sorumludur. İlk derece mahkemesince dosyaya kazandırılan bilirkişi raporu ve kaza tespit tutanağı çerçevesinde yapılan değerlendirmede, trafik sigortası bulunmayan araç sürücüsünün beyanı doğru kabul edilse, yani yola yabani hayvan sürüsü çıkmış olması durumunda dahi, araç sürücüsüne kusur izafesinde oluş, usul ve yasaya aykırılık bulunmamaktadır. Davalı tarafın zarardan hangi oranda sorumlu olduğu hususu ancak zarar sorumluları arasında iç ilişkide tartışılabilecek bir mesele olup; bu savunmanın, kazanın gerçekleşmesinde kusuru bulunmayan davacıya karşı ileri sürülebilecek bir yanı bulunmamaktadır. İlk derece mahkemesince davalının kusuru oranında karar verilmiş olması sonuca etkili değildir.
 
@@ -52,6 +56,8 @@ KARAR: Yukarıda açıklanan gerekçe ile; 1-6100 sayılı Hukuk Muhakemeleri Ka
 …
 
 ## Ankara BAM 26. HD 2022/1244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762065100)
 
 Davacı vekili dava dilekçesinde: Davacının 21/11/2014 tarihinde, davalı ... idaresindeki aracın çarpması neticesinde yaralandığını, Eskişehir 7.
 
@@ -71,6 +77,8 @@ Bu durumda mahkemece, İstanbul ATK Başkanlığı 2. İhtisas Kurulunun 27.02.2
 
 ## İstanbul BAM 40. HD 2022/1239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791854800)
+
 Sigorta AŞ.'nin ZMS sigortacısı ve davalı ...'ın sürücüsü olduğu aracın, yaya konumundaki davacıya çarpması nedeniyle meydana gelen trafik kazası neticesinde davacının yaralandığı; işbu davada davacı tarafça, tedavi gideri, geçici ve kalıcı güç kaybı zararı adı altında maddi tazminat talep edildiği ve Mahkemece yapılan yargılama neticesinde, yukarıda belirtildiği şekilde karar verildiği anlaşılmıştır. İlk Derece Mahkemesince karara dayanak yapılan Adli Tıp Kurumu Trafik İhtisas Dairesinin 08/10/2019 tarihli raporunda, kazanın meydana gelmesinde, davalı sürücü ...'ın %35 oranında, davacı yaya ...'in %65 oranında kusurlu oldukları mütalaa edilmiştir. ATK raporunun yapılan incelemesinde; raporun, HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, olayın oluşuna ve dosya kapsamına uygun, denetim ve hüküm kurmaya elverişli ve yeterli olduğu kanısına varıldığından, bu yöne ilişkin itiraz kabul edilmemiştir.
 Dosyada bulunan resmi belgelere göre; davacının Marmara Üniversitesi İletişim Fakültesi (Radyo, Televizyon ve Sinema'da Lisans) mezunu olduğu, yine dosyada bulunan yazılara göre davacının, kaza tarihinden önce ve kaza tarihinde çeşitli şirketlerde montajcı (kurgucu) ve gazete muhabiri olarak çalıştığı sabit olmuştur. Bir başka deyişle, Mahkemece bu konuda gerekli ve yeterli araştırma yapılmıştır. Bu nedenle, davalıların bu yöne ilişkin itirazları yerinde görülmemiştir. Kaza tarihindeki Yönetmelik hükümlerine uygun olarak ve davacının mesleğinin gazete muhabiri ve meslek grup numarası Grup 23 olduğu kabul edilerek düzenlenen ve Mahkemece karara dayanak yapılan Adli Tıp Kurumu 2. Üst Kurulunun 12/04/2018 tarihli raporunda; trafik kazası nedeniyle davacının %51.0 oranında meslekten kazanma gücünden kaybetmiş sayılacağı ve iyileşme süresinin kaza tarihinden itibaren 9 aya kadar uzayabileceği mütalaa edilmiştir.
 
@@ -79,6 +87,8 @@ Dosyada bulunan resmi belgelere göre; davacının Marmara Üniversitesi İleti�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekili ile davalı ... Sigorta AŞ. vekilinin istinaf başvurularının HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İzmir BAM 11. HD 2022/1220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798070400)
 
 Davalı .... 'ne usulüne uygun tebligat yapılmış, ancak davaya cevap vermemişlerdir.
 
@@ -113,6 +123,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 mad
 
 ## İstanbul BAM 8. HD 2022/1208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815836000)
+
 Dava, trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik tazminatı ile manevi tazminat istemine ilişkindir.
 
 …
@@ -128,6 +140,8 @@ HÜKÜM: Gerekçe uyarınca, 1/Bakırköy 5. Asliye Ticaret Mahkemesi'nin 08/07/
 
 ## İstanbul BAM 40. HD 2022/1116 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786670600)
+
 Asliye Ceza Mahkemesinin 2016/1160 Esas sayılı dosyasında, görevi kötüye kullanma suçundan dava açıldığını ve yargılamanın derdest olduğunu; raporlar arasındaki çelişkilerin giderilmesi amacıyla Karayolları Fen Heyetinden alınan raporda, müvekkilinin asli ve tam kusurlu bulunduğunu ancak ilgili raporda yer alan tespitlerin ve görüntülerin kaza anına ve mahalline ait olmadığını, bu raporları kabul etmenin mümkün olmadığını, kazanın, davalı sürücünün ifadesinde de belirttiği üzere, müvekkilinin ana yoldaki geçiş önceliğine davalının uymaması nedeniyle meydana geldiğini, asli kusurun davalıda olması gerektiğini, ATK tarafından düzenlenen raporların birbirine tamamen zıt olduğunu, karara dayanak yapılan raporlarda, zorlama yorumlarla müvekkilinin tamamen kusurlu sayıldığını, kaza nedeniyle mağdur olan müvekkilinin, yargı kanalıyla da mağdur edildiğini, bu nedenle kararın usul ve yasaya aykırı olduğunu belirtmiştir. HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dosya kapsamından;
 11/07/2013 tarihinde, davacının sürücüsü olduğu motosiklet ile davalı ..'ün maliki ve davalı ...'ün sürücüsü olduğu ve ZMSS poliçesi bulunmayan aracın çarpışması nedeniyle meydana gelen trafik kazası neticesinde, davacının yaralandığı; işbu davada, davacı tarafça HMK'nın 107. maddesinde düzenlenen belirsiz alacak davası kapsamında toplamda 8.000 TL maddi ve 20.000 TL manevi tazminat talep edildiği ve Mahkemece yapılan yargılama neticesinde, yukarıda belirtildiği şekilde karar verildiği anlaşılmıştır. İlk Derece Mahkemesince, her ne kadar, kazanın meydana gelmesinde davacının %100 oranında kusurlu olduğu gerekçesiyle davanın reddine karar verilmiş ise de; dosya kapsamında kusura ilişkin birden fazla rapor alındığı ve raporlar arasında ciddi çelişkilerin bulunduğu; misal trafik kazası tespit tutanağında, davalı sürücü ...'ün asli kusurlu, davacı sürücünün ise tali kusurlu olduğunun belirtildiği; olay nedeniyle ceza yargılamasının görüldüğü Bakırköy 50.
 
@@ -137,6 +151,8 @@ O halde, Mahkemece, uzman 3 kişilik bilirkişi kurulundan, trafik kazası tespi
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2022/1090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786322500)
 
 Sosyal Güvenlik Kurumu (SGK) tarafından İstanbul Anadolu 18'inci İş Mahkemesi nezdinde 2017/85 (E) sayılı dava ile ödenen geçici iş göremezlik ve sağlık yardımı miktarlarının tahsili için müvekkili aleyhine açılan davada SGK'nin 33.486,03 TL peşin sermaye değeri, 4.174,31 TL geçici iş göremezlik ve 5.496,10 TL sağlık yardımı ödediğini ileri sürdüğünü, açılan bu davanın eldeki bu davayı etkilemesi nedeniyle bekletici sorun yapılması gerektiğini; davacının gelirinin maaş bordrosu, banka kayıtları veya vergi levhası gibi resmi kanıtlarla kanıtlanması gerektiğini, herhangi bir belgeye dayanmayan ispattan yoksun kanıtlarla gelirin ispatlanamayacağını; sigortalı araç sürücüsüne yüklenecek kusur bulunmadığını; maluliyet raporunun somut veriye dayanmadığını; sağlık giderleri teminatı kapsamında bulunan geçici iş göremezlik ve geçici bakıcı giderine ilişkin zararlardan SGK'nin sorumlu olduğunu belirterek ilk derece mahkemesi kararının kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355'inci maddesi kapsamında ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı yapılan inceleme sonunda:
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
@@ -149,6 +165,8 @@ Mahkemenin hükmüne esas aldığı ATK Trafik İhtisas Dairesinin raporunda dav
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta Şirketi vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2022/1048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800167800)
 
 Sigorta A.Ş'nin ise herhangi bir beyanda bulunmadığı, bu haliyle davalı sürücü yönünden belirlenen % 10 kusur oranı için davacılar lehine usuli kazanılmış hak oluştuğu gözönünde tutulduğunda, mahkemece daha sonra 29/11/2019 tarihinde alınan Genişletilmiş Adli Tıp İhtisas Dairesi kusur raporuna değer verilemeyeceği, davalı sürücünün belirlenen kusur oranına göre maddi tazminatın hesaplanması için aktüerya bilirkişi raporu alınarak yargılamaya devam edilmesi gerekirken davanın reddine karar verilmesinin hatalı olduğu, kabule göre de davacılar ... ile ...'ın yargılamanın devamı sırasında reşit oldukları, bu nedenle davacı anneleri tarafından velayeten düzenlenmiş vekaletname ile yargılamaya devam edilmesinin hatalı bulunduğu" kabul edilerek ilk derece mahkemesinin kararının HMK'nın 353/1-a/6.maddesi hükmü gereğince kaldırılmasına ve yeniden yargılama yapılarak bir karar verilmek üzere dosyanın ilk derece mahkemesine gönderilmesine karar verilmiş, açıklanan dairemizin bu kaldırma/gönderme kararı gereğince yeniden yapılan yargılama neticesinde ilk derece mahkemesince; görülmekte olan davada dava değerinin 2.600,00 TL olduğu, dava tarihi itibariyle davanın basit yargılama usulüne tabi
 olup dosyanın istinaf denetimi öncesinde 28/01/2019 tarihinde 1.kez işlemden kaldırıldığı, davacının 18/10/2021 tarihli duruşmaya da mazereti olmaksızın katılmadığı, bu suretle davanın açılmamış sayılmasına karar verilmesi yönündeki yasal koşulların eldeki dava yönünden gerçekleştiği görüşünden hareketle;HMK'nın 150/6.maddesi hükmü gereğince davanın açılmamış sayılmasına karar verilmiş, verilen karara karşı davacılar vekili tarafından; ilk derece mahkemesinin, davanın açılmamış sayılmasına ilişkin kararının usul ve yasaya aykırı olduğu belirtilerek, yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur.İstinaf edenin sıfatı, istinaf nedenleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme neticesinde;Dava; trafik kazasına bağlı ölüm nedeniyle destekten yoksun kalma maddi tazminatı ile cenaze giderleri istemine ilişkindir.İlk derece mahkemesince; dava değerinin 2.600 TL olduğu, dava değerine göre TTK'nın 4/2.maddesi gereğince basit yargılama usulünün uygulanması gerektiği düşüncesiyle, işlemden kaldırılmasından sonra yenilenen davada, davanın;

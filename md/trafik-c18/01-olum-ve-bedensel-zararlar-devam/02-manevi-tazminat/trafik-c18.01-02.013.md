@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2025/546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142126200)
+
 Davalı ... tarafından dosyaya cevap dilekçesi sunulmamıştır.
 
 …
@@ -37,6 +39,8 @@ Dava, trafik kazası nedeniyle destekten yoksun kalma tazminatı, cenaze gideri 
 Dosya kapsamındaki bilgi ve belgelerden; usulüne uygun, tüm itiraz ve çelişkileri giderici mahiyetteki İTÜ öğretim üyeleri tarafından düzenlenen kusur raporundaki kusur belirlemesine göre, KTK'nın 85, 91 ve 88. maddeleri kapsamında ve işleten, sürücü ve ZMMS sigortacısı davalıların müteselsil sorumluluğuna gidilmesinde bir isabetsizlik bulunmadığı, maddi tazminat hesabına esas gelirin de yerleşik içtihatlara uygun olarak belirlendiği ve hesap yönteminin de usulüne uygun olduğu, hükmedilen manevi tazminat miktarlarının da TBK’nın 56/2 maddesi kapsamında hakkaniyete uygun bulunması karşısında, istinaf eden tarafların bu hususlara yönelik istinaflarına itibar edilmemiştir.
 
 ## Ankara BAM 26. HD 2025/538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135684800)
 
 Davacı vekili, 27.10.2023 tarihinde davalı Sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı, davalı ...'un işleteni olduğu, davalı ...'un sevk ve idaresindeki ... plakalı aracın direksiyon hakimiyetini kaybetmesi sonucu yolun sağ tarafında, önünde park halinde arızalı olan ... plakalı araca çarptığını, aracı tamir etmek için kriko ile aracın arka tarafını kaldıran, aracın altında aracı tamir etmekte olan davacının üzerine aracın krikodan kurtularak düşmesi sonucu ... plakalı aracın park halinde olan ... ve ... plakalı araçlara da çarpması sonucu maddi hasarlı ve yaralamalı trafik kazası meydana geldiği, araç sürücüsünün kaza mahallinden yaya olarak kaçtığını, kaza tespit tutanağına göre davalı ...'nın kusurlu bulunduğu gerekçesiyle Ankara Cumhuriyet Başsavcılığının 2023/234233 sayılı soruşturması ile iddianame düzenlendiğini ve Ankara 78.
 
@@ -58,6 +62,8 @@ tarafların kusur oranı ile manevi tazminat alacağının miktarının toplanac
 Davacı vekilinin 04.03.2025 tarihli ara karara yönelik istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134348300)
 
 Yasal düzenlemeler gereğince somut olay incelendiğinde; ihtiyati tedbirin ancak uyuşmazlık konusu hakkında verilebileceği, eldeki dava destekten yoksun kalma maddi tazminatı ve manevi tazminat istemli olup para alacağına ilişkin bulunduğu, davalıların mal varlıklarının ve kazaya karışan aracın mülkiyetinin uyuşmazlık konusu olmadığı, ilk derece mahkemesince ihtiyati tedbir talebinin reddedilmesinde isabetsizlik bulunmadığı anlaşılmakla, davacılar vekilinin ihtiyati tedbir talebinin reddine ilişkin karara karşı istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince reddine karar verilmesi gerekmiştir. (2)İİK'nın 257.maddesinde "Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarının ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir" denmektedir. Dava konusu zarar haksız eylemden kaynaklandığından, tazminat haksız eylemin gerçekleştiği tarihte muaccel hale gelmektedir. (6098 sayılı TBK. m.117). Buradaki "muacceliyet" kavramı, alacaklı tarafından talep ve dava edilebilir hale gelmiş olma anlamındadır.
 Görülmekte olan davada davacılar vekili tarafından ihtiyati haciz isteminde bulunulmuş olup, bu aşamada kusur oranının ve zarar miktarının tam olarak belirlenmesini beklemek hakkaniyet ile bağdaşmaz. Bununla birlikte, dosya arasında mevcut İstanbul Cumhuriyet Başsavcılığı tarafından yürütülen soruşturma kapsamında alınan 07/05/2024 tarihli bilirkişi raporunda davalı sürücünün de kazanın oluşumunda kusurlu olduğunun belirtilmiş olması, desteğin dava konusu trafik kazası neticesinde hayatını kaybetmiş olması göz önüne alındığında yaklaşık ispat koşulunun sağlandığı, alacağın; trafik kazasından kaynaklanması nedeniyle haksız fiil tarihinde yani kaza tarihinde muaccel olduğu ve talep edilen alacak kalemlerinin rehin ile temin edilmemiş olduğu birlikte değerlendirildiğinde, ihtiyati haciz istemine ilişkin koşulların gerçekleştiği hususunda tereddüt bulunmamaktadır.Hal böyle olunca da; amaca uygunluk, ölçülülük ve hakkaniyet ilkesi gözetilerek, halen davalı ... Sanayi Tic. Ltd.
@@ -84,6 +90,8 @@ Somut olayda, 28/08/2013 tarihinde meydana gelen trafik kazası nedeniyle davac�
 
 ## Kayseri BAM 3. HD 2025/475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125325100)
+
 Davalı ... vekili cevap dilekçesinde özetle; hukuki mesnetten yoksun davanın reddine karar verilmesini talep ettiklerini, davanın görevsizlik nedeniyle reddine karar verilmesini talep ettiklerini, davacılar tarafından her ne kadar görülmekte olan davanın mahkeme nezdinde ikame edilmiş ise de haksız fiilden kaynaklanan tazminat davalarında görevli mahkemenin genel hukuk mahkemesi olan Asliye Hukuk Mahkemesi olduğunu, davacının davasını hak düşürücü sürenin geçirilmesinin ardından ikame edilmesi nedeniyle reddine karar verilmesini talep ettiklerini, davalı ... ile davacılar arasında 06.07.2007 tarihinde yaralanmalı trafik kazası meydana gelmiş olduğunu, davalı ...’nın, kaza tarihinde diğer davalı ...
 
 …
@@ -107,6 +115,8 @@ Sigorta Aş'ye karşı açılan dava neticesinde her bir davacı için talep edi
 
 ## İzmir BAM 11. HD 2025/447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126665600)
+
 Dava, işletenin hukuki sorumluluğu ve ZMMS poliçesi kapsamında ölümlü trafik kazası nedeni ile davacıların maddi ve manevi tazminat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne, fazlaya ilişkin talebin reddine karar verilmiştir.
 
 …
@@ -119,6 +129,8 @@ Her ne kadar, önceki kaldırma kararında, yerleşik Yargıtay uygulamasına uy
 Karşıyaka Asliye Ticaret Mahkemesinin 15/10/2024 gün ve 2023/63 Esas 2024/670 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2025/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147175200)
 
 Davalı ... vekili cevap dilekçesinde özetle; davanın ... A.Ş. ne ihbarına, maddi zarar taleplerinin davacı tarafça verilen kesin süre içerisinde açıklanmaması halinde davanın usulden reddine, KTK.6704/5 sayılı Kanun ile değişik 97.maddesi uyarınca dava şartı yokluğundan davanın reddine, K.T.K.nun 98.maddesi uyarınca husumet yokluğu nedeniyle davanın reddine, mahkemenin aksi kanaatte olması halinde davanın reddine, yargılama giderleri ile vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
@@ -139,6 +151,8 @@ TBK'nun 54 ve 56. maddeleri uyarınca haksız fiil nedeniyle maddi ve manevi taz
 
 ## İstanbul BAM 40. HD 2025/397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126694100)
+
 HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Talep, ölümlü trafik kazası nedeniyle bakiye destekten yoksun kalma tazminatı ve manevi tazminat istemiyle açılan davada manevi tazminat talebi yönünden verilen ihtiyati haciz kararına itirazın reddine ilişkin ara kararın kaldırılması istemine ilişkindir. Zarar haksız eylemden kaynaklandığından tazminat haksız eylemin gerçekleştiği tarihte muaccel hale gelmektedir. Buradaki "muacceliyet" kavramı, alacaklı tarafından talep ve dava edilebilir hale gelmiş olma anlamındadır. Dosyada bulunan bilgi ve belgeler de nazara alındığında haksız fiil tarihi itibarıyla davacıların manevi tazminat alacakları muaccel hale gelmiştir.
 2004 sayılı İcra İflas Kanununun (İİK) 257. maddesi uyarınca; rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir.Dosyada bulunan kolluk tarafından düzenlenen ölümlü/yaralanmalı trafik kazası tespit tutanağı, Büyükçekmece Cumhuriyet Başsavcılığının 2024/10072 Soruşturma sayılı dosyasından alınan destek ...'ın tali, davalı ...
 Şirketinin işleteni olduğu aracın sürücüsü ...'ın asli kusurlu olduğunu tespit eden 21/02/2024 tarihli bilirkişi raporunun manevi tazminat istemi bakımından alacağın varlığına ve muaccel olduğuna ilişkin kanı oluşturacak nitelik taşımasına ve bu aşamada yaklaşık ispat koşulunun da gerçekleşmesine, bu tür geçici hukuki korumalara ilişkin kararların nitelikleri ve öngörülen amaçları itibarıyla dosya üzerinden ve taraflarca sunulan tüm kanıtlar sunulmaksızın verilmesinin kanunun amacına aykırı olmamasına, teminatın miktarının hâkimin takdirinde olmasına göre mahkemece ihtiyati haciz kararı verilmesinde isabetsizlik bulunmamaktadır.Ancak ihtiyati haciz kararı verilirken gözetilmesi gereken tarafların hak ve menfaat dengeleri ile orantılılık ilkesi uyarınca, ihtiyati haczin davalı ... Sanayi ve Ticaret Limited Şirketi adına kayıtlı ... plakalı araçla sınırlı olarak ve fiili haciz ve muhafaza tedbirine başvurulmaksızın verilmesi gerekirken, davalı ...
@@ -149,6 +163,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; A-Davalı ... Sanayi ve Tic
 
 ## İstanbul BAM 9. HD 2025/328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127402600)
+
 Asliye Ceza Mahkemesinde görülen ceza dosyasının bekletici mesele yapılması talep edilmesine rağmen bu hususun dikkate alınmamasının bozma sebebi olduğunu belirterek istinaf yasa yoluna başvurmuştur.Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Mahkemece ilk verilen hükmün istinaf edilmesi üzerine Dairemizin 30/05/2022 tarih, 2020/1079 Esas ve 2022/1081 Karar sayılı kararı ile " ...Somut uyuşmazlıkta ceza dosyası kapsamında alınan kusur raporu ile mahkemece alınan kusur raporları arasında çelişki bulunduğundan İlk Derece Mahkemesince ceza dosyasının bekletici mesele yapılarak soncuna göre kusur durumunun netleştirilerek karar verilmesi gerekmektedir...
 Mahkemece taraflar arasında tanzim edilen adi yazılı sözleşmenin uzun süreli ve 3. kişileri bağlayacak güçte bir sözleşme olup olmadığı, sözleşme süresinin bitiminden önce sözleşmenin feshedilip edilmediği, araç üzerinde fiili hakimiyet ve ekonomik yararlanma olup olmadığı, sözleşmenin ve kira bedelinin maliye ve vergi Dairelerine bildirilip bildirilmediği,gerektiğinde işleten ve kiracının ticari defter ve kayıtları üzerinde bilirkişi marifetiyle inceleme yaptırılmak suretiyle kira sözleşmesinin, fatura, ruhsat ve cari hesap hareketleri gibi yan delillerle desteklenip desteklenmediği, sözleşme içeriğine göre davalı şirketin işletenlik sıfatının devam edip etmediği hususları tartışılarak sonucuna göre karar verilmesi gerektiğinin gözetilmemiş olması doğru olmamıştır..." gerekçesiyle kararın kaldırılmasına karar verilmiştir. Dosya kapsamından 20.11.2016 tarihinde davalı sürücü ... idaresindeki ... plakalı otomobil ile ... Bulvarı üzerinde ... istikametinden ...
 
@@ -157,6 +173,8 @@ Mahkemece taraflar arasında tanzim edilen adi yazılı sözleşmenin uzun süre
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2025/183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129803100)
 
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede:Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.Dava dilekçesinin netice ve talep bölümünde, davacılar lehine talep ettiği manevi tazminatlara faiz uygulanması istemine yer vermeyen ve 6/1/2016 günü sunduğu beyanlarının açıklanmasına ilişkin dilekçede ise davacılar ..., ..., ... ve ... için ayrı ayrı 50.000 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte tahsilini talep ettiklerini bildirmesine karşın 13/4/2018 günü sunduğu destekten yoksun kalma tazminatına ilişkin dava değerini belirleme dilekçesinde, manevi tazminatlara faiz uygulanması bakımından ıslah talebinde de bulunmayan davacılar vekilinin, davacılar ..., ..., ... ve ... lehine hükmolunan manevi tazminatlara faiz uygulanmasına karar verilmeyen ilk derece mahkemesinin 18/11/2019 gün ve 2015/1167 (E) - 2019/890 (K) sayılı kararına karşı istinaf kanun yoluna başvurmadığı, böylece manevi tazminatlara faiz uygulanmaması yönünden davalı ... lehine usuli kazanılmış hak oluştuğunun anlaşılması
 karşısında, davacılar lehine hükmolunan manevi tazminatlara faiz uygulanmasına karar verilmemesinde isabetsizlik görülmemiştir. 2918 sayılı Karayolları Trafik Kanununun (KTK) 91/1'inci maddesine göre işletenlerin, bu Kanunun 85'inci maddesinin birinci fıkrasına göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur.
@@ -170,6 +188,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:I-Davacılar ..., ..., ... 
 
 ## İstanbul BAM 9. HD 2025/155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111079000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -181,6 +201,8 @@ Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ili
 KARAR: Gerekçesi yukarıda açıklandığı üzere: HMK'nın 355. Maddesi kapsamında yapılan inceleme neticesinde yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/3. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117904400)
 
 Davalı ... Sigorta AŞ vekili, kusur oranlarının belirlenmesinin gerektiği, beyan edilen gelirin kabulünün mümkün olmadığını, rücuya tabi ödeme yapılmış ise tespiti ile tazminattan indirilmesi gerektiğini belirterek davanın reddini talep etmiştir.
 

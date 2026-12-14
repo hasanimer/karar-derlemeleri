@@ -98,6 +98,8 @@ A.Ş.”nin meydana gelen kazanın oluşumunda, 2918 sayılı KTK.nun 7/a. madde
 
 ## İzmir BAM 4. HD 2026/1158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208366800)
+
 Davalı ... vekili cevap dilekçesinde özetle; davaya konu 24/10/2020 tarihinde meydana gelen kazada kusuru veya sorumluluğunun bulunmadığını, kazanın tamamen davacı şirket çalışanı sürücünün kusuru sonucu meydana geldiğini, kaza tutanağında da bu durumun açıkça belirtildiğini, davacı şirket çalışanı ...'in ... plakalı araçla liman alanı içinde hız kurallarına uymayarak çok hızlı gelip idaresindeki iş makinasına çarptığını, çarpma anında sürücünün hızlı ve direksiyonda uyuduğunu fark ettiğini, hız kesmeyerek çarptığını taraflarca düzenlenen kaza tespit tutanağında, kazanın meydana geldiği işyerinin tuttuğu tutanaklarda ve kamera kayıtlarında, karşı taraf sürücüsünün kusurlu olduğunun açıkça belli olduğu, hakkındaki iddiaları ve kusuru kabul etmediği belirtilerek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -119,6 +121,8 @@ Karşıyaka Asliye Ticaret Mahkemesi'nin 2021/356 Esas - 2022/785 Karar sayılı
 
 ## Ankara BAM 35. HD 2026/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207495400)
+
 Davalı Karayolları Genel Müdürlüğü cevap dilekçesinde; dava konusu trafik kazasının 10.11.2022 tarihinde saat 10.30 sıralarında 750/06 Kontrol Kesim No’lu Devlet Yolunun 44+600 km’sinde ...’in sevk ve idaresindeki ... tescil plakalı aracın Ankara ili istikametinden Kahramankazan ilçesi istikametine seyrederken yol yapım çalışma alanına dikkatsiz ve tedbirsiz bir şekilde girmesi sonucu tek taraflı maddi hasarlı trafik kazası meydana geldiğini, Karayolları Genel Müdürlüğünün sorumlu olduğu Otoyol, Devlet ve İl yollarında yapacağı her türlü yapım, bakım ve onarım çalışmalarında trafik güvenliğinin sağlanması yönünden alınacak her türlü tedbirler ile çalışmaya esas ve usuller tekniğine uygun olarak yapıldığını, yol yapım, bakım ve onarımlarında trafik işaretleme standartlarına uygun olarak ilgili kesime ait önce Trafik Projesi hazırlanıp onaylatıldığını ve yerinde daha sonra tutanak ile tatbik edildiğini, bahse konu kesimde Trafik Yönlendirme Projesinin 03.10.2022 tarihinde onaylandığını, trafiğin projesine uygun olarak yerinde 16.10.2022 tarihinde yönlendirmesinin yapıldığını, yolun her iki istikametinde seyreden araçlara hitap eden ve yolun sağında ve solunda yer alan yapım, bakım ve
 onarım çalışma işaretlemelerinin projesine uygun olarak yerinde bulunduğunu, Karayolları Genel Müdürlüğünün sorumlu olduğu Otoyol, Devlet ve İl yollarında yapacağı her türlü yapım, bakım ve onarım çalışmalarında trafik güvenliğinin sağlanması yönünden alınacak her türlü tedbirler ile çalışmaya esas ve tekniğine uygun işaretlemeleri yaparak ilgili trafik zabıtası ile birlikte 16.10.2022 tarihinde tutanak altına alındığını, ilgili kesime ait Radyo anonsunun yapıldığı ve 26.10.2022 tarihli, E.54874232- 175.01/975586 sayılı yazıyla da (kaza tarihinden 14 gün önce) Ankara Valiliğine gönderilerek bilgi verildiğini, yol yapım çalışmasının olduğu kesimdeki trafiğin yönlendirilmesinin Yol Yapım, Bakım ve Onarımların Trafik İşaretleme Standartlarına uygun olarak yapılan ilgili kesimde trafik işaretlerinin yerinde olması, bakımı, onarımı, temizliği ve yıpranan malzemelerin değişimi vb. gerekli iş ve işlemleri 7/24 saat esasına göre yol yapımından sorumlu yüklenici firma olan ...
 
@@ -134,6 +138,8 @@ Olay tarihinde yürürlükte olan 2918 sayılı Karayolları Trafik Kanunu'nun 9
 
 ## İstanbul BAM 45. HD 2026/426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199712800)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, bilirkişi raporu bilimsel ve denetlenebilir olduğundan hükme esas alındığı, taraflar tacir olduklarından davacı tarafın ödeme yaptığı tarih olan 24.05.2016 tarihinden itibaren dava konusu alacağa avans faizi işletilmesi uygun görüldüğü gerekçesiyle davanın kısmen kabul, kısmen reddi ile; 8.800,00-TL alacağın davalılardan müştereken ve müteselsil olarak alınarak davacıya verilmesine, 8.800,00-TL alacağa ödeme tarihi olan 24/05/2016 tarihinden itibaren avans faizi uygulanmasına karar verilmiştir.
 
 …
@@ -148,6 +154,8 @@ halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğ
 Davalılar ... A.Ş. İle ... A.Ş. vekillerinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2026/273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199218300)
 
 Mahkemece; davacı tarafça meydana gelen trafik kazası neticesinde aracının pert - total olarak işlem görmesi nedeniyle, ödenmeyen pert bedelini kendi araç kasko sigorta şirketinden talep ettiği, Ankara Batı Tüketici Mahkemesinin davaya bakmakla görevli olduğu, görev dava şartı olup yargılamanın her aşamasında re’sen dikkate alınacağı, bu nedenle 6100 sayılı HMK'nun 114/1-c ve 115/2 maddeleri uyarınca göreve ilişkin dava şartı noksanlığı bulunduğu dikkate alınarak usul ekonomisi gereğince dilekçeler teatisi beklenmeksizin davanın usulden reddine karar verilmiştir.
 
@@ -168,6 +176,8 @@ Bu kazanın oluşumunda sürücü ...'in 2918 sayılı KTK'nın sürücülere ai
 Ankara Batı 1. Asliye Hukuk Mahkemesi'nin 15/09/2025 tarih ve 2025/1140 Esas 2025/850 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2025/1932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181088300)
 
 Davalı ...
 

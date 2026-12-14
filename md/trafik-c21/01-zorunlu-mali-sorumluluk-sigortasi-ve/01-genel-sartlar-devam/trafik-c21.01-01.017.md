@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/2263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984099900)
+
 İcra Dairesinin ... esas sayılı dosyasına 4.848,35-TL asıl alacak, 2.725,00-TL vekalet ücreti, 373,70-TL yargılama gideri ve diğer icra giderleri ile birlikte 10.804,03-TL ödendiği, ödenen bu tutarın tenzil edilmediği, bu nedenle kararın kaldırılması gerektiği, bilirkişi raporunda davacının aracında oluşan hasarın yurt dışı onarım masraflarına göre hesaplandığı, bunun hatalı olduğu, kazanın meydana geldiği Türkiye piyasa koşullarına göre belirlenmesi gerektiği, araçta meydana gelen hasar tutarının poliçe genel şartlarına göre belirlenmesi gerektiği, hesaplanan tutarın araçta oluşan hasara göre oldukça fahiş olduğu, meydana gelen zararın davadan önce karşılandığı dikkate alınarak haksız davanın reddine karar verilmesi gerekirken aksi yönde yapılan değerlendirmeler ve verilen kararın usul ve yasaya aykırı olduğu, hususlarına ilişkindir. Davalılar ... ve ... vekilinin istinaf başvuru sebepleri; Davalı ... Sigorta A.Ş vekilinin istinaf sebepleri ile aynı olduğu anlaşılmıştır. Dava, trafik kazasından kaynaklanan hasar tazminatı istemine ilişkindir. Dosya kapsamından;
 13/07/2016 tarihinde davacının ... plakalı aracı ile seyir halinde iken aynı istikamette seyreden davalı ... adına kayıtlı davalı sürücü ...'nin sevk ve idaresindeki davalı sigorta şirketi nezdinde ZMMS poliçesi ile sigortalı ... plakalı araçla çarpışması sonucu meydana gelen trafik kazasında hasara uğradığı, sigorta şirketi tarafından davalıya 297,50 TL tutarında ödeme yapıldığı, Almanya'da ikamet eden ve geçici olarak getirdiği aracı Türkiye'de trafik kazası sonucunda hasara uğrayan davacının, kaza sonrası Almanya'ya dönerek aracını tamir ettirdiği ve davalı sürücünün tam kusurlu olduğu iddiasıyla aracın sürücüsü, maliki ve ZMM sigortacısı aleyhine eldeki davayı açtığı, anlaşılmıştır.
 
@@ -33,6 +35,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 15. Asliye Ticaret Mahkemesi'nin 05/07/2023 tarih ve 2022/880 Esas 2023/656 Karar sayılı kararına karşı davalı sigorta şirketi vekili ve davalılar ... ile ... vekilinin istinaf başvurularının HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/2184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980614800)
 
 Dava, trafik kazası neticesinde meydana gelen cismani zarar nedeniyle hak sahiplerine ödenen tazminatın, sigortalıdan rücuen tahsili için başlatılan ilamsız icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -47,6 +51,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1- İstanbul 11. Asliye Ticaret Mah
 
 ## İstanbul BAM 8. HD 2023/2015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976513700)
+
 Davadan önce müvekkili kuruma ZMMS Genel Şartları'nda belirtilen gerekli belgelerle başvuru yapılmadığından davanın usulden reddi gerekirken kabulünün hatalı olduğu, bu minvalde, davanın ikame edilmesine sebebiyet vermeyen müvekkili kurum aleyhine yargılama gideri, vekalet ücreti ve faize hükmedilmesinin de hatalı olduğu, davacının maluliyetinin Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre ve Sağlık Bakanlığı tarafından yetkilendirilen hastane tarafından belirlenmesi ve zararın buna göre hesaplanması gerekirken bu kapsamda alınmayan sakatlık raporunun hükme esas alınmasının hatalı olduğu, davacının fiilen çalıştığı tespit ve ispat olunmadığından geçici iş göremezlik talebinin reddi gerektiği, davada ıslah yolu ile talep edilen alacağın zamanaşımına uğradığı, davada uzamış (ceza) zamanaşımı süresi (8 yıl) dolduğundan gerek dava gerekse ıslah edilen alacak yönünden davanın reddine karar verilmesi gerekirken kabulünün hatalı olduğu, hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle iş göremezlik tazminatı istemine ilişkindir.
 05/07/2009 tarihinde ... plaka sayılı aracın karşıdan karşıya geçmekte olan davacıya çarpması sonucu ATK 2.İhtisas Kurulu'nun 12/04/2019 tarihli raporunda tespit edildiği üzere davacının; %27,0 oranında meslekte kazanma gücünden kaybetmiş sayılacak ve iyileşme süresi kaza tarihinden itibaren 9 aya kadar uzayabilecek şekilde yaralandığı, aracın ZMMS poliçesi bulunmadığından Güvence Hesabının sorumlu olduğu iddiasıyla iş gücü kaybı tazminatı istemiyle eldeki davanın açıldığı anlaşılmaktadır. (1)Dosya içeriğinde bulunan bilgi ve belgelere göre; davacı tarafça dava açılmadan önce 28/07/2016 tarihinde davalıya tazminat istemiyle başvuruda bulunulduğu, davalı tarafça her hangi bir ödeme yapılmadığı, müteakip görülmekte olan davanın açıldığı anlaşılmıştır. KTK'nın 97.madde hükmü uyarınca, dava şartı haline getirilen husus dava açılmadan önce sigorta şirketine yazılı başvuruda bulunulması gereğidir.
 
@@ -60,6 +66,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yuka
 
 ## İstanbul BAM 8. HD 2023/1948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972530700)
+
 Kazaya karışan aracın 17.03.2010 tarihinde sigortalıları olan ... tarafından ... satıldığı, yani araç işleteninin 17.03.2010 tarihinde satış sonucunda değiştiği, somut olayda uygulanması gereken Trafik Sigortası Genel Şartları'nın "İŞLETENİN DEĞİŞMESİ" başlıklı C.4 hükmünde, yeni işleten için poliçenin geçerlilik süresinin; işletenin değiştiği tarihten itibaren 10 gün ile sınırlandırıldığı, dava konusu kazanın ise, araç işleteninin değiştiği tarihten 15 gün sonra 01.04.2010 tarihinde meydana geldiği, müvekkili şirket nezdindeki ... nolu Trafik Sigorta Poliçesinin geçerliliğinin, yeni işleten için 27.03.2010 tarihinde (dava konusu trafik kazasından önce) sona erdiği, dolayısıyla müvekkili şirketin davacıya karşı Trafik Sigorta Poliçesi sebebiyle herhangi bir tazmin sorumluluğu bulunmadığı, bu nedenle davanın pasif husumet ehliyeti bulunmadığından reddi yerine kabulüne karar verilmesinin hatalı olduğu, hususlarına ilişkindir.Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı istemine ilişkindir.
 Taraflar arasındaki uyuşmazlıkta öncelikle çözüme kavuşturulması gereken husus; kazaya karışan aracın sigortalı tarafından kazadan önce satılmış ve kazanın da bu satıştan sonra meydana gelmiş olması durumunda, sigortacının meydana gelen sonuçtan sorumlu olup olmayacağı hususudur.2918 sayılı Karayolları Trafik Kanunu’nun 91–101.maddelerinde zorunlu mali sorumluluk sigortası düzenlenmiştir. Bu sigortanın amacı, trafik kazaları nedeniyle 3.kişilerin uğrayacakları zararların kolayca tazmin edilmesini sağlamaktır. Bu sigorta işleteni değil, aracı takip etmektedir. Zorunlu mali sorumluluk sigortası işletenin Karayolları Trafik Kanunu'nun 85/1. maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere yapılmaktadır.
 
@@ -71,6 +79,8 @@ Bu bakımdan olay tarihini kapsayan zorunlu mali sorumluluk sigortası poliçesi
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/1928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972524100)
 
 Asliye Ceza Mahkemesi'nin 2016/28 esas sayılı dosyasının sonucunun beklenilmesinin gerektiğini, davacının maluliyetine ilişkin kesin tespitin resmi makamlarca yapılmasını, daha sonra hazine müsteşarlığının 2010/4 sayılı genelgesi uyarınca aktüer siciline kayıtlı aktüer sıfatına sahip bilirkişinin görevlendirilmesini talep ettiklerini, 01/06/2015 tarihinde yürürlüğe giren ZMMS Genel Şartları'nın A.5 kapsamına giren teminat türleri başlıklı maddesinin (b) bendinde açıkça Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları ile sağlık giderleri teminatının SGK'nın sorumluluğuna dahil edildiğini ve müvekkili kurumun herhangi bir sorumluluğunun kalmadığını, müterafik kusur ve hatır taşıması indirimi yapılması gerektiğini belirterek, davanın reddine karar verilmesini talep etmiştir.İlk derece mahkemesince yapılan yargılama sonunda;
 "trafik kazasının oluşumunda sigortası bulunmayan aracın sürücüsü ... %10, davacı ... %90 oranında kusurlu olduğu, dava dilekçesinde geçici iş göremezlik maddi zararı ve geçici bakıcı gideri maddi zararı talepleri mevcut ise de; davacının iş göremezlik durumu ile bakıcı ihtiyaç durumunun sürekli olması nedeniyle, geçici iş göremezlik ve geçici bakıcı gideri yönünden ayrıca hesap yapılmasına yer olmadığı, davacının %10 kusura isabet eden bakıcı gideri maddi zararının 73.740,43 TL, %10 kusura isabet eden sürekli iş göremezlik maddi zararının 57.223,60 TL olduğu, hem bakıcı gideri hemde sürekli iş göremezlik maddi zararının 310.000,00 TL tutarındaki sakatlık teminat limitinin altında kaldığı bu itibarla davalı ...nın 130.964,03-TL maddi tazminat tutarından sorumlu olduğu, dava öncesinde davalı ...'na gerekli belgelerle birlikte 11.08.2016 tarihinde ihtarnamenin tebliğ edildiği anlaşılmakla temerrüt başlangıç tarihinin 11.08.2016 tarihinin (8) iş günü sonrası olan 23.08.2016 tarihi olduğu, işleyecek faiz nev'inin yasal faiz olduğu, tüm bu bilgiler ışığında davanın 57.223,60-TL sürekli iş görmezlik tazminatı, 73.740,43-TL bakıcı gideri olmak üzere toplam 130.964,03-TL üzerinden
@@ -84,6 +94,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-İstanbul 15. Asliye Ticaret Mahke
 
 ## İstanbul BAM 9. HD 2023/1902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961092700)
+
 Esas sayılı takip dosyasında borçluya ödeme emrinin tebliği üzerine borçlunun süresinde, borca itiraz etmesi üzerine, İcra Müdürlüğünce takibin durdurulmasına karar verildiği, bu kararın alacaklıya tebliğ edilmediği nedeniyle davanın yasal bir yıllık süre içerisinde açıldığının kabulünde usul ve yasaya aykırılık görülmemiştir. KTK'nun 109/4.maddesindeki motorlu araç kazalarında tazminat yükümlülerinin birbirlerine karşı rücu haklarının, kendi yükümlülüklerini tam olarak yerine getirdiklerini ve rücu edilecek kimseyi öğrendikleri günden başlayarak 2 yılda zamanaşımına uğrayacağına ilişkin yasal düzenleme ile ZMSS genel şartlarının C.8/4 maddesinde yer alan aynı yöndeki düzenleme uyarınca belirlenmektedir. Bu durumda 2 yıllık zamanaşımı süresi davacının 3.kişiye ödeme yaptığı tarihten itibaren başlayacak olup, Türk Borçlar Kanunu 154/2 maddesi uyarınca icra takibine geçilmesi ile zamanaşımı kesilir. TBK 156/1 maddesi gereğince zamanaşımı kesildiğinde, kesildiği tarihten itibaren yeniden işlemeye başlar. Somut olayda; Ankara ... İcra Müdürlüğü'nün ...
 Esas sayılı dosyasında takip 25/06/2018 tarihinde başlatılmış olup, takibe yapılan yetki itirazı üzerine 18/07/2018 tarihinde borca ve yetkiye yapılan itirazların icra müdürlüğünce kabulüne karar verilmiştir. Alacaklı vekili tarafından 14/08/2018 tarihinde dosyanın yetkili icra müdürlüğüne gönderilmesi talep edilmiştir. İcra Dairelerinde adli tatil hükümleri uygulanmayacağından, süresinde gönderme talep edilmemiş ise de, olayda uygulanması gereken özel düzenleme olan KTK'nın 109/4. maddesine göre 2 yıllık zamanaşımı süresinin ödemenin yapıldığı tarihten itibaren başlayacağı ve 3.kişiye yapılan ödemenin 01/12/2016 tarihinde yapıldığı dikkate alındığında dosyanın yetkili icra dairesinde işleme alındığı tarih itibariyle 2 yıllık süre dolmadığından davalının zamanaşımı itirazları yerinde görülmemiştir.
 
@@ -92,6 +104,8 @@ Esas sayılı dosyasında takip 25/06/2018 tarihinde başlatılmış olup, takib
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekili ve davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/1866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957178500)
 
 İlk derece mahkemesince; bilirkişi raporunun açıklayıcı, denetime ve hüküm vermeye elverişli olduğu gerekçesi ile; "1-Davanın KABULÜ İLE, 8.594,00 TL nin 20/12/2018 temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine," karar verilmiş, karara karşı davalı vekilince istinaf kanun yoluna başvurulmuştur. Davalı vekilinin istinaf nedenleri; müvekkili şirket tarafından yaptırılan inceleme ile belirlenen zararın davacı tarafa ödendiği, basit kaporta ve parça onarımlarının değer kaybı hesabında dikkate alınamayacağı, bilirkişi tarafından hatalı hesaplama yapıldığı, müvekkili şirkete ihbarda bulunulmadan yaptırılan ekspertiz incelemesine ilişkin ücretten müvekkilinin sorumlu olmadığı ve ekspertiz ücretine ancak yargılama gideri olarak hükmedilebileceği hususlarına ilişkindir. Dava, trafik kazası nedeniyle araçta meydana gelen değer kaybı bedelinin tazmini istemine ilişkindir.
 Dosya kapsamına alınan makine mühendisi bilirkişi tarafından düzenlenen raporda; davalıya sigortalı araç sürücüsünün kazanın meydana gelmesinde tamamen kusurlu olduğu, davacının maliki olduğu araç sürücüsünün kusuru bulunmadığı, davaya konu aracın rayiç değerinin 170.000,00-TL olduğu, 01.06.2015 tarihinde yürürlüğe giren genel şartlar ekindeki tabloya göre yapılan hesaplama gereğince değer kaybının 18.789,16-TL ve davalı tarafça yapılan ödeme karşısında davacının bakiye zararının 8.106,16-TL olduğu kanaatine varıldığı bildirilmiştir. Karar tarihinden sonra, Anayasa Mahkemesi’nin 17.7.2020 tarihinde 2019/40 E-202/40 K. sayılı kararı ile Karayolları Trafik Kanunu’nun 90. maddesinin birinci cümlesinde yer alan “...ve bu Kanun çerçevesinde hazırlanan genel şartlarda …
@@ -114,6 +128,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Davalı vekilinin istinaf başvur
 
 ## İzmir BAM 11. HD 2023/1835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976961700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4/a ve B./4.b maddesine göre davacı sigortacının, sigortalıya rücu şartlarının oluşmadığından kanıtlanamayan davanın reddine karar verilmiştir.
 
 …
@@ -129,6 +145,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 13. HD 2023/1758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961574000)
+
 Bedel ile eşdeğer elleşleme makinası kiralanmış ve kira sözleşmesi ile fatura sunulmuş olup kira bedelinin talep edildiğini, kira süresince davacının iş makinası yıpranmayacağı için sağlanan avantaj karşılığı 2.000 TL. Düşülmesinin uygun olacağı ve mahrumiyet zararının KDV dahil 44.840 TL. olduğu belirtilmiştir.Davalılardan ... sigorta şirketi tarafından ... poliçe numaralı 14.03.2018 bitiş tarihli Nakliyat Taşıyıcı Sorumluluk Sigorta Poliçesi davalı ... sevk ve idaresindeki ... adına kayıtlı ... çekici ve ... dorse plakalı aracın taşıyıcı sigorta sorumluluk poliçesi ile sigortalandığı, mahkemece sigorta bilirkişisinden alınan raporda; Sigorta poliçesinde, '' Köprü, viyadük vs üst yapılara çarpma sonucu meydana gelen hasarların sigortalının sorumluluğu kapsamında teminata dahildir,'' denilmekte olup söz konusu hasarın emtianın köprüye çarpması neticesinde gerçekleşmiş olması nedeniyle hasarın bu teminat kapsamında değerlendirilebileceğini, davacı taleplerinden araç kiralamasından kaynaklanan dolaylı zarar yönünden yapılan değerlendirmede;
 Mevcut poliçe kapsamında ve genel şartlar çerçevesinde dolaylı zararlardan sigorta şirketinin sorumlu tutulamayacağı belirtilmiştir.HMK'nın 146.maddesine göre hakim delillerden davanın yeterince aydınlandığı kanaatine varırsa tahkikatı bitirebilir. Bu hükümle birlikte ilk derece mahkemesince sunulan deliller, bilirkişi raporlarındaki tesbitler gözetildiğinde, istinaf eden davalıların eksik inceleme ile karar verildiğine yönelik istinaf sebepleri yerinde görülmemiştir. HMK 282 maddesindeki "Hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir," yasal düzenlemesi gözetildiğinde; istinaf eden davalılar tarafından hasara ve kiralama bedeline yönelik ileri sürülen istinaf sebepleri yargılama aşamasında verdiği beyan dilekçeleri ile de ileri sürüldüğü, ilk derece mahkemesince alınan makina mühendisi bilirkişisi ve sigorta bilirkişi tarafından ayrı ayrı düzenlenen raporlarda bu iddiaların değerlendirildiği anlaşılmıştır. TTK'nın 875. maddesine göre taşıyıcı, eşyanın taşınmak üzere teslim alınmasından teslim edilmesine kadar geçecek süre içinde, eşyanın zıyaından, hasarından, TTK.
 
@@ -140,6 +158,8 @@ Nakliyat Taşıyıcı Sorumluluk Sigorta Poliçesine göre davalı sigorta şirk
 HÜKÜM: Yukarıda açıklanan nedenlerle; A-Davalılardan ...'nun istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/1740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982485500)
 
 Davacı vekili dava dilekçesinde; 14/10/2015 tarihinde sürücü ... idaresindeki ve davalıya ZMMS ile sigortalı aracın direksiyon hakimiyetini kaybetmesi nedeniyle kaza yaptığını, bu tek taraflı kazada araçta yolcu olan davacının yaralandığını belirterek, kısmi dava olarak fazla ilişkin haklarını saklı tutarak şimdilik 500,00 TL geçici iş gücü kaybı tazminatı ve 500,00 TL sürekli iş gücü kaybı tazminatının dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -161,6 +181,8 @@ Dosya kapsamındaki bilgi ve belgelerden; sigortaya yargılama sırasında (21/0
 Hukuk Dairesi tarafından gerçek zarar hesabında kabul ettiği prograsif yöntem uygulamak suretiyle hesaplama yapılmış olmasında isabetsizlik bulunmamasına göre raporun hükme esas alınmasında bir isabetsizlik bulunmadığı, karar vermeye elverişli olduğu anlaşıldığından davacının tüm, davalının ise bu yönlere ilişkin istinafına itibar edilmemiştir.
 
 ## İstanbul BAM 9. HD 2023/1712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953824600)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

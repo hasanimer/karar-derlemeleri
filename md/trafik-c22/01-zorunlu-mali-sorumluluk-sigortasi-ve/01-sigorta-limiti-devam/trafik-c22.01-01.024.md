@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2025/1341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181965600)
+
 Davacı vekili, 28.07.2004 tarihinde, davalı sigorta şirketine İhtiyari Mali Mesuliyet Sigortası ile sigortalı, davacı şirketin işleteni olduğu ... plakalı aracın karıştığı ölümlü trafik kazası nedeniyle Ankara 17.Asliye Hukuk Mahkemesinin 2004/587E.sayılı dosyası ile davacı ve diğer ilgililer hakkında açılan maddi ve manevi tazminat davasının yapılan yargılaması neticesinde 77.632,91 TL maddi tazminatın yasal faizi ile ödenmesine karar verildiğini, Ankara 17.Asliye Hukuk Mahkemesinin 2004/587E.sayılı dosyasında verilen kararın icrası için Ankara 25.İcra Müdürlüğünün 2013/254E.sayılı dosyası ile davacı aleyhine takip başlatıldığını ve mahkemece belirlenen maddi tazminatın bir kısmının diğer sigorta şirketlerince karşılandığını, bakiye kısım ile ilgili olarak davalı sigorta şirketine yapmış oldukları başvurunun reddedilmesi üzerine, dosya borcunun davacı tarafından ödendiğini belirterek şimdilik 20.000,00 TL'nin reeskont avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesini istemiştir.
 
 Davalı vekili, davalı sigorta şirketine ihtiyari mali mesuliyet sigortası ile sigortalı aracın karıştığı kaza neticesinde Ankara 17.Asliye Hukuk Mahkemesinin 2004/587E.sayılı dosyası ile açılan destekten yoksun kalma tazminatı davasında davacı şirket adına kayıtlı araç sürüsünün 2/8 oranında kusurlu olduğunun tespit edildiğini ve bu minvalde hükmedilen tazminatın 28.454,78TL ve ZMMS limitinin 40.000,00TL olduğu nazara alındığında Zorunlu Mali Mesuliyet Sigortası limitleri dahilinde olduğundan, davalı ihtiyari mali mesuliyet sigortacısı şirketin tazmin mesuliyetinin bulunmadığını belirterek davanın reddini savunmuştur.
@@ -37,6 +39,8 @@ Kazaya karışan ... plakalı aracın davalı ... Şirketine 05.02.2004-05.02.20
 Motorlu Kara Taşıtları İhtiyari Mali Sorumluluk Sigortası Genel Şartlarının sigorta teminatının kapsamı başlıklı 1.maddesinde sigortacı aracın işletenine yükletilebilecek hukuki sorumluluğu poliçe teminatı kapsamında olmak şartıyla zorunlu mali sorumluluk sigortası haddi üstünde kalan kısmını poliçede yazılı azami miktara kadar temin edeceği düzenlenmiştir.
 
 ## İstanbul BAM 8. HD 2025/1276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165674700)
 
 K A R A R:Görülmekte olan dava, trafik kazasından kaynaklanan tazminatın tahsili için başlatılan icra takibine itirazın iptali talebine ilişkin olup, ilk derece mahkemesince yapılan yargılama neticesinde; davanın kısmen kabulüne, ... sayılı dosyasına davalıların yapmış olduğu itirazların kısmen iptaline, 32.424,90 TL asıl alacak bedeli üzerinden (davalı ... AŞ yönünden bakiye poliçe limiti olan 4.102,26 TL asıl alacak bedeli üzerinden) takibin devamına, asıl alacaklara takip tarihinden itibaren yasal faiz uygulanmasına ve fazlaya ilişkin taleplerin reddine karar verilmiş, davacı vekili tarafından; kararın usul ve yasaya aykırı olduğu belirtilek istinaf yasa yoluna başvurulmuştur.Dava dosyası ile icra takip dosyası içeriğine göre, davacı tarafından davalı aleyhine toplam 65.841,00-TL alacağın tahsili hususunda... sayılı dosyası kapsamında icra takibine geçildiği, davalının icra takibine itirazı üzerine duran takibin devamını temin için ise görülmekte olan davanın açıldığı, ilk derece mahkemesinin kararında reddedilen ve davacı vekilinin istinaf başvurusuna konu değerin ise 33.416,10-TL olduğu anlaşılmıştır.
 29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2.madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalarda ilk derece mahkemesince verilen karar kesin olup, hüküm tarihi olan 2025 yılı itibariyle kesinlik sınırı 40.000,00-TL'ye çıkartılmıştır.Bununla birlikte, 04/06/2025 tarihinde yürürlüğe giren 7550 sayılı Yasanın 20.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ek-1 maddesi ikinci fıkrasında yapılan değişiklik dikkate alınarak ve HMK'nın 448.maddesi gözetilerek ilk derece mahkemesinin karar tarihinde az yukarıda yazılı yasanın yürürlükte olmadığı ve mahkemenin kararının verildiği tarihte kesin olduğu, yasanın yürürlük tarihinde tamamlanmış bir işlem bulunduğu (-HMK.m.448-) değerlendirilerek, HMK.nun 346/1 madde hükmü uyarınca, miktar itibariyle ret kararının mahkemesince verilmesi gerekli ise de; temyiz merciine de aynı yetkinin tanındığı 01/06/1990 gün ve 1989/03-1990/04 sayılı İçtihadı Birleştirme Kararı da gözetilmek suretiyle, davacı vekilinin istinaf dilekçesinin ve isteminin HMK.nun 346/1 ve 352. maddeleri gereğince; ilk derece mahkemesinin
@@ -80,6 +84,8 @@ Davacı, kazaya karışan ancak plakası tespit edilemeyen araç nedeniyle daval
 
 ## Ankara BAM 35. HD 2025/1187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170765800)
+
 Davacı vekili dava dilekçesinde; 07/02/2023 tarihinde davacının içinde yolcu olarak bulunduğu, sürücü ...’ın sevk ve idaresinde olan, davalı sigorta şirketi tarafından ZMMS sigortası ile sigortalı, ... plakalı araç ile sürücü ...'ın sevk ve idaresindeki ... plakalı aracın karıştığı trafik kazasında davacının yaralandığını, kazanın meydana gelmesinde ... plakalı araç sürücüsünün asli ve tam kusurlu oluğunu belirterek ve fazlaya ilişkin haklarını saklı tutarak şimdilik 100,00 TL sürekli iş göremezlik, 100,00 TL geçici iş göremezlik ve 100.00 TL geçici bakıcı gideri zararı olmak üzere toplamda 300,00 TL maddi tazminatın davalının temerrüde düştüğü tarihten itibaren işleyecek avans faizi ile birlikte, davalıdan tahsiline karar verilmesini istemiş, bedel artırım dilekçesi ile sürekli iş göremezlik zararına ilişkin talebini 1.200.000,00-TL, geçici iş göremezlik zararına ilişkin talebini 30.665,43-TL, geçici bakıcı ihtiyacına ilişkin talebini 10.008,00-TL olarak artırmıştır.
 
 Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesi gerektiğini, mahkeme aksi kanaatte ise belirlenecek tazminattan müterafik kusur ve hatır taşıması indirimi yapılması gerektiğini belirtmiştir.
@@ -120,6 +126,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 17. HD 2025/1124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169737900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; Sosyal Güvenlik Kurumu'nun, 6111 sayılı Kanun ile değiştirilen 2918 sayılı Kanun'un 98. maddesi kapsamında tüm tedavi giderlerinden değil ancak söz konusu madde kapsamında kalan tedavi giderlerinden sorumlu olduğu, belgeye dayanmayan tedavi giderlerinin 6111 sayılı Kanun kapsamında olmadığından ... nın sorumluluğu bulunmadığı, sigorta şirketi ile araç işleteni ve sürücüsünün sorumluluğun devam ettiği, davanın kanun değişikliğinden sonra açıldığı, tedavi gideri ile ilgili taleplerin belgeli tedavi giderlerine ilişkin olduğu, bu giderlerden ...'nın sorumlu olduğu gözetilerek bilirkişi raporu ile hesaplanan 9.853,70 TL tedavi giderinden davalı ...' dan tahsiline, davalı ...
 
 …
@@ -134,6 +142,8 @@ Sigortalının muhtelif mahkemelerde dava açma hakkı varsa, aynı hak sigortac
 Dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uzun bir zaman aşımı süresi öngörmüş bulunursa, bu süre, maddi tazminat talepleri için de geçerlidir." hükmü yer almaktadır.Halefiyette, zarara uğrayan sigortalının zararını gideren sigortacı, sigortalının yerine geçerek, sigortalıya ödediği bedel nispetinde sorumlulara karşı dava açıp şayet sigortalı tarafından açılmış bir dava var ise davaya devam etmektedir. Bu nedenle halefiyete dayalı olarak açılan davada zamanaşımının sigortalı ile sorumlu kişi arasındaki hukuki ilişkiye göre belirlenmesi yani sigortalı tarafından açılan davada hangi zamanaşımı süresi uygulanacak ise sigortacı tarafından açılacak olan davada da aynı zamanaşımı süresinin nazara alınması gerekmektedir. Bu nedenle görülecek davada yetkili mahkeme, zamanaşımı ve ispata dair kurallar, sigortalı ile üçüncü kişi arasındaki hukuki ilişkiye göre belirlenir. Bu hukuki ilişkinin tabi olduğu zamanaşımı süresi, halefiyet davasında da geçerlidir. Zamanaşımı yönünden sigortalı için uygulanacak hükümler, sigorta şirketi için de uygulanır.
 
 ## İzmir BAM 20. HD 2025/1121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166217200)
 
 Davalılar .....
 
@@ -157,6 +167,8 @@ Davalı sigorta şirketi vekilinin ve davalılar ...ile ...A.Ş vekilinin istina
 …
 
 ## Kayseri BAM 6. HD 2025/1080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146278100)
 
 Asliye Hukuk Mahkemesinin 2018/311 Esas numaralı dosyası sigorta şirketine ihbar edilmiş olduğunu, bu sebeple davacı tarafından ödenen destekten yoksun kalma tazminatının poliçe had ve teminat limitleri ile sınırlı olarak, öncelikle zorunlu mali mesuliyet poliçesinden, poliçe limitlerinin tüketilmesini takiben maximum ticari kasko poliçesinden, ödeme tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini talep etmekte olduklarını, davacının Gülşehir İcra Dairesinin ...Esas sayılı dosyasında müştereken ve müteselsilen borçlu olduğundan borcun tamamını icra tehdidi altında ödemek durumunda kalmış olduğunu, bu sebeple davalının da davacı ile birlikte bu borçtan müşteren ve müteselsilen sorumlu olacağı bu sebeple kusur oranları öne sürülerek kusura göre ödeme yapılması taraflarınca kabul edilemez olduğunu, Sigorta şirketi hem zorunlu mali mesuliyet hem de maximum ticari kasko poliçe limitlerinin tamamı ile konu borçtan sorumlu olduğunu, Sigorta şirketinin davacının ödediği tazminatı davacıya geri ödemek ile davacının haklarına halef olacak ve işbu halefiyet hakkı doğrultusunda kusurlu taraflara ödediği tazminatı rücu edecek olduğunu, Sigorta şirketinin davacının
 haklarına halef olması sebebiyle kusura ilişkin itirazı davacıya karşı ileri süremeyeceğinin açık olduğunu, KTK m.91'de belirtildiği üzere sigorta ve kasko poliçesi tanzim ettirmek ile işleten, üçüncü kişilere verdiği zararlardan dolayı kendi sorumluluğunu sigorta ettirmekte olduğunu, Sigorta sözleşmesi, sigorta ettirenin malvarlığındaki azalmayı önlemek amacıyla düzenlendiğini, bu ilişkide sigorta ettirenin yararı güvence altına alınmakta olduğunu, Sigorta ettiren, sigortacının ödemekle yükümlü olduğu tazminat tutarını zarar gören üçüncü kişilere ödemişse,sigortacının, sigorta ettirenin zararına zenginleştiği kabul edileceğini, bu durumda davacının, trafik poliçesi ve kasko poliçesi kapsamında davalının sorumluluğunda olan bir tazminat miktarını ödediği ve davalının davacının yaptığı ödeme oranında zenginleştiğinin açık olduğunu, KTK madde 88’in dikkate alınması gerektiğini, BK 142. madde uyarınca, zarar görenin dilediği borçluya başvurma hakkı olduğunu; dilerse sorumlulardan birine, dilerse hepsine veya bir kısmına karşı dava açabileceğini, müteselsil sorumlulukta kural olarak borçlulardan her biri borcun tamamından sorumlu olduklarını, Sigorta şirketi ise, KTK m.
@@ -191,6 +203,8 @@ yerinde görülmemiş ve başvurularının HMK'nın 353/1-b,1. maddesi gereğinc
 Davacı . . vekilinin ve davalı .. Plastik Pvc Hayvancılık Tic. Ltd. Şti. vekilinin istinaf başvurularının HMK'nın 353/1-b,1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/1024 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170830600)
 
 Davacı vekili dava dilekçesinde özetle; 18.07.2022 tarihinde, davacı ...'in maliki olduğu ... plakalı araca, davalı şirkete ihtiyari mali sorumluluk sigorta poliçesi ile sigortalı, ...'e ait ... plakalı aracın arkadan çarpması sonucunda davacıya ait aracın hasarlandığını, kazada davalı şirket sigortalısının %100 oranında kusurlu olduğunu, davalı sigorta şirketine 18.08.2022 tarihinde değer kaybı için başvurulduğunu ancak herhangi bir dönüş sağlanmadığını belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 5.000,00 TL TL değer kaybının davalıdan tahsiline karar verilmesini talep etmiştir.
 

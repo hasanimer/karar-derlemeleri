@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2012/17146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008069700)
+
 Dava, trafik kazası nedeni ile yaralanmadan dolayı uğranılan manevi zararın ödetilmesi istemine ilişkindir.
 
 …
@@ -31,6 +33,8 @@ Dosya kapsamından, davacıların kızlarının ölümüne neden olan trafik kaz
 SONUÇ : Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/10939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788157800)
 
 Davacılar vekili davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın ve davalı idarenin kusurlu eylemi ile neden olduğu kaza sonucunda müvekkillerinin desteklerinin hayatını kaybettiğini ileri sürerek toplam 57.500,00 TL destekten yoksun kalma tazminatı ile toplam 80.000,00 TL manevi tazminatının davalılardan müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacılar vekilinin
 
 ## Yargıtay 4. HD 2011/11233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006441000)
+
 Davacı, 34 ... ve 34 ... plakalı tır ve dorsesinin 24.06.2006 gününde meydana gelen trafik kazasında tamamen yandığını, kaza sırasında aracın, ... nolu tır karnesi muhteviyatı eşyayı taşımakta olduğunu, Gümrük Müsteşarlığı Gümrükler Kontrol Genel Müdürlüğünün 07.05.2007 günlü yazılarına göre söz konusu tır karnesine ilişkin takibatın kapatılabilmesi için eşyanın telef olduğunun idarenin de taraf olduğu bir dava ile kanıtlanması gerektiğini ileri sürerek tır karnesi ile muhteviyatı eşyanın meydana gelen trafik kazasında yanarak telef olduğunun tespitine karar verilmesini istemiştir.
 
 Yerel mahkemece toplanan deliller uyarınca istemin kabulüne karar verilmiştir.
@@ -60,6 +66,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı olan nedenlerle BOZULMASINA 27
 
 ## Yargıtay 4. HD 2011/7325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003723800)
+
 Dosya arasında mevcut bilgi ve belgelere göre davanın sebebi olan trafik kazası hemzemin geçit olarak ifade edilen .........., karayolu ile kesiştiği noktada meydana gelmiştir. Mahkeme hemzemin geçidi............,ait ulaşım ağının devamı niteliğinde kabul etmiştir. 2918 sayılı Karayolları Trafik Kanunu'nun 2. maddesi gereğince karayollarında meydana gelen trafik olaylarına bu kanun hükümleri uygulanır. Aynı kanunun 3. maddesinde tarif edilen hemzemin geçit karayolarının devamı niteliğinde kabul edilmiştir. Dolayısı ile bir kısmı karayolu ile tren yolunun kesiştiği noktada kalan hemzemin geçitin, bu özelliği nedeni ile Devlet Demir Yoluna ait olduğu kabul edilemeyeceğinden o yerde meydana gelen kazanın karayolunda meydana geldiği kabul edilmelidir. Nitekim 19/01/2011 tarihinde yürürlüğe giren 6099 sayılı Kanunla değiştirilen 2918 sayılı Yasa'nın 110. maddesinde "Hemzemin geçitte meydana gelen tren trafik kazalarında da bu kanun hükümleri uygulanır" hükmü getirilmiştir. Buna göre davaya konu olay 2918 Sayılı Karayolları Trafik Yasası kapsamında değerlendirilmeli ve davanın görülme yerinin adli yargı mercii olduğu kabul edilmelidir.
 
 …
@@ -67,6 +75,8 @@ Dosya arasında mevcut bilgi ve belgelere göre davanın sebebi olan trafik kaza
 SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 22/06/2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 1. HD 2011/2696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78699900)
 
 Davacı, Hazine adına kayıtlı 937 (98) sayılı kadastro parselinin önce Seyhan Belediyesinin 38 nolu imar düzenleme bölgesinde, daha sonra da Adana Büyükşehir Belediyesinin Encümen Kararları ile imar uygulamasına tabi tutulduğunu, Encümün Kararlarının iptali için idare mahkemesinde dava açıldığını ileri sürüp, kadastral parsele isabet eden kısmının tespiti ile Hazine adına tescili suretiyle eski hale iadesinin sağlanması, olmazsa tazminat istemiştir.
 
@@ -88,6 +98,8 @@ Davacının, temyiz itirazları yerindedir. Kabulüyle, HUMK.'nun 428.maddesi ge
 
 ## Yargıtay 13. HD 2009/2516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837663900)
+
 Davacı, davalıdan 05.10.2000 tarihli sözleşme ile araç satın aldığını, satış bedelinin kısmen nakit kısmen çekle ödendiğini, davalıya aracı davalının eşi olan ...’ya satış ve devir yapabilmesi için 22.12.2000 tarihli vekaletname verdiğini, aracın satış ve teslim tarihi olan 05.10.2000 tarihinden sonra tahakkuk edecek borçlar ve vergilerin alıcı davalıya ait olacağı hususunun sözleşmede açıkça yazıldığı halde gereğinin yerine getirilmediğini ileri sürerek, sözleşmenin geçerliliği ve kendisinin araçla ilgili hiçbir malik sıfatını haiz olmadığının tespiti ile aracın alıcı davalı adına tesciline karar verilmesini istemiştir.
 
 Davalı,davaya cevap vermemiştir.
@@ -101,6 +113,8 @@ Davaya konu araç, trafik siciline kayıtlı olup mülkiyetin nakline ilişkin s
 SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/4787 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838730000)
 
 Davacı, davalıların murisi ... adına trafikte kayıtlı ... plakalı traktörün murisin sağlığında kendisine satıldığını bildirip, traktörün trafikteki davalılar murisi adına olan kaydın terkin edilerek kendi adına tescilini istemiştir.
 
@@ -136,6 +150,8 @@ Bu açıklamalardan sonra somut olaya bakıldığında; her ne kadar mahkemece, 
 
 ## İstanbul BAM 9. HD 2026/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202977600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin sevk ve idaresinde bulunan ...plakalı araçla davalı ...tarafından sevk ve idare edilen ... plakalı aracın karıştığı trafik kazası sonucunda müvekkiline ait aracın ciddi bir hasar aldığını, bu kaza nedeniyle aracın bir ay kadar serviste kaldığını, bu süre boyunca kullanılamadığı ve başka bir araç kiralanmak durumunda kalındığını, tacir olan müvekkilinin işlerinde kullandığı bu aracı uzun süre kullanamadığı için ayrıca mağdur olduğunu ve kira parası ödeyerek zarara uğradığını, ayrıca müvekkiline ait araçta kaza sonrası ciddi bir değer kaybı bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkiline ait araçta meydana gelen değer kaybı ile aracın tamir süresince kullanılamaması nedeni ile yapılan masraflar için şimdilik toplam 32.869 TL’nin davalılardan alınmasına karar verilmesini talep ve dava etmiştir. Davalı ...
 
 …
@@ -155,6 +171,8 @@ Durma süresi olan 95 günün, zamanaşımın son günü olan 04/04/2021 tarihin
 Davacı vekili, davalı ...vekili ve davalı ... A.Ş. vekili vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207891200)
 
 Davacılar vekili dava dilekçesinde; 23.06.2022 tarihinde saat 06.40 sıralarında piyade er olan davacı ...'ın askerlik vazifesini yerine getirmekte iken; davalı idareye ait ve davalı sigorta şirketi tarafından zorunlu mali sorumluluk sigortası ile sigortalanan aracın neden olduğu tek taraflı trafik kazasında yaralandığını, maluliyetinin meydana geldiğini, davacının askerlik vazifesini yerine getirmeden önce ... Pazarlama Danışmanlık ve Çağrı Servisi Hizmetleri A.Ş'de müşteri temsilcisi sıfatı ile çalışmakta olup, son bordrosunun sunulduğunu, aynı zamanda ...
 
@@ -176,6 +194,8 @@ Davalı T.C. ... vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-
 
 ## Adana BAM 3. HD 2026/80 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187031700)
+
 Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; ... plakalı aracın, sigortalı şirket tarafından tanzim edilen, 17.01.2014-02.04.2014 vadeli ... poliçe no’lu zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olduğunu, ancak dava konusu somut olayda sigortalı araç sürücüsünün kusurunun kanıtlanması gerektiğini, bu nedenle Adli Tıp Kurumundan rapor alınması gerektiğini, kazanın yolcu taşıması sırasında meydana geldiğinden cihetle, davacının zararının öncelikle Zorunlu Karayolu Taşımacılık Sigortasından karşılanması gerektiğini savunarak davanın reddini talep etmiştir.
 
 …
@@ -187,6 +207,8 @@ Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; ... plakalı ar
 Somut uyuşmazlıkta; 2918 sayılı Karayolları Trafik Kanunun 11/01/2011 günlü ve 6099 sayılı Kanunla değişik 110. maddesine göre işleteni veya sahibi devlet ve diğer kamu kuruluşları olan araçların sebebiyet verdiği zararlara ilişkin olanları dahil, bu kanundan doğan sorumluluk davaları adli yargıda görülür. Hemzemin geçitlerde meydana gelen tren-trafik kazalarında da bu kanun hükmü uygulanır. Bu düzenleme, 2918 sayılı Kanunun uygulama alanı açısından bir istisna içermektedir. Kural olarak karayollarında motorlu araçların sebebiyet verdiği kazalar bu kanun kapsamındadır. İstisnaen ise hemzemin geçitte meydana gelen tren kazalarında da bu kanun hükümleri uygulanacaktır. Böyle olunca da davalı ...'nin sorumluluğu 2918 sayılı Kanunun 85 ve izleyen maddelerinde düzenlenen "işletenin sorumluluğu" başlığı altında değerlendirilmelidir. Bu maddelerde düzenlenen "işletenin sorumluluğu" tehlike sorumluluğu niteliğindedir.
 
 ## İstanbul BAM 9. HD 2025/1107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159801700)
 
 Müvekkili ...'nın, T.C.İçişleri Bakanlığı, İstanbul İl Emniyet Müdürlüğü bünyesinde görevini icra ettiği 17.07.2010 tarihinde, İstanbul ili sınırları içerisinde ekip arkadaşı... ile motorsiklet üzerinde seyir halindeyken ... idaresindeki ticari aracın motorsikletin sol tarafından çarpması ve müvekkili ... ile ekip arkadaşı...'ı yere savurması üzerine yaralandığını, ticari araç sürücüsü ...'ın sigorta şirketinin (eski adı ... Sigorta A.Ş. yeni adı ... Sigorta A.Ş.) zorunlu mali trafik sigortası kapsamında müvekkili ...'nın ekip arkadaşı...'a yapmış olduğu ödemenin rücu edilmesi istendiğini, işbu davanın davacısı...'a yapmış olduğu ödemenin kusur oranlarına binaen müvekkilden tahsili amacıyla takip başlatmış ise de başlatılan takibe haklı ve hukuka uygun olarak itiraz edildiğini, bahse konu kazanın müvekkili ve ekip arkadaşının motorsikletle trafikte ''görevlerini icraa ettikleri'' bir zaman diliminde gerçekleştiğini, zorunlu mali trafik sigortası kapsamında, müvekkilinin ekip arkadaşı...'a yapılan ödemenin ...'ın sigorta şirketi tarafından doğrudan müvekkilinden rücu edilebilmesi isteminin hukuka aykırı olduğunu, rücu isteminde bulunabilecek kurumun kesinlikle ...
 Sigorta A.Ş. olmadığını, müvekkilinin kamu görevlisi ve bahse konu kazanın müvekkil görevini yerine getirdiği esnada gerçekleştiğini, idare aleyhine açılacak tazminat davalarında da görevli yargı yolunun idari yargı olduğunu belirterek bu itirazın iptali davasının esastan reddine, takibinde haksız ve kötü niyetli olan alacaklı hakkında takip konusu alacağın %20’sinden az olmamak üzere tazminata mahkûm edilmesine karar verilmesini talep etmiştir. Mahkemece yapılan yargılama sonucunda, "Asıl dava yönünden: açılan davanın kabulü ile, Birleşen dosya ile tahsilde tekerrür olmamak kaydıyla, İstanbul Anadolu ... İcra Müdürlüğü'nün ...
@@ -218,6 +240,8 @@ Davalı ..... Genel Müdürlüğü vekilinin istinaf başvurusunun HMK'nın 353/
 
 ## İstanbul BAM 8. HD 2025/202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122198100)
+
 16/07/2016 tarihli trafik kazası tespit tutanağında; trafik kazasının oluşumunda, dikkatli ve tedbirli davranmayan ve trafik kurallarına riayet etmeyen ... plakalı sayılı araç sürücüsünün KTK'nın 52/1-b maddesi hükmü kapsamında kusurlu olduğu, 12/04/2019 tarihli bilirkişi kurulu raporunda; kazanın oluşumuna, merkep ölüsünün % 100 etkili olduğu, sürücüye atfedilebilecek kusur bulunmadığı,22/08/2019 tarihli bilirkişi kurulu raporunda; trafik kazasının oluşumuna merkep ölüsünün % 100 etkili olduğu, sürücünün kusurunun bulunmadığı, Karayolları Genel Müdürlüğü'nün etkili her hangi bir denetim ve gözetim eksikliğinin bulunmadığı, 02/01/2020 tarihli bilirkişi raporunda; trafik kazasının oluşumunda ... plakalı sayılı araç sürücüsünün KTK'nın 47.d, 52/1-b, 63 ve 64.maddeleri kapsamında % 100 kusurlu olduğu, 17/12/2018 tarihli Adli Tıp Kurumu Trafik İhtisas Dairesi'nin raporunda; trafik kazasının oluşumunda ölü merkebin % 100 etkili olduğu, sürücüye atfedilebilecek bir kusur bulunmadığı yönünde görüş bildirildiği anlaşılmıştır.
 (1)Öncelikle belirtilmelidir ki; dava konusu uyuşmazlık, davalının hizmet kusuru bulunduğu iddiasına dayanmakta olup, Dairemizce de benimsenen Uyuşmazlık Mahkemesi kararları ve güncel Yargıtay içtihatları gereğince idarenin hizmet kusuruna dayalı uyuşmazlıklarda adli yargının görevli bulunması nedeniyle, davalı vekilinin idari yargı yerlerinin görevli olduğu yönündeki istinaf başvurusunun yerinde olmadığı, reddine karar verilmesi gerektiği sonucuna varılmıştır. (-bkz.UYM’nin 11/04/2016 tarihli ve 2016/163-210 E-K sayılı;
 
@@ -226,6 +250,8 @@ Davalı ..... Genel Müdürlüğü vekilinin istinaf başvurusunun HMK'nın 353/
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 3.Asliye Ticaret Mahkemesi'nin 09/07/2021 tarih ve 2021/375 Esas, 2021/450 Karar sayılı kararına karşı; yukarıda (1) no lu maddede açıklanan hususlarda davacı ve davalı vekilinin istinaf başvurularının HMK'nın 353/1-b/1.maddesi hükmü gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 45. HD 2023/1818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983646100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ... 11.03.2013 tarihinde meydana gelen trafik kazası neticesinde dava konusu yaralanma nedeniyle yapılan tedavinin, davacının sağlık sigorta poliçesi teminat kapsamında olduğu, TTK 1418.
 

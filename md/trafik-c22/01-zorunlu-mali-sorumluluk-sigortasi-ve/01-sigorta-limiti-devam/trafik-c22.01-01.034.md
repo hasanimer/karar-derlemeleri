@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2024/632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030795100)
+
 Davacı vekili dava dilekçesinde; 20.08.2017 tarihinde davalı ...'ın maliki olduğu davalı ... Sigorta A.Ş. nezdinde trafik sigorta poliçesiyle sigortalı, davalı ...'in sevk ve idaresindeki aracın, davacı idaresindeki yabancı plakalı araca çarparak davacı aracının savrulup sol şeritte bulunan dava dışı ... Sigorta A.Ş. nezdinde trafik sigorta poliçesiyle sigortalı ... plakalı araca çarpmasına neden olduğu kazada davacıya ait aracın ağır hasara uğrayarak pert-total duruma geldiğini, araçta değer kaybı meydana geldiğini belirterek, fazlaya dair hakları saklı kalmak kaydıyla (davalı sigorta şirketi yönünden 33.000,00 TL sigorta limitini aşmamak üzere temerrüt tarihinden yargılama giderleri vs. ile birlikte) 150.000,00 TL tazminatın davalılardan tahsilini talep etmiştir.
 
 Davalılar ... ve ... vekili cevap dilekçesinde; davanın reddine karar verilmesini istemiştir.
@@ -57,6 +59,8 @@ Dosyaya ibraz edilen aktüerya raporunda ..... ödemenin ne için yapıldığı 
 
 ## İstanbul BAM 40. HD 2024/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031559400)
+
 Sosyal Güvenlik Kurumu (SGK) tarafından davacı ...'a ödenen geçici iş göremezlik, bağlanan ilk peşin sermaye değerli gelir, tedavi ve eczane giderlerinin rücû edilmesi amacıyla müvekkili şirket aleyhine açılan İstanbul Anadolu 19'uncu İş Mahkemesinin 2018/453 (E) sayılı davada, SGK lehine 60.038,86 TL ilk peşin sermaye değerli gelir, 1.482,25 TL geçici iş göremezlik ödeneği, 70.670,88 TL tedavi ve eczane giderinin müvekkili şirketten alınarak SGK'ye ödenmesine karar verildiğini; kişi başı teminat limitinin 310.000 TL olduğu dikkate alındığında bakiye teminatın 177.808,01 TL olmasına karşın, mahkemece 273.759,86 TL maddi tazminatı hükmolunarak teminat limitinin aşıldığını; sigortalı aracın %40 kusurlu olduğuna ilişkin tespitin hatalı olduğunu; birden fazla değişik oranı gösteren farklı yönetmelikler çerçevesinde düzenlenen maluliyet raporları arasındaki çelişki giderilmeden karar verildiğini; müvekkili şirketin kaza tarihinden itibaren işletilen faizden sorumlu tutulmasının da hatalı olduğunu belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir.
 Kendisine 18/9/2023 günü tebliğ edilen, istinaf harç ve giderlerinin yatırılmaması nedeniyle istinaf başvurusundan vazgeçmiş sayılmasına ilişkin İstanbul Anadolu 1'inci Asliye Ticaret Mahkemesinin 13/9/2023 gün ve 2017/763(E) - 2023/450 (K) sayılı kararına karşı istinaf kanun yoluna başvurmayan davalı ...'nun istinaf başvurusu inceleme dışı bırakılmıştır. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -65,6 +69,8 @@ Kendisine 18/9/2023 günü tebliğ edilen, istinaf harç ve giderlerinin yatır�
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2024/569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024558900)
 
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesiyle çıkarılan sonuç ve oluşturulan hükümde usul ve yasaya aykırı bir yön bulunmamasına ve özellikle dava dilekçesinde isimleri yazılı (toplam 13 kişi) yabancı uyruklu kişilerin Türkiye'de turistlik amaçla yaptıkları gezi sırasında seyahat etmekte oldukları ... plaka sayılı aracın sebebiyet verdiği tek taraflı trafik kazasında zarara uğradıklarının belirgin olmasına; ... plaka sayılı araçta yolculuk etmekte bulunan kazazedelerin, kazanın oluşumunda herhangi bir kusurları olduğundan söz edilemeyecek bulunması nedeniyle mahkemece tek taraflı bir trafik kazasında davalı araç sürücüsünün tam kusurlu olduğu kabul edilerek buna göre davalıların sorumlulukları yoluna gidilmiş olmasında da bir yanılgı tespit edilememesine; keza dairece verilen kaldırma kararından sonra dosyaya ibraz edilen sigorta poliçeleri ve poliçelere ilişkin genel şartlar gözetildiğinde davacı sigorta şirketi tarafından kazazedelere (lehtar sıfatıyla) poliçe kapsamında yapıldığı anlaşılan ödemelerin Türk Ticaret Kanunu'nun 1472.maddesinde düzenlenen halefiyet kuralları gereğince zarar sorumlularından
 rücuen talep edilebileceği konusunda da herhangi bir duraksama bulunmamasına; ayrıca talep konusu trafik kazasının 12/11/2009 tarihinde meydana geldiği ve kaza neticesinde birden çok kişinin yaralandığı dikkate alındığında görülmekte olan davada uygulanması gerekli uzamış ceza zamanaşımı süresi 8 yıl olup, zamanaşımı süresi 12/11/2017 esasen tarihinde sona ermekte ise de, sürenin sona erdiği tarih hafta sonuna denk geldiğinden HMK'nın 92 ve 93.madde hükümleri uyarınca 13/11/2017 tarihinde açılan iş bu davanın zamanaşımı süresi dolmadan açıldığı kabul edilerek mahkemece davalı tarafın zamanaşımına ilişkin itirazlarının reddedilmiş olmasının da doğru olmasına ve dahi kaldırma kararından sonra temin edildiği anlaşılan 14/06/2023 günlü heyet raporundaki konuya ilişkin tüm belirleme ve değerlendirmelerin dosyaya oluşa uygun olup , dosya kapsamıyla denetlenebilir nitelik taşıması ve hüküm altına alınan maddi tazminatların kazayla illiyetli olduğunun tespit edilmiş bulunması karşısında hükme esas alınmasında ve bu rapordaki tespitler doğrultusunda davalı araç sürücüsünün sorumluluğu yoluna gidilmiş bulunmasında herhangi bir isabetsizlik olmamasına; keza hükme esas alınan bilirkişi
@@ -77,6 +83,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukar
 
 ## İstanbul BAM 13. HD 2024/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015941400)
+
 Mahkememizce davaya konu icra takip dosyası, takibe konu alacak istemine dayanak icra ve dava dosyaları celp edilerek incelenmiş, celp edilen ve taraflarca sunulan belgeler ile tüm dosya kapsamı üzerinde bilirkişi incelemesi yaptırılmıştır. Bilirkişi heyeti Lojistik ve Taşıma Uzmanı Öğretim Üyesi ..., Trafik Kusur Uzmanı Doç.Dr.... ve Nitelikli Hesap Uzmanı ... tarafından düzenlenen 09/07/2020 tarihli raporlarında özetle;"Taraflar arasında akdedilen ... nolu poliçenin 31.12.2004-2005 vadeli ve kaza başına poliçe teminat üst limitinin 3.000,000,00 USD olduğu, Poliçenin "Özel Koşullar" başlığı altında;
 "Herbir maddi hasarda, hasarın %10’u min, 50 USD muafiyet uygulanacaktır'' Poliçenin ‘'Teminatın Kapsamı" başlığı altında, "1-İşbu sigorta poliçesi, aşağıda sayılan riskler sonucu sigortalının Türkiye Cumhuriyetinin hukuki sorumlulukla ilgili mevzuatı hükümleri muvacehenesiııdc ve işbu poliçede tespit olunan teminat limitlerine kadar aşağıda sayılan riskler sonucu sigortalının sorumluluğunu gerektiren üçüncü şahıslara verilen zararları karşılamak üzere Karayolları Zorunlu Mali Sorumluluk Sigorta Poliçesi, Tüpguz ve Tehlikeli Maddeler Zorunlu Sorumluluk Sigortası teminat limitleri üzerinde çalışacaktır, 2-Sigortalı işbu sigorta poliçesi ile sigortalıya ait dolum tesisleri ve tüp depolun ile işbu poliçe döneminde açılacak dolum tesisleri ve tüp depolarında ve sigortalıya dolum yapım diğer LPG şirketlerine ait diğer dolum ve depolunla istasyonlarında LPG boru hatlarında yükleme, boşaltma ve dolum platformlarında muhallerinde bulunan dökme ve her nevi sıvılaştırılmış petrol gazlarının tüpleri, tunlar ve sarnıçlar içerisinde dolumu ve depolanması, nakil, sigortalıya ve diğer şirketlere ait hangi marka hacimde olursa olsun (standartlara uygun olmak kaydıylu) tüplere ve tanklara
 doldurulması, nakil ve nakliyecinin kiraladığı araçlara taşınması ile bu tankların kullanılmasından mütevellit vukuu bulabilecek kaza ve hasarları teminat altına almaktadır, 3-Ayrıca mülkiyeti sigortalıya ait olan veya sigortalı tarafından kiralanan kara ve diniş taşımasında kullanılan vasılalar ile sigortalının personelinin kullanımına verilen vasıtaların kullanımları esnasında 3. şahıslara verebileceği bedeni ve maddi zararlar nedeniyle oluşabilecek hukuki sorumluluğu ve yine sigortalının eyleminden sorumlu olduğu personeli, nakliyeciler bayileri ve bunların talimatı ile iş yapan elemanların mesleki faaliyetlerinin İcrası sırasında 3.
@@ -87,6 +95,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## Adana BAM 3. HD 2024/557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003241000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kabulüyle; 22.880,57 TL maddi tazminatın 30/10/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan alınarak davacıya ödenmesine karar verilmiştir.
 
 …
@@ -96,6 +106,8 @@ Sigorta şirketinin sorumluluğu poliçe limiti ile sınırlı olup, davaya konu
 Davacının davalı sigorta şirketine müracaatı üzerine yaptırılan inceleme neticesinde tespit edilen hasar bedeli tazminat yoluyla 27.12.2018 tarihinde davacıya 22.464,84 TL ödenmiştir. Her ne kadar mahkeme gerekçesinde belirtilmemiş ise de, ZMMS limiti 36.000 TL, İMMS limiti 50.000,00 TL dikkate alındığında poliçe teminat limitinden ödeme düşülerek bulunan bakiye 22.880,57 TL'nin limit içinde kaldığı anlaşıldığından bakiye zarar yönünden davanın kabulü yerinde görülmüştür.
 
 ## Ankara BAM 26. HD 2024/519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024070700)
 
 Davacı vekili dava dilekçesinde özetle;
 14.08.2019 tarihinde, davacının Almanya plakalı aracı ile davalı sigorta şirketine ZMSS poliçesi ile sigortalı ... plakalı aracın çarpışması sonucu oluşan kazada davacı aracının hasara uğradığını, meydana gelen kazada davacının kusuru bulunmadığını, davacı aracındaki hasarın Almanya-Berlin\`de yetkili ekspertiz firması tarafından 4.153,70 Euro olarak tespit edildiğini, araçla ilgili olarak 177 Euro araç mahrumiyet zararının da oluştuğunu, davacının toplam zararının 4.330,70 Euro olduğunu, tespit giderleri olarak da davacının yetkili ekspertiz firmasına 913,33 Euro ödediğini, bu miktarın ve ekspertiz raporunun tercümesi için sarf edilen 590,00 TL tercüme bedelinin yargılama giderlerine eklenmesi gerektiğini, davalı sigorta şirketine 05.10.2019 tarihinde başvuru yapılmasına karşın zararın karşılanmadığını belirterek 4.330,70 Euro tazminatın, sigortaya başvuru tarihi olan 05.10.2019 tarihinden (bir hafta sonrasından başlamak kaydıyla) itibaren işleyecek 3095 Sayılı Kanun'un 4/a maddesi uyarınca uygulanacak değişen oranlarda faizi ile birlikte fiili ödeme tarihindeki Merkez Bankası efektif satış kuru karşılığı olan TL tutarının poliçe limitiyle sınırlı olmak üzere davacıya ödenmesini,
@@ -145,6 +157,8 @@ Dava trafik kazasından ötürü meydana gelen ölümden ötürü maddi ve manev
 2918 sayılı KTK 88 maddesinde, bir motorlu aracın katıldığı bir kazada, üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulup, birden fazla kişinin sorumlu olduğu durumlarda, bunlar arasındaki ilişki bakımından zarar, olayın bütün şartları değerlendirilerek paylaştırılacağı, özel durumlar ve özellikle araçların işletme tehlikeleri, zararın iç ilişkide başka türlü paylaştırılmasını haklı göstermedikçe, işletenler ve araç işleticisinin bağlı olduğu teşebbüs sahipleri kusurları oranında zarara katlanacağı düzenlenmiş olup, davalı sürücü ile dava dışı arasında müteselsil borç ilişkisi olduğu, buna bağlı olarak davalı sigorta şirketleri (poliçe limiti ile sınırlı olarak) davacıların maddi zararından müşterek ve müteselsil borçu olarak sorumlu olduklarından kusur oranlarına göre sigorta şirketlerinin sorumlu tutulmaması hatalı değildir.
 
 ## İzmir BAM 11. HD 2024/421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000012100)
 
 Davalı ... ve ..., Kayseri Asliye Ticaret Mahkemelerinin yetkili olduğunu, kazanın meydana gelmesinde davacının kusurlu olduğunu, tarafların kazadan sonra kendi aralarında kaza tespit tutanağı düzenlediklerini, talep edilen tazminat tutarlarının fahiş olduğunu savunarak davanın reddine karar verilmesini talep etmişlerdir.
 

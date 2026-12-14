@@ -29,6 +29,8 @@ Alternatif çözüm yollarından biri olan sigorta tahkiminde, adli yargı yerin
 
 ## Yargıtay HGK 2021/661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676685500)
+
 Davacı vekili dava dilekçesinde; müvekkiline zorunlu trafik sigortalı davalı sigortalıya ait aracın ehliyetsiz sürücü sevk ve idaresinde iken 19.06.2011 tarihinde dava dışı araca çarptığını, sigortalı sürücünün asli kusurlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla hasar bedeli olarak ödenen 7.000TL maddi tazminatın ödeme tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -46,6 +48,8 @@ Davalı vekili cevap dilekçesinde; kaza anında aracın sürücüsünün ... is
 şeklinde sayılmış; 5. maddenin 1. fıkrasına göre; aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevli kılınmıştır. Bunun yanında, TTK'nın 21. maddesi gereğince her iki tarafın tacir olması ve tarafların ticari işletmesi ile ilgili olan davalar, taraflardan birinin ticari işletmesiyle ilgili olması kaydıyla Borçlar Kanunu'nun havale hakkındaki 457-462 ve vedia hakkındaki 463-482. maddelerinde düzenlenen hususlardan doğan nispi nitelikteki ticari davalar yönünden de ticaret mahkemesi görevlidir. Zira, açıklandığı üzere; TTK’nın 4. maddesinde, bu Kanun’dan doğan hukuk "davalarının" ticari dava sayıldığı, aynı Kanun’un 5. maddesinin 2. fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4. maddesi hükmünce ticari sayılan "davalara" ticaret mahkemesinde bakılacağı hususları düzenlenmiştir.
 
 ## Yargıtay HGK 2019/458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512403700)
 
 6102 sayılı Türk Ticaret Kanunu'nun 4.maddesinde,bu kanundan doğan hukuk davalarının ticari dava sayıldığı, aynı kanunun5. maddesinin 2. fıkrasında, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4. maddesi hükmünce ticari sayılan davalara, ticaret mahkemesinde bakılacağı hususları düzenlenmiştir.
 
@@ -72,6 +76,8 @@ Davacı kazalının yukarıda bahsedilen trafik kazası nedeniyle uğradığı z
 
 ## Yargıtay 4. HD 2025/7081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202217500)
+
 Davacılar vekili dava dilekçesinde; 23.03.2015 tarihinde davacılardan ...' ın eşi, ...' ın babası, ...' ın oğlu olan yolcunun bulunduğu, davalı ... ...Sigorta Şirketi tarafından zorunlu mali sorumluluk sigortası, davalı ... A.Ş. tarafından ihtiyari mali sorumluluk sigortası yapılan ve davalı ...Elektrik Tic. Ltd.
 
 …
@@ -92,6 +98,8 @@ Davaya konu trafik kazasında birden fazla ölü ve yaralı olduğu, kazada vefa
 
 ## Yargıtay 4. HD 2024/4378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107729700)
+
 Davacı vekili 10.02.2022 tarihli ıslah dilekçesinde; dava dilekçesinde talep etmiş oldukları tazminatı artırarak 6.500,00 TL olarak ıslah ettiklerini, 6.500,00 TL değer kaybından kaynaklanan tazminatın dava tarihinden itibaren işleyecek ticari temerrüt faizi ile davalılardan alınarak davacı müvekkiline verilmesine, yargılama gideri ile vekalet ücretinin karşı yana yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -107,6 +115,8 @@ Hukuk uyuşmazlıklarının arabuluculuk yöntemi ile çözülmesi ihtiyari olma
 Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz talebinin kabulü ile hükmün hukuki sonuçlarına etkili olmamak kaydı ile kararın kanun yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/3435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063429700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -128,6 +138,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 4. HD 2024/1847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114553500)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -148,6 +160,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2023/12371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117766600)
+
 Davalı vekili cevap dilekçesinde; davadan önce usulüne uygun başvuru yapılmadığını, maluliyet raporunun kabul edilemez olduğunu zira kaza ile illiyet bağı olmadığını, tazminat hesabının TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz esasına göre yapılması gerektiğini, rapor ücretinden sorumlu olmadıklarını, kusur oranlarının belirlenmesi gerektiğini, davacının müterafik kusurlu olduğunu, hatır taşıması indirmi yapılması gerektiğini, Sosyal Güvenlik Kurumu'ndan (SGK) rücuya tabi ödemenin sorulması gerektiğini, avans faizi talep edilemeyeceğini, davacı lehine vekalet ücretinin nispinin 1/5'i oranında verilebileceğini beyanla davanın reddi gerektiğini savunmuştur.
 
 …
@@ -164,6 +178,8 @@ Değerlendirme bölümünün (1) ve (2) numaralı bentlerinde açıklanan sebepl
 
 ## Yargıtay 4. HD 2023/8045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055931400)
+
 Davacı vekili dava dilekçesinde; davacının trafik sigortacısı olduğu davalıya ait aracın çift taraflı trafik kazasına karıştığını, sigortalı araç sürücüsünün yeterli ehliyeti bulunmadan sigortalı aracı kullandığını ve üçüncü kişilere zarar verdiğini, bu nedenle üçüncü kişilere yapılan ödemenin rücuen tahsili için davalı alehine Bursa 16. İcra Müdürlüğü'nün 2021/4127 E. sayılı icra dosyası ve Bursa 16. İcra Müdürlüğü'nün 2021/4826 E. sayılı icra dosyası ile icra takibi başlattıklarını, davalının haksız yere takiplere itiraz ettiğini belirterek icra dosyalarına yapılan itirazların iptali ile %20 icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -175,6 +191,8 @@ Davalı vekili cevap dilekçesinde; Asliye Ticaret Mahkemesinin görevli olduğu
 Açılan davada, davacı şirket nezdinde zorunlu mali sorumluluk sigortası kapsamında sigortalı olan davalının aracının dava dışı ...'ın kullanımındayken dava dışı şahsa ait araçla trafik kazası gerçekleştiği, dava dışı şahsa ait araçta oluşan hasarın ...'ın aracı kullanmak için gerekli ehliyete sahip olmaması nedeniyle davacı sigorta şirketince ödendiği ileri sürülerek ödenen bedelin sigortalıdan tahsiline karar verilmesinin istendiği, mahkemece davanın kabulüne karar verildiği ve kararın kesin olduğunun anlaşıldığı, dosyanın incelenmesinde, davalının davacı şirket nezdinde trafik sigorta poliçesi kapsamında sigortalı olduğu ve aracın poliçede minibüs olarak belirtildiği, dosyada yer alan araç bilgilerinde aracın kullanım şeklinin yük nakli amaçlı kamyonet olarak belirtildiği, mezkur davanın ticari olduğu ve çözümünde asliye ticaret mahkemelerinin görevli olduğu gözetilip davanın görev yönünden usulden reddine karar verilmesi gerekirken esasa girilerek yazılı şekilde karar verilmiş olmasının usul ve yasaya aykırı bulunduğu belirtilerek kararın kanun yararına bozulması talep edilmiştir.
 
 ## Yargıtay 4. HD 2023/7796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013693400)
 
 Davacı vekili dava dilekçesinde; davalı ...’ün sürücüsü olduğu, davalı ... üzerine kayıtlı aracın 10.04.2019 tarihinde davacı adına kayıtlı olan araca çarptığını, davacının aracının maddi hasara uğramasına ve dolayısıyla araçta değer kaybı oluşmasına neden olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -191,6 +209,8 @@ Kazaya karışan aracın trafik sigortacısı ile eldeki davanın davalıları o
 Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz isteminin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/5671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944071700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -212,6 +232,8 @@ Davacı vekili ile davalı vekilinin yerinde görülmeyen tüm temyiz itirazlar�
 
 ## Yargıtay 4. HD 2023/5352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933860700)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -228,9 +250,13 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 3. HD 2023/3592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986672700)
+
 Yargıtay 4. Hukuk Dairesinin aktarım kararıyla Dairemize gönderilen dava dosyası üzerinde 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, (menfi tespite konu alacağın) 6111 sayılı Kanun'un 59 uncu maddesi ile 2918 sayılı Karayolları Trafik Kanunu'nun 98 inci maddesinde dayalı sigorta şirketinin primlerinin davalı kuruma aktarılmaması isteminden kaynaklandığı ve Asliye Ticaret Mahkemesince hüküm kurulduğu anlaşılmıştır.
 
 ## Yargıtay 4. HD 2023/3171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985683000)
 
 Davacı vekili dava dilekçesinde; davalının trafik sigortacısı olduğu aracın asli kusuru sonucu gerçekleşen çok taraflı kazada davacının yaralanıp %20,4 oranında malul kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL'nin yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 08.04.2021 tarihli dilekçesiyle, taleplerini 96.358.65 TL'ye yükseltmiştir.
 
@@ -248,6 +274,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 4. HD 2023/2488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983813800)
+
 Davacılar vekili dava dilekçesinde; davalıların sürücüsü, maliki ve zorunlu trafik sigortacısı olduğu aracın tek taraflı trafik kazası yapması sonucu araçta yolcu olarak bulunan murisin vefat ettiğini, davacıların murisin eşi ve çocukları olduğunu, destekten yoksun kaldıklarını, elem ve acı çektiklerini iddia ederek, fazlaya ilişkin hakları saklı kalmak kaydıyla her bir davacı için 1.000,00’ er TL destekten yoksun kalma tazminatı ve davalı eş için 200.000,00 TL, çocuklar için 100.000’er TL manevi tazminatın (davalı ... şirketi manevi tazminattan sorumlu değil) kaza tarihinden işleyecek yasal faiziyle davalılardan müştereken ve müteselsilen tahsilini talep etmiş, 16.12.2019 tarihinde verdiği ıslah dilekçesi ile davalılardan sürücü açısından davacı eş ... için maddi tazminat talebini 8.547,43 TL’ ye, davacı çocuk ... için maddi tazminat talebini 92.329,79 TL’ ye, davacı çocuk ... için maddi tazminat talebini 123.502,29 TL’ ye yükseltmiştir.
 
 …
@@ -264,9 +292,13 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle davac
 
 ## Yargıtay 4. HD 2022/12795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835058600)
+
 Dairemizce yapılacak temyiz incelemesi bakımında gerekli olduğundan, ... plakalı araca ilişkin kaza (06/01/2019) tarihini kapsar zorunlu mali sorumluluk sigorta poliçe örneğinin davalıdan temin edilmesi ve belirtilen araca ilişkin satıştan dolayı iptal zeyli düzenlenip düzenlenmediği de davalıdan sorularak, düzenlenmişse iptal zeyil belgelerinin temin edilmesi; ayrıca, ... plakalı aracın 04/01/2019 tarihinden sonraki satış işlemlerini gösterir belge örneklerinin, ilgili trafik tescil şube müdürlüğünden temin edilip dosya arasına konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için, dosyanın hakem kararının saklanması kararını veren İstanbul Anadolu 8. Asliye Ticaret Mahkemesine GERİ ÇEVRİLMESİNE 24/10/2022 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2022/7144 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763166000)
 
 Davacılar vekili, asıl davada; davalıların sürücüsü, maliki olduğu araç ile desteğin sürücüsü olduğu motorsikletin karıştığı trafik kazası sonucunda desteğin hayatını kaybettiğini, müvekkillerinin desteğin anne ve babası olduğunu beyanla, fazlaya ilişkin hakları saklı kalmak kaydıyla davacılar için ayrı ayrı 4.500,00’er TL destekten yoksun kalma tazminatı ile 1.000,00 TL motorsiklet hasar bedelinin kaza tarihinden işleyecek faizi ile davalılardan zincirleme tahsilini talep etmiş, birleşen davada ise; davacı anne baba için ayrı ayrı 30.871,56’şar TL destek tazminatının sigorta şirketi hariç karşı aracın sürücü ve maliki olan davalılardan tahsilini, davacı anne ve baba için ayrı ayrı 35.371,56’şar TL destek tazminatının ve 1.000,00 TL motorsiklet hasar bedelinin ise tahsilde tekerrür olmamak kaydı ile davalı ... şirketinden tahsilini, davacı anne ve baba için ayrı ayrı 30.000,00'er TL manevi, desteğin kardeşleri için ayrı ayrı 10.000,00'er TL manevi tazminatın sigorta şirketi hariç olmak üzere kaza tarihinden(sigorta şirketi yönünden dava tarihinden) işleyecek yasal faiziyle davalılardan müşterek ve müteselsilen tahsilini talep etmiştir.
 
@@ -288,6 +320,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle asıl ve birleşen dava
 …
 
 ## Yargıtay 4. HD 2022/982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762896800)
 
 Davacı vekili, müvekkiline ait araca davalıların ihtiyari ve zorunlu trafik sigortacısı olduğu aracın tam kusurlu olarak çarpması sonucu aracın değer kaybına uğradığını beyanla, belirsiz alacak olarak 3.500,00 TL araç değer kaybının dava tarihinden işleyecek avans faiziyle davalılardan tahsilini talep etmiş, 9.2.2017 tarihli dilekçe ile dava dilekçesindeki talebini 3.000,00 TL’nin davalı zorunlu trafik sigortacısı olan ... Sigorta A.Ş.’den, 500,00 TL’sinin ihtiyari mali mesuliyet sigortacısı olan ... Sigorta A.Ş.’den istendiği şeklinde açıklamış, bedel artırım dilekçesiyle talebini davalı ...
 

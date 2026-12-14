@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038047300)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -39,6 +41,8 @@ Davacının hazırlık soruşturmasında şikayetten vazgeçmesinin tazminat hak
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033371400)
 
 Motor), kazaya ve rücuya konu ... plakalı motosikletin maliki olduğunu, bu motosikleti 01/04/2017 tarihli "Uzun Süreli Motosiklet Kiralama Sözleşmesi" ile... isimli şahısa kiraladığını, davalı ... Motor, cezaya konu motosikleti "Uzun Süreli Motosiklet Kiralama Sözleşmesi" ile kiraladığı için hiçbir cihetle Karayolları Trafik Kanunu kapsamında "işleten" sıfatını haiz olmadığını, bu itibarla kiralanmış motosikletlere ilişkin hiçbir tazminat sorumluluğu olmadığını, esas yönünden kusur oranına açıkça itiraz ettiğini, husumet hususundaki itirazları baki olmak üzere, davacı tarafından kiralık motosiklet sürücüsünün %100 kusurlu olduğu belirtildiğini, belirtilen bu kusur oranına açıkça itiraz ettiğini, kusur oranının yerel mahkemece tespit edilmesi talep edilmişse de, bir inceleme yapılmadığını, bu nedenlerle Yerel Mahkeme kararının kaldırılmasını ve davanın reddine karar verilmesini talep ettiğini belirterek istinaf yasa yoluna başvurmuştur.
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dava, trafik sigortası sözleşmesinden kaynaklanan rücuen tazminat istemine ilişkindir. Zorunlu Mali Sorumluluk Sigortasında sigortacının rücu hakkı, 2918 sayılı KTK'nın 95/2 maddesi ile Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında düzenlemeye tabi tutulmuştur. ZMSS Poliçe Genel Şartları'nın 4. maddesinde düzenlenen ağır kusur veya kasıt hali, oto yarışına katılma, ehliyetnamesiz motorlu araç kullanmak, uyuşturucu veya alkollü olarak araç kullanmak, istiap haddinin aşılması, aracın çalınması veya gasp edilmesinde işleteninin kusuru gibi haller sigortacının sigortalısına rücu sebeplerindendir.
@@ -70,6 +74,8 @@ Karayolları Trafik Kanunu'nun 36. maddesi ile bu kanuna bağlı yönetmeliğe g
 
 ## İstanbul BAM 8. HD 2024/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005981700)
+
 İşletenin Değişmesi maddesi kapsamında belirtilen işletenin değiştiğinin bildirilmesi yönündeki ...'nin kirada bulunan araçları yönünden vazgeçtiğini, ...'nin kirada bulunan araçları yönünden gerek varsa zorunlu trafik sigortasının ve gerekçe ihtiyari mali sorumluluk sigortasının işletenin değişmesi yönünde ihbar yükümlülüğü bulunmadan geçerli olduğunu ve işletenin değişmesi yönünden ihbarda bulunma ile ilgili her türlü itiraz hakkından vazgeçtiğini, ... tarafından zaten aracın kiraya verilmesi esnasında yasal anlamda işletenin değiştiğini, gerek kiracının ve gerekse araç malikinin müşterek menfaat sahibi olduğunu bildiği ve kabul ettiği şeklinde hüküm içerdiği, dolayısıyla taraflar arasındaki söz konusu Protokol hükmü gereğince davalı ...'nin davacı sigorta şirketine işleten sıfatının değiştiğine yönelik bildirimde bulunma yükümlülüğü bulunmadığı, davalı ... bu hususta bildirim yapmamış olsa da poliçenin aynı şartlarda geçerli olduğu, dosyaya celp edilen BA-BS form'ları tetkik edildiğinde dava dışı ihbar olunan ... firmasının dava dışı ...
 Firması ile olan Kiralama Hizmet Alımlarına ilişkin kira faturalarının BA formu beyanlarına konu edildikleri,davalı ... ve dava dışı ihbar olunan ... Firmalarının araç üzerindeki hakimiyet ve ekonomik yararlanmalarının Kiralama Sözleşmeleri kapsamında kesilen kiralama hizmet Bedeli Faturaları ile sınırlı olarak sürdürülmekte olduğu, Kira Sözleşmesi Damga Vergileri tahakkuk ve ödemelerinin yapılmış oldukları, Sözleşmeye konu Kira Bedellerine ilişkin düzenlenen Faturalara ilişkin BA/BS Formu bildirimlerinin Vergi Dairelerine yapılmış bulundukları, ... plakalı aracın ihbar olunan ... Turizm tarafından dava dışı ihbar olunan ... Oto-... firmasına 18.05.2015 tarihi itibarıyla teslim edilmiş olduğu, kazanın 29/06/2016 tarihinde meydana geldiği ve davalı şirketin aracı Uzun Dönem Kira Sözleşmesi ile ihbar olunan ...'e kiralaması nedeniyle artık araç üzerinde fiili hakimiyetinin kalmadığının anlaşıldığı, dolayısıyla araç üzerinden işletenlik sıfatının devam etmeyeceği, aracın nihayetinde Uzun Dönem Kiralama Sözleşmesi ile ...
 
@@ -84,6 +90,8 @@ Sözleşme ve yasa gereği sigorta ettirenine karşı defi hakkı bulunan sigort
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin asıl ve birleşen davaya ilişkin kararına yönelik olarak, asıl ve birleşen davanın davacısının vekilinin istinaf başvurusunun kabulüne (HMK.m.353/1-b/2)a/İstinaf karar ve ilam harcının talebi halinde istinaf edene iadesine, b/İstinaf aşamasında ki diğer diğer giderlerin ise takdiren istinaf eden üzerinde bırakılmasına, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, 2/ İstanbul Anadolu 8.Asliye Ticaret Mahkemesi'nin 28/03/2023 tarih ve 2021/396 esas 2023/246 karar sayılı kararının HMK'nın 353/1-b/2 madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2023/2306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984486500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -118,6 +126,8 @@ Sürücünün ehliyetsiz olması veya yeterli ehliyete sahip olmaması sürüş 
 
 ## İstanbul BAM 8. HD 2023/1568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946055100)
+
 Meydana gelen kazada bedeni bir hasar meydana gelmediği, davalı sigortalı tarafından tedavi ve yardım amaçlı sağlık kuruluşuna yapılan bir başvuru bulunmadığı, poliçe genel şartları gereğince sigortalıya rücu etme hakları doğmasına rağmen davanın reddine karar verilmesinin hatalı olduğu, yeni dönem sigorta poliçe şartları gereğince, olay yeri terk dışında sürücünün ehliyetsiz olduğu veya alkollü olduğuna ilişkin ispat yükümlülüklerinin bulunmadığının mahkemece gözardı edildiği, aksine olay yerinin terkine ilişkin haklı sebep gösterme ve bunu ispat yükünün davalı sigortalıya ait olduğu, olay yerini haklı bir sebep olmaksızın terk etmiş olan sürücünün bu eyleminin açıkça ehliyetsizliği veya alkollü bulunma gibi tespitleri imkansızlaştırma çabası olduğu halde ispat yükünün sigorta şirketine yükletilmesinin hatalı olduğu, hususlarına ilişkindir. Dava, dava dışı üçüncü kişilere ödeme yapan davacı ZMMS poliçesini düzenleyen sigorta şirketi tarafından, ödediği tazminatın rücuen tahsili için sigortalısı davalı hakkında başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 Öncelikle belirtilmelidir ki, görülmekte olan davada taraflar arasındaki uyuşmazlık, ZMM sigortalı araç sürücüsünün kazadan sonra olay yerini terk etmesinin haklı sebebe dayanıp dayanmadığı ve kaza yerinin terki nedeniyle kazada oluşan hasarın poliçe teminatı kapsamında olup olmadığı noktasında toplanmaktadır. Bilindiği üzere sigortacı, 2918 sayılı Karayolları Trafik Kanunu'nun 95/2.maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın B-4.maddesi uyarınca; tazminat yükümlüğünün azaltılmasına ve kaldırılmasına ilişkin halleri 3.kişilere karşı ileri süremeyeceğinden, zarar görene ödeme yaptıktan sonra sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre tazminatın kaldırılmasını ve indirilmesini sağlayabileceği oranda kendi sigorta ettirenine rücu edebilecektir.
 
@@ -126,6 +136,8 @@ Meydana gelen kazada bedeni bir hasar meydana gelmediği, davalı sigortalı tar
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına yönelik olarak davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/1538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979630500)
 
 Dava, zorunlu trafik sigortacısı tarafından zarar gören dava dışı üçüncü kişilere ödenen tazminatın ehliyetsizlik ve alkollü araç kullanımı nedeniyle sigortalısından rücuen tahsili amacıyla yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -140,6 +152,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2023/838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892724700)
+
 Olay tarihinde yürürlükte bulunan KSGŞ'nin A.5.10.maddesinde "zorunlu haller (tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma vb.) hariç olmaz üzere bu maddenin 5.4 ve 5.5 nolu bentlerdeki ihlaller nedeniyle sürücüsünün kimliğinin tespit edilmesini engellemek için kaza yerinden ayrılma" denilmek suretiyle, maddede ifade olunan haller ile benzer haller dışında olay yerini terkin, zararın teminat dışı olmasına yol açacağı kabul edilmiştir.
 Yukarıda açıklanan tüm bu düzenlemeler gereği, kural olarak zararın teminat dışı olduğunu ispat yükü davalı sigortacıda bulunmakta ise de; somut olayın özelliklerine göre tek taraflı trafik kazasının 05/01/2015 tarihinde saat 4 sularında meydana geldiği, araç sürücüsü olduğu belirtilen, ...'in kaza neticesinde yaralanmadığı, sadece hasarın kendisini korkuttuğu ve havanın da soğuk olması nedeniyle evine gittiğini açıkladığı, durumdan ertesi gün polisin ve sigorta şirketinin haberdar edildiğini bildirdiği ancak...'in kazadan çok sonra kan tetkiki için Afyon Devlet Hastanesi'ne 05/01/2015 gün saat 13.40'ta başvuruda bulunduğu, trafik polislerince düzenlenen tutanağa göre aracın orta refüj üzerinde olduğu, araç sürücüsünün olay yerinde bulunmadığı ve aracın kapılarının da kilitli olduğu gözetildiğinde, haklı sebeple olay yerini terkin ötesine geçen bir durum bulunduğu ve sürücünün kaza anında alkollü ve ehliyetsiz olmadığının ispat yükünün sigortalıya geçtiğini kabul etmek gerekmektedir.
 
@@ -148,6 +162,8 @@ Yukarıda açıklanan tüm bu düzenlemeler gereği, kural olarak zararın temin
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909370500)
 
 Dava, trafik sigortası bulunmayan aracın sebebiyet verdiği trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik tazminatıyla birlikte bakıcı gideri istemine ilişkindir.
 
@@ -161,6 +177,8 @@ Son olarak, Hukuk Muhakemeleri Kanunu'nun 357. maddesi gereğince, bölge adliye
 KARAR: Yukarıda açıklanan gerekçe ile; 1-Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi uyarınca davalı Güvence Hesabı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/784 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907396100)
 
 Dava, trafik kazasından kaynaklanan manevi tazminat istemine ilişkindir.
 

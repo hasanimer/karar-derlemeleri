@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 3. HD 2025/862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142635200)
+
 Davacı vekili dava dilekçesinde; davacının 01.02.2021 tarihinde Sakarya ili Hendek ilçesinde meydana gelen trafik kazası nedeniyle daimi sakat kaldığını, kaza tespit tutanağında ... plakalı araç sürücüsü davalı ...'ın KTK 53/1-b maddesini ihlal etmesi nedeniyle kusurlu bulunduğunu, ek olarak olay akabinde Hendek Cumhuriyet Başsavcılığı tarafından açılan soruşturma kapsamında alınan kusur raporunda davacının kusursuz, davalı ...'ın asli kusurlu bulunduğunu, müvekkilinin, meydana gelen kaza neticesinde doğan maddi tazminat alacağını tahsil etmek amacıyla kazaya neden olan aracın trafik sigorta poliçesini tanzim eden Allianz Sigorta AŞ’ye başvurduğunu, sigorta şirketinin hiçbir ödeme yapmadığını, maddi tazminat alacağını müzakere etmek, tahsil etmek ve dava şartını tamamlamak amacıyla başvurulan arabuluculuk görüşmeleri neticesinde de olumlu bir sonuç alınamadığını ve anlaşamama tutanağı düzenlenmediğini, kaza neticesinde 23.12.2021 tarihli Yenikent Devlet Hastanesi Kurul Raporunda müvekkilinni %20 oranında vücut fonksiyon kaybı (engel) olduğunun tespit edildiğini, davalılar sürücü ve işleten ile ZMM sigorta şirketinin müvekkiline karşı müştereken ve müteselsilen sorumlu olduklarını
 belirterek, 300-TL maddi tazminatın kaza tarihinden itibaren işletilecek avans faizili ile tüm davalılardan ( HMK md 107 çerçevesinde arttırılacaktır), 100.000 TL manevi tazminatın sigorta şirketi dışndaki davalılardan kaza tarihinden itibaren işletilecek yasal faizi ile alınmasına karar verilmesini talep etmiştir.
 
@@ -35,6 +37,8 @@ Davaya konu, 01.02.2021 tarihinde meydana gelen birden fazla aracın karışmı�
 
 ## Erzurum BAM 3. HD 2025/836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156090200)
+
 Davalı cevap dilekçesinde özetle; davacı tarafların taleplerinin zamanaşımına uğradığını, açılan davanın haksız olduğunu, davacıların yapmış olduğu haksız ve sebepsiz zenginleşmeye yol açacak nitelikteki talebin esastan reddini, yargılama masrafları ve vekalet ücretlerinin davacılara yükletilmesini talep ettikleri anlaşılmıştır.
 
 …
@@ -42,6 +46,8 @@ Davalı cevap dilekçesinde özetle; davacı tarafların taleplerinin zamanaşı
 Dava; Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi bulunmayan aracın karıştığı trafik kazası sonucu meydana gelen ölüm nedeniyle ölenin desteğinden yoksun kalanların başlattığı icra takibine vaki itirazın iptali davasıdır.
 
 ## İstanbul BAM 9. HD 2025/803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146975100)
 
 Ağır Ceza Mahkemesi'nin 2017/247 E. -2020/156 K. sayılı dosyasında mevcut 21/07/2017 tarihli Adli Tıp Kurumu Trafik İhtisas Dairesi raporu ile hasar dosyası getirtilerek değerlendirme yapılmış ise de davalı tarafın savunmaları ve sunduğu deliller incelenmeksizin karar verilmesi eksik incelemeye dayalı olmuştur.O halde mahkemece yapılması gereken, öncelikle kazaya karışan aracın tescil edildiği ülke olan Romanya tarafından Türkiye için verilmiş yeşil kart teminatı bulunup bulunmadığının tespiti ile yeşil kart teminatı bulunması halinde sigorta poliçesinin ve genel şartlarının tercümesi dosyada bulunmadığından tercümesi yaptırılarak dosyaya eklenmesi, poliçe kapsamında manevi tazminat klozu bulunup bulunmadığı incelenerek ve dosyaya ekli davalı tarafın sunduğu deliller ve tüm dosya kapsamı da değerlendirilerek yeşil kart manevi tazminatı kapsıyor ise soncuna göre karar verilmesi olmalıdır." gerekçesiyle kararın kaldırılmasına karar verilmiştir.İlk Derece Mahkemesince; Dairemiz kararı doğrultusunda ;
 Sigorta poliçesinin tercümesi yaptırılmamış ise de, Türkiye Motorlu Taşıt Bürosuna yazılan yazıya verilen cevaba göre yargılama konusu olan ve 23.05.2016 tarihinde ... plakalı araçla gerçekleşen kaza ile ilgili ... numaralı hasar dosyası oluşturulduğu, Türkiye Motorlu Taşıt Bürosunun geçerli yeşil kartı bulunan yabancı plakalı araçların ülkemizde kusuruyla bir kazaya sebebiyet vermeleri halinde yurt dışındaki yabancı sigortacı adına devreye girerek, oluşan üçüncü şahıs zararlarını Türkiye'de geçerli olan zorunlu sorumluluk sigortası kapsamında değerlendirmekle görevli olduğu, ... plakalı aracın kaza tarihini kapsayan bir yeşilkart sigortasının bulunduğu anlaşılmıştır. Karayolları Trafik Kanunu’nun 91. maddesi ile ülkemizin de üyesi bulunduğu Avrupa Konseyi mensuplarının 20 Nisan 1959 tarihinde Strazburg şehrinde imzaladıkları “Beynelminel Mecburi Mesuliyet Sigortası İhdası” ile igili anlaşma hükümleri uyarınca, yabancı plakalı motorlu araçların, şayet milletlerarası geçerli olup Türkiye’de de kabul edilen sigortaları varsa, bunların sigorta yaptırmalarına gerek olmaksızın araçlarının neden olacağı zararlar, zorunlu trafik sigorta güvencesinde olacaktır.
@@ -56,6 +62,8 @@ Mahkemece ... plakalı aracın yeşil kart sigortasının bulunduğu, poliçenin
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacılar vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2025/769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162162700)
 
 Davacı vekili dava dilekçesinde özetle; davalı şirket bünyesinde ZMMS poliçesi ile sigortalı, ...'nun sürücüsü bulunduğu... plakalı aracın müvekkiline çarpması sonucu müvekkilinin yaralandığını ve bu yaralanma neticesinde müvekkilinin malul kaldığını, bu kazada savcılık soruşturması başlatıldığını, davalı tarafın suçlu bulunarak cezalandırıldığını, müvekkilinin yaşı itibariyle emekli olduğunu ve bu olaydan dolayı çalışamadığını, müvekkilinin iş gücü kaybından dolayı sigorta şirketine müracaat ettiklerini, arabuluculuk için toplantı yapıldığını ancak anlaşma sağlamadığını, kaza sebebiyle müvekkilinin Erzurum ...
 
@@ -73,6 +81,8 @@ Dava; davalı ... şirketi tarafından Karayolları Motorlu Araçlar Zorunlu Mal
 
 ## İstanbul BAM 9. HD 2025/745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147838900)
+
 Türkiye Motorlu Taşıt Bürosunun görevleri arasında, üye sigortacılar tarafından düzenlenmiş yeşil kartı bulunan bir Türk plakalı aracın yeşil kart sistemine dahil diğer ülkelerde sebep olduğu zararları, üyelerinin katılımı ile kurulmuş olan Yeşil Kart Reasürans Havuzunun yöneticisi sıfatıyla, üyeleri adına gidermek yer almaktadır. Bir başka deyişle, yeşil kart poliçesi o ülkede düzenlenmiş zorunlu mali sorumluluk sigorta poliçesi gibi kabul edilecektir. Buna göre yeşil kart sigortası anlaşmaya dahil birbirlerine seyahat edilecek yabancı ülkelerin zorunlu mali sorumluluk sigortalarını bir araya getiren üniform ve beynelminel bir sigorta poliçesi olarak tanımlanmaktadır.Ülkemizin de üyesi bulunduğu Avrupa Konseyi mensuplarının 20 Nisan 1959 tarihinde imzaladıkları “Beynelmilel Mecburi Mesuliyet Sigortasına Dair Avrupa Sözleşmesi” gereğince ülkemizde de tüzel kişiliğe haiz Türkiye Sigorta ve Reasürans Şirketleri Birliği Motorlu Taşıt Bürosu kurulmuş olup, Yeşil Kart sistemi uygulanmaya başlamıştır.Yargıtay 17. Hukuk Dairesinin 2019/2587E. ve 2020/2024 K. sayılı ilamında ;
 "...Türkiye Motorlu Taşıt Bürosunun Çalışma Usul Ve Esasları Hakkında Yönetmeliğinin 5.maddesinde “Büro motorlu araçların işletilmesi nedeniyle tabi olunan mali sorumluluğu karşılamak üzere yurtdışında geçerli sigorta belgelerinin basım, denetim ve düzenlenmesi ile bu sigorta belgeleri kapsamında motorlu araçların sebep olduğu hasarların ödenmesini ve motorlu araçların işletilmesi nedeniyle tabi olunan mali sorumluluğu karşılamak üzere yurtdışında düzenlenen ve ilgili mevzuat uyarınca ülkemizde geçerli bulunan sigorta sözleşmeleri kapsamında bu araçların sebep olduğu hasarların tedvir ve tasfiyesini temin eder.” hükmüne yer verilmiştir. ..Somut olayda, Türkiye Motorlu Taşıt Bürosuna üye sigorta şirketlerinden davalı ... Sigorta A.Ş tarafından uluslararası Yeşil Kart poliçesi temin edilmiş bulunan araç davacıların destekleri olan sürücü ...'in idaresinde iken İtalya'da meydana gelen tek taraflı trafik kazasında sürücü ... vefat etmiştir.
 
@@ -81,6 +91,8 @@ Bu durumda yukarıdaki açıklamalara göre davanın husumetten reddi gerekirken
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/730 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145491700)
 
 Asliye Ticaret Mahkemesi karar tarihinden veya kesinleşme tarihinden itibaren başlaması gerektiği, dolayısıyla yerel mahkemece verilen kararın yerinde olmadığı, kaldırılması gerektiği ve davaların ayrı ayrı kabulüne karar verilmesi gerektiği hususlarına yöneliktir.Dava, davacı sigorta şirketine trafik sigortalı aracın neden olduğu trafik kazası sonucu davalıya davacı tarafından ödenen tazminatın sebepsiz zenginleşme nedeni ile tahsili istemine ilişkindir.Dosyadaki bilgi ve belgelere göre, trafik kazasına bağlı yaralanması nedeniyle davalının davacı sigorta şirketine ZMMS kapsamında başvuruda bulunduğu, başvuru gereğince davacı sigorta şirketi tarafından; İstanbul Şişli Etfal Eğitim ve Araştırma Hastanesinde alınan % 88 özürlülüğü gösterir rapora istinaden asıl dosya davalısı ...'ya 28/11/2013 tarihinde 26.678.00 TL, birleşen dosya davalısı temlik alacaklısı ... Şirketi'ne 22/11/2013 tarihinde 6.669.00 ödeme bulunulduğu, akabinde davalı tarafından ödeme yetersiz bulunarak başka bir dava açıldığı, İstanbul 5.
 
@@ -106,6 +118,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Ankara BAM 35. HD 2025/542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140603400)
+
 Davacılar vekili dava dilekçesinde;
 04.12.2017 tarihinde davalı sigorta şirketi tarafından sigortalanan araç ile davacılardan ...’nın sevk ve idaresindeki aracın çarpışması sonucu meydana gelen trafik kazasında her iki davacının yaralandığını, davacılardan ...’nın kazaya karışan araçta yolcu olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla her iki davacı için ayrı ayrı olmak üzere 25,00-TL geçici işgöremezlik tazminatı, 25,00-TL kalıcı işgöremezlik tazminatı olmak üzere toplam 100,00.-TL tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, açıklama dilekçesi ile davacı ... yönünden, 20,00 TL sürekli maluliyete ilişkin iş göremezlik tazminatı, 10,00 TL geçici maluliyete ilişkin iş göremezlik tazminatı, 20,00 TL bakıcı gideri talepleri olduğunu, davacı ... yönünden, 20,00 TL sürekli maluliyete ilişkin iş göremezlik tazminatı, 10,00 TL geçici maluliyete ilişkin iş göremezlik tazminatı, 20,00 TL bakıcı gideri talepleri olduğunu belirtmiş, 17/06/2021 tarihli talep artırım dilekçesi ile davacı ... için sürekli işgöremezlik tazminatı talebini 329.975,00 TL olarak artırmış, bakıcı gideri talepleri olmadığını belirtmiş, davacı ... için
 sürekli iş göremezlik tazminatı talebini 45.426,13 TL olarak artırmış, bakıcı gideri talebi olmadığını belirtmiş, Fethiye 7.
@@ -125,6 +139,8 @@ Sigorta A.Ş'ye ZMMS poliçesi ile sigortalı otomobilin dava dışı sürücüs
 
 ## Adana BAM 3. HD 2025/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120096000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın kabulü ile, 11.309,85-TL kalıcı iş göremezlik tazminatının, 3.022,57-TL geçici iş göremezlik tazminatının 25.07.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 
 …
@@ -143,6 +159,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince E
 
 ## Diyarbakır BAM 10. HD 2025/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116361800)
+
 Davacı vekili dava dilekçesinde özetle; 26.04.2024 tarihinde davalı .... Sigorta A.Ş. Tarafından ZMMS sigorta poliçesi düzenlenen ve davalı ....
 
 …
@@ -157,6 +175,8 @@ Davanın müstakilen diğer davalılar olan, .... plakalı minibüsün sürücü
 1-)Davacı vekilinin İlk Derece Mahkemesinin yukarıda anılan kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2025/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147175200)
 
 Davalı ... vekili cevap dilekçesinde özetle; davanın ... A.Ş. ne ihbarına, maddi zarar taleplerinin davacı tarafça verilen kesin süre içerisinde açıklanmaması halinde davanın usulden reddine, KTK.6704/5 sayılı Kanun ile değişik 97.maddesi uyarınca dava şartı yokluğundan davanın reddine, K.T.K.nun 98.maddesi uyarınca husumet yokluğu nedeniyle davanın reddine, mahkemenin aksi kanaatte olması halinde davanın reddine, yargılama giderleri ile vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
@@ -176,6 +196,8 @@ Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi taz
 Somut olayda uyuşmazlık, haksız fiilden kaynaklanmaktadır. Haksız fiil faili ile onun eylemlerinden sorumlu olan işleten, ihtar ve ihbara gerek olmaksızın, zararın doğduğu anda, başka bir anlatımla haksız fiil tarihinden itibaren zararın tamamı için temerrüde düşmüş sayılır. 2918 sayılı KTK.nun 98/1, 99/1. maddeleri ile Zorunlu Mali Sorumluluk Sigorta Poliçesi Genel Şartları\`nın B.2-b.maddesi uyarınca rizikonun, bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş günü içinde sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır. Davadan önce yapılmış bir başvurunun bulunmadığı halde ise, davalı sigortacı için dava tarihi temerrüt tarihi olacaktır. Davacı vekili dava dilekçesinde ve ıslah dilekçesinde tüm davalılar yönünden kaza tarihinden itibaren ticari faiz isteğinde bulunmuştur. Dosya kapsamından, dava tarihinden önce davalı sigorta şirketine başvuru yapılmadığı görülmektedir. Bu durumda, mahkemece alacağın tamamı için, davalı işleten yönünden kaza tarihi, davalı sigorta şirketi yönünden ise dava tarihinden itibaren yasal faize hükmedilmesi doğru olup, taraflar vekillerinin faiz başlangıcına yönelik istinaf itirazları yersizdir.
 
 ## Ankara BAM 26. HD 2025/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133218800)
 
 Davacı vekili, 12.08.2016 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç ile davacının eşinin idaresinde olup davacının yolcu olarak bulunduğu ... aracın çarpışması sonucunda meydana gelen kazada davacının ağır şekilde yaralandığını, kazaya karışan her iki aracın da kusurlu olup müteselsil sorumluluk esasına göre yolcu olan davacının tüm zararlarını davalı sigorta şirketinden talep ettiklerini, sağlık kurulu raporunda davacının iş gücü kaybının %24 olarak belirlendiğini, daha fazla efor sarfetmesi gerekeceğini, davalı sigorta şirketine başvuru yapıldığını ancak ödeme yapılmadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca açıldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, trafik kazasında yaralanan davacının tüm zararının belirlenmesine, toplanacak delillere göre tazminat hesabı yapılarak olay tarihindeki poliçe limitini aşmamak üzere ve müteselsil sorumluluk esasına göre sigortaya başvuru tarihinden itibaren faizi ile davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında dava dilekçesinde talep edilen 1.000,00 TL tazminatın 100,00 TL’lik kısmının tedavi gideri, 900,00 TL’lik kısmının
 sürekli iş göremezlik tazminatı talebine ilişkin olduğunu belirtmiştir.
@@ -198,6 +220,8 @@ Türk Borçlar kanunun müteselsil borçluluk ve dış ilişki de borçluların 
 Davacı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128484600)
 
 İstinaf nedenleri; ...'nın sorumluluğunun poliçedeki teminat limiti ve kusur oranı ile sınırlı olduğu, kaza tarihi itibariyle teminat limitinin 310.000,00-TL olduğu, Genel Şartlar sonrası bakıcı gideri ve maluliyet tazminatının tek teminat olduğu ve müvekkil kurum tarafından maluliyet tazminatı olarak ferileriyle birlikte davacı tarafa ödendiği, bakıcı gideri tazminatından müvekkili kurumun sorumluluğunun bulunmadığı, sorumluluğun SGK'ya ait olduğu, bakıcı gideri tazminatının brüt ücret üzerinden hesaplanması için bakıcı tutulduğunun ve SGK priminin yatırıldığının belgelenmesi gerektiği, eldeki dosyada bakıcı tutulduğu ve SGK priminin yatırıldığının belgelendirilmediği; SGK tarafından davacıya ödenmiş veya ödenecek rücuya tabi tazminat miktarının tespit edilerek müvekkil kurum tarafından ödenecek tazminattan düşülmesi gerekirken bunun yapılmamış olmasının hatalı olduğu; temerrüt tarihinin hatalı belirlendiği ve yasal faiz oranına hükmedilmesi gerektiği, hususlarına ilişkindir. Dava, trafik kazasına bağlı cismani zarar nedeniyle bakıcı gideri tazminat istemine ilişkindir.
 Zorunlu Mali Mesuliyet Sigorta Poliçesi Genel Şartları A.1 maddesinde “Sigortacı, poliçede tanımlanan motorlu aracın işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olmasından dolayı, 2918 sayılı Karayolları Trafik Kanunu'na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder” şeklinde düzenlenmiştir.

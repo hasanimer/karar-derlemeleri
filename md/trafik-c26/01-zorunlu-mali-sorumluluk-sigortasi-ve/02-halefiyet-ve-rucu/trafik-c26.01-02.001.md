@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163428800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 22.08.2010 tarihinde evinin önünde yaya olarak bulunduğu sırada dava dışı sürücü ...'ın sevk ve idaresindeki yabancı plakalı aracın çarpması neticesinde yaralandığını, kazanın dava dışı sürücünün kusuruyla gerçekleştiğini, aracın kaza tarihi itibariyle geçerli Uluslararası Motorlu Taşıt Sigorta Kartı (Yeşil Kart) bulunmadığından Güvence Hesabının sorumlu olduğunu ancak başvuruya rağmen ödeme yapılmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla geçici ve kalıcı iş göremezlik ve bakıcı gideri tazminatı olmak üzere 4.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faiziyle davalıdan tahsiline karar verilmesini talep etmiş, talebini 167.425,65 TL olarak artırmıştır.
 
 …
@@ -50,6 +52,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759683300)
+
 Davacı vekili dava dilekçesinde; müvekkili şirkete kasko sigortalı araca davalının işleteni olduğu aracın tam kusurlu olarak arkadan çarpıp kaçtığını, sigortalısına ödenen hasar bedelinin tahsili amacıyla başlatılan takibe de davalı tarafça itiraz edildiğini ileri sürerek takibe vaki itirazın iptali ile davalının icra inkâr tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -70,6 +74,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759678600)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin dava dışı üçüncü kişi ...’nun geçirmiş olduğu trafik kazasındaki kusursuz sorumluluğu nedeniyle, ...'ye, "Harici Sulh, İbra, Feragat ve Alacak, Dava ve Dava Haklarının Temliki Sözleşmesi" ile 10.000TL ödeme yaptığını, ...’nun bu sözleşme ve ödemeden önce müvekkili şirket aleyhine, Antalya 2. Asliye Hukuk Mahkemesinin 1999/983 E. sayılı dosyasında ve bu dosya ile birleşen Antalya Asliye 4.
 
 …
@@ -81,6 +87,8 @@ Davalı ...Ş. vekili cevap dilekçesinde; dava dışı ... tarafından müvekki
 Bahsi geçen düzenlemelerden de anlaşılacağı üzere; kural olarak haksız fiil sonucu oluşan zarardan aynı ya da farklı sebeplerle sorumlu olan müteselsil sorumlulardan birinin, ödediği bedel oranında alacaklının haklarına halef olur ve diğer müteselsil sorumlulara rücu isteminde bulunabilir. Zira, haksız fiil sonucu zarar görene karşı zarar görenin işvereni, sürücüsü, trafik sigortacısı gibi farklı sebeplerle sorumlu olanlar arasındaki ilişkide müteselsil sorumluluk hükümleri uygulanacaktır. Zarardan müteselsil sorumlu olanlar arasındaki içe rücu imkânı ile rücunun sırası ise 51. maddenin 2. fıkrasında yer almaktadır.
 
 ## Yargıtay HGK 2020/494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615702600)
 
 Davacı vekili 25.07.2008 harç tarihli dava dilekçesinde; davalının maliki (ve sigorta ettireni) olduğu aracı ehliyetsiz olarak sevk ve idare eden dava dışı ...’ün 20.09.2004 tarihinde yaya ...’a çarparak onun ölümüne neden olduğunu, kazanın ehliyetsiz sürücünün tam kusurundan kaynaklandığını, müvekkili şirketçe ölenin mirasçılarına ödenen 33.320,00TL’nin rücu amacıyla sürücü ve araç sahibi davalı aleyhine açılan Ankara 5. Asliye Hukuk Mahkemesinin 2006/309 E. sayılı dava dosyasının yargılaması sırasında, aracın davalı ... tarafından...’a satılıp devredildiğinin öğrenilmesi üzerine, ... aleyhine Ankara 11.
 
@@ -108,6 +116,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2011/557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77242400)
+
 Davalı Y...Nakliyat Turizm İnşaat Sanayi Limited Şirketi vekili, 2918 sayılı KTK'nun karayolunda uygulanacağını, olayın meydana geldiği mahallin karayolu olmadığını bu nedenle genel hükümlerin uygulanamayacağını, haksız fiil hükümleri gereğince 1 yıllık zamanaşımı süresinin dolduğunu, kusuru, hasarı kabul etmediğini belirterek davanın B...Sigorta A.Ş.'ne ihbarını ve davanın reddini savunmuştur.
 
 Mahkemece, zamanaşımı definin kabulü ile BK. 60. maddesi gereğince davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
@@ -124,6 +134,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay HGK 2008/275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76703800)
+
 Davanın yasal dayanağı olan 1479 sayılı Kanunun 63. maddesi kapsamında rücu edilecek kişilerin sorumlulukları, üçüncü bir kimsenin suç sayılır hareketi ile kanunda belirtilen sosyal sigorta yardımlarının yapılmasını gerektiren bir halin doğması ve sigortalı veya hak sahiplerine bu yardımların yapılması koşuluna bağlanmıştır.Maddenin ikinci fıkrasında yer alan “araç sahiplerine” ibaresi, Anayasa Mahkemesinin 27.03.2002 tarih ve 2001/343 Esas ile 2002/41 Karar sayılı kararı ile iptal edilmiş ve iptal kararı 13.11.2002 tarihinde Resmi Gazetede yayımlanarak yürürlüğe girmiş olup, buna göre, araç malikinin sorumluluğu, “araç sahibi“ sıfatından kaynaklanan kusursuz sorumluluğu ile değil, anılan maddede yer alan “diğer sorumlular” kavramı kapsamında ve 2918 sayılı Kanunun 85 ile 3. maddesi hükmünde öngörülen tanım çerçevesinde “işleten” sıfatını haiz bulunması dikkate alınarak saptanacaktır.
 
 2918 sayılı Kanun kapsamında şeklî ölçüye göre işleten, satışa esas olan tescil belgesinde (m.19), aracın teknik muayene ve trafiğe çıkmasının temelini oluşturan trafik belgesinde (m.21), sigorta poliçesi (m.91) ve vergi kaydında adı yazılı olan kişidir. Maddi ölçüde ise araçtan ekonomik olarak yararlanmak ve araç üzerinde fiili hakimiyet esastır. 2918 sayılı Kanun, bu temel olgu üzerine oturmuştur.Trafik sicilinde adına kayıtlı bulunan aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere kullanıyor ve araçtan ekonomik çıkar sağlıyorsa, bir başka anlatımla araç üzerindeki fiili hakimiyet ile aracı, tehlikesi kendisine ait olmak üzere kendi nam ve hesabına işletiyor ise bu kişi hem şeklî, hem de maddi anlamda işletendir. Burada maliklik sıfatı ile işletenlik sıfatı aynı kişide birleşmiş olur.Anılan kanunun 85. maddesi “Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına sebep olursa motorlu aracın işleteni bu zarardan sorumlu olur.İşleten aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur.” düzenlemesini içermektedir.
@@ -133,6 +145,8 @@ Davanın yasal dayanağı olan 1479 sayılı Kanunun 63. maddesi kapsamında rü
 SONUÇ: Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay 10. HD 2026/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204709600)
 
 Davalı ... Araç Kiralama ...
 
@@ -150,6 +164,8 @@ Hukuk Dairesi E. 2013/12458 K. 2013/14561 hükmünce: "Gerekli belgeler ibraz ed
 Davacılar vekili ile davalı ... Ltd. Şti. vekilinin davacılar yararına hükmedilen maddi tazminat alacağı yönünden yerinde görülmeyen tüm temyiz itirazlarının reddiyle 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2025/13811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184104300)
 
 Davacı vekili dava dilekçesinde, 04.03.2021 tarihinde meydana gelen kaza sırasında, polis memuru olan davacıya, uygulama sırasında dur ihtarına uymayan ve Zorunlu Mali Sorumluluk Sigortası (ZMSS) bulunmayan motosikletin çarpması nedeniyle meydana gelen kazada davacının yaralandığını ve malul kaldığını açıklayıp fazlaya dair hakları saklı kalmak kaydı ile 50.000,00 TL sürekli iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -169,6 +185,8 @@ Değerlendirme bölümünde açıklanan sebeple temyiz olunan davacı vekilinin 
 
 ## Yargıtay 4. HD 2025/13640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196010700)
+
 Davalı vekili cevap dilekçesinde; davanın zamanaşımına uğradığını, müvekkilinin kusuru bulunmadığını, icra takibine konu olan borcun dayanağı Samsun Asliye Ticaret Mahkemesinin 2016/332 E., 2021/221 K. sayılı ilamındaki davalılar için verilen karar incelendiğinde hükmedilen tazminattan davalıların müştereken ve müteselsilen sorumlu tutulmasına karar verildiğini, ancak davacı tarafın kötü niyetli şekilde müvekkilinden borcun tümünü rücu etmek istediğini, müvekkilinin bu borçtan sorumlu olduğu düşünülse bile açılan davanın tüm borcun müvekkilinden tahsili istemi ile açılmış bir dava olup müteselsil sorumluluk hükümleri gereğince müvekkilinin tüm borçtan sorumluluğunun bulunmadığını, 6098 sayılı Türk Borçlar Kanunu'nda yer alan müteselsil sorumluluğu düzenleyen maddeler gereğince rücu hakkından yararlanan müteselsil borçlunun, diğer borçlulara ifa ettiği kısmın tamamı için değil, her bir borçluya düşen kendi hissesi oranında başvurabileceğini, borçlulardan birinden alınamayan miktarı, diğer borçluların eşit olarak üstlenmekle yükümlü olduklarını, bu düzenlemedeki eşit olarak üstlenmenin müteselsil sorumlulukta “payları oranında üstlenmek” olarak anlaşılması gerektiğini, ayrıca
 müvekkiline açılan icra takibinde borcun dayanağı olan Samsun Asliye Ticaret Mahkemesinin 2016/332 E., 2021/221 K. sayılı ilamında diğer davalı olan ... üzerine Samsun İcra Müdürlüğü’nün 2022/28632 Esas sayılı dosyasında davacı tarafından araç haczi konulduğunu, davacının borcunun bu şekilde tahsil etmesinin mümkün olduğunu, bu hal mevcutken müvekkilinin tüm borçtan sorumlu tutulmasının hakkaniyetli olmayacağını belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -178,6 +196,8 @@ müvekkiline açılan icra takibinde borcun dayanağı olan Samsun Asliye Ticare
 Asliye Hukuk Mahkemesinin 16.04.2024 tarihli ve 2023/558 Esas, 2024/206 Karar sayılı ilamı ile; davacı ... tarafından ilamlı icra takibi dosyasına ödenen miktarın her üç borçluya eşit olarak dağıtılması gerektiği, buna göre toplam miktarın 3'e bölünmesi suretiyle 8.582,23 TL asıl alacak ve 248,88 TL işlemiş faizi olmak üzere toplam 8.831,11 TL üzerinden davanın kabul edilmesi gerektiği gerekçesiyle davalı ...'ın icra dosyasına yaptığı itirazın kısmen iptali ile takibin ... yönünden 8.582,23 TL asıl alacak ve 248,88 TL işlemiş faizi olmak üzere toplam 8.831,11 TL üzerinden devamına, fazlaya dair talebin reddine karar verildiği, verilen kararın yukarıda açıklandığı üzere doğru olmadığı, bu nedenle davalı ...'ın davaya konu olaydaki kusur oranının tespitine yer olmadığı kanaatine varılmıştır.
 
 ## Yargıtay 4. HD 2025/8062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166866300)
 
 Davalı vekili cevap dilekçesinde; ceza mahkemesinde beraat kararı verildiğini, kazada davalının kusurunun olmadığını davanın reddi gerektiğini savunmuştur.
 
@@ -191,9 +211,13 @@ Yukarıda açıklanan sebeplerle; davacı vekilinin temyiz itirazlarının kabul
 
 ## Yargıtay 11. HD 2025/5091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173508000)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; davacı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu meydana gelen ölüm nedeniyle 3. kişilere yapılan ödemenin rücuen tahsili istemine ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 4. HD 2024/3944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061570800)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -219,6 +243,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 10. HD 2024/3558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031790500)
+
 Davacı vekili, davalılardan ... ile ...'nın mirasçıları olan ...'nın kullandığı davacıya ait ... plakalı araç ile yaptığı trafik kazası sonucu ölümüne neden olan olayın, iş kazası olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -236,6 +262,8 @@ konusu olayın 5510 sayılı Kanun'un 13 üncü maddesi kapsamında iş kazası 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/1179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105762600)
 
 Zarara sebebiyet veren sürücü, işleten ve trafik sigortacısı, 818 sayılı BK.'nun 50 ve 51. maddeleri (6098 sayılı TBK. madde 42 ve 43) gereğince maddi zarardan müteselsilen sorumludur. Müteselsil sorumlulukta, kural olarak borçlulardan her biri, 818 sayılı BK.'nun 141 ve 142 nci maddelerine (6098 sayılı TBK. madde 120 ve 121) göre, borcun tamamından sorumludur. Nitekim, 2918 sayılı KTK.nun 88/1 maddesinde müteselsil sorumluluk öngörülmüştür. Borçlar Kanunu'nun, müteselsil sorumlulukta borçluların iç ilişkilerini düzenleyen hükümleri gereğince, müteselsil borçlulardan biri alacaklıya borcu ödediği takdirde, diğer müteselsil borçlulara rücu hakkı bulunmaktadır. Diğerlerine rücu hakkına sahip olan borçlulardan her biri, ifa ettiği miktar oranında alacaklının haklarına halef olur. Alacaklı diğerlerinin zararına olarak borçlulardan birinin durumunu iyileştirirse, bunun sonuçlarına katlanır. 818 sayılı BK.'nun 145 inci maddesine (6098 sayılı TBK. madde 166) göre, davalı ... şirketinin limiti kadar, diğer borçlu işletenin de borçtan kurtulduğunun kabulü gerekir.
 

@@ -56,6 +56,8 @@ olduğunun, davalıya ait araç sürücüsünün kazada tam kusurlu olduğunun, 
 
 ## Adana BAM 3. HD 2026/735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197178600)
+
 Davalı ... tarafından cevap dilekçesi sunulmamıştır.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, maddi tazminat yönünden; davacı ...'nun maddi tazminat talebinin kabulü ile; destekten yoksun kalma tazminatı olarak toplam 894.326,71 TL'nin tamamından ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan ..., 232.356,58 TL'sinden ise ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan ... sorumlu olacak şekilde tahsilde tekerrür olunmaksızın alınarak davacıya verilmesine, davacı ...'nun maddi tazminat talebinin kabulü ile; destekten yoksun kalma tazminatı olarak toplam 543.570,81 TL'nin tamamından ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan ..., 138.208,43 TL'sinden ise ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan ... sorumlu olacak şekilde tahsilde tekerrür olunmaksızın alınarak davacıya verilmesine, davacı ...'nun manevi tazminat talebinin kısmen kabulü ile; 40.000,00 TL manevi tazminatın ... tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan ...'dan alınarak davacıya verilmesine, davacı ...'nun manevi tazminat talebinin kısmen kabulü ile;
@@ -96,6 +98,8 @@ HMK'nın 359/3 maddesi uyarınca; dosya kapsamındaki yazı, belge ve bilgilere,
 Ancak meydana gelen trafik kazasında davacının kaza nedeniyle zarar gören aracının ticari araç niteliğinde bulunması ve tarafların tacir olması da dikkate alınarak mahkemece hükmedilecek faiz oranının ticari faiz olmasına rağmen ilk derece mahkemesince davacının talebi haricinde yasal faize hükmedilmiş olması doğru görülmemiştir.
 
 ## İstanbul BAM 9. HD 2026/712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202995800)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -150,6 +154,8 @@ Davalılar vekillerinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereği
 
 ## Kayseri BAM 3. HD 2026/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201633300)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından başvuru şartı yerine tam olarak getirilmediğini, müvekkili kurum tarafından davacıya yapılan ödeme doğrultusunda müvekkili kurumun kaza nedeniyle sorumluluğu kalmadığını, davacı tarafından taleplerinin somutlaştırılması gerektiğini, kazanın oluşumunda kusur oranı tespit edilmesi gerektiğini, kaza nedeniyle davacı ...'in maluliyeti oluşup oluşmadığı ve oluşmuşsa bunun kaza nedeniyle olup olmadığının tespit edilmesi gerektiğini, sosyal güvenlik kurumu tarafından kaza nedeniyle davacıya maddi tazminata mahsuben ödeme yapılıp yapılmadığı hususunun sorulması gerektiğini, müvekkili kurumun sorumluluğu teminat limitleri dahilinde olduğunu, sorumluluğu aşar nitelikte karar verilmemesi gerektiğini, müvekkili kurumun temerrüdü dava tarihi itibariyle oluşmuş olup müvekkil kurum ticari şirket olmadığından yasal faize hükmedilmesi gerektiğini talep ve dava etmiştir.
 
 …
@@ -186,6 +192,8 @@ Dava, asıl ve birleşen dosyalarda trafik kazası sebebiyle iş göremezlik taz
 
 ## İstanbul BAM 40. HD 2026/453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206567700)
+
 Davacılar vekili dilekçesinde özetle; davacılardan ...'in oğlu, davacılar ... ve ...'in ise kardeşi olan müteveffa ...'in davalılardan ...AŞ'ye Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı ... plakalı otomobil ile Adıyaman İli, Besni İlçesi, ...
 
 …
@@ -202,6 +210,8 @@ Kabul ve uygulamaya göre yapılan incelemeye göre ise davalı ... AŞ'nin, dav
 
 ## İstanbul BAM 8. HD 2026/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197926700)
+
 …
 
 -Diğer davacılar ..., ... ve ... yönünden ise 1.000,00'er TL cenaze giderinin, Tüm davalılardan müteselsilen tahsiline, bu tahsilat yapılırken davalı sigortadan yapılacak tahsilatlarda 15/12/2017 tarihinden diğer davalılardan ise kaza tarihi olan 12/09/2017'den itibaren yasal faiz alınmasına, -Davacılar ...ve ...'in maddi tazminat yönünden fazlaya dair haklarının saklı tutulmasına, -Manevi tazminat talebinin kısmen kabulü ile, -Davacı eş ...için 20.000,00 TL'nin, -Diğer davacılar ..., ..., ... ve ... için ise ayrı ayrı 13.000,00'şer TL'nin kaza tarihi olan 12/09/2017'den itibaren işleyecek yasal faiziyle davalılar... ve...'dan alınarak bu davacılara verilmesine karar verilmiş, karara karşı davacılar vekili ile davalı... vekili tarafından; genel olarak kararın usul ve yasaya aykırı olduğu belirtilerek istinaf yasa yoluna başvurulmuştur.
@@ -214,6 +224,8 @@ Diğer bir anlatımla, bir davanın yargılaması sırasında taraflardan birini
 1/Davacı vekili ile davalı... vekilinin istinaf başvuruları gereğince yapılan inceleme sonucunda, gerekçe bölümünde açıklanan nedenle İstanbul Anadolu .... Asliye Ticaret Mahkemesi'nin 2018/.... Esas, 2021/... Karar sayılı ve .../12/2021 tarihli kararının HMK'nın 353/1-a/4 maddesi hükmü gereğince kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2026/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194809900)
 
 İstinaf nedenleri; mahkemece takdir edilen manevi tazminat miktarının müvekkillerinin kaza nedeniyle yaşadıkları acı ve elem karşısında düşük kaldığı, davalıların her ikisinini de şirket olduğu gözetildiğinde ve dava konusu kazanın da ticari taşıma faaliyet sırasında meydana geldiği gözetildiğinde mahkemece yasal faize hükmedilmesinin hatalı olduğu, avans faizine hükmedilmesi gerektiği, bu nedenlerle mahkemece verilen kararın kaldırılarak davanın talep doğrultusunda kabulüne karar verilmesi gerektiğine yöneliktir.Dava; trafik kazasından kaynaklanan cismani zarar sebebiyle manevi tazminat istemine ilişkindir.6098 sayılı Türk Borçlar Kanunu’nun 56/1. maddesine göre, hakimin olayın özelliklerini göz önünde tutarak manevi tazminat adı ile hak sahibi yararına takdir edeceği para tutarı, adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, malvarlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir.
 O halde, tazminatın sınırı onun amacına göre belirlenmelidir.Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerektiği kadar olmalıdır. 22/06/1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde, takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar açıkça gösterilmiştir.

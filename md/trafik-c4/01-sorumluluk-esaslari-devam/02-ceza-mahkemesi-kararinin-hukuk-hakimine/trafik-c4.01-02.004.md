@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202170700)
+
 Davacılar vekili dava dilekçesinde;
 21.04.2014 tarihinde davalı ... idaresinde bulunan, davalı ... adına kayıtlı ve davalı ... şirketinin zorunlu mali sorumluluk sigortacısı olduğu aracın yaya ...'e çarparak ölümüne neden olduğunu, araç sürücüsünün asli ve tam kusurlu olduğunu, davacıların müteveffanın anne, baba ve kardeşleri olduğunu, olay tarihinde 19 yaşında ve Cumhuriyet Üniversitesi Elektrik Elektronik Mühendisliği bölümü öğrencisi olan desteğin vefatı nedeniyle maddi ve manevi zarara uğradıklarını belirterek fazlaya ilişkin hakları saklı kalmak üzere davacı anne ... ve baba ... için ayrı ayrı 1.000,00 TL. destekten yoksun kalma tazminatı, 500,00 TL cenaze ve defin giderinin davalılardan müştereken ve müteselsilen tahsiline, müteveffanın annesi ... için 60.000,00 TL, babası ... için 40.000,00 TL, kardeşleri ..., ..., ... ve ... için ayrı ayrı 20.000,00 TL'den toplam 180.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte sigorta şirketi dışındaki davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, yargılama aşamasında davacı baba ... için 26.569,17 TL anne ... için 34.603,14 TL olarak ıslah etmiş, 18.11.2016 tarihli dilekçesi ile dava konusu
 kazaya neden olan aracın davalı ... adına kayıtlı ise de ...
@@ -41,6 +43,8 @@ Başkanlığında (Eski Trafik Fen Heyeti) görev yapmış bilirkişi heyetinden
 
 ## İstanbul BAM 9. HD 2026/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198763800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -56,6 +60,8 @@ Dava yaramalı trafik kazası nedeniyle sürekli ve geçici maluliyet tazminat i
 Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2026/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195753400)
 
 Bu hükme göre belirsiz alacak davasının alacak miktarının veya değerinin tam ve kesin olarak belirlenemediği ya da imkansız olduğu hallerde olanaklı olduğu anlaşılmaktadır.6100 sayılı HMK’nın kısmi davayı düzenleyen 109. maddesine göre, talep konusunun niteliği itibarıyla bölünebilir olduğu durumlarda, sadece bir kısmı da dava yoluyla ileri sürülebilir.Somut olayda, dava yaralanmalı trafik kazası nedeniyle maddi ve manevi tazminat istemine dayanmaktadır. Maddi tazminat talebinin niteliği gereği, dava tarihi itibariyle tam olarak bilinebilir olmadığından HMK'nın 107.maddesi gereğince başvurunun belirsiz alacak davası olarak açılmasında usul ve yasaya aykırılık görülmediğinden, davalı ...şirketi vekilinin ve davalı ... vekilinin istinaf itirazı yerinde görülmemiştir.İstanbul 44.Asliye Ceza Mahkemesinin 2016/298 E., 2019/832 K. sayılı kararında katılan ...'in yaralanmasıyla ilgili olarak sanık ..., üzerine atılı bulunan taksirle yaralamaya neden olma eyleminden ötürü "...Sanık ...'un sevk ve idaresinde bulunan ... plaka sayılı araç ile 21/03/2016 günü saat 11:00 sıralarında ...
 Caddesini takiben seyri sırasında kaza mahalli kavşak noktasında seyir yönüne göre solunda bulunan kavşak koluna dönüş yapmak istediği sırada idaresindeki aracın sol yan ayna kısımları ile, yolun solunda kaplama içerisinde bulunan katılan ...'e çarptığı.." şeklindeki asli kusurlu olduğu şeklindeki kabul ile cezalandırılmış, hakkındaki hüküm ertelenmiş, karar İstanbul BAM 19.Ceza Dairesi'nin 2020/406 Esas, 2020/2050 Karar sayılı kararı ile 08/07/2020 tarihinde kesinleşmiştir.Yargıtay’ın yerleşik uygulamasına ve öğretideki genel kabule göre, maddi olgunun tespitine ilişkin ceza mahkemesi kararı hukuk hakimini bağlar.
@@ -98,6 +104,8 @@ Somut olaya ilişkin trafik kazası 05/03/2019 tarihinde meydana gelmiş olup, e
 
 ## İstanbul BAM 9. HD 2025/1947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183451700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -113,6 +121,8 @@ Asliye Ceza Mahkemesinin 2014/672 Esas sayılı dosyasında ise ... plakalı ara
 Tasfiye Halinde davalı ... Sigorta A.Ş. vekili, davalı ...vekili, davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2025/1545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178765100)
 
 Davacılar vekili dava dilekçesinde özetle; davalı ... Sigorta AŞ'ye (eski unvanı ...
 
@@ -131,6 +141,8 @@ Davacılar ..., ... ve ... vekilinin yukarıda esas ve karar numarası yazılı 
 
 ## İstanbul BAM 40. HD 2025/1427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174500600)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
 İlk derece mahkemesince, davanın kısmen kabulüne, 352,99 TL maddi tazminatın davacı ...'a; 352,99 TL maddi tazminatın davacı ...'a; 352,99 TL maddi tazminatın davacı ...'a; 352,99 TL maddi tazminatın davacı ...'ya verilmesine karar verilmiştir.Bu karara karşı istinaf kanun yoluna başvuran davacılar vekili dilekçesinde özetle;
@@ -148,6 +160,8 @@ Davacılar vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahke
 
 ## İstanbul BAM 9. HD 2025/939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157632600)
+
 Ceza mahkemesinin mahkumiyet kararındaki fiilin "hukuka aykırılığını" ve "illiyet bağının varlığını" saptayan maddi olgu konusundaki kabul hukuk hakimini de bağlar.Bu durumda ceza mahkemesi kararının bozulması nedeniyle olayın meydana gelmesine ilişkin maddi olgu kesinleşmemiş olduğundan ceza mahkemesi kararı beklenmeksizin eksik inceleme ile karar verilmesi doğru olmamıştır. Trafik kazaları, nitelikleri itibariyle haksız fiillerdendir. Haksız fiillerde temerrüt tarihi, haksız fiilin meydana geldiği tarih olup, zarar sorumlusunun ayrıca ihbar ve ihtar edilmesine gerek yoktur. Bu nedenle davalı işleten/sürücü bakımından talebe uygun olarak kaza tarihinden itibaren faiz yürütülmesinde usul ve yasaya aykırılık yoktur. Manevi tazminat ve maddi tazminat yönünden de ayrı ayrı faiz istenmesinde ve Mahkemece hükmolunmasında isabetsizlik bulunmamaktadır. İşleten şirketin bu yöndeki istinafının reddi gerekmiştir.Kabule göre hükmedilen toplam manevi tazminat miktarı 250.000,00 TL olup teminat limiti aşılmadığından proporsiyon hesabı yapılması gerekmeyecektir. Dava dilekçesinde avans faizi talep edilmiştir. ... plaka sayılı çekicinin trafik kaydında kullanım şekli ticari olarak açıklanmıştır.
 Bu durumda kazaya sebebiyet veren araç ticari nitelikte çekici olmasına ve dava dilekçesinde avans faizi talep edilmesine göre avans faizine hükmedilmesi usul ve yasaya aykırılık bulunmamaktadır.Davalı ... AŞ.'ye başvuru tarihinden itibaren 8.gün temerrüt tarihi olarak belirlenmesi gerekirken kaza tarihinden faiz uygulanması doğru olmamıştır.Dava dilekçesinde, müteveffanın Üniversite Lisans mezunu olduğu ve kazanın meydana geldiği ilçede öğretmenlik yapacakken vefat ettiği belirtilmiştir.
 
@@ -156,6 +170,8 @@ Bu durumda kazaya sebebiyet veren araç ticari nitelikte çekici olmasına ve da
 KARAR:Gerekçesi yukarıda açıklandığı üzere :1-Davacılar vekili, davalı ... A.Ş. vekili, davalı .... Şti. vekili ve davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2025/690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151630400)
 
 Bu durumda taraflar arasında zorunlu trafik sigorta poliçesinden dolayı oluşacak ihtilafın çözümünde Türk Ticaret Kanununda hükümler uygulanacağından başka bir ifadeyle ihtilafın TTK'de düzenlenen hususlardan olması nedeniyle mutlak ticari bir dava söz konusu olup görevli mahkeme asliye ticaret mahkemesidir.Bu nedenle, dava şartları dava açıldığı tarihteki koşullara göre değerlendirilmesi gerektiğinden, maddi tazminat davasından feragat edilmiş olsa da davanın Ticaret Mahkemesinde görülmesine devam edilmesinde isabetsizlik yoktur. 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 74. maddesi gereğince hâkim, zarar verenin kusurunun olup olmadığı, ayırt etme gücünün bulunup bulunmadığı hakkında karar verirken, ceza hukukunun sorumlulukla ilgili hükümleriyle bağlı olmadığı gibi, ceza hâkimi tarafından verilen beraat kararıyla da bağlı değildir. Aynı şekilde, ceza hâkiminin kusurun değerlendirilmesine ve zararın belirlenmesine ilişkin kararı da, hukuk hâkimini bağlamaz. Diğer yönden, ceza hâkiminin kusurun değerlendirilmesine ve zararın belirlenmesine ilişkin kararı da hukuk hakimini bağlamaz.
 Buna göre, hukuk hâkimi kural olarak ceza hâkiminin belirlediği kusur oranıyla bağlı değil ise de, kesinleşen maddi olgu ile bağlıdır. Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendirildiğinde; İstanbul 23. Asliye Ceza Mahkemesi'nin 2018/479 E. 2019/670 K. dosyasında alınan 27/06/2019 tarihli ATK raporuna göre kırmızı ışık ihlalinin hangi tarafça yapıldığı tespit edilemediğinden alternatifli kusur raporu düzenlenmiş ve buna göre kırmızı ışık ihlalini sürücü yapmış ise sürücünün tam kusurlu, yaya yapmış ise yayanın tam kusurlu olduğu belirterek, bu konudaki takdir mahkemeye bırakılmıştır. Ceza mahkemesi de kusur konusunda kesin delil olmadığından delil yetersizliğinden sanığın beraatine karar vermiş ve bu karar istinaf incelemesiyle kesinleşmiştir.

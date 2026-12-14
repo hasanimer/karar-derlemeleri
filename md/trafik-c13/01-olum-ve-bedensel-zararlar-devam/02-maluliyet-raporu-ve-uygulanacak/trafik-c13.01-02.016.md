@@ -41,6 +41,8 @@ Davalılar... ve ... vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi 
 
 ## Kayseri BAM 3. HD 2026/722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204912500)
+
 Davalı vekili cevap dilekçesinde özetle; başvuru şartının yerine getirilmemesi sebebiyle taleplerin reddinin gerektiğini, davacı tarafın maluliyet oranına ilişkin anlaşmazlığın giderilmesi gerektiğini, somut olayda sigortalı araç sürücüsü kazanın meydana gelmesinde kusurlu bulunmadığını, her halükarda maluliyet tazminatına ilişkin tazminat hesabının TRH 2010 yaşam tablosuna ve 1.8 teknik faize göre yapılması gerektiğini, davacının talebi olan geçici bakıcı gideri, geçici iş göremezlik tazminatı ve tedavi giderinin trafik poliçesi teminatı dışında olduğunu, geçici iş göremezlik tazminatı talebinin reddinin gerektiğini, somut olayda başvuranın müterafik kusurunun sabit olduğundan dolayı tazminat tutarından indirim yapılmasını, davacının faize ilişkin taleplerinin kabul edilebilir olmadığını, sonuç olarak davanın usulden reddi gerektiğini, sigortalı araç sürücüsünün kazanın meydana gelmesinde kusursuz olduğundan davanın reddini istediklerini, sorumluluğa esas kusur oranlarının şüpheye yer bırakmayacak şekilde tespiti için Adli Tıp Kurumu'ndan rapor alınmasını, davacının maluliyet oranının belirlenmesi ve çelişkilerin giderilmesi amacıyla Adli Tıp Kurumu'ndan rapor alınmasını, sürekli
 iş göremezlik tazminatına ilişkin hesaplamanın TRH 2010 yaşam tablosu ve 1.8 teknik faize göre rapor alınmasını, geçici iş göremezlik tazminatına ilişkin talepler teminat dışı olduğundan reddini, her halükarda hesaplanan tazminattan %20 müterafik kusur indirimi uygulanmasını ve müvekkilinin yargılama giderleri ve vekalet ücretinderi sorumlu tutulmamasına karar verilmesini talep ettiği görülmüştür.
 
@@ -61,6 +63,8 @@ Davacı vekili tarafından mahkemece esas hakkında karar verilmeden önce davac
 1-)Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207698700)
 
 Davalı ...
 
@@ -99,6 +103,8 @@ Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemes
 
 ## İstanbul BAM 9. HD 2026/634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202104200)
+
 Asliye Ticaret Mahkemesi'nin 2014/1063 Esas sayılı dosyasında, davacının maluliyet oranının "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Tespit İşlemleri Yönetmeliği" hükümlerine göre %18,2 olduğu ve iyileşme süresinin olay tarihinden itibaren 4 aya kadar uzayabileceğinin kabul edildiği; istinaf incelemesine konu işbu dosyada alınan ATK raporunda ise, davacının maluliyet oranının "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Tespit İşlemleri Yönetmeliği" hükümlerine göre %13,2 olduğu ve iyileşme süresinin olay tarihinden itibaren 4 aya kadar uzayabileceğinin tespit edildiği, dolayısıyla davacıda artan maluliyet durumu oluşmadığı anlaşılmakla, davanın reddine karar verilmesinde bir isabetsizlik yoktur.2918 sayılı KTK'nın 109/1. maddesinde "Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak 2 yıl ve her halde, kaza gününden başlayarak 10 yıl içinde zamanaşımına uğrar" hükmüne, yine aynı kanunun 109/2. maddesinde ise "dava, cezayı gerektiren bir fiilden doğar ve Ceza Kanunu bu fiil için daha uzun bir zamanaşımı süresi öngörmüş ise bu süre maddi tazminat talepleri için de geçerlidir"
 hükmüne yer verilmiştir.5237 sayılı TCK'nın 89.maddesinde düzenlenen ve somut olayda eyleme uyan taksirle yaralama suçunun ceza zamanaşımı süresi aynı Kanun'un 66/1-e maddesine göre 8 yıl olduğundan açılan dava 8 yıllık dava zamanaşımı süresine tabidir.Somut uyuşmazlıkta; dava konusu kaza tarihinde yürürlükte bulunan 5237 sayılı Kanunu göre, ceza dava zamanaşımı 8 yıldır. Eldeki uyuşmazlıkta tazminata konu trafik kazası 21/03/2010 tarihinde meydana gelmiş, dava ise 8 yıllık zamanaşımının dolduktan 21/03/2018 tarihinde açılmıştır. Bu nedenle Mahkemece davalı ...A.Ş. Bakımından dava zamanaşımı dolduğundan reddine karar verilmiş olmasında isabetsizlik bulunmamaktadır.Bu nedenlerle; davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilmiştir.
 
@@ -107,6 +113,8 @@ hükmüne yer verilmiştir.5237 sayılı TCK'nın 89.maddesinde düzenlenen ve s
 Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2026/625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204765600)
 
 Davalı Sigorta vekili cevap dilekçesinde özetle: davalı şirket tarafından ...
 
@@ -136,6 +144,8 @@ Sosyal Güvenlik Kurumu (SGK), 6111 sayılı Kanun ile değiştirilen 2918 sayı
 Bu bilgiler ışığında dosya değerlendirildiğinde; Muğla Sıtkı Koçman Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından hazırlanan 06/02/2025 tarihli raporda davacının kazaya ilişkin belgeli tedavi giderinin 31.590,50 TL olduğu, belgesiz tedavi giderinin ise 12.940,00 TL olduğu, toplam belgeli ve belgesiz tedavi giderinin 44.530,50 TL olduğu, mahkemece belgeli/belgeli olmayan ayrımı yapılmaksızın davalıların tüm tedavi giderinden sorumlu tutulduğu anlaşılmaktadır. Oysa yukarıda da belirtildiği üzere 25.02.2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 13.02.2011 tarihli 6111 sayılı Kanunla değişik 2918 sayılı Karayolları Trafik Kanununun 98 inci maddesi hükmü uyarınca sigorta şirketleri ve sigorta şirketinin sorumluluğunu üstlendiği araç işleteni ve sürücüsünün belgeli tedavi giderleri yönünden sorumluluğu son bulmuştur.Buna göre ilk derece mahkemesince somut olay açısından belgeli olduğu anlaşılan 31.590,50 TL tedavi gideri bakımından dava dışı SGK'nın sorumlu olduğu, davalıların sorumluluğunun bulunmadığı gözetilmeksizin hüküm kurulması doğru olmamıştır. Buna ilişkin istinaf itirazları yerindedir.
 
 ## İstanbul BAM 8. HD 2026/615 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205840100)
 
 Davacı vekili dava dilekçesinde özetle; ..... sigortası bulunmayan dava dışı ...yönetimindeki ...plakalı aracın, vekil edeninin sevk ve idaresindeki motosiklete çarpması neticesinde meydana gelen 20/05/2015 günlü çift taraflı trafik kazasında müvekkili davacının yaralanarak maluliyete uğradığını beyanla, fazlaya ilişkin haklar saklı kalmak kaydıyla (-belirsiz alacak) 50,00 TL'si geçici iş gücü kaybı zararına, 50,00 TL'si kalıcı iş gücü kaybı zararı ve 50,00 TL'si de bakıcı gideri zararına karşılık olmak üzere toplam 150,00 TL maddi tazminatın temerrüt tarihinden işletilecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş; 15/06/2020 günlü bedel arttırım dilekçesi ile de; geçici iş gücü kaybı zararına ilişkin istek miktarını 1.028,87 TL'ye, sürekli iş gücü kaybı zararına ilişkin istek miktarını da 31.956,79 TL'ye çıkarttıklarını açıklamıştır.
 
@@ -169,6 +179,8 @@ Sayılı ilamı) değerlendirildiğinden aksi yöndeki istinaf itirazının yeri
 İlk derece mahkemesinin hükmü usul ve esas yönünden hukuka uygun bulunduğundan davalı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2026/477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202129800)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

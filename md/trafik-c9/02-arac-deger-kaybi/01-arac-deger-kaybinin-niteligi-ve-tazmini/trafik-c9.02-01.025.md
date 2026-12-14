@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005365400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "davacının dava konusu aracı 12/04/2013 tarihinde davalıdan satın aldığı, 03/06/2021 tarihinde ilk arızasının meydana geldiği, her ne kadar bilirkişi tarafından araçta gizli ayıp olduğu tespit edilmiş ise de; TBK.'nun 231. maddesi; "satıcı daha uzun bir süre için üstlenmiş olmadıkça, satılanın ayıbından doğan sorumluluğa ilişkin her türlü dava, satılandaki ayıp daha sonra ortaya çıksa bile, satılanın alıcıya devrinden başlayarak iki yıl geçmekle zamanaşımına uğrar'' şeklinde düzenlenmiş olup dava konusu talep bakımından iki yıllık zamanaşımı süresinin dolduğu, davacı tarafça TBK 231-son maddesi uyarınca satıcının ağır kusurlu olduğuna yönelik bir ispat vasıtası da sunulmadığı, kaldı ki, aracın sonradan ayıplı olduğunun saptanması ve gizli ayıp niteliğinde olduğunun belirlenmesi dahil tek başına iğfal olarak değerlendirilemeyeceğinden davanın zamanaşımı nedeniyle reddine, ..." karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## Tekirdağ BAM 4. HD 2024/91 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105048900)
+
 Davacı vekili 23/10/2023 tarihinde sunduğu dava dilekçesinde; dava dışı ....'ın, 02/06/2023 günü saat 09:50 sıralarında, müvekkili davacıya ait ... plakalı araç ile ..... istikametine doğru gitmek isterken, davalı ....' ye ait olan, .... Olan ve davalı sürücü .... idaresindeki .... (....) plakalı..... olarak tabir edilen iş makinesinin ....... kavşağında geriye manevra yaptığı esnada sol arka tekerlek kısımlarıyla müvekkiline ait araca çarpması şeklinde meydana gelen kazada, müvekkiline ait .... plakalı aracın hasarlandığını ve değer kaybına uğradığını, araçta meydana gelen değer kaybı ve hasar onarım bedeline ilişkin ödenen faturanın tazmini için TTK hükümleri gereğince 24/01/2023 tarihinde yapılan arabuluculuk başvurusundan da (...
 
 …
@@ -45,6 +49,8 @@ Dava, trafik kazası nedeniyle araçta meydana gelen değer kaybı ve araç mahr
 Dava konusu edilen mahkemece hüküm altına alınan araçta meydana gelen "değer kaybı miktarı" ve "araç mahrûmiyet bedeli"ne ilişkin tazminatlar esasen "maddi tazminat" kalemlerinden olup, kendisini vekil ile temsil ettiren davacı yararına hüküm altına alınan toplam maddi tazminat tutarı üzerinden karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi (AAÜT) uyarınca hesaplanacak vekâlet ücretine hükmedilmesi gerekirken, sözü edilen tazminat kalemlerinin her birisi için ayrı ayrı vekâlet ücreti hesabı yapılması hatalıdır. Davalı ....'ın bu yöne ilişkin istinaf itirazı da yerindedir.
 
 ## Gaziantep BAM 3. HD 2024/77 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002499200)
 
 Davacı vekili dava dilekçesinde özetle; ............... tarihinde davalı sigorta şirketi nezdinde ZMSS ile sigortalı bulunan ............. plakalı aracın, müvekkilinin kullandığı .............. plakalı araca çarpmasıyla maddi hasarlı trafik kazasının oluştuğunu, kazanın oluşumunda davalı sürücünün tam ve asli kusurlu olduğunu, aracın onarım masrafları ve değer kaybını davalı sigorta şirketinden talep ettiklerini ancak bir sonuç alamadıklarını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydıyla ............ TL hasar bedeli, .......... TL değer kaybı ve ...........
 
@@ -66,6 +72,8 @@ Mahkeme tarafından davanın kısmen kabulü ile .............. TL değer kaybı
 
 ## İstanbul BAM 4. HD 2023/2296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915312900)
+
 …
 
 : İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır Dava; Haksız fiil sebebiyle maddi tazminat talebine ilişkindir. Davacı vekilinin istinaf başvurusu yönünden yapılan incelemede; 6100 sayılı HMK' nun 107. Maddesi gereğince belirsiz alacak davası; davanın açıldığı tarihte alacağın miktarını yahut değerini tam ve kesin olarak belirleyebilmesinin kendisinden beklenemeyeceği veya bunun imkânsız olduğu hâllerde, alacaklının, hukuki ilişki ile asgari bir miktar ya da değer belirterek alacak davası açabilmesi belirsiz alacak davası ile mümkündür. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 107. maddesinde düzenlenen belirsiz alacak davasında davacının iddianın genişletilmesi yasağı olmadan ve karşı tarafın rızasına ve ıslaha da gerek kalmaksızın talep sonucunu artırabileceği kabul edilmiş, maddenin gerekçesinde de bu dava ile ilk dava tarihinde zamanaşımının kesileceği belirtilmiştir.
@@ -76,6 +84,8 @@ Bu sebeple davalı vekilinin istinaf istemi yerinde olmadığından istinaf tale
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/2197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981407000)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -89,6 +99,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş.
 
 ## Kayseri BAM 3. HD 2023/2124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971672600)
+
 GEREĞİ DÜŞÜNÜLÜP GÖRÜŞÜLDÜ Bölge Adliye Mahkemesince istinaf talebinin değerlendirilerek incelemeye alınabilmesi için Hukuk Muhakemeleri Kanunu'nun 352. maddesinde sayılan ön inceleme koşullarının gerçekleşmiş olması zorunludur. Bu maddede sayılan koşullardan birinin mevcut olmaması halinde istinaf başvurusunun usulden reddedilmesi gerekir. Bu şartlar kamu düzeninden olup yargılamanın her aşamasında re'sen dikkate alınmaktadır.
 İstinaf talebine konu eldeki dosya kapsamı incelendiğinde;Dava, trafik kazası nedeniyle meydana gelen değer kaybının tazminine ilişkindir.Eldeki davada, davacı müvekkili şirketine ait ... plakalı aracın ... davalı ... 'in sevk ve idaresindeki ... plakalı araç ile maddi hasarlı trafik kazasına karıştığını, olay yerine gelen polisler tarafından tutulan tutanağın hukuka ve maddi gerçeğe aykırı olduğunu, kazada müvekkilinin kusuru bulunmadığını, davalının hız sınırlarının üzerinde ve kontrolsüz bir şekilde seyrettiğini, müvekkili firmaya ait ... plakalı aracın ... model bir araç olduğunu ve 0 km olarak ... tarihinde trafiğe çıkardıklarını, aracın hiç bir hatası, boyası ve değişen parçası olmadığını, piyasa değeri yüksek bir araç olduğunu, müvekkilinin aracında meydana gelen hasar ve değer kaybından davalıların sorumlu olacağını, maddi tazminat olarak şimdilik 10,00-TL'nin temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesi talep edildiği görülmüştür. İlk derece mahkemesince yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
 İlk derece mahkemesi kararı davalı ekili tarafından istinaf edilmiştir.HMK'nın 341/3. maddesinde "Alacağın bir kısmının dava edilmiş olması durumunda üç bin Türk Liralık kesinlik sınırı alacağın tamamına göre belirlenir." hükmüne yer verilmiştir. Maddedeki değer, yeniden değerleme oranında arttırılarak karar tarihi olan 2022 yılı için 8.000,00 TL olmuştur.Davanın HMK'nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığı, Ankara ATK Grup Başkanlığı'ndan alınan rapora göre davalı ... 'in meydana gelen trafik kazasında %15 oranında kusurlu olduğu, davacı şirkete ait ... plaka sayılı kamyonette meydana gelen değer kaybının 13.000,00 TL olduğu, kabul kararı yönünden davalı ... 'in % 15 oranında kusurlu olduğu görülmekle, istinafa konu edilen ... değerin (13.000,00 TLX
@@ -96,6 +108,8 @@ GEREĞİ DÜŞÜNÜLÜP GÖRÜŞÜLDÜ Bölge Adliye Mahkemesince istinaf talebi
 %15=1.950,00 TL) kesinlik sınırı içinde kaldığı anlaşılmıştır. Bu sebeple kesin karara yönelik davalı ... vekili tarafından yapılan istinaf isteminin 6100 sayılı HMK'nın 341/3 ve 352/1-b maddeleri gereğince ön inceleme aşamasında reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Kayseri BAM 6. HD 2023/1968 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960362600)
 
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; Müvekkili ile araç satış işlemin ticari olarak yapan davalı arasında ... plakalı ... şasi nolu ... markalı araç için ... tarihinde Kartal 9.Noterliği ... yevmiye nolu satış sözleşmesi yapıldığını, 15.11.2020 tarihinde müvekkili tarafından aracın ayıplı olduğunun öğrenildiğini; Satış sözleşmesinden önce gözle görülür herhangibir ayıbı fark edilmeyen aracın, müvekkili aracı başka birine satmak istediğinde alıcının 5664'e mesaj atması ile aracın 15.05,2020 tarihli 1 adet kazaya karıştığı ve ERP-Çalınma 46.578,00TL hasar kaydı olduğunun ortaya çıktığını, müvekkilinin bu durumdan habersiz olduğunu: müvekkilinin aracı davalıdan satın almadan önce ekspertiz raporu aldığını, buna rağmen alınan ekspertiz raporunda bu hasarın ortaya çıkmadığını;ekspertiz. raporu ile anlaşılmayan ayıbın davalı tarafından gizlendiğini; gizli ayıptan davalının sorumlu olduğunu;
 Müvekkilinin satılanı alıkoyup ayıp oranında satış bedelinde indirim isteme hakkını kullanmak iİstediğini; araç satışı için tarafların 324.500,00TL bedel| üzerinden anlaştıklarını, ancak satış sözleşmesi üzerinde araç bedeli olarak 297.000,00TL yazıldığını, aynı gün dakika ara ile satıcı olan davalının talebi üzerine 27.000,00TL\*500,00TL\*297.000,00TL, olarak ödeme gerçekleştirildiğini, toplamda 324.000,00TL havale yapılarak ödemenin gerçekleştiğini; Sonuç olarak, fazlaya dair hakları saklı kalmak kaydıyla, tespit edilen ayıp oranında satıcıdn araç bedelinde indirim yapılarak, bedelin faizi ile birlikte iadesini; müvekkilinin ayıp nedeniyle yaptığı giderlerin, ayıplı ifanın neden olduğuzararların, müvekkili fiili zararları ile yoksun kalınan karın karşılanarak davalıdan tahsil edilmesini; yıpranmış araç satılması nedeniyle müvekkili lehine tazminata hükmedilmesini; davalının mal kaçırma ihtimaline binaen adına kayıtlı tüm malvarlığına tedbir konulmasını: yargılama giderleri ve vekalet ücretinin davalı üzerinde bırakılmasını talep etmektedir.
@@ -115,11 +129,15 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 04/09/2023 tari
 
 ## İstanbul BAM 37. HD 2023/1903 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912197400)
+
 K A R A R Dava, trafik kazası sonucu araçta meydana gelen değer kaybının tazmini talebine ilişkindir. Büyükçekmece 6. Asliye Hukuk Mahkemesince, "...davacının limited şirketi, davalıya ait aracın ruhsat kaydında da ticari araç olduğunun yazdığı ve dolayısıyla davanın mutlak ticari dava niteliği taşıdığı anlaşıldığından, mahkememizin ticaret davalarına bakma yetkisinin HSK'nin 24/03/2005 tarih ve 188 ile 26/03/2014 tarih ve 141 sayılı ilke kararları ile kaldırılmış olduğu, ağır ceza merkezlerinde kurulu olan asliye ticaret mahkemelerinin yargı çevresinin ağır ceza mahkemesinin yargı çevresi ile aynı olduğu ...." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 3. Asliye Ticaret Mahkemesince, "...Tazminata konu trafik kazası haksız fiil mahiyetinde olup, uyuşmazlık haksız fiilden kaynaklanmaktadır. Haksız fiilden kaynaklanan tazminat davalarında ise görevli mahkeme, genel hukuk mahkemesi olan asliye hukuk mahkemesidir.
 Her ne kadar asliye hukuk mahkemesi tarafından davacının şirket olması ve davalıya ait aracın ticari araç olması nedenleri ile davanın mutlak ticari dava olduğundan bahisle görevsizlik kararı verilmiş ise de salt davalıya ait aracın ticari araç olmasının huzurda görülen davayı ticari dava haline getirmesinin mümkün olmaması ve davalıların tacir olduğuna ilişkin dosyada herhangi bir bilgi ve delil bulunmaması nedenleri ile mahkememizce karşı görevsizlik kararı vermek gerekmiştir. Kamu düzeninden sayılan mahkemenin görevli olmasının HMK'nın 114/1-c maddesinde dava şartı olarak düzenlenmesi, taraflarca ileri sürülmese bile yargılamanın her aşamasında mahkemece re'sen gözetilmesi gerektiği dikkate alınarak HMK'nın 2. maddesi uyarınca uyuşmazlığın çözümünde Büyükçekmece 6. Asliye Hukuk Mahkemesi'nin görevli olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir. Somut olayda uyuşmazlık trafik kazası nedeniyle davacıya ait araçta meydana gelen değer kaybından kaynaklanmaktadır.
 6102 sayılı Türk Ticaret Kanununun 4/I-a maddesinde, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın, bu kanunda öngörülen hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı açıkça düzenlenmiştir. Dosya kapsamına göre somut olayda davacı tüzel kişi tacir ise de davalı gerçek kişilerin tacir olduğuna dair dosyada delil bulunmadığı, aracın kullanım amacının ticari olması davayı mutlak ticari dava haline getirmeyeceği anlaşılmakla uyuşmazlığın genel hükümler uyarınca Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İzmir BAM 20. HD 2023/1828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966318600)
 
 Davalı ... Sigorta A.Ş vekili cevap dilekçesinde özetle: Davanın zamanaşımına uğradığını zamanaşımından reddine karar verilmesi gerektiğini, müvekkili şirket tarafından zorunlu trafik poliçesi ile teminat altına alınan ... plakalı aracın 17/04/2018 tarihinde karışmış olduğu kaza nedeniyle davacıya ait ...
 
@@ -156,6 +174,8 @@ Bu yasal değişiklikten sonra Sigortacılık ve Özel Emeklilik Düzenleme ve D
 
 ## İstanbul BAM 8. HD 2023/1796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952136900)
+
 Mahkemece yapılan yargılama sonucunda; iddia, savunma, toplanan deliller, bilirkişi raporları ve tüm dosya kapsamı değerlendirilerek; "18/10/2014 tarihli kazada, ... plakalı araç sürücüsü ...nun sevk ve idaresindeki aracı ile bölünmüş olan karayolunda aracının hızını aracın yük ve teknik özelliğine, yol koşullarına, hava ve trafik durumunun gerektirdiği şartlara uydurmak ve yolda önünde seyreden araçları güvenli takip mesafesinden takip etmek zorunda iken bu kurallara uymayarak ve ıslak zemin koşullarından aracın fren mesafesinin daha uzun olacağını göz önüne alarak önünde seyretmekte olan sürücü ... sevk ve idaresindeki ... plakalı aracı güvenli mesafeden takip etmesi gerekirken buna riayet etmeyerek dikkatsiz, tedbirsiz ve özen yükümlülüğüne aykırı hareketiyle bu kazanın meydana gelmesinde ... plakalı araç sürücüsü KTK m. 52-b, 84-d maddeleri gereği asli, tam yani % 100 kusurlu olduğuna kanaat getirilmiştir. ...
 Plakalı araç sürücüsü ...' in sevk ve idaresindeki aracıyla Küçükçekmece istikametinde E5 Karayolunda aracı ile giderken aracına diğer aracın arkadan çarpması ile sonuçlanan kazada, kazayı önleyebilmek için alabileceği bir önlem olmayıp, bu olayda herhangi bir kusurunun söz konusu olmadığı anlaşıldığından kusursuz olduğu kanaatine varılmıştır. Bilimsel veriler kullanılarak, araca ait tüm bilgiler gözetilerek, kazanın tarihi itibarı ile hesaplanan dava konusu değer kaybının toplam 10.887,00 TL olduğu kanaatine varılmıştır. Davacı taraf, 24/04/2019 tarihinde davasını ıslah etmiştir. Saptanan ve hukuksal durum karşısında; aracın dava konusu trafik kazası sonucu değer kaybı bedelinin 10.887,00 TL olduğu ve davacının ıslah beyanı da dikkate alındığında taleple bağlılık ilkesi gereğince haksız fiil sonucu fiil ile zarar arasında illiyet bağı bulunmakla ve davalı taraf araç sürücüsü % 100 kusurlu olmakla, zararın kusurlu aracın sigorta şirketi olan davalıdan tazmini gerektiği..." gerekçesiyle; -Davacının davasının kabulü ile;
 
@@ -167,6 +187,8 @@ Davalı sigorta şirketi nezdinde ZMM sigortalı aracın sebebiyet verdiği 18/1
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2023/1786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982255400)
 
 Davacı vekili; müvekkilinin sıfır olarak satın aldığı davaya konu aracın teslimden kısa bir süre sonra arızalandığını, birden fazla kere yetkili serviste tamir edildiğini, müvekkilinin kullanılmış bir araç satın almanın konforunu yaşayamadığını, arızaların motor aksamı, lastikler, multimedya sistemi, fren sistemi, tavan ve kaportanın diğer bölümleri, elektrik besleme sistemi, mesafe sensörleri, garanti yükümlülüğüyle araç arızalarının gidermesi ve ücretsiz tamirle yetinilmesinin hakkaniyete aykırı olduğunu, araçtaki ayıpların hayati öneme sahip olduğunu, ayrıca araç tamiri nedeniyle uğradığı değer kaybının da hesaplandığını, bir aracın 11 kez servise gitmesi ve bu tamiratların ve bakımların çoğunun araçtaki imalat sebepli arızalardan kaynaklandığı tespit edilmişken davanın reddine karar verilemeyeceğini belirterek ilk derece mahkemesinin kararının kaldırılarak davanın kabulüne karar verilmesini istemiştir.
 

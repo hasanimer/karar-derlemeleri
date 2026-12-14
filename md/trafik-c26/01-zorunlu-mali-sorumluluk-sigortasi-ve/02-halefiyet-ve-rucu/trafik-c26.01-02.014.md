@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2025/543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140564800)
+
 Davacı vekili dava dilekçesinde; davacı şirket tarafından ZMM sigorta poliçesi ile sigortalanan davalı adına kayıtlı aracın, 01.10.2022 tarihinde, alkollü sürücünün sevk ve idaresinde iken kazaya karıştığını, sürücünün kaza sonrası olay yerini terk ettiğini, kaza neticesi 3. kişiye ait ... plakalı aracın zarar gördüğünü, davacı şirketin zarar gören araç malikine tazminat ödediğini, ödenen tazminatın rucüen tazmini için davalı aleyhine icra takibi başlatıldığını ancak itiraz sebebiyle durdurulduğunu, zarar gören araç için pert işlemi yapıldığını, aracın rayiç değerinin 100.000,00 TL olduğu hususunda mutabık kalındığını, sovtaj değerinin 23.000,00 TL olduğunu, davacı şirketin zarar gören araç malikine 23/12/2022 tarihinde 77.000,00 TL ödeme yaptığını belirterek, Ankara 6.
 
 …
@@ -40,6 +42,8 @@ miktarının 77.000,00 TL olduğu, davalı tarafın kusuru ile davacının ödem
 
 ## Ankara BAM 21. HD 2025/486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152910900)
+
 Davalı; açılan davayı kabul etmediğini, kendilerine atfedilen kusuru da kabul etmediğini, talep edilen tutarın, gerçek zararın çok üzerinde abartılı olduğunu, dava konusu olayın yaşandığı yerin Orta ilçesi girişi olup ilçeler arası yol olduğunu, Orta ilçesi ve çevresinde yaşanan yoğun fırtına neticesinde öngörülmeyen bir biçimde direklerin eğilerek kablonun yola sarkmasının muhtemel olduğunu, sürücülerin hızlarını hava ve yol durumuna göre ayarlamak ve dikkatli araç kullanmak zorunda olduğunu, sürücünün hızını yol ve hava durumuna göre ayarlamadığını bildirerek davanın reddini istemiştir.
 
 …
@@ -51,6 +55,8 @@ Somut olayın; 06/02/2020 tarihinde, sürücü ...’nın sevk ve idaresindeki .
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131553600)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -99,6 +105,8 @@ Davalılar ... Şirketi ve ...A.Ş. vekillerinin istinaf başvurularının 6100 
 Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137461700)
 
 Dava, otoyol geçiş ücreti ödenmeksizin geçiş yapıldığı iddiası ile geçiş ücreti ve ceza tutarının tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -200,6 +208,8 @@ Somut olayda, trafik kazası sonucunda bedensel zarar meydana gelmiş, dava dı�
 Davacı vekilinin istinaf başvurusunun kabulü ile...... sayılı kararının HMK'nın 353/1-a,6 maddeleri gereğince KALDIRILMASINA …
 
 ## Diyarbakır BAM 2. HD 2025/71 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111495300)
 
 Diyarbakır 1. Tüketici Mahkemesince, "Somut olayda; sigortalı bulunan ve davalının maliki olduğu kamyonet tarzı ... plakalı aracın karışmış olduğu trafik kazası nedeniyle 3. kişiye ödenen tazminatın rücu şartlarının oluştuğu iddiasıyla davalıdan rücu edilmesi için başlatılan icra takibine yapılan itirazın iptalini talep etmiştir. Bir işlemin tüketici işlemi olarak değerlendirilebilmesi için taraflardan birinin tüketici diğerinin de kanunda tanımı yapılan satıcı olması gerekir. Uyuşmazlığa konu olayda, davacı...... ile davalı şirket arasında zorunlu mali sorumluluk (trafik) sigorta poliçesi bulunduğu, kazaya karışan sigortalı aracın cinsinin kamyonet, kullanım şekilinin yük nakli olduğu anlaşılmaktadır. Her iki tarafın tüketici veya her iki tarafın satıcı olduğu durumlarda Tüketici Mahkemeleri görevli değildir. Tüketici işlemi için, taraflardan birinin tüketici karşı tarafın ticari ve mesleki amaçla bu işi yapan müteşebbis olması zorunludur.
 Uyuşmazlığın çözümü tüketici mahkemesinin görevi içerisinde olmadığı anlaşılmış olup eldeki uyuşmazlığın genel hükümlere göre genel görevli mahkeme olan Asliye Ticaret Mahkemesinde görülmesi gerektiği" gerekçesiyle görevsizlik kararı verilmiştir.

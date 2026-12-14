@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2007/3320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872602200)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 11.700.00-YTL hasar bedelinin sigortalıya ödendiğini, davalı sürücünün %70 kusur oranına isabet eden 8.190.00-YTL'nin ödeme tarihinden işleyecek reeskont faizi ile davalı ... poliçe limiti ile sınırlı olmak üzere davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ...Ş. vekili, müvekkili şirketin poliçe limiti ve sigortalının kusuru oranında sorumlu olacağını, faizin dava tarihinden istenebileceğini, yasal faiz istenebileceğini, davanın reddini savunmuştur.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... ve ... Sigo
 
 ## Yargıtay 17. HD 2007/2235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871391100)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen ve sigortalıya ödenen 1.280.00.YTL tazminatın 4.11.2003 ödeme tarihinden işleyecek reeskont faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... vekili tazminatı kabul etmediklerini, davadan önce başvuru yapılmadığından temerrüde düşmediklerini sorumluluklarının poliçe limiti ile sınırlı olduğunu savunmuştur.
@@ -55,6 +59,8 @@ Mahkemece toplanan deliller ve benimsenen bilirkiiş raporuna göre, davanın ka
 SONUÇ:Yukarda açıklanan nedenlerle hüküm fıkrasının 1.bendinde "davalı ... yönünden dava tarihinden itibaren faiz uygulanmasına" tümcesinin eklenerek hükmün düzeltilmiş bu şekli ile ONANMASINA ve aşağıda dökümü yazılı 56.92.-YTL kalan onama harcın temyiz edenden alınmasına 26.6.2007 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2007/1049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870744000)
 
 Davacı vekili, davalılardan ... 'ye ait ... ın sevk ve idaresindeki ... plakalı aracıyla müvekkili şirkete kasko sigorta poliçeli ... plakalı araca çarptığını belirterek 2.605.770.000 TL'sı tazminatın 3.6.2004 ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -72,6 +78,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazları
 
 ## Yargıtay 17. HD 2007/966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872649500)
+
 Davacı vekili, davalılardan ...'e ait ...'in sevk ve idaresindeki ... plakalı aracıyla müvekkiline kasko sigortalı ... plakalı araca çarptığını belirterek 1.656.00.YTL'sı hasar tazminatının 5.10.2004 ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı ... vekili, poliçe limitinin 4.000.00.YTL'sı olduğunu kusur oranı ve hasar miktarını kabul etmediklerini, sigorta şirketleri arasında imzalanan ve 1.4.2005 tarihinde yürürlüğe giren protokol gereğince gerekli başvurunun yapılmadığı temerrüde düşülmediklerini belirterek davanın reddini savunmuştur.
@@ -88,6 +96,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalıların yerinde g�
 
 ## Yargıtay 17. HD 2007/860 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872913300)
+
 Davacı vekili müvekkili şirkete kasko sigortalı araçta meydana gelen 11.118.000.000.TL hasar bedelinin sigortalıya ödendiğini belirterek davalının kusur oranına isabet eden 11.118.000.000.TL'nin ödeme tarihinden itibaren işleyecek reesknot faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -103,6 +113,8 @@ Karayolları Trafik Kanunun 99/1 maddesine göre sigorta şirketine ihbar yapıl
 SONUÇ:Yukarıda 1 nolu bentte yazılı nedenlerle davacı vekilinin 2 ve 3 nolu bentte yazılı nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz edene geri verilmesine 19.3.2007 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2007/400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857927700)
 
 Taraflar arasında imzalanan protokollerde işin teslim tarihi kararlaştırılmamıştır. Dosya kapsamından dava konusu dairenin davacıya 15.4.2003 tarihinde teslim edildiği anlaşılmaktadır. Davacı 15.4.2003 tarihinde keşide ettiği ihtarda, teslim aldığı dairede bir kısım noksan imalatlar bulunduğunu belirterek bu noksanlıkların 15 gün içinde ikmal edilmesini istemiştir. İhtarname davalıya 25.4.2003 tarihinde tebliğ edilerek temerrüt 10.5.2003 tarihinde gerçekleştiğinden davacı ancak bu tarihten itibaren kira kaybı talep edebilir. Dava konusu daire davacıya fiilen teslim edilmiş olduğundan davacı ancak noksan işlerin ikmal süresi kadar kira talep edebilir. Öyleyse mahkemece bilirkişilerden ek rapor alınarak noksan işlerin ikmali için gerekli süre saptanmalı, 10.5.2003 temerrüt tarihi başlangıç alınarak davacının ikmal süresinde uğradığı kira kaybı tesbit edilmeli ve sonucuna göre karar verilmelidir. Mahkemece bu hususlar üzerinde durulmadan kiranın başlangıç ve bitiş tarihlerinin hatalı saptanarak fazla bedele hükmedilmesi doğru bulunmamıştır.
 

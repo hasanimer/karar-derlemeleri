@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2025/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149021500)
+
 Davacılar vekili, 12.07.2015 tarihinde davalıların maliki, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu ... plakalı aracın, önündeki aracı sollaması nedeniyle karşı şeritten gelen davacı ... idaresinde bulunan motosiklete çarparak davacının yaralanmasına neden olduğunu, davacının uzun bir süre tedavi gördüğünü, kazanın meydana gelmesinde davacı ...'nın kusursuz olduğunu, davacının kaza sonrasında bakıma muhtaç hale geldiğini, davacıların ayrıca manevi olarak zarar gördüğünü belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla, davacı ... için 100,00 TL sürekli iş göremezlik tazminatı, 100,00 TL bakım ve bakıcı giderinin davalı sigorta şirketinden dava tarihinden, diğer davalılardan kaza tarihinden itibaren işleyecek yasal faiz ile müştereken ve mütessilen tahsiline, davacı ... için 20.000,00 TL, davacı ... için 5.000,00 TL ve davacı ... için 5.000,00 TL manevi tazminatın davalılar ... ve davalı ...’dan kaza tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini istemiş, 28.02.2020 tarihli duruşmada yargılama sırasında davalı sigorta şirketi ile anlaştıklarını belirterek maddi tazminat talebinden feragat edildiğini beyan etmiştir.
 
 Davalı sigorta şirketi vekili, zararın ve kusurun kanıtlanması gerektiğini, davacının kask ve kolluk gibi koruyucu teçhizatları kullanmadan motosiklet ile seyahat ettiğini ve maluliyete neden olduğunu, bakıcı gideri talebinin sigorta teminatı kapsamında olmadığını belirterek davanın reddini savunmuştur.
@@ -45,6 +47,8 @@ Davalılar ... ... ve ... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kan
 
 ## İstanbul BAM 9. HD 2025/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139202600)
+
 Dava konusu alacağın nedeni olan kazanın, müvekkil kuruluş çalışanlarından ...’ın oğlunun 25.08.2008 tarihinde kaza geçirmesi sonucu oluşan oğul ...’ın tedavi masraflarının 28.08.2008 tarih ve ... no’lu fatura ile 8.389,20 TL'nin müvekkili teşekkül tarafından 24.10.2008 tarihinde ... Bankası aracılığıyla ... Hastanesi'ne ödenmesi olduğunu, yapılan ödemenin iadesi için ... Hastanesi'ne ödemenin iadesinin talebi yoluna gidilmiş ancak hastaneden olumlu veya olumsuz bir cevap gelmediğini ancak dava dilekçesinde belirttiği şekilde, kaza tarihinde yürürlükte olan Sağlık Bakanlığı Tedavi Hizmetleri Genel Müdürlüğünün 11.12.2006 gün ve b. 10.0.thg.01.16.00.02-010.06/23144 tebliğine göre davalı ...
 Fonundan tahsili için dava tarihinde yürürlükte olan tebliğ gereğince dava açıldığını, yerel mahkeme tarafından gerekli araştırma yapılmadan pasif husumet yönünden reddine karar verilmesinin hukuka aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur.Dava rücuen tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Mahkemece ilk verilen davanın zamanaşımı nedeniyle reddine dair karara karşı davacı vekili tarafından istinaf edilmesi üzerine Dairemizin 14/03/2019 tarih, 2018/4060 E. ve 2019/408 K.sayılı kararı ile "... Davacı vekili müvekkili kuruluş çalışlarından ...'ın oğlu ...'ın 25.08.2008 tarihinde trafik kazası geçirmesi nedeni ile ... Hastanesi'nde tedavisinin yaptırıldığı, tedavi için düzenlenen 23.09.2008 tarih ve 8.329,22 TL bedeli faturanın davacı tarafından 24.10.2008 tarihinde hastanenin hesabına ödediğini belirterek davalıya karşı rücu davası açmıştır. ...
 Somut uyuşmazlıkta mahkemece ön inceleme duruşması yapılmış ve dava şartlarının mevcut olduğu tespit edilmiş ise de davalı ...'nın taraf ehliyetine itirazı hakkında araştırma yapılmamıştır. Bu nedenlerle İlk Derece Mahkemesince davalı vekilinin taraf sıfatına itirazı konusunda araştırma yapılarak ... plakalı aracın kaza tarihini kapsar şekilde ...
@@ -57,6 +61,8 @@ Sigorta A.Ş.'de sigortalı olduğunun anlaşılması halinde davalının taraf 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141709800)
 
 Müdürlüğü 2918 Sayılı Karayolları Trafik Kanununda açıkça belirtilen “Trafik güvenliği ve düzeni ile ilgili kurallara uymama” kuralına uymayıp dikkat ve özen yükümlülüğüne aykırı hareket ederek,Araç trafiğinin seyir emniyetini tehlikeye düşürmesinden dolayı;
 2918 sayılı KTK'nın 47/1-d maddesinde açıklanan (Trafik güvenliği ve düzeni ile ilgili olan ve yönetmelikte gösterilen kural,yasak, zorunluluk veya yükümlülüklere uymamak) kuralını ihlal ettikleri için asli kusurlu, davalı araç sürücüsü ise 2918 sayılı KTK'nın 52/1-b maddesinde açıklanan (Araçların hızlarını, aracın yük ve teknik özelliğine, görüş, yol, hava ve trafik durumunun gerektirdiği şartlara uydurmamak.) kuralını ihlal ettiği için asli kusurlu, yaralanan ...'nin kusursuz olduğu" tespit edilmiştir.Davalı sürücünün yargılandığı ceza mahkemesinde yukarıdaki kusur raporunun aksine "Her ne kadar sanık ...'nün olay tarihinde tır şoförü olarak yolda devam ettiği sırada tırın dorse kısmının telefon kablosuna takılması sonucu iki adet telefon direğinin devrilmesine ve bu şekilde müştekinin vücudunda kemik kırığı oluşacak şekilde taksirle yaralanmasına sebebiyet verdiği iddiasıyla sanığın TCK'nın 89/1, 53/6 maddeleri gereğince yargılanarak cezalandırılması istemiyle mahkememize kamu davası açılmış ise de;
@@ -95,6 +101,8 @@ Davacılar vekilinin istinaf başvurusunun kabulü ile ...... sayılı kararın�
 
 ## İzmir BAM 4. HD 2025/662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144517400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin maliki ve kaza anında sürücüsü olduğu ... plakalı aracıyla Altınyol üzerinde Şaraphane köprü istikametine sol şeritte seyir halindeyken liman D yol ayrımında ... plakalı sürücüsü ...'ın aracının ön kısımlarıyla çarpması neticesinde müvekkilinin motosikletinin sol yan kısımlarıyla orta refüje çarpmasıyla birlikte yaralamalı ve maddi hasarlı trafik kazası meydana geldiğini, müvekkilinin işbu kazada bir çok yerinden yaralandığını, uzun süre hastanede ve yoğun bakımda kaldığı art arta ameliyatlar geçirmiş olan müvekkilininin tedavisinin halen daha sürdüğünü, uzun süre işgörmez raporu verildiğini, müvekkilinin tedaviye rağmen sakat kaldığı, belirtilerek belirsiz alacak davası niteliğindeki davada şimdilik maddi tazminat toplamı 300,00 TL'nin davalılardan müşterek ve müteselsilen tahsili ile müvekkiline ödenmesine, 175.000,00 TL manevi tazminatın davalılar ... ve ...'den tahsiline, hükmedilecek tazminatlara davalı ...
 
 …
@@ -120,6 +128,8 @@ Somut olayda;
 Davacı ile davalılar ... ve ... vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkrası (b-1) bendi uyarınca istinaf başvurularının ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140563000)
 
 Davalı sürücü ... meskun dışı mahalde seyri sırasında sevk ve idaresindeki otomobilin sol tarafından yeterli kontrolü yapmadan seyir yoluna giren yayaya çarptığı olayda atfı kabil kusuru bulunmamaktadır... Müteveffa yaya ... taşıt yoluna girmeden önce yolu kontrol etmesi, gelen araçların seyir durumunu dikkate alması, araçlara ilk geçiş hakkını vermesi gerekirken yeterli kontrolü yapmayıp, sağ tarafından gelen otomobile ilk geçiş hakkını vermeden taşıt yoluna girip gelen otomobilin kendisine çarptığı olayda asli kusurludur..." belirlemesi yapılmıştır.Kusur raporlaru arasındaki çelişkinin giderilmesi için İTÜ Ulaştırma Birimi Karayolları ve Trafik bölümünden seçilen öğretim üyelerinden oluşan heyetten alınan kusur raparunda "...Davalı sigorta şirketine Trafik sigortalı otomobilin sürücüsü, davalı ...'in hatalı sevk ve idaresinin, ikinci derecede ve takdiren % 25 oranında etkili olduğu, davacıların murisi yaya ...'nin hatalı davranışının ise birinci derecede ve takdiren % 75 oranında etkili bulunduğu" sonuç ve kanaati belirtilmiştir.
 Mahkemece İTÜ bilirkişi heyetinden alınan kusur heyet raporunun kaza tespit tutanağı, dosya kapsamı ve ceza mahkemesince verilen kararda benimsenen maddi olguya uygun bulunmakla kusura yapılan istinaf itirazının yerinde değildir.Yargıtay'ın yerleşmiş içtihatlarına göre, davacının ölenin hak sahiplerine ödediği ve davaya konu edilen gerçek zarar miktarı, hak sahiplerinin ve desteğin olay tarihindeki bakiye ömrü esas alınarak aktif ve pasif dönemde elde edeceği kazançlar toplamından oluşmaktadır.Desteğin ölüm tarihindeki geliri esas alınarak destekten yoksun kalma tazminatı hesaplanması gerekir.Somut uyuşmazlıkta öğretmen olan desteğin ölüm tarihinden önce çalıştığı kurumdan ücret bordroları getirtilmiş, hükme esas alınan aktüerya bilirkişi raporunda müteveffanın en son aldığı maaş olan 2017/10. aya ilişkin maaşı esas alınarak ve asgari ücrete oranı belirlenerek sonraki dönem aylıkları belirlenmiş ve tazminat hesaplanmıştır.
@@ -148,6 +158,8 @@ Dava, trafik kazası sonucu araçta oluşan hasar bedeli istemine ilişkin açı
 
 ## İzmir BAM 4. HD 2025/655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144521800)
+
 Davacı vekili dava dilekçesinde özetle; 07.12.2019 tarihinde, davalı ...
 
 …
@@ -169,6 +181,8 @@ Zarar yönünden hukukumuzda gerçek zarar ilkesi geçerlidir. Zarar gören olu�
 Davalı ... Tic. A.Ş. vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkra (b-1) bendi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146632800)
 
 Davacı vekili, 29.05.2020 tarihinde davacı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı araç ile meydana gelen zincirleme trafik kazası sonucu zarar gören araçlar için davacı tarafından ödeme yapıldığını, sigortalı araç sürücüsünün kazadan sonra olay yerini terk ettiğinden davalı sigortalıya rücu şartlarının oluştuğunu belirterek asıl davada ... ve ... plakalı araçlar için yapılan ödemelerin rücuen tahsili için Ankara 27. İcra Müdürlüğü'nün 2021/8591 Esas sayılı, birleştirilen dava dosyasında ... plakalı araç için yapılan ödemenin rücuen tahsili için Ankara 27. İcra Müdürlüğü'nün 2021/18974 Esas sayılı dosyası ile davalı hakkında başlatılan takibe itiraz edildiğini belirterek itirazın iptali ile icra takibinin devamına karar verilmesini talep etmiş, mahkemece asıl ve birleştirilen davanın kabulüne karar verilmiştir.
 

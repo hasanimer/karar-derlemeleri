@@ -30,6 +30,8 @@ A. Hakkaniyete uygun yargılanma hakkının ihlal edildiğine ilişkin iddianın
 
 ## Yargıtay HGK 2025/168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137885800)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin sürücü olan desteğinin 13.01.2016 günü meydana gelen çift taraflı trafik kazasında öldüğünü, kazada desteğin tam ve asli kusurlu olduğunu, müvekkillerinin destekten yoksun kalan üçüncü kişi sıfatıyla dava açtıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 500,00 TL destekten yoksun kalma tazminatının başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte ölenin kullandığı aracın zorunlu malî sorumluluk sigortacısı olan davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -45,6 +47,8 @@ O hâlde destek sayılabilmek için yardımın eylemli olması ve ölümden sonr
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660636400)
 
 Davacı ... (SGK/Kurum) vekili dava dilekçesinde; davalı şirket işçisi ...’nın 11.02.2009 tarihinde geçirdiği kazada 28.09.2012 tarihinde kontrol kayıtlı olmak üzere %100 oranında sürekli iş göremez hâle geldiğini, sigortalının işverene ait işi görmek için kullandığı kamyonun yolda damperinin açılması ve açılan damperin köprüye çarpması sonucu meydana gelen bu kazanın 09.06.2011 tarihli kontrol memuru inceleme raporunda iş kazası olduğunun tespit edildiğini, bu nedenle dava dışı sigortalıya davacı Kurum tarafından gelir bağlandığını ayrıca tedavi gideri harcanıp geçici iş göremezlik ödemesi yapıldığını, bu suretle Kurumun zarara uğradığını, öte yandan sigortalı tarafından davalı şirkete karşı maddi ve manevi tazminat istemiyle İzmir 4.
 
@@ -63,6 +67,8 @@ Nitekim KTK'nın 91. maddesine göre, "İşletenlerin, bu Kanunun 85 inci maddes
 Bir (1) numaralı uyuşmazlık yönünden davalı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2020/418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602857200)
 
 4\.
 
@@ -84,6 +90,8 @@ Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay de
 
 ## Yargıtay HGK 2019/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501822500)
+
 Davalı vekili, davanın reddini savunmuştur.
 
 Mahkemece, davacının desteğinin tam kusurlu olduğu, davacıların ölenin mirasçısı olup 3. kişi olmadıkları, bu nedenle davacıların destekten yoksun kalma zararını davalıdan talep edemeyeceği gerekçesiyle davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
@@ -98,6 +106,8 @@ Sonuç olarak somut olayda zarar gören sürücü tam ve ağır kusurlu olduğun
 
 ## Yargıtay HGK 2017/1239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382455100)
+
 Davalı ... vekili, davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna göre; davanın hizmet kusuruna dayalı olarak açılmadığı, olayda davacılar desteği ...'in %70 oranında kusurlu olduğu, bu durumda destek ...'in tamamen kendi kusuru ile diğer araç sürücüsünün ortak kusuru sonucu kazaya neden oldukları, olayın meydana gelmesinde davalı idarenin her hangi bir hizmet kusurunun bulunmadığı, davalı idarenin işleten sıfatı ile de her hangi bir sorumluluğunun bulunmadığı, desteğin ağır kusuru sonucu meydana gelen kaza nedeni ile işletenin sorumluluğu yönünden illiyet bağının kesildiği gerekçesi ile davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
@@ -111,6 +121,8 @@ Mahkemece, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna
 SONUÇ: Davacılar vekilinin temyiz itirazlarının reddi ile yukarıda açıklanan nedenlerle direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2012/413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45466200)
 
 Davalı A… Sigorta A.Ş. vekili, trafik sigortasının 3. kişinin zararını karşıladığını, davacıların murisinin 3. kişi olmayıp, bizzat müvekkil şirkete trafik sigortalı aracın sürücüsü olduğunu, kimsenin kendi kusuruna dayanarak tazminat talep edemeyeceğini belirterek, davanın reddini savunmuştur.
 
@@ -127,6 +139,8 @@ Dava, destekten yoksun kalma tazminatı istemine ilişkindir.
 Yukarıda açıklanan yasal düzenlemelerde işletenin, yakınlarının uğradıkları destek zararlarının trafik sigortacısının sorumluluğu kapsamı dışında kaldığı açıkça düzenlenmemiş olmakla birlikte yansıma yoluyla zarar görmüş olan destek tazminatı isteyenlerin kendisine destek sağlayan kişinin sahip olduğu haktan fazlasına sahip olmaları mümkün değildir. BK’nın 44/1. maddesi hiç kimse kendi kusurundan yararlanamaz ilkesine dayanmaktadır. Zararın artmasına veya doğmasına sebep olan kişi sonuçlarına kendisi katlanmalıdır. Borçlar Yasası 51/2 maddesi hükmüne göre de öncelikle haksız fiil sorumlusuna zararın tümü yüklenmiş bulunmaktadır. Diğer bir deyişle, nasıl ki desteğin ölümü sebebiyle meydana gelen zararın yansıma yoluyla destek görenlerin de etkilediği kabul ediliyorsa desteğin kusurlu davranışları da aynı şekilde destek görenlere yansır.
 
 ## Yargıtay HGK 2012/134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60409100)
 
 Yerel mahkemece, davalı sürücü ...'ın desteğin ölümüne neden olan kazada tam kusurlu olduğu benimsenmiş; D. Turizm Otomotiv Sanayi ve Ticaret AŞ'nin aracı uzun süreli kiralama sözleşmesi ile teslim ettiği A.İ.
 

@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2023/1394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964863300)
+
 Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendirildiğinde; tüm dosya kapsamına göre, davaya konu trafik kazası meydana geldiği sırada kazaya karışan otobüste yolcu olarak bulunduğu anlaşılan davacı ...'e yüklenebilecek kusur bulunmamaktadır. Kaldı ki aynı olay nedeniyle İstanbul Anadolu 2'inci Asliye Ticaret Mahkemesinde görülen 2019/653 (E) sayılı dava için ATK Trafik İhtisas Dairesi tarafından düzenlenen ve yukarıda açıklanan raporda, kazaya sürücünün %100 kusuruyla neden olduğu belirtildiği gibi Çanakkale 1'inci Ağır Ceza Mahkemesinin 31/10/2017 gün ve 2017/38 (E) - 2017/207 (K) sayılı kararıyla da, kazaya karışan otobüs sürücüsünün, bilinçli taksirle birden fazla kişinin ölümüne ve yaralanmasına neden olmak suçundan mahkûmiyetine hükmolunmuştur.
 Bu nedenle, HMK'nin 30'uncu maddesinde öngörülen usul ekonomisi ilkesi uyarınca, kusur yönünden bilirkişi incelemesi yapılmasına ilişkin ara kararından dönülerek, zararın saptanması için aktüerya hesap uzmanından bilirkişi raporu alınmasına karar verilmesiyle yetinilmesi, tarafların ileri sürdükleri kanıtlara ve oluşacak sonuca göre nihai karar verilmesi gerekirken, yazılı gerekçeyle davanın reddine karar verilmesinin isabetsiz olduğu sonucuna ulaşılmıştır.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## Ankara BAM 35. HD 2023/1391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954638000)
 
 Davalı şirket vekili, kazaya karışan aracın müvekkili şirket nezdinde ZMSS poliçesi ile ölüm halinde şahıs başına 360.000,00 TL limit ile sınırlı olmak kaydıyla kaza tarihi itibariyle sigortalı olduğunu, kabul anlamına gelmemek kaydı ile davacıların destekten yoksun kaldıklarını kanıtlamaları kaydı ile sorumluluklarının sigortalı araç sürücüsünün kusuru ve gerçek zarar ile sınırlı olduğunu belirterek davanın reddini talep etmiştir.
 
@@ -74,6 +78,8 @@ Davalı ... vekili ve davacı vekilinin istinaf başvurusunun KABULÜ İLE; Anka
 
 ## İstanbul BAM 9. HD 2023/1347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920287000)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -89,6 +95,8 @@ Gıda Süt Ürünleri San Tic A.Ş vekilinin istinaf başvurusunun kabulüne, HM
 A-Davalı ... Gıda Süt Ürünleri San Tic A.Ş vekili istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/1292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947490500)
 
 Davacı vekili dava dilekçesinde özetle; ... A.Ş.’ne ait aracın müvekkilinin çalışanı bulunduğu .... A.Ş. tarafından kiralandığını ve çalışanı olan müvekkiline tahsis edildiğini, 02/03/2017 tarihinde 23.50 sıralarında aracın müvekkilinin kardeşi... sevk ve idaresindeyken Ankara İli Yenimahalle İlçesi Kardelen Mahallesi 2037.
 
@@ -107,6 +115,8 @@ Kusura ilişkin ATK Trafik İhtisas Dairesinden temin edilen 19/09/2019 tarihli 
 
 ## İstanbul BAM 9. HD 2023/1231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916143700)
+
 Polis Merkezi Amirliği’ne gelerek bu kazayı kendisinin yaptığını beyan ettiğini, karşı araç sürücüsü ...'in de emniyetteki ifadesinde sigortalı araç sürücüsünün olay yerinden firar ettiğini beyan ettiğini, dosyada mübrez raporda da sigortalı araç sürücüsünün firari olduğu hususu kabul edildiğini, bu halde sigortalı araç sürücüsü Kara Yolları Trafik Kanunu hükümleri(md.81 vd.) gereğince kaza sonrasında sigorta sözleşmesinden ve Sigorta Genel Şartlarından kaynaklanan yükümlere aykırı davranarak kaza yerini terk etmiş olup mevcut koşullarda; sigortalı aracın karıştığı trafik kazasının kimin tarafından yapıldığı, bu kişinin ilgili aracı kullanmaya haiz olup olmadığı, aracı alkollü olarak kullanıp kullanmadığı, kazanın oluşumunda sigorta şirketinin istifade edeceği hususlar olup olmadığı gibi birçok konunun tespitinin mümkün olamadığını, bu kapsamda artık ispat külfetinin yer değiştirip sigortalıya geçtiğini, davanın kabulü gerekirken, reddine karar verilmesinin usul ve yasaya aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur.
 Dava maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin rücuen tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Taraflar arasında 10/11/2018-2019 vade tarihli ZMMS poliçesi düzenlendiği görülmüştür. Bu halde dava konusu uyuşmazlıkta poliçe tarihinde yürürlükte bulunan ve 01/06/2015 tarihinde yürürlüğe giren ZMMS genel şartlarına göre değerlendirme yapılması gerekmektedir. 01/06/2015 tarihinde yürürlüğe giren Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında zarar görenlerin haklarının saklı tutulması ve sigortacının sigortalıya rücu hakkının düzenlendiği B.4. maddesi f bendinde bedeni hasara neden olan trafik kazalarında sigortalının veya eylemlerinden sorumlu olduğu kişilerin, tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma gibi zorunlu haller hariç olmak üzere, olay yerini terk etmesinin rücu sebebi olduğunu düzenlenmiştir.
 
@@ -117,6 +127,8 @@ Davaya konu trafik kazasına ilişkin kaza tespit tutanağında sigortalı araç
 KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/1220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944070100)
 
 Davacı vekili dava dilekçesinde; müvekkili ...'ın 02/06/2019 tarihinde yol kenarında beklediği sırada, plakası tespit edilemeyen aracın kendisine çarpması ve durmadan olay yerinden ayrılması sonucu yaralandığını, aracın ve sürücüsünün tüm araştırmalara rağmen bulunmadığını, kazanın meydana gelmesinde müvekkiline çarpan araç sürücüsünün kusurlu olduğunu, meydana gelen zararından davalı ...'nın sorumlu olduğunu ileri sürerek, fazlaya dair hakları saklı kalmak kaydıyla işgücü kaybından doğan 5.500,00 TL daimi maluliyet (sakatlık) tazminatının davalıya başvuru tarihi olan 18/07/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -152,6 +164,8 @@ Somut olayda Trafik polisleri tarafından düzenlenen kaza tespit tutanağına g
 
 ## Ankara BAM 26. HD 2023/1143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984831500)
+
 Davalı ... vekili, açılan davanın usul ve yasaya, yargı kararlarına aykırı olduğunu, dava açılmadan önce başvuru yapılmadığından dava şartı yokluğundan reddine karar verilmesi gerektiğini, davacının hayatın olağan akışına uygun olarak malullüğü bulunmayan herhangi bir şahsa nazaran motosiklet kullanırken kask, dizlik ve koruyucu giysi kullanmadığını, bu sebeple zararlandırıcı olaya sebebiyet verdiği gibi, zararlandırıcı neticenin de artmasına neden olduğunu, davacı yanın faiz başlangıç tarihi yönünden taleplerinin de usul ve yasaya uygun olmadığını belirterek davanın reddini savunmuştur.
 
 …
@@ -169,6 +183,8 @@ Yargılama aşamasında mahkemece 03.11.2017 tarihli müzekkere ile davalı ... 
 Davalı ... vekili ve davalı ... AŞ vekilinin istinaf başvurusunun KABULÜ İLE; HMK'nın 353/1.a.6 maddesi gereğince ilk derece mahkemesi kararının KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2023/1138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906965000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın reddine karar verildiği görüldü.
 
@@ -195,6 +211,8 @@ Mahkemece, davanın kabulüne, 31.873,65-TL sürekli maluliyet tazminatı ile 5.
 Mahkemece alınan ........... tarihli kusur raporu ve ............tarihli ek raporunda, kazanın meydana gelmesinde dava dışı araç sürücüsünün %100 oranında kusurlu olduğu belirtilmiş, kusur raporunun ...... tarihli kaza tespit tutanağı ile uyumlu olup, dava dışı sigortalı araç sürücüsünün 2918 sayılı 57/a, 84/h ve 52/a maddesine aykırı hareket ettiği anlaşılmakla, kusur raporuna itibar edilmesinde isabetsizlik bulunmamaktadır. Davalı vekilinin bu yöndeki istinaf sebepleri yerinde değildir.
 
 ## Kayseri BAM 3. HD 2023/1038 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897507200)
 
 İlk derece mahkemesince yapılan yargılamada, davacıların murisi ...'in ölümü ile sonuçlanan trafik kazasındaki kusur oranlarına ilişkin Adli Tıp Kurumu Trafik İhtisas Dairesinden ve itiraz üzerine İTÜ Trafik Kürsüsünden alınan bilirkişi raporlarında, davalı sürücü ...'in % 100 oranında kusurlu olduğu, müteveffa ...'in kusursuz olduğu belirtilmiş olmakla davalıların kusur oranına ilişkin istinaf sebepleri yerinde görülmemiştir. 2918 sayılı Karayolları Trafik Kanunu’nun 106. maddesinde “Genel ve katma bütçeli kuruluşlara, il özel idareleri ve belediyelere ve kamu iktisadi teşebbüslerine ve kamu kuruluşlarına ait motorlu araçların sebep oldukları zararlardan dolayı bu kanunun işletenin hukuki sorumluluğuna ilişkin hükümleri uygulanır” denilmektedir. Anılan Yasanın sekizinci kısmının “İşletenin Hukuki Sorumluluğu” başlıklı birinci bölümünde yer alan 85-90. maddelerinde, motorlu araçların trafik kurallarına ve gereklerine aykırı davranışları sonunda meydana gelen zararlar nedeniyle gerçek ve özel kişilerle, kamu tüzel kişilerinin ayrım yapılmadan aynı sorumluluk kurallarına bağlı olmaları ön görülmüştür.
 Bu düzenleme itibariyle yasa, kamu idare ve kurumlarına ait ve bu arada kamu hizmetine tahsis edilen motorlu araçların verdikleri zararlardan dolayı, trafik olaylarından doğan zararların özelliği göz önünde tutularak, kamu idare ve kurumlarının özel kişilerle eşit şartlarda aynı esaslara göre sorumlu tutulması gerektiğini ifade etmiştir. Aynı şekilde anılan yasanın görev ve yetkiye ilişkin 11.01.2011 tarihinde değişikliğe uğrayan 110. maddesinde "işleteni veya sahibi Devlet ve diğer kamu kuruluşları olan araçların sebebiyet verdiği zararlara ilişkin olanları dahil, bu kanundan doğan sorumluluk davaları, adli yargıda görülür" şeklinde ifade edilmiştir. Yasanın anılan bu hükümleri karşısında, kamu araçlarının verdikleri zararlardan dolayı idare, kamu hukuku kurallarına göre değil, "işleten" sıfatıyla özel hukuk kurallarına göre sorumlu tutulabilecektir. Bu durumda, davalı ... A.Ş'nin maliki olduğu aracın karıştığı kazada meydana gelen zararlardan, davalı ... A.Ş'nin sorumlu olacağı açıktır.

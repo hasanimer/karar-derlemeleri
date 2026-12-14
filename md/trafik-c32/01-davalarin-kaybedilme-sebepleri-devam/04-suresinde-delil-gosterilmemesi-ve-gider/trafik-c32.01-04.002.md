@@ -22,10 +22,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/1147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042248000)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava ve uyuşmazlık, trafik kazasından kaynaklanan tazminat istemine dayanmaktadır. İstinaf dilekçesi verilirken, istinaf kanun yoluna başvuru harcı ve tebliğ giderleri de dahil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. Bu karara karşı istinaf yoluna başvurulması halinde, HMK'nın 346/2.maddesi hükmü kıyas yoluyla uygulanır. (HMK. m.344).Nispi değere bağlı davalarda, başvuru harcı ile birlikte karar ve ilam harcının 1/4'ü peşin olarak alınır. Eksik harç tamamlanmadıkça müteakip işlemler yapılmaz. (Harçlar Kanunu m.32). Kamu düzenine ilişkin ilişkin bulunması nedeniyle, yasa yolu incelemesi sırasında öncelikle harcın yasaya uygun olarak saptanması, eksiklik halinde giderilmesi için dosyanın mahkemesine iadesi gerekir. (Yargıtay H.G.K. 20/02/2013 gün 2012/8-1851;
 2013/264 sayılı kararı.) Dosya incelendiğinde, davalılar ... ile ... vekilinin istinaf dilekçesi vermesi üzerine istinaf başvurma harcı ile karar harcını yatırılması gerekirken hiç harç yatırılmadığı, adli yardım talep edildiği Dairemizce adli yardım talebini reddine dair verilen kararın kesinleştiği anlaşılmıştır. Bu nedenle İlk Derece Mahkemesince, gerekli masrafların tamamlattırılması için davalılar ... ile ... vekiline HMK’nın 344. maddesi uyarınca usulüne uygun süre verilmesi, süresinde harcın yatırılmaması halinde ise istinaf başvurusunun yapılmamış sayılmasına karar verilmesi, yatırılması halinde ise dosyanın diğer istinaf başvuruları ile birlikte incelenmesi için dairemize gönderilmesi gerekli bulunduğundan; açıklanan şekilde işlem yapılmak üzere dosyanın geri çevrilmesine karar vermek gerekmiştir.
 
 ## Ankara BAM 35. HD 2024/1097 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065234100)
 
 Davacılar vekili dava dilekçesinde; 31/12/2018 tarihinde davacı müvekkilleri ... ve ...'in yolcu olarak bulunduğu, davacı müvekkili ...'in sevk ve idaresindeki motorlu bisiklet ile seyir halindeyken, geriye kontrolsüz olarak U dönüşü yapan davalı sürücü sevk ve idaresindeki ... plaka sayılı aracın çarpması neticesinde trafik kazası meydana geldiğini, kazaya sebebiyet veren ... plaka sayılı aracın ...
 
@@ -41,6 +45,8 @@ Başvuru koşuluna ilişkin olarak, 2918 sayılı KTK'nın 14/04/2016 tarih ve 6
 H.D'nın 11.12.2018 tarih 2018/4932 E., 2018/12056 K. sayılı kararında, "... düzenlenmenin HMK'nın 115/2 maddesi kapsamında yargılama sırasında tamamlanabilir dava şartı olduğu kabul edildiğinden, başvuru yapılmadan dava açılmış olması halinde mahkemece öncelikle noksanlığının giderilmesi için davacıya kesin süre verilmeli, bu süre içinde dava şartı noksanlığı giderilmemişse dava, dava şartı yokluğu sebebiyle usulden reddetmeli, verilen süre içerisinde eksikliğin giderilmesi halinde ise yargılamaya devam edilerek, davanın esası hakkında karar verilmesi gerektiği" belirtilmiştir.
 
 ## İstanbul BAM 9. HD 2024/518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021845900)
 
 16.03.2021 tarihli bu ara karar ile bildirilen muayenelerin yaptırılmaması halinde bu delile dayanmaktan vazgeçmiş sayılacağını ve dosyanın mevcut delil durumuna göre değerlendirileceğine karar verilmiş olup, kesin süreyi kabul etmemekle birlikte davacının belirtilen muayeneyi yaptırmaması halinde dahi dosyanın mevcut haliyle ATK'ya gönderilerek maluliyet raporu düzenlenmesi gerektiğini, kaldı ki kesin süre verilen duruşma tarihi göz önüne alındığında Coronavirüs (Covid-19) salgınına denk geldiği için muayene işlemlerini tamamlayamadığını, hakimin süre belirlerken de takdir yetkisini, her somut olayın özelliğini, tarafların durumunu, objektif hukuk kurallarını ve hepsinin de üstünde yargılamanın amacını göz önüne alarak kullanmalı ve vereceği sürenin hakkı kısıtlamamasına bilhassa dikkat etmesi gerektiğini, nitekim Kanunun 90/2. fıkrasında, hâkimin haklı sebeplerin varlığı halinde kendisinin tespit ettiği süreleri değiştirebileceğinin düzenlendiğini, gerekli görürse bu konudaki kararından önce tarafları dinleyebileceğini öngördüğünü belirterek istinaf yasa yoluna başvurmuştur.
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. 6098 sayılı TBK'nun 50.maddesine göre "Zarar gören, zararını ve zarar verenin kusurunu ispat yükü altındadır. Uğranılan zararın miktarı tam olarak ispat edilemiyorsa, hakim olayların olağan akışını ve zarar görenin aldığı önlemleri gözönünde tutarak, zararın miktarını hakkaniyete uygun olarak belirler." Konuya ilişkin Yargıtay Hukuk Genel Kurulu
@@ -76,6 +82,8 @@ KTK'nın 97. Maddesindeki düzenleme ZMMS kapsamında sigorta şirketi hakkında
 
 ## Ankara BAM 35. HD 2023/922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907206500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin kaldırımda beklediği esnada ... plakalı firari araç sürücüsü tarafından ağır kusurlu olarak çarpması neticesinde müvekkilinin ayağının kırıldığını, bu nedenle 1.000,00 TL maddi tazminatının fazlaya dair dava ve ıslah hakları saklı kalmak kaydıyla olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -101,6 +109,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE; Ankara 10. Asliye Ticaret 
 
 ## Ankara BAM 26. HD 2023/676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951465000)
+
 Davacı vekili dava dilekçesinde özetle, 6.11.2014 tarihinde, sürücüsünün ... olduğu, davalıya ihtiyari mali sorumluluk sigorta poliçesi ile sigortalı ... plakalı aracın tek taraflı kaza yapması sonucu araçta yolcu olarak bulunan davacının yaralandığını, davacının sürekli işgöremezliğin belirlenmesi için taraflarınca açılmış Ankara 3. Asliye Ticaret Mahkemesinin 2015/76 Esas 2017/293 Karar sayılı dosyası ile görülen maddi tazminat davasında Ankara Üniversitesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen 10.05.2016 tarihli rapora göre, davacının vücut genel çalışma gücünden %37 oranında kaybetmiş olduğunun belirlendiğini belirterek 100.000 TL manevi tazminatın olay tarihi olan 16.11.2014 tarihinden itibaren ticari avans faizi ile karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle, dava dilekçesinde bahsi geçen... plakalı aracın davalı şirkete 08.11.2014-08.11.2015 tarihleri arasında geçerli ...
@@ -119,6 +129,8 @@ Dava, trafik kazasından kaynaklanan tazminat istemine ilişkindir.
 
 ## İstanbul BAM 9. HD 2023/358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874071400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -132,6 +144,8 @@ Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delill
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b.1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869699600)
 
 Davacı vekili dava dilekçesinde; davalı ...
 
@@ -160,10 +174,14 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 9. HD 2022/1853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812950800)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava, trafik kazasından kaynaklanan tazminat istemine dayanmaktadır. HMK'nın 347. maddesine göre " (1) İstinaf dilekçesi, kararı veren mahkemece karşı tarafa tebliğ olunur. (2) Karşı taraf, tebliğden itibaren iki hafta içinde cevap dilekçesini kararı veren mahkemeye veya bu mahkemeye gönderilmek üzere başka bir yer mahkemesine verebilir.(3) Kararı veren mahkeme, dilekçeler verildikten veya bunun için belli süreler geçtikten sonra, dosyayı dizi listesine bağlı olarak ilgili bölge adliye mahkemesine gönderir." Mahkemece verilen karar davalılar ... A.Ş. İle ... vekili tarafından istinaf edilmiştir. Davacı vekilinin, davalılar ... A.Ş. İle ... vekilinin istinaf dilekçesine karşı istinaf cevap süresi içerisinde katılma yolu ile istinaf talep ettiği görülmektedir. Ancak davacı vekilinin katılma yolu ile istinaf talebi üzerine istinaf başvurma harcı ve karar harcı ile istinaf gider avansının yatırılması gerekirken hiç harç yatırılmadığı, ayrıca bu dilekçenin diğer davalı .... vekiline tebliğ edilmediği anlaşılmaktadır.
 Bu durumda İlk Derece Mahkemesince, davacılar vekili tarafından verilen katılma yolu ile istinaf dilekçesinin davalı .... vekiline tebliğ edilerek cevap süresinin beklenmesi, aynı zamanda yatırılmayan başvuru harcı ile istinaf karar harcının ve gerekli masrafların tamamlattırılması için davacı vekiline HMK’nın 344. maddesi uyarınca usulüne uygun süre verilmesi, süresinde harcın yatırılmaması halinde ise istinaf başvurusunun yapılmamış sayılmasına karar verilmesi, yatırılması halinde ise dosyanın istinaf incelemesi için dairemize gönderilmesi gerekli bulunduğundan açıklanan şekilde işlem yapılmak üzere dosyanın geri çevrilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 8. HD 2022/1583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828044600)
 
 Asliye Hukuk Mahkemesi'nde dava açılmadan önce, gerekse ilgili mahkemece görevsizlik kararı verilmesiyle dosyanın 8.Asliye Ticaret Mahkemesi'ne gönderilmesi aşamasında zorunlu arabuluculuğa başvurularının bulunmadığı yönünde beyanda bulunduğu, davacı vekilinin oturum zaptına geçen beyanlarını imzasıyla da onayladığı, hal böyle olunca da davacının;
 Asliye Hukuk Mahkemesi'nce görevsizlik kararı verilmesinden ve bu kararın kesinleşmesinden sonra arabulucuya başvurmadığının sabit olduğu, istinaf aşamasında arabuluculuk anlaşamama tutanağının sunulmasının yasanın emredici hükmü karşısında sonuca etkili olmadığı gibi davacı vekilinin imzasıyla onayladığı; arabulucuya başvurmadıkları yönündeki beyanı karşısında ilk derece mahkemesince arabuluculuk anlaşamama tutanağının sunulması hususunda kesin süre verilmemesinde usul ve yasaya aykırılık olmadığı, bu suretle davacının; davalı şirketler yönünden arabulucuya başvurmadığı anlaşılmakla, ilk derece mahkemesince davalı şirketler yönünden açılan dava hakkında, dava şartı yokluğundan usulden red kararı verilmiş olmasında usul ve yasaya aykırılık bulunmamakta olup davacı vekilinin bu husustaki istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince reddine karar verilmesi gerekmiştir.(2)Türk Borçlar Kanunu'nun 49 ve devamı maddelerinde haksız fiil sorumluluğu düzenlenmiştir. Davalı sürücü ...'ya yönelik açılan dava TTK'nın 4.maddesinde sayılan ticari davalardan olmayıp uyuşmazlık, haksız fiil niteliğindeki trafik kazasından kaynaklanmaktadır.
@@ -173,6 +191,8 @@ Asliye Hukuk Mahkemesi'nce görevsizlik kararı verilmesinden ve bu kararın kes
 H Ü K Ü M/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf başvurusunun yukarıda (1) nolu maddede açıklanan nedenlerle istinaf başvurusunun HMK'nın 353/1-b/1.maddesi gereğince reddine, yukarıda 2 nolu maddede açıklanan nedenlerle kabulü ile istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/4.maddesi hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2022/1298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816186700)
 
 Dava, trafik kazası nedeniyle doğan hasar ve değer kaybı zararının ZMM sigortacısından tahsili talebine ilişkindir.
 
@@ -184,6 +204,8 @@ Yapılan yargılamaya, toplanan delillere, dosya içeriğine, hükmün dayandı�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 27/112018 tarihli ve 2017/504 Esas ve 2018/907 Karar sayılı ilamına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/2.maddesi gereğince KABULÜNE, (a) İstinaf yasa yoluna başvuran tarafından yatırılan nispi istinaf karar ve ilam harcının talep halinde iadesine, (b) İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,(c) İstinaf yasa yoluna başvuran tarafından istinaf aşamasında yapılan yargılama giderlerinin üzerinde bırakılmasına, 2- İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 27/112018 tarihli ve 2017/504 Esas ve 2018/907 Karar sayılı ilamının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/1194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808422800)
 
 Ancak dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı, dava şartı yokluğu sebebiyle usulden reddeder.Somut davada davacı tarafça, davanın açılmasından önce davalı sigorta şirketine herhangi bir başvuru yapılmadığı tarafların kabulündedir.Bu durumda ilk derece mahkemesince; KTK'nın 97.maddesi kapsamında davacı tarafa, davalı sigorta şirketine başvurmak suretiyle dava koşuluna ilişkin bu eksikliği gidermesi için kesin süre verilmesi, sigorta şirketince 15 gün içinde cevap verilmemesi veya verilen cevabın talebi karşılamaması halinde bu yöndeki dava şartının yerine getirildiği kabul edilerek davanın esasına girip deliller toplanıp değerlendirilerek ortaya çıkacak sonuca göre bir karar verilmesi, kesin süre içinde başvuruya ilişkin dava şartının yerine getirilmemesi halinde ise bu kez dava şartı yokluğundan davanın usulden reddine karar verilmesi gerekir.İlk derece mahkemesince, davalı sigorta şirketine karşı açılan dava yönünden tamamlanabilecek dava şartının yerine getirilmesi için davacı tarafa kesin süre verilmeksizin istinaf incelemesine konu kararın verilmesi hatalı olmuştur.
 Bu nedenle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-a/6.maddesi uyarınca istinaf eden vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılarak dosyanın gereği için mahkemesine geri gönderilmesine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.

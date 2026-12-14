@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2023/1968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958834500)
+
 İlk Derece Mahkemesi Kararının Özeti: İlk derece mahkemesince yapılan yargılama sonunda; Davanını kabulü ile 12.654,07 TL geçici iş göremezlik tazminatı ile 131.681,00 TL sürekli iş göremezlik tazminatı olmak üzere toplam 144.335,07 TL tazminat bedelinin temerrüt tarihi olan 21/08/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, dair karar verildiği anlaşılmıştır.Taraflarca İleri Sürülen İstinaf Sebepleri: Davalı ...
 
 …
@@ -52,6 +54,8 @@ Her ne kadar, davalı tarafından ZMSS yeni genel şartları ve 6111 Sayılı Ya
 
 ## İstanbul BAM 8. HD 2023/1957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967511800)
+
 Hukuk Dairesinin 08/06/2017 tarih, 2016/9647 Esas ve 2017/6578 Karar), buna göre geçici iş göremezlik tazminatı 6.842,64 TL' den % 20 müterafik kusur indirimi yapıldığında geçici iş göremezlik tazminatının 5.474,11 TL, daimi iş göremezlik tazminatı 75.653,43 TL' den % 20 müterafik kusur indirimi yapıldığında daimi iş göremezlik tazminatının 60.522,74 TL olduğu, ... plakalı aracı kaza tarihini kapsar şekilde KTK Zorunlu Mali Mesuliyet Sigortası ile sigortalayan davalı sigorta şirketinin davacı tarafın maddi zararından kaza tarihindeki poliçe limitleri içinde kalmak kaydıyla KTK'nın 97.
 Maddesine göre sorumlu olduğu, zararın haksız fiilden doğmuş olması ve bir ticari işletmeyi ilgilendirmemesi nedeniyle tazminat alacağına yasal faiz uygulanması gerektiği, davalı sigorta şirketine davadan önce başvurulduğu yapıldığı ispatlanamadığından temerrüdün dava tarihi itibarı ile oluştuğu, takdiri indirim yapılan kısım yönünden davacı tarafın yargılama masrafı ve vekalet ücreti sorumluluğunun bulunmadığı..." şeklindeki gerekçeyle; -Davanın KABULÜNE, -Sürekli iş göremezlik tazminatı 60.522,74 TL ile geçici iş göremezlik tazminatı 5.474,11 TL olmak üzere toplam 65.996,85 TL' nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte ve davalı sigorta şirketinin sorumlu olduğu miktar kaza tarihinde geçerli olan poliçe limitleri ile sınırlı olmak kaydıyla davalıdan alınarak davacıya verilmesine, fazlaya dair taleplerin reddine, karar verilmiştir. Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. İstinaf nedenleri; TBK'nın bedensel zararların hesaplanmasına ilişkin 55.madde hükmünün göz ardı edilmesi sonucunda müterafik kusur indirimi yoluna gidilerek eksik tazminat miktarına hükmedilmiş olmasının, usul ve yasaya aykırı olduğuna yöneliktir.
 Dava, trafik kazası neticesinde meydana gelen cismani zarara dayanılarak açılmış, maddi tazminat isteğine ilişkin olup; davacı vekilinin istinaf yasa yoluna başvuru dilekçesinde açıkça ileri sürülen sebeplerle sınırlı olarak yapılan inceleme neticesinde;
@@ -61,6 +65,8 @@ Dava, trafik kazası neticesinde meydana gelen cismani zarara dayanılarak açı
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE 2-İstinaf eden davacıdan alınması gereken 269 …
 
 ## İstanbul BAM 8. HD 2023/1953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968071100)
 
 İstinaf nedenleri; eldeki dava açılmadan önce sigorta şirketine yapılmış usulüne uygun bir başvuru olmadığından davanın dava şartı yokluğundan reddine karar verilmesi gerekirken, esas yönünden inceleme yapılmasının hatalı olduğu; kabule göre de geçici iş göremezlik zararının giderilmesinden SGK'nın sorumlu olduğunun gözetilmediği, maluliyetin ve kusurun hatalı belirlendiği, özellikle maluliyete ilişkin ATK raporları arasında oluşan çelişkinin giderilmediği, keza hükme esas alınan hesap bilirkişi raporunda davacının kaza tarihindeki yaşının yanlış belirlenmesi nedeniyle bakiye ömür süresinin de doğru bir biçimde tespit edilememesi sonucunda fazla tazminat hesaplandığı ve usulüne uygun bir başvuru bulunmadığından faiz uygulanmasının da usul ve yasaya aykırı bulunduğuna yöneliktir.Dava, trafik kazası neticesinde meydana gelen cismani zarara dayanılarak açılmış, maddi tazminat isteğine ilişkindir.1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesiyle çıkarılan sonuç ve oluşturulan hükümde, usul ve yasaya aykırı bir yön bulunmamasına ve özellikle İTÜ Mak.
 Fakültesi Otomotiv Anabilim Dalı Emekli Öğretim Görevlisi olduğu anlaşılan Y. Müh. ...'nun katılımıyla düzenlendiği anlaşılan 22/11/2019 günlü rapordaki kazanın oluş şekli, kazanın oluşumundaki taraf kusur durum ve oranlarının ne olduğuna ilişkin belirleme ve değerlendirmelerin dosyaya oluşa uygun denetlenebilir gerekçeler içermesi ve bu belirlemelerin olaydan sonra kolluk kuvvetlerince düzenlenen kaza tespit tutanağındaki kazanın meydana gelmesinde ... plaka sayılı araç sürücüsü ...'ın asli kusurlu olduğuna ilişkin değerlendirmeyle de örtüşmesi karşısında, hükme esas alınmasının doğru olmasına, ayrıca davacının kaza neticesinde maluliyete uğrayıp uğramadığına ilişkin olarak ATK 3. İhtisas Dairesi'nden temin edilen 06/08/2018 günlü raporun kaza tarihi itibariyle geçerliliği kalmayan Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri doğrultusunda düzenlenmiş olması, söz konusu bu rapora vaki itiraz üzerine ATK 2.
@@ -76,6 +82,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/-Usul ve yasaya uygun olan ve yuk
 
 ## İstanbul BAM 8. HD 2023/1934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972533000)
+
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı istemine ilişkindir.
 
 …
@@ -88,6 +96,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukar
 
 ## İstanbul BAM 8. HD 2023/1928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972524100)
+
 Asliye Ceza Mahkemesi'nin 2016/28 esas sayılı dosyasının sonucunun beklenilmesinin gerektiğini, davacının maluliyetine ilişkin kesin tespitin resmi makamlarca yapılmasını, daha sonra hazine müsteşarlığının 2010/4 sayılı genelgesi uyarınca aktüer siciline kayıtlı aktüer sıfatına sahip bilirkişinin görevlendirilmesini talep ettiklerini, 01/06/2015 tarihinde yürürlüğe giren ZMMS Genel Şartları'nın A.5 kapsamına giren teminat türleri başlıklı maddesinin (b) bendinde açıkça Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları ile sağlık giderleri teminatının SGK'nın sorumluluğuna dahil edildiğini ve müvekkili kurumun herhangi bir sorumluluğunun kalmadığını, müterafik kusur ve hatır taşıması indirimi yapılması gerektiğini belirterek, davanın reddine karar verilmesini talep etmiştir.İlk derece mahkemesince yapılan yargılama sonunda;
 "trafik kazasının oluşumunda sigortası bulunmayan aracın sürücüsü ... %10, davacı ... %90 oranında kusurlu olduğu, dava dilekçesinde geçici iş göremezlik maddi zararı ve geçici bakıcı gideri maddi zararı talepleri mevcut ise de; davacının iş göremezlik durumu ile bakıcı ihtiyaç durumunun sürekli olması nedeniyle, geçici iş göremezlik ve geçici bakıcı gideri yönünden ayrıca hesap yapılmasına yer olmadığı, davacının %10 kusura isabet eden bakıcı gideri maddi zararının 73.740,43 TL, %10 kusura isabet eden sürekli iş göremezlik maddi zararının 57.223,60 TL olduğu, hem bakıcı gideri hemde sürekli iş göremezlik maddi zararının 310.000,00 TL tutarındaki sakatlık teminat limitinin altında kaldığı bu itibarla davalı ...nın 130.964,03-TL maddi tazminat tutarından sorumlu olduğu, dava öncesinde davalı ...'na gerekli belgelerle birlikte 11.08.2016 tarihinde ihtarnamenin tebliğ edildiği anlaşılmakla temerrüt başlangıç tarihinin 11.08.2016 tarihinin (8) iş günü sonrası olan 23.08.2016 tarihi olduğu, işleyecek faiz nev'inin yasal faiz olduğu, tüm bu bilgiler ışığında davanın 57.223,60-TL sürekli iş görmezlik tazminatı, 73.740,43-TL bakıcı gideri olmak üzere toplam 130.964,03-TL üzerinden
 23/08/2016 temerrüt tarihinden itibaren işleyen yasal faizi ile kabulüne karar verilmesi gerektiği" gerekçesi ile;Davanın kabulü ile 57.223,60-TL sürekli iş görmezlik tazminatı, 73.740,43-TL bakıcı gideri tazminatı olmak üzere toplam 130.964,03-TL'nin 23/08/2016 temerrüt tarihinden itibaren işleyen yasal faizi ile davalıdan alınarak davacıya verilmesine karar verilmiş, verilen karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.Davalı vekilinin istinaf başvuru sebepleri;
@@ -99,6 +109,8 @@ Geçici bakıcı giderlerinden SGK'nın sorumlu olduğu, bakıcı giderlerinin b
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-İstanbul 15. Asliye Ticaret Mahkemesi'nin 22/09/2020 tarih ve 2016/983 Esas 2020/480 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/2 maddesi gereğince KISMEN KABULÜNE,a-)İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,b-)İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c-)İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2-)İstanbul 15. Asliye Ticaret Mahkemesi'nin 22/09/2020 tarih ve 2016/983 Esas - 2020/480 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/1882 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959997600)
 
 Dava, trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin davalı sigorta şirketinden rücuen tahsili (itirazın iptali) istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -114,6 +126,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-a-Davalı vekilinin yukar
 
 ## İstanbul BAM 8. HD 2023/1816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956032200)
+
 İlk derece mahkemesince yapılan yargılama sonunda; meydana gelen kaza nedeni ile meçhul araç sürücüsünün asli %100 oranında kusurlu olduğu, gerekçeli ve dosya kapsamına uygun hazırlanan aktüer bilirkişi raporundaki tespitler ışığında davacının trafik kazasına bağlı geçici iş göremezlik dönemine ait maddi zararının 6.633,26-TL, sürekli iş göremezlikten kaynaklı zararının ise 39.471,33-TL olduğu, davalı güvence hesabının, geçici iş göremezlikten kaynaklı 6.633,26-TL ve sürekli iş göremezlikten kaynaklı 39.471,33-TL olmak üzere toplam 46.104,59-TL'yi tazminle mükellef olduğu" gerekçesi ile;1-Davanın kabulü ile, davacı yararına geçici iş göremezlikten kaynaklı 6.633,26-TL, sürekli iş göremezlikten kaynaklı 39.471,33-TL olmak üzere toplam 46.104,59-TL maddi tazminatın temerrüt tarihi olan 20/03/2017 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsili ile davacıya ödenmesine karar verilmiş, verilen karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur. Davalı vekilinin istinaf başvuru sebepleri;
 Kazanın meydana gelmesinde kusurlu olduğu ileri sürülen plakası ve sürücüsü tespit edilemeyen motosikletin kusuru ve sorumluluğunun tespit edilmemesi dolayısıyla başvurunun kabulünün mümkün olmadığı, davacıya SGK tarafından geçici iş görmezlik ödeneği ödenip ödenmediğinin araştırılmadan karar verilmesinin hatalı olduğu, faiz başlangıç tarihinin hatalı olduğu, müvekkili şirketin dava tarihinden itibaren yasal faizle sorumlu olduğu, hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı istemine ilişkindir. Dosya kapsamından; 08/05/2012 tarihinde sürücüsü ve plakası tespit edilemeyen bir motosikletin kendisine çarpması sonucu davacının ATK 2.İhtisas Kurulunun raporunda tespit edildiği üzere %4,1 oranında meslekte kazanma gücünden kaybetmiş sayılacak ve iyileşme süresi kaza tarihinden itibaren 9 aya kadar uzayabilecek şekilde yaralandığı, plakası tespit edilemeyen aracın meçhul sürücüsünün kusurlu olduğu iddiasıyla Güvence Hesabı aleyhine maddi tazminat istemiyle eldeki davanın açıldığı, anlaşılmaktadır.
 
@@ -122,6 +136,8 @@ Kazanın meydana gelmesinde kusurlu olduğu ileri sürülen plakası ve sürüc�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/1815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956062600)
 
 Davalı vekili cevap dilekçesinde özetle; 06.06.2017 tarihinde davacıya müvekkili kurum tarafından 11.053,00-TL ödeme yapıldığını, davacıya ödenen tazminatın ibraname mukabilinde yapıldığını, müvekkili kurumun başkaca bir sorumluluğunun bulunmadığını, davacının müvekkili kurumdan talep etmiş olduğu tedavi ve bakıcı giderlerine bağlı maddi tazminat isteklerinin reddi gerektiğini belirterek, haksız ve mesnetsiz açılan davanın reddine karar verilmesini talep etmiştir.
 
@@ -141,6 +157,8 @@ Somut olayda; kaza tarihi 18/01/2013 tarihi olup kaza tarihi itibariyle yürürl
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/1814 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958911900)
 
 İlk derece mahkemesince yapılan yargılama sonunda; "davalı sigorta şirketinin zorunlu mali mesuliyet sigortacısı olduğu ... plakalı aracın karıştığı trafik kazası sonucu davacının yaralandığı, kazanın oluşumunda ... plakalı araç sürücüsünün yüzde yüz kusurlu olduğu, davalı sigortacı şirketin kusur ve teminat limiti oranında zarardan sorumlu olduğu, kaza tarihi itibariyle Özürlülük Ölçütü, Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümleri yürürlükte olduğundan bu yönetmeliğe göre davacının maluliyet oranının tespit edildiği, yaptırılan aktüerya bilirkişi incelemesiyle davacının talep edebileceği sürekli ve geçici iş göremezlik tazminat miktarlarının tespit edildiği" gerekçesi ile; Davanın kabulü ile, 105.278,22 TL sürekli iş göremezlik tazminatının 10/01/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı taraftan alınarak davacı tarafa verilmesine,9.393,07 TL geçici iş göremezlik tazminatının 10/01/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı taraftan alınarak davacı tarafa verilmesine karar verilmiş, verilen karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.Davalı ...
 Sigorta AŞ vekilinin istinaf başvuru sebepleri; Bilirkişi raporunda yapılan hesaplamanın ZMMS genel şartlarında belirtilen belirli süreli hayat formülüne göre yapılmadığı, bilirkişi raporunda hatalı hesaplama yapılmış olduğu, geçici iş görmezlik tazminatının poliçe teminatı kapsamında olmadığı, geçici iş göremezlik tazminatının poliçe teminatı kapsamı dışında olduğunun gözetilmemesinin hatalı olduğu, işleten değişikliği hususu araştırılmadan hüküm kurulmasının hatalı olduğu, dosya kapsamında kusur tespitine ilişkin alanında uzman bilirkişilerden herhangi bir rapor alınmadan yalnızca kaza anında tutulan ve doğruluğu teyit ettirilmemiş kaza tespit tutanağında belirtilen kusur oranlarına istinaden hesaplama yaptırılarak hüküm kurulmasının hatalı olduğu hususlarına ilişkindir.Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir. Dosya kapsamından;

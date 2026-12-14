@@ -113,6 +113,8 @@ Davacı vekili ile davalılar... ve ... vekilinin istinaf başvurularının ayr�
 
 ## Adana BAM 3. HD 2026/1654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208356000)
+
 Davalı vekili cevap dilekçesinde; Usul ve esasa ilişkin olarak sunulan gerekçeler dikkate alınarak davanın reddine, yargılama gideri ve vekalet ücretinin davacı üzerinde bırakılmasını talep etmiştir.
 
 …
@@ -228,6 +230,8 @@ ispatlanıp ispatlanmadığı değerlendirilerek sonucuna göre bir karar verilm
 İzmir 6.Asliye Ticaret Mahkemesinin 15.01.2024 tarih 2020/226 E. - 2024/14 K. sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2026/1567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207245800)
 
 Davalı ... Sigorta A.Ş vekili dilekçesinde; yetki itirazlarının kabul edilerek dosyanın yetkili mahkemeye gönderilmesini, mahkeme aksi kanaatteyse usule yönelik cevapları dikkate alınarak davanın esastan ve usulden reddine, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasını talep etmiştir.
 

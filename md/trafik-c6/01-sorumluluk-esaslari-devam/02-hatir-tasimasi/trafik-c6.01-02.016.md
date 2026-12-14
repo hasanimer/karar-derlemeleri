@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/1095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801491900)
+
 Mahkemece yapılan yargılama sonucunda; iddia, savunma, toplanan deliller, bilirkişi raporları ve tüm dosya kapsamı gözetilerek, davacının yaralanmasıyla sonuçlanan trafik kazasının oluşumunda, tescilsiz motosiklet sürücüsü dava dışı ...'in %40 oranında davaya karışan ve yine dava dışı olan ... plaka sayılı araç sürücüsü ...'ın ise %60 oranında kusurlu bulunduğu, davacının kaza neticesinde %3,3 oranında kalıcı iş gücü kaybına uğradığı, iyileşme sürecinin 6 ay olduğu, davacının tescilsiz araçta yolcu olması nedeniyle, kazanın oluşumunda herhangi bir kusuru bulunmasa dahi yaralanmasının niteliği gözetildiğinde, dizlik takmaması ve diğer koruyucu ekipmanları kullanmaması nedeniyle, müterafik kusurlu sayılacağı, ayrıca tescilsiz araçta hatır için taşındığının anlaşıldığından, belirlenen tazminat miktarından müterafik kusur ve hatır taşıması indirimi yapılması gerektiği benimsenerek, tescilsiz motosiklet sürücüsünün kusur oranı gözetilerek düzenlendiği anlaşılan, aktüar bilirkişi raporu doğrultusunda belirlenen toplam 12.132,22-TL tazminat miktarından %20 oranında hatır taşıması indirimi ve %20 oranında müterafik kusur indirimi yapılmak suretiyle davanın kısmen kabulü ile 7.764,62-Tl'nin
 dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin taleplerin ise reddine karar verilmiştir. Karara karşı, davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. İstinaf nedenleri; kaza anında vekil edeninin koruyucu ekipman kullanıp kullanmadığı tam olarak belirlenmeden ve belirlenmiş olsa dahı yasal olarak takılması zorunlu bulunmayan dizlik ve koruyucu ekipmanların kullanılmadığı gerekçesiyle, belirlenen tazminattan %20 oranında müterafik kusur indiriminin yapılmasının isabetsiz olduğu, kabule göre de takdire indirim nedeniyle, davanın kısmen kabulü halinde vekil edenin yargılama giderlerinden ve vekalet ücretlerinden sorumlu tutulmaması gerektiğinin gözetilmediği, bu nedenle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;
 
@@ -50,6 +52,8 @@ Ek raporda hesaplanan, doğrudan tedaviye ilişkin olmayan ulaşım ve sair gide
 
 ## İzmir BAM 11. HD 2022/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779969500)
+
 Davalı ... vekili cevap dilekçesi sunmamıştır.
 
 …
@@ -61,6 +65,8 @@ Dava, trafik kazasında desteğin vefatından kaynaklanan destekten yoksun kalma
 Hatır taşıması def'inden ancak hatır taşıması yapan araç sürücüsü, işleteni ve sigortacısı yararlanabilir. Eldeki davada davacıların murisinin davalı ... Sigorta Şirketi'nin zorunlu mali sorumluluk sigortacısı olduğu ... plakalı araçta yolcu olmaması nedeniyle, davalı ... Sigorta Şirketi ve davalı sürücü ... yararına hatır taşıması nedeniyle maddi tazminattan indirim yapılması mümkün değildir. Davalı ... Sigorta Şirketi ve davalı sürücü ... vekilinin bu yöndeki istinaf sebepleri de yerinde görülmemiştir.
 
 ## İstanbul BAM 40. HD 2022/985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776769700)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
@@ -75,6 +81,8 @@ Sigorta AŞ'nin tazminatı ödeme yükümlülüğünün KTK'nin 99'uncu maddesin
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekili ile davalı ... Sigorta AŞ vekilinin istinaf başvurularının ayrı ayrı kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2022/707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761338200)
 
 Dairemizce verilen bu karardan sonra ilk derece mahkemesince yapılan yargılamada; kararda işaret edilen hususlar bakımından gerekli araştırmaların yapıldığı, konuya ilişkin olarak önceki raporu düzenleyen aktüer bilirkişiden rapor temini yoluna gidildiği ve aktüer bilirkişi tarafından düzenlenen 03/11/2021 günlü raporda; asgari ücretteki değişiklikler ile Yargıtay Özel Dairesinin bakiye yaşam süresi bakımından TRH - 2010 Yaşam Tablosunun uygulanması gerektiğine ilişkin içtihatları değerlendirilerek ve davacının askerlikte geçirdiği sürece gelir elde edemeyeceği varsayımından hareketle fiili askerlik süresi tenzili yapılarak, davacının talep edebileceği kalıcı iş göremezlik tazminatının yeniden hesaplanmasından sonra, davacı vekili tarafından dosyaya sunulan bedel artırım dilekçesi ile birlikte sürekli iş göremezlik tazminatına ilişkin taleplerini 9.188,91-TL'den 11.025,79-TL'ye çıkarttıkları açıklanmıştır.
 Mahkemece yapılan yargılama sonucunda; -Davanın Kabulüne, -Davacının geçici iş göremezlik zararı için 1.708,55-TL ve sürekli iş göremezlik zararı için 11.025,79-TL olmak üzere toplam 12.734,34-TL maddi tazminatın 07/10/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, karar verilmiştir. Kaldırma gönderme kararından sonra mahkemece verilen bu karara karşı ... vekili tarafından istinaf yasa yoluna başvurulmuştur.
@@ -92,6 +100,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Yukarıda başlıkta yazılı bulunan ilk derece 
 
 ## İstanbul BAM 8. HD 2022/677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768282600)
+
 Maddesine göre, Türk Milleti adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yapılan açık duruşmalar ve yargılama sonunda(Ay. m.141); toplanan/sunulan deliller, nüfus kaydı, trafik kazası tespit tutanağı, SGK müzekkeresi, araç tescil bilgileri, sigorta poliçesi ve hasar dosyası, kusur tespiti, Ceza/Soruşturma dosyası, sosyal ve ekonomik durum araştırması, ATK raporu, hesap/Aktüer raporu, ıslah dilekçesi, iddia ve savunmalar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; 15.12.2016 tarihinde sürücü ...'nın sevk ve idaresindeki ... plakalı aracı ile uçuruma yuvarlanması nedeniyle tek taraflı ve ölümlü trafik kazası meydana geldiği, kazada araçta yolcu olarak bulunan ...'ün öldüğü, kazanın meydana gelmesinde dava dışı sürücü ...'nın %100 oranında kusuru olduğu, müteveffaya atfedilecek herhangi bir kusurun bulunmadığı, davacıların müteveffa/desteğin çocukları olduğu, mahkememizce İstanbul ATK 1.
 
 Adli Tıp İhtisas Kurulundan alınan rapora göre müteveffanın 15/12/2016 tarihinde maruz kaldığı trafik kazasına bağlı yaralanması ile ölümü arasında illiyet bağının bulunduğu, davada trafik(ZMMS) poliçesini düzenleyen sigorta şirketinin de taraf olması nedeni ile poliçe tarihi itibariyle 01/06/2015 tarihinde yürürlüğe giren Genel Şartların uygulanması gerektiği, bu doğrultuda hazırlanan gerekçeli, denetime elverişli ve somut olaya uygun olması nedeniyle hükme esas alınan hesap bilirkişisi raporuna göre davacı ...' ün 37.621,92 TL, yine davacı 14.626,93 TL destekten yoksun kalması nedeniyle zarara uğradıkları, her ne kadar davalı vekilince istiap haddinin aşılması nedeniyle müterafik kusur indirimi talep edilmiş ise de desteğin yolcu bulunduğu aracın bir sürücü, iki yolcu kapasitesi bulunduğu, destek ... araca bindiğinde istiap haddinin aşılmadığı, daha sonra seyahat sırasında araca dava dışı ...' in 3. yolcu olarak binmesi nedeniyle istiap haddinin aşıldığı, istiap haddinin bu şekilde aşılmasında desteğe yüklenebilecek herhangi bir kusurun bulunmadığı, bu nedenle istiap haddi ile ilgili olarak tazminattan indirim yapılmasının gerekli olmadığı, ayrıca desteğin traktörünü değiştirmesi
@@ -107,6 +117,8 @@ HÜKÜM/ Gerekçe uyarınca; 1/İstanbul Anadolu 9.Asliye Ticaret Mahkemesi'nin 
 …
 
 ## Ankara BAM 35. HD 2022/644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842290200)
 
 Davacı vekili dava dilekçesinde; 27/04/2016 tarihli trafik kazası neticesinde müvekkilinin yaralandığını, kazanın meydana gelmesinde davalı sigorta şirketine sigortalı ... plakalı ve ... plakalı araçların kusurlu olduğunu, müvekkilinin ise araçta yolcu konumunda olduğunu ve kazanın meydana gelmesinde kusurunun bulunmadığını, davalı sigortanın ZMMS poliçesi kapsamında müvekkilinin geçici iş göremezlik, tedavi giderleri bakıcı giderlerinden sorumlu olduğunu, dava açılmadan önce sigorta şirketine başvuruda bulunduklarını ancak davalı sigortanın yaptığı ödemenin cüzi miktarda kaldığını, müvekkilinin acziyetinden dolayı ödemeyi kabul ettiğini, davalıdan halen alacağının bulunduğunu ibrayı kabul etmediklerini belirterek, 15,00 TL daimi maluliyet tazminatı, 15,00-TL geçici iş göremezlik tazminatı, 10,00 TL tedavi gideri, 10,00 TL bakıcı gideri alacağı, 100,00 TL daimi maluliyet tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -127,6 +139,8 @@ ilişkin her hangi bir düzenlemenin de yer almaması, 6111 sayılı Yasa ile ge
 Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767913000)
 
 İlk derece mahkemesince yapılan yargılama sonunda; "Somut olayda, 13.02.2015 tarihinde davalıya ZMMS poliçesi bulunan ... plaka sayılı aracın tek taraflı karışmış olduğu kazada, araçta yolcu olarak bulunan ve aynı zamanda aracın işleteni olan ...'in vefat ettiği, mütevaffa ...'in davacının eşi olduğu, kazanın meydana gelmesinde; araç sürücüsü ...'in yüzde yüz kusurlu olduğu hususları; tüm dosya kapsamı, Isparta Cumhuriyet Başsavcılığı'nın 2015/1679 sayılı soruşturma dosyası ve 12.02.2019 tarihli denetime ve hüküm kurmaya elverişli bilirkişi raporundan anlaşılmakla, bilirkişi marifetiyle hesaplattırılan destek zararının davalıdan tahsiline karar verilmiş, aracın dava dışı sürücüsünün-araçta yolcu olan murisin oğlu olması karşısında ahlaki görevin ifası niteliğinde olan taşıma hatır taşıması olarak değerlendirilmemiş, davalıya zorunlu mali sorumluluk sigorta poliçesi ile sigortalı araçta yolcu olan işletenin vefatı halinde, davacının destekten yoksun kalma zararının sigorta teminatı kapsamında kalıp kalmadığı noktasında Yargıtay Hukuk Genel Kurulunun 22.02.2012 gün, 2011/17-787 Esas, 2012/92 Karar; 16.01.2013 gün, 2012/17-1491 Esas, 2013/74 Karar;
 15.06.2011 gün, 2011/17-142 Esas, 2011/411 Karar; 27.06.2012 gün, 2012/17-215 Esas, 2012/413 Karar sayılı kararlarında belirlenen ilkeler çerçevesinde davanın kabulüne karar vermek gerekmiştir." gerekçesi ile; Davanın KABULÜ ile, 143.474,19-TL destekten yoksun kalma tazminatın 04/05/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, verilen karara karşı davalı vekili tarafından yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur. Davalı ... Sigorta A.Ş vekilinin istinaf başvuru sebepleri; Davacının desteği müteveffa ...'in, müvekkili şirket tarafından sigortalanan aracın işleteni olduğu, müteveffa ... ve onun ölümü nedeniyle yansıma zarara uğrayan davacının sigortanın sağladığı teminatın kapsamı dışında yer aldığı, bu nedenle davanın reddi gerekirken kabulüne karar verilmesinin hukuka aykırı olduğu, hususlarına ilişkindir.

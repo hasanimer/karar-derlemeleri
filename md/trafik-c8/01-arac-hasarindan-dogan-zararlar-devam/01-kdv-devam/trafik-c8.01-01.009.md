@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2023/1598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967321500)
+
 Davalı ... süresinde cevap dilekçesi sunmamış, bilahare sunmuş olduğu dilekçesinde, kusurlunun davacı tarafın olduğunu, hasara ilişkin yapılan tespite karşı itirazda bulunduğunu, kazaya karışan aracın eski bir araç olduğunu, tespit edilen rakamın abartılı olduğunu, kusura göre tespit edilen hasardan düşme yapılması gerektiğini bu konuda bilirkişi raporunun alınmasını, davacının davasında haksız olduğunu savunarak açılan davanın reddine karar verilmesini talep etmiş, davalı ... adına usulüne uygun tebligat yapılmasına rağmen herhangi bir cevap sunmadığı görülmüştür.
 
 …
@@ -34,6 +36,8 @@ Devlet Hastanesi bahçesinde hasarlı olarak park halinde ve tamir edilmemiş ol
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/1448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943084200)
 
 Davacı vekili 13/11/2020 tarihli bedel arttırım dilekçesi ile; bakiye hasar bedeli ve değer kaybı maddi tazminat istemin arttırarak toplam 46.301,04 TL maddi tazminatın( 4.693,40 TL'sinden ZMSS, geri kalan miktardan İMSS olarak sorumlu tutulmasına) temerrüt tarihi olan 24.12.2019 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -60,6 +64,8 @@ hasar tazminat bedeli olarak 09.01.2020 tarihinde 26.549,99.-TL ödeme yaptığ�
 
 ## İstanbul BAM 8. HD 2023/1379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939186400)
+
 Dosyaya sunulan sigorta şirketi tarafından alınan bilirkişi raporunda; davalı şirkete karşı rücu davası açma konusunda dava şartının oluşmadığı görüşünün bildirilmesi üzerine bilirkişi heyeti oluşturularak rapor alındığı, bilirkişi heyeti 05/11/2018 tarihli raporunda; olayın davacı tarafın ileri sürdüğü gibi meydana gelmesinin mümkün olduğu, onarım masrafının KDV hariç 27.667,00-TL olduğunun belirtildiği, onarım bedeline itirazlar üzerine mahkemece yeni bir bilirkişiden rapor alındığı, bilirkişi tarafından verilen 15/01/2019 tarihli raporda; araçtaki toplam hasar tutarının KDV hariç 29.915,69-TL (KDV dahil 35.300,51-TL olabileceği, aracı kullanamamaktan doğan zararın 1.200,00-TL olduğu yönünde görüş açıklandığı, mahkemece raporlar arasındaki çelişkinin giderilmesi için ATK Trafik İhtisas dairesinden rapor alınmasına karar verildiği, ATK Trafik İhtisas Dairesi tarafından düzenlenen 12/09/2019 tarihli raporda; kazanın davacı veya davalı tarafından iddia edilen şekilde meydana gelip gelmediğinin belirlenmesinin mümkün olmadığı, gerçek hasar bedelinin 30.240,80-TL, araç yoksunluğu bedelinin 630,00-TL olduğu yönünde görüş açıklandığı, ilk derece mahkemesi tarafından ise, davalı ...
 şirketinin olayın davacı sigortalının iddia ettiği gibi gerçekleşmediğini ispat edemediği görüşünden hareketle davalının meydana gelen sonuçtan sorumlu olacağı, hasar ve ikame araç bedeline ilişkin ise gerek alınan ekspertiz raporu ile uygunluk göstermesi gerekse de piyasa koşullarını gözetmesi nedeniyle 15/01/2019 tarihli bilirkişi raporunun hükme esas alınması gerektiği sonucuna varılarak karar verildiği anlaşılmıştır.HMK'nın 281.maddesinde tarafların bilirkişi raporunda eksik gördükleri hususların bilirkişiye tamamlattırılmasını, belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilecekleri, mahkeme bilirkişi raporundaki eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulmasını sağlamak için bilirkişiden ek rapor alabileceği, ayrıca gerçeğin ortaya çıkması için gerekli görürse yeni görevlendireceği bilirkişi aracılığıyla tekrar inceleme yaptırabileceği, HMK'nın 282.maddesinde hakimin bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerledireceği düzenlenmiştir.
 
@@ -72,6 +78,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul Anadolu 4. Asliye Ticar
 
 ## İstanbul BAM 40. HD 2023/1288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948056400)
+
 Bu nedenle eldeki davada, davalı sigorta şirketi yönünden, ispat yükünün yer değiştirdiğinden söz edildiğine olanak bulunmamaktadır.Hükme esas alınan bilirkişiler tarafından 5684 sayılı Sigortacılık Kanunu'nun 22'nci maddesinin 17'nci fıkrası uyarınca maddî hasarla sonuçlanan trafik kazaları için kanıt niteliğini taşıyan ve sigorta tazminatının ödenmesinde Karayolları Trafik Kanununun (KTK) 99'uncu maddesindeki kaza ve zarara ilişkin kaza ve zarara ilişkin tespit tutanağı hükmünde olan yetkili sigorta ekspertiz raporu da değerlendirilerek düzenlenen ve hükme esas alınan raporda, aşırı süratli araç kullanan önündeki araçlarla arasında güvenli ve yeterli izleme mesafesi bırakmayan davalı ...
 
 Sigorta AŞ'ye ZMSS poliçesiyle sigortalı ... plakalı minibüs sürücüsü davalı ...'un %100 oranında asli ve tam kusurlu olduğu, davacıya kasko poliçesiyle sigortalı ... plakalı otomobilde meydana gelen hasarın 25.989,94 TL, KDV dahil hasarın 30.500 TL, aracın ikinci el rayiç değerinin 43.000 TL, sovtaj bedelinin 21.500 TL dolayısıyla gerçek hasar miktarının 21.500 TL olduğu bildirilmiş, böylece davalı sürücü ...'un yönetimindeki minibüs ile davacıya kasko poliçesi ile sigortalı otomobilin kaza sırasındaki konumları ve sürücülerinin davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranlarının; yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde; dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının, davacıya kasko poliçesi ile sigortalı otomobilde oluşan hasar bedelinin açıklanan biçimde maddi hasarlı trafik kazaları bakımından kanıt niteliği taşıyan kasko ekspertiz raporu ile saptanan parçalar ve işçiliklerin KDV dahil bedeli ile hesaplandığının anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere
@@ -82,6 +90,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalılar ... Sigorta A�
 …
 
 ## Ankara BAM 21. HD 2023/1237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945243500)
 
 Davalı vekili cevap dilekçesinde özetle; Davaya konu kazanın çift devre 2x3B 1272 MCM iletkenli 380 kV Gölbaşı Sincan E.İ. Hattı (Yenileme) tesisi işinde iletkenlerin demontajı esnasında vuku bulduğunu, müvekkili kurum ile ....A.Ş. arasında imzalanan 13/06/2018 tarihli ve H 298 refaranslı sözleşme ile 13.D03.1140 proje numarasıyla yer alan 2x3B 1272 MCM İletkenli 380 kv Gölbaşı - Sincan (YENİLEME) E.İ.Hattının anahtar teslimi esasıyla demontaj ve yapım işinin ihale edildiğini, sözleşme hükümleri gereğince yüklenici firma tarafından ...
 
@@ -107,6 +117,8 @@ El piyasa değerinin ise 263.976,00 TL, kasko ekspertiz raporuna göre 275.000,0
 
 ## İzmir BAM 11. HD 2023/1228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933611200)
+
 Davacı vekili 07.08.2018 tarihli bedel arttırım dilekçesi ile, dava değerini 18.000,00 TL'ye çıkarttıklarını bildirmiş, bilahare 18.03.2020 tarihli ıslah dilekçesi ile dava değerini 18.400,00 TL'nin davalılardan müştereken ve müteselsilen kaza tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -124,6 +136,8 @@ karşı zamanında fren - direksiyon tedbirine başvurmadığı olayda %80 oran�
 İzmir 2. Asliye Mahkemesinin 20.10.2020 tarih 2017/980 Esas 2020/626 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/1166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915272000)
 
 İlk derece mahkemesince; ".....Davacı tarafın ihtiyati haciz talebinin reddine..." şeklinde karar verilmiştir.
 
@@ -160,6 +174,8 @@ Davacı ve davalı işleten şirket vekilinin istinaf başvurularının ESASTAN 
 
 ## İzmir BAM 11. HD 2023/800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896538800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, 14.09.2019 tarihinde meydana gelen kaza sebebiyle davalı sigorta şirketinin limiti ile sınırlı olmak üzere gerçek zarardan sorumlu olduğu, araçta kaza nedeniyle oluşan davacının uğradığı 9.843,14TL hasar bedeli ve 5.000,00 TL değer kaybına ilişkin zararın gerçek zarar kapsamında ve teminat limiti (39.000,00 TL) içerisinde bulunduğu, BK m.
 
 …
@@ -176,6 +192,8 @@ Dosyada alınan bilirkişi raporunda, davalı tarafından ZMMS sigortası yapıl
 Davalı sigorta vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893339100)
 
 Dava konusu 07.06.2018 tarihinde meydana gelen kaza nedeniyle İDM tarafından dosyanın makine mühendisi bilirkişiye tevdi edildiği, bilirkişi ... tarafından dosyaya sunulan 23.09.2019 havale tarihli bilirkişi raporunda; meydana gelen kazanın iki aşamalı olup, sürücü ...'nün idaresindeki ... plakalı aracın 2918 sayılı KTK'nun 56,84/d maddeleri gereğince arkadan çarpma sorunu işlediğinden kazanın oluşumunda asli ve tam (%100) oranında kusurlu, sürücü ...'in kazanın oluşumunda herhangi bir kusurunun bulunmadığı, davacının aracında yedek parça işçilik ve KDV dahil olmak üzere 47.510,60 TL tutarında hasarın meydana geldiği, davalı sigortanın bu hasardan sorumlu olmadığı yönünde rapor tanzim edildiği, bilahare bilirkişi raporuna itirazlar sebebiyle dosyanın yeni bir makine mühendisi bilirkişiye tevdi edildiği, bilirkişi ... tarafından tanzim edilen 22.11.2019 havale tarihli bilirkişi raporunda ise; ... plakalı araç sürücüsü ...'in eşit derecede %50 kusurlu olduğu, sürücü ...'nün de eşit derecede %50 oranında kusurlu olduğu, sürücü ... yönünden atfı kabil kusurunun olmadığı, araçta meydana gelen 47.000,00 TL tutarlı zarardan %60 indirim yapılarak 23.500,00 TL'sinden davalı sigortanın %40'ı
 olan 23.500,00 TL'sinden davacı sürücünün sorumlu olduğu yönünde rapor tanzim edildiği, sonrasında raporlar arasındaki çelişkinin giderilmesi için dosyanın trafik ve makine mühendisi bilirkişilerden oluşan üçlü bilirkişi heyetine tevdi edildiği, bilirkişi heyetinin 27.01.2020 havale tarihli raporunda ise; meydana gelen kazanın iki etaba ayrılarak birinci etabı yönünden ... plaka sayılı otomobil sürücüsü ...'in ters yönden gelerek sebebiyet verdiği kazada %100 oranında asli ve tam kusurlu olduğu, sürücü ...'in kazanın birinci etabı yönünden kusurunun bulunmadığı, kazanın ikinci etabının oluşumunda hızını azaltmayarak öndeki araçla güvenli mesafe bırakmayan davacı sürücü ...'nün asli ve %100 oranında kusurlu olduğu, sürücü ...'e ise atfı kabil kusurun bulunmadığı, dolayısıyla davacının talebinden ... plaka sayılı aracın ZMMS'si olan davalı sigortanın sorumluluğunun olmadığı yönünde rapor tanzim edildiği, Mahkemece ikinci bilirkişi raporuna itibar edilmeyerek karar verildiği, ancak hükme esas alınan bilirkişi raporlarında kazanın bir bütün olarak değerlendirilmeyip, etaplara ayrılmak suretiyle kusur saptamalarında bulunulması yerinde değildir.

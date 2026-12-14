@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2024/331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010628800)
+
 Davacı vekili dava dilekçesinde; davalı ...'a ait iş makinesinin 28/08/2019 tarihinde, sürücü ... sevk ve idaresinde iken müvekkiline ait araca arkadan çarparak maddi hasara sebep olduğunu, kaza sonrası dava dışı araç sürücüleri arasında düzenlenen 28/08/2019 tarihli trafik kaza tespit tutanağı ile davalıya ait aracın sürücüsünün müvekkili şirkete ait araca arkadan çarparak hasarlanmasına sebebiyet verdiğini ve kusurunu açıkça kabul ettiğini, araçta oluşan hasarın miktarının 11/09/2019 tarihli bağımsız ekspertiz raporu ile 5.576,81 olarak belirlendiğini, 06/09/2019 tarihli değer kaybı raporuna göre 4.201,00 TL değer kaybı olduğunu, bu zararların tazmini amacıyla Ankara Batı İcra Müdürlüğünün 2021/10626 Esas. sayılı takip dosyası ile başlatılan ilamsız icra takibine davalı-borçlunun haksız itiraz ettiğini, Zorunlu Arabuluculuk görüşmelerinden bir sonuç alınmadığını belirterek, davalının takibe giren miktar olan 10.462,51-TL (asıl alacak +işlemiş faiz) yönünden haksız itirazlarının iptaline, %20'den aşağı olmamak üzere inkâr tazminatına karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; davalının adresinin Sincan, icra takibinin ise Ankara Batı icra dairesinde yapıldığını, mahkemenin yetkisiz olduğunu müvekkilinin ZMMS sigortasının bulunduğunu, bu zararın sigorta güvencesi kapsamında olduğunu, ... Sigorta ile yapılan sigorta poliçesinin yapılma tarihi poliçe bilgilerinde ve kaza tespit tutanağında görüleceğini, kazanın oluş saati 28/08/2019 saat 14:00 olduğunu, sorumlu olan tarafın ...
@@ -44,6 +46,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi
 
 ## İzmir BAM 11. HD 2024/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998707200)
+
 Dava, trafik kazası nedeni ile davacının aracında oluşan hasar, değer kaybı ve mahrumiyet zararının işletenin hukuki sorumluluğu ve ZMMS kapsamında tahsili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne, karar verilmiştir.
 
 …
@@ -63,6 +67,8 @@ Davalı vekili cevap dilekçesinde; davanın belirsiz alacak davası olarak aç�
 
 ## Ankara BAM 35. HD 2024/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999444500)
+
 Dava, davacı tarafından dava dışı kişilere ödenen manevi tazminat ve ferilerinin, sigorta şirketine İMMS klozu gereğince rücuu için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -74,6 +80,8 @@ KTK'nın 85. maddesi kapsamındaki, işletenin sorumluğunda kalan zararların Y
 Davalı vekilinin istinaf başvurusunun KABULÜ İLE, Ankara 7. Asliye Ticaret Mahkemesi tarafından verilen 20/02/2020 tarihli, 2018/554 Esas – 2022/110 Karar sayılı kararın, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Gaziantep BAM 3. HD 2024/119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998522400)
 
 Davacı vekili dava dilekçesinde özetle; ........ tarihinde müvekkillerinin murisi ...'nin kullandığı ve davalı sigorta şirketi nezdinde ZMSS poliçesi ile sigortalı bulunan :........ plakalı çekici ve buna bağlı .......... plakalı tanker yarı römork ile ......... plakalı araca çarpışması sonucu muris ......'ın hayatını kaybettiğini, kaza tespit tutanağında müteveffanın asli ve tam kusurlu bulunduğunu, müvekkillerinin müteveffanın desteğinden yoksun kaldıklarını, müvekkilleri adına davalı sigorta şirketine başvuru yaptıklarını, başvurunun 15 gün sonrası olan 07/08/2018 tarihinde müvekkillerine davalı tarafça ........... TL'nin ödendiğini, ödeme tarihi olan 08/02/2019 tarihine kadar avans faiz alacağı miktarı olan ..........
 
@@ -143,6 +151,8 @@ KTK'nın 97. Maddesindeki düzenleme ZMMS kapsamında sigorta şirketi hakkında
 
 ## İstanbul BAM 8. HD 2023/2262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984103800)
+
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı ile protez gideri, birleşen dava ise; protez gideri istemine ilişkindir.
 
 …
@@ -158,6 +168,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 15. Asliye Ticaret Mahk
 
 ## İzmir BAM 11. HD 2023/1844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974028500)
+
 Davalı ... ve davalı ... Sigorta A.Ş. tarafından cevap dilekçesi verilmemiştir.
 
 Davacı vekili 27.10.2016 tarihli dilekçesinde, davalı ...'e davanın sehven yöneltildiğini, bu davalı açısından davadan feragat ettiklerini, kaza tarihinde araç maliki olan ...’ye karşı İzmir 3. Asliye Ticaret Mahkemesi’nin 2016/1218 Esas sayılı dosyasında dava açtıklarını belirterek davaların birleştirilmesini talep etmiştir. dildiği görülmüştür.
@@ -171,6 +183,8 @@ Davacı vekili 27.10.2016 tarihli dilekçesinde, davalı ...'e davanın sehven y
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2023/1474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951933600)
 
 Trafik Kazasında kaynaklı eldeki tazminat davasında, kazaya karışan araçta yolcu olarak bulunan davacının , 6098 sayılı TBK 61.maddesi ve 2918 sayılı KTK 85 vd. Maddelerine göre, tazminat istemini, sürücü , işleten, malik ve sigortacıya karşı birlikte öne sürebileceği, zarar verenlerin hak sahibine karşı sorumluluğunun kanundan doğan özel bir müteselsil sorumluluk hali olduğu, birden fazla zarar vereninin haksız eylem nedeniyle kusurlarının farklı olması halinde ancak 6098 sayılı TBK 62 ve 2918 sayılı KTK 88.maddeleri gereğince kusur sorumluluğunun iç ilişkide rücu kapsamında ele alınıp değerlendirilebileceği görülmekle; ilk derece mahkemesinin tüm davalılar yönünden müteselsilen sorumluluk benimsenerek karar verilmesinde bir isabetsizlik bulunmadığından davalı vekilinin bu kapsamdaki istinaf talebinin reddi gerekmektedir.
 
@@ -189,6 +203,8 @@ Mahkemece, maddi tazminat talepleri yönünden davanın kabulü ile 28.368,08 TL
 Zorunlu mali mesuliyet sigortası, sigortacının sigorta ettirilen motorlu taşıt ile üçüncü kişilere verdiği zararların giderilmesini sağlayan bir teminat türü olup, 2918 sayılı KTK 91 maddesi gereği motorlu taşıtlarda, işletenlerin, KTK 85/1 maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur.
 
 ## İzmir BAM 20. HD 2023/828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904763300)
 
 Davacı vekili dava dilekçesinde özetle; davalının maliki olduğu ... plaka nolu aracın müvekkili sigorta şirketine 245598914 nolu trafik poliçesi ile sigortalandığını, 19/06/2014 tarihinde davalı ...'e ait sigortalı ... plakalı aracın ... sevk ve idaresindeyken karşı yönden gelen ... plakalı motosikletin ön kısmından çarpması sonucu yaralanmalı ve maddi hasarlı trafik kazası meydana geldiğini, kaza sonrasında tutulan Kaza Tespit Tutanağına göre davalı ...'e ait araç sürücüsü ...'ın sürücü belgesinin A2 sınıfı olduğu, sürücüsü olduğu araç için yetkili olmadığının anlaşıldığı, kazada yaralanan ... plakalı araç sürücüsü ... tarafından Menemen 2. ATM 2014/542 E.
 
@@ -226,6 +242,8 @@ Davalı vekili cevap dilekçesinde; dava konusu kazaya karışan aracın müvekk
 Öncelikle dava, KTK'nın 91. maddesi gereğince, işletenin sorumluluğunu üstlenen sigorta şirketinden ZMMS kapsamında tazminat istemidir. Bu nedenle işletenin sorumlu olduğu zarar mahkeme kararına istinaden daha önce tespit edilerek kesinleşmiş ise, zarar gören işleten yönünden mahkeme kararı ile kesinleşen ve henüz ödenmeyen tazminat alacağını geçmemek üzere "gerçek zararını" sigorta şirketinden müteselsil sorumluluk hükümlerine göre talep edebilir. Zarar gören, İşleten yönünden verilen kararda kabul edilen tazminat miktarını aşan zararı olduğundan bahisle sigorta şirketinden tazminat talep edemez.
 
 ## İstanbul BAM 40. HD 2023/782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908440500)
 
 Kaldı ki ceza dosyasında mübrez kira sözleşmesi ile eldeki davada ibraz edilen kira sözleşmesi arasında farklılık mevcut olup, ceza dosyasındaki kira sözleşmesinden aracın dönüş tarihi dolayısıyla kira süresi yazılı değildir. Bunlara göre bu yöne ilişkin istinaf itirazlarında isabet bulunmamaktadır. 2918 sayılı KTK'nın 107. maddesinde, bir motorlu aracı çalan veya gasbeden kimsenin işleten gibi sorumlu tutulacağı ve işletenin, kendisinin veya eylemlerinden sorumlu olduğu kişilerden birinin, aracın çalınmasında veya gasbedilmesinde kusurlu olmadığını ispat ederse, sorumlu tutulmayacağı düzenlenmiştir.
 Somut olayda, sigortalı aracın kiraya verildiği, kesinleşen ceza dosyası kapsamında kiracının hırsızlık suçundan değil, güveni kötüye kullanma suçundan ceza aldığı, aracı alıkoyduğu iddia edilen dava dışı tanık ...'nin anlatımına göre de aracın gasp yoluyla ele geçirilmediği, harici satın alma yoluyla zilyetliğinin edinildiği nazara alındığında, aracın hırsızlanma veyahut gasp edilme nedeniyle işleten sıfatının yitirildiği iddiası ispatlanamadığı gibi davacının ceza dosyasına konu olaylar silsilesi nedeniyle bir an için araç üzerindeki fiili hakimiyetini kaybettiğinin kabulü durumunda dahi bu durumun gerçekleşmesinde herhangi bir kusurunun bulunmadığına dair bir ispat ortaya konulamadığı, kaldı ki davalı şirketin basiretli bir tacir gibi davranarak kiracısını seçerken özenli davranması gerektiği, ne var ki bu yönde hareket etmediği ve kusurlu olduğu anlaşılmaktadır.Diğer yandan davalının işleteni ve maliki olduğu aracın trafik sigortası (ZMMS) olmasının, müteselsil sorumluluk hükümleri gereğince davalıyı sorumluluktan kurtarmadığı, ancak bu durumun zararın karşılanmasından sonra şartlarının varlığı halinde trafik sigortacısına rücu etme imkanı bahşedeceği görülmektedir.Bu durumda,

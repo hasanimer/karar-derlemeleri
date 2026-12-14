@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066792200)
+
 Dava; trafik kazası neticesinde meydana gelen ölüm olayına dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul 4. Asliye Ticaret Mahke
 
 ## İstanbul BAM 12. HD 2024/1387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087410200)
+
 …
 
 : Dava, yurt içi taşımada trafik kazasında hasarlanan emtia bedelinin davalılardan tahsili talebine ilişkindir. Davacıya ait kompozit otoklav fuarda sergilenmek üzere 15.2.2018 tarihli taşıma irsaliyesi ile taşıyıcı ... (...) ...'ye ait ... sevk ve idaresindeki kamyona yüklenerek Eskişehir'den İstanbul'a doğru yola çıktığı, aynı gün akşam saatlerinde sürücünün hakimiyeti kaybederek yol kenarındaki bariyerlere çarpması sonucu oluşan tek taraflı trafik kazasında emtia araçtan düşerek hasarlanmıştır. Davacı şirket tarafından davalı 15.2.2018 tarihi saat 10:48'de şirket acentesine "emtia nakliye sigortası istekleri ile ilgili formun işleme alınması "isteği üzerine saat 16:20'de poliçe davacı şirkete iletilmiştir. Davacı tarafça işleme alınan "emtia sigortası bilgi formunda" nakliyeci ... -aracın plakası ... olarak yazılıdır. Davacının sigorta bilgi formunda ki isteğin kabul edilmediğine ilişkin bir bildirim yapılmamış, aynı tarihte sigorta şirketi tarafından 15.02.2018 tarihli Nakliyat Emtea Sigorta Poliçesi düzenlenmiştir.
@@ -48,6 +52,8 @@ Poliçenin ön yüzünde "tüzel kişilik notu" altında "teminat taşımayı ya
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı ... AŞ. vekilinin istinaf başvurusunun kabulüne; İstanbul 14. Asliye Ticaret Mahkemesi'nin 23/09/2021 Tarih 2018/501 Esas - 2021/795 Karar sayılı hükmün HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davalı ... tarafından yatırılan 6.802 …
 
 ## İstanbul BAM 13. HD 2024/1345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068510400)
 
 Dava, Yurtiçi Taşıyıcı Mali Mesuliyet Sigortası Abonman Sözleşmesi kapsamında yurt içinde taşınırken hasar ve ziyaa uğrayan emtia için sigortalıya ödenen tazminatın, zarara sebep olduğu iddiası ile alt ve fiili taşıyıcılardan tahsili talebi ile başlatılan ilamsız icra takibine vaki itirazın iptali ile takibin devamı taleplerine ilişkindir.
 
@@ -62,6 +68,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## İstanbul BAM 40. HD 2024/1333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073744500)
+
 KTK'nin 91’inci maddesi gereği, aynı Kanun'un 85’inci maddesinde belirtilen bir motorlu aracın işletilmesinin bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olması durumunda, poliçe limiti dahilinde işletenin sorumluluklarının karşılanmasını sağlamak üzere, mali sorumluluk sigortası yaptırılması zorunludur.6102 sayılı Türk Ticaret Kanunu’nun (TTK) 1425’inci maddesine göre sigorta poliçesi genel ve varsa özel şartları içerir.1/6/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Yeni Genel Şartlarının A.6'ncı maddesinin (c) bendinde "İlgililerin, sigortalının sorumluluk riski kapsamında olmayan tazminat talepleri" ve (d) bendinde "Destekten yoksun kalan hak sahibinin, sigortalının sorumluluk riski kapsamında olmayan destek tazminatı talepleri ile destekten yoksun kalan hak sahibinin, sigortalının sorumluluk riski kapsamında olmakla beraber destek şahsının kusuruna denk gelen destek tazminatı talepleri" zorunlu mali sorumluluk sigortası teminatı dışında kalan hallerden sayılmıştır.
 Anılan Genel Şartların C.11'inci maddesinde ise yeni Genel Şartlar'ın yürürlük tarihi olan 1/6/2015 tarihinden sonra akdedilmiş sözleşmelere ya da meydana gelen kazalara uygulanacağı belirtilmiştir. Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları'nın A.3'üncü maddesine ve A.5'inci maddesinin (ç) bendine göre ancak üçüncü kişinin ölümü dolayısıyla destek zararları, destekten yoksun kalma (ölüm) teminatı kapsamındadır. Bunun sonucu olarak, sigortacının destek zararlarından sorumlu olması için motorlu aracın işletilmesi sırasında ölen kişinin, sigorta sözleşmesinin dışında mutlaka üçüncü bir kişi olması gerekir. İşletenin kusurundan sorumlu olduğu sürücünün üçüncü kişi olarak kabul edilmesi olanağı bulunmamaktadır.
 
@@ -73,6 +81,8 @@ Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendiril
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacılar vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 43. HD 2024/1073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059494900)
 
 …
 
@@ -86,6 +96,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalı ... A.Ş vekil
 
 ## İstanbul BAM 13. HD 2024/1061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042267300)
+
 Şirketince Dava Dışı Ana Taşıyıcı/Sigortalı Balnak Nakliyat Şirketi adına düzenlenen Hasar Yansıtma Faturalarının Malların sahibi konumunda olan Dava Dışı ... şirketinin Ticari Defter Kayıtları ve Ekspertiz Raporundaki tespitler ile çelişmediği, Dolayısıyla Davacı ... tarafından dava dışı Sigortalı ... A.Ş.” ne 1.000,00 TL Muafiyet Sonrası ödenen 102.408,04 TL Hasar Bedelinin Yansıtma Faturaları ve Yansıtma Faturalarını Düzenleyen Dava Dışı ...
 Şirketinin Ticari Defter Kayıtlarıyla çelişmediği ve ... bulundukları sonuç ve kanaatlerine varıldığını bildirmiştir.Tüm dosya kapsamı birlikte değerlendirildiğinde; dava hukuki niteliği itibariyle icra müdürlüğünce yapılan icra takibine İİK 67. maddesi uyarınca itirazın iptali ile icra inkar tazminatına hükmedilmesine ilişkin olup, tarafların delilleri toplanmış, dosya kusur bilirkişi ile sektör bilirkişisine tevdi edilerek rapor alındığı, Davalı sürücü ...'un yönetimindeki ... — ... plakalı TIR aracı ile seyrederken, hızını aracının teknik özelliklerine, görüş, yol ve trafik şartlarına göre ayarlamayarak tek taraflı kazaya karışarak devrildiği için Karayolları Trafik Kanununun 52/b ve Karayolları Trafik Yönetmeliğinin 101/b maddelerinde açıklanan kusurları işlediği; kazanın meydana gelmesinde asli ve %100 kusurlu olduğu; Davalı ...'un Karayolları Trafik Kanununun 85/1-5 maddesi gereğince sahibi olduğu ... plakalı TİR aracının sürücüsü ...'un kusurundan kendi kusuru gibi ve kusuru nedeniyle oluşan zarardan müştereken ve Müteselsilsen sorumlu olduğu;
 Davacı ...Ş.'nin zararını ... plakalı TIR aracının davalı sürücüsü ...'a ve sahibi ...'a ödeme tarihi 05.02.2014 itibariyle avans faizi ile rücu edebileceği, Dava Dışı ... Şirketinin Usul ve Yasaya uygun tutulmuş Ticari Defter ve Kayıtları ile Dayanak belgeleri üzerinde Görev tanımıyla sınırlı yapılan inceleme sonucuna göre, Hasar/Zayi Konusu Ürünlerin Kaza Tarihi öncesi Dava Dışı ... Şirketin Stok Envanterinde kayıtlı bulundukları ve Dava dışı Müşterisi ... A.Ş.” ne satışı sonrası Trabzon'a Nakli için Ana Taşıyıcı konumunda olan ... Şirketinin alt Taşıyıcısı Davalılara teslim edildikleri, Dava Dışı ...
@@ -97,6 +109,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 …
 
 ## İstanbul BAM 8. HD 2024/866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038045500)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ile cenaze ve defin gideri tazminatı istemine ilişkindir.
 
@@ -110,6 +124,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 3.Asliye Ticaret Mahkemesinin 05/04/2023 tarih ve 2022/729 esas 2023/221 karar sayılı kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle kısmen kabulüne, a/İstinaf yasa yoluna başvuran davalı tarafından peşin olarak yatırıldığı anlaşılan 3.414,60-TL nispi istinaf karar ve ilam harcının talep halinde kendisine iadesine, b/İstinaf yasa yoluna başvuran davalı tarafından, istinaf aşamasında yapılan diğer giderlerin ise takdiren üzerinde bırakılmasına, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, 2/İstanbul 3.Asliye Ticaret Mahkemesinin 05/04/2023 tarih ve 2022/729 esas 2023/221 karar sayılı kararının HMK'nın 353/1-b/2 madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2024/835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033339900)
 
 Hal böyle olunca, her ne kadar davacıya yapılan ödeme nedeniyle bir ibraname düzenlenmiş ise de davacının okur yazar olmadığı ve eldeki davanın açılması sırasında verdiği vekaletnamede de bu durumun açıkça belirtilmiş bulunduğu gözetildiğinde, davalı sigorta şirketi tarafından ibraz edilen böyle bir ibranamenin davacıyı bağlamayacağı ve hukuki sonuç doğurmayacağı açık olduğundan, mahkemece yapılan önceki ödemenin kısmi ödeme niteliğinde olduğunun kabul edilmesi doğru olup, 2918 sayılı yasanın 111.maddesinde düzenlenen hak düşürücü sürenin eldeki dava bakımından uygulanması mümkün değildir.
 2-Davalı vekilinin zaman aşımı süresinin geçirildiğine ve davacının üçüncü kişi konumunda olmadığına ilişkin istinaf itirazlarına gelince; a-Dosya arasında bulunan kayıt ve belgeler, tarafların iddia ve savunmaları, itirazları, itirazların kapsamı değerlendirildiğinde; taraflar arasında davalı sigorta şirketi nezdinde 09/02/2007-09/02/2008 tarihleri arasını kapsar biçimde ZMM sigorta poliçesi ile sigortalı olan ... plaka sayılı aracın (kamyon) sürücüsü bulunan ...'ın tam kusuru neticesinde 20/10/2007 tarihinde meydana gelen tek taraflı trafik kazasında hayatını kaybettiği konusunda bir uyuşmazlık bulunmamaktadır. Taraflar arasındaki uyuşmazlık bu durumda destekten yoksun kalan davacı eşin üçüncü kişi konumunda olup olmadığı ve desteğin kusurunun kendisine yansıtılıp yansıtılamayacağı, sonucu itibariyle de davacı desteğinin sürücüsü olduğu aracın ZMM Sigortacısı olan davalı şirketten destekten yoksun kalma tazminatı talep etme hakkkı bulunup bulunmadığına ilişkindir.
@@ -125,6 +141,8 @@ Dahası söz konusu hükümde, ceza zamanaşımının uygulanması bakımından 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031769600)
 
 Davacı vekili birleşen dava dilekçesinde özetle; müvekkilinin 20.03.2015 tarihinde İzmir’e gelmek için ... plakalı ... Şti'ne ait, ...'ın kullandığı otobüse bindiğini, ancak meydana gelen kazada ağır şekilde yaralandığını, İzmir 5.Asliye Ticaret Mahkemesinde 2015/762 E. sayılı dosya ile davalılar ..., ... Şti., ...
 
@@ -144,6 +162,8 @@ Asıl davada davalı ... AŞ vekilinin istinaf itirazlarının KABULÜNE ve ası
 
 ## İstanbul BAM 43. HD 2024/710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030053300)
+
 Bu durum karşısında bölge adliye mahkemesince ödemenin ex gratia ödeme olduğu yönündeki gerekçe isabetli olmayıp, davacı şirketçe dava dışı sigortalısına yapılan ödemenin poliçe teminat kapsamı dahilinde yapıldığının kabulü ile davalı vekilinin sair istinaf sebeplerinin incelenmesi gerekirken hatalı değerlendirme bozmayı gerektirmiştir. " gerekçesiyle Dairemiz kararın bozulmasına karar verilmiştir. Yargıtay bozma ilamı üzerine Dairemizce HMK'nın 373/3. maddesi uyarınca duruşma açılarak taraf beyanları alınmış, usul ve yasaya uygun bulunan Yargıtay bozma ilamına uyulmasına karar verilmiştir. Somut olayda, davalı taşıyıcı şirketin dava dışı sigortalı-taşıtan ...
 San.AŞ’nin ait yurt dışından ithal ettiği enjeksiyon makinesinin yurt içi nakliye işini üstlendiği, emtianın sigortalı-taşıtan firma tarafından davacı ... şirketine abonman sigorta poliçesi ile sigorta örtüsüne alındığı, emtianın nakliyesi sırasında araç sürücüsünün direksiyon hakimiyetini kaybetmesi nedeniyle aracın yolun sol tarafına devrilmesi şeklinde tek taraflı trafik kazasının meydana geldiği, emtianın hasar gördüğü, hasar nedeniyle ortaya çıkan zarar bedelinin sigortalı taşıtan firmaya davacı sigortacısı tarafından ödendiği, bu bedelin kısmen davalı taşıyıcının sigorta şirketinden tahsil edildiği, bakiye alacağın davalıdan rücuen tahsilinin istendiği dosya kapsamından sabit olmakla esasen uyuşmazlık, hasarın poliçe kapsamında olup olmadığı noktasında toplanmaktadır. Dosya kapsamında bulunan dava dışı sigortalı ... AŞ ile davacı ...
 Sigorta AŞ arasında, 11.02.2017 başlangıç-11.02.2018 bitiş tarihli nakliyat emtea sigorta poliçesi (abonman) akdedildiği ve buna göre sigortalı şirketin “Tüm Dünya Ülkeleri-Türkiye/ Türkiye-Tüm Dünya Ülkeleri için muhtelif mutfak ev aletleri ve süpürge cinsi emteaların gemi, kamyon, uçak ve trenle uluslararası taşınmasının sigorta örtüsü altına alındığı, bu poliçeyle bağlantılı olarak dava konusu taşımaya ilişkin dava dışı sigortalı ...
@@ -153,6 +173,8 @@ Sigorta AŞ arasında, 11.02.2017 başlangıç-11.02.2018 bitiş tarihli nakliya
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davanın KISMEN KABULÜ İLE 2-Davalı-takip borçlusunun Büyükçekmece ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasında asıl alacağın 226.186,63 TL'lik kısmı ve işlemiş faiz alacağın 6.162,81 -TL' lik kısmı yönünden icra takibine vaki itirazının iptaline …
 
 ## Erzurum BAM 3. HD 2024/667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011422200)
 
 Davalı cevap dilekçesinde özetle; davanın yetkisiz mahkemede açıldığını, davacının taleplerinin zamanaşımına uğradığını, derdestlik itirazlarının olduğunu, rizikonun poliçede öngörülen tehlike olmadığından teminat kapsamında kabul edilemeyeceğini, sigorta ettirenin bir takım ödev ve yükümlülüklerini ifa etmediği ve zararın gerçekleşmesinde kusuru olduğunu, tek taraflı ve müteveffanın tam kusurlu olduğu trafik kazalarının teminat dışı olması nedeniyle sigorta şirketinin ödeme yükümlülüğünün olmadığını, müteveffanın davaya konu olayda ehliyetsiz olduğu 18 yaşını henüz ikmal etmediğini, KTK 51/1 a bendini ihlal ettiği ve kazada tam kusurlu olduğunu, bu nedenlerle öncelikle davanın yetkili olan İstanbul Asliye Ticaret Mahkemeleri'ne gönderilmesine, yapılacak tahkikat neticesinde davanın esastan reddine karar verilmesini talep etmiştir.
 
@@ -165,6 +187,8 @@ Dava; davalı sigorta şirketi tarafından Karayolları Motorlu Araçlar Zorunlu
 İlk derece mahkemesinin hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022109300)
 
 Ovaakça Osmangazi/Bursa" adresine yapıldığından savunma haklarının kısıtlandığı, kaldı ki müvekkilinin tarafına vekalet vermesi üzerine davadan haberdar olunarak sunulan 17/12/2018 günlü dilekçe ile müvekkili şirkete ve tarafına tebliğ edilmeyen bilirkişi raporunun tebliği istenerek rapora karşı beyanlarını sunabilmeleri için süre talep edildiği halde bu dilekçenin dahi dikkate alınmadığı, dolayısı ile adil bir yargılama bulunmadığı, sonuç itibariyle ilk derece mahkemesince verilen kararın kaldırılarak zamanaşımı süresinin geçirilmesinden sonra açılan ve dürüslük kuralına aykırı bulunan davanın reddine karar verilmesi gerektiğine yöneliktir. Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat isteğine ilişkin olup; istinaf edenlerin sıfatına, istinaf edenlerin istinaf dilekçelerinde açıkça ileri sürdükleri sebeplerle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;
 (1)Görülmekte olan davada; davacının yaralanmasıyla sonuçlanan tek taraflı trafik kazasına sebebiyet veren ve istinaf yasa yoluna başvuran şirketin maliki bulunduğu ... plaka sayılı aracın yolcu otobüsü olduğu ve kazanın da ticari taşımacılık sırasında meydana geldiği, eldeki davanın ise taşımacılık işini yapan ... Ticaret Limited Şirketi aleyhine açıldığı, dava dilekçesinin ve tensip zaptının bu şirketin ticaret sicil gazetesinde gösterilen "... Yolu ... Km Ovaakça Osmangazi/Bursa" adresinde usulüne uygun şekilde tebliğ edildiği, dava dilekçesi ile kendisine husumet yöneltilen şirketin davaya cevap vermediği, onun yerine davalı sıfatıyla ... Sey.ve Oto.İşl.Tic.Ltd Şirketi vekili tarafından cevap dilekçesi sunulduğu dosya kapsamından anlaşılmaktadır.

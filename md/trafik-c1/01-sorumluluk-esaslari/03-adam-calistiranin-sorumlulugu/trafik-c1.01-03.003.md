@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2023/1183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932582900)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: Kolluk tarafından 3/4/2007 günü düzenlenen trafik kazası tespit tutanağı içeriğinde kazaya karışan ...plakalı kamyonun sahibinin ... AŞ (yeni ünvanı ...) olduğu belirtilmiş, tutanakta "1" ile numaralandırılan kazaya karışan kamyonun sigorta şirketi bilgilerinde ise " ..." ibaresine yer verilmiş; davacı ... vekili eldeki davayı ise, tutanakta "2" ile numaralandırılan davacıya ait ... plakalı otomobilin sigorta şirketi olarak gösterilen ... Sigorta AŞ ile ... plakalı kamyonun kayıt maliki ...'ya ve adam çalıştıranın sorumluluğuna dayanılarak davalı ... Sanayi ve Ticaret AŞ'ye karşı açmış; ...'nun cevap dilekçesinde Beşiktaş ... inci Noterliğinde düzenlenen 30/9/2004 gün ve ... yevmiye numaralı Düzenleme Şeklinde Finansal Kiralama Sözleşmesi ile ... Sanayi ve Ticaret AŞ'ye kiralanarak teslim edilen ... plakalı kamyonun mülkiyetinin 17/3/2008 günü adı geçen şirkete devredildiğini bildirmiş; davalı ...
 Sigorta AŞ'nin 10/6/2016 tarihi ekinde gönderilen Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta (ZMSS) poliçesinin ise davacı ...'e ait ... plakalı otomobile ilişkin olduğu; 28/3/2017 tarihli duruşmada verilen ara kararıyla ihbar dilekçesinin ... Sigorta AŞ'ye tebliğine karar verildiği anlaşılmıştır. HMK'nin 124 üncü maddesinin 4 üncü fıkrası uyarınca dava dilekçesinde tarafın yanlış veya eksik gösterilmesi kabul edilebilir bir yanılgıya dayanıyorsa, hâkim karşı tarafın rızasını aramaksızın taraf değişikliği talebini kabul edebilir. Bu durumda hâkim, davanın tarafı olmaktan çıkarılan ve aleyhine dava açılmasına sebebiyet vermeyen kişi lehine yargılama giderlerine hükmeder.
 
@@ -37,6 +39,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı ... vekilinin yuk
 
 ## İstanbul BAM 40. HD 2023/691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897814800)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355 inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda: Tüm dosya kapsamının incelenmesinde kazaya karışan davalı sürücü ...'in yönetimindeki ... plakalı tırın davalı ...'e ait olduğu anlaşılmaktadır. Davalı ... Turizm Sanayi ve Ticaret AŞ ... plakalı tırın işleteni olmadığı gibi uzun süreli kiralayanı da değildir. Diğer yandan davalı sürücü ...'in davalı ... Turizm Sanayi ve Ticaret AŞ'nin çalışanı olduğuna ilişkin kanıt bulunmamaktadır. Bu itibarla kazanın oluşumuna kusurlu davranışlarıyla neden olduğuna ilişkin kanıt bulunmayan ve 2918 sayılı Karayolları Trafik Kanununun (KTK) 3 üncü maddesi uyarınca işleten sıfatını da taşımayan davalı ...
 Sanayi ve Ticaret AŞ'nin, davaya konu trafik kazası nedeniyle ortaya çıkan maddi ve manevi zararlardan ötürü işletenin sorumluluğuna ilişkin KTK'nin 85 inci maddesi ile kusura dayanan sorumluluğa ilişkin 6098 sayılı Türk Borçlar Kanununun (TBK) 49 vd. maddelerine, adam çalıştıranın sorumluluğuna ilişkin aynı Kanunun 66 vd. maddeleri kapsamında sorumlu tutulmasına olanak bulunmadığının anlaşılması karşısında, davalı ...Turizm Sanayi ve Ticaret AŞ'ye karşı açılan davanın pasif husumet ehliyetinin yokluğu nedeniyle usulden reddine karar verilmesinde isabetsizlik bulunmamaktadır. Hükme esas alınan ATK Trafik İhtisas Dairesinin raporunda yönetimindeki vasıta ile olay yerine geldiğinde seyir halinde olduğu orta şeritten sağ şeride doğru kısa mesafede ve kontrolsüzce yönelen davalı sürücü ...'in %100 oranında tam kusurlu olduğu bildirilmiş, ATK 2 nci İhtisas Kurulunun 31/7/2019 tarihli raporunda ise davacının yaralanmasına ilişkin bulgulara yer verilerek tüm vücut engellilik oranının %0 olduğu, iyileşme süresinin de kaza tarihinden itibaren 9 aya kadar uzayabileceği belirtilmiştir.
 TBK'nin 56 ncı maddesinin 1 inci fıkrasına göre hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir.
@@ -46,6 +50,8 @@ TBK'nin 56 ncı maddesinin 1 inci fıkrasına göre hâkim, bir kimsenin bedense
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1 inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891746600)
 
 Dava, kasko sigortacısı davacının, dava dışı sigortalısına ödediği araç hasar tazminatının, zarar sorumlusu ile işleteninden rücuen tahsili istemine ilişkindir.
 
@@ -62,6 +68,8 @@ Diğer bir anlatımla KTK'nin uygulanması için kazanın mutlaka karayolunda me
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ...Sanayi Ticaret Limited Şirketi vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1 inci maddesi gereğince esastan reddine …
 
 ## İzmir BAM 20. HD 2023/463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876912200)
 
 Davalı ...
 
@@ -80,6 +88,8 @@ Aynı trafik kazası nedeniyle taraflar arasında (sigorta şirketi dışındaki
 Davalı ... AŞ. vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 2015/639 Esas - 2020/150 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Bursa BAM 5. HD 2023/344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911950200)
 
 Davalı Sompo Japan Sigorta A.Ş. vekili cevap dilekçesi ile; dava konusu kazanın karayolları dışında meydana geldiğinden zorunlu trafik mali sorumluluk sigortası teminatı kapsamında olmadığını, bu sebeple dava konusu kaza nedeniyle ZMMS poliçesi kapsamında herhangi bir sorumlulukları mevcut olmadığını belirterek davanın reddine, yargılama giderleri ve vekalet ücretinin davacıya yükletilmesine talep etmiştir.
 
@@ -118,6 +128,8 @@ Davalı .... vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2023/170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882248700)
+
 Davacılar vekili, 01.10.2015 tarihinde davalı ... idaresinde bulunan davalı ... Genel Müdürlüğüne ait ve davalı ... şirketine sigortalı otobüsün kaldırımda bekleyen yayalardan ...'e çarparak otobüsün altında sürüklenmesi neticesinde vefatına sebebiyet verdiğini, davacıların müteveffanın eşi ve çocuğu olduğunu, ölümü ile desteğinden yoksun kaldıklarını belirterek HMK.nın 107.maddesi gereğince davacı ... için 20.000,00 TL. maddi, 400.000,00 TL. manevi, davacı eş... için 20.000,00 TL. maddi, 400.000,00 TL. manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketi yönünden poliçe limiti ile sınırlı olmak üzere davalılardan müşterekken ve müteselsilen tahsiline karar verilmesini talep etmiş, yargılama aşamasında talebini davacı ... için 853.339,75 TL. davacı ... için 241.731,53 TL. olarak belirlemiştir.
 
 …
@@ -142,6 +154,8 @@ Davalı ... Genel Müdürlüğü vekili, davalı ...Ş. vekili ve davalı ... ..
 
 ## İstanbul BAM 3. HD 2022/2429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812924600)
+
 İkame araç zararı:
 Araç kiralama ve filo şirketlerinden fatura karşılığı yapılan araç kiralama giderlerinin tahsili nedeniyle uğranılan zarardır." şeklinde tanımlandığı, buna göre her iki zarar tanımının birbirinden farklı olduğu, davacı tarafından talep edilen zarar tanımı ile bilirkişi tarafından hesaplaması yapılan ve yerel mahkemece hatalı şekilde kabul edilen zarar tanımının birbirinden farklı olduğu, hal böyle olunca “taleple bağlılık ilkesi gereği” bilirkişi tarafından yapılan ikame araç zararı hesaplamasının hiçbir surette dikkate alınmaması gerektiği, ancak yerel mahkeme tarafından itirazları değerlendirilmediği gibi, davacının talebi olmayan bir alacağın da kabulüne karar verildiği, davacının ikame araç zararı şeklinde bir talebinin bulunmadığı, Mahkeme kararında TBK 66 hükmüne dayanılarak Müvekkili Şirket'in kazadan ve sonuçlarından sorumlu olduğuna dair değerlendirme yapılmasının hatalı olduğu, öncelikle davasını ispat etmek külfetinin davacı üzerinde olduğu, fakat davacının iddiasını ispata yarayan hiçbir somut delil sunmadığı, hatta hükme esas alınan bilirkişi raporunda dahi kazanın oluşuna dair dosyada hiçbir belge/ tutanak vs olmadığı, kusura dair hiçbir değerlendirme yapılamadığı,
 tahminen bir rapor tanzim edildiğinin ifade edildiği, bu sebeplerle kararın usul ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir. HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , adam çalıştıranın sorumluluğu kapsamında maddi tazminat talebine ilişkindir. Dosya kapsamından; 22.12.2017 tarihinde, davalı ... A.Ş.'nin sorumluluk alanında bulunan Süleymanpaşa/Tekirdağ limanında, davalıya ait vinçlerden birinin taşıdığı konteynerin davacının sahibi olduğu ... plakalı çekici yarı römork aracın üzerine düştüğü, davacıya ait araca zarar verdiği anlaşılmaktadır. Dosyadaki belgelere göre ,davalı icra takibi sebebiyle davacıya 02.07.2018 tarihinde hasara ilişkin 99.060,36 TL ödeme yapmıştır. Davalı şirketin sorumluğun yönünden; TBK.nun 66 (BK.nun 55.) maddesinde yer alan "Adam çalıştıranın sorumluluğu" kapsamında sorumlu olup olmadığının irdelenmesi gerekir.
@@ -150,6 +164,8 @@ TBK.nun 66/1.maddesine göre; "Adam çalıştıran, çalışanın, kendisine ver
 Mahkemece karar gerekçesinde ; taraflara delillerini sunmak üzere kesin süre verildiği, verilen kesin süre içerisinde davalı tarafça çalışanın kusurlu olmadığına ilişkin herhangi bir delil sunmadığı açıklanmıştır. Dosya kapsamına göre; Kazadan sonra düzenlenmiş bir tutanağın bulunmadığı, kazanın meydana gelme şeklinin açıklandığı herhangi bir belgenin dosyada bulunmadığı,her iki tarafın da dava ve cevap dilekçelerinde "keşif,bilirkişi incelemesi,tanık" delillerine dayandıkları anlaşılmaktadır.
 
 ## İzmir BAM 11. HD 2022/1978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845879400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı vinç operatörünün % 100 oranında asli ve tam kusuru ile kazanın gerçekleştiği, park halinde bırakmış sigortalı kamyon sürücüsünün kusurunun bulunmadığı, sigortalı araçta yedek parça ve işçilik olmak üzere toplam 126.753,57 TL hasar meydana geldiği, davacı sigorta şirketinin rizikonun gerçekleşmesi sonucu sigortalısına ödeme yapmış olması nedeniyle zarar sorumlularına karşı rücu imkanı bulunduğu, davacının faiz talebinin yerinde olduğu gerekçesiyle davanın kabulü ile davaların İzmir 18.
 
@@ -168,6 +184,8 @@ Davalı şirket KTK'nın 85. maddesi uyarınca araç işleteni sıfatıyla sorum
 Davalı .... A.Ş. vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/1425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812911700)
 
 Sigorta A.Ş. bünyesinde 19/12/2017 - 19/12/2018 başlangıç ve bitiş tarihli otopark sorumluluk sigortası yaptırıldığını, davacının öncelikle zararının tazmini için sigorta şirketine başvurması gerektiğini, Değer kaybı hesabının gerçeklikten uzak olduğunu, davacının gerçek zararını ispatlamakla yükümlü olduğunu, kazanın meydana gelmesinde müvekkili şirket çalışanı ... isimli şahsın sorumlu olduğunu, Araçta meydana gelen hasarın ve kazanç kaybı tespitlerinin hayatın olağan akışına aykırı olduğunu beyan ederek, Mahkemece verilen kararın kaldırılıp davanın reddine karar verilmesini talep etmiştir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, itirazın iptali davasıdır. İstanbul ...
 

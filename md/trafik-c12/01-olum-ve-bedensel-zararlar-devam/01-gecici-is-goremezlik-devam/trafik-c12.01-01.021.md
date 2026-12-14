@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017726500)
+
 Davacı tarafından, sigorta kuruluşuna zorunlu belgeler eklenmeden doğrudan dava yoluna gidilmesi yazılı başvuru şartının hiç yapılmamış olması anlamına geleceğini, davanın usulden reddedilmesi gerektiğini, meslekte kazanma gücünden kayıp oranının Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik / Erişkinler İçin Engellilik Değerlendirmesi Hakkındaki Yönetmelik” bağlamında bildirilen araz için esas alınması mümkün olan özür oranı ise % 23 - 28 aralığında olabileceğini, bunların ışığında dosyanın Adli Tıp Genel Kuruluna tevdii gerektiğini, sürekli sakatlık tazminatı hesaplaması Karayolları Zorunlu Mali Sorumluluk(trafik) poliçesi genel şartları ve eklerinde yer alan kural ve ilkelere göre belirlenmesi gerektiğini (buna göre hesaplama yöntem, tablosu ve iskonto oranı), bakiye ömrün belirlenmesinde TRH 2010 Yaşam Tablosunun nazara alınması gerektiğini, Özürlülük Ölçütü, Sınıflandırılması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Yönetmeliği hükümlerine göre maluliyet değerlendirmesi gerektiğini, tazminat hesaplamasında son 3 aylık vergilendirilmiş gelirine ait belgeler esas alınması gerektiğini, davacının çalışma süresi
 hesaplanırken bir kimsenin çalışma süresinin hiçbir zaman ömrünün tüm süresi kadar uzun olamayacağı gerçeği de göz önünde bulundurulması gerektiğini, davacının vücut bütünlüğünde bir azalma veya eksilmenin olması yanında bu ihlâl nedeniyle maddî bir zarara uğramış olması da gerektiğini, aksi kanaat halinde, maluliyet hesaplamasında hatır taşımacılığı indirimi uygulanması gerektiğini, ZMMS Genel Şartları Hükümleri gereğince, geçici iş göremezlik tazminatı teminat kapsamında bulunmadığını, geçici iş göremezlik tazminatı zararı SGK'nın sorumlu olduğu tedavi giderleri kapsamında olduğunu, kaldı ki geçici iş göremezlik tazminatı açısından, davacı tarafça gelirden mahrum kalınması ispat edilmediğinden de davanın reddi gerektiğini, davacı tarafa, SGK tarafından rücuya tabi herhangi bir ödeme veyahut gelir bağlama işleminin yapılıp yapılmadığının tespit edilmesi gerektiğini belirterek istinaf yasa yoluna başvurmuştur.
 
@@ -30,6 +32,8 @@ hesaplanırken bir kimsenin çalışma süresinin hiçbir zaman ömrünün tüm 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Taraflar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010640900)
 
 Davacı vekili dava dilekçesinde, 11/01/2021 tarihli trafik kazasında müvekkilinin sakat kaldığını, müvekkilinin kazanın oluşumunda kusursuz olduğunu, kazaya kusuru ile sebebiyle veren aracın kaza tarihi itibariyle zorunlu mali mesuliyet sigortasının davalı ... tarafından yapıldığını, maluliyet tazminatının ödenmesine ilişkin başvurusunun haksız olarak reddedildiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL geçici iş göremezlik ve 800,00 TL daimi iş göremezlik tazminatı ile 100,00 TL bakıcı gideri tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalı yandan tahsiline karar verilmesini talep etmiştir.
 
@@ -59,6 +63,8 @@ Antalya 1. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 04/02/2021
 
 ## İstanbul BAM 8. HD 2024/435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011413300)
+
 24/01/2018 tarihinde vefat etmesine rağmen 2018 yılının tamamı için hesaplama yapılmış ise de, mahkemece yapılan hesaplamaya göre müteveffanın sürekli iş göremezlik zararının 818,24 TL olduğu, geçici iş göremezlik zararının da bilirkişi raporunda da tespit edildiği şekilde 4.132,38 TL olduğu, davacı yanca talep edilebilecek toplam maddi zararın 4.950,62 TL olduğu, davalı ... sürücü, davalı ... işleten ve davalı sigorta şirketinin trafik sigortacısı olarak maddi tazminattan sorumlu olduğu, kazanın oluş şekli, müteveffa ... yaşı, tarafların kusur, sosyal ve ekonomik durumları, davacının kaza ve yaralanma sebebiyle uğradığı manevi acı ve paranın satın alma gücü ile tüm dosya kapsamı dikkate alınarak, hak ve nesafet kuralları çerçevesinde davanın kısmen kabulü gerektiği kanaati ile;"1-Maddi tazminat talebi bakımından Davanın KISMEN KABULÜ ile, 818,24 TL sürekli iş göremezlik ve 4.132,38 TL geçici iş göremezlik tazminatı olmak üzere toplam 4.950,62 TL maddi tazminatın davalılar ... ve ... yönünden kaza tarihi olan 10/11/2015 tarihinden, davalı ...
 A.Ş. yönünden ise dava tarihinden itibaren işleyecek yasal faizi ile birlikte tüm davalılardan müştereken ve müteselsilen alınarak İstanbul 5.
 
@@ -68,6 +74,8 @@ GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca, 1-İstanbul 8. Asliye Ticaret Mahk
 
 ## İstanbul BAM 8. HD 2024/420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010698400)
+
 DAVANIN KISMEN KABULÜNE, 1- 7.918,20-TL geçici iş göremezlik tazminatı ve 11.215,72-TL sürekli iş göremezlik tazminatının, davalının temerrüde düştüğü 17.01.2017 tarihinden itibaren işleyecek yasal faizleriyle birlikte davalıdan ( trafik kaza tarihi olan 2016 yılı poliçe limitiyle sınırlı olmak üzere ) alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine" karar verilmiş, karara karşı taraf vekillerince istinaf kanun yoluna başvurulmuştur. Davacı vekilinin istinaf nedenleri; Anayasa Mahkemesi'nin 2020/40 karar sayılı ilamı göz önünde bulundurulduğunda müvekkilinin maluliyetine ilişkin düzenlenen raporda yanlış Yönetmelik hükümlerinin esas alındığı, tazminat hesabı yapılırken TRH 2010 yaşam tablosunun uygulanabilirliğinin ortadan kalktığı, PMF yaşam tablosu dikkate alınarak hesaplama yapılması gerektiği hususlarına ilişkindir.
 Davalı vekilinin istinaf nedenleri; davacı tarafça başvuruda bulunulurken maluliyet raporu ibraz edilmediği için usule uygun olarak müvekkili şirkete başvuruda bulunulmadığı, geçici iş göremezlik tazminatının teminat kapsamı dışında olduğu, hüküm kurulurken davacının kazanın meydana gelmesindeki asli kusurunun dikkate alınmadığı hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir.
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, maluliyete ilişkin raporlar düzenlenirken kaza tarihi itibariyle yürürlükte bulunan Yönetmelik hükümlerinin uygulanması gerekmesine, ilk derece mahkemesince hükme esas alınan davacının maluliyetine ilişkin ATK İhtisas Kurulu tarafından düzenlenen raporda kaza tarihinde yürürlükte bulunan Özürlülük Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerinin uygulanmış olmasına, yargılama aşamasında davacı tarafın aktüer bilirkişi raporuna karşı PMF 1931 yaşam tablosuna göre hesaplama yapılması gerektiği yönünde itirazının bulunmamasına, kaldı ki TRH 2010 yaşam tablosunun bakiye yaşam süresi yönünden davacı yararına olması nedeniyle bu hususa yönelik istinaf talebinde davacı tarafın hukuki yararı bulunmamasına, kaza tarihi ile başvuru tarihi arasında geçen süre dikkate alındığında, davalı sigorta şirketine başvuru tarihinde maluliyet raporu sunulmasının istenilmesinin hakkaniyete uygun olmamasına, hüküm vermeye elverişli, denetime açık bilirkişi raporuna göre kazanın
@@ -76,6 +84,8 @@ meydana gelmesinde yaya kaldırımında yürümekte olan davacının kusursuz ol
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak taraf vekilleri tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019196700)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından kullanılan sigortasız aracın, yanlış ve gerekli önlemleri almayarak park etmesi sonucu davacı ...'ün de içinde bulunduğu aracın, 12/01/2015 tarihinde bu araca çarptığını, bu kazadan dolayı davacının ayağının kırıldığını uzun bir süre okula gidemediğini, manevi olarak da derin elem ve ızdırap duyduğunu, bedenen de kalıcı olabilecek hasarlar oluştuğunu, Konya 14. Asliye Ceza Mahkemesi'nin 2015/162 Esas sayılı dosyasından davalı ...'ın ceza aldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 13.000TL maddi tazminatın davalılar ..., ... ile vasıtanın maliki olan ... Ltd.
 
@@ -118,6 +128,8 @@ alınmasının mümkün olmadığı, yaralanmanın ağırlık ölçüsü de dikk
 
 ## Ankara BAM 26. HD 2024/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011065200)
+
 Davacı vekili, 15.12.2007 tarihinde meydana gelen kazada davacının sakatlanarak kısmi olarak iş göremez hale geldiğini, kaza nedeniyle daimi maluliyet tazminatı talebi için Ankara 18. Asliye Ticaret Mahkemesinde 2011/20 Esas, 2013/328 Karar sayılı dosyası ile, geçici iş göremezlik ile bakım ve tedavi gideri için Ankara 2. Asliye Ticaret Mahkemesinin 2015/727 Esas sayılı dosyası ile dava açıldığını, mahkemece davanın reddine karar verildiğini, istinaf incelemesi sonunda Ankara Bölge Adliye Mahkemesi 22.
 
 …
@@ -138,6 +150,8 @@ Davacı vekili ve davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kan
 
 ## Ankara BAM 35. HD 2024/318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010604600)
+
 Davacı vekili dava dilekçesinde; 08/07/2019 tarihinde sürücü ...’in, sevk ve idaresindeki araç ile seyri sırasında, sürücü ...’un sevk ve idaresindeki motosiklete çarpması sonucu yaralamalı trafik kazası meydana geldiğini, kaza neticesinde davacının ağır şekilde yaralandığını, kazaya neden olan araç için tanzim edilmiş bir ZMSS poliçesi bulunmaması sebebiyle ... sorumluluğunun doğduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla sürekli iş göremezlik tazminatı için 1.000,00-TL, geçici iş göremezlik tazminatı için 500,00-TL olmak üzere toplam 1.500,00-TL tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile sürekli iş göremezlik tazminatı talebini 377.793,58 TL, geçici iş göremezlik tazminatı talebini 12.206,42 TL olarak artırmıştır.
 
 Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini talep etmiştir.
@@ -155,6 +169,8 @@ ZMMS sorumluluğunda bulunan kamyonetin dava dışı sürücüsü ...'in %100 or
 iyileşme süresinin 6 aya kadar uzayabileceği ve bu süre zarfında %100 malul sayılması gerektiği, sürekli toplam özürlülük oranının %23 olduğunun belirtildiği, mahkemece KATÜ Adli Tıp ABD Başkanlığı’ndan alınan rapor uyarınca davacının mevcut yaralanması nedeniyle tıbbi iyileşme süresinin 6 aya kadar uzayabileceği ve bu süre zarfında %100 malul sayılması gerektiği, sürekli toplam özürlülük oranının %23 olduğunun belirtildiği, aktüer bilirkişiden alınan rapor uyarınca, davacının kaza sonucu 12.206,42 TL geçici iş göremezlik tazminatı ve 590.263,38 TL sürekli iş göremezlik tazminatına hak kazandığının belirlendiği, mahkemece anılan delillerin değerlendirilmesiyle yazılı şekilde karar verildiği anlaşılmıştır.
 
 ## Ankara BAM 35. HD 2024/270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000638000)
 
 Davacı vekili dava dilekçesinde; 02.12.2016 tarihinde ... plakalı aracın müvekkili yaya ...'e çarpması sonucunda meydana gelen kaza ile müvekkilinin ağır yaralanarak sakat kaldığını, kazanın meydana gelmesinde müvekkilinin kusuru bulunmadığını, davadan önce davalı sigorta şirketine başvuru yapıldığını, taraflarına yapılan ödemenin yetersiz olduğunu belirterek, şimdilik 2.000,00-TL geçici iş göremezlik, 1.000,00-TL sürekli iş göremezlik, 600,00-TL bakıcı gideri olan maddi tazminatın kaza tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan tahsil edilmesine karar verilmesini talep etmiştir.
 

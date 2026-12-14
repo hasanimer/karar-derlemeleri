@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/2267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718280800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ Yeni genel şartlar 01.06.2015 tarihinde, Karayolları Trafik Kanununun 92. madd
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/2113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715387000)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -54,6 +58,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İzmir BAM 11. HD 2021/1403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700855200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, .... plakalı araçta yolcu olan davacının davacının, kazada yaralanmasından dolayı, aracın ZMMS sigortacısı davalıya aleyhine dava açıldığı,ZMMS7nin trafik kazalarında 3.kişilere verilecek zararları teminat altına aldığı, davacının davalı sigorta şirketinin sigortalısı olduğundan 3.kişi konumunda olmadığı, alacaklı ve borçlu sıfatının aynı kişide birleştiği gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -67,6 +73,8 @@ Somut olayda, davacıya ait aracın davalı sigorta şirketi nezdinde zorunlu ma
 
 ## İstanbul BAM 40. HD 2021/1341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694740200)
+
 Eldeki davada, davacıların desteği olan ...'in, 26/06/2009 tarihinde davalı tarafından yeşil kart sigortası ile teminat altına alınan ... plaka sayılı araç ile Yunanistan ülke sınırları içerisinde iken tam kusurlu bir şekilde sebebiyet verdiği tek taraflı trafik kazasında vefat ettiği ve bu nedenle davacıların destekten yoksun kalma tazminatı talebinde bulundukları anlaşılmaktadır. Olayın oluş şekli bakımından taraflar arasında uyuşmazlık yoktur. Uyuşmazlık, davaya konu rizikonun yeşil kart sigortası teminatı kapsamında olup olmadığı noktasında toplanmaktadır. Öncelikle, davalı taşıt bürosunun pasif husumet ehliyeti (taraf sıfatı) olup olmadığı hususunun irdelenmesi gerekmektedir. Türkiye Motorlu Taşıt Bürosunun görevleri arasında, üye sigortacılar tarafından düzenlenmiş yeşil kartı bulunan bir Türk plakalı aracın yeşil kart sistemine dahil diğer ülkelerde sebep olduğu zararları, üyelerinin katılımı ile kurulmuş olan Yeşil Kart Reasürans Havuzunun yöneticisi sıfatıyla, üyeleri adına gidermek yer almaktadır. Bir başka deyişle, yeşil kart poliçesi o ülkede düzenlenmiş zorunlu mali sorumluluk sigorta poliçesi gibi kabul edilecektir.
 Buna göre yeşil kart sigortası anlaşmaya dahil birbirlerine seyahat edilecek ülkelerin zorunlu mali sorumluluk sigortalarını bir araya getiren üniform ve beynelminel bir sigorta poliçesi olarak tanımlanmaktadır. Ülkemizin de üyesi bulunduğu Avrupa Konseyi mensuplarının 20 Nisan 1959 tarihinde imzaladıkları “Beynelmilel Mecburi Mesuliyet Sigortasına Dair Avrupa Sözleşmesi” gereğince ülkemizde de tüzel kişiliği haiz Türkiye Sigorta ve Reasürans Şirketleri Birliği Motorlu Taşıt Bürosu kurulmuş olup Yeşil Kart sistemi uygulanmaya başlamıştır. (Yargıtay 17. Hukuk Dairesi 2013/15698 Esas 2014/5046 Karar sayılı kararı ve benzer nitelikteki kararları) Somut olayda, yabancı ülkede meydana gelen tek taraflı trafik kazasında desteklerini kaybeden kişilerin Türkiye'de ikamet etmeleri nedeniyle ülkemiz taşıt bürosunun pasif husumet ehliyeti bulunmaktadır (Husumete ilişkin aynı yönde Yargıtay 17. Hukuk Dairesi 2019/2587 Esas 2020/2024 Karar sayılı kararı).
 
@@ -78,6 +86,8 @@ Bu itibarla, uygulanacak hukuk milli hukuk olup mahkemenin buna ilişkin kabulü
 KARAR: Yukarıda açıklanan gerekçe ile; 1-Davacılar vekilinin asıl dava dosyasına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 9. HD 2021/1051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666599900)
 
 Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatına istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355.
 
@@ -95,6 +105,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin isti
 
 ## İstanbul BAM 9. HD 2021/930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663928700)
+
 Davadan önce davacı tarafın müvekkili şirkete usulünce başvurusunun bulunmadığını, başvuru yapmışsa da gerekli evrakları sunmadığını, yaptıkları araştırma ile resmi kayıtlarda ...'in sürücü gibi yazdırmış olduğunu, davacının sürücünün ... olduğunu bildiği halde kayıtlarda ... yazmasından yararlandığı, kazada sürücü değişikliği ve alkol kullanımı olduğunu tespit ettiklerini, bu nedenle davanın reddinin gerektiğini, maluliyet raporunun meslekte kazanma gücü kaybı oranına göre değil yeni genel şartlar uyarınca özürlülük ölçütü nazara alınarak saptanması gerektiğini, buna uygun olmayan raporun hükme esas alınmasının doğru olmadığını belirterek istinaf talep etmiştir. Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 2918 sayılı Karayolları Trafik Kanunu'nun 97. maddesinde 6704 sayılı Kanun'un 5. maddesiyle değişiklik yapılarak, zarar görenin, dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerektiği düzenlenmiş, aynı değişiklikle Sigorta kuruluşunun başvuru tarihinden itibaren en geç 15 gün içinde başvuruyu yazılı olarak cevaplamaması veya verilen cevabın talebi karşılamadığına ilişkin uyuşmazlık olması hâlinde, zarar gören dava açabileceği veya 5684 sayılı Kanun çerçevesinde tahkime başvurabileceği belirtilmiştir. 6704 sayılı Kanun'un 26.04.2016 tarih, 29695 sayılı Resmi Gazete'de yayımlanması ile yayım tarihi olan 26.04.2016 tarihinden itibaren KTK'nın 97. maddesinde yapılan değişiklik yürürlüğe girmiştir. Somut uyuşmazlıkta, dava tarihi itibariyle 2918 sayılı KTK'nın 97. maddesinde yapılan değişiklik yürürlükte olup dava tarihinden önce davalı ... Şirketine yapılan başvurunun eksik evrak nedeniyle karşılanmadığı anlaşılmaktadır.
 
@@ -107,6 +119,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2021/786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676587200)
+
 Bu nedenle yabancı plakalı araçların Türkiye'de karıştıkları kazalarda, şayet geçerli bir yeşil kart sigortaları varsa, bunların sigorta yaptırmalarına gerek olmaksızın araçlarının neden olacağı zararlar karşılanacaktır. Bir başka deyişle, yeşil kart poliçesi o ülkede düzenlenmiş zorunlu mali sorumluluk sigorta poliçesi gibi kabul edilecektir.Ülkemizin de üyesi bulunduğu Avrupa Konseyi mensuplarının 20 Nisan 1959 tarihinde imzaladıkları "Beynelminel Mecburi Mesuliyet Sigortasına dair Avrupa Sözleşmesi" gereğince ülkemizde de tüzel kişiliği haiz ... Şirketleri Birliği Motorlu Taşıt Bürosu kurulmuş olup, yeşil kart sistemi uygulanmaktadır. Buna göre, ...nun, yabancı plakalı araçların Türkiye'de karıştığı kazalarda zararların karşılanması sorumluluğu araçların yeşil kart sigortası olması halinde, kaza tarihindeki Karayolları Zorunlu Mali Sorumluluk Sigortası limitleri ile sınırlıdır.
 Somut olayda, dosyaya sureti ibraz edilen ... nolu uluslararası sigorta poliçe kartına göre davacılar desteği ... idaresindeki ... plakalı araç, 28.03.2015-15.04.2016 tarihleri arasında ... tarafından ülkemizde de geçerli olan uluslararası sigorta poliçesi ile sigortalı olduğu ve davacıların desteğinin 09/08/2015 tarihinde meydana gelen tek taraflı kazada kendi kusuru sonucunda öldüğü dosya kapsamından anlaşılmaktadır. Destekten yoksun kalma tazminatının konusu, desteğin yitirilmesi nedeniyle yoksun kalınan zarardır. Buradaki amaç, destekten yoksun kalanların desteğin ölümünden önceki yaşamlarındaki sosyal ve ekonomik durumlarının korunmasıdır. Olaydan sonraki dönemde de, destek olmasa bile, onun zamanındaki gibi aynı şekilde yaşayabilmesi için muhtaç olduğu paranın ödettirilmesidir. Haksız bir eylem sonucu desteğini yitiren kimse uğradığı zararın ödetilmesini isteyebilir. TBK 53/3 maddesine göre destekten yoksun kalma tazminatı, desteğin mirasçısı olarak geride bıraktığı kişilere değil, desteğinden yoksun kalanlarına aittir.
 
@@ -115,6 +129,8 @@ Somut olayda, dosyaya sureti ibraz edilen ... nolu uluslararası sigorta poliçe
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesi kararına karşı yapılan istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2021/736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649836000)
 
 07/04/2016 tarihinde ... plaka sayılı kamyonetin davacı ...'e çarpması sonucu meydana gelen tek taraflı trafik kazası neticesinde yaralanan davacıda %4,3 oranında daimi iş gücü kaybı oluştuğu, iyileşme süresinin 9 aya kadar uzadığı, kazanın hareket halindeki araç kapısının kolunu tutarak sürücünün paniklemesine yol açan dava dışı ... ile ... plaka sayılı araç sürücüsü ...'in kusurlu hareketiyle meydana geldiği, yaya olan davacının kazanın oluşmasında herhangi bir kusuru bulunmadığı kanaatiyle, -davanın kabulüne, -daimi iş gücü kaybı nedeniyle 37.975,12 TL'nin 16/05/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiş, verilen karar karşı süresi içerisinde davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.
 Davalı vekilinin istinaf sebepleri; dava konusu kazanın karayolu dışında inşaat şantiyesinde meydana gelmiş olması sebebiyle dava konusu talepten ZMMS poliçesi kapsamında müvekkili şirketin sorumlu olmadığı, davanın reddi gerekirken mahkemece eksik inceleme ile kazanın gerçekleştiği yerin karayolu olduğu kabul edilerek kabul edilmesinin hatalı olduğu, kusur raporunun uzman bilirkişiden alınmadığı, maluliyete ilişkin raporun genel şartlara göre düzenlenmediği, hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu dazenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazasından kaynaklanan sürekli iş göremezlik tazminatı istemine ilişkindir. Dosya içeriğinden;
@@ -128,6 +144,8 @@ Davalı vekilinin istinaf sebepleri; dava konusu kazanın karayolu dışında in
 HÜKÜM: Gerekçe uyarınca; 1-)Usul ve yasaya uygun olan ve başlıkta yazılı ilk derece mahkemesi kararına yönelik davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651066500)
 
 Davacı vekili 29/04/2014 tarihli dava dilekçesinde özetle; müvekkilinin, yolcu olarak bulunduğu sürücü ... sevk ve idaresindeki ... plaka sayılı aracın 22/11/2010 tarihinde tek taraflı trafik kazası yapması neticesinde daimi sakat kalacak şekilde yaralandığını, kazanın oluşumunda kusurlu olan ... plakalı aracın geçerli bir sigorta poliçesi olmadığından ...nın meydana gelen zarardan sorumlu olduğunu, davadan önce davalıya başvurduklarını ve 120573 sayılı hasar dosyasının oluşturulduğunu, fakat herhangi bir ödeme yapılmadığını beyanla, fazlaya ilişkin hakları mahfuz kalmak üzere sürekli iş göremezlik nedeniyle şimdilik 200,00 TL maddi tazminatın dava tarihinden itibaren işleyecek ticari veya yasal faizi ile davalıdan tahsiline karar verilmesini, talep ve dava etmiştir.Davalı vekili cevap dilekçesinde özetle; davanın zamanaşımına uğradığını, açılmış bir ceza davası ve şikayet olmadığından uzamış ceza zamanaşımının da uygulanmasının söz konusu olmadığını, davaya konu kazanın tek taraflı olarak meydana geldiğini, aracın sürücüsü davacının babası olup aynı adreste oturduklarını, davacının yaşı itibariyle de babasının desteğine muhtaç olduğunu, böyle bir halde müvekkilinin tazminat ödese
 dahi kusurlu araç sürücüsü olan davacının babasına rücu edeceğini, borçlu ve alacaklı sıfatlarının birleşmesi nedeniyle müvekkilinin herhangi bir sorumluluğunun olmadığını, dava dilekçesinde talep edilen faizi de kabul etmediklerini beyanla, davanın reddine karar verilmesini talep etmiştir.Açılmış olan dava üzerine ilk derece mahkemesi tarafından yapılan yargılama sonunda; Davacının yolcu olarak bulunduğu ... plakalı aracın kaza tarihini de kapsayacak şekilde (23/07/2010-2011 tarihleri arasında) ...

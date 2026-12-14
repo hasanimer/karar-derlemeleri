@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2008/3524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876055600)
+
 Davacı vekili,davalıların ilgilisi bulunduğu araçların müvekkillerinin maliki ve sürücüsü oldukları araçta hasara neden olduklarını ve hasarı tespit ettirdiklerini açıklayarak,araç hasarı,araç mahrumiyeti ve manevi tazminat olmak üzere toplam 958,00.YTL.tazminatın dava tarihinden itibaren reeskont faizi ile davalıların kusur oranlarına göre müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... Sigorta vekili ve davalı ... davanın reddini istemişler,davalı ... vekili de,asıl davanın reddi ile kendi zararlarına yönelik olarak 1.000,00.YTL.maddi ve 150,00.YTL.da manevi tazminatın davacı-karşı davalılardan tahsilini talep etmiş,diğer davalılar cevap vermemişlerdir.
@@ -37,6 +39,8 @@ Kabule göre de;davalılar ... Ltd.Şti ve ... yönünden,... plakalı kasko sig
 SONUÇ;Yukarıda (1) nolu bentte açıklanan nedenlerle,temyiz edenlerin yerinde görülmeyen sair temyiz itirazlarının reddine,(2) ve (3) nolu bentlerde açıklanan nedenlerle,temyiz itirazlarının kabulü ile hükmün temyiz eden taraflar yararına olarak BOZULMASINA …
 
 ## Yargıtay 17. HD 2008/3376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876568800)
 
 Davacı vekili, müvekkiline kasko sigortalı ... plakalı aracın, davalılardan ...’in maliki ve sürücüsü , ....nin sigortalısı ... plakalı aracın çarpması sonucu hasarlandığını belirtip, fazlaya ilişkin haklarını saklı tutarak sigortalıya ödenen 1.309,00 YTL tazminatın 24.12.2004 tarihinden itibaren işleyecek reeskont faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline ( davalı ... şirketinin sorumluluğu poliçe limiti ile sınırlı olmak üzere ) karar verilmesini talep etmiştir.
 
@@ -54,6 +58,8 @@ Sonuç : Yukarıda açıklanan nedenlerle davalı .... vekilinin temyiz itirazla
 
 ## Yargıtay 17. HD 2008/2644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16708000)
+
 Davacı vekili, müvekkiline ait araçta meydana gelen hasar bedelinin davalı Kasko sigorta şirketi ve acentesi tarafından müvekkilinin alkollü olduğu gerekçesiyle ödenmediğini, müvekkilinin alkollü olmadığını, koklamayla alkollü olduğunun tesbitine dair raporu kabul etmediğini belirterek 12.000.YTL nin olay tarihinden işleyecek faizi ile davalılardan tahsilini talep etmiştir.
 
 Davalı A...... Anonim Türk Sigorta A.Ş vekili, davacının alkollü araç kullanması sonucu direksiyon hakimiyetini kaybederek düz yolda başkaca bir etken olmadan kazaya sebebiyet verdiğini bu durumun poliçe teminatı dışında olduğunu davayı kabul etmemekle birlikte istenen tazminatın fahiş olduğunu araç ağır hasarlı olduğundan pertinin uygun bulunduğunu belirterek davanın reddini istemiştir.
@@ -69,6 +75,8 @@ Kasko sigortası poliçesi genel şartlarının A.5.5 maddesinde "taşıtın uyu
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazının reddine 2 nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 20.5.2008 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2007/3352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871494600)
 
 Davacı vekili, müvekkiline kasko sigortalı ... plaka sayılı aracın, davalılardan Milli Savunma Bakanlığına bağlı Askeri Müze Komutanlığının maliki ve ...’in sevk ve idaresindeki ...plaka sayılı askeri aracın çarpması sonucu hasarlandığını belirtip, fazlaya dair haklarını saklı tutarak sigortalıya ödenen 15.237.00-YTL tazminatın 16.08.2005 ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 

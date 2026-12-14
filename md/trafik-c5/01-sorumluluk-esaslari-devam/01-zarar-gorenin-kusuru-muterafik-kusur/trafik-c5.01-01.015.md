@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2020/4141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621781400)
+
 Dava, yaralamalı trafik kazasından kaynaklanan sürekli, geçici maluliyet ile tedavi ve bakıcı gideri tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -38,6 +40,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1- Davalı ... Sigorta Şi
 
 ## İstanbul BAM 9. HD 2020/3893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/609484500)
+
 Mahkemece hükme esas alınan 19/07/2019 tarihli aktüer ek raporunda, davacı ... İpekçi’nin 992.542,94 TL sürekli iş göremezlik zararının olduğu, sigorta şirketleri tarafından 290.000 ve 250.000 TL teminat limitlerinin ödenmiş olması nedeniyle bakiye 452.542,94 TL zararın kaldığı, davacının 1.296.738,65 TL bakıcı gideri ve 1.387.111,50 TL tedavi gideri zararının olduğu tespit edilerek bildirilmiştir. Yargıtay 17. Hukuk Dairesinin 10/06/2019 tarih, 2016/4273 E. ve 2019/7158 K. sayılı kararında "Davacı ... için bakıcı gideri zararının da hesaplandığı 21.04.2015 tarihli bilirkişi heyeti raporu incelendiğinde; davacının hastanede yattığı 6 aylık dönem için bu giderin hesaplanmadığı; ayrıca, hastaneden çıktığı tarih ile ölümünün gerçekleştiği tarih arasındaki 11 aylık dönem için hesaplanan bedelden de % 50 aile içi bakım gerekçesiyle hakkaniyet indirimi yapıldığı görülmektedir. Davacının felç boyutundaki ağır yaralanması sonucu hastanede yattığı dönem için, bakımı hastane görevlileri tarafından sağlanmış olsa dahi, bakım şartlarının ağırlığı nedeniyle davacı yakınlarının sürekli hastanede bulunmak zorunda kalmasının kaçınılmazlığı karşısında ilave giderlerin doğması olağandır.
 Bu nedenle de, davacının hastanede yattığı 6 aylık dönem için de bakıcı gideri hesaplanmalıdır. Yine, davalı araç sürücüsünün kusuru ile gerçekleşen kaza (haksız fiil) nedeniyle zarara uğrayan davacının bu zararının giderilmesi gerektiği; zararın artmasında hiçbir müterafik kusuru bulunmayan ve dava konusu olay nedeniyle oluşan zarara katlanmak zorunda kalan davacının tazminat alacağından hakkaniyet düşüncesi ile indirim yapılamayacağı için, aile içi bakım düşüncesi ile bakıcı giderinden hakkaniyet indirimi yapılması, Dairemiz yerleşik uygulamaları ile makul kabul edilmemektedir. Bu itibarla, hesaplanan bakıcı giderinden aile içi bakım indirimi yapan rapor, bu yönden hatalıdır." şeklinde karar verilerek aile içi bakım düşüncesi ile bakıcı giderinden hakkaniyet indirimi yapılamayacağı kabul edilmiştir.
 
@@ -53,6 +57,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... San. Tic. Ltd
 
 ## İstanbul BAM 8. HD 2020/3573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600498500)
+
 Kaza tarihi itibariyle işletenin veya sürücünün yakınlarının uğradıkları destek zararlarının trafik sigortacısının sorumluluğu kapsamı dışında kaldığına ilişkin kanunda açık bir düzenleme bulunmamaktadır. İşleten murisin, ister kendi kusuru, ister bir başkasının kusuru ile olsun salt ölmüş olması nedeniyle destekten yoksun kalanların uğradığı zarara bağlı olarak talep ettiği hak, salt miras yoluyla geçen bir hak olmayıp, bilimsel ve yargısal içtihatlarda kabul edildiği üzere destekten yoksun kalanın şahsında doğrudan doğruya doğan, asli ve bağımsız bir talep hakkıdır. Davacılar, ölenin salt mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava açtıkları, ölüm nedeniyle doğrudan davacılar üzerinde doğan destekten yoksunluk zararının oluşumundaki murislerinin kusurunun davacılara yansıtılamayacağı, destekten yoksun kalan davacılar da zarar gören üçüncü kişi konumunda bulunduğuna göre, kaza tarihi itibariyle davacıların murisinin müterafik kusurunun öneminin bulunmadığı, somut olayda ZMM poliçesi düzenlemediğinden ...ndan talep edilmesi usul ve yasaya uygundur.
 Nitekim, Uyap sorgulamasından anlaşılacağı üzere, davanın tefrik edildiği İstanbul 15.ATM’nin 2014/930 E sayılı dava dosyasında, mahkemece aynı esaslar kabul edilerek davanın kabulüne karar verilmiş ve bu karar Yargıtay denetiminden geçerek onanmıştır. Dolayısı ile davalının, sürücünün tam kusuru nedeniyle sürücünün mirasçıları olan davacıların, tazminat talep edemeyeceğine ilişkin davalı istinaf itirazı yerinde olmadığından reddinin gerekmiştir. 2-Davalı vekilinin, bu dosyanın tefrik edildiği asıl dava dosyasının bekletici mesele sayılması gerektiğine ilişkin isitinaf itirazının incelenmesinde: Davacı vekili, İstanbul 15.ATM’nin 2014/930 E sayılı dava dosyası ile destekten yoksunluk tazminatı davası sırasında, davacıların hak edecekleri destekten yoksunluk tazminatının davacı ... yönünden 7.500,00 TL’sinin, davacı ... yönünden ise 1.500,00 TL olmak üzere toplam 9.000,00 TL’sini müvekkiline temlik ettiklerini bildirerek HMK 125. maddesi kapsamında temlik edilen bölüm için davacı konumuna gelmiştir.
 
@@ -62,6 +68,8 @@ HÜKÜM: Gerekçe uyarınca;1-Yukarıdaki başlıkta yazılı bulunan ilk derece
 
 ## İstanbul BAM 8. HD 2020/2761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583695500)
+
 Mahkemece "Dava, trafik kazasından kaynaklı geçici ve kalıcı maluliyete ilişkin tazminat davasıdır.Davacının kullandığı araca çarparak % 70 oranındaki kusuru ile, davacının bedensel zarara uğramasına sebep olan, davacı dışı sürücü ...'ın sevk ve idaresindeki ... plakalı aracın kaza tarihinde yaptırması gereken Zorunlu Trafik Sigortasının bulunmadığı, bu nedenle de zarar sorumluluğunun Sigorta Kanunu 14.maddesi uyarınca davalıda olduğu ve davalının sorumluluk miktarının kaza tarihindeki zorunlu trafik sigortası poliçe teminat miktarı olan 290.000,00 TL ile sınırlı olduğu, hesaplanan tazminat miktarının poliçe teminat sınırlarında kaldığı ve davalı tarafça her ne kadar müterafik kusur indirimi yapılması talep edilmiş ise de, tutulan tutanakta müterafik kusura isabet edecek koruyucu kullanmadığına ilişkin bir kaydın olmadığı, davalı tarafça da bu yönde bir ispat delili sunamadığı anlaşıldığından, davalı tarafın müterafik kusuru indirimi talebi yerinde görülmemiş ve davacı taraf vekilinin dava değerini artırmış olması da dikkate alınarak, artırılan değer üzerinden, 12.361,44 TL geçici, 77.936,40 TL kalıcı sakatlık olmak üzere toplam 90.301,84 TL nin davalı taraf daha önce temerrüde
 düşürülmediğinden dava açılması ile mütemerrit hale geldiğinden, dava tarihinden itibaren ticari faizi ile davalıdan alınıp davacıya verilmesi gerektiği gerekçesiyle; davacının davasının kabulüne, 12.365,44 Tl geçici 77.936,40 TL kalıcı sakatlık tazminatı olmak üzere 90.301,84 TL nin 09/12/2015 dava tarihinden itibaren ticari faizi ile davalıdan alınarak davacıya verilmesine karar verilmiştir. Davalı vekili istinaf yoluna başvurmuştur. Davalı vekili istinaf dilekçesinde; Olayda 01/06/2015 tarihinde yürürlüğe giren ZMMS genel şartlarının uygulaması gerektiğini, ticari faiz uygulanmasının hatalı olduğunu kazaya karışan aracın ZMMS sigortasının bulunduğunu bu nedenle güvence hesabının sorumlu olmadığını belirterek istinaf yoluna başvurmuştur. İstinaf edeninin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede;
 
@@ -70,6 +78,8 @@ düşürülmediğinden dava açılması ile mütemerrit hale geldiğinden, dava 
 HÜKÜM: Gerekçe uyarınca; 1-Davalı vekilinin istinaf talebinin KABULÜNE, istinaf talebine konu İstanbul 11. Asliye Ticaret Mahkemesi'nin 14/05/2018 tarih ve 2015/1206 E., 2018/477 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586177300)
 
 Dava, tek taraflı trafik kazasından kaynaklanan destekten yoksun kalma tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 
@@ -87,6 +97,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davalı vekilinin istina
 
 ## İstanbul BAM 8. HD 2020/530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579332200)
+
 Dava, trafik kazasından kaynaklanan geçici ve kalıcı iş göremezlik tazminatı isteğine ilişkindir.
 
 …
@@ -101,6 +113,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Yukarıda başlıkta yazılı bulunan ilk derece 
 
 ## İstanbul BAM 9. HD 2020/432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577347200)
+
 Dava, yaralamalı trafik kazasından kaynaklanan tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 
 …
@@ -114,6 +128,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... vekilinin tara
 
 ## İstanbul BAM 40. HD 2020/392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577757900)
+
 Dosyada mübrez 02/11/2010 tarihinde düzenlenen ibranamede fazlaya ilişkin haklarının saklı tutulduğu, bu nedenle KTK'nın 111. maddesinde öngörülen biçimde yapılan trafik kazasından kaynaklanan alacak hakkını sona erdiren nitelikte bir anlaşma olmadığı, dolayısıyla sözü geçen madde hükmünde öngörülen hak düşürücü sürenin söz konusu olmadığı, uzamış ceza zamanaşımı içerisinde eldeki davanın açıldığı, 21/08/2016 tarihli bilirkişi ek raporunda davalı ... şirketi tarafından yapılan ödemenin ödeme tarihindeki verilere göre davacıların maddi zararını karşılama oranının %31 oranında olduğu dolayısıyla davalı şirketi bakımından yapılan ödemenin borcu itfa eden nitelikte bulunmadığı, bu yöne ilişkin davalı ... şirketinin istinaf itirazlarının yerinde olmadığı görülmektedir. Yine, davalı ... vekili tarafından bilirkişi raporuna yönelik itirazlarında evlenme ihtimalinin hatalı belirlendiğine ilişkin herhangi bir itirazda bulunmadığından ötürü bu itirazın HMK'nın 357. maddesi uyarınca istinaf aşamasında dinlenilmesi mümkün değildir. Davaya konu trafik kazasının davalı ...
 
 Sigorta şirketi tarafından trafik sigortasıyla teminat altına alınan ... plaka sayılı araç ile trafik sigortası bulunmayan ... plaka sayılı motosikletin çarpışması neticesinde meydana geldiği, motosiklette yolcu olan davacıların desteği ...'in kaza nedeniyle vefat ettiği, kusur durumuna ilişkin alınan raporda destek şahsının kask takmaması nedeniyle %10 oranında tali kusurlu olduğu, motosiklet sürücüsünün %20, davalı ... şirketine sigortalı olan araç sürücüsünün ise %70 oranında kusurlu olduğu açıklanmak suretiyle kusur izafesinde bulunulduğu, bilirkişi raporunda sözü geçen kusur raporu doğrultusunda hesaplama yaparak destekten yoksun kalma tazminatı hesaplandığı, tazminat miktarından davalı ... şirketi tarafından yapılan ödemenin güncellenerek mahsup edildiği, davalı ... şirketi tarafından cevap dilekçesinde hatır taşımasına ilişkin savunmada bulunulduğu ancak diğer davalı tarafça buna yönelik herhangi bir savunmanın söz konusu olmadığı, hatır taşımasına ilişkin indirimden ancak hatır taşıması yapan araç sürücüsünün faydalanacağı, müteveffanın hatır taşımasına ilişkin savunmada bulunan davalı ... şirketi tarafından sigortalanan araçta bulunmadığı, dolayısıyla hatır taşıması söz
@@ -125,6 +141,8 @@ sürücülerine bölüştürülerek hükme esas alınan 21/08/2016 tarihli bilir
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile; A)1-Davalılar vekillerinin asıl ve birleşen drosyaya vaki istinaf başvurularının müterafik kusura hasren ayrı ayrı KABULÜNE, sair istinaf itirazlarının ise ayrı ayrı REDDİNE 2-İlk Derece Mahkemesi kararının BÜTÜNÜYLE KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2020/377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697970300)
 
 Davacı vekili dava dilekçesinde özetle; 22/02/2017 tarihinde davalı şirketçe ZMMS ile sigortalı .... sevk ve idaresindeki ... plakalı araç ile meydana gelen trafik kazasında müvekkili ...’in yaralandığını, kazaya ilişkin soruşturmanın Akçaabat Cumhuriyet Başsavcılığı’nın ...... Soruşturma sayılı dosyasında sonuçlandırılarak taksirle yaralamaya sebebiyet verme suçundan ötürü müvekkilinin şikayetçi olmamasından bahisle kovuşturmaya yer olmadığına dair karar verildiğini, müvekkilinin kaza sonucu %5 oranında sürekli özürlü hale geldiğini, davalı şirkete 30/11/2017 tarihinde yapılan başvurudan davalının yasal olarak hakkı olmadığı halde sürekli yeni belgeler talep etmesiyle başvuruyu sürüncemede bırakması sonucunda bir netice alınamadığını beyan ederek 10.000 TL tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -145,6 +163,8 @@ Dava, trafik kazasına ilişkin maluliyete dayalı maddi tazminat davasıdır.
 Müterafik kusur kavramı TBK'nun 52. maddesinde belirtilmiş olup zararın artmasına neden olacak davranışlarda bulunmanın tazminatta indirim sebebi olabileceği açıklanmıştır. Örneğin alkollü olan arkadaşının aracına bu durumu bilerek binen kişinin yaralanmasında müterafik kusur indirimi yapılabilir. Ancak trafik kazasına dayalı olarak kusurun bulunması müterafik kusur indirimini gerektirmez. Bu husus zaten tazminat hesabında kusur indirimi olarak değerlendirilecektir. Olayda davacının %25 oranında kusurlu olduğu bilirkişi raporu ile sabittir. Ancak yine davacının müterafik kusurunu gerektirecek bir durum mevcut değildir. Dolayısıyla davalı vekilinin bu yöne ilişkin istinaf itirazları da yerinde görülmemiştir.
 
 ## İstanbul BAM 8. HD 2020/344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575681300)
 
 Trafik İhtisas Dairesinin 25/11/2010 tarihli kusur durumuna ilişkin raporu ile kazanın meydana gelmesinde davalı ... asli ve tam kusurlu olduğu, müteveffa ... kusursuz olduğunun tespit edilmesine, söz konusu rapor dikkate alınarak davalı .... hakkında bilinçli taksirle ölüme sebebiyet vermek suçu nedeniyle ceza verilmesine, verilen kararın Yargıtay 12.
 Ceza Dairesinin 31/1/2014 tarih ve 2013/6940 Esas, 2014/2240 Karar sayılı kararı ile onanarak kesinleşmiş olması karşısında mahkemece yeniden kusur raporu alınmadan karar verilmesinde bir isabetsizlik bulunmaması, ceza dosyası kapsamında düzenlenen 26/08/2010 tarihli ölü muayene ve otopsi tutanağı ile müteveffa ...'nin ölüm sebebinin trafik kazası sonucu gelişen travmaya bağlı kaburga ve iskelet kemik kırıkları sonucu iç kanama olduğunun tespit edilmesi karşısında söz konusu rapor içeriğine göre müteveffanın kask takmamış olmasının ölüm olayın oluşuna ve gelişimine sebep olmadığının açık olması nedeniyle müterafik kusur indirimi yapılmasının mümkün bulunmamasına, müteveffanın sürücü belgesi bulunmamasının tek başına müteveffanın kazada kusurlu olduğunu kabûle yeterli olmamasına, davacı sigorta şirketinin destekten yoksun kalanlar tarafından Ankara 10.

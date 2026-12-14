@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785259700)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 Mahkemece yapılan yargılama sonucunda, "Davanın reddine " karar verilmiştir.
@@ -36,6 +38,8 @@ Fakat Adlı Tıp Kurumu Kimya ihtisas Dairesi raporunda etanol bulunmadığı be
 Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2022/1161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783227600)
 
 İlk derece mahkemesi kararına karşı süresi içerisinde davacılar vekili ve davalı ... tarafından istinaf kanun yoluna başvurulmuştur.İstinaf incelemesi HMK 355. maddesi gereğince ileri sürülen istinaf sebepleri ve kamu düzeni ile sınırlı olarak yapılmıştır.Duruşma açılmasını gerektiren sebepler bulunmadığından HMK'nın 353 ve 355 maddeleri gereğince inceleme ve müzakereler dosya üzerinden yürütülmüştür.Dosya içerisindeki bilgi ve belgeler esas alındığında; 24/09/2017 tarihinde davalı ...
 
@@ -76,6 +80,8 @@ Davalı vekilinin istinaf talebinin KABULÜ ile Bursa 1. Asliye Ticaret Mahkemes
 
 ## İstanbul BAM 9. HD 2022/1109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782665500)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -94,6 +100,8 @@ O halde Mahkemece yapılması gereken, dosyada ki mevcut delil durumuna göre m�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Bursa BAM 13. HD 2022/905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809958200)
 
 Davacılar vekili 06/10/2020 havale tarihli ıslah dilekçesi ile; müvekkili ... için talebini 189.769,91 TL daha arttırarak, 190.269,91 TL 'nin davalılar ... ve ...'den, bu miktarın 140.628,66 TL'si poliçe limiti dahilinde olduğundan 22/06/2018 temerrüt tarihi itibarıyla davalı sigorta şirketinden, müvekkili ... için talebini 13.406,79 TL arttırarak 13.906,79-TL'nin davalılar ... ve ...'den, 13.906,79 TL'nin poliçe limiti dahilinde olduğundan, 22/06/2018 temerrüt tarihi itibarıyla davalı sigorta şirketinden, müvekkili ... için talebini 43.558,15-TL daha arttırarak 44.058,15 TL 'nin davalılar ... ve ...'den, 37.696,64-TL'nin poliçe limiti dahilinde olduğundan 22/06/2018 temerrüt tarihi itibarıyla davalı sigorta şirketinden tahsilini talep etmiştir.
 
@@ -115,6 +123,8 @@ Davacılar vekilinin, davalı Halk Sigorta vekili ve davalılar ... ve ... vekil
 
 ## İstanbul BAM 8. HD 2022/541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749689500)
+
 Dava açılmadan önce müvekkili kurama başvuru şartının yerine getirilmediği, başvuru şartı yerine getirilmeksizin açılan davanın başvuru şartı eksikliği nedeniyle usulden reddi gerekirken kabul edilmesinin hatalı olduğu, sürücü zararına bağlı olaylarda işletenin taleplerinin, Trafik Sigortası yeni Genel Şartları uyarınca trafik sigortası teminatı kapsamında olmadığı, yargılamaya konu trafik sigortası poliçe tanzim tarihi (18.07.2015) olup trafik kazası tarihi olan13/03/2016 tarihi itibari ile trafik sigortası yeni genel şartlarının uygulanması gerektiği, davanın müvekkili şirket yönünden reddi gerekirken, kabul edilmesinin hatalı olduğu, mahkeme tarafından aldırılan bilirkişi raporunda, bilirkişinin hesaplamayı poliçe genel şartları ekinde belirtilen hesaplama tekniği ile yapmadığı gibi Yargıtay içtihatlarına göre de yapmadığını, zira %5 iskonto %5 artttırm ile 1Kn şeklinde hesaplama yapıldığı, TRH 2010 bakiye yaşam tablosu kullanılmış ise de teknik faiz 1,8 ve devre başı ödemeli belirli süreli rant hesaplama tekniğinin kullanılmadığı, hatalı raporun karara dayanak yapılmasının kararın da hatalı olmasına sebebiyet verdiği, somut olayda müteveffanın işleteni olduğu araçta yolcu
 olarak bulunduğu, araç sürücüsünün kaza sırasında alkollü olduğu, alkollü sürücü tarafından kullanılan araca bilerek ve isteyerek binmesi, aracın alkollü sürücü tarafından kullanılmasına izin vermesi nedeniyle müterafik kusur indirimi yapılması gerektiği halde herhangi bir indirime gidilmeksizin hüküm kurulmasının hatalı olduğu, hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazasına bağlı ölüm olayı nedeniyle destekten yoksun kalma maddi tazminatı ile cenaze ve defin giderleri istemine ilişkindir.
 
@@ -126,6 +136,8 @@ Uyuşmazlık bu durumda destekten yoksun kalan davacıların üçüncü kişi ko
 MUHALEFET ŞERHİ Görülmekte olan davada, davacı taraf davalı ... şirketi nezdinde ZMM sigortalı bulunan ... plaka sayılı araç sürücüsü ...'nın direksiyon hakimiyetini kaybetmesi neticesinde meydana gelen tek taraflı trafik kazasında sigortalı araç içerisinde yolcu olarak bulunan ve aracın maliki/ işleteni olan ...'un hayatını kaybettiğini, vekil edenlerinin kaza sonucunda ölen ...'un desteğinden yoksun kaldıklarını ileri sürerek, fazlaya ilişen haklar saklı kalmak kaydıyla davacı anne ... için 2.000,00-TL ve davacı baba ... için de 2.000,00-TL olmak üzere toplam 4.000,00-TL destekten yoksun kalma tazminatı ile 1.000,00-TL cenaze ve defin giderinin davalı ... şirketinden tahsiline karar verilmesini talep etmiş; davalı ... şirketi ise kazanın meydana geldiği tarihte yürürlükte bulunan ZMM sigortası genel şartlarına göre; talebin teminat dışı olduğunu belirterek davanın reddine karar verilmesini savunmuştur. Mahkemece yapılan yargılama sonucunda; davacıların destekten yoksun kalma tazminatına ilişkin taleplerinin ıslah dilekçesi doğrultusunda kabulü ile -Davacı ... yönünden 39.416 …
 
 ## İzmir BAM 20. HD 2022/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737753100)
 
 Davalı vekili cevap dilekçesinde özetle; davacı şirketin kazaya karışan ... plaka sayılı araçta meydana gelen hasara karşın ödemiş olduğu 59.245,00 TL olan tazminat tutarını müvekkilinden rücu talebinin kabul edilemeyeceğini, kazada sürücünün kusurlu olmasının, rücu talebi için yeterli bir gerekçe olmadığını, ancak sürücünün "trafik kurallarının ağır kusur ile ihlali" söz konusu olursa sigorta şirketinin sigorta ettirene karşı rücu talebinde bulunabileceğini, söz konusu kazaya ilişkin kaza tespit tutanağına bakıldığı zaman sürücü ...' nin bu kazada kusurlu olduğunun belirtildiğini ancak sürücünün kusurunun kasti veya ağır bir kusurdan meydana geldiğine ilişkin olarak tutanakta herhangi bir saptama söz konusu değilken davacı şirketçe bu durumun "ağır kusur " olarak değerlendirilmesinin kabul edilemeyeceğini belirterek, davanın reddine hükmedilmesini talep etmiştir.
 
@@ -143,6 +155,8 @@ Davacı vekilinin Aydın Asliye Ticaret Mahkemesinin 03/12/2021 tarihli 2021/120
 
 ## İstanbul BAM 40. HD 2022/427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737070400)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -153,6 +167,8 @@ Bununla birlikte hemen belirtmek gerekir ki, manevi tazminat miktarının takdir
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacılar vekilinin ilk derece mahkemesinin, yukarıda esas numarası yazılı ihtiyati tedbir talebinin reddine ilişkin 1/6/2021 tarihli ara kararına yönelik istinaf başvurusunun HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## İzmir BAM 11. HD 2022/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729802300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, dava konusu kazada yaralanan kişinin % 67 oranında sürekli malul olduğu ve iyileşme süresinin 18 ay olduğu, bu oranlar esas alınarak ve kaza tarihi itibari ile PMF 31 yaşam tablosuna göre hazırlanan aktüer raporuna göre tazminat alacağının 337.845,30 TL olduğu, yapılan ödeme miktarının 165.744,87 TL olduğu, kazada yaralanan üçüncü kişinin sürücünün alkollü olduğunu bildiği halde araca binmesi nedeni ile Yargıtay içtihatları gereğince %20 indirim yapıldığında dahi davacı tarafından yapılan ödemenin tazminat alacağından düşük olduğu, kazanın münhasıran alkolün etkisinde meydana geldiği, bu durumun teminat dışı hallerden olması nedeniyle davacının ödediği tüm tazminat için davalıya rücu edebileceği gerekçesiyle davanın kabulü ile 83.944,87 TL nin ödeme günü olan 19.06.2014 tarihinden, 81.800,00 TL'nin ödeme günü olan 21.11.2017 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -167,6 +183,8 @@ Zorunlu mali mesuliyet sigorta poliçesi nedeni ile sigortalının sorumluluğu 
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727125300)
 
 Kaza meydana geldikten sonra asli kusurlu araç sürücüsünün olay yerinden ayrılması noktasından hareketle, denetlenebilir başka hiçbir somut veriye dayanmadan firari sürücünün münhasıran alkolün etkisiyle tartışılan kazaya sebep olduğu sonucuna ulaşılamaz." denilmek suretiyle rücu şartlarının oluşmadığı görüşünden hareketle davanın reddine karar verilmiştir. Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. İstinaf nedenleri; kaza tespit tutanağında açıkça "Görgü şahitlerinin beyanına göre firari araç sürücüsünün aşırı derecede alkollü olduğu ve bu yüzden olay yerinden firar ettiği" yazılı olduğu, bu durumda kazanın sigortalı araç sürücüsünün ağır kusuru altında gerçekleştiği ve sürücünün firari olduğu kabul edilerek, davanın kabulüne karar verilmesi gerekirken, görgü tanıklarının ifadeleri dahi alınmadan rücu şartlarının oluşmadığından bahisle reddine karar verilmesinin hatalı olduğu, bu nedenle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir. İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;
 Dava; maddi hasarlı trafik kazası sonucunda hak sahibi kişinin kasko sigortacısına, ZMM sigortacısı tarafından yapılan ödemenin, firari araç sürücüsünün alkollü sevk nedenine dayanılarak sigortalıdan rücuan tahsili amacıyla başlatılan icra takibine vaki itirazın iptali isteğine ilişkindir. Kaza tarihinde yürürlükte bulunan Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4 maddesinde; sigorta şirketinin, sigortalısına rücu edebileceği haller düzenlenmiş olup, rücu hakkı doğduğu ve maddede sayılan hallerin somut olayda mevcut bulunduğunun ispat yükü sigorta şirketine aittir.Davacı vekili dava dilekçesinde; sigortalı araç sürücüsünün firar ettiğini ve kaza tespit tutanağında aşırı derecede alkollü olduğunu görgü tanıkları tarafından beyan edildiğini bildirerek, rücu hakkının doğduğunu ileri sürmüştür.

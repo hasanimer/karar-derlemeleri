@@ -67,6 +67,8 @@ Davalılar .... ve ... vekili ile davalı ....A.Ş. vekilinin vekilinin tüm ist
 
 ## İstanbul BAM 9. HD 2025/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159815100)
+
 Sigorta A.Ş.'ye ZMM poliçesiyle sigortalı ... plakalı otobüs, İstanbul İli Sarıyer İlçesi ... Cadde üzerinde ... istikametinden ... istikametine seyir halindeyken varyanttan döndükten sonra rampa aşağı indiği sırada kontrolden çıkarak önce ... plakalı araca arkadan çarpmış, ardından orta bariyerlere çarpıp takla atarak geçtiği yolun karşı istikamete ait bölümünde ... plakalı araçla çarpışmış, yoldan çıkarak ön kısmıyla bir ağaca çarptıktan sonra şarampole düşmüş ve ... plakalı otobüsün içindeki yolculardan olan ...'nın vefatı nedeniyle tazminat talep edildiği anlaşılmıştır. Davacılar vekili, davacıların davalıya trafik sigortalı otobüste yolcu iken 30/08/2013 tarihinde gerçekleşen kazada vefat ettiğini açıklayıp tazminat talebinde bulunmuş, davalı sigorta vekili davaya konu kaza nedeniyle öncelikle karayolu zorunlu taşımacılık mali sorumluluk sigortacısına başvuru yapılması gerektiğini savunmuştur.
 
 4925 sayılı yasa hükümleri ve Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası Genel Şartlarındaki tanımlara göre, Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası yaptırma zorunluluğu için öncelikle şehirlerarası veya uluslararası bir taşımanın mevcut olmasının gerekli olduğu anlaşılmaktadır.Davaya konu kazayı yapan aracın, kaza tarihi itibariyle Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta poliçesinin bulunmadığı dosya kapsamıyla sabit ise de somut olayda kazanın, il içi taşıma esnasında meydana geldiği anlaşıldığından, 4925 sayılı yasa ve Genel şartlar gereğince Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası yaptırma mecburiyeti bulunmadığından davacı aracın kaza tarihinde geçerli zorunlu mali mesuliyet sigortacısına (ZMMS'sine) karşı da dava açabileceği kabul edilmiştir (Yargıtay (kapatılan) 17. Hukuk Dairesinin 2019/4919 Esas ve 2020/162 Karar sayılı kararı). Kazada davacıların desteği araçta yolcudur.
@@ -77,6 +79,8 @@ Davacının kazanın meydana gelmesinde kusurundan söz edilemeyeceğine göre d
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sigorta A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/1160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159021900)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -95,6 +99,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Taraf vekillerinin yukar�
 
 ## İstanbul BAM 9. HD 2025/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159811200)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -112,6 +118,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Katılma yoluyla istina
 
 ## Kayseri BAM 6. HD 2025/1080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146278100)
+
 Asliye Hukuk Mahkemesinin 2018/311 Esas numaralı dosyası sigorta şirketine ihbar edilmiş olduğunu, bu sebeple davacı tarafından ödenen destekten yoksun kalma tazminatının poliçe had ve teminat limitleri ile sınırlı olarak, öncelikle zorunlu mali mesuliyet poliçesinden, poliçe limitlerinin tüketilmesini takiben maximum ticari kasko poliçesinden, ödeme tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini talep etmekte olduklarını, davacının Gülşehir İcra Dairesinin ...Esas sayılı dosyasında müştereken ve müteselsilen borçlu olduğundan borcun tamamını icra tehdidi altında ödemek durumunda kalmış olduğunu, bu sebeple davalının da davacı ile birlikte bu borçtan müşteren ve müteselsilen sorumlu olacağı bu sebeple kusur oranları öne sürülerek kusura göre ödeme yapılması taraflarınca kabul edilemez olduğunu, Sigorta şirketi hem zorunlu mali mesuliyet hem de maximum ticari kasko poliçe limitlerinin tamamı ile konu borçtan sorumlu olduğunu, Sigorta şirketinin davacının ödediği tazminatı davacıya geri ödemek ile davacının haklarına halef olacak ve işbu halefiyet hakkı doğrultusunda kusurlu taraflara ödediği tazminatı rücu edecek olduğunu, Sigorta şirketinin davacının
 haklarına halef olması sebebiyle kusura ilişkin itirazı davacıya karşı ileri süremeyeceğinin açık olduğunu, KTK m.91'de belirtildiği üzere sigorta ve kasko poliçesi tanzim ettirmek ile işleten, üçüncü kişilere verdiği zararlardan dolayı kendi sorumluluğunu sigorta ettirmekte olduğunu, Sigorta sözleşmesi, sigorta ettirenin malvarlığındaki azalmayı önlemek amacıyla düzenlendiğini, bu ilişkide sigorta ettirenin yararı güvence altına alınmakta olduğunu, Sigorta ettiren, sigortacının ödemekle yükümlü olduğu tazminat tutarını zarar gören üçüncü kişilere ödemişse,sigortacının, sigorta ettirenin zararına zenginleştiği kabul edileceğini, bu durumda davacının, trafik poliçesi ve kasko poliçesi kapsamında davalının sorumluluğunda olan bir tazminat miktarını ödediği ve davalının davacının yaptığı ödeme oranında zenginleştiğinin açık olduğunu, KTK madde 88’in dikkate alınması gerektiğini, BK 142. madde uyarınca, zarar görenin dilediği borçluya başvurma hakkı olduğunu; dilerse sorumlulardan birine, dilerse hepsine veya bir kısmına karşı dava açabileceğini, müteselsil sorumlulukta kural olarak borçlulardan her biri borcun tamamından sorumlu olduklarını, Sigorta şirketi ise, KTK m.
 
@@ -124,6 +132,8 @@ ticari kasko poliçe tanzim edilmiş olması sebebiyle, borçtan davacı ile bir
 B-1)KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 26/12/2024 tarih ve 2022/1404 E - 2024/1219 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/1073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172176300)
 
 Davacı vekili dava dilekçesinde özetle;
 02.10.2020 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın tek taraflı olarak kaza yaptığını, araçta yolcu olarak bulunan davacının yaralandığını ve maluliyete uğradığını, araçta yolcu olarak bulunması nedeniyle herhangi bir kusurunun bulunmadığını, kaza sonrasında çeşitli hastanelerde tedavi gördüğünü, maluliyete ilişkin davalıya müracaatta bulunulduğunu, davalı tarafça davacının belinin kırıklığı ile kaza arasında illiyet bağının olmadığı gerekçesiyle talebini reddettiklerini, davacının halen yatalak vaziyette olduğunu belirterek fazlaya ilişkin olarak hakları saklı kalmak kaydıyla tekerrür olmamak kaydıyla sürekli iş göremezlik için şimdilik 400 TL, geçici iş göremezlik için şimdilik 400 TL, bakıcı gideri olarak şimdilik 100 TL, tedavi ve bakım gideri olarak şimdilik 100 TL olmak üzere şimdilik 1000,00 TL maddi tazminatın kaza tarihinden itibaren T.C Merkez Bankası'nca kısa vadeli kredilere uygulanan avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesi ile talebini, geçici işgöremezlik tazminatı için 21.687,69 TL’ye, sürekli işgöremezlik tazminatı için 387.912,31 TL’ye, bakıcı gideri
@@ -146,6 +156,8 @@ Dosya kapsamına göre davacının davalıya zorunlu mali sorumluluk sigortası 
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/1062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157306200)
 
 K A R A R Görülmekte olan asıl ve birleşen dava; ... plaka sayılı ve ... plaka sayılı, davacı nezdinde Kasko Sigorta Poliçesi ile teminat altına alınan araçların, aşırı yağış neticesinde zarar görmesi nedeniyle davacı sigortacı tarafından Kasko Sigorta Poliçesi kapsamında sigortalılara yapılan ödemelerin, zarar sorumlusu olduğu iddia edilen davalılardan rücuen tahsili istemine ilişkindir.Davaya cevap veren davalılar, yargı yolunun caiz olmadığını, uyuşmazlıkların idari yargının görev alınana girdiğini belirterek, davanın usulden reddine karar verilmesini talep etmiştir.Mahkemece, hizmet kusuruna dayalı olarak açılan davalara bakma hususunda görevli mahkemelerin idare mahkemeleri olduğu gerekçesiyle, davanın HMK 114/1-b,d 115/2 maddeleri kapsamında yargı yolunun caiz olmaması sebebiyle usulden reddine karar verilmiş, davacı vekili tarafından; davaların birleştirilmesinin ve yargı yolunun caiz olmadığı gerekçesiyle davanın usulden reddine yönelik verilen kararın hatalı olduğu ve kaldırılması gerektiği belirtilerek, istinaf yasa yoluna başvurulmuştur.Somut uyuşmazlıkta çözümlenmesi gereken öncelikli husus; davaların hangi yargı yolunda görüleceği meselesi olmakla birlikte, öncelikle
 görülmekte olan rücuen tazminat davaları ile diğer tazminat davalarının idari kurumlara yöneltilerek açılması durumunda, davanın hangi yargı yolunda görüleceği hususunda genel olarak açıklama yapılmasının faydalı olacağı değerlendirilmiştir.2918 sayılı Karayolları Trafik Kanunu'nun 1.maddesinde, bu kanunun amacının, karayollarında can ve mal güvenliği yönünden trafik düzenini sağlamak ve trafik güvenliğini ilgilendiren tüm konularda alınacak önlemleri belirlemek olduğu belirtilmiştir.Yasama belgeleri ile anılan düzenlemenin gerekçesine bakıldığında, 2918 sayılı kanunun uygulanması gereken sorumluluk davalarında bir karmaşanın söz konusu olduğu, bu karmaşanın adli yargı yerlerinin görevli olduğu belirlenmek suretiyle giderilmek istendiği anlaşılmaktadır.Bahse konu düzenleme, Anayasa’ya aykırı olduğu iddiası ile somut norm denetimi yoluyla Anayasa Mahkemesi (AYM) önüne taşınmış, Anayasa’nın 2, 125 ve 155. maddeleri bağlamında inceleme yapan mahkeme, düzenlemeyi Anayasa’ya aykırı bulmayarak iptal istemini şu gerekçelerle reddetmiştir. (AYM’nin 26/12/2013 tarihli ve 2013/68-165 E-K sayılı kararı):

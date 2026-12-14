@@ -38,6 +38,8 @@ Kazanın meydana geldiği 2024 senesi itibarıyla ZMSS poliçesi teminat limiti 
 
 ## İstanbul BAM 9. HD 2025/2242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187370200)
+
 Davacı vekili dava dilekçesinde özetle: 07/10/2017 tarihinde müvekkili sigorta şirketine ... ... Sigorta poliçesi ile sigortalı bulunan ... plakalı araca davalı ... ...'in maliki olduğu, davalı ... ... sevk ve idaresinde bulunan, diğer davalı ... ... Sigorta A.Ş'ye ZMMS poliçesi ile sigortalı bulunan ... plaka nolu aracın %100 kusurlu olarak çarptığını, davalı ... ...'ın 1,08 promil alkollü bulunduğunu, ekspertiz raporuna göre 47.000,00 TL hasar tazminatının 18/12/2017 tarihinde ödendiğini, sovtaj neticesinde elde edilen 9.635,00 TL'nin tenzili ile bakiye 37.365,00 TL hasar bedelinin ödenmesi için davalılara Beykoz İcra Müdürlüğünün ... esas sayılı dosya ile takip başlatıldığını, davalıların takibe haksız olarak itiraz ettiğini belirterek itirazın iptalini talep etmiştir.
 
 Davalılar ... ... ve ... ... vekili cevap dilekçesinde özetle, yetkili mahkemenin Muğla Asliye Ticaret Mahkemesi olduğunu, sabit alacak olmadığından dolayı icra inkar tazminatı isteminin haksız olduğunu, açılan davada kendilerinde kusur bulunmadığını, trafik tespit tutanağında zemindeki trafik işaretleri ve fiziki kuralların hiç değerlendirmeye alınmadığını, kusur durumunun bilirkişi marifetiyle tespit edilmesi gerektiğini, davacı sigorta şirketine ait araç sürücüsünün 0,64 promil alkollü olduğunu, bu nedenle davanın kendilerine yöneltilemeyeceğini belirterek davanın reddini talep etmiştir.
@@ -52,6 +54,8 @@ Mahkemece yapılan yargılama sonucunda, "1-Davanın kısmen kabulü ile, Beykoz
 Bu nedenle, davalı sigorta vekilinin bu yöndeki istinaf talebi yerinde görülmüş, dava dilekçesinde işlemiş faiz talebi de bulunduğundan sigorta limiti olan 33.000,00 TL için ödeme tarihi 18/12/2017 ile takip tarihi 08/08/2018 tarihleri arasındaki dönem için resen yapılan hesaplamaya göre 2.439,94 TL avans faizi hesaplandığından 33.000,00 TL asıl alacak ile 2.439,94 TL işlemiş faiz üzerinden itirazın iptali ile takibin devamına karar verilmiştir. İstinaf talep etmeyen diğer davalılar yönünden ise hüküm korunmuştur. Bu nedenle; davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun kabulüne, HMK'nın 353/1-b/2. maddesi gereğince, İlk Derece Mahkemesi kararı düzeltilerek aşağıda yazılı olduğu şekilde esas hakkında yeniden hüküm kurulmasına karar verilmiştir.
 
 ## İstanbul BAM 9. HD 2025/2214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188455400)
 
 Davalı vekili cevap dilekçesinde özetle; ... plakalı aracın, 19.08.2013/2014 tarihleri arasında geçerli olmak üzere ZMSS (Trafik) sigorta poliçesi ile ... ... adına kaza tarihi itibariyle vefat için şahıs başına 268.000,00 TL'sine kadar azami sorumluluk hadleri ile müvekkil şirkete sigorta ettirildiğini, işbu teminat miktarının kişiye ödenecek miktarı değil, davalı müvekkili sigorta şirketinin şahıs başına azami teminat miktarını teşkil etmekte olduğunu, kaza sonrasında davacılar tarafından yapılan başvuru üzerine sigortalı araç sürücüsünün %75 kusur oranına göre ... için 63.441,82 TL, ... ... için 8.537,93 TL ve kızı ... için ise 6.983,61 TL olmak üzere toplam 78.963,36 TL'nin 25/07/2014 tarihinde davacılar vekili Av. ... 'a ödendiğini, ödeme sonrasında müvekkili sigorta şirketinin davacılara karşı başkaca bir sorumluluğu kalmadığını belirterek davanın reddini talep etmiştir.
 
@@ -90,6 +94,8 @@ Davalı vekilinin istinaf talebinin KABULÜ İLE; sair istinaf sebepleri kaldır
 
 ## İstanbul BAM 9. HD 2025/2018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183452600)
+
 Dava, maddi hasarlı trafik kazası nedeniyle hasar bedeli, değer kaybı ve kazanç kaybının tahsili talepli maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -106,6 +112,8 @@ Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda 
 
 ## İstanbul BAM 8. HD 2025/2017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185330300)
+
 Davacı vekili dava dilekçesinde özetle; davalı ... nezdinde ZMM sigortalı olan, diğer davalı ...'un da sevk ve idaresinde bulunan ...plaka sayılı aracın, vekil edenine ait ... yabancı plakalı araca arkadan çarpması neticesinde meydana gelen 03/08/2018 günlü trafik kazasında, müvekkilinin aracının hasarlandığını, Türkiye'de kısa süreli tatil amaçlı bulunan ve esasen Almanya'da ikamet eden davacının hasar tespitini ve gerekli tamiratları Almanya'ya döndüğünde yaptırabildiğini, müvekkilinin aracında meydana gelen hasar bedelinin 8.797,74-EURO olduğunun ekspertiz incelemesi neticesinde belirlendiğini ve davalı ... şirketine yapılan başvuru neticesinde 03/01/2019 tarihinde 982,00-EURO karşılığı olan 6.088,45-TL ödeme yapıldığını, bu durumda karşılanmamış hasar bedelinin 7.815,74-EURO olduğunu beyanla;
 7.815,74-EURO bakiye hasar bedelinin davalı ... şirketinden poliçe limiti dahilinde, diğer davalıdan ise kusuru oranında olmak üzere her bir davalı için belirlenecek temerrüt tarihinden itibaren işletilecek temerrüt faiziyle birlikte müştereken ve müteselsilen tahsiline karar verilmesini istemiş; dava dilekçesinde ayrıca, araçta oluşan zararın belirlenebilmesi için yapılmak zorunda kalınan 1.217,37-EURO hasar tespit gideri ile bu raporun tercüme gideri olan 720,00-TL'nin de yargılama giderleri kapsamında davalılara yükletilmesini talep etmiştir.Davalı ... vekili cevap dilekçesinde özetle; kazaya sebebiyet verdiği ileri sürülen aracın, vekil edeni sigorta şirketi nezdinde 08/05/2018-08/05/2019 tarihleri arasını kapsar biçimde ZMM sigortalı olduğunu, ancak poliçe hükümlerine göre sigorta teminat limitlerinin türk lirası cinsinden belirlendiğini bu nedenle davacının yabancı para cinsinden yapmış olduğu talebin haklı bir talep olmadığını, ayrıca talep edilen alacak miktarının, dava tarihi itibariyle Türk Lirası karşılığının ne olduğunun belirtilmediği ve hangi miktar üzerinden dava harcının yatırıldığının da anlaşılamadığını, keza basit bir tampon hasarının oldukça düşük bir maliyetle
 tamir edilmesi mümkün iken 8.797,94-Euro gibi çok fahiş bir tamir ücretinin tespit edilmesinin gerçeklerle bağdaşmadığını, talebin teminat limitlerinin üzerinde olduğunu ve müvekkil şirket tarafından 03.01.2019 tarihinde 982-Euro karşılığı 6.088,45-TL ödemenin de davacı tarafa yapılmış bulunduğunu, yapılacak hesaplamada bu durumun dikkate alınması gerektiğini, keza müvekkilinin davacı tarafça kendiliğinden Almanya'da yaptırmış olduğu hasar tespit ve tercüme giderlerini ödeme yükümlülüğü de bulunmadığını beyanla davanın reddine karar verilmesini istemiştir.
@@ -118,6 +126,8 @@ bulunduğu, davacının Almanya'da ikamet ettiği, tatil amacıyla geldiği Tür
 1/İstanbul 6. Asliye Ticaret Mahkemesi'nin 18/12/2024 tarih ve 2024/82 Esas - 2024/818 Karar sayılı kararına karşı davalı ... vekili tarafından yapılan istinaf başvurusunun yukarıda (2) nolu bentte açıklanan nedenlerle KABULÜNE; öteki istinaf itirazlarının ise yukarıda (1) nolu bentte gösterilen sebeplerle REDDİNE, a/İstinaf yasa yoluna başvuran davalı tarafından peşin olarak yatırıldığı anlaşılan toplam 4.914,11-TL istinaf karar ve ilam harcının talep halinde davalı ... şirketine iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran davalı ... tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin ise takdiren üzerinde bırakılmasına, 2/İstanbul 6. Asliye Ticaret Mahkemesi'nin 18/12/2024 tarih ve 2024/82 Esas - 2024/818 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/2007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183453800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili davacı ...'nın 17/12/2016 tarihinde babası ...'ın kullandığı ... plakalı araçta yolcu olarak bulunduğu esnada Ankara'dan dönüş esnasında Bolu Gerede yolunda aracın Çamlıdere istikametine girdiği sırada davalı... yönetimindeki... plakalı araç ile çarpışması sonucu yaralamalı ve maddi hasarlı trafik kazasının meydana geldiğini, kazanın meydana gelmesinde savcılık kusur raporuna göre ... plakalı araç sürücüsü ...'un asli kusurlu, ... plakalı araç sürücüsü davalı...'ın tali kusurlu bulunduğunu, davacının kaza sonucu önce Kızılcahamam Devlet Hastanesi, daha sonra Ankara Eğitim Araştırma Hastanesine sevk olunduğunu, burada yapılan ameliyat sonucu yatalak ve %100 maluliyetli kaldığını, vesayet altına alındığını, kaza tarihinde müvekkilinin 28 yaşında evli ve çocuksuz olup Gebze adliyesinde zabıt katibi olarak görev yaptığını, devlet memuru olduğunu, kaza sebebiyle kesin ve geçici maluliyetten kaynaklı tazminat talepleri, SGK tarafından karşılanmayan tedavi giderleri taleplerinin olduğunu, kaza sebebiyle tarif edilemez nitelikte acılar ve ameliyatlar geçirdiğinden davalı...'dan 100.000 TL manevi tazminat talepleri olduğunu, ömür boyu bakıcı
 ihtiyacı bulunduğunu, konuşamadığını, tek başına yürüyemediğini ve bilincinin kapalı olduğunu, davalı ...
@@ -139,6 +149,8 @@ Davacı vekili 26/10/2022 tarihli ıslah dilekçesi ile 10.000 TL kesin iş gör
 A-Davacı vekili, davalı ... Sigorta A.Ş. vekili ile davalı... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187313100)
 
 Davacı vekili dava dilekçesinde özetle; 17/09/2017 tarihinde davalı sigorta şirketine Zorunlu Mali Sorumluluk Sigortası ile sigortalı ... plakalı aracın maliki ve sürücüsü ...'nin sevk ve idaresindeyken devrilmesi sonucunda araçta yolcu olarak bulunan müvekkilinin murisi müteveffa ...'nın hayatını kaybettiğini, müvekkilinin annesinin ölümü nedeniyle desteğinden yoksun kaldığını beyanla, şimdilik (HMK md. 107) 100,00 TL destekten yoksun kalma tazminatının ve 50.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir. Davalı vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini talep etmiştir.
 

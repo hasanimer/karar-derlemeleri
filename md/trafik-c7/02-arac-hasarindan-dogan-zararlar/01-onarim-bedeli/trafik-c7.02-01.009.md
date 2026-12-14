@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/1513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077468700)
+
 Davalı ...
 
 …
@@ -44,6 +46,8 @@ Davacı vekilinin istinaf itirazlarının ESASTAN KABULÜNE; İzmir 6. Asliye Ti
 
 ## Sakarya BAM 3. HD 2024/1479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066763500)
+
 Davacı vekili dava dilekçesinde; 14.09.2020 tarihinde davacıya ait ... plakalı aracın park halinde iken davalılardan ...'ın kullandığı, davalı ... Kağıt Hurda ve Nakliyat San. Tic. Ltd.
 
 …
@@ -64,6 +68,8 @@ Davalı Türkiye Sigorta A.Ş vekilinin istinaf başvurusunun KABULÜ İLE, Gebz
 
 ## Sakarya BAM 7. HD 2024/1478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085710400)
+
 Davalı ... vekilinin sunmuş olduğu cevap dilekçesinde özetle; dava konusu kazaya ilişkin ödemeler yaptıkları,sigortalının kusuru oranında teminat limiti ile sorumlu oldukları,daha önce yapılan ödemeler nedeni ile poliçe limitinin tüketildiği, davanın reddine, karar verilmesini talep etmiştir.
 
 …
@@ -80,6 +86,8 @@ parça ve işçilik bedellerine göre hasar bedelini belirlendiği anlaşılmakl
 
 ## İstanbul BAM 8. HD 2024/1456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066759300)
+
 Davanın KISMEN KABULÜ KISMEN REDDİ İLE, a) 23.964,00 TL hasar tazminatı ve 12.000,00 TL araç değer kaybı tazminatı olmak üzere toplam 35.964,00 TL tazminatının davalılardan müteselsilen tahsiline, hükmolunan tazminata davalı ... yönünden 24.07.2022 kaza tarihinden, davalı sigorta yönünden dava tarihinden itibaren yasal faiz uygulanarak davalılardan müteselsilen tahsiline, b) Davacının 15.976,00 TL hasar tazminatına hükmolunması ve ticari reeskont faizi uygulanması isteminin reddine karar verilmiş, verilen karara karşı davalı sigorta şirketi vekili ile davalı ... vekili istinaf yasa yoluna başvurmuştur. Davalı ...
 A.Ş vekilinin istinaf başvuru sebepleri; bilirkişi raporunda, söz konusu kazada müvekkiline sigortalı aracın %60 oranında kusurlu olduğuna yönelik yapılan tespit hatalı olmasına karşılık yerel mahkemece hükme esas alındığı, değer kaybı tazminatı talebine konu aracın kilometresinin 165.000'nin üzerinde olması nedeniyle söz konusu aracın değer kaybı talebi bakımından teminat dışı olduğu, değer kaybı tazminatına ilişkin yapılan hesaplamada aracın kilometresinin dikkate alınmadığı, bu nedenle eksik ve hatalı bir bilirkişi raporu hazırlandığı, davacının taleplerini kabul etmemek kaydıyla, değer kaybına ilişkin talepler bakımından 19.06.2021 tarihinde Karayolları Trafik Kanunu’nun 90. maddesinde yapılan değişikliğin gözetilmesi ve ZMMS genel şartları ekinde yer alan teminat dışı haller ve hesaplama yönteminin kullanılması gerektiği, somut uyuşmazlıktaki şekilde tazminat hesaplaması yapılması ve davanın kısmen kabulü yönünde verilen kararın hukuka aykırı olduğu hususlarına ilişkindir. Davalı ... vekilinin istinaf başvuru sebepleri;
 Davalı sigorta şirketi ile benzer istinaf sebepleri ileri sürdüğü, ayrıca müvekkilinin kusurlu olduğu ve kazaya sebebiyet verdiğini kabul anlamına gelmemek kaydıyla, KTK 85/1'de düzenlenmiş "tehlike sorumluluğu" kapsamında müvekkilinin ZMM sigortacısı diğer davalı şirketin meydana gelen maddi zarardan sorumlu olduğu, hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan araç hasar bedeli ile değer kaybı bedelinin kusurlu olduğu iddiasıyla davalılardan tahsili istemine ilişkindir.
@@ -89,6 +97,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı sigorta şirketi vekili ile davalı ... vekili tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/1134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051222100)
 
 …
 
@@ -103,6 +113,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 40. HD 2024/1112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060364000)
+
 5684 sayılı Sigortacılık Kanunu'nun 11'inci maddesinin 3'üncü fıkrasında ise sigorta şirketleri ve sigorta acenteleri tarafından, gerek sözleşmenin kurulması gerekse sözleşmenin devamı sırasında sigorta ettiren, lehdar ve sigortalıya yapılacak bilgilendirmeye ilişkin hususların yönetmelikle düzenleneceğinin öngörüldüğünü operasyonel kiralama dışında hususi kiralama yapılması durumunda proporsiyon indirimi yapılarak poliçe teminatının ödenmesi gerektiğini belirterek, ilk derece mahkemesi hükmünün kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda: Davacı ile davalı ... şirketi arasında akdedilen kasko sigortası ile davacıya ait ... plakalı otomobile ilişkin 9/11/2016 başlangıç, 1/11/2017 bitiş tarihleri arasında geçerli kasko poliçesi düzenlendiği konusunda uyuşmazlık bulunmamaktadır. Dosyaya eklenen İstanbul Anadolu ...'nci İcra Dairesinin ...
 (E) sayılı takibinin incelenmesinde davacı ... vekili tarafından 21.240 TL araç hasar bedeli, 345,66 TL işlemiş faiz olmak üzere toplam 21.585,66 TL alacağın tahsili amacıyla 10/2/2017 günü haciz yoluyla ilamsız icra takibine başlandığı; ödeme emrini 14/2/2017 günü tebellüğ eden davalı ... Sigorta AŞ'nin, vekili vasıtasıyla 2004 sayılı İcra ve İflas Kanunu'nun (İİK) 62'nci maddesinin 1'inci fıkrasında öngörülen ve ödeme emrinin tebliği tarihinden itibaren başlayan yedi günlük itiraz süresi içerisinde 20/2/2017 gün verdiği dilekçeyle takibe, borca, işleyecek faizlerle tüm ferilerine itiraz etmesi üzerine İİK'nin 66'ncı maddesinin 1'inci fıkrası uyarınca takibin durduğu; eldeki itirazın iptali davasının ise anılan Kanun'un 67'nci maddesinde öngörülen 1 yıllık süre içinde 24/2/2017 günü açıldığı anlaşılmıştır. Somut uyuşmazlıkta tartışılması gereken hukuki sorun, kasko sigortalı otomobilde 26/11/2016 günü saat 23.30 sularında İstanbul İli, Sultangazi İlçesinde meydana gelen trafik kazasında oluştuğu ileri sürülen hasarın, kasko sigortası kapsamında giderilmesi olanağı bulunup bulunmadığına ilişkindir.
 
@@ -112,6 +124,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin yukarı
 
 ## Kayseri BAM 3. HD 2024/956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035399500) ⚠ Bedesten künyesindeki karar tarihi (04.06.2024) metindeki hüküm tarihiyle (05.06.2024) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Bu tarz bir kazadaki tehlikenin boyutu ile yaralanma bağlamında doğurduğu sonuçlar, davacıda oluşturması muhtemel korku ve endişenin ağırlığı dikkate alınarak davacının duymuş olduğu elem, üzüntü ve yıpranmanın giderilmesi ayrıca gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda manevi tazminat takdir edilmesi gerektiğinden, somut olayın özelliklerine göre, olay tarihi, davalı tarafın kusur durumu, haksızlığın boyutu, davacının yaralanmasının mahiyeti, tarafların sosyal ve ekonomik durumları, olay tarihindeki paranın alım gücü göz önünde bulundurulduğunda, hak ve nesafet kuralları çerçevesinde davacı yönünden hükmedilen manevi tazminatın yerinde olduğu sonuç ve kanaatine varılmış dolayısıyla da davacı ... vekilinin manevi tazminat miktarı bakımından istinaf itirazının haklı olmadığı ve reddedilmesi gerektiği değerlendirilmiştir.İlk derece mahkemesince makine mühendisi bilirkişiden alınan 07/05/2019 tarihli bilirkişi raporunda davacı ...'ın aracındaki hasar bedelinin 14/08/2013 kaza tarihi itibariyle 25.841,97 TL olduğu belirtilmiştir.
 Bu raporun dosya arasında sureti bulunan eksper raporundaki tespitlerle ve genel manada dosya kapsamıyla uyumlu olarak hazırlandığı anlaşıldığından olay tarihinde ortaya çıkan zararın miktarı bakımından 07/05/2019 tarihli bilirkişi raporunun esas alınması doğru bulunmuş, davacılar vekilinin hasar raporu bakımından yaptığı istinaf itirazlarının yerinde olmadığı ve reddedilmesi gerektiği kanaatine ulaşılmıştır. Ancak davacı ... sigorta şirketinin talebi ... Sigorta Poliçesi kapsamında sigortalısının uğradığı zararın sigortacı tarafından ödenmesi nedeniyle TTK'nun 1472. maddesi uyarınca rücuen tazminine ilişkindir.
 
@@ -119,6 +133,8 @@ Bu raporun dosya arasında sureti bulunan eksper raporundaki tespitlerle ve gene
 Maddenin ikinci fıkrasında ise hakimin, tarafların talebi ile bağlı olmadığına ilişkin kanun hükümlerinin saklı olduğu düzenlenmiştir.6098 sayılı TBK'nın 99. maddesinde "Konusu para olan borç Ülke parasıyla ödenir. Ülke parası dışında başka bir para birimiyle ödeme yapılması kararlaştırılmışsa, sözleşmede aynen ödeme veya bu anlama gelen bir ifade bulunmadıkça borç, ödeme günündeki rayiç üzerinden Ülke parasıyla da ödenebilir.
 
 ## Sakarya BAM 7. HD 2024/955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041001500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı sigorta şirketi arasında ... plakalı BMW marka, 2018 model 3L 320 D dizel otomatik vites trafiğe çıkış tarihi 05/07/2018 olan sıfır araç için ... poliçe numaralı genişletilmiş sigorta poliçesinin düzenlendiğini, müvekkilinin şirkete ait araçla 14/03/2019 tarihinde karışmış olduğu kazada ağır hasarlanması nedeniyle genişletilmiş kasko poliçesine istinaden müvekkilinin 14/03/2019 tarihinde davalı sigorta şirketine başvurduğunu, bunun akabinde davalı şirket tarafından ... sayılı numara ile anılan hasar dosyası oluşturulduğunu, davalı sigorta şirketinin müvekkili aracındaki hasarı tespit maksadıyla eksper olarak ...'ı atadığını, eksper ...'ın talep ettiği ya da beklediği herhangi bir evrak olmamasına rağmen raporunu 08/05/2019 tarihinde hazırladığını, eksperin yaklaşık 2 ayda raporunu hazırladığını, bu sürede müvekkilinden veya tamirhaneden beklediği bilgi ve belge olmadığını eğer var ise bu hüküm gereği ispatlaması gerektiğini, ekspertizin davalı sigorta şirketine raporunu 7 gün değil, hukuka aykırı bir şekilde 52 günde verdiğini, davalı esperin müvekkili sigortalınını hakkını korumayarak araç mahrumiyet bedel kaybını
 arttırdığını, eksperin hiçbir zaman taraflı ve ön yargılı şekilde davranarak işini icra etmeyeceğini, davalı eksperin mesleğinin bağımsızlığı ve tarafsızlığına inandığını ve üstüne düşen görevi yerine getirmediğini, tarafsızlığını koruyamadığını, davalı esperin işine değil davalı sigorta şirketine sadık kaldığını, eksperin raporu geç hazırlamasından dolayı müvekkiline yapılan ödeme süresinin de geciktiğini, davalı sigorta şirketinin dava konusu müvekkil şirkete ait ... plakalı araç için, araca pert işlemi uygulayarak aracın kazalı halini devralıp toplamda araç bedeli olarak 24/05/2019 tarihinde, 265.000,00 TL ödeme yaptığını, sıfır yaş ve sıfır kilometredeki trafiğe tescil tarihi ile sigorta poliçesi düzenleme tarihi arasında sürenin 30 günü geçmediğini, ilk ruhsat sahibinin değişmemiş ve araç kullanım şekli hususi şekil hususi, kamyonet veya minibüs olan aracın 12 aylık poliçe süresi içerisinde meydana gelen bir kasko hasarı nedeniyle tam hasarlı sayılması durumunda ödenecek tazminat miktarının, aracın marka model tip aksesuar gibi özellikleri aynı olan yenisinin piyasada ilan edilmiş olan anahtar teslim satış fiyatı üzerinden belirleneceğini ancak araç için ödenecek tazminatın
@@ -143,6 +159,8 @@ onarılacağının belirtildiği, davacı vekilinin 18/11/2020 tarihli dilekçe 
 görüş bildirildiği görülmüştür.
 
 ## Ankara BAM 21. HD 2024/948 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075202600)
 
 Davalı vekili cevap dilekçesinde özetle; Hasar gören ... plakalı aracın müvekkili şirket nezdinde örneği ekte sunulan poliçe ile sigortalı olduğunu, davacının davayı Ankara Asliye Ticaret Mahkemesinde açtığını, davaya bakmaya müvekkil şirketin yargı çevresinde bulunduğu İstanbul Anadolu Ticaret Mahkemelerinin yetkili olduğunu, bu sebeple davanın yetkisizlikten reddi gerektiğini, Davacı tarafın dava ile ilgili delillerini müvekkil şirkete tebliğ etmesi gerektiğini, müvekkil şirket nezdinde sigortalı aracın rent a car olarak kullanıldığının tespit edildiğini, davacının müvekkil şirkete başvurusu üzerine şirket nezdinde 611777-0 numaralı hasar dosyası açıldığını, ekspertiz çalışması ile araştırma yapıldığını, hasar dosyasına sunulan belgelerin incelendiğini, araç sahibi firma yetkililerinin araçları almış oldukları ihale gereği yapılacak işlerin ifası için araçları kendi personellerinin kullandığını belirttikleri, ancak ...
 

@@ -45,6 +45,8 @@ Antalya 2. Asliye Ticaret Mahkemesinin ... Esas - ....Karar sayılı, 22/02/2021
 
 ## İstanbul BAM 9. HD 2024/509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017726500)
+
 Davacı tarafından, sigorta kuruluşuna zorunlu belgeler eklenmeden doğrudan dava yoluna gidilmesi yazılı başvuru şartının hiç yapılmamış olması anlamına geleceğini, davanın usulden reddedilmesi gerektiğini, meslekte kazanma gücünden kayıp oranının Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik / Erişkinler İçin Engellilik Değerlendirmesi Hakkındaki Yönetmelik” bağlamında bildirilen araz için esas alınması mümkün olan özür oranı ise % 23 - 28 aralığında olabileceğini, bunların ışığında dosyanın Adli Tıp Genel Kuruluna tevdii gerektiğini, sürekli sakatlık tazminatı hesaplaması Karayolları Zorunlu Mali Sorumluluk(trafik) poliçesi genel şartları ve eklerinde yer alan kural ve ilkelere göre belirlenmesi gerektiğini (buna göre hesaplama yöntem, tablosu ve iskonto oranı), bakiye ömrün belirlenmesinde TRH 2010 Yaşam Tablosunun nazara alınması gerektiğini, Özürlülük Ölçütü, Sınıflandırılması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Yönetmeliği hükümlerine göre maluliyet değerlendirmesi gerektiğini, tazminat hesaplamasında son 3 aylık vergilendirilmiş gelirine ait belgeler esas alınması gerektiğini, davacının çalışma süresi
 hesaplanırken bir kimsenin çalışma süresinin hiçbir zaman ömrünün tüm süresi kadar uzun olamayacağı gerçeği de göz önünde bulundurulması gerektiğini, davacının vücut bütünlüğünde bir azalma veya eksilmenin olması yanında bu ihlâl nedeniyle maddî bir zarara uğramış olması da gerektiğini, aksi kanaat halinde, maluliyet hesaplamasında hatır taşımacılığı indirimi uygulanması gerektiğini, ZMMS Genel Şartları Hükümleri gereğince, geçici iş göremezlik tazminatı teminat kapsamında bulunmadığını, geçici iş göremezlik tazminatı zararı SGK'nın sorumlu olduğu tedavi giderleri kapsamında olduğunu, kaldı ki geçici iş göremezlik tazminatı açısından, davacı tarafça gelirden mahrum kalınması ispat edilmediğinden de davanın reddi gerektiğini, davacı tarafa, SGK tarafından rücuya tabi herhangi bir ödeme veyahut gelir bağlama işleminin yapılıp yapılmadığının tespit edilmesi gerektiğini belirterek istinaf yasa yoluna başvurmuştur.
 
@@ -53,6 +55,8 @@ hesaplanırken bir kimsenin çalışma süresinin hiçbir zaman ömrünün tüm 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Taraflar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2024/507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020365700)
 
 Davacı vekili, 30.05.2014 tarihinde davalı ... Sigorta AŞ’ye zorunlu mali mesuliyet sigorta poliçesi ile sigortalı dava dışı ...’in sevk ve idaresindeki davacının yolcu olarak bulunduğu ... plakalı motosiklet ile zorunlu mali mesuliyet sigorta poliçesi bulunmayan dava dışı ...’ın sevk ve idaresindeki ... plakalı aracın karıştığı kazada kusursuz olan davacının yaralandığını, kazanın meydana gelmesinde her iki araç sürücüsünün de kusurlu olduğunu, davalılara 07.04.2017 tarihinde başvurulmalarına rağmen ödeme yapılmadığını belirterek, HMK’nın 107. maddesi gereğince fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla kusurları oranında şimdilik 1.500 TL sürekli iş göremezlik tazminatı ile 100 TL geçici iş göremezliği tazminatının davalı ...
 
@@ -76,6 +80,8 @@ Davalı ... vekilinin istinaf başvurusunun kabulü ile; HMK.nın 353/1.a.6 madd
 
 ## Sakarya BAM 3. HD 2024/501 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003913100)
+
 Davacı vekili dava dilekçesinde; davacıya ait ... plakalı aracın servis hizmeti için davalı Akgün A.Ş' ye bırakıldığını, davalı şirketin çalışanı diğer davalı ...'ın araç ile test sürüşü yaptığı sırada dava dışı Hakmar Ltd.Şti'ne ait araç ile çarpışarak kaza yaptığını, kaza sonucunda aracın zorunlu trafik sigortacısı Allianz Sigorta A.Ş. tarafından Hakmar A.Ş. lehine yapılan ödeme sebebiyle sürücünün yeterli ehliyetinin bulunmaması itibariyle poliçeye aykırılık gerekçesiyle Sakarya 4.
 
 …
@@ -93,6 +99,8 @@ Kaza tarihinde yürürlükte bulunan Karayolu Zorunlu Mali Sorumluluk Sigortası
 2918 sayılı KTK'nın 95. maddesinde de "Sigorta sözleşmesinden veya sigorta sözleşmesine ilişkin kanun hükümlerinden doğan ve tazminat yükümlülüğünün kaldırılması veya miktarının azaltılması sonucunu doğuran haller zarar görene karşı ileri sürülemez. Ödemede bulunan sigortacı, sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre, tazminatın kaldırılmasını veya azaltılmasını sağlayabileceği oranda sigorta ettirene başvurabilir." şeklinde düzenleme mevcuttur.
 
 ## Ankara BAM 35. HD 2024/499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012503600)
 
 Davacı vekili dava dilekçesinde; 10/03/2015 tarihinde davacının oğlu ...'nın kullandığı ... plakalı araç ile ... plakalı aracın trafik kazası yaptıklarını, kaza sonucu ...'nın vefat ettiğini, ... plakalı aracı gerçekte ehliyetsiz ve 18 yaşından küçük ...'ın kullandığını, ancak suçu amcası ...'ın üstlendiğini, olayla ilgili Kayseri 1. Ağır Ceza Mahkemesi Başkanlığı'nın 2015/80 Esas sayılı dosyasının bulunduğunu, ... plakalı aracın olay tarihini kapsayan ZMMS poliçesinin davalı ... Sigorta A.Ş. tarafından tanzim edildiğini bildirerek, 2.000,00-TL destekten yoksun kalma tazminatı ve 75.000,00-TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -116,6 +124,8 @@ Davalı ... Sigorta A.Ş. vekili ile davalı ...’ın istinaf başvurusunun 610
 
 ## İstanbul BAM 8. HD 2024/427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011846000)
+
 01/06/2015'te yürürlüğe giren ZMMS Genel Şartlarından sonra poliçe tanzim edilmiş olması halinde, meydana gelen riskin 01/06/2015 tarihli Genel Şartlarda yer alan hükümlere tabi olacağı, dolayısıyla desteğin kusuruna denk gelen kısım yönünden destekten yoksun kalma tazminatı talep edilemeyeceğinin belirtildiği, davalı ... tarafından tanzim edilen sigorta poliçesinin, 01/06/2015 tarihinde yürürlüğe giren Genel Şartlardan sonra tanzim edilmiş olduğu, yerleşik Yargıtay içtihatlarında da belirtildiği üzere, dava konusu kazanın bu genel şartlar hükümlerine tabi olduğu ve buna göre desteklerinin %100 kusuruyla meydana gelen trafik kazası sonucu vefat etmiş olması nedeniyle davacıların destekten yoksun kalma tazminatı talep edemeyeceği gerekçesi ile davanın reddine karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur. Davacılar vekilinin istinaf nedenleri; davalı nezdinde düzenlenen poliçe 10.07.2015 tarihinde düzenlenmiş ise de, 2918 sayılı KTK'nın 92. maddesinin 26.04.2016 tarihinde değiştirildiğini, kazanın ise yeni Genel Şartlardan sonra ancak 2918 sayılı Kanun'un 92.
 Maddesinde yapılan değişiklikten önce 21.09.2015 tarihinde meydana geldiği, Anayasa Mahkemesi'nin 2019/40 Esas sayılı kararında da belirtildiği üzere Genel Şartların idari işlem olduğu ve tazminat koşullarının idari işlem ile belirlenemeyeceği hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan ölüm nedeniyle destekten yoksun kalma tazminatı talebine ilişkindir. Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına;
 
@@ -125,6 +135,8 @@ ATK Trafik İhtisas Kurulu tarafından düzenlenen raporda, meydana gelen trafik
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacılar vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013844200)
 
 Hukuk Dairesi'nin emsal içtihatları da gözetilerek yapılan değerlendirme ile davacının aynı model ve yaşta aynı özellikleri taşıyan yeni bir aracı alması için geçecek makul sürenin 20 gün olacağı, taraflarca itiraz edilmeyen bilirkişi raporuna göre günlük araç kira bedelinin ortalama 200,00-TL olduğu, buna göre araç mahrumiyet zararının 4.000,00-TL olduğu, davacı şirketin, davalı sigortacıya başvuru tarihi olan 02/01/2018 tarihine TTK'nın 1427. maddesi gereğince 45 gün eklendiğinde davalı sigorta şirketinin 20/03/2018 tarihinde temerrüde düştüğü gerekçesi ile; "Davanın KISMEN KABULÜ ile, davaya konu ... plakalı, ...marka, 2015 model araç davalıya bırakılmak kaydıyla, 140.000,00 TL araç rayiç bedeli, 4.000,00 TL kazanç kaybı olmak üzere toplam 144.000,00 TL'nin 20/03/2018 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınıp davacıya verilmesine, Fazlaya ilişkin talebin reddine" karar verilmiş, karara karşı davalı vekilince istinaf kanun yoluna başvurulmuştur.
 Davalı vekilinin istinaf nedenleri; müvekkili tarafından yapılan araştırma neticesinde kaza tespit tutanağındaki tarihin kaza tarihi olmadığı, kazaya karışan taraflarca haksız kazanç sağlamak amacıyla düzenlenen kaza tespit tutanağında kaza tarihinin farklı gösterildiği, bu suretle Kasko Poliçesi Genel Şartlarının B.1.4 maddesinde yer alan zorunlu haller dışında, rizikonun gerçekleştiği yer veya şeylerde bir değişiklik yapmamak, maddesini ihlal etmek suretiyle yine Genel Şartların A.5.maddesinde yer alan hususların tespitini imkansız hale getirildiği, kaza tespit tutanağında değişiklik yapılmış olması nedeniyle zararın teminat kapsamında olmadığı, kazanç kaybına ilişkin talebin teminat kapsamında olmadığı hususlarına ilişkindir.Dava, kasko poliçesinden kaynaklanan tazminat istemine ilişkindir. Dosya kapsamında yer alan taraflar arasında imzalanan Ticari Genişletilmiş Kasko Sigorta Poliçesinin "Kiralık Araç Hizmeti" başlıklı maddesinde kiralık araç hizmeti verilecek durumlar belirlendikten sonra "Cam kırılması, radyo-teyp, yanma, çalınma ve pert hasarları teminat dışındadır." düzenlemesine yer verilmek suretiyle pert hasarlarının teminat kapması dışında tutulduğu anlaşılmıştır.
@@ -159,6 +171,8 @@ Davalı vekilinin istinaf başvurusunun kabulü ile ............... K. sayılı 
 
 ## İstanbul BAM 9. HD 2024/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013928900)
+
 Dava, yaralamalı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -172,6 +186,8 @@ Kazada yaralanan 3.kişinin Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Fer
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2024/292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994280400)
 
 TBK'nun 53/3. maddesi gereği, ölüm neticesi olarak diğer kimseler müteveffanın yardımından mahrum kaldıkları takdirde, onların bu zararını da tazmin etmek lazım gelir. Yasa metninden de anlaşılacağı gibi destekten yoksun kalma tazminatının konusu, desteğin yitirilmesi nedeniyle yoksun kalınan zarardır. Buradaki amaç, destekten yoksun kalanların desteğin ölümünden önceki yaşamlarındaki sosyal ve ekonomik durumlarının korunmasıdır. Olaydan sonraki dönemde de, destek olmasa bile, onun zamanındaki gibi aynı şekilde yaşayabilmesi için muhtaç olduğu paranın ödettirilmesidir. Yoksun kalınan gerçek destek miktarının tespit edilebilmesi için öncelikle desteğin sağlığında elde ettiği net gelirin doğru saptanması icap eder. Destekten yoksunluk zararının hesabında müteveffanın gelirinin belirlenmesi tazminatın doğru tespitinde önemli bir yer tutmaktadır.(Yargıtay 4.HD'nin 23/09/2021 tarih ve 2021/14828 E. 2021/5403 K. Sayılı ilamı)Desteğin kaza tarihi itibariyle mesleği ve geliri tespit edilmelidir. Kişinin herhangi bir işi yoksa, desteğin geliri asgari ücret kabul edilerek, raporun hazırlandığı tarihteki net asgari ücret üzerinden hesaplama yapılacaktır.
 Eğer desteğin gelirinin asgari ücret üzerinde olduğu, bir başka anlatımla herhangi bir işyerinde çalıştığı ya da bir meslek icra ettiği ve asgari ücret üzerinde bir gelir elde edildiği iddia ediliyorsa bunun ispat edilmesi gerekir. Davacılar desteğin asgari ücret üzerinde bir gelir elde ettiğini iddia etmiş ise SGK'dan trafik kazasının olduğu tarihteki desteğin ücret ve gelirlerini gösterir tüm belgeler getirtmelidir. Kişi belirli bir iş yerine bağlı olmaksızın belirli bir meslek icra eden kişilerden ise S.G.K kayıtları olup olmadığı da araştırılarak ekonomik ve sosyal durumu ile ilgili zabıta araştırması yanında o meslek odasından o mesleği icra edenlerin kaza tarihi itibarı ile ortalama ücretleri sorulmalıdır.Yargıtay'ın yerleşmiş içtihatlarına göre, kişinin kaza tarihindeki gelir durumunun davacı tarafça kanıtlanması gerekir. Bunun kanıtlanmaması halinde ise maddi tazminatın hesabında asgari ücretin esas alınacağı kabul edilmektedir.

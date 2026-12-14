@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2012/930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541008400)
+
 Davacı vekili müvekkiline ait, davalıya kasko sigortalı aracın tek taraflı trafik kazası sonucu ağır hasarlandığını belirterek fazlaya ilişkin hakları saklı kalmak üzere araç bedeli olan 15.000,00 TL'nin 05.01.2009 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı ... şirketi vekili, yetki itirazında bulunmuş, davacının gerek aracın sigortalandığı andaki durumu gerekse kazanın meydana geliş şekli konusunda doğru ihbar yükümlülüğüne aykırı davrandığını bildirerek davanın reddini savunmuştur …
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle taraf vekillerinin sair t
 
 ## Yargıtay 17. HD 2009/9134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876440900)
+
 Davacı vekili, davacının eşi ... idaresinde bulunan aracın yaptığı tek taraflı kazada davacının eşi ... ve kızı...'ün vefaat ettiğini, aracın davalı şirkete Zorunlu Mali Sorumluluk Sigorta poliçesi ile sigortalı olduğunu davacının desteğini yitirdiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere 10.000,00TL tazminatın temerrüt faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı ... vekili, müvekkili şirket nezdinde kaza tarihini kapsayan ZMSS poliçesine rastlanmadığını, poliçenin ibrazı gerektiğini, tazminattan poliçe limiti ile sınırlı olmak üzere sigortalının kusuru oranında sorumlu olduklarını davanın reddini savunmuştur.
@@ -61,6 +65,8 @@ SONUÇ; Yukarıda 1 numaralı bentte açıklanan nedenlerle davacı vekilinin di
 
 ## Yargıtay 17. HD 2009/4151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870943600)
+
 Davacı vekili dava dilekçesinde, davalı şirkete kasko sigortalı aracın, seyir halinde iken motor aksamındaki kabloların şase yapması neticesinde yanarak tamamen hasarlandığını, davalı şirketin sigorta tazminatı ödemediğini ve hasarı tespit ettirdiklerini açıklayarak, 23.250,00.TL. araç hasar bedeli ile tespit giderinin dava tarihinden itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, aracın daha önce başka sigorta şirketine sigortalı iken, iki defa pert işlemine tabi tutulduğunu, önceki kazalardan sonra aracın gereği gibi tamir edilmediği gibi, sigorta yaptırılırken önceki hasarların bildirilmediğini, doğru ihbar yükümlülüğüne uyulmadığını ve hasarın sigorta teminatı dışında kaldığını savunarak davanın reddini istemiştir.
@@ -75,6 +81,8 @@ O halde, aracın daha önce geçirmiş olduğu kazalara ilişkin hasar dosyalar�
 SONUÇ; Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle, diğer temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 11.6.2009 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2007/4068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16076700)
 
 Tek taraflı trafik kazası nedeniyle resmi araç içinde bulunan davacı polis memuruna 2330 sayılı Kanun uyarınca 09.05.2002 tarihinde 5.757.- YTL tazminat ödenmiştir. Tazminata ilişkin bilirkişi raporu ise 25.10.2005 tarihlidir. Davacıya ödenen tazminattan manevi tazminatın tekliği ilkesi gereği 1.500.-YTL'si düşüldükten sonra kalan 4.257.- YTL'nin ödeme tarihinden bilirkişi raporunun düzenlendiği tarihe kadar yasal faizinin hesaplanması ve anapara ile birlikte tazminat miktarından indirilmesi gerekir. Bu yönün gözetilmemesi bozmayı gerektirmiştir.
 
@@ -212,6 +220,8 @@ Mahkemece yapılan yargılama sonunda; “Davanın KABULÜ ile, 1.200.000,00-TL'
 Dosya kapsamındaki bilgi ve belgelerden; olay günü davalıya ZMMS ile sigortalı aracın dava dışı sürücüsünün direksiyon hakimiyetini kaybetmesi nedeniyle meydana gelen tek taraflı trafik kazasında, aracın ön koltuğunda yolcu olan davacının, usulüne uygun olarak düzenlenen maluliyet raporuna göre %23 malul kalacak ve 9 ayda iyileşebilecek şekilde yaralandığı, davacıya SGK tarafından yapılan geçici iş göremezlik tazminatı ödemesinin hükme esas alınan aktüer raporunda nazara alınarak tazminattan mahsup edildiği, raporun yerleşik içtihatlardaki yönteme uygun olarak ve aktif dönem için davacının maaş bordrosu esas alınarak düzenlenmesinde bir isabetsizlik bulunmadığı, davacının müterafık kusurunun da bulunmadığı, hatır taşıması şartlarının ispatlanmadığı, davanın sadece sürekli işgöremezlik zararına ilişkin olması ve hesaplanan sürekli işgöremezlik zararının limitin üstünde kalması nedeniyle mahkemece limit kapsamında yapılan ıslah doğrultusunda karar verilmesinde de bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 9. HD 2026/915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203934600)
 
 Davacı vekili dava dilekçesinde özetle; 05/05/2012 tarihinde ...plaka sayılı otobüsün direksiyon hakimiyetinin kaybedilmesi nedeniyle tek taraflı kazaya karıştığını, kaza sırasında otobüste yolcu olarak bulunan müvekkilinin yaralandığını, yaralanma nedeniyle müvekkili nin bedeninde geçici ve kalıcı hasarların oluştuğunu, bu hasarlar nedeniyle müvekkilinin maddi zarara uğradığını belirterek, 100,00-TL tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017399600)
+
 Olay nedeniyle davacı yana ait fabrikanın alüminyum kablo hattına zarar veren ... plakalı aracın ... numaralı poliçe ile 15/05/2018-2019 dönemine ilişkin olarak ... Sigorta şirketine zorunlu mali mesuliyet sigortası ile sigortalı olduğu ve 19/05/2018 tarihinde meydana gelen kazanın teminat süresi içinde olduğu, KTK m.85/1, m.91 ve KZMSS Genel Şartları gereği davalı sigorta şirketinin sorumluluğunun, teminat limiti, kusur miktarı ve gerçek zarar ile sınırlı olmak üzere işleten/ sigortalı ile eşdeğer olduğu, dolayısıyla davacı yanın alüminyum kablolarında oluşan zararların teminat içinde kaldığı, zarar tarihi 2018 tarihi itibariyle verilen sigorta teminat limitinin 36.000,00 TL'sı olduğu, dosyada mevcut ... Ltd.
 Şti.tarafından düzenlenen 15.03.2020 tarihli ekspertiz raporunda, toplam hasar bedelinin 13.188,00 TL olarak hesaplandığı, dosyada alınan elektrik mühendisi ve aktüerya bilirkişisinden oluşan bilirkişi heyeti tarafından tanzim edilen 02.04.2021 tarihli bilirkişi raporunda, davacının mülkiyetindeki elektrik hattında KDV dahil ve sovtaj bedelinin düşümü ile meydana gelen hasar miktarının 14.509,84 TL olarak belirtildiği, eksper tarafından düzenlenen hasar hesaplamasında yer alan bedellerin olay tarihindeki piyasa rayiçlerine uygun olmakla birlikte raporlar arasındaki farkın ekspertiz raporunda malzeme ve işçilik bedellerine KDV eklenmemesinden kaynaklandığının anlaşıldığı, bu nedenle hükme esas alınan bilirkişi raporunda hasarlı tüm kalemlerin tek tek gösterilmek sureti ile KDV dahil, sovtaj düşülmüş olarak hesaplanan tutarın yerinde bulunduğu, öte yandan Yargıtay'ın yerleşmiş kararlarında belirtildiği üzere davalı sigorta şirketi ile anlaşmalı ya da yetkili servisleri arasında yapılan anlaşmalara göre iskonto uygulanması davacıyı bağlamayacak olup, davalı taraf iskonto indirimi yapılmadan davacının gerçek zararından sorumludur.
 Bu nedenle davalı vekilinin aksi yöndeki istinaf nedenleri yerinde görülmemiştir.
@@ -32,6 +34,8 @@ Davalı vekilinin istinaf başvurusunun kısmen KABULÜ ile, Karşıyaka Asliye 
 
 ## İstanbul BAM 40. HD 2024/766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039596200)
+
 21/7/2016 günü saat 01.15 sularında davalıya ZMSS poliçesiyle sigortalı dava dışı sürücü ... yönetimindeki ... plakalı otomobilin seyir halinde iken olay yerine geldiğinde, davacıya ait park halindeki ... plakalı otomobile çarptığı kazanın oluş biçimine göre davalıya ZMSS poliçesiyle sigortalı ... plakalı otomobil sürücüsü dava dışı ... %70 oranında kusurlu olduğu, kazanın oluşumunda yola giren ve sürücünün seyir dengesinin bozulmasına katkı sağlayan başıboş köpeğin %30 oranında etken olduğu; davacıya ait otomobilde oluşan hasarın çarpışma sonucu meydana gelen maddi hasar ile uyumlu olabileceğini; serbest piyasa koşullarında ikinci el piyasa rayiç değeri 35.000 TL olabileceği değerlendirilen davacıya ait ... plakalı otomobilin sovtaj değerinin 14.200 TL, buna göre gerçek zararının 20.800 TL, davalıya ZMSS poliçesiyle sigortalı araç sürücüsünün %70 kusuruna göre zarar tutarının 14.560 TL olacağı belirtilmiş; böylece, davalıya ZMSS poliçesiyle sigortalı otomobil ile davacıya ait otomobilin kaza sırasındaki konumları ve sürücülerinin davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranlarının yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan
 nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının; kaza tarihi itibarıyla rayiç değeri markası, model yılı ve kilometresi gibi bilgilere yer verilerek belirlenen davacıya ait otomobilde kaza nedeniyle oluşan hasarın işçilik ve KDV dahil onarım bedeli ile sovtaj bedelinin saptandığının anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişiler kurulu raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı kabul edilmiştir.Sigortalının Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın A.6'ncı ve B.4'üncü maddeleri ve 6102 sayılı Türk Ticaret Kanunu'nun (TTK) 1446'ncı maddesinin 2'nci fıkrası uyarınca rizikonun gerçekleştiğine dair yükümlülüğünü kasten yerine getirmediği veya iyiniyet kurallarına açıkça aykırı şekilde sigorta teminatı dışında kalan bir hususu sanki bu oluşan riziko teminat içindeymiş gibi ihbar ettiğine ilişkin kanıt bulunmadığı, böylece eldeki davada, TTK'nin 1409'uncu maddesinin 2'nci fıkrası uyarınca davalı sigorta şirketine ait olan
 ispat yükünün yer değiştirmediğinin anlaşılması karşısında, bu konuya yönelen istinaf nedeni yerinde görülmemiştir.
@@ -39,6 +43,8 @@ ispat yükünün yer değiştirmediğinin anlaşılması karşısında, bu konuy
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı ... vekili ile davalı ... AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının ayrı ayrı, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 13. HD 2024/755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031004100)
 
 Dava hukuki niteliği itibariyle; hasar bedelinin sigorta poliçesi kapsamında davalı sigortacıdan tazmini talepli alacak davasıdır.
 
@@ -59,6 +65,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 8. HD 2024/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021669100)
+
 14/06/2022 tarihli kaza sonrası müvekkili tarafından sigortalı araç için alınan eksper raporuna göre araç değerinin 575.000,00-TL olduğu, Kasko Genel Şartları ve taraflarca imza altına alınmış Sigorta Poliçesi kapsamında davacı ile; belirlenen araç değerinden 408.300,00-TL sovtaj bedeli düşülerek davacıya 166.300,00-TL ödenmesi hususunda mutabakata varıldığı, davacının; bu tutarın ödenmesi şartıyla müvekkili şirketi dava konusu kazadan doğacak tüm talepler yönünden mutlak surette gayri kabili rücu olmak üzere ibra ettiği, somut olayda KTK'nın 111.maddesinin uygulanma yeri bulunmadığı, ödenen maddi hasar tazminatı ile ödenmesi gereken maddi hasar tazminatı arasında fahiş nispette fark yok ise, ödemeye dair anlaşmanın geçerli olduğu, yerel mahkeme tarafından hükme esas alınan bilirkişi raporunda hesaplanan araç rayiç değerinin fahiş hesaplandığı, sundukları emsallerin gözetilmediği, internet üzerinden yapılan rayiç değer tespitinin hukuka aykırı olduğu ve delil niteliğinin bulunmadığı, davacının faiz taleplerinin haksız ve hukuka aykırı olduğu, hususlarına ilişkindir. Dava: kasko sigorta poliçesi kapsamında tazminat istemine ilişkindir. Dosyada yapılan incelemede;
 14/06/2022 günü ... plakalı araç ile, davalı nezdinde sigortalı ... plakalı aracın karıştığı trafik kazası neticesinde; sigortalı aracın pert olduğu, davacı tarafından sigorta şirketine yapılan başvuru üzerine açılan hasar dosyası kapsamında, sigortalı aracın rayiç değeri 575.000,00-TL kabul edilip, pert halde 408.300,00-TL satılması (24/06/2022 tarihli ve ... yevmiye no lu araç satış sözleşmesi) nedeniyle sovtaj bedeli de 408.300,00-TL kabul edilerek aradaki fark olan 166.300,00-TL nin ödenmesine karar verildiği ve davacıya ödemenin yapıldığı (06/07/2022 tarihli dekont), davacının; kesin mutabakatname, ibraname, feragatname, makbuz başlıklı belge ile davalı sigorta şirketini ibra ettiği, davacının müteakip araç bedelinin ve dolayısıyla ödemenin eksik olduğunu belirterek, görülmekte olan davayı açtığı anlaşılmıştır. Toplanan delillerin ilk derece mahkemesinin kararı ve gerekçesi ile birlikte, istinaf başvuru nedenleri de göz önüne alınarak incelenmesi ve değerlendirilmesi neticesinde;
 
@@ -69,12 +77,16 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri ya
 
 ## İstanbul BAM 40. HD 2024/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035304800)
+
 Asliye Hukuk Mahkemesince alınan 04/01/2017 tarihli bilirkişi kurulu raporu hükme esas alınmış olup, görevsiz mahkemece nörolog bilirkişinin de yer aldığı bilirkişi kurulundan alınan 04/01/2017 tarihli raporda; kazanın meydana gelmesinde sigortalı aracın sürücüsü ...'un %100 oranında tam kusurlu olduğu, trafik kazası ile kaza anındaki 2,475 promil alkol düzeyi arasında münhasıran illiyet bağı bulunduğu, sürücü ...'un olay öncesi almış olduğu aşırı alkolün etkisi nedeniyle münhasıran aracı güvenli sürme yeteneğini kaybettiği, ... plaka sayılı aracın sürücüsü ...'un kurallara uygun bir biçimde kendi şeridinde seyrine devam ettiği sırada aracının üzerine otobüs devrildiğinden alabileceği bir önlem bulunmadığından kusurunun bulunmadığı, ... plakalı, 2010 model, ... marka aracın 03/01/2013 tarihli kasko ekspertiz raporunda belirtildiği gibi 25.850 TL rayiç bedeli olduğu, aracın ön kısımlarından ağır hasarlanmış olduğu, yedek parça ve işçilik toplam 34.768 TL tamir ücreti nedeni ile aracın onarımının ekonomik olmayacağı, söz konusu aracın pert-total sayılmasının uygun olduğu ve araçtaki toplam hasar miktarının, aracın kaza tarihindeki rayiç bedeli olan 25.850 TL'den sovtaj bedeli olan
 6.777 TL'nin çıkartılması sonucu kalan 19.073 TL olduğu, 25/09/2013 tarihli 19.073 TL bedelli ödeme dekontunun dosyada mevcut olduğu, Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.4.d maddesi uyarınca davacı sigorta şirketinin dava dışı 3. kişilere ödemiş olduğu 19.073 TL hasar bedeli için davalı sigortalı araç malikine rücu edebileceği tespit edilmiştir. Kural olarak görevsiz mahkeme tarafından yapılan usul işlemleri geçersizdir. Ancak görevli mahkeme, görevsiz mahkemenin yapmış olduğu işlemleri tekrarlaması için neden yoksa kararına esas alabilir. İstanbul Anadolu 14. Asliye Hukuk Mahkemesince alınan bilirkişi kurulu raporunun HMK'nin 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, raporun dosya kapsamına uygun, denetim ve hüküm kurmaya elverişli olduğu anlaşılmakla ilk derece mahkemesince hükme esas alınmasında isabetsizlik bulunmamaktadır.
 
 KARAR:Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İzmir BAM 17. HD 2024/236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994200600)
 
 Davacı vekili; taşıyıcı durumunda bulunan davalıların sorumluluğunda gerçekleştirilen taşıma işlemi sırasında meydana gelen trafik kazası nedeniyle dava dışı sigortalıya ait iş makinesinin hasarlandığı, bu nedenle dava dışı sigortalıya 23/06/2017 tarihinde toplam 114.788,14 TL tazminat ödendiğinden bahisle işbu tutarın ödeme tarihinden itibaren işletilecek avans faizi ile birlikte davalılardan rücuen tahsiline karar verilmesini talep etmiştir.
 
@@ -113,6 +125,8 @@ Davalı vekilinin istinaf başvurusunun KISMEN KABULÜ ile İzmir 5. Asliye Tica
 
 ## İstanbul BAM 9. HD 2023/2471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985187300)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -125,6 +139,8 @@ Dava konusu trafik kazasının 01/03/2016 tarihinde meydana geldiği, davacı ta
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/2119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972710600)
 
 Dava, trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -142,6 +158,8 @@ Yine 6102 sayılı TTK'nın 1420.maddesinde "Sigorta sözleşmesinden doğan bü
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A- Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/1904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961072400)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

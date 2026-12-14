@@ -65,6 +65,8 @@ Bu itibarla, somut olayda davacının 31/07/2016 tarihinde geçirdiği trafik ka
 
 ## İstanbul BAM 9. HD 2022/497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750117300)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -106,6 +108,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile Ankara 6. Asliye Ticaret Mah
 
 ## Adana BAM 3. HD 2022/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731374900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kısmen kabulüne, davacının kaza nedeniyle uğradığı 336.615,09 TL maluliyet zararından takdiren %40 indirim yapılmak suretiyle 201.969,05 TL'nin dava tarihinden itibaren uygulanacak yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
 
 …
@@ -113,6 +117,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile Ankara 6. Asliye Ticaret Mah
 Yerel mahkemece alınan Adli Tıp Kurumu 2. İhtisas Kurulu'nun 06/03/2019 tarihli raporunda davacının trafik kazasına bağlı sol femur pesudoartrozu arızası nedeniyle E cetveline göre %38,2 oranında meslekte kazanma gücünden kaybetmiş sayılacağının, iyileşme (iş göremezlik) süresinin olay tarihinden itibaren 9 ay olarak kabulünün gerektiği, pseudoartrozun cerrahi olarak tedavisi mümkün bir kırık komplikasyonu olduğu, tedavi edilmesi durumunda maluliyetinin yeniden değerlendirilmesinin uygun olacağının belirtildiği anlaşılmaktadır.
 
 ## İstanbul BAM 8. HD 2022/394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740704900)
 
 Dava; trafik kazasından kaynaklanan maddi ve manevi tazminat isteğine ilişkindir.
 
@@ -138,6 +144,8 @@ HMK'nın 355. maddesi gereğince istinaf sebepleri ile sınırlı olarak ve isti
 
 ## İstanbul BAM 9. HD 2022/366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737949400)
+
 Dava, yaralamalı trafik kazasından kaynaklanan tedavi gideri iş göremezlik ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -153,6 +161,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekilinin yuka
 
 ## İzmir BAM 11. HD 2022/287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729802300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, dava konusu kazada yaralanan kişinin % 67 oranında sürekli malul olduğu ve iyileşme süresinin 18 ay olduğu, bu oranlar esas alınarak ve kaza tarihi itibari ile PMF 31 yaşam tablosuna göre hazırlanan aktüer raporuna göre tazminat alacağının 337.845,30 TL olduğu, yapılan ödeme miktarının 165.744,87 TL olduğu, kazada yaralanan üçüncü kişinin sürücünün alkollü olduğunu bildiği halde araca binmesi nedeni ile Yargıtay içtihatları gereğince %20 indirim yapıldığında dahi davacı tarafından yapılan ödemenin tazminat alacağından düşük olduğu, kazanın münhasıran alkolün etkisinde meydana geldiği, bu durumun teminat dışı hallerden olması nedeniyle davacının ödediği tüm tazminat için davalıya rücu edebileceği gerekçesiyle davanın kabulü ile 83.944,87 TL nin ödeme günü olan 19.06.2014 tarihinden, 81.800,00 TL'nin ödeme günü olan 21.11.2017 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -167,6 +177,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 8. HD 2022/217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730957500)
+
 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince, İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Zorunlu Mali Sorumluluk Sigortası’ndan yararlanma olanağının ortadan kalkmış olması durumunda, 5684 Sayılı Yasa'nın 14. maddesi gereğince kazaya neden olan motorlu aracın kimliği belirsiz ise, kaza sırasında geçerli poliçesi yoksa veya eksikse, poliçeyi düzenleyen sigorta şirketi iflas etmişse veya ruhsatı iptal edilmişse, çalınan veya gasp edilen araçlardan dolayı işleten sorumlu tutulamıyorsa, ...’na başvurulabilecektir. ... işletenin kusuru nispetinde sorumludur.
 Somut olayda, davacı motorsiklet sürücüsü, plakası tespit edilemeyen bir aracın kendisini sıkıştırması nedeniyle fren yaptığını, dengesini kaybedip motorsikletten düştüğünü ve yaralandığını ileri sürerek davayı ...’na yöneltmiştir.Soruşturma dosyasında, suçun faili meçhul olup şikayet yokluğundan koğuşturmaya yer olmadığı kararı verilmiş, kusura ilişkin bir tespite yer verilmemiştir.Mahkemece, dosyanın ilk olarak İstanbul ATK Başkanlığı Trafik İhtisas Dairesine gönderildiği, kaza tespit tutanağı ve olay yeri krokisi bulunmadığı, bu nedenle oluş şekline ilişkin olarak yeterli şekilde dosyada belge ve delil bulunmadığından sağlıklı kusur izafesinin yapılamayacağının bildirildiği, akabinde olay mahalinde keşif yapıldığı, keşfen alınan 28.02.2017 tarihli raporda, dosydaki belgelere göre somut olayda herhangi bir çarpma yada çarpışmanın olmadığı, olayın tamamen motorsiklet sürücüsü davacının direksiyon hakimiyetini kaybedip motorsikletten düşme şeklinde gerçekleştiği, olayın davacının %100 kendi kusurundan kaynaklandığı belirtilmiş, yerel mahkemece iş bu rapor hükme esas alınarak yazılı gerekçe ile davanın reddine karar verilmiştir.
 Ancak, her ne kadar somut olaya ilişkin kaza tespit tutanağı yok ise de motorsikletin durumuna ilişkin 01.10.2010 tarihli görgü ve tespit tutanağı, 16.09.2010 tarihli adli rapor formu, C.
@@ -179,6 +191,8 @@ Bu itibarla, inceleme ve hükme esas alınan bilirkişi raporu, haksız fiillerd
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul 11. Asliye Ticaret Mahkemesi'nin 18/09/2017 tarih ve 2014/203 Esas, 2017/641 Karar sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724634800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde, ihtiyati haciz isteyen tarafından dayanılan belgelerden dava dışı kişiye ödeme yapılıp yapılmadığı, yapılmış ise ne için ve ne miktar ödeme yapıldığı bilinemediğinden talebin reddine karar verilmiştir.
 

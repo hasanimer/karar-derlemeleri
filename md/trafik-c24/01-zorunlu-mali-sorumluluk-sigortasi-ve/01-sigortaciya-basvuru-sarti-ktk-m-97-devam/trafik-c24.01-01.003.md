@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/1823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844251200)
+
 Davanın Kabulüne, 2-23.042,34-TL sürekli iş göremezlik tazminatının davacının davalı sigorta şirketine başvuru tarihinin 8. günü olan 13/06/2017 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya verilmesine,3-9.776,00-TL geçici iş göremezlik tazminatının davacının davalı sigorta şirketine başvuru tarihinin 8. günü olan 13/06/2017 tarihinden itibaren işleyecek yasal faizi ile davalıdan alınarak davacıya verilmesine karar verilmiş, verilen karar davalı vekili tarafından istinaf edilmiştir. Davalı ...
 Sigorta A.Ş vekilinin istinaf başvuru sebepleri; dosyada poliçe başlangıç tarihi 13.01.2017 olduğu için yargılamanın 6704 sayılı kanun ve 01.06.2015 tarihinde yürürlüğe giren ZMMS genel şartları'na göre gerçekleştirilmesi gerektiği, 01.06.2015 yürürlük tarihli Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları kapsamında; geçici iş görmezlik tazminatının poliçe teminatı kapsamında olmadığının açıkça belirtildiği, bu durumda uyuşmazlıkta geçici iş göremezlik yönünden kurulan hükmün hatalı olduğu, bu nedenle ZMMS Poliçesi kapsamında teminatı verilmeyen geçici iş göremezlik talebi için ikame edilen davanın reddi gerekirken kabulüne karar verilmesinin hatalı olduğu hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;Dava, trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik (maddi) tazminatı istemine ilişkindir. Davalı ...
 Sigorta A.Ş'ye ZMMS poliçesi ile sigortalı, dava dışı sürücü ...'in sevk ve idaresindeki ... plaklı kamyonetin 30.05.2017 tarihinde davacının sevk ve yönetimindeki motosiklete çarpması sonucu davacının ATK 2.İhtisas Kurulunun 22/05/2019 tarihli raporunda tespit edildiği üzere %4 oranında malul kalacak ve iyileşme süresi kaza tarihinden itibaren 9 aya kadar kadar uzayabilecek şekilde yaralandığı, davacının kusurlu olduğu iddiasıyla davalı araç sigortacısından geçici ve sürekli iş göremezlik tazminatı istemiyle eldeki davayı açtığı, anlaşılmıştır.
@@ -31,6 +33,8 @@ Sigorta A.Ş'ye ZMMS poliçesi ile sigortalı, dava dışı sürücü ...'in sev
 K A R AR/ Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## Gaziantep BAM 17. HD 2022/1762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825730300)
 
 Davalı ... vekili cevap dilekçesinde özetle; .... Plakalı aracın müvekkili sigorta şirketi tarafından ZMMS poliçesi ile sigortalandığını, müvekkili şirketin sigortalısının kusur oranında sorumluluğunun bulunduğunu, ilgili yerlerden gerekli raporlar alınması gerektiğini belirterek davanın reddini talep etmiştir.
 
@@ -72,6 +76,8 @@ Davalı vekilinin tüm istinaf nedenleri yerinde görülmediğinden istinaf iste
 
 ## İstanbul BAM 8. HD 2022/1713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841902600)
+
 2918 sayılı Karayolları Trafik Kanunu'nun 109 ncu maddesinin "Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrar." hükmünü düzenlediği, davacının zararı ve tazminat yükümlüsünü kazadan sonra öğrendiği, sigorta şirketine başvuru yaptığı ancak bu davayı öğrendikten sonraki iki yıl içerisinde açmadığı, zamanaşımını kesen sebeplerin dosya kapsamında bulunmadığı, davalı tarafın süresinde zamanaşımı def'inde bulunduğu anlaşıldığından, davanın zamanaşımından reddine karar verilmiştir." gerekçesi ile;1-Davanın zaman aşımından REDDİNE karar verilmiş, verilen karar davacı vekili tarafından istinaf edilmiştir.Davacı vekilinin istinaf başvuru sebepleri; müvekkilinin Almanya'da yaşadığı, zamanaşımının iki yılda dolacağını bilmesinin mümkün olmadığı, bir an için zamanaşımı süresi dolmuş sayılsa bile buna davalı kurumun bilinçli davranışının sebebiyet verdiği, bu bilinçli ve her türlü iyi niyetten yoksun davranışın Türk Medeni Kanununun 2. maddesi koruması dışında olduğu, sürecin zamanaşımına uğramasına davalı şirketin
 bilinçli olarak sebep olduğu hususlarına ilişkindir.İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;Dava, trafik kazasından kaynaklanan hasar tazminatı istemine ilişkindir.
 
@@ -80,6 +86,8 @@ bilinçli olarak sebep olduğu hususlarına ilişkindir.İstinaf edenin sıfatı
 K A R AR/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## Kayseri BAM 3. HD 2022/1569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815668000)
 
 Davalı vekili, cevap dilekçesinde özetle; Davanın usulden reddi gerektiğini, başvuru olup ödeme yapıldığını, buna karşı herhangi bir başvuru olmadan dava açıldığını, davanın yetkisiz mahkemede açıldığını, yetkili mahkemenin İstanbul olduğunu, davacı tarafa 16.538,00-TL ödeme yapıldığını, bunu aşan zarar var ise davacının ispat etmesi gerektiğini, fahiş fark bulunmaması halinde davanın reddi gerektiğini, davacıdan ibraname alındığını, davalının sorumluluğunun araç şoförünün kusuru oranında ve teminat limiti ile sınırlı olduğunu, maluliyet ve kusur yönünden rapor alınması gerektiğini belirterek davanın reddini talep etmiştir.
 
@@ -101,6 +109,8 @@ Bu haliyle; somut olayımızda, tescile ve trafik sigortasına tabi motorlu bir 
 1-) Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2022/1530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843260300)
 
 Davalı vekili cevap dilekçesi ile; davacının tüm taleplerinin zamanaşımına uğradığını, müteveffa ... ...'in 01/02/2019-01/02/2020 tarihleri arasını kapsayacak şekilde müvekkil şirket tarafından ... poliçe numarası ile Bireysel Ferdi Kaza Sigortası kapsamında sigortalandığını, davacıların taleplerinin teminat kapsamı dışında olduğunu, dava dilekçesinde müteveffanın koşu testi esnasında vefat ettiğinin belirtildiğini, koşu testi esnasında ölüm olayının kaza olmadığının izahtan vareste olduğunu, kabul anlamına gelmemek kaydıyla müteveffanın kesin otopsi raporunun alınması gerektiğini, kabul anlamına gelmemek kaydıyla müvekkil sigorta şirketinin sorumluluğunun poliçe limiti ile sınırlı olduğunu, davacı taraf olay tarihinden itibaren yasal faiz talep etmiş ise de müvekkil sigorta şirketi ancak temerrüt tarihinden itibaren yasal faizden sorumlu tutulabileceğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -156,6 +166,8 @@ Davalı ... ... A.Ş. vekilinin istinaf talebinin 6100 Sayılı HMK'nın 353/1-b
 
 ## İstanbul BAM 8. HD 2022/1469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825561300)
+
 Diğer yandan plakası meçhul aracın meskun mahalde gerekli yavaşlama ile fren tedbirlerini yerine getirmediği anlaşıldığından %40 tali kusurlu sayılması gerekmiştir. Adli Tıp 3.
 İhtisas Kurulu'nun maluliyet raporu ve kusur durumu uyarınca yapılan maddi tazminat hesabının hukuka uygun ve denetime elverişli olduğu anlaşılmakla aşağıdaki gibi davanın kabulü gerekmiştir." gerekçesiyle davanın kabulü ile toplam 36.181,41-TL maddi tazminatın 03/05/2012 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiştir.Karara karşı davalı ... vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; davacı tarafın soyut iddiaları dışında davacının yaralanmasına plakası tespit edilemeyen motorlu bir aracın neden olduğunu hususunda herhangi bir somut kanıt bulunmadığı ve ayrıca kaza tarihinden 4 yıl sonra yapılan şikayet neticesinde kovuşturmaya yer olmadığına ilişkin kesinleşmiş karar mevcut oluğu halde, delilerin ve kovuşturmaya yer olmadığına ilişkin kararın hukuki sonuçlarının hatalı değerlendirilmesi neticesinde yazılı biçim ve şekilde davanın kabulüne karar verilmesinin isabetsiz olduğu, kabule göre de; hükme esas alınan Adli Tıp Kurumu raporunda açıklanan 3 haftalık sürenin iyileşme süresi olduğu, bakıcı ihtiyaç süresine ilişkin bulunmadığı belirgin olduğu ve ayrıca fiilen bakıcı tutulduğu da kanıtlanamadığı halde
 müvekkili kurumun bakıcı gideri zararından da sorumluluğu yoluna gidilmesinin yerinde bulunmadığı ve ıslah edilen tutar bakımından zaman aşımı süresinin geçirilmiş olduğunun gözetilmediği bu nedenlerle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir.İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;Dava; trafik kazası neticesinde meydana geldiği ileri sürülen cismani zarara dayanılarak açılmış maddi tazminat isteğine ilişkindir.
@@ -172,6 +184,8 @@ Hukuk Dairesinin 18/04/2022 gün, 2021/12710 Esas - 2022/7284 Karar sayılı ila
 HÜKÜM/ Gerekçe uyarınca; (1)İstanbul 14. Asliye Ticaret Mahkemesi'nin 06/02/2019 tarih ve 2015/350 Esas - 2019/108 Karar sayılı kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜNE, (a)İstinaf yasa yoluna başvuran davalı tarafından peşin olarak yatırıldığı anlaşılan 618,00-TL nispi istinaf karar ve ilam harcının talep halinde davalıya iadesine, (b)İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, (c)İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin takdiren üzerinde bırakılmasına, (2)İstanbul 14. Asliye Ticaret Mahkemesi'nin 06/02/2019 tarih ve 2015/350 Esas - 2019/108 Karar sayılı kararının HMK.m. 353/1-b/2 hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/1412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811471600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, yolcu konumunda olan davacının, meydana gelen trafik kazasında yaralandığı, aracın davalı tarafından zorunlu mali sorumluluk poliçesi ile teminat altına alınmış olduğu, Ege Üniversitesi Tıp Fakültesi Hastanesi Adli Sağlık Kurulu'nun 14/02/2019 tarihli raporunda davacının sürekli sakatlık oranı % 6, tıbbi iyileşme süreci de 4 ay olarak belirtildiğinden geçici tam işgöremezlik zararının 5.689,23-TL, sürekli işgöremezlik zararının 45.189,31-TL olduğu, davalı ... tarafından dava açıldıktan sonra 5.965,23-TL ödeme yapıldığı, dava açıldıktan sonra ödeme yapıldığı için yasal faiz oranında güncelleme yapılmadan hesaplanan sürekli kısmi iş göremezlik zararından düşülerek toplam 39.221,08-TL maddi tazminatın temerrüd tarihi olan 06/02/2018 tarihinden itibaren yasal faizi ile davalıdan alınıp davacıya verilmesine, faizin başlangıç tarihi ve şartlar oluşmadığından avans faiz talebinin reddine, karar verilmiştir.
 

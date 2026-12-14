@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2020/4179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633709600)
+
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, TBK'nın 54. maddesi kapsamında yaralamalı trafik kazasından kaynaklanan bakıcı gideri tazminatı istemlerine ilişkindir. Yargıtay 17. Hukuk Dairesinin 24/12/2019 tarih, 2018/2521 Esas-2019/12433 Karar sayılı ilamında belirtildiği üzere; "...Her ne kadar; hakem kurulunca verilen karar taraflara tebliğ edilmiş olduğundan hakem heyetinin kararının saklanması ve değişik işin bu şekilde kapatılmasına karar verilmiş ise de; 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 23. fıkrasında, bu kanunda hüküm bulunmayan hallerde Hukuk Usulü Muhakemeleri Kanunu hükümlerinin sigortacılıktaki tahkim hakkında da kıyasen uygulanacağı belirtilmiş, karar tarihinde yürürlükte bulunan 6100 sayılı HMK'nın tahkim usulüne ilişkin tebligatı düzenleyen 438. maddesinde de, taraflarca aksi kararlaştırılmadıkça tebligatın 11/02/1959 tarihli ve 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacağı düzenlenmiştir.
 Bu itibarla hakem kararı kendisine verilen mahkeme, hakem kararının kendisine verildiğini ve kararın neden ibaret olduğunu iki tarafa da yazılı olarak tebliğ etmelidir. Her iki taraf hakkında da temyiz süresi ancak bu tebliğ tarihinden itibaren işlemeye başlar." Somut uyuşmazlıkta, Mahkemece, kesin hüküm oluşturduğu belirtilen Sigorta Tahkim Komisyonunun 04/06/2018-K-2018/35435 tarih ve sayılı dosyasının yapılan incelemesinde, yukarıdaki Yargıtay ilamında belirtildiği şekilde, asliye ticaret mahkemesi tarafından kararın taraflara tebliğ edilmediği tespit edilmiştir. Başka bir deyişle Sigorta Tahkim Komisyonunun ilgili kararı kesinleşmemiştir. Bu durumda, HMK'nın 114/i maddesinde belirtilen "Aynı davanın, daha önceden kesin hükme bağlanmamış olması" dava şartı yokluğundan davanın reddine karar verilmesi doğru olmadığından, davacı vekilinin istinaf başvurusundaki iddia ve itirazlar yerindedir. O halde, Mahkemece, davanın, bakıcı gideri tazminatı istemine ilişkin olduğu dikkate alınarak işin esasına girilmesi, davalı vekilinin cevap dilekçesinde belirttiği Ankara 9.
 
@@ -31,6 +33,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davacı vekilinin istina
 
 ## İstanbul BAM 9. HD 2020/3909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614113500)
+
 Ancak bu sigortanın hiç yapılmamış olması, yapılmış fakat geçersiz hale gelmiş olması, süresinin bitmiş olması veya meydana gelen zararın bu sigorta teminatlarının üzerinde bulunması halinde teminatların üzerinde kalan kısım için, sırasıyla zorunlu mali sorumluluk sigortasına ve varsa ihtiyari mali sorumluluk sigortasına başvurulur.Öncelikle belirtmek gerekir ki 4925 sayılı Kanun'un 17, 18 ve 19 uncu maddeleri 26/04/2016 günlü Resmi Gazetede yayınlanan 6704 sayılı Kanunla yürürlükten kaldırılmıştır. Bu maddeler, Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortasını düzenlemektedir. Ancak anılan maddeler zararlandırıcı olayın meydana geldiği 18/11/2012 tarihinde yürürlüktedir ve bu nedenle eldeki uyuşmazlıkta uygulanmaları gerekir. Aynı olay nedeniyle Güzel Karapınar (kendine asaleten çocukları ... velayeten) davalı .... aleyhine desteğin ölümü nedeni ile destekten yoksun kalma tazminat talebi üzerine Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti 14/03/2010 tarih, K-2013/2077 sayılı kararı ile tazminat talebinin kabulüne karar verilmiş, bu kararın temyizi üzerine Yargıtay 17.
 Hukuk Dairesinin 2014/7371 Esas ve 2014/19410 Karar sayılı ilamı ile "...Mahkemece yargılama aşamasında minibüsün yolcu taşımacılığı yapmasına rağmen zorunlu karayolu taşımacılığı mali sorumluluk sigorta poliçesinin bulunmadığı anlaşılmıştır. Bu halde, bu sigorta yerine ... Yönetmeliği'nin 9/1-b maddesine göre rizikonun meydana geldiği tarihte geçerli olan teminat tutarları dahilinde zorunlu sigortasını yaptırmamış olanların neden olduğu bedensel zararlar için ...na başvurulabilir hükmü gereğince ...na rizikonun meydana geldiği tarihte geçerli olan zorunlu karayolu taşımacılığı mali sorumluluk sigortası poliçe limitleri dahilinde başvurulabileceğinin kabulü gerekir." gerekçesiyle bozulmasına karar verilmiştir. Aynı olay nedeniyle açılan ve eldeki dava bakımından kuvvetli delil niteliğinde bulunan, İstanbul (Kapatılan) Anadolu 8. Asliye Ticaret Mahkemesinin 18/11/2013 tarih ve 2013/293 E. 2013/293 K. sayılı kararı ile saklanmasına karar verilen Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetinin 14/03/2010 tarih, K-2013/2077 sayılı kararı hakkında verilen Yargıtay 17.
 
@@ -39,6 +43,8 @@ Hukuk Dairesinin 2014/7371 Esas ve 2014/19410 Karar sayılı ilamı ile "...Mahk
 KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/3841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607274100)
 
 Dava, yaralamalı trafik kazasından kaynaklanan maluliyet tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -53,17 +59,23 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacılar vekilinin isti
 
 ## İstanbul BAM 8. HD 2020/612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582089100)
+
 GEREĞİ DÜŞÜNÜLDÜ:Dava, trafik kazasından kaynaklı maddi tazminat talebine ilişkin bulunmaktadır. Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince verilen karara yönelik olarak; davalı ... Sigorta A. Ş. vekili tarafından istinaf isteminde bulunulmuştur. Davacı vekili 21/04/2020 tarihli dilekçesiyle bu kez davadan feragat ettiği, yargılama gideri ve vekalet ücreti isteminde bulunmadıklarını belirten dilekçeyi sunmuştur. Davacı vekilinin davadan feragati nedeniyle HMK 353/1-b/2 maddesi gereğince Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının kaldırılmasına ve HMK 307 hükmü uyarınca davanın reddine karar vermek gerektiği sonuç ve kanaatine varılmıştır.
 
 HÜKÜM: Gerekçe uyarınca; 1-Davacı vekilinin 21/04/2020 tarihli dilekçesi ile davadan feragat etmesi nedeniyle; Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti'nin 28/05/2019 tarih, 2019/İ.7764- 2019/İHK-9286 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2020/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582808000)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava, trafik kazası nedeniyle oluşan maddi tazminat talebine ilişkin bulunmaktadır. Uyuşmazlık Hakem Heyetince verilen hükme karşı yapılan itiraz üzerine, itiraz hakem heyetince karar verilmiş, verilen bu karara karşı davalı vekili tarafından istinaf yoluna başvurulmuştur. İstinaf aşamasında davacı vekili tarafından UYAP üzerinden dosyaya sunulan 04/05/2020 tarihli dilekçe ile açılan davadan feragat edilmiştir. Davacı vekilinin vekâletnamesinde davadan feragat yetkisi bulunduğu anlaşılmaktadır. Davalı vekili de, Uyap'tan gönderdiği 11/06/2020 tarihli dilekçede; davacı ile aralarında düzenlenen sulh sözleşmesi uyarınca, davacı vekilinin feragat beyanı doğrultusunda işlem yapılmasını talep etmiş, davacı taraftan vekâlet ücreti ve yargılama gideri taleplerinin bulunmadığını belirtmiştir. Davacı vekili tarafından istinaf aşamasında davadan feragat edildiği ve tarafların birbirlerinden vekalet ücreti ve yargılama gideri talep etmediği anlaşıldığından, HMK.m.353/1-b/2 hükmü uyarınca Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının kaldırılarak HMK'nun 307.maddesi uyarınca davanın feragat nedeniyle reddine karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçe uyarınca; 1-Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 27/01/2020 tarih ve 2019/İ.19310-2019/İHK-20572 sayılı kararının yukarıda açıklanan nedenlerle HMK.m.353/1-b/2 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577346600)
 
 GEREĞİ DÜŞÜNÜLDÜ : Dava, trafik kazasından kaynaklanan maddi tazminat talebine ilişkindir. Uyuşmazlık Hakem Heyetince, "başvuru sahiplerinin talebinin kabulüne, ... için 203.781,00 TL, ... için 14.021,00 TL destekten yoksun tazminatının 01/03/2018 tarihinden itibaren işleyecek avans faizi ile birlikte ... A.Ş.'den tahsiline" karar verilmiş bu karara davalının itiraz etmesi üzerine, İtiraz Hakem Heyeti" itirazın kısmen kabulüne" karar verilmiştir. Davalı vekili İtiraz Hakem Heyeti kararına karşı istinaf yasa yoluna başvurmuştur. Dava dosyası istinaf incelemesi için Dairemizde bulunduğu sırada, vekaletnamesinde davadan feragat yetkisi bulunan davacılar vekili 20/01/2020 tarihli dilekçesiyle tarihli dilekçesiyle davadan feragat ettiğini, davalı vekili de davacılar vekilinin feragat beyanı doğrultusunda karar verilmesini, yargılama gideri ve vekalet ücreti talebi bulunmadığını bildirmiştir. Ancak davacılar vekilinin müvekkili ...yönünden vekalet görevi sona ermiştir. Davalı vekilinin davacı ... yönünden istinafı incelendiğinde;
 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 12. fıkrasında 5.000,00 TL'nin altındaki uyuşmazlıklar hakkında verilen hakem kararlarının kesin olduğu, 5.000,00 TL ve daha üzerindeki uyuşmazlıklar hakkında verilen hakem kararlarına karşı kararın Komisyonca ilgiliye bildiriminden itibaren on gün içinde bir defaya mahsus olmak üzere Komisyon nezdinde itiraz edilebileceği, 40.000,00 TL'nin üzerindeki uyuşmazlıklar hakkında itiraz üzerine verilen kararlar için temyize gidilebileceği belirtilmiştir. Uyuşmazlık Hakem Heyeti tarafından kabul edilen ve dolayısıyla istinaf talebi bakımından uyuşmazlık konusu edilen tazminat miktarı, 5684 sayılı Kanunu'nun 30/12. fıkrasında belirtilen 40.000,00 TL'lik temyiz sınırın altında kaldığından, Hakem Heyeti kararına karşı istinaf kanun yoluna başvurulması olanaklı değildir. Bu nedenle, 5684 sayılı Sigortacılık Kanunu'nun 30/12. ve HMK'nın 352/1-b maddesi uyarınca, davalı vekilinin davacı ... yönünden istinaf başvurusunun reddine karar verilmiştir. Davalı vekilinin davacı ... yönünden istinafı incelendiğinde;HMK’nın 307. maddesine göre feragat, davacının talep sonucundan kısmen veya tamamen vazgeçmesidir.
@@ -74,6 +86,8 @@ HMK'nın 309 ve 310. maddelerine göre davadan feragat; dava hakkında verilen k
 B-HMK'nın 353/1-b-2 maddesi gereğince, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin yukarıda tarih ve numarası yazılı kararının davacı ... yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2020/436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577171100)
 
 Dava ve uyuşmazlık, trafik kazası nedeniyle uğranılan bedensel zararın giderilmesi istemine ilişkindir.
 
@@ -91,6 +105,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı ... vekilinin ist
 
 ## İstanbul BAM 8. HD 2020/301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576982400)
+
 14/05/2015 tarihli 29355 sayılı Resmi Gazetede yayınlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları 01/06/2015 tarihi itibarıyla yürürlüğe girmiş bulunmaktadır. Sürekli sakatlık teminatı ilgili genel şartların A.5/c maddesinde düzenlenmiştir. Genel şartlar A:5/c maddesinde, sürekli sakatlık tazminatına ilişkin sakatlık oranının belirlenmesinde, Sakatlık Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporlarına İlişkin Mevzuat doğrultusunda hazırlanacak sağlık kurulu raporu dikkate alınacağı belirtilmiştir. Kaza ve poliçe tarihinin 01/06/2015 tarihinden sonra olması dikkate alındığında, açılan davada 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca değerlendirme yapılıp, sürekli maluliyet tazminatının buna göre belirlenmesi gerekmektedir.
 Dosya kapsamında davacının maluliyetine ilişkin olarak esas alınan Muğla Sıtkı Koçman Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen 27/06/2016 tarihli raporunun kaza tarihinde yürürlükte olmayan Çalışma Gücü ve Meslekte Kazama Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre hazırlanmış olduğu anlaşılmaktadır. Bu itibarla söz konusu raporun esas alınarak karar verilmesi isabetsiz olmuştur.
 Bu nedenle yukarıda belirtilen hususlarda, açıklanan şekillerde inceleme ve değerlendirme yapılmadan karar verilmiş olması HMK.m.353/1-a/6 hükmü uyarınca yerinde görülmediğinden; davalı ... vekilinin bu husustaki istinaf talebinin kabulüne; tahkim komisyonu kararının kaldırılmasına, dosyanın yeniden yargılama yapılması amacıyla tahkim komisyonuna geri gönderilmesine..." karar verilmiş, Sigorta Tahkim Komisyonunca yeniden yapılan yargılama sonunda 05/07/2019 tarihli Muğla Sıtkı Koçman Üniversitesi Tıp Fakültesi tarafından düzenlenen raporun esas alındığı belirtilerek yeniden hüküm kurularak davacının talebinin kabûlüne, 48.270,60-TL tazminatın davalı ... şirketinden tahsiline karar verilmiş, karara karşı davalı ... vekili tarafından istinaf yoluna başvurulmuştur.Dairemizin 16/01/2020 tarih ve 2019/3566 E., 2020/73 K.
@@ -101,6 +117,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve esas yönünden hukuka uygun bulunan 18/0
 
 ## İstanbul BAM 8. HD 2020/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570793700)
+
 Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ile bir talepte bulunulması halinde zararın kapsamının belirlenmesi açısından malûliyetin varlığı ve oranının belirlenmesi esaslı unsurdur. Bu belirlemenin ise; yargılamanın tahkim yargılaması olduğu da göz önüne alındığında, Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarih 11/10/2008 tarihinden önce ise Sosyal Sigortalar Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında ise Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01/09/2013 tarihinden sonra ise Maluliyet Tespiti İşlemleri Yönetmeliği hükümleri dikkate alınarak düzenlenmiş raporla belirlenmesi gerekmektedir.
 Somut olayda; davacı taraf 06/10/2012 tarihinde gerçekleştiği belirlenen trafik kazası sonucu yaralanması nedeniyle maluliyete uğradığını ileri sürerek, 14/11/2016 tarihli % 18 kalıcı maluliyete ilişkin bulunan 9 Eylül Üniversitesi Uygulama ve Araştırma Hastanesi Adli Bilirkişi Kurulu rapora dayanarak tahkim komisyonuna başvuruda bulunmuştur. Tahkim Komisyonunca hükme esas alınan ve 9 Eylül Üniversitesi Uygulama ve Araştırma Hastanesi Adli Bilirkişi Kurulunca düzenlenen 14/11/2016 tarihli raporda, belirlemeye esas yasal düzenlemeler açıklanırken "03/08/2013 tarihli ve 28727 sayılı Resmi Gazetede yayınlanan "Maluliyet Tespiti İşlemleri Yönetmeliği" ve 11/10/2008 tarihli 27021 sayılı Resmi Gazetede yayınlanan "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği" ekindeki meslekte kazanma gücünün azalma oranları cetveli kapsamında ..." dendiği anlaşılmaktadır. Oysa bu belirlemenin az yukarıda da açıklandığı üzere;
 06/10/2012 kaza tarihi itibariyle geçerli bulunan ve 11/10/2008 tarihli 27021 sayılı Resmi Gazetede yayınlanan "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği" hükümlerine göre yapılması gerektiğinden, söz konusu raporun, yeterli ve geçerli bir rapor niteliği taşımadığı açıktır.
@@ -110,6 +128,8 @@ Bu durumda tahkim komisyonunca yukarıda belirtilen açıklamalar ışığında 
 HÜKÜM: Gerekçe uyarınca; 1-Davalı Güvence Hesabı vekilinin istinaf talebinin KABULÜNE, istinaf talebine konu Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 26/12/2017 tarih ve 2017/İ.5425-2017/İHK-5467 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571683200)
 
 Dava; trafik kazası nedeniyle sürekli iş göremezlik tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -123,6 +143,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 9. HD 2020/114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571695100)
+
 Dava, trafik kazasından kaynaklanan maddi tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -133,6 +155,8 @@ süresinin bitmesinden sonra öğrenilmesi halinde, tazminat talebinin, öğrenm
 Sigorta hakem heyetine başvuru 20/03/2017 tarihinde yani 2918 sayılı Karayolları Trafik Kanunu’nun 109/2.maddesinde öngörülen 8 sekiz yıllık uzamış zamanaşımı süresinin bitiminden sonra yapılmıştır.Davacının olay nedeniyle uğradığı zararın kapsamını öğrendiğini belirttiği Konya Eğitim Araştırma Hastanesinin 22/06/2016 tarihli raporun 8 yıllık uzamış zamanaşımı süresi içerisinde alındığı sabittir. Ancak davacı uzamış zamanaşımı süresi içerisinde sigorta hakem heyetine başvuru yapmadığından ve öğrenme tarihi uzamış zamanaşımı süresi içerisinde olduğu için KTK'nın 109/2. maddesindeki 2 yıllık zamanaşımı süresinin uygulanması olanağı da bulunmadığından dosya kapsamında zamanaaşımı süresi dolmuştur. O halde davalının süresinde yapmış olduğu zamanaşımı defi gereğince davanın zamanaşımı yönünden reddi gerekirken kabulüne karar verilmesi isabetli değildir.Belirtilen nedenlerle; davalı vekilinin istinaf başvurusunun kabulü ile Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararının HMK'nın 353/1-b/2. maddesi uyarınca kaldırılarak esas hakkında yeniden hüküm kurulmasına karar verilmiştir.
 
 ## İstanbul BAM 8. HD 2020/93 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570782700)
 
 Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; davalı ... şirketi nezdinde ... nolu Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta Poliçesi ile sigortalı bulunan ... plaka sayılı aracın karıştığı 26/10/2013 günlü trafik kazasında sigortalı araç içerisinde yolcu olarak bulunan davacının yaralanarak sakat kaldığı, sigorta şirketine yapılan başvuru sonucunda kendisini %57 ve %60 maluliyet oranları üzerinden, maluliyet tazminatı ödemesi yapıldığı, buna karşılık bakıcı gideri tazminatı ödenmediği, başvuru sırasında ibraz edilen ve Balıkesir Üniversitesi Tıp Fakültesinden temin edildiği anlaşılan 26/04/2017 günlü rapora göre; davacının %85 oranında beden gücü kaybına uğradığının anlaşıldığı, tahkim yargılaması sırasında temin edilen hesap bilirkişisi raporunda davacının uğradığı bakıcı gideri zararının 353.765,10-TL belirtildiği, poliçe limitinin 250.000,00-TL olduğu ve talebin de 43.750,00-TL bulunduğu gözetildiğinde taleple bağlı kalınarak bu miktara hükmedilebileceği, ayrıca davacının 1.250,00-TL bilirkişi ücreti talebinin de haklı olduğu görüşünden hareketle davanın kabulü ile 45.000,00-TL tazminatın 22/06/2017 tarihinden işletilecek avans faizi ile birlikte davalı ...den
 tahsiline karar verilmiş, davalı ... şirketi vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine yaptığı itiraz üzerine; itiraz hakem heyetince, davalı ... şirketi tarafından kazaya neden olduğu belirtilen aracın ...

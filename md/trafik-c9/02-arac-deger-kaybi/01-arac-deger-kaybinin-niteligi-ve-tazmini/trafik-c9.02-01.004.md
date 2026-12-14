@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2021/10181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738927200)
+
 Dava, trafik kazası sonucu oluşan araç hasarı nedeniyle maddi tazminat istemine ilişkindir.
 
 …
@@ -42,6 +44,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ... vekilinin
 
 ## Yargıtay 3. HD 2021/9319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699840400)
+
 Davacı, davalıdan 27/09/2012 tarihinde ... Combi 1.3 75 HP Dynamic E4 model araç satın aldığını, satın aldıktan hemen sonra aracın arızalandığını, kilometresi 999,99 olduğunda kendiliğinden durduğunu, bir daha çalışmadığını, fren aksamında sorunlar yaşandığını, defalarca fren bakımı yapılıp çeşitli parçalarının değiştirildiğini, dava konusu aracı tercih etmesinin başlıca nedeninin düşük yakıt tüketimi olduğunu ancak motor hacmi düşük olmasına rağmen aracın normalin çok üzerinde yakıt tükettiğini, aracın yol bilgisayarının da arızalandığını, yetkili servis tarafından değiştirildiğini, bu suretle bir çok parçası değişen aracın orijinal halini kaybettiğini, aracın bu kadar arıza vermesinin hayatın olağan akışına aykırı olduğunu, araçta üretim hatası bulunduğunu belirterek davaya konu aracın ayıpsız misli ile değiştirilmesine karar verilmesini istemiştir.
 
 Davalı, davanın zamanaşımına uğradığını, dava konusu araçta üretim hatasından kaynaklanan bir ayıp bulunmadığını, kullanımdan kaynaklanan küçük çaplı arızaların yetkili servis tarafından aracın bakımı yapılmak ve gerekli parçalar değiştirilmek sureti ile giderildiğini, aracın kazaya karışmış olması nedeni ile uğradığı değer kaybının tespitini ve aracın satış tarihinden itibaren davacı tarafından kullanılması nedeni ile kullanım bedelinin hakkaniyet gereği tazminattan mahsubu gerektiğini belirterek davanın reddini dilemiştir.
@@ -55,6 +59,8 @@ Bu durumda mahkemece davacının sorumluluğunda meydana gelen kaza sonucu yapı
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/8040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693876500)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -72,10 +78,14 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen bölge adliye m
 
 ## Yargıtay 11. HD 2021/7115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721175500)
+
 HMK'nın 6763 sayılı Kanunun 42. maddesi ile değişik 362/1-a maddesi hükmüne göre, Bölge Adliye Mahkemelerinin miktar veya değeri 40.000,00 TL'yi geçmeyen davalara ilişkin verdiği kararlar aleyhine temyiz yoluna başvurulamaz. Bu miktar, HMK'nın Ek 1. maddesi uyarınca, Bölge Adliye Mahkemesince verilen hüküm tarihi itibarıyla 58.800,00 TL'dir. Dava, gizli ayıp nedeniyle araçta meydana geldiği belirtilen hasardan dolayı aracın onarımı için gerekli masraflar, araçtaki değer kaybı ve aracın kullanılamaması sebebiyle fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL’nin davalıdan tahsili talebine ilişkin olup ayrıca bir bedel belirtilmemiştir. İlk Derece Mahkemesince davanın reddine karar verilmiş, karara karşı davacı vekili tarafından yapılan istinaf başvurusu esastan reddedilmiştir. Davacı vekili tarafından istinaf kararına karşı temyize başvurulmuşsa da talep edilen zarar kalemlerinin dosya kapsamına göre temyiz sınırının altında kaldığı anlaşılmaktadır.
 HMK'nın 366. maddesi delaletiyle kıyasen uygulanması gereken aynı Kanunun 346/2. maddesi hükmü uyarınca, kesin olan kararların temyiz istemleri hakkında Bölge Adliye Mahkemesince bir karar verilmesi gerekmekle birlikte, Yargıtay tarafından da bu yönde karar verilebileceğinden, davacı vekilinin kesin olan karara yönelik temyiz isteminin reddine karar verilmesi gerekmiştir.
 
 ## Yargıtay 4. HD 2021/6867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702897900)
 
 Hükmüne uyulan bozma ilamında özetle; davaya konu aracın kaza öncesi hasarsız ikinci el piyasa rayiç değeri ile kaza meydana geldikten ve tamir edildikten sonraki ikinci el piyasa rayiç değeri arasındaki farka göre değer kaybı zararının belirlenmesi, meydana gelebilecek çelişkilerin giderilmesi yönünden Makine mühendisinden ayrıntılı, gerekçeli ve denetime açık yeni bir rapor alınması, ondan sonra dosyadaki tüm deliller birlikte değerlendirilerek varılacak sonuca göre karar verilmesi ve aracın kayden maliki davalı ...Ş olup, davalı, aracın kazadan önce dava dışı ... Oto Kiralama A.Ş'ye uzun süreli kiralanmış olduğunu savunmuş ve buna ilişkin olarak kira sözleşmesini delil olarak ibraz ettiği, davalı ile dava dışı ihbar olunan ...
 Oto Kiralama A.Ş. arasındaki kiralama sözleşmesi dikkate alınarak, taraflar arasında tanzim edilen kira sözleşmesinin uzun süreli ve 3. kişileri bağlayacak güçte bir kira sözleşmesi olup olmadığı, aracın teslim edilip edilmediği, araç üzerinde fiili hakimiyet ve ekonomik yararlanma olup olmadığı, kira sözleşmesinin ve kira bedelinin Maliye ve Vergi Dairelerine bildirilip bildirilmediği, kira bedellerinin ödenip ödenmediğinin, gerektiğinde davalı malik ve kiracının ticari defter ve kayıtları üzerinde bilirkişi marifetiyle inceleme yaptırılmak suretiyle kira sözleşmesinin belirtilen bu deliller ile fatura ve cari hesap hareketleri gibi yan delillerle desteklenip desteklenmediği, davalının işletenlik sıfatının devam edip etmediği hususları tartışılarak varılacak uygun sonuca göre bir karar verilmesi gereklerine değinilmiştir.
@@ -85,6 +95,8 @@ Oto Kiralama A.Ş. arasındaki kiralama sözleşmesi dikkate alınarak, taraflar
 Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 4 …
 
 ## Yargıtay 3. HD 2021/6438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693668400)
 
 Davacı; 08/03/2006 tarihli noter sözleşmesi ile davalıdan ... marka, 2003 model bir araç satın aldığını, 2008 yılı şubat ayında servise götürdüğünde aracın kilometresinin 2005 yılında 40.915 km düşürüldüğünü öğrendiğini ileri sürerek; sözleşmenin iptaline, ödediği 25.000 TL'nin davalıdan istirdadına karar verilmesini talep etmiştir.
 
@@ -101,6 +113,8 @@ Yargılama sürecinde aracın dava dışı 3. bir kişiye satıldığı da dosya
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın HUMK'nın 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/2841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666899700)
 
 Davacı vekili, müvekkilinin Nakliyat Sigorta Poliçesi ile sigortaladığı Hayat Kimya San. A.Ş.'ye ait emtianın ... Liman sahasında tahliye edilip davalının sorumluluğunda alıcının .../İran'da bulunan tesislerine sevk edilmek üzere lokal taşıma araçlarına yüklendiğini, bu lokal taşıma esnasında Yankee Dryer adlı parçayı taşıyan aracın ani freni sonucu emtianın hasar gördüğünü, zararın sigortalıya ödendiğini, rücu için davalıya karşı başlatılan icra takibine itirazın haksız olduğunu ileri sürerek %10 ilave bedelin düşülmesi ile 1.175.345,46 EURO üzerinden itirazın iptalini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -120,6 +134,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin temy
 
 ## Yargıtay 3. HD 2021/1524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653617700)
+
 Davacı, 06.01.2015 tarihinde Volkswagen Passat 1.6 TDİ Confortline marka aracı davalı ... Otomotiv Ticaret Ve Sanayi A.Ş.'den sıfır kilometre olarak satın aldığını, 9 ay sonra markanın yetkili servisinde inceleme yaptırdığında aracın sol arka kapısında boya yoğunluğu saptandığını, bir başka serviste de aynı tespit yapılınca konu ile ilgili Edirne 2. Sulh Hukuk Mahkemesinin 2015/43 d.iş sayılı dosyasında bilirkişi incelemesi yaptırdığını, bilirkişi raporunda sol arka kapının boyandığı belirtildiğinden aracın ayıplı olarak değerlendirilmesi gerektiğini, değişim için davalılarla irtibat kurduğunda olumsuz yanıt verildiğini ileri sürerek, aracın ayıpsız misliyle değiştirilmesini, yaşadığı manevi üzüntü nedeniyle 10.000,00-TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 Davalı ... Otomotiv Tic.
@@ -138,6 +154,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların tüm, dava
 
 ## Yargıtay 3. HD 2021/1067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652042700)
+
 Davacı, davalı tarafından üretilen ... LPG modelli aracı ... ilindeki ... Otomotiv Serv.
 
 …
@@ -154,6 +172,8 @@ Hal böyle olunca; mahkemece, dava konusu aracın 02/02/2018 ve 08/10/2017 tarih
 SONUÇ: Yukarıda açılanan nedenlerle ilk derece mahkemesince verilen karara yönelik istinaf başvurusunun reddine ilişkin Bölge Adliye Mahkemesi kararının kaldırılarak Trabzon Tüketici Mahkemesi'nin 2018/346 esas, 2019/306 karar sayılı kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652839400)
 
 Dava, trafik kazası sonucu araçta meydana gelen değer kaybı ve kazanç kaybı nedeniyle oluşan maddi tazminat istemine ilişkindir.
 
@@ -172,6 +192,8 @@ Dosya kapsamından; dava konusu aracın tam hasarlı olmayıp tamir edildiği si
 SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 9. HD 2020/9799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998096500)
 
 Davacı şirket, davalının sevk ve idaresindeki ... plakalı tırın davalı sürücüsünün asli kusuru sonucu 23/04/2008 tarihinde vuku bulan trafik kazası nedeniyle büyük hasar gördüğünü, kaza nedeniyle aracın 56 gün tamirhanede kaldığını ve çalışmadığı iddiası ile navlun kaybı alacağı ile araçtaki değer kaybından doğan zararların davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -193,6 +215,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/7372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649304100)
+
 Davacı vekili, müvekkilinin kendisine ait araç ile seyir halinde iken 01.09.2013 tarihinde davalının aracının sol ön kısmı ile müvekkiline ait araca çarptığını, araçta oluşan hasarın yan sanayi parçaları kullanılarak giderildiğini, ancak müvekkilinin hava yastığını tamir ettiremediğini, müvekkilinin aracında 10.291,31 TL faturalandırılmış tamir ücreti, 2.000,00 TL hava yastığı ücreti zararının oluştuğunu, aynı zamanda %20 oranında aracında değer kaybı meydana geldiğini, bu nedenlerle ek dava açma ve fazlaya dair hakları saklı kalmak koşulu ile 7.500,00 TL hasar onarım bedeli, 3.000,00 TL değer kaybının olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiş, 13/07/2015 tarihli ıslah dilekçesi ile talep sonucunu 21.487,00 TL olarak arttırmıştır.
 
 Davalılar vekilleri, davanın reddini savunmuştur.
@@ -207,6 +231,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 5. HD 2020/3121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581309800)
+
 Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
 
 …
@@ -218,6 +244,8 @@ Bozma öncesi verilen kararda dava konusu taşınmazın kamulaştırmadan arta k
 Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz isteminin kabulü ile BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/2998 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582983700)
 
 Davalı ... Servis Ulş.
 
@@ -239,6 +267,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 13. HD 2020/2698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580447000)
+
 Davacı, davalıdan 30.03.2015 tarihinde dava konusu otomobili satın almış olduğunu, aracın teslim edildiği gün motorundan bir takım seslerin geldiğinin ve sağ ön kapı kısmında çıkıntı olduğunun farkedildiğini, aracın sıfır olarak satın alınmış olması karşısında gizli ayıplı olduğunu ileri sürerek, ayıpsız msili ile değişimine ya da araç için ödenen bedelin iadesine karar verilmesini dilemiştir.
 
 Davalı, davanın reddi gerektiğini savunmuştur.
@@ -254,6 +284,8 @@ Bu açıklamalar ışığında somut olayda, hükme esas alınan bilirkişi ince
 SONUÇ: Yukarıda açıklanan nedenle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2020/1875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592069300)
 
 Dava, haksız el koyma nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -274,6 +306,8 @@ Davalı idare vekili; davanın öncelikle husumet yönünden reddi gerektiğini,
 SONUÇ: Temyiz edilen kararın yukarıda (2, a ve b) nolu bentlerde gösterilen nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/11638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566420300)
 
 Davacı vekili, müvekkilinin maliki bulunduğu aracın, davalının zorunlu mali mesuliyet sigortacısı bulunduğu araçla çarpıştığını, sürücülerin % 50 oranında kusurlu olduklarını, aracında 20.000,00 TL değer kaybı oluştuğunu, fazlaya dair hakları saklı kalmak kaydı ile 10.000,00 TL değer kaybının hasar tarihinden, 500,00 TL ekspertiz ücretinin ödeme tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini talep etmiştir.
 

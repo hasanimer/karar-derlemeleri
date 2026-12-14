@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/1959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830772800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -38,6 +40,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :I- Davacı vekilinin isti
 
 ## Bursa BAM 13. HD 2022/1936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854742600)
+
 Davalı vekili cevap dilekçesi ile, davacıların kusurlu olduğunu beyanla davanın reddini talep etmiştir.
 
 Mahkemece, 2020/126 esas sayılı dosyada, bu davalı ile Halk Sigorta A.Ş. Aleyhine açılan davanın davalı ... yönünden tefrik edilerek 2021/54 esasına kaydedildikten sonra, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabuluculuğa başvurulmuş olmasının dava şartı olarak ön görüldüğünü, davanın arabuluculuğa tabi olduğunu, davalı ... açısından arabuluculuk yoluna başvurulmaksızın dava açıldığı gerekçesi ile davanın dava şartı yokluğundan usulden reddine karar verilmiştir.
@@ -48,6 +52,8 @@ Somut olayda, asıl davada davalılardan Halk Sigorta AŞ, kazaya sebebiyet vere
 
 ## İstanbul BAM 40. HD 2022/1885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828350200)
+
 Ne var ki somut olayda, davacı, şüpheli, uzlaştırmacı ve Cumhuriyet savcısının onayladığı 06/10/2020 uzlaştırma rapor ve tutanağında, davacı, iş ve müşteri kaybına ilişkin maddi tazminat talebine dair uzlaşmış, ancak bu uzlaşma işlemini, trafik sigortacısına ilişkin dava haklarından feragat etmediğine dair ihtirazi kayıt koyarak gerçekleştirmiştir. Raporda müştekinin trafik sigortasından alacağı maddi haklarından vazgeçmediği, bu şartla, edimli uzlaştırma sağlandığı açıklanmıştır. Bu durum, suçtan zarar gören tarafın, uzlaşma halinde şüphelinin sorumluluğunu üstlenen trafik sigortacısına karşı özel hukuktan doğan haklarını yitireceği hususunda bilgilendirilmediği anlamına gelmektedir. Dolayısıyla uzlaştırma işlemi bu yönden usule aykırı olup uzlaşma işlemine bağlanan tazminat davası açılamayacağına ilişkin sonucun doğması usulen mümkün değildir.
 Ayrıca, bir yandan uzlaşma işlemiyle birlikte tazminat davası açma hakkının yitirilecek olması, diğer yandan da uzlaşma işleminde dava hakkının saklı tutulması çelişkili bir durum olup bu çelişkinin, soruşturma makamınca giderilmesi ve bu bağlamda kişinin bu konuda bilgilendirilerek gerekirse ihtirazi kayıtsız uzlaşma sağlanması veya bu şekilde yapılan uzlaşmanın onaylanmaması yoluna gidilmesi gerekirken kişinin anayasal olarak teminat altına alınan dava hakkını yitirip yitirmediği konusunda tereddüt uyandıracak şekilde uzlaşma işleminin onaylanmış olması da usule uygun düşmemektedir.Bununla birlikte davacının müteselsil sorumlulardan biri olan haksız fiil faili ile anlaşmış olması onun sorumluluğunu üstlenen ve işletene rücu hakkı bulunmayan trafik sigortacısının durumunu da ağırlaştırmamaktadır. Şartlarının varlığı halinde yapılan ödemenin mahsup edileceği izahtan varestedir.
 Bu durumda davacının ihtirazi kayıt koyarak yapmış olduğu uzlaşma işleminden dolayı trafik sigortacısına karşı dava hakkının var olduğu kabul edilerek davanın esasına girilip taraf delilleri toplanmak suretiyle sonucuna göre bir karar verilmek üzere ilk derece mahkemesi kararının kaldırılmasına, davanın yeniden görülmesi için dosyanın mahkemesine gönderilmesine karar vermek gerekmiştir.
@@ -55,6 +61,8 @@ Bu durumda davacının ihtirazi kayıt koyarak yapmış olduğu uzlaşma işlemi
 KARAR:Yukarıda açıklanan gerekçe ile;1-Davacı vekilinin istinaf başvurusunun kabulüne,2-6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-a/6. maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına …
 
 ## İzmir BAM 11. HD 2022/1684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828482900)
 
 Davalı ...A.Ş. davaya cevap vermemiştir.
 
@@ -81,6 +89,8 @@ Yine davalı ... tarafından dava tarihinden önce ödeme yapıldığı için ma
 
 ## İstanbul BAM 40. HD 2022/1669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824245800)
+
 Dava, kasko sigortacısı davacının, trafik kazası nedeniyle sigortalısına ödediği tazminatı zarar sorumlusu ve işleteninden rücuen tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -94,12 +104,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ...'in yukarıda 
 
 ## İstanbul BAM 14. HD 2022/1549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840677800)
+
 Uyuşmazlığın kural olarak Kanun'un emredici hükümleri ile taraflar arasında düzenlenen sözleşme hükümlerine göre çözümlenmesi gerekir. Taraflar arasındaki sözleşmede davalının ticari defter ve belgelerinin kesin delil olduğu kabul edilmiştir. Bu durumda, davacının fesih tarihine kadar yapmış olduğu poliçele tekliflerinin davalı sistemine girip girmediği ve bu tekliflerin poliçe haline getirilip getirilmediğinin davalı kayıtları üzerinde inceleme yapılarak belirlenmesi gerekir. Davacı, dava dilekçesinin deliller kısmının 15 ve 16. maddesinde tarafların defter ve kayıtları ile davalının bilgisayar sistemine delil olarak dayandığı gibi, davalı da tarafların ticari defterlerine delil olarak dayanmıştır.
 Bu nedenle, tarafların ve özellikle davalı defterlerinin münhasır delil olduğuna ilişkin delil sözleşmesi de dikkate alınarak, davalının defter ve kayıtları üzerinde inceleme yapılarak, dava dilekçesinde belirtilen 225 adet trafik sigorta poliçesi ile 375 adet ferdi kaza poliçesinden kaynaklı davacı alacağının denetime elverişli bir şekilde belirlendikten sonra karar verilmesi gerekirken, eksik bilirkişi incelenmesi ve delillerin tam olarak toplanmadan karar verilmesi doğru görülmediğinden, sair istinaf nedenleri incelenmeksizin ilk derece mahkemesi kararının kaldırılmasına karar vermek gerekmiştir.Bu açıklamalara göre ilk derece mahkemesince gerekli araştırma ve inceleme yapılmadan, davanın çözümünde etkili önemli deliller toplanıp değerlendirilmeden ve yeterli gerekçe yazılmadan karar verilmiş olduğundan, HMK'nın 353/1.a.6 maddesi uyarınca işin esası incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına dair aşağıdaki karar verilmiştir.
 
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK 353/1.a.6. maddesi uyarınca, İlk Derece Mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İzmir BAM 20. HD 2022/1488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828632800)
 
 Davacı vekili dava dilekçesinde özetle; olay tarihinde davalının ZMMS yapmış olduğu...Şti.'nin maliki olduğu, sürücü .... sevk ve idaresindeki ...Plakalı araç ile davacıya ait, ... sevk ve idaresindeki...plakalı aracın karıştığı maddi hasarlı trafik kazası meydana geldiğini, kazanın oluşumunda ...plakalı araç sürücüsünün asli kusurlu olduğunu,davalı şirketin ... plakalı aracın ZMMS tanzim etmesi nedeniyle dava konusu araçta meydana gelen hasardan police limiti ile sorumlu olduğunu, zararın tazmini için KTK 97. md gereğince davalıya başvurulmasına rağmen herhangi bir ödeme yapılmadığını, fazlaya ilişkin hakları saklı kalmak suretiyle 100-TL hasar bedeli temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini, tespit giderleri, yargılama giderleri ve avukatlık ücretinin karşı tarafa yükletilmesine karar verilmesini dava ve talep etmiştir.
 
@@ -126,6 +140,8 @@ Somut olayda; davalı ... tarafından zorunlu mali sorumluluk sigorta poliçesi 
 Davalı vekilinin İzmir 6. Asliye Ticaret Mahkemesi'nin 05/09/2019 tarihli 2018/493 Esas ve 2019/491 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814744400)
 
 Davalı ... vekili, davanın reddini istemiştir.
 
@@ -170,6 +186,8 @@ Denizli Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 25/02/2020 ta
 
 ## Ankara BAM 26. HD 2022/1457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778631800)
+
 Davacı vekili dava dilekçesinde; davacının sahibi olduğu araçta 24.11.2018 tarihinde meydana gelen kaza nedeniyle oluşan hasarın ... Sigorta A.Ş. tarafından karşılanmasının istendiğini belirterek, ekspertiz raporunda belirlenen 5.800,00 TL'nin davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde, arabuluculuğa başvuru yapılmadan dava açıldığını, davanın dava şartı yokluğundan reddine karar verilmesi gerektiğini belirterek davanın reddine karar verilmesini talep etmiştir.
@@ -206,6 +224,8 @@ Trafik kazaları esas niteliği itibariyle haksız eylemden sayılan hallerden o
 
 ## Bursa BAM 5. HD 2022/1301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816796200)
+
 Davacı vekili, davalı şirkete ait ... plakalı aracın Kurtköy Bakım İşletme Şefliği’ne bağlı Çamlıca Ücret Toplama İstasyonunda Çıkış 12 nolu HGS gişesine 12/11/2015 tarihinde çarpması sonucunda arka kameranın hasar gördüğünü, söz konusu kaza nedeniyle kameranın yenisi ile değiştirildiğini, KDV dahil 13.795,61 TL hasar bedelinin müvekkili PTT AŞ tarafından karşılandığını, gerek davalı şirkete gerekse aracın sigorta şirketi olan diğer davalıya borç bildiriminde bulunulduğunu ancak ödeme yapılmaması nedeniyle borçlular aleyhine Bursa 2. İcra Müdürlüğünün 2017/4317 Esas sayılı dosyası üzerinden icra takibi başlatıldığını, borçluların haksız ve mesnetsiz itirazları nedeniyle icra takibinin durduğunu ileri sürerek itirazın iptaline takibin devamına ve davalı borçluların icra inkar tazminatına mahkumiyetine karar verilmesini talep etmiştir.
 
 Davalı Akşa Nakliye Turizm... Ltd.
@@ -226,6 +246,8 @@ Dosya kapsamı uyarınca; davacının, gişelerde bulunan HGS kamerasına ... pl
 1-) Davalı Akşa Nak...Ltd.Şti. vekilinin ilk derece mahkemesinin yukarıda anılan kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/1208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815836000)
 
 30.03.2013 tarihli ve 28603 sayılı resmi gazetede yayımlanan “özürlülük ölçütü, sınıflandırması ve özürlülere verilecek sağlık kurulu raporları hakkındaki yönetmelik”e göre tespit edilmiş maluliyet (özür) oranının esas alınması gerekirken; karara dayanak bilirkişi raporunda çalışma gücü ve meslekte kazanma gücü kaybı oranı tespit işlemleri yönetmeliği hükümlerinden yararlanılarak tespit edilen maluliyet oranı baz alınarak hesaplama yapıldığı ve bu rapora göre hüküm kurulduğu, geçici iş göremezlik zararı trafik sigorta poliçesi teminat kapsamında olmamasın ve SGK'nın sorumlu olmasına rağmen, esas mahkemesinin bu zarardan müvekkili şirketi sorumlu tutmasının hatalı olduğu, mahkemenin kararında savunmalarına neden itibar etmediğine ilişkin herhangi bir gerekçe belirtilmediğinden kararın gerekçesiz ve denetime elverişsiz olduğu hususlarına ilişkindir. Davalı asil ...'nin istinaf başvuru sebepleri; davalı istinaf dilekçesinde herhangi bir sebep bildirmemiştir.İstinaf edenlerin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;
 Dava, trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik tazminatı ile manevi tazminat istemine ilişkindir. 13/05/2016 tarihinde ...'un sevk ve idaresinde bulunan ... plakalı aracın davalı ...'nin sevk ve yönetimindeki davalı sigorta şirketine ZMMS poliçesi ile sigortalı ... plakalı araçla çarpışması sonucu maddi hasarlı ve yaralamalı trafik kazası meydana geldiği, kazada ... plakalı araçta yolcu olarak bulunan davacı ...'un ATK 2. İhtisas Kurulunun 22/10/2018 tarihli raporda tespit edildiği üzere %6,0 oranında meslekte kazanma gücünden kaybetmiş sayılacak ve iyileşme süresi olay tarihinden itibaren 4 aya kadar uzayabilecek şekilde yaralandığı, olayda kusursuz olduğu iddiasıyla sürücü ve sigortacı aleyhine maddi ve manevi tazminat istemiyle bu davanın açıldığı anlaşılmıştır. Eldeki davada davalı ... tarafından verilen istinaf dilekçesinde, ilk derece mahkemesince yapılan yargılama ve verilen kararın içeriği ile ilgili herhangi bir istinaf sebebi gösterilmediği, istinaf isteminin gerekçelendirilmediği gibi her hangi bir açıklamada da bulunulmadığı anlaşılmıştır.

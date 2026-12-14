@@ -48,6 +48,8 @@ Davalı ... vekili ve davalı ... Sigorta A.Ş. vekilinin istinaf başvuruların
 
 ## Ankara BAM 26. HD 2026/841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209946500)
+
 Davacı vekili, 17.09.2014 tarihinde, davacının içerisinde yolcu olarak bulunduğu, davalı ... Sigorta Anonim Şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ... sevk ve idaresindeki ... plakalı araç ile davalı ... Sigorta Şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ... sevk ve idaresindeki ... plakalı aracın çarpışması sonucu meydana gelen trafik kazası neticesinde, davacının ağır şekilde yaralandığını, kazadan sonra düzenlenen kaza tespit tutanağında, iki araç sürücüsünün de kusurlu olduklarının belirtildiğini, dava açılmadan önce ...
 
 …
@@ -83,6 +85,8 @@ Dava, trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik tazmina
 Davalı ... vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 26. HD 2026/771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208384700)
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; olay tarihinde davalı ... Gıda Dağ.
 
@@ -123,6 +127,8 @@ gerektiğinin belirtildiği, mahkemece anılan delillerin değerlendirilmesiyle 
 
 ## Ankara BAM 35. HD 2026/743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207818300)
+
 Davacı vekili dava dilekçesinde; 17.06.2024 tarihinde, davalı sigorta şirketi tarafından ZMMS ile sigortalı, dava dışı sürücü ... sevk ve idaresindeki ... plaka sayılı araç ile seyir halindeyken direksiyon hakimiyetini kaybederek, müvekkili ...'ye çarparak yaralanmasına sebebiyet verdiğini, meydana gelen kazada ...'un asli ve tam kusurlu olduğunu, müvekkilinin kusuru bulunmadığını, dava açmadan önce davalıya başvuruda bulunulduğunu herhangi bir ödeme yapılmadığını, arabuluculuğa da başvurulduğunu anlaşma sağlanamadığını belirterek, müvekkili ...'nin ağır şekilde yaralanması, kalıcı iş göremezliğe maruz kalması sebebiyle şimdilik 1.000,00 TL maddi tazminatın ve tedavi süresince bakım ihtiyacı doğduğundan şimdilik 100,00-TL bakıcı gideri tazminatının kaza tarihinden itibaren değişen oranlarda AVANS faizi ile birlikte davalı Sigorta Şirketinden (teminat limiti ile sorumlu olmak üzere) tahsili ile müvekkil davacıya ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -141,6 +147,8 @@ Sosyal Güvenlik Kurumu tarafından, trafik kazaları sebebiyle üniversitelere 
 Asıl ve birleşen davada davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208265400)
 
 Davacı vekili, 17.05.2018 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı olup dava dışı ...'nın idaresindeki ... plakalı aracın, davacının idaresindeki ... plakalı motosiklete ve dava dışı ... idaresindeki ... plakalı araca çarpması neticesinde meydana gelen kazada davacı ...'ın ağır yaralandığı, geçici ve sürekli iş göremez hale geldiği, kaza tespit tutanağında ... plakalı araç sürücüsünün asli ve tam kusurlu olduğunun tespit edildiğini, meydana gelen zararlar için davalı sigorta şirketine başvuru yapıldığını ancak taraflarına ödeme yapılmadığını, davanın 6100 sayılı HMK'nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek fazlaya ilişkin hakların saklı kalmak kaydıyla sürekli iş göremezlik için 4.500,00 TL, geçici iş göremezlik için 500,00 TL olmak üzere toplam 5.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında toplam tazminat talebini 135.176,26 TL’ye artırmıştır.
 
@@ -161,6 +169,8 @@ Davalı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi karar�
 
 ## Kayseri BAM 3. HD 2026/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204408800)
+
 Davalı ... vekili cevap dilekçesinden özetle; davanın haksız ve mesnetsiz olduğunu, davalının yol üzerinde yanında tarla sahibi şahıs ile kendisine ait olmayan ancak kallanımında olan tır ile hareket halinde olduğunu, dönüş yapmak üzere sinyal verdiğini, kazaya karışan aracın hızını artırarak davalının şerit değiştirmesine engel olmaya çalıştığını ve kazaya sebebiyet verdiğini, yapılan ceza yargılamasında verilen kararın üst mahkemeye itiraz nedeniyle taşındığını, davalının kazanın oluşumunda kusurunun bulunmadığını, davacıların mululiyetlerinin gerçeği yansıtmadığını, ceza yargılamasında davacı ...'in kaza sebebiyle kendisinde bir yaralanma olmadığını beyan ettiğini, davacının aracında meydana gelen zararın karşılandığını, talep edilen tazminat taleplerinin fahiş olduğunu, davacıların iddia ettikleri zararların gerçeği yansıtmadığını belirterek bu nedenlerle davanın reddini talep ettiği görülmüştür.
 
 …
@@ -177,6 +187,8 @@ yer almamasına göre geçici iş göremezlik zararı, SGK tarafından karşıla
 1-)Davacılar ve davalılar vekillerinin istinaf başvurusunun KABULÜ ile, 6100 sayılı HMK'nın 353/1-a/6 maddesi gereğince Kayseri 2. Asliye Ticaret Mahkemesinin 2021/826 Esas, 2024/931 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206970900)
 
 Davacı vekili dava dilekçesinde özetle; 10.01.2015 tarihinde, davalı şirkete zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı aracın tek taraflı kaza yapması sonucu araçta yolcu olarak bulunan davacının yaralandığını ve malul kaldığını belirterek HMK’nın 107. maddesi uyarınca 29.500,00 TL sürekli iş göremezlik tazminatı, 300,00 TL geçici iş göremezlik tazminatı, 200,00 TL bakıcı gideri olmak üzere toplam 30.000,00 TL maddi tazminatın temerrüt tarihinden işleyecek avans faizi ile davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçe ile, geçici iş göremezlik tazminatı için 5.709,86 TL'ye, sürekli iş göremezlik tazminatı için 290.000,00 TL'ye, bakıcı gideri için 2.403,00 TL'ye yükseltmiştir.
 

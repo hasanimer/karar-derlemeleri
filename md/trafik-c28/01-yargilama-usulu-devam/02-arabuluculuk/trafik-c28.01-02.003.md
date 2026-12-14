@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204112200)
+
 Dava, yarala-malı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ ihtiyari arabuluculuk yoluna başvurularak arabuculuk son tutanağı (ihtiyari a
 Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2026/825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202977600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin sevk ve idaresinde bulunan ...plakalı araçla davalı ...tarafından sevk ve idare edilen ... plakalı aracın karıştığı trafik kazası sonucunda müvekkiline ait aracın ciddi bir hasar aldığını, bu kaza nedeniyle aracın bir ay kadar serviste kaldığını, bu süre boyunca kullanılamadığı ve başka bir araç kiralanmak durumunda kalındığını, tacir olan müvekkilinin işlerinde kullandığı bu aracı uzun süre kullanamadığı için ayrıca mağdur olduğunu ve kira parası ödeyerek zarara uğradığını, ayrıca müvekkiline ait araçta kaza sonrası ciddi bir değer kaybı bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla müvekkiline ait araçta meydana gelen değer kaybı ile aracın tamir süresince kullanılamaması nedeni ile yapılan masraflar için şimdilik toplam 32.869 TL’nin davalılardan alınmasına karar verilmesini talep ve dava etmiştir. Davalı ...
 
@@ -61,6 +65,8 @@ Davacı vekili, davalı ...vekili ve davalı ... A.Ş. vekili vekilinin istinaf 
 
 ## Ankara BAM 35. HD 2026/779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209151800)
+
 Davalı vekili cevap dilekçesinde; davacı tarafın eksiklikleri yerine getirmediğini, KTK'nın 97. maddesindeki başvuru şartı yerine getirilmeden dava yoluna gidildiğini, davanın dava şartı yokluğundan reddine karar verilmesi gerektiğini, 03.10.2022 tarihinde davacı ...'ün yaralanmasına neden olduğu iddia edilen trafik kazasının meydana gelmesindeki kusur oranının tespit edilmesi gerektiğini, kazaya neden olan aracın plakasının tespiti ile kaza tarihi itibariyle geçerli bir ZMMS poliçesinin bulunup bulunmadığı hususlarının araştırılması gerektiğini, davalının sorumluluğunun kaza tarihindeki poliçe limiti dahilinde Zorunlu Mali Mesuliyet Sigorta Poliçesi bulunmayan araç sürücüsünün kusur oranı ve gerçek zarar ile sınırlı olduğunu, yargılama öncesi alınan raporun değerlendirilmesinde, kazanın oluşumu ile ilgili varılan kanaatin kabulünün mümkün olmadığını, raporun hüküm kurmaya elverişli olmadığını, davacının maluliyete ilişkin iddialarının mahkemece belirlenecek bir sağlık kuruluşu tarafından düzenlenecek rapor ile ispat etmesi gerektiğini, kazaya neden olan aracın varlığı şüpheden uzak ve kesin bir biçimde ispat edilemediğinden temerrüt oluşmadığını bildirerek, davanın reddini talep
 etmiştir.
 
@@ -73,6 +79,8 @@ Dava, trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik talebi 
 Faiz başlangıcı yönünden, davacının, Güvence Hesabına eksik evrak ile müracaat etmiş olması nedeniyle müracaat tarihinde temerrütün gerçekleşmediğinin kabulü durumunda dahi arabuluculuk yoluna müracaatı ile tüm tazminat talepleri yönünden temerrüt koşulu oluştuğundan, arabuluculuk başvuru tarihi olan 05/10/2023 tarihinden itibaren davalının temerrüdünün oluştuğu kabul edilerek davanın esası hakkında karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması doğru görülmemiştir (Yargıtay 4. Hukuk Dairesi 2021/18933 E. - 2021/4438 K. "Alternatif başvuru yolu olan arabulucuya başvurulması ile davalının davaya konu edilen bakıcı gideri zararı bakımından temerrüde düştüğünün kabulü gerektiğinden,").
 
 ## Ankara BAM 26. HD 2026/778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208830900)
 
 Davacı vekili, 21.02.2019 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı aracın yapmış olduğu kazada araçta yolcu olarak bulunan davacının ağır şekilde yaralandığını, geçici iş göremezlik ve sürekli iş göremezlik zararlarının tazmini talebiyle belirsiz alacak davası olarak olarak açıldığını, davalı tarafça yapılan ödemeden sonra davacının maluliyetinin arttığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 500,00 TL geçici iş göremezlik tazminatı, 500,00 TL sürekli iş göremezlik tazminatının olay tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, 22.02.2021 tarihli dilekçe ile davalı tarafından davacıya ödeme yapıldığını ancak bu ödemenin ardından davacının maluliyetinin arttığını, davanın artan maluliyete ilişkin olduğunu, arabuluculuk anlaşmasının tarafı olmadıklarını belirtmiş, yargılama sırasında sürekli iş göremezlik tazminatı talebini 280.200,00 TL olarak ıslah etmiştir.
 
@@ -93,6 +101,8 @@ Dava konusu kaza da davacının yaralanması nedeniyle kazaya neden olan aracın
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2026/704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206608100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı vekili Av..... imzalı 21.07.2020 tarihli arabuluculuk anlaşma tutanağı içeriğinde, davalı sigorta şirketi tarafından davacı tarafa 11.11.2018 tarihli kaza ile ilgili olarak geçici iş göremezlik, sürekli iş göremezlik, tedavi, geçici-sürekli bakıcı gideri ve maddi tazminat alacakları kapsamında 133.400,00 TL maddi tazminatın 07.08.2020 tarihine kadar davacı vekilinin hesabına aktarılacağının ve belirtilen kalemler bakımından sigorta şirketinin ibra edildiğinin bildirildiği ve belge içeriğinde bu kaza ile ilgili başka alacağının kalmadığının belirtildiği, sigorta şirketince ödemenin yapıldığı, davacının eldeki davayı, “zararının ödenen miktardan fazla olduğu” iddiasıyla bakiye zarar için 22.05.2023 tarihinde açtığı, dava tarihi itibarıyla 2918 sayılı KTK’nın 111/2 maddesindeki iki yıllık hak düşürücü sürenin geçtiği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -150,6 +160,8 @@ Davalı ... Şirketi vekilinin tüm istinaf nedenleri yerinde görülmediğinden
 
 ## Kayseri BAM 3. HD 2026/609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202174600)
+
 Davalı ... A.Ş cevap dilekçesinde özetle: davacı tarafın dava şartı olan başvuru şartını yerine getirmediği için davanın usulden reddinin gerektiğini, Davacı tarafın 800,00-TL üzerinden açmış olduğu davada 4 ayrı talebi bulunduğunu ve bu talepleri açıklaması gerektiğini, öncelikle Adli Tıp Trafik İhtisas Daire Başkanlığından veya Karayolları Fen heyeti tarafından kusur raporu alınması gerektiği, davacının aracının hususi kullanıma uygun olduğu bir araç olması nedeni ile ticari faiz isteminin reddinin gerektiğini, hukuki dayanaktan yoksun davanın reddine, yargılama giderlerinin davacı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -165,6 +177,8 @@ Davacı vekili süresi içinde verdiği katılma yolu ile istinaf dilekçesinde 
 İlk derece mahkemesince yapılan yargılamada toplanan deliller ve alınan bilirkişi raporlarına göre davalı sürücü ...'ın %100 kusuru ile sebebiyet verdiği kaza nedeniyle davacının aracında oluşan maddi hasar nedeniyle hasar bedeli, değer kaybı, ikame araç bedeli ve manevi tazminat talebinde bulunulmuş, mahkemece yöntemine uygun hazırlanan bilirkişi raporları hükme esas alınmak suretiyle verilen kararda herhangi bir isabetsizlik olmadığı sonucuna varılmıştır. Davacı tarafça davadan önce davalı sigorta şirketi başvuruda bulunulduğu, arabuluculuğa gidildiği, arabulucuda anlaşamama üzerine işbu davanın açıldığı, davanın haksız fiilden kaynaklı olması nedeniyle alacağın tamamını haksız fiil tarihinden itibaren faiz uygulanmasının doğru olduğu görülmüş, bu nedenlerle tarafların istinaf taleplerinin esastan reddine karar verilmiştir.
 
 ## Ankara BAM 26. HD 2026/567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205051600)
 
 Davalı vekili cevap dilekçesinde, davacının avukat ile temsil edildiği bir arabuluculuk süreci sonunda imzalanan anlaşma tutanağının iptali için dava açmakta hukuki yararının bulunmadığını ve davanın bu nedenle dava şartı yokluğundan usulden reddi gerektiğini, İstanbul Bölge Adliye Mahkemesi'nin 2022/1021 E. sayılı kararına göre avukat yardımından yararlanan bir kişinin gabin iddiasında bulunamayacağını, ayrıca gabin ve hatanın aynı davada ileri sürülemeyeceğini, esasa ilişkin olarak ise davacının avukatının imzasını taşıyan usulüne uygun bir anlaşma belgesinin gabin veya hataya konu olmasının mümkün olmadığını, Yargıtay 4.
 
@@ -191,6 +205,8 @@ Zorunlu Mali Mesuliyet sigortasında davalı sigorta şirketinin, 2918 sayılı 
 Maddesi gereği davalı sigorta şirketine yaptığı başvuruda kaza tarihinde yürürlükte olan yönetmeliğe göre uygun kurumdan alınan maluliyet raporunun bulunmadığı, bu nedenle davalı sigorta şirketinin davadan önce temerrüde düşürülmediği anlaşılmakla davalı sigorta şirketi açısından hükmedilen tazminata arabuluculuk başvuru tarihinden itibaren faiz işletilmesine karar verilmesi gerekirken, yerel mahkemece hatalı olarak 26/01/2024 tarihinden itibaren faiz yürütülmesi hatalı olmuştur. (Y.4HD'nin 2022/4574-16962 E.K; aynı dairenin 2021/13141-2022/6709 E.K.)
 
 ## İstanbul BAM 40. HD 2026/446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203308900)
 
 Dava, makina kırılması sigortası poliçesinden kaynaklanan maddi tazminat istemine ilişkindir.
 

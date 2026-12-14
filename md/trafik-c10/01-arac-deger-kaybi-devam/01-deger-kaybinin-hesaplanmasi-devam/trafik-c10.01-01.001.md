@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137780900)
+
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -35,6 +37,8 @@ Bu kapsamda, sadece cenaze ve defin giderleri talep edilebilecek, mevlüt, yemek
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı - karşı davalılar ..., ..., ... vekili ile davalı- karşı davacılar ... ve Tasfiye Halinde ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142127900)
 
 Davacı vekili dava dilekçesinde; 09.10.2022 tarihinde davalı şirket nezdinde ZMMS poliçesi ile sigortalı aracın müvekkiline ait park halinde bulunan araca çarptığını, müvekkilinin aracında meydana gelen değer kaybı bedelinin tahsili için davalı şirkete başvuru yaptıklarını, ancak herhangi bir ödeme yapılmadığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL araç değer kaybının olay tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -53,6 +57,8 @@ Her ne kadar bilirkişi açısından ve mahkeme açısından bağlayıcı değil
 Davalının bu yönde itirazları gözetilerek, yeni bir bilirkişiden hasarın mahiyeti, onarım şekli nazara alınarak, kaza tarihi itibariyle araç onarılsa dahi araçta meydana getireceği değer kaybının, gerekçeli, denetime elverişli şekilde tespit edildiği rapor alınarak, sonucuna göre karar verilmesi gerekirken, davalının itirazına, davacının dahi değer kaybının 30.000,00 TL olduğuna yönelik sigortaya başvurusuna rağmen, denetime ve hüküm kurmaya elverişli olmayan rapor çerçevesinde karar verilmesi doğru görülmemiştir.
 
 ## Ankara BAM 26. HD 2025/447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135271400)
 
 Davacı vekili, 15.09.2020 tarihinde davalı sigorta şirketine sigortalı, davalı ... İlaç Sanayi ve Tic. AŞ'nin uzun süreli kiralayanı, dava dışı ...
 
@@ -90,6 +96,8 @@ Davalının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi gereğ
 
 ## İzmir BAM 11. HD 2025/441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127396000)
+
 Davalı ... vekili, araç değer kaybının sigorta sorumluluk kapsamı içerisinde karşılanması gerektiğini, diğer davalı ... Sigorta A.Ş.'nin dosyaya sunduğu davaya cevap dilekçesinde davacının değer kaybı talebinin karşılandığı ve davacı tarafa ödeme yapıldığının belirtildiği beyan ederek sorumluluk sigorta kapsamında kaldığından ...
 
 …
@@ -110,6 +118,8 @@ mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itira
 Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132203600)
 
 Dava, davacıya ait yabancı plakalı araçta oluşan hasar giderim bedeli ve değer kaybının karşı aracın zorunlu mali mesuliyet sigortacısı, işleten ve sürücüsünden tahsili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
 
@@ -215,6 +225,8 @@ Dava, trafik kazasından kaynaklanan araç hasarı nedeniyle değer kaybı ve ar
 Somut olayda, mahkemece hükme esas alınan bilirkişi raporunda davacıya ait aracın rapor tarihindeki (2021 yılı) emsal satış ilanları üzerinden hasarsız haldeki ikinci el piyasa rayiç değerinin tespit edildiği (286.000,00 TL) ve bu bedel üzerinden geriye doğru Yİ-ÜFE endeksleri kullanılarak kaza tarihindeki (2020 yılı) ikinci el piyasa rayiç değerinin 195.500,00 TL olarak hesaplanmış ise de, belirtilen şekilde yapılan hesaplama Yargıtay uygulamalarına uygun değildir. Bu nedenle, kaza tarihindeki emsal satışlar satışların araştırılması ve buna göre aracın kaza tarihindeki ikinci el piyasa rayiç değerinin belirlenmesi ve daha sonra aracın, yukarıda açıklanan şekilde tamir edilmiş şekli ile ikinci el piyasa rayiç değeri tespit edilerek araçta meydana gelen değer kaybının tereddüte neden olmayacak şekilde hesaplanması ve sonucuna göre karar verilmesi gerekirken yerleşik Yargıtay uygulamalarına uygun olmayan, bu haliyle hüküm kurmaya elverişli bulunmayan bilirkişi raporu hükme esas alınarak yazılı şekilde hüküm kurulması doğru görülmüştür.
 
 ## Sakarya BAM 3. HD 2025/157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109523400)
 
 Davacı vekili ıslah dilekçesinde, 30.499,80 TLaraç pert bedeli ve 17.048,78 TL ekspertiz masrafı olmak üzere toplam 47.448,58 TL'nin kaza itibaren işleyecek yasal faiziyle birlikte tahsilini talep etmiştir.
 

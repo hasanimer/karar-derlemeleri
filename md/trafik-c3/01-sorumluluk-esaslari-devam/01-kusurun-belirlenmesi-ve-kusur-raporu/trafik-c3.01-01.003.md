@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2025/724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151174300)
+
 Davacı vekili, 09.02.2018 tarihinde davalı ...'ün işleteni, davalı ... Sigorta AŞ'nin zorunlu mali sorumluluk sigortacısı olduğu, davalı ...'ün idaresindeki ... plakalı araç ile davacının idaresindeki motosiklete arkadan çarpması sonucu meydana gelen trafik kazasında davacının yaralandığını, kazanın meydana gelmesinde sürücünün tam kusurlu olduğunu, SBÜ Ankara Eğitim Araştırma Hastanesi sağlık kurulu raporu ile davacının %5 sürekli maluliyeti oluştuğunun tespit edildiğini, davalıların olay yerini terk ettiklerini polis takibi neticesinde tespit edilerek Ankara 10.
 
 …
@@ -43,6 +45,8 @@ Davacı vekili ile davalı sigorta şirketi vekilinin istinaf başvurusunun Huku
 
 ## İstanbul BAM 8. HD 2025/724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145537100)
+
 Ağır Ceza Mahkemesi'nin 2015/108 Esas sayılı dosyasından yapılan 16.06.2015 tarihli 1.duruşmada ...'ın vermiş olduğu ifadesinde "Hava da yeni aydınlanmak üzereydi." şeklindeki beyanından kazanın meydana geldiği sırada havanın aydınlanmadığı, henüz gece karanlığının tamamen sona ermediğinin açıkça beyan edildiği buna rağmen itiraza konu bilirkişi raporunda da ...'a %30 oranında kusur atfedilerek bu yönü ile ATK raporu ile örtüştüğü, davalı ...'ın ceza dosyasında verdiği savunmasında da olayda asli kusurlu kişinin kendisi olduğunu bildirdiği, itiraza konu kusur raporunda bu beyanlara itibar edilmemesinin usul ve yasaya aykırı olduğu, ilk derece mahkemesi tarafından verilen manevi tazminatın yetersiz olduğu ve ilk derece mahkemesi tarafından verilen kararın kaldırılması gerektiği hususlarına ilişkindir.Dava; trafik kazası neticesinde meydana gelen ölüm olayına dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.(1)Kaza tespit tutanağında, ... plakalı araç sürücüsü ...'nin;
 2918 sayılı KTK'nın 84.maddesinde yer alan diğer kusurlardan 59; yerleşim birimleri dışındaki karayolunda zorunlu haller dışında duraklamak ve park etmek, zorunlu hallerde gerekli tedbir ve önlemi almamak kuralını ihlal ettiği, otobüs sürücüsü ... ise aynı kanunun aynı madde olan diğer kusurlardan 47/D; trafik düzeni ve güvenliği ile ilgili yükümlülüklere uymadığı hususlarının belirtildiği, Denizli 1. Ağır Ceza Mahkemesi'nin 2015/108 Esas sayılı dosya için ATK Trafik İhtisas Dairesi tarafından hazırlanmış dosyada mevcut 12.10.2015 tarihli bilirkişi raporunda; davalı sürücü ...’ın tali kusurlu olduğu, maktül yaya ...'nın ise asli kusurlu olduğu, ...'nin ise kusursuz olduğu yönünde görüş açıklandığı, bu rapora dayanılarak verilen Denizli 1.
 
@@ -51,6 +55,8 @@ Ağır Ceza Mahkemesi'nin 2015/108 Esas sayılı dosyasından yapılan 16.06.201
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/İstanbul 15. Asliye Ticaret Mahkemesi'nin 30/05/2023 tarih ve 2014/1370 Esas - 2023/539 Karar sayılı kararına karşı davacılar vekilinin istinaf başvurusunun; yukarıda (1) no lu maddede açıklanan hususta HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2025/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141683400)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -76,6 +82,8 @@ Mahkemece" meydana gelen trafik kazası sebebiyle zarar meydana geldiği, alaca�
 1-......Mahkemesinin ......sayılı dosyasında verilen ......tarihli karara karşı davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151162200)
 
 Davacı vekili, 13.08.2019 tarihinde davalı ... Sigorta şirketinin zorunlu mali sorumluluk sigortacısı olduğu, ... idaresindeki ... plakalı LPG tankerinin İstanbul yolunu takiben Ankara ili yönünden çıkış istikametine göre dönüş yaptığı sırada sol ön kısımlarının Kahramankazan yönünden Ankara ili yönüne seyreden, davalı ... Sigorta AŞ'nin zorunlu mali sorumluluk sigortacısı olduğu, dava dışı ... idaresindeki ... plakalı otomobilin sol arka kısmına çarpması sonucu meydana gelen trafik kazasında ... plakalı araçta yolcu olarak bulunan davacının ağır şekilde yaralandığını ve tedavisinin devam ettiğini, davalı sigorta şirketlerine yapılan başvurunun 18.11.2019 tarihinde tebliğ edildiğini, ...
 
@@ -138,6 +146,8 @@ Davaya konu trafik kazasının oluşumunda, davalı şirketçe sigortalı olan a
 
 ## İstanbul BAM 9. HD 2025/699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140265100)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -172,6 +182,8 @@ itirazları bu nedenle yerinde değildir.
 1-...........Asliye Ticaret Mahkemesi'nin 25/09/2024 tarih, .....Karar sayılı kararına karşı davalı...vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149251200)
 
 Davacı vekili, 31.01.2021 tarihinde dava dışı ...’ın idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç ile davacının yolcu olarak bulunduğu ... plakalı kamyonetin çarpışması sonucunda meydana gelen kazada davacının yaralandığını, geçici ve kalıcı iş göremezlik oluştuğunu, bakıcı ihtiyacı doğduğunu, davacının yolcu konumunda olup kusuru bulunmadığını, davalı sigorta şirketine başvuru ve arabuluculuk aşamasından sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 9.800,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı ve 100,00 TL bakıcı gideri olmak üzere toplam 10.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 

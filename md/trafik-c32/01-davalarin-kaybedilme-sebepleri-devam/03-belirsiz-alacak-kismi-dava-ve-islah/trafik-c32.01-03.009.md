@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2025/529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137094800)
+
 Davacılar vekili 05.10.2022 tarihinde verdiği talep açıklama dilekçesinde; kazadan kaynaklı maddi tazminat talebinin (dava dilekçesi 500 TL) fazlaya ilişkin hakları saklı tutularak 250 TL tedavi gideri ile kaza nedeni ile oluşan maluliyetten kaynaklı çalışma gücünde azalma / efor kaybı yönünden 250 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile taraflarına verilmesini talep etmiştir. davacılar vekili 13.12.2022 tarihli duruşmada ise, 05.12.2022 tarihli dilekçelerinde taleplerinin sehven eksik açıklandığını beyan ederek 250,00.-TL tedavi gideri, 100,00.-TL geçici işgöremezlik tazminatı ve 150,00.-TL sürekli işgöremezlik tazminatı talep ettiklerini beyan etmiştir.
 
 Davalı vekili cevap dilekçesinde; davacı tarafından, dava öncesi müvekkili şirkete başvuru şartının yerine getirilmediğini, bu suretle müvekkili şirketin temerrüde düşmesi söz konusu olmayacağı gibi, henüz miktarı ve niteliği belirlenmemiş bir alacağa dair talep hakkının borcu muaccel hale getiremeyeceğini, başvuru şartının yerine getirilmiş kabul edilebilmesi için, zorunlu mali sorumluluk sigortası genel şartlarında belirtilen belgelerin tamamının sigorta şirketine ibraz edilmesi ve ödeme için öngörülen sürenin dolmuş olması gerektiğini, işbu davada da davacı tarafından kanunda belirtilen başvuru şartı yerine getirilemediğinden davacının davayı ikame hakkı bulunmadığını ve huzurdaki davanın öncelikle dava şartı yokluğundan usulden reddine karar verilmesi gerektiğini, ...plakalı aracın, müvekkili şirkete, 09.09.2020-2021 tarihleri arasında 104699229 numaralı KTK Zorunlu Mali Sorumluluk (Trafik) Sigorta Poliçesi ile sigortalı olduğunu ve davayı kabul anlamında olmamak kaydıyla, poliçelerinden dolayı sorumluluklarının, sigortalısının kusuru oranında olmak üzere, ölüm/sakatlık halinde her biri için ayrı ayrı azami 410.000,00 TL ile sınırlı olduğunu, manevi tazminatın poliçe teminatına
@@ -41,6 +43,8 @@ Dava trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 Açıklanan ilkeler ışığında somut olay incelenecek olursa, kaza 13/09/2020 tarihinde gerçekleşmiş, davaya konu trafik kazasında yaralanma meydana geldiğinden suç teşkil eden fiil kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 89. maddesi ve 66. maddesinde öngörülen 8 yıllık dava zamanaşımı süresi dikkate alındığında dava ve ıslah tarihinde zamanaşımı süresinin dolmadığı anlaşılmakla, zamanaşımına ilişkin istinaf sebeplerine itibar edilememiştir.
 
 ## İstanbul BAM 40. HD 2025/492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128724000)
 
 Hükme esas alınan bilirkişiler tarafından, Bakırköy 5'inci Sulh Hukuk Mahkemesinin 2018/41 Değişik İş sayılı dosyasında bulunan 27/2/2018 tarihli bilirkişi raporu ile Maddi Hasarlı Trafik Kazası Tespit Tutanağı içeriği ile 5684 sayılı Sigortacılık Kanunu'nun 22'nci maddesinin 17'nci fıkrası uyarınca maddi hasarla sonuçlanan trafik kazaları için kanıt niteliğini taşıyan sigorta ekspertiz raporu da incelenerek düzenlenen 20/8/2020 tarihli raporda, KDV dahil parça ve işçilik bedelinden, orijinal parça değişiminden dolayı kıymet kazanma tenzili ve hasarlı parçaların hurda değerinin mahsubundan sonra, zarar miktarı göre, davaya konu trafik kazası nedeniyle 15.800 TL tutarında zarara uğradığı saptanan davaya konu otomobilde oluşan değer kaybının ise 1.324 TL olduğu bildirilmiş; böylece, davacıya ait otomobilde oluşan hasarın onarım bedelinin, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişiler kurulu raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı sonucuna
 varılmıştır. Ancak, HMK'nin 107'nci maddesi kapsamında belirsiz alacak davası niteliğinde açılan eldeki davada, 25/11/2020 günü sunulan bedel belirleme dilekçesinde yer verilen talep sonucunun zamanaşımına uğramadığının anlaşılması karşısında, davanın kabulüne hükmolunması gerekirken, kısmen kabulüne karar verilmesinde isabet görülmemiştir. Öte yandan, davacı vekili dava dilekçesinde hükmolunacak tazminata olay tarihinden itibaren faiz uygulanmasını talep etmiş ise de, dosyaya eklenen hasar dosyası içeriğinde yer alan davacı vekilinin zararın giderilmesine ilişkin 30/3/2018 tarihli dilekçesinin davalı ...
@@ -67,6 +71,8 @@ Davacının davadan önce davalı sigorta şirketine KTK'nın 97. maddesi gereğ
 
 ## İstanbul BAM 9. HD 2025/358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128115300)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -82,6 +88,8 @@ Dairemizce SGK'ya yazı yazılmış olup gelen cevaba göre herhangi bir müraca
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129255000)
 
 Davacı vekili dava dilekçesinde özetle; 04.08.2013 tarihinde meydana gelen trafik kazasında ...'ün sevk ve idaresindeki davalı ... Sigorta AŞ tarafından zorunlu mali mesuliyet sigortası kapsamında rizokosu üstlenilmiş olan ... plakalı araç ile seyir halinde iken kavşakta sola dönmeye çalıştığı esnada ...'ın sevk ve idaresindeki motosiklete çarpması neticesinde çift taraflı, maddi hasarlı ve yaralamalı trafik kazası meydana geldiğini, kaza sonucu sürücü ...'ın yaralandığını, kaza sonrası 13.02.2020 tarihinde alınan adli tıp kurul raporunda %48 engellilik oranı olduğunun tespit edildiğini, davacı ...'ın bedensel zarara uğraması nedeniyle, 6100 sayılı Yasa'nın 107.
 
@@ -104,6 +112,8 @@ Dava, trafik kazasından kaynaklanan yaralanma nedeniyle daimi işgöremezlik ta
 Somut olayda, davaya konu trafik kazasının 04.08.2013 tarihinde gerçekleştiği, kazada davacının yaralandığı anlaşılmıştır. Bu durumda, eldeki davada uygulanması gereken zamanaşımı süresi, kaza tarihinde yürürlükte bulunan 5237 Sayılı TCK'nın 89/4. ve 66/1-e maddelerine göre 8 yıl olduğu, davanın 8 yıllık zamanaşımı süresi dolmadan 02.08.2021 tarihinde açıldığı, davanın HMK’nın 107. Maddesi uyarınca belirsiz alacak davası olarak açıldığı da gözetildiğinde alacağın tamamı yönünden dava tarihinde zamanaşımı süresi kesildiğinden talep artırım dilekçesi ile artırılan kısım yönünden de zamanaşımı definde bulunulamayacağından davalı vekilinin zamanaşımına yönelik istinaf itirazının reddi gerekmiştir.
 
 ## Ankara BAM 35. HD 2025/267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127662400)
 
 Davacı vekili dava dilekçesinde; 29/10/2012 tarihinde davacının, davalı şirkete ZMMS poliçesi ile sigortalı olup sürücü ...'in sevk ve idaresindeki araçta yolcu olduğu sırada meydana gelen kazada yaralandığını ve malul kaldığını, davalı şirket sigortalısı araç sürücüsü ...'in davacının babası olduğunu, davalı tarafın davacıya kısmi bir ödeme yaptığını, ancak gerçek zararın karşılanmadığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 800,00 TL sürekli işgöremezlik tazminatı, 100,00 TL geçici işgöremezlik tazminatı, 100,00 TL bakıcı gideri tazminatı olmak üzere toplam 1.000,00 TL tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini 172.899,36 TL olarak artırmıştır.
 
@@ -159,6 +169,8 @@ Davalı ...
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/65 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116994600)
 
 Dava, maddi hasarlı trafik kazası nedeniyle kasko poliçesine dayalı olarak maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

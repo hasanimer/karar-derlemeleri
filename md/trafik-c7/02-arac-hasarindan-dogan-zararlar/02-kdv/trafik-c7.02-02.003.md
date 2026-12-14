@@ -39,6 +39,8 @@ hesaplandığı, yapılan onarımların hasar fotoğrafları ile uyumlu olduğu,
 
 ## Kayseri BAM 6. HD 2026/1005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206859400)
+
 Stopaj - 1.491,67TL. kdv tevk.), 1.284,16 TL. faiz, 3.265,00TL yargılama gideri olmak üzere toplam 38.974,16TL. (Stopaj ve kdv tev. Dahil 43.449,16TL.) ödeme yapılmış olduğunu, (STK Uyuşmazlık Hakem Kararı 25/06/2024 2024/282644E. 25/09/2024 2024/458745 K.) davacı şirket tarafından yukarıda belirtilen tarihlerde 200.000,00TL+100.000,00TL+43.449,16 TL olmak üzere toplamda 343.449,16 TL. hasar tazminatı ödenmiş olup, araç sürücüsünün olaydaki kusurunun %100 olması ve olay yerinin terk edilmesi sebebiyle sigortalıya rücu edilmesi zorunluluğu doğmuş, davacı şirket tarafından Kayseri Genel İcra Müdürlüğünün ... E. Sayılı dosyası ile sigortalı aleyhine 18/03/2025 tarihinde ilamsız icra takibine geçilmiş olduğunu, hasar gören araç sahiplerinin ihbarı üzerine emniyet ekiplerince yapılan inceleme sonucu çarpıp kaçan aracın, davacı şirketçe trafik sigortası yapılmış olan ... plakalı araç olduğu, aracın davalı kiralama şirketine ait olduğu ve kiralayan şahsın ... adlı şahıs olduğunun tespit edildiğini, Kayseri Cumhuriyet Başsavcılığı 2024/4164 Sayılı İhbar E. 2024/5114 İhbar K.sayılı dosyası kapsamında yer alan ... tarihli "Görüntü Çözümleme Tutanağı"nda ...
 Tramvay Durağına ait kamera görüntülerinin incelendiği ve saat 06:37'de sigortalı aracın hızla gelerek park halindeki araçlara çarptığı tespit edilmiştir.
 
@@ -72,6 +74,8 @@ Hükme esas alınan hasar raporunda araçta meydana gelen onarım masraflarını
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2026/920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203004000)
 
 Davalı vekili cevap dilekçesinde özetle; aracın 15.07.2008 tarihinde satın alındığını, garantisinin 15.07.2010 tarihinde sona erdiğini, taleplerin zaman aşımına uğradığını, araçta servis kusurundan kaynaklanan ayıp olmadığı, aracın 07.10.2020 olay günü 12 yaşında olduğu, iddiaya göre 03.03.2020 tarihinde 224.190 km'de yapılan işlemler sonrası araçta farklı arızaların meydana geldiği ve 07.10.2020 tarihinde 244.767 km'de dava konusu durumun olduğu, iddialar kapsamına konu dönemdeki servis girişlerinin aşağıda olduğu; 03.03.2020 (111286) tarihinde, “fren pedalında şişme oluyor kontrol onarım” şikayeti ile servise geldiği; yapılan kontrollerde vakum pompasının kırılarak eksantrik ve iticilerine zarar verdiğinin tespit edildiği ve üretici talimatları gereği onarım yapıldığı,21.04.2020 (1£16053) tarihinde, “araç ile tam gaz yapıldığında kesiklik ve titreme yapıyor, 140 km'den sonra km ibresi yükselmiyor, mazot kokusu geliyor” şikayetleri ile servise geldiği; yapılan kontrollerde ve arıza sorgusunda “PO101:
 Hava kütle ölçer 1 tutarsız sinyal” tespitine istinaden hava akış metrenin değiştirildiği, 20.05.2020 (...) tarihinde, “aracın V kayışı kopmuş, yakıt kaçakları var” şikayetleri ile servise geldiği; yağ geri dönüş borusunun değiştirildiğini, 24.08.2020 (...) tarihinde, “fren balata ikazı yanıyor” şikayetle balataları ve ön fren diskinin değiştirildiğini, 25.09.2020 (1£40942) tarihinde, “fren balata ikazı yanıyor” şikayetleri ile servise geldiği; arka fren balataları ve arka fren diskinin değiştirildiğini, 07.10.2020 (1£43125) tarihinde, “araç çalışmıyor” şikayeti ile servise geldiğini; yapılan kontrollerde tahrik zincirinin kırıldığının tespit edildiğini, aracın birbirinden farklı ve bağımsız nedenlerden ötürü servis girişlerinin olduğunu, ön fren bilirkişi raporundaki aracın maruz kalacağı deformasyonların yetkili servis tarafından hesaplanmadığını, bakım işlemlerinde gereğinin yapılmamış olduğu tespitlerinin bilimsel olmadığını, üretici tarafından tanımlanan periyodik bakım işlemlerinde ilgili zincirin kontrol edilmesi ya da periyodik olarak değiştirilmesi gerektiği ile ilgili olmadığını, 24.02.2020 — 06.08.2020 tarihleri arasındaki servis işlemlerinin onarımlar davacının da onay
@@ -129,6 +133,8 @@ Davacı vekilinin ve davalı vekilinin istinaf başvurularının HMK'nın 353(1)
 
 ## İzmir BAM 11. HD 2026/588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203257900)
+
 Davacı vekili, mahkemece hükme esas alınan raporun aksine davacı aracının yapılan tespitteki gibi hasara uğradığı, bilirkişi tarafından değer kaybına yönelik hesaplamada ufak bir miktar düşük hesaplama yapılmış ise de bu değerlendirmeye esasen katınıldığı, davacı zararının Almanya şartlarına göre tespitinin yerinde bir talep olduğu gibi ekspertiz incelemesini yapan firmanın Almanya ülkesinde faaliyet gösteren ve bu şekilde inceleme ve araştırmaya yetkili yeminli bilirkişiler olduğu, bilirkişinin değerlendirmesinin aksine Almanya şartlarında genellikle orjinal ile değiştirilmesi gerektiği, bu sebeple talebin tam kabulü gerekirken aksi yönde değerlendirmenin yerinde olmadığı hususlarını istinaf nedenleri olarak ileri sürmekle kararın kaldırılmasını istemiştir.
 
 …
@@ -149,6 +155,8 @@ Davacı vekili ile davalı ... vekilinin istinaf başvurusunun Hukuk Muhakemeler
 
 ## İstanbul BAM 8. HD 2026/519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204167600)
+
 Davacı vekili dava dilekçesinde özetle; 21/03/2017 tarihinde, davalı sigorta şirketi nezdinde Zorunlu Mali Mesuliyet Sigortalı Poliçesi ile sigortalı ... plakalı araç ile ... plakalı aracın çarpışması sonucu meydana gelen trafik kazasında, ... plakalı araca takılı davacı şirkete ait LED'li akülü trafik emniyet ve ikaz römorkunun hasara uğradığını, ... plakalı araç sürücüsünün kusurlu olduğunu belirte -rek, fazlaya dair dava ve talep hakkı saklı kalmak kaydıyla (belirsiz alacak) 1.000,00-TL tazminatın 21/03/2017 tarihinden itibaren işleyecek ticari faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -161,6 +169,8 @@ A.Ş.” adına “Ürün Kodu: ... olan ......” 2 adet araç için hazırlanm
 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu ... Asliye Ticaret Mahkemesi'nin ../01/2023 tarih, 2019/.. Esas, 2023/..Karar sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca kaldırılmasına …
 
 ## İzmir BAM 11. HD 2026/491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200526900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalı sigorta şirketi nezdinde sigortalı ....plakalı araç sürücüsünün yeterli takip mesafesini korumamış olması sebebiyle davacıya ait ... plakalı otomobile arkadan çarptığını, bu nedenle %100 kusurlu olduğunu, davacıya ait araçta meydana gelen hasarın 50.000 TL, aracın pert olması nedeniyle değer kaybı olmadığının tespit edildiği, davalı sigorta tarafından davacıya 17.250,00 TL ödeme yapılması nedeniyle bakiye hasar kaybının 32.500,00 TL olduğu, kazanın poliçe süresi içerisinde gerçekleştiği, zarar miktarının bakiye poliçe limiti dahilinde kaldığı, davalı sigorta şirketinin poliçe kapsamında doğan hasar ve değer kaybı zararından sorumlu olduğu, davacının faiz başlangıç tarihinin dava tarihinden itibaren başlatılması talebinin bulunduğundan davanın kısmen kabulüne, zarar veren aracın ticari nitelikte bulunmaması nedeniyle alacağın yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 
@@ -181,6 +191,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 9. HD 2026/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197237300)
+
 30/03/2015 tarihli trafik kazasında plakası tespit edilemeyen aracın sürücüsünün %100 oranında asli ve tam kusurlu olduğu, davalı şirkete sigortalı ... plakalı aracın sürücüsü ... ve davacı şirkete sigortalı ... plakalı aracın sürücüsü ...'nun kusursuz oldukları, ayrıca dava dışı ... plakalı aracın sürücüsü ...'nın kusursuz olduğu belirtilmiştir.Taraf vekillerinin bilirkişi raporuna itiraz etmeleri ve dosyaya kazaya ilişkin renkli fotoğrafların sunulması üzerine aynı bilirkişiden alınan 15/02/2021 tarihli ek raporda; 30/03/2015 tarihli trafik kazasında, davalı şirkete sigortalı ... plakalı aracın sürücüsü ...'ın % 100 oranında kusurlu olduğu, davacı şirkete sigortalı ... plakalı aracın sürücü ...'nun kusursuz olduğu, dava dışı .....plakalı aracın sürücüsü ...'nın kusursuz olduğu bildirilmiştir.Mahkemece aynı bilirkişiden alınan kusura ilişkin kök ve ek rapordaki çelişkiler giderilmeksizin ek raporun hükme esas alınarak karar verilmesi doğru olmamıştır. Davalı vekilinin bu hususa ilişkin istinaf talebi yerindedir.... icra inkar tazminatı talebinin reddine karar verilmesi gerekirken kabulüne karar verilmiş olması doğru olmamıştır.
 Davacı tarafından yansıtma fatura düzenlenerek KDV dahil ödeme yapıldığı anlaşıldığından zarar hesabına KDV dahil edilmemiş olması; Davacı ile dava dışı sigortalı arasında düzenlenen Genişletilmiş Kasko Sigorta Poliçesinde bulunan Kıymet Kazanma Klozu ile "Genel şartların B.3.3.1.3 maddesi hilafına kısmi hasar halinde kıymet kazanma tenzili uygulanmayacaktır." düzenlemesi kabul edildiğinden tazminattan kıymet kazanma indirimi yapılması da doğru olmamıştır." gerekçesiyle kararın kaldırılmasına karar verilmiştir.
 
@@ -192,6 +204,8 @@ Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delill
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2026/380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195915800)
 
 Davalı Zurıch Sigorta A.Ş.vekili cevap dilekçesinde; Davacının davayı belirsiz alacak davası olarak açtığını, uyuşmazlığa konu taleplerin belirsiz alacak davası olarak ileri sürülmesinin mümkün olmadığını, araçta meydana gelen değer kaybının davacılar tarafından tespit edilememesinin mümkün olmadığını, davanın usulden reddinin gerektiğini, müvekkil şirketin, sigortalısının kusuru oranında ve poliçe teminat limitiyle sınırlı olacak şekilde sorumlu olduğunu, kaza sebebiyle müvekkili şirkete yapılan başvuru neticesinde dava konusu araç için davacıya 05/10/2023 tarihinde 30.000 TL hasar bedelinin ödenerek poliçe kapsamında üzerine düşen yükümlülüklerini teminat limiti ile sınırlı olacak şekilde yerine getirdiğini belirterek davanın reddine karar verilmesini talep etmiştir.
 

@@ -51,6 +51,8 @@ Davalı ... Sigorta A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf ba�
 
 ## İstanbul BAM 9. HD 2024/418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013919000)
+
 Mahkemece kusur ve hasara ilişkin aldırılan 28/04/2020 tarihli bilirkişi kök ve ek raporunda hasar değerlendirilmesinin eksper raporundaki değerlendirme doğrultusunda yapıldığı, aldırılan 01/02/2021 tarihli bilirkişi raporunda ise hasar bedeline uygulanan %66 iskonto tartışılarak hesaplama yapıladığı görülmektedir. İki rapor arasında iskonto yönünden fark olduğu hasar miktarlarının aynı olduğu görülmekle raporlar arasında çelişki bulunmadığı nedenle bu yöne ilişkin istinaf başvurusu yerinde değildir. 2918 sayılı KTK’nin “sorumluluğa ilişkin anlaşmalar” başlığını taşıyan 111. maddesi gereği, “Karayolları Trafik Kanunu ile öngörülen hukuki sorumluluğu kaldıran veya daraltan anlaşmalar geçersizdir. Tazminat miktarlarına ilişkin olup da, yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten başlayarak iki yıl içinde iptal edilebilir”. Bu madde hükmü gereğince, tazminat miktarlarına ilişkin olup da yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten itibaren 2 yıl içinde iptal edilebilirler.
 Somut uyuşmazlıkta ödemeye ilişkin ibraname bulunmadığı yalnızca dekont ibraz edildiğinden KTK 111. maddeye dayalı istinaf itirazları yerinde değildir. 6100 sayılı HMK’nın kısmi davayı düzenleyen 109. maddesine göre, talep konusunun niteliği itibarıyla bölünebilir olduğu durumlarda, sadece bir kısmı da dava yoluyla ileri sürülebilir. Davacı vekili dava dilekçesinde fazlaya ilişkin haklarını saklı tutarak davasını kısmi dava olarak açmıştır. Davalı vekilnin belirsiz alacak davasına yönelik istinafları yerinde değildir. Dava konusu maddi hasara ilişkin olduğu ancak kaza tespit tutanağına göre kazanın aynı zamanda yaralamalı kaza olduğundan KTK 109 maddesi ve uzamış ceza zamanaşımı geçerli olduğundan, dava kısmi dava olarak açılmış olsa da, kaza tarihi ola 05/03/2019 tarihi ile 17/03/2021 ıslah tarihinde 8 yıllık ceza zamanaşımı dolmadığı anlaşılmaktadır. Mahkemenin gerekçesinde zaman aşımı defini değerlendirmemesi doğru olmamış ise de sonuç itibariyle ıslah zaman aşımının dolmamış olması nedeniyle davalı vekilinin bu yönden itirazı yerinde değildir.
 
@@ -62,6 +64,8 @@ Somut uyuşmazlıkta, ... plakalı aracın davacı sigorta şirketi tarafından 
 A- Davalı vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019163200)
 
 Davacılar vekili 13/09/2017 tarihli ıslah dilekçesi ile; ... için maddi tazminat talebini 51.091,62-TL, davacı ... için 32.746,15-TL, davacı ... için 1.361,52-TL'ye yükseltilmesini talep etmiş, dava dilekçesinde talep edilen 6.500,00-TL ve ıslah ile artırılan 80.699,29-TL'nin kaza tarihinden itibaren her artışı kapsayacak ticari temerrüt faizi ile mahkeme masrafı ve avukatlık ücreti ile birlikte davalılardan müştereken ve müteselsilen sigorta şirketleri yönünden poliçe limitini aşmamak kaydıyla tahsiline karar verilmesini talep etmiştir.
 
@@ -83,6 +87,8 @@ Bu kapsamda davacının dava dilekçesinde açık olmayan bu husus HMK'nın 31. 
 Davacılar vekilinin istinaf başvurusunun KABULÜ ile Ankara 1. Asliye Ticaret Mahkemesi tarafından verilen 06/06/2022 tarihli 2021/605 Esas 2022/417 Karar sayılı kararın, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009364200)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -110,6 +116,8 @@ Bu durumda, davalı sigorta şirketi vekilinin tazminat miktarına yönelik isti
 
 ## Ankara BAM 35. HD 2024/359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019114200)
+
 Davacı vekili dava dilekçesinde; 03.06.2015 tarihinde davacı müvekkili ...’ın içerisinde yolcu olarak bulunduğu, davalı tarafından İMMS ile sigortalı aracın sürücüsünün direksiyon hakimiyetini kaybetmesi sonucunda meydana gelen trafik kazasında davacının ağır şekilde yaralandığını, sürekli bakım ihtiyacı doğduğunu, trafik kazasının oluşumunda müvekkilinin herhangi bir kusuru bulunmadığını, işbu davanın ikame edilmesinden önce Zorunlu Mali Sorumluluk Sigortacısı olan ... Sigorta A.Ş.'ye karşı maddi tazminat talebiyle Oltu Asliye Hukuk Mahkemesi'nin 2016/634 Esas sayılı dosyası ile dava açıldığını, akabinde ...
 
 …
@@ -133,6 +141,8 @@ Dava, trafik kazasından kaynaklanan bakıcı gideri nedeniyle, ZMMS limiti üze
 
 ## İstanbul BAM 40. HD 2024/355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019040100)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -143,6 +153,8 @@ Kabule göre de; davacı vekili dava dilekçesinde vefat eden davacıların dest
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekili ve davalı ... vekili ile davalı ... Limited Şirketi vekilinin istinaf başvurularının ayrı ayrı kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2024/326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011495900)
 
 Dava, maddi hasarlı trafik kazası nedeniyle değer kaybı ile ikame araç bedeli için tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -161,6 +173,8 @@ Dosya kapsamına göre Mahkemece açıklanan gerekçe ile hükme esas bilirkişi
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekili ve davalılar .. ile ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042882400)
 
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Asıl dava, trafik kazasından kaynaklanan ölüm nedeniyle Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası kapsamında tazminat; birleşen dava ise Zorunlu Karayolu Taşımacılık Sigortası teminat limitini aşan kısmın sıralı sorumluluk gereği, ZMSS sigortacısından tahsili istemlidir. Davalı vekilinin istinaf başvurusunun incelenmesinde; 1-HMK'nin 341/2. maddesine göre miktar veya değeri üçbin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. HMK'nin 341/4. maddesine göre ise alacağın tamamının dava edilmiş olması durumunda, kararda asıl talebinin kabul edilmeyen bölümü üç bin Türk Lirasını geçmeyen taraf, istinaf yoluna başvuramaz. Ayrıca HMK'nin ek 1. maddesinin 1. fıkrasında;
 "HMK'nin 341. maddesindeki parasal sınırın her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 04/01/1961 tarihli ve 213 sayılı Vergi Usul Kanunu'nun mükerrer 298. maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz." hükmünün yanı sıra, aynı maddenin 2. fıkrasında; "HMK'nin 341. maddesindeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktarın esas alınacağı" düzenlenmiş bulunmaktadır.Yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2023 yılı için HMK'nin 341/2. maddesindeki kesinlik sınırı 17.830 TL'dir. Bu bağlamda ihtiyari dava arkadaşı konumundaki davacı ... için hükmedilen 6.487,22 TL ve davacı ... için hükmedilen 6.487,22 TL bakımından karar kesin nitelikte olduğundan davacı vekilinin İlk Derece Mahkemesince bu davacılar yönünden verilen karara karşı davalının istinaf başvurusunda bulunma olanağı yoktur. 2-Davacı ... yönünden;

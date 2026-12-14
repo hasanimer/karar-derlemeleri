@@ -40,6 +40,8 @@ gerekmiştir.
 
 ## İstanbul BAM 8. HD 2025/302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121372200)
+
 Dosyada aldırılan kusura ilişkin bilirkişi raporunda davacıya atfedilen kusur oranını kabul etmedikleri, kaza sonrası düzenlenen kaza tespit tutanağında davacıya kusur atfedilmediği, davalı sürücü ...nun tam ve asli kusurlu olduğu, davanın belirsiz alacak davası olarak açıldığı ancak Mahkemece dava türünün kısmi dava olarak kabul edilerek taraflarınca sunulan ikinci artırım dilekçesinin kabul edilmemesinin hukuka aykırı olduğu hususlarına ilişkindir. Davalı ... vekilinin istinaf nedenleri; tescilsiz ve hurdaya ayrılmış aracın zorunlu mali mesuliyet sigortası yaptırma zorunluluğu olmadığı için müvekkili kurumun sorumluluğu bulunmadığı, Mahkemece aracın motosiklet mi motorlu bisiklet mi olduğunun araştırılmadığı, kazaya sebep veren aracın motorlu bisiklet olduğunun anlaşılması halinde KTK md.
 103 gereğince ...nın sorumluluğunun olmadığı, maluliyet tespiti yapılırken Erişkinler için Engelllilik değerlendirmesi Hakkında Yçnetmeliğe göre yapılması gerektiği eski yönetmeliğe göre rapor hazırlanmasının hukuka aykırı olduğu, davacının sakatlılığının sürekli olduğunun tespit edilmediği, bu halde sürekli sakatlık tazminatının talep edilemeyeceği, davalı kurumun geçici iş göremezlik tazminatından sorumluluğunun bulunmadığı, davacının ev hanımı olduğu ve geçici iş göremezlik tazminatı talep edemeyeceği, SGK tarafından ödeme yapılıp yapılmadığının araştırılmadığı var ise bu ödemenin tazminattan düşülmesi gerekitği, aktüer raporunda hatalı olarak TRH 2010 yaşam tablosu ve progressif rant yönteminin kullanıldığı, hesaplama yapılırken teknik faiz uygulanması gerektiği hususlarına ilişkindir. Dava, trafik kazası sonucu oluşan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
 2918 sayılı Karayolları Trafik Kanunu'nun 21/1. maddesinde "tescil edilen araçlar, tescil belgesi ve tescil plakası alınmadan karayollarına çıkarılamaz" düzenlemesine; aynı Kanun'un 23/2. maddesinde ise "araç tescil belgesini araçta bulundurmayan veya tescil plakasını monte edilmesi gereken yerin dışında farklı bir yere takan sürücülere 92 Türk Lirası idari para cezası verilir.
@@ -51,6 +53,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Davalı vekilinin istinaf başvuru
 
 ## İstanbul BAM 40. HD 2025/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160843200)
+
 Bu bağlamda, karayolu dışındaki alanlardan kamuya açık olanlar ile park, bahçe, park yeri, garaj, yolcu ve eşya terminali, servis ve akaryakıt istasyonlarında karayolu taşıt trafiği için faydalanılan yerler ile erişme kontrollü karayolunda ve para ödenerek yararlanılan karayollarının kamuya açık kesimlerinde ve belirli bir karayolunun bağlantısını sağlayan deniz, göl ve akarsular üzerinde kamu hizmeti gören araçların, karayolu araçlarına ayrılan kısımlarında da, bu Kanun hükümlerinin uygulanacağı; bu haliyle, toplu trafiğin bulunduğu yerler ile karayoluyla bağlantısı olan yerlerin de bu kapsama alındığı belirtilmiştir. Anılan yasal düzenlemeler gereğince kamunun yararlandığı tüm yollar karayolu tanımı içindedir. Bu açıdan karayolunda taşıt trafiğine kamu yönetimince izin verilip verilmemesi önemli olmayıp fiilen bu amaçla kullanılması yeterlidir. Yine karayolu zemininin asfalt, beton, taş veya toprak olması arasında herhangi bir fark bulunmamaktadır. Bu açıdan köy, orman, dağ, tarla ve yayla yolları da karayoludur.
 (Yargıtay 17.HD, 21.12.2020 T, 2020/174 E, 2020/8794 K, 16.12.2020 T, 2019/6624 E, 2020/8529 K bu yöndedir.) KTK'nin uygulanması için kazanın mutlaka karayolunda meydana gelmesi gerekmeyip karayolu ile bağlantısı olan, bir alanda meydana gelmesi halinde de karayolunda meydana gelmiş gibi kabul edilmektedir. (HGK'nin 28.09.2011 tarihli, 2011/17-499-2011/557 sayılı kararı da bu yöndedir.) Somut olayda kaza yerinin bir şekilde karayolu ile bağlantısı bulunmaktadır. Bu nedenle davaya konu trafik kazasının meydana geldiği yerin KTK'nin 2. maddesi gereğince karayolu sayılan yerlerden olduğu yönündeki kabul yerindedir. Yargıtay 17. (kapatılan) ve 4. Hukuk Dairelerinin Anayasa Mahkemesi'nin 17/07/2020 tarih ve 2019/40 (E) - 2020/40 (K) sayılı kararı sonrasında vermiş olduğu güncel kararları gereğince tazminat hesaplarında bakiye ömrün belirlenmesinde TRH 2010 tablosu uygulanacak, bilinmeyen (işleyecek) devre bakımından da "progresif rant" formülü kullanılarak tazminatın hesaplanması gerekecektir (Yargıtay 4. Hukuk Dairesinin 2022/6135 E. ve 2022/10604 K., 2021/16078 E. ve 2022/10550 K., 2021/13398 E. ve 2022/10498 K.,Yargıtay 17.
 
@@ -61,6 +65,8 @@ Hukuk Dairesinin 2020/2598 E. ve 2021/34 K., 2019/3713 E. ve 2020/2420 K. sayıl
 B-Davacılar vekilinin istinaf başvurusunun kabulü ile, Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Sakarya BAM 3. HD 2025/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113921800)
 
 Davalı vekili cevap dilekçesinde; davanın yetkisiz mahkemede açıldığını, davacılara 20.06.2018 tarihinde 42.387,00 TL ödeme yapıldığını, davacılar ... ve ...'in destekten yoksunluk tazminatı talep etme hakları bulunmadığını, bilirkişi raporları alınması gerektiğini belirterek haksız davanın reddini talep etmiştir.
 

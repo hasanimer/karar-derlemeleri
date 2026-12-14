@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/1784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955438500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -34,6 +36,8 @@ Asliye Hukuk Mahkemesinin 2011/826 Esas - 2016/177 Karar sayılı dosyasında da
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta Şirketi vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979473200)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
@@ -50,6 +54,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... AŞ vekilinin
 
 ## Ankara BAM 35. HD 2023/1490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973991700)
+
 Davacı vekili ıslah dilekçesi ile, davadaki taleplerini toplam 228.194,34-TL'ye yükselterek, davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 Davalı ...
@@ -63,6 +69,8 @@ Davalı ...
 
 ## İstanbul BAM 8. HD 2023/1402 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932432100)
+
 Dava; trafik kazası nedeniyle meydana gelen bedensel zarara dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.
 
 …
@@ -73,6 +81,8 @@ SGK'nın 6111 sayılı yasa ile değiştirilen 2918 sayılı yasanın 98. maddes
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı SGK vekili ve davalı ... San Tic Ve Paz Ltd Şti vekili tarafından yapılan istinaf başvurularının HMK.m.353/1-b/1 hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/1305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964222700)
 
 Dava, davacı sigorta şirketinin, sigortalısına ödediği tedavi gideri, iş göremezlik ödeneği ve diğer giderlerin, zarardan sorumlu olduğunu ileri sürdüğü davalılardan, rücuen tazmini istemine ilişkindir.
 
@@ -89,6 +99,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sanayi ve Tica
 
 ## İstanbul BAM 40. HD 2023/1185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933707600)
+
 ATK 2'nci İhtisas Kurulunun 28/8/2019 gün ve ... sayılı raporunda ise davacı ...'ın 31/8/2009 günü geçirdiği trafik kazasına bağlı yaralanmasının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri kapsamında maluliyetine neden olacak düzeyde araz bırakmadığından, maluliyet tayinine mahal olmadığı, iyileşme süresinin üç aya kadar uzayabileceği bildirilmiştir. Hükme esas alınan aktüerya hesabı uzmanı ile Makine Mühendisi bilirkişinin raporunda, yönetimindeki ... plakalı araçla Kurtköy yönünden Sultanbeyli yönüne seyir halinde iken olay yerine geldiğinde kontrolünü yitirdiği araçla önce sağ refüje, ardından da otobüs durağında bekleyen davacılara çarpan davalı sürücü ...'in %100 oranında tam kusurlu olduğu; davacı ...'ın üç aylık geçici iş göremezlik zararının 313,61 TL, davacı ...'ın üç aylık bakım-bakıcı giderinden kaynaklanan maddi zararının 2.079 TL olduğu, davacı ...'ın belgelenen ve davalı ...
 Sigorta AŞ tarafından karşılanan tedavi giderleri yönünden değerlendirme yapılması olanağı bulunmadığı; belgeli tedavi giderine rastlanmayan davacı ...'ın tedavi giderleri bakımından SGK'nin sorumluluğu getirildiğinden bu yönden başkaca değerlendirme yapılması olanağının bulunmadığı, davacı ... yönünden ise 31/8/2009 günü maruz kaldığı trafik kazasına bağlı geçici iş göremezlik, sürekli iş göremezlik, tedavi giderine ilişkin herhangi bir veri bulunmadığından bu yöndeki maddi tazminat talepleri bakımından değerlendirme yapılması olanağı bulunmadığı belirtilmiştir. HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan Makine Mühendisi ve aktüerya uzmanı bilirkişilerin raporu ile ATK 2'nci İhtisas Kurulunun raporlarının hükme esas alınmasında hukuka aykırılık bulunmadığı kabul edilmiştir. 6098 sayılı Türk Borçlar Kanununun (TBK) 56'ncı maddesinin 1'inci fıkrasına göre hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir.
 
@@ -97,6 +109,8 @@ Sigorta AŞ tarafından karşılanan tedavi giderleri yönünden değerlendirme 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacılar vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## Ankara BAM 26. HD 2023/1104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982011200)
 
 Davacı vekili, 11.04.2017 tarihinde davalı sigorta şirketinin zorunlu mali mesuliyet sigortacısı olduğu ... plakalı aracın davacı idaresindeki ... plakalı motosiklet ile çarpışması sonucu meydana gelen kazada davacının yaralandığını, ... Hastanesi'ne yönlendirilmesi sonucu bu hastanede bir çok ameliyat geçirdiğini, yerleşim yeri Afyonkarahisar olduğundan tedavi amacıyla sık sık İzmir'e gitmek zorunda kaldığını, tedavi giderlerinin ödemesine yönelik Afyonkarahisar Sosyal Güvenlik Merkezine 17.08.2017 tarihinde başvuru yapıldığını, cevabi yazı ile davacının özel hastane olan ...
 
@@ -121,6 +135,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi karar�
 
 ## Kayseri BAM 3. HD 2023/1056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898651700)
+
 Hukuk Dairesi'nin E:2021/12597, K:2022/4965 sayılı kararları da aynı yöndedir.) Somut olayımızda kaza 17/03/2017 tarihinde gerçekleştiğinden mahkemece 01/06/2015 tarihi ile 20/02/2019 tarihleri arasında uygulanması gereken Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine göre davacı ... 'ın maluliyetinin %8 olarak belirlenmesi ve bu maluliyet oranı itibariyle davacının karşılanmayan maddi zararının belirlenmesi doğrudur. Dolayısıyla davalı sigorta şirketinin maluliyet oranı ve uygulanan yönetmeliğin hatalı olduğu kapsamındaki istinaf itirazlarının reddedilmesi gerektiği kanaatine varılmıştır. Öte yandan, davalı sigorta şirketi tarafından istinaf dilekçesinin ekinde sunulan uzman görüşünün kaza tarihinde yürürlükte bulunmayan Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre hazırlandığı anlaşıldığından bu raporun dikkate alınması ve maluliyet oranı bakımından çelişki ortaya çıktığının kabulü mümkün değildir.Hesap bilirkişisi tarafından hazırlanan 09/06/2021 havale tarihli ek raporda, TRH-2010 yaşam tablosunun ve progresif rant yönteminin kullanılması Yargıtay 4.
 Hukuk Dairesi'nin E:2021/5068, K:2021/3211 sayılı kararındaki kabul ve açıklamalara uygundur. Dolayısıyla davalı sigorta şirketinin 1,8 teknik faiz uygulanarak hesaplama yapılması gerektiği yönündeki istinaf itirazının yerinde olmadığı ve reddedilmesi gerektiği anlaşılmıştır.Sosyal Güvenlik Kurumu, 6111 sayılı yasa ile değiştirilen 2918 sayılı yasanın 98. maddesi kapsamında tüm tedavi giderlerinden değil, ancak söz konusu madde kapsamında kalan tedavi giderlerinden sorumludur. Belgeye dayanmayan tedavi giderleri, 6111 sayılı yasa kapsamında değildir. Belgeli olmayan tedavi giderlerinden SGK sorumlu olmayıp, sigorta şirketi sorumludur.
 
@@ -135,6 +151,8 @@ Bu durum istinaf incelemesi sırasında duruşma yapılmadan karar verilebilecek
 
 ## İstanbul BAM 9. HD 2023/1052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911740700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -148,6 +166,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin istin
 
 ## Ankara BAM 35. HD 2023/1027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915449800)
+
 Davacı ... vekili dava dilekçesinde; 08/01/2013 tarihinde meydana gelen trafik kazasında müvekkilinin cismani zarar gördüğünü, davalıya ait aracın sigorta şirketi nezdinde sigortalı olduğunu ve bu araç sürücüsünün kusurlu olduğunu, müvekkilinin sürekli iş göremezlik zararları için davalı sigorta şirketine karşı açmış oldukları davanın (Ankara 1.
 
 …
@@ -160,6 +180,8 @@ Davalı ...nın istinaf sebeplerinin incelemesinde; davalı ...nın sigortasız 
 
 ## İstanbul BAM 40. HD 2023/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904156100)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
 
 …
@@ -170,6 +192,8 @@ geçici maluliyet, 346 TL tedavi gideri tazminatı taleplerinin reddine itiraz y
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2023/941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898666700)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

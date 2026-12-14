@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2023/735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894933700)
+
 Davalı vekili cevap dilekçesinde özetle; davanın konusunun davalının kardeşi ...'a hatır için verdiği aracı sevk ve idare ederken kendi kusuru ile yaptığı kaza sonrası, gittiği hastanede tedaviyi kabul etmemesi ve 15 dakika sonra geçirdiği kalp krizi nedeniyle vefat etmesine istinaden, destekten yoksun kalanların sigorta poliçesinin tarafı ve huzurdaki davacı sigorta şirketinden dava yolu ile tahsil ettikleri bedelin, sürücünün alkollü olması nedeniyle tarafımızdan rücuen tahsiline ilişkin olduğunu, öncelikle kazanın gerçekten alkolün etkisi neticesi gerçekleştiğini, keza teminat dışı kalan halin sabit olduğunu bir an için kabul etsek dahi davacı sigorta şirketinin dönem itibariyle sorumlu olduğunu bildiği, tazminatı ödemeyerek talebi dava konusu ettirmesi neticesinde oluşan yargılama giderleri, vekalet ücretleri ve faizden tarafımızın sorumlu tutulması hakkaniyete sığmadığını, sigorta şirketlerinin para politikaları gereği, satın aldığı riskin gerçekleşmesi halinde ödemesi gereken tazminatları ödemeyerek topladıkları primleri yasal faiz üzerindeki oranlarla nemalandırarak ödemeden kaçındıkları herkesin bildiğini, sigorta şirketinin üst bentte bahsettikleri yargılama giderleri ve
 faiz dışındaki bedel için dahi tarafımıza rücu hakkını kullanabilmesinin ön şartı, kazanın sırf alkolün etkisiyle meydana geldiğini, kazada başka unsurların etkisinin olmadığını ispatı olduğunu, sırf kaza sonrası yapılan otopside sürücünün kanında 0.50 promil üzerinde alkol tespit edilmesi sigorta şirketine rücu hakkı vermediğini, sürücünün kanında yasal sınırın üzerinde alkol bulunması sigortacıya rücu hakkı vermemekte kazanın başka hiçbir etken olmasızın sadece ve sadece alkolün etkisiyle gerçekleşmiş olması gerektiğini, kaza mahallinde beton şirketinin olmasının da beton şirketlerinin etrafa yaydığı toz açısından yolun durumunu ayrıca kötüleştiren bir etken olduğunu, kazanın meydana geldiği yer, ilimizde kötü bir şöhrete sahip olup aynı yerde bir çok kaza meydana geldiğinden Kocaeli Büyükşehir Belediyesi mevcut köprüyü yıkarak ve yerine daha geniş bir köprü yaparak 02/09/2011 tarihinde hizmete açtığını, beraber kaza ile olay arasında illiyet bağı bulunmadığını, müteveffanın davalının kardeşi olup kazada aldığı yaralar neticesi ölmediğini, kazada tek zarar gören ... ise ve illiyet bağı da mevcut ise bu kazada zamanaşımı süresi 2 yıl olacağını belirterek, haksız açılan davanın
 reddine karar verilmesini talep etmiştir.
@@ -36,6 +38,8 @@ Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.4. maddesi ge
 
 ## İstanbul BAM 40. HD 2023/208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870184800)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda: Dosyaya eklenen Büyükçekmece ...'nci İcra Dairesinin ... (E) sayılı takip dosyasının incelenmesinde, davacı alacaklı ... Sigorta AŞ tarafından, davalı ...Turizm Sanayi ve Ticaret Limited Şirketi aleyhine, ZMSS poliçesinden kaynaklanan toplam 117.725,86 TL'nin rücuen tahsili amacıyla icra takibine başlandığı, ödeme emri 13/5/2016 günü tebliğ edilen davalı borçlunun 18/5/2016 günü verdiği dilekçede icra dairesinin yetkisine ve borca itiraz ettiği, eldeki davanın ise 2004 sayılı İcra ve İflas Kanununun (İİK) 67'nci maddesinde öngörülen süre içinde 6/3/2017 günü açıldığı anlaşılmıştır. Sürücü belgesi bulunmayan dava dışı ...'nun yönetimindeki, davacı ... Sigorta AŞ ile davalı ...
 İnşaat Turizm Sanayi ve Ticaret Limited Şirketi arasında 26/11/2012 günü akdedilen 26/11/2012 başlangıç, 26/11/2013 bitiş tarihli ZMSS poliçesi ile sigortalı ... plakalı otomobil ile 13/1/2013 günü seyir halinde iken direksiyon hakimiyetini kaybederek elektrik direğine çarpması biçimde meydana gelen trafik kazasında otomobilin arka koltuğunda oturan ... ve ... adındaki kişilerin öldüğü; bu olay nedeniyle Bakırköy 6'ncı Asliye Ticaret Mahkemesinde açılan davada aktüerya uzmanı bilirkişi tarafından düzenlenen raporda; ...'in ölüm nedeniyle ... yararına 28.533,00 TL destekten yoksun kalma tazminatı, ... Yararına 27.996,00 TL destekten yoksun kalma tazminatı; ...'in ölümü nedeniyle ... yararına 36.433,00 TL destekten yoksun kalma tazminatı hesaplandığı; Bakırköy 6'ncı Asliye Ticaret Mahkemesinin 15/12/2015 gün ve 2015/75 (E) - 2015/924 (K) sayılı kararıyla ... Sanayi ve Ticaret Limited Şirketine karşı açılan davanın sıfat yokluğu nedeniyle reddine, hesaplanan toplam 92.962,00 TL destekten yoksun kalma tazminatından 6098 sayılı Türk Borçlar Kanununun (TBK) 52'nci maddesi uyarınca %30 indirim yapılması suretiyle belirlenen 65.073,40 TL maddi tazminatın, ... ve ...
 
@@ -45,6 +49,8 @@ Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendiril
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2022/1962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830474500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -59,6 +65,8 @@ itirazında ise, davacı ...'ın yaralanma bölgesi diz ve bacakta olup kask tak
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845863800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, 28/01/2016 tarihinde ...'nun sevk ve idaresindeki ... plaka araç ile davacının yolcu olarak bulunduğu davalı tarafından sigortalı ...'in kullandığı... plakalı aracın çarpışması sonucunda trafik kazası meydana geldiği, sürücü ...'in tam %100 kusurlu olduğu, diğer sürücüye kusur izafesinin mümkün olmadığı, davacının da kusurunun bulunmadığı, davacının sakatlık oranının % 2 olduğu, tıbbi iyileşme süresinin olay tarihinden itibaren 3 ay olarak olarak belirlendiği, koşulları oluşmadığından geçici iş göremezlik tazminatı talep edemeyeceği, teminat limiti içinde sürekli iş göremezik tazminatın 23.561,47-TL olarak tespit edildiği, belirtilerek; geçici iş göremezlik tazminat talebinin reddine değer arttırım dilekçesi doğrultusunda, 23.561,47-TL kalıcı iş göremezlik tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 
@@ -105,6 +113,8 @@ Davaya konu olayda, sigorta konusu araç, yeterli sürücü belgesine sahip olma
 
 ## Diyarbakır BAM 6. HD 2022/1372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775377100)
+
 Davacı vekili; müvekkili şirkete ... başlangıç, ... bitiş tarihli ve ... numaralı poliçe ile karayolları motorlu araçlar zorunlu mali sorumluluk sigortası ile sigortalı bulunan davalıya ait ... plakalı aracın ... tarihinde dava dışı...'nün sevk ve idaresindeki ... plakalı araçla çarpması sonucu maddi hasarlı ve yaralamalı trafik kazası meydana geldiğini, bu kazanın oluşumunda ... plakalı aracın sürücü ...'ın 2918 sayılı Karayolları Trafik Kanununun sürücülere ait kusurlardan 53/1-b kuralını ihlal ettiğini, davalıya ait aracın sürücüsünün ehliyetnamesinin bulunmadığını, dolayısıyla rücu haklarının doğduğunu, kaza sonrasında dava dışı hak sahiplerine yapılan ödemenin davalı sürücünün kusuru oranında tahsili için davalı hakkında Diyarbakır ... İcra Müdürlüğünün ...
 
 …
@@ -129,6 +139,8 @@ Yukarıda anılan ilke ve esaslar çerçevesinde somut olay değerlendirildiğin
 
 ## İstanbul BAM 8. HD 2022/1212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808433300)
+
 Esas sayılı dosyasına vaki itirazının 7.636,71TL asıl alacak ile 155,03TL işlemiş faiz olmak üzere toplam 7.791,74-TL üzerinden iptaline, asıl alacağa takip tarihinden itibaren değişen oranlarda avans faizi uygulanarak ve takip talebindeki diğer koşullar ile devamına, fazlaya ilişkin istemin reddine, 2-Alacak likit olmadığından icra inkar tazminat talebinin reddine karar verilmiş, verilen karar davacı vekili tarafından süresinde istinaf edilmiştir. Davacı vekilinin istinaf başvuru sebepleri; hükme esas raporda haksız ve hatalı olarak hasar gören ... plakalı aracın ön kısmında yer alan ve hasar gören rakamların dışlandığı, zarar gören aracın hem önden hem de arkadan hasar gördüğü, gerekçeli kararda dışlanan hasarların kaza ile ilgisi olmadığına ilişkin değerlendirmenin hatalı olduğu, mahkeme tarafından icra inkar tazminatı talebinin reddine ilişkin verilen kararın da hukuka aykırı olduğu, icra inkar tazminatı koşullarının oluştuğu hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;
 Dava, meydana gelen trafik kazası neticesinde hasar gören araç için ZMM sigortacısı tarafından ödenen tazminatın sigortalısından rücuen tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -138,6 +150,8 @@ sigortalısı aleyhine icra takibi başlattığı, takibe itirazı üzerine elde
 HÜKÜM/ Gerekçe uyarınca;1-)Bakırköy 5. Asliye Ticaret Mahkemesi'nin 14/05/2019 tarih ve 2018/1104 Esas 2019/577 Karar sayılı kararına yönelik davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 maddesi hükmü uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2022/509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842963400)
 
 Davacı vekili dava dilekçesinde; müvekkili tarafından Zorunlu Mali Mesuliyet Sigorta Poliçesi ile sigortalı aracın 10.05.2013 tarihinde ... plakalı vasıtalara çarparak maddi hasara sebep olduğunu, sigortalı aracı kullanan sürücü ...'nın tam kusurlu olduğunu ve kaza sırasında geçerli sürücü belgesinin bulunmadığını, kaza neticesinde trafik sigorta poliçesi teminatından zarar gören araçlara eksper raporları ile tespit edilen toplam 12.100,00 TL hasar bedeli ödendiğini, müvekkil şirketin Trafik Sigortası Genel Şartları 4/c ve KTK 95. maddesi hükümlerine göre sürücünün ehliyetsiz araç kullanarak maddi zarara neden olması sebebiyle davalı sigortalısına rücu hakkı doğduğunu, bu nedenlerle müvekkilinin alacağının tahsili için Ankara 17.İcra Müdürlüğünün 2014/2999 Esas sayılı dosyası ile icra takibi başlatıldığını, davalının icra takibine itiraz ettiğini, itirazın haksız olduğunu belirterek itirazın iptali ile takibin devamına karar verilmesini istemiştir.
 

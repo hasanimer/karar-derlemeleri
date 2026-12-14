@@ -46,6 +46,8 @@ Davalı Türkiye Sigorta A.Ş. vekillerinin istinaf taleplerinin KABULÜ ile Bur
 
 ## İstanbul BAM 40. HD 2023/28 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861677600)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -59,6 +61,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ...'in yukarıda e
 
 ## İstanbul BAM 40. HD 2022/2235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860775300)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemlerine ilişkindir.
 
 …
@@ -71,6 +75,8 @@ Hukuk Dairesi 2020/2063 E.-2021/3301 K. sayılı ilamı ve benzer nitelikteki Ya
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1) Davacılar ... ve ... vekilinin ve davalılar ... ile ... Turizm Ltd. Şti. vekilinin istinaf başvurularının HMK'nın 353/1-b/1.maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 8. HD 2022/1832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847325200)
 
 Dava; trafik kazası neticesinde meydana gelen, cismani zarara dayanılarak açılmış maddi tazminat isteğine ilişkindir.
 
@@ -96,6 +102,8 @@ Dava, trafik kazası nedeniyle destekten yoksun kalmaya dair maddi ve manevi taz
 2918 s. KTK'nin 109/2. maddesi ve TCK'nin 85. maddesi ile TCK'nin 66/1-d maddesi gereğince taksirle ölüme sebebiyet verilmesi halinde ceza davası zamanaşımı süresinin 15 yıl olması, kaza tarihi ile dava tarihi arasında da bu sürenin geçmemiş olmasına göre, davalının bu hususlara yönelik itirazlarının yerinde olmadığı görülmüştür.
 
 ## İstanbul BAM 14. HD 2022/1688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847701300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davalı mahkemenin yetkisine de itirazda bulunmuş ise de taraflar arasındaki ihtilaf konusu haksız fiilden doğduğu, davacının sigortalısına ait emtianın taşınması sırasında meydana geldiği, bu nedenle TTK 890 maddesi gereğince malın teslim alındığı veya teslim için öngörülen yer mahkemesi yetkili olduğu göz önüne alınarak malın teslim alındığı yerin İstanbul Yenibosna olması sebebiyle davacının seçimlik hakkını kullandığı, bu nedenle yetki itirazının reddine karar verilmiştir.
 
@@ -127,6 +135,8 @@ Trafik kazası 01/09/2012 tarihinde gerçekleşmiş, dava ise 15/10/2020 tarihin
 
 ## Adana BAM 3. HD 2022/1223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767383700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının davalılara karşı açtığı değer kaybı tazminine ilişkin davanın reddine, 5.500,00TL kazanç kaybına ilişkin zararın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ... ve ...'dan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
 
 …
@@ -142,6 +152,8 @@ Kaza tarihi olan 26.01.2018 tarihi itibariyle 6098 TBK 72.md.sinde "Tazminat ist
 Mersin 2. Asliye Ticaret Mahkemesi'nin ... tarih ve ... Esas, ... Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 4. HD 2022/1170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763264700)
 
 Davacı vekili dava dilekçesinde özetle; davalı ...'nın 21/09/2015 tarihinde idaresindeki ... plakalı aracıyla seyir halindeyken kavşaktan geçiş önceliği kuralını ihlal etmesi nedeniyle sağından gelen müvekkili şirkete ait ... plakalı araca çarpması sonucu maddi hazarlı trafik kazası meydana geldiğini, yapılan araştırmada değer kaybının 5.000,00 TL meydana geleceğinin tespit edildiğini, İzmir 14. İcra Müdürlüğünün 2015/17348 sayılı dosyasından yapılan icra takibine itiraz edildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.000,00 TL değer kaybı üzerinden itirazın iptaline takibin devamına karar verilmesini talep etmiştir.
 
@@ -183,6 +195,8 @@ Davalı ... AŞ. vekilinin istinaf başvurunun HMK.nın 353/1-b-1 maddesi uyarı
 
 ## İstanbul BAM 40. HD 2022/1079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782920500)
+
 Dava, haksız fiil niteliğindeki trafik kazasından kaynaklanan araç hasar bedelinin ve değer kaybı tazminatının karşı aracın malik ve zorunlu mali mesuliyet sigortacısından tazmini istemine ilişkindir.
 
 Dosya kapsamından, 26/08/2014 tarihinde, İstanbul Kavacık semti TEM otoyolunda seyir halinde olan davalıların maliki ve ZMS sigortacısı olduğu ... plakalı araçtan düşen taş parçalarının arkadan gelen davacının maliki olduğu ve sevk ve idaresindeki yabancı plakalı araca çarpması sonucunda davacının aracında hasar meydana geldiği anlaşılmış, mahkemece alınan bilirkişi raporuna göre davalıların malik ve sigortacısı olduğu aracın sürücüsünün % 100 oranında kusurlu olduğu tespit edilmiştir. 1-Zamanaşımına yönelik istinaf itirazının incelenmesinde; Belirsiz alacak davasını düzenleyen 6100 Sayılı HMK 107. maddesinde; “Davanın açıldığı tarihte alacağın miktarını yahut değerini tam ve kesin olarak belirleyebilmesinin kendisinden beklenemeyeceği veya bunun imkânsız olduğu hâllerde, alacaklı, hukuki ilişkiyi ve asgari bir miktar ya da değeri belirtmek suretiyle belirsiz alacak davası açabilir.
@@ -194,6 +208,8 @@ Karşı tarafın verdiği bilgi veya tahkikat sonucu alacağın miktarı veya de
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin istinaf başvurusunun kabulü ile Yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2022/1059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779824300)
 
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -207,6 +223,8 @@ TBK'nın 156. maddesine göre zamanaşımının kesilmesi ile yeni bir süre iş
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2022/866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846865800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin eşi ve desteği ....nin 17.06.2005 tarihinde içerisinde yolcu olarak bulunduğu ... plakalı aracın ... plakalı araç ile yaptığı trafik kazasında vefat ettiğini, olayın meydana gelmesinde murisin kusuru bulunmadığını, murisin vefatına sebebiyet veren ... plakalı aracın kaza tarihinde davalı ....... tarafından, ... plakalı aracın ise ... tarafından sigortalandığını, davalı sigorta şirketlerinin eş ve esas itibariyle destekten yoksun kalan 3. kişi olan müvekkilin maruz kaldığı destekten yoksun kalma zararlarının sigorta teminatları dahilinde tamamını tazmin etmek zorunda olduğunu, müvekkilin murisin ölümü ile hem maddi hem manevi olarak çok yıprandığını ve yardıma muhtaç kaldığını beyan ederek 4.000 TL (belirsiz alacak) destekten yoksun kalma zararının kaza tarihinden ve- veya davalı sigorta şirketlerinin kısmı ödeme yaparak zarardan ve zarar tazmin talebinden haberdar olarak temerrüde düştüğü tarihten itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketlerinden müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -223,6 +241,8 @@ Dava, destekten yoksun kalma tazminatına ilişkindir.
 Davaya konu olayda iki araç çarpışmış ve davacının murisi vefat etmiştir. Kaza tarihinde yürürlükte bulunan 2918 sayılı KTK'nun 109/2 maddesi ile 5237 sayılı TCK'nun 85 ve 66. maddeleri gereğince zamanaşımı süresi 15 yıl olup dava tarihi itibariyle zamanaşımı süresi dolmadığından davalı vekilinin bu yöne ilişkin istinaf itirazlarının reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 40. HD 2022/821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767380100)
 
 Dava, trafik kazasından kaynaklanan sürekli iş göremezlik tazminatı istemine ilişkindir.
 

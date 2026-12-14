@@ -35,6 +35,8 @@ Araç mahrumiyet zararına ve araçta oluşan diğer zararlara ilişkin istinaf 
 
 ## Ankara BAM 35. HD 2024/761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039097200)
+
 Davacı vekili dava dilekçesinde, davacıya ait ... plakalı araçla, davalı tarafın sorumluluğundaki ... plakalı aracın (24.03.2022 günü) karıştığı kazada karşı araç sürücüsünün kusurlu olduğunu, aracın hasar görmesi nedeniyle davacının araç mahrumiyet zararının oluştuğunu belirterek, belirsiz alacak olarak şimdilik 100TL araç mahrumiyet zararının olay tarihinden itibaren işleyecek avans faiziyle (müşterek-müteselsil) davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde, davacıya ait ... plakalı aracın 24.03.2022 günü saat 06:20 sıralarında tek yanlı olarak kaza yaptığını ve yola ters istikamette ana yol kenarında sabit vaziyette kaldığını, kaza tespit tutanağında davacıya ait aracın önceden kaza yaptığının açıkça ortaya konulduğunu, davacıya ait aracın zaten kazalı olduğunu ve hasarın büyük kısmının bu ilk kazada meydana geldiğini, dava dilekçesinde bu ilk kazadan bahsedilmeden, araçtaki bütün hasarın davalıya ait aracın çarpması sonucu meydana geldiğinden bahsedilmesinin doğru olmadığını, davalıya ait aracın yoldaki buzlanma sebebiyle zaten kaza yapmış vaziyette yol kenarında bekleyen davacıya ait araca çarptığını, bu kazanın oluşumunda davalının bir kusuru bulunmadığını belirterek, davanın reddini savunmuştur.
@@ -57,6 +59,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1.
 
 ## Ankara BAM 26. HD 2024/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001369900)
+
 Davacı vekili ; 01.11.2022 tarihinde davalıya ait aracın kırmızı ışıkta geçerek davacıya ait araca çarpması sonucu aracın hasar gördüğünü, araçta meydana gelen hasar bedelinin trafik sigortası tarafından ödendiğini, değer kaybının ekspertiz raporu ile 66.000,00 TL olarak belirlendiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere 1.000,00 TL değer kaybının ve 500,00 TL araç mahrumiyet bedelinin kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini ve alacağının teminat altını alınması için davalı adına kayıtlı ...plakalı araç ve taşınmazlara ihtiyati haciz konulmasını talep etmiştir.
 
 …
@@ -72,6 +76,8 @@ Dosyada mevcut kaza tespit tutanağı, ekspertiz raporuna göre alacağın varl�
 Davacı vekilinin 17.11.2023 tarihli ara karara yönelik istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999289000)
 
 Davacı vekili dava dilekçesinde; 01.01.2021 tarihinde meydana gelen kaza sonucu davacıya ait araçta değer kaybı ve aracın serviste kaldığı sürede ulaşım giderleri meydana geldiğini belirterek şimdilik 1.000,00 TL araç değer kaybı ve 100,00 TL araç mahrumiyetine ilişkin tazminatın yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile araç değer kaybı talebini 7.480,00 TL, ulaşım gideri talebini 9.340,00 TL olarak artırmıştır.
 
@@ -95,6 +101,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 43. HD 2024/109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005365400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "davacının dava konusu aracı 12/04/2013 tarihinde davalıdan satın aldığı, 03/06/2021 tarihinde ilk arızasının meydana geldiği, her ne kadar bilirkişi tarafından araçta gizli ayıp olduğu tespit edilmiş ise de; TBK.'nun 231. maddesi; "satıcı daha uzun bir süre için üstlenmiş olmadıkça, satılanın ayıbından doğan sorumluluğa ilişkin her türlü dava, satılandaki ayıp daha sonra ortaya çıksa bile, satılanın alıcıya devrinden başlayarak iki yıl geçmekle zamanaşımına uğrar'' şeklinde düzenlenmiş olup dava konusu talep bakımından iki yıllık zamanaşımı süresinin dolduğu, davacı tarafça TBK 231-son maddesi uyarınca satıcının ağır kusurlu olduğuna yönelik bir ispat vasıtası da sunulmadığı, kaldı ki, aracın sonradan ayıplı olduğunun saptanması ve gizli ayıp niteliğinde olduğunun belirlenmesi dahil tek başına iğfal olarak değerlendirilemeyeceğinden davanın zamanaşımı nedeniyle reddine, ..." karar verilmiştir.
 
 …
@@ -106,6 +114,8 @@ TBK'nın 231/2. maddesinde düzenlenen ağır kusur, kastı dolayısıyla aldatm
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987107900)
 
 Dava, trafik kazasından kaynaklanan araç hasar, değer kaybı ve araç mahrumiyet tazminatı istemine ilişkindir.
 
@@ -133,6 +143,8 @@ Oysa HMK'nın 176/2 maddesi gereğince; aynı davada, taraflar ancak bir kez ıs
 
 ## Ankara BAM 35. HD 2024/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987644700)
+
 Davacı vekili dava dilekçesinde; 08/08/2019 tarihinde, davalı ...'ın kullanımında olup, diğer davalıya ait ve davalı sigorta şirketine kasko poliçesiyle sigortalı olan yolcu otobüsünün müvekkiline ait araca kusuru ile çarparak hasar oluşmasına neden olduğunu, müvekkilinin, davalıya ait aracın ZMMS poliçesi kapsamında, ... Sigorta Şirketine müracaat ettiğini, ekspertiz tarafından tanzim edilen raporda araçta hasar bedelinin KDV dahil 84.885,18 TL olarak tespit edildiğini, ilgili servis yetkilileri ile yapılan görüşmeden aracın parça ve işçilikten iskonto temin edilerek KDV dahil 55.000 TL’ye yapılacağına ilişkin teklif alındığını; müvekkilinin aracının kaza nedeniyle ağır hasar alarak kullanılmaz hale geldiğini ve müvekkilinin aracını araç satış sözleşmesi ile 61.500,00 TL’ye sattığını, ...
 
 …
@@ -148,6 +160,8 @@ Dava, trafik kazasından kaynaklanan, araç hasarı, değer kaybı ve araç mahr
 Bu durumda, mahkemece hükme esas alınan ve davacı tarafından itiraz edilmeyen 31/01/2022 tarihli bilirkişi raporunda, meydana gelen kaza nedeniyle araç hasar bedeli 54.549,39 TL, değer kaybı 35.000,00 TL, araç mahrumiyeti de 4.000,00 TL olarak hesaplandığına göre, dava dışı ... Sigorta AŞ. tarafından araç hasar bedeline karşılık olarak yapılan 39.000,00 TL hasar bedeline yönelik tazminat kaleminden mahsup edilerek hasar bedeline yönelik olarak 15.549,39 TL, değer kaybına yönelik olarak 35.000,00 TL, araç mahrumiyeti olarak 4.000,00 TL tazminatın davalılardan (davalı sigorta yönünden araç mahrumiyeti dışında kalan) tahsiline karar verilmesi gerekirken, yapılan ödeme mahsup edilmeksizin davanın talep gibi kabulüne karar verilmiş olması doğru olmadığından, davalı ... Sigorta Şirketi vekilinin ve davalı ... Limited Şirketi vekilinin istinaf talebi yerinde görülmüştür.
 
 ## İstanbul BAM 3. HD 2023/3310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968031700)
 
 Bu yönüyle değerlendirildiğinde davacı taraf kullanım tavsiyesine uygun olarak dava konusu aracın periyodik bakımlarını yaptırmamıştır." şeklinde istinaf sebepleri ileri sürülmüştür. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , ayıplı hizmet iddiasına dayalı tazminat talebine ilişkindir.Dosyadaki bilgi ve belgelere göre ; dava konusu aracın dosya kapsamımında yer alan iş emri ile yetkili servise teslim edildiği, davacı müşterinin onayı sonrası araçta onarım yapıldığı ve onarıma ilişkin faturanın düzenlendiği anlaşılmaktadır.Mahkemece yargılamada alınan bilirkişi raporunda özetle;Dava konusu araçta yapılan keşifte herhangi bir kaporta hasarının bulunmadığı ve bahse konu hasarın onarılmış olarak çalışır vazivette olduğunun tesnit edildiği, dava konusu aracın davacı tarafından gerekli bakımlarının serviste yaptırıldığı, buna karşın dava konu aracın davalı serviste yağ soğutucusu değiştirilmesi ve kısa kullanım mesafesi sonrasında motor aksamlarında oluşan hasarın davalı tarafından servis hizmetinin teknik usullere uygun yapılmadığı, gerekli dikkat ve özenin sağlanmamasından dolayı işçilik hizmetinden kaynaklı
 ayıplı servis hizmeti olarak değerlendirilebileceği, dava konusu servis hizmeti sonucu arıza nedeniyle oluşan maddi hasarın 9.272,76 TL olduğu, aracın motorunun değişmediği, sadece rektifiye revizyon işlemi gördüğü ve bu durumun 2.el piyasada civata vida ile sökülüp takılabilen ve yetkili servislerde yapılan motor parça değişikliklerinin değer kaybı olarak değerlendirilmediğinden, araçta değer kaybının bulunmadığı, arızalanma nedeniyle 2 adet fatura arasında 1 ay sürdüğü, bu sürenin arıza ile uyumlu olduğu, kazanç kaybı açısından muadil bir aracın 500 TL civarında kiralanabileceği, bu bedelin kazanç kaybı olarak değerlendirilebileceği görüşü bildirilmiştir.İtiraz üzerine alınan ek raporda ,aynı görüş tekrar edilmiştir.Dosyadaki bilgi ve belgelere ve bilirkişi raporuna göre ,davacı aracındaki hasar ile davalının kusurlu servis hizmeti arasında illiyet bağı bulunduğu anlaşılmaktadır.Yargıtay içtihatlarında ; değer kaybı 2. el piyasa şartlarındaki gerçek değer kaybı olarak tanımlanmaktadır.
@@ -185,6 +199,8 @@ Davacı ve davalılar vekillerinin istinaf başvurusunun kabulü ile; ilk derece
 
 ## Adana BAM 3. HD 2023/1671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936549700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı ... davalılar ...
 
 …
@@ -216,6 +232,8 @@ Dava; maddi hasarlı trafik kazası nedeniyle kazanç kaybına ilişkin yapılan
 
 ## İzmir BAM 17. HD 2023/965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904029700)
+
 Dava; ayıplı araç satımından kaynaklanan zararın tahsili amacı ile açılan tazminat davasıdır.
 
 …
@@ -225,6 +243,8 @@ Mahkemece davacının ayıp nedeniyle aracını tamir süresi olan 79 gün kulla
 Kural olarak, davacı alıcı, davalının kusurundan dolayı aracı kullanamadığı süreye ilişkin uğradığı zararı, ikame araç bedelini isteyebilir. Ayrıca bu zararın hesaplanmasında, davalı tarafça garanti edilen azami tamir süresini aşan süre yönünden zararın dikkate alınması gerekmekte olup bilirkişi ek raporu ve dosya içeriğine göre garanti kapsamında azami tamir süresinin 20 iş günü olduğu anlaşılmakla, bakiye 59 gün yönünden zararın belirlenmesi gerektiği, bilirkişi raporunda aynı nitelikteki aracın günlük kira bedelinin 100,00 TL olduğu bildirilmekle, davacının araç mahrumiyeti nedeniyle 5.900,00 TL talep edebileceği anlaşılmaktadır. Bu itibarla 79 gün üzerinden hesaplama yapılarak karar verilmesi isabetli olmamıştır.
 
 ## İstanbul BAM 13. HD 2023/571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881374000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:
 İlk Derece Mahkemesi'nin 18/03/2021 tarih ve 2018/538 Esas 2021/241 Karar sayılı kararında;"...Somut olayın ve hukuksal durumun birlikte değerlendirilmesi sonucunda; dosya kapsamında bulunan tüm bilirkişi raporlarında araçta meydana gelen arızanın gizli ayıp niteliğinde bulunduğu, arızanın giderilmesi için motorun tümden değişmesi gerektiği, 18.09.2019 tarihli bilirkişi kurulu raporunda motor değişiminin araçta herhangi bir değer kaybı oluşturmayacağı mütalaa edilmiş ise de, gerek delil tespit dosyasında bulunan bilirkişi raporu, gerek 12.04.2019 tarihli talimat raporu ve gerekse mahkememizce hükme elverişli bulunan 30.12.2020 tarihli bilirkişi kurulu raporlarına göre gizli ayıbın aracın değerini önemli ölçüde etkilediği, malın ayıpsız değeri ile karşılaştırıldığında ciddi bir değer kaybı oluştuğu, dava konusu aracın satış değeri de dikkate alındığında ayıpsız misli ile değiştirilmesinin hakkaniyete uygun olacağı anlaşıldığından davanın kabulü ile dava konusu aracın ayıpsız bir misli ile değiştirilmesine, delil tespiti tutarı 7.064,00 TL. ile taleple bağlı kalınarak mahrum kalınan süre için 5.000,00 TL. olmak üzere toplam 12.064,00-TL'nin dava tarihinden itibaren işleyecek avans

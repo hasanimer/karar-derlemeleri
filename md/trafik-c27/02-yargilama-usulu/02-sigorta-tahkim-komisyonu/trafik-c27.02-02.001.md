@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2020/205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602260100)
+
 4\.
 
 …
@@ -211,6 +213,8 @@ Dosyanın incelenmesinde; dosya içerisinde bulunan kaza tespit tutanağı ile m
 Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2026/2298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207814600)
 
 Davacı vekili dava dilekçesinde; davalı ... şirketleri nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan araçların karıştığı çift taraflı trafik kazası neticesinde davalılardan ... Sigorta A.Ş nezdinde sigortalı olan motosiklette yolcu olan davacının yaralandığını ve malul kaldığını belirterek 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 107. maddesi uyarınca davalı ... yönünden; 3.000,00 TL sürekli iş göremezlik tazminatı, 50,00 TL geçici iş göremezlik tazminatı, 50,00 geçici bakıcı gideri, 3.000,00 TL SGK kapsamı dışında karşılanmayan tedavi gideri ve 750,00 TL rapor masrafının; diğer davalı ...
 

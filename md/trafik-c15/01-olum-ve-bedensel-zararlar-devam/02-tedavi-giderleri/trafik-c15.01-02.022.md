@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915465200)
+
 Davacı vekili dava dilekçesinde;
 17.11.2016 tarihinde davalılardan ...'a ait olup, davalı ...'ın sevk ve idaresinde olan, ZMMS poliçesi de davalı sigorta şirketi tarafından tanzim edilen araç ile,davacının kullandığı motosikletin, çarpışması sonucu meydana gelen kazada davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla, davacının geçici iş gücü kaybı zararından dolayı 100 TL, sürekli iş gücü kaybı zararından dolayı 100 TL, SGK tarafından karşılanmayan ve belgelendirilemeyen tedavi gideri ile bakıcı gideri zararından dolayı 100 TL. olmak üzere toplam 300 TL. maddi tazminatın, kaza tarihinden (sigorta şirketi yönünden temerrüt tarihinden) itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline,50.000 TL. manevi tazminatın da kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ... ve ...'dan müştereken ve müteselsilen alınarak davacıya verilmesine karar verilmesini talep etmiş, 21/08/2017 tarihli ıslah dilekçesi ile bakıcı ve tedavi giderlerine ilişkin 11.276,62 TL'nin, geçici iş göremezlik tazminatına ilişkin 8.276,62 TL'nin sürekli iş göremezlik tazminatına ilişkin 17.553,34TL'nin olmak üzere toplam 37.106,58-TL'nin davalılardan
 tahsilini istemiş, 13/11/2019 tarihinde Bölge Adliye Mahkemesinin ilk derece mahkemesi kararını kaldırmasından sonra 17/02/2021 tarihli dilekçesi ile talebini ıslah ederek bakıcı ve tedavi giderine ilişkin olarak 11.276,62-TL'nin, geçici iş göremezlik tazminatı olarak 8.276,62-TL'nin sürekli iş göremezlik tazminatı olarak 76.108,47-TL olmak üzere toplam 95.661,71-TL'nin tahsiline karar verilmesini istemiştir.
@@ -47,6 +49,8 @@ Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile;Konya 3.As
 
 ## Ankara BAM 26. HD 2023/693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953407900)
+
 Mahkemece hükme esas alınan raporun hatalı olduğunu, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında yapılan değişiklik ile 01.06.2015 tarihinden itibaren gerçekleşen trafik kazalarına ilişkin olarak yapılacak hesaplamalarda TRH 2010 tablosunun ve %1,8 faiz oranının dikkate almasını, Anayasa Mahkemesi tarafından 2918 sayılı Karayolları Trafik Kanunun 90. maddesinde Genel Şartlara yapılan atıf iptal etmiş olmakla birlikte, aynı Kanunun 93. Maddesi ile 5684 sayılı Kanunun 11 ve 6102 sayılı TTK’nın 1425 maddeleri gereği Zorunlu Mali Sorumluluk Sigortası Genel Şartların halen yürürlükte olduğunu, 2918 sayılı Kanunun 90.
 
 …
@@ -64,6 +68,8 @@ Yukarıda belirtilen maddelerden de anlaşılacağı üzere bakıcı gideri tazm
 6098 sayılı Türk Borçlar Kanunu'nun 54. maddesinde, bedensel zarar kapsamına giren zarar türleri örnekseme yoluyla sayılmış olup kapatılan Yargıtay 17. Hukuk Dairesi’nin ve Yargıtay 4. Hukuk Dairesi’nin yerleşik uygulamaları gereği geçici iş göremezlik, bakıcı gideri ve SGK sorumluluğunda olmayan (belgesiz) tedavi giderleri de anılan kanun hükmü kapsamında tazmini gereken zararlardandır.
 
 ## Ankara BAM 35. HD 2023/660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897217100)
 
 Davacı vekili dava dilekçesinde; 12/12/2018 tarihinde davalı ... Sigorta A.Ş’ye sigortalı aracın geri manevrası esnasında yaya olan müvekkili ...’ya çarptığını, kazazedenin kaza neticesinde %4 oranında sürekli maluliyetinin olduğunu, geçici iş göremezlik süresinin 9 ay olduğu ve bakıcı ihtiyacının 4 ay olduğunun belirlendiğini, maluliyet raporunun hükme esas alınmasını talep ettiklerini belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile 400,00 TL geçici iş göremezlik, 100,00 TL bakıcı gideri ve 4.500,00 TL sürekli iş göremezlik ve 1.311,00 TL adli tıp rapor ücreti olmak üzere toplam 6.311,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini istemiştir.
 
@@ -86,6 +92,8 @@ Sigorta Şirketinin sorumluluğunun belirlenmesinde Genel Şartlara atıf yapan 
 Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898193100)
 
 Davacı vekili dava dilekçesinde;
 28.12.2015 tarihinde davalı sigorta şirketi tarafından ZMM sigorta poliçesi düzenlenen araç sürücüsü ...’in, sevk ve idaresindeki otobüs ile seyri sırasında tek taraflı yaralamalı trafik kazası gerçekleştiğini,bahse konu tek taraflı trafik kazası sebebiyle kazaya karışan belediye otobüsünün içinde yolcu konumunda bulunan davacının ağır şekilde yaralandığını , davalı sigorta şirketi tarafından 25.07.2016 tarihinde davacıya 24.116,00 TL maddi tazminat ödemesi yapıldığını,ancak yapılan bu ödemenin yetersiz olduğunu belirterek fazlaya ilişkin her türlü hakları saklı kalmak üzere şimdilik geçici iş göremezlik tazminatı için 50,00 TL, sürekli iş göremezlik tazminatı için 50,00 TL, bakıcı giderleri için 50,00 TL ve SGK tarafından karşılanmayan zorunlu tedavi giderleri için 50,00 TL olmak üzere toplam 200,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalı sigorta şirketinden tahsiline karar verilmesini talep etmiş,ıslah dilekçesi ile, geçici iş göremezlik tazminat talebini 10.578,45TL,sürekli iş göremezlik tazminat talebni 114.480,66TL,SGK tarafından karşılanmayan tedavi gideri talebini 5.000,00TL, bakıcı gideri talebini 14.796,86TL olarak
@@ -113,6 +121,8 @@ Davalı vekilinin istinaf talebinin HMK.nın 353/1-a-6 maddesi gereğince KABUL�
 
 ## İstanbul BAM 40. HD 2023/560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890772600)
+
 6645 sayılı Kanunun 60 ıncı maddesiyle değiştirilen 2918 sayılı Karayolları Trafik Kanununun (KTK) 98 inci maddesinin 1 inci fıkrasına "kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın" ibaresinden sonra gelmek üzere "genel sağlık sigortalısı sayılanlar için belirlenen sağlık hizmeti, geri ödeme usul ve esasları çerçevesinde" ibaresi ile "Ancak, Sosyal Güvenlik Kurumu, bu kapsama girenler yönünden genel sağlık sigortalısı sayılanlar için belirlenen sağlık hizmetlerine ilave sağlık hizmetlerini belirler, protez ve ortezler için farklı birim fiyatı tespit eder. Bu sağlık hizmetleri sağlık uygulama tebliğindeki istisnai sağlık hizmetleri kapsamına dâhil edilmez." hükmünün eklendiğini;
 
 KTK'de 6645 sayılı Kanunla yapılan değişiklik, Trafik Kazaları Nedeniyle İlgililere Sunulan Sağlık Hizmet Bedellerinin Tahsiline İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 4 üncü maddesinin 1 inci fıkrası ile geçici 1 inci maddesinin 1 inci fıkrası ve müvekkili kurumun trafik kazaları sonucu oluşan tedavi giderlerinin ödenmesi usul ve esaslarının belirlenmesi konulu 2012/5 sayılı genelgesinin 1 inci maddesinde, genel sağlık sigortalısı sayılanlar için belirlenen sağlık hizmeti geri ödeme usul ve esasları çerçevesinde karşılanacağının hüküm altına alınarak, müvekkili kurumun trafik kazası sonucu oluşan tedavi giderleri nedeniyle oluşan sorumluluğunun sınırının açıkça belirlendiğini, bu kapsamda trafik kazaları nedeniyle oluşan tedavi, tıbbi malzeme, ilaç, refakatçi ve yol giderlerinin müvekkili kurum tarafından Sağlık Uygulama Tebliği (SUT) hükümleri uyarınca karşılandığını, davaya konu tedavi giderleri acil hal kapsamında olmayan davacının, kurumdan talep edilebildavaya konu tedavi giderleri acil hal kapsamında olmayan davacının kurumdan talep edilebilir hiçbir alacağının olmadığını, hükme esas alınan bilirkişi raporundan anlaşılacağı üzere müvekkili kurumun KTK'nin 98 inci
@@ -125,6 +135,8 @@ maddesinden kaynaklanan yasal ödeme yükümlülüğünü yerine getirdiğini, h
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A-Davalı SGK vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2 nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2023/558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885968400)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -141,6 +153,8 @@ Somut olayda dosyaya sunulan bilirkişi raporunda davacı ...'in hastanelerdeki 
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sigorta A.Ş vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889533700)
 
 Ceza mahkemesinde sabit görülen olgu, hukuk mahkemesini bağlayıcı nitelikte olup bu olgu üzerine belirlenen kusur durumunda isabetsizlik bulunmadığı, bu nedenle kusura yönelik itirazların yerinde olmadığı kabul edilmiştir. Mahkemece karara dayanak yapılan Adli Tıp Kurumu 3. İhtisas Kurulunun 02/02/2018 tarihli raporunda; davacının trafik kazasına bağlı yaralanması nedeniyle %42.0 oranında meslekte kazanma gücünden kaybetmiş sayılacağı ve iyileşme süresinin kaza tarihinden itibaren 9 aya kadar uzayabileceği mütalaa edilmiştir. ATK raporunun, haksız fiillerden kaynaklanan beden gücü kayıplarının tespiti konusunda dikkate alınacak yönetmelik olan; "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği" hükümlerine göre düzenlendiği anlaşıldığından, bu yöne ilişkin itiraz da yerinde görülmemiştir. Yine Mahkemece karara dayanak yapılan 21/10/2019 tarihli bilirkişi raporunda; davacı tarafın protez için SGK'ya ödediği katkı payı bedelinin 2.612 TL, harcayacağı protez bedelinin ise 57.890 TL olmak üzere toplam protez giderinin 60.592 TL olduğu mütalaa edilmiştir.
 Bilirkişi raporunun yapılan incelemesinde; raporun, HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, denetim ve hüküm kurmaya elverişli ve yeterli olduğu kanısına varıldığından, bu yöne ilişkin itirazlar yerinde görülmemiştir. Yargıtay ve Dairemizin yerleşik kararlarında da vurgulandığı üzere; tedavi giderlerinden olan, ileride yapılacak protez giderleri, 2918 sayılı Kanun'un 98. maddesinde belirtilen tedavi giderlerinden değildir. Bu nedenle, bu giderler SGK'nın sorumluluğunda olmayıp işleten, sürücü ve trafik sigorta şirketinin sorumluluğunda olup bu yöne ilişkin itirazda da isabet bulunmamaktadır.

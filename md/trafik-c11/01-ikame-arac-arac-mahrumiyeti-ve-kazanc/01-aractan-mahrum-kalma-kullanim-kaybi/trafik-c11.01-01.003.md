@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2022/2149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831180500)
+
 Davalılar ... ve ... vekili, ... plakalı araç sürücüsü davalı ...’nın Necmettin Erbakan Caddesi üzerinde ilerlerken belediye otobüsünün sıkıştırması sonucu can havliyle aracının istikametini değiştirmesi sonucu direksiyon hakimiyetini kaybederek kendi iradesi dışında ters istikamete girdiğini, dolasıyla kusuru bulunmadığını, davalı ...’nın bir an için kusurlu olduğu düşünülse bile davacının meydana gelen kaza sebebiyle uğramış olduğu maddi zararların ... Sigorta A.Ş tarafından sorumluluk ilkesince kaza tarihinde geçerli olan poliçe teminat limitleri dahilinde karşılanmasının gerektiğini, davacının kazanç kaybı bulunmadığını belirterek davanın reddini savunmuştur.
 
 …
@@ -35,6 +37,8 @@ Trafik kazası nedeniyle araçta meydana gelen hasar, değer kaybı ve araç mah
 Davaya konu trafik kazası 30.11.2018 günü saat 18.50 de meydana gelmiştir. Davacının aracında kaza nedeniyle meydana gelen hasarın tespitinde öncelikle araçta kaza nedeniyle değişmesi gereken yedek parça ve işçilik ücretinin tespiti ile aracın kaza tarihindeki piyasadaki 2.el hasarsız rayiç değerinin belirlenerek aracın tamirinin ekonomik olup olmadığının belirlenmesi; aracın tamirinin ekonomik olması halinde (yedek parça ve işçilik ücreti toplamı) tamir bedeli; tamirinin ekonomik olmaması halinde ise aracın kaza tarihindeki hasarsız 2. el piyasa rayiç değeri ile aracın kazalı haldeki sovtaj değerinin belirlenerek, aracın kaza tarihindeki hasarsız 2. el piyasa rayiç değerinden sovtaj değerinin mahsubu ile hasarın belirlenmesi, aracın pert olması halinde değer kaybının oluşmayacağı; aracın tamirinin ekonomik olması halinde ise değer kaybı olup olmadığının tespitinde, öncelikle aracın onarım bedelinin tespitinden sonra, aracın hasarlanmadan önce olay tarihindeki ikinci el piyasa rayiç değeri ile onarımından sonra ikinci el piyasa değerinin belirlenmesi ve aradaki farkın değer kaybı zararı olarak alınması gerekir.
 
 ## İstanbul BAM 8. HD 2022/1466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828057600)
 
 Dava, trafik kazasından kaynaklanan hasar tazminatı ile aracın kullanılmamasından kaynaklanan mahrumiyet zararının tahsili istemine ilişkindir.
 
@@ -98,6 +102,8 @@ Davacılar vekili ve davalı ... vekilinin istinaf başvurusunun 6100 Sayılı H
 
 ## İstanbul BAM 40. HD 2022/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745595500)
+
 Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz." hükmünün yanı sıra, aynı maddenin 2'nci fıkrasında; "200'üncü ve 201'inci maddelerdeki parasal sınırların uygulanmasında hukuki işlemin yapıldığı, 341'inci, 362'nci ve 369'uncu maddelerdeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktar esas alınır." biçiminde düzenlemeler bulunmaktadır. İlk derece mahkemesinin hükmünü verdiği 2019 yılı için HMK'nin 341/2'nci maddesinde öngörülen istinaf başvuru sınırı, aynı Kanunun ek 1/1-2'nci maddesi uyarınca her takvim yılı başından geçerli olmak üzere yeniden değerleme oranında artırılması suretiyle hesaplandığında 4.400,00 TL olacaktır. İlk derece mahkemesince değer kaybı tazminatı olarak 120,00 TL, araç mahrumiyet tazminatı olarak ise 100,00 TL maddi tazminata hükmolunmuştur.
 Bu durumda, davalı ... aleyhine hükmolunan tutara göre istinafa konu olan hükmün, 2019 yılı için öngörülen kesinlik sınırının altında kaldığının anlaşılması ve HMK'nin 341/2'nci maddesi karşısında istinaf başvurusuna konu hükmün incelenmesine yasal olanak bulunmadığından, davalı ...'in değer kaybı tazminatı ve araç mahrumiyet tazminatına ilişkin istinaf dilekçesinin reddine karar verilmesi gerekmiştir.
 
@@ -108,6 +114,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ...'in ilk derece
 …
 
 ## Ankara BAM 35. HD 2022/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829172800)
 
 Davacı vekili dava dilekçesinde; 11/08/2015 tarihinde meydana gelen kazada davalı şirkete ZMSS ile sigortalı aracın davacı şirkete ait araca çarptığını, kaza sonrasında davacının aracında değer kaybı ve 9,000,00 TL’lik hasar meydana geldiğini, kazaya karışan aracın okul servisi olduğunu, kazadan sonra aracın serviste bulunduğu süre içerisinde ikame araç kiralandığını, toplamda 13.200,00 TL tutarından araç kira bedeli ödendiğini bu bedelin sigorta poliçesi kapsamı dışında kaldığından bunun davalı .... ve davalı ...’den talep edildiğini beyanla, davacıya ait araçta meydana gelen değer kaybı için şimdilik 300,00 TL'nin tüm davalılardan dava tarihinden işleyecek avans faizi ile tahsiline, davacının...'dan kiralamış olduğu araç için ödediği 13.200,00 TL'nin ise davalı ... ile araç sürücüsü ...'den dava tarihinden itibaren işleyecek yasal faizi ile müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -149,6 +157,8 @@ Davalıların istinaf başvurularının HMK 353/1-b-1 maddesi gereğince ESASTAN
 
 ## İstanbul BAM 19. HD 2021/2223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706117800)
+
 …
 
 : Taraflar arasında araç alımına ilişkin akdi ilişki kurulduğu hususunda uyuşmazlık yoktur. Uyuşmazlık, araçta varlığı ileri sürülen ayıpların kullanımdan mı yoksa üretimden mi kaynaklı olduğu, davacının aracı ücretsiz onarım yönündeki talebinin yerinde olup olmadığı, araç mahrumiyetinden kaynaklı davacının zararının oluşup oluşmadığı, mahkemenin görevli olup olmadığı hususundadır. Îlk derece mahkemesince, tarafların sunmuş oldukları deliller toplanmış ve iddia ve savunmalar kapsamında teknik bilirkişi incelemesi yaptırılmıştır. İlk derece mahkemesince, " ... hem garanti kapsamında ücretsiz onarılma istendiği hemde bu olmadığı takdirde tamir bedeline mahsuben 12.000,00 TL talep ettiği anlaşılmaktadır. Burada davacıya seçimlik haklardan hangisini kullanmak istediği açıklattırılmış, davacı taraf ücretsiz onarım hakkını kullanmak istediğini belirtmiştir. Araçta meydana gelen arıza garanti süresi içerisinde kullanıcı hatasına bağlı olmayan üretiminden kaynaklı bir ayıptır. Yasanın alıcıya sağladığı seçimlik haklardan birisi de ücretsiz onarım isteme hakkıdır. Davacı taraf talebini bu şekilde belirlediğinden ücretsiz onarıma yönelik talebi kabul edilmiştir.
@@ -175,6 +185,8 @@ Asıl ve birleşen dosyada davacı ... ... kendisini bir vekil ile temsil ettiğ
 
 ## İstanbul BAM 40. HD 2021/1415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714710400)
+
 2918 sayılı Karayolları Trafik Kanununun 99/1'inci maddesi ile ZMSS poliçesinin akdedildiği tarihte yürürlükte bulunan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının, tazminatın ve giderlerin ödenmesine ilişkin B.2'inci maddesi uyarınca, rizikonun ihbar edildiği tarihten itibaren 8 iş günü içinde sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır. Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalının temerrüt tarihinden itibaren faizden sorumlu olduğunun kabulü gerekir. Bununla birlikte sigorta şirketine başvurulmadan dava açılması veya icra takibi başlatılması halinde de bu tarihlerde temerrüt gerçekleşir. Alacağı doğuran sebebin esasen haksız eylemden kaynaklanmış olmasına göre, ıslah ile istenilen tazminat için de, aynı tarihten itibaren temerrüt faizi uygulanması gerekir. Zira, davalı sigorta şirketi ile davacı arasındaki hukuki ilişki sözleşme ilişkisi değildir. Borcun nedeni haksız eylemdir. Bu itibarla, sigorta şirketlerine başvuru yapılması veya dava açılmasıyla; kaza, davalı sigorta şirketlerine ihbar edilmiş olacağından, anılan hükümlerde öngörülen koşullar yerine getirilmiş olacaktır.
 Dosya kapsamından, dava açılmadan önce davalı sigorta şirketine başvuru yapıldığına dair kanıt bulunmamaktadır. Bu itibarla en erken dava tarihinde temerrüde düşürüldüğünün kabul edilmesi gereken davalı ... AŞ'nin dava tarihinden itibaren faizden sorumlu tutulmasında isabetsizlik bulunmadığından, adı geçen davalı vekilinin dilekçesinde ileri sürdüğü faizin başlangıç tarihine yönelik istinaf nedenleri isabetli değildir. Davacı davalıya karşı olan birbirinden bağımsız birden fazla asli talebinin (alacağının) aynı davada birleştirebilir; yani birden fazla davasının aynı dava dilekçesi ile açabilir; buna davaların yığılması (objektif dava birleşmesi) denir. Bu halde davada birlikte açılan dava sayısı kadar istem sonucu (talep neticesi) ve dava konusu vardır. Davaların yığılmasında ileri sürülen talepler arasında, aslilik ve fer'ilik ilişkisi yoktur; taleplerin tamamı birbirinden bağımsızdır. Davaların yığılması için birlikte açılan davalar (talepler, alacaklar) arasında herhangi bağlantı bulunması gerekli değildir.
 
@@ -184,6 +196,8 @@ AŞ'ye karşı açılan araç mahrumiyeti tazminatı istemine ilişkin dava bak�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İzmir BAM 11. HD 2021/1282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694639300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dava dilekçesi ekinde sunulan arabuluculuk son tutanağının incelenmesinde davacı vekilinin yalnızca davacı aracında meydana gelen değer kaybı ve araç mahrumiyet zararı istekleri için zorunlu arabuluculuk yoluna başvurduğu, dava dilekçesinde talep ettiği hasar bedeli yönünden ise arabulucuya başvurmadığından bu talep yönünden açılan dava tefrik edilerek eldeki esas numarasına kaydedildiği, 6325 sayılı yasanın 18/A-2. bendi uyarınca arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddileceği gerekçesiyle davacının araç hasar bedeline yönelik davasının dava şartı yokluğundan usulden reddine karar verilmiştir.
 

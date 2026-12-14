@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2010/8270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794169500)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 7.067,70 TL hasar bedelinin sigortalıya ödendiğini, davalı sürücünün asli kusurlu olduğunu belirterek davalı ... şirketi limiti ile sorumlu olmak kaydı ile 7.067,70 TL.nin ödeme tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
 Davalı vekili davaya konu kazada birden fazla aracın hasar gördüğünü, bu nedenle KTK.nun 96. Maddesi gereğince garame hesabı yapılması gerektiğini, müvekkiline yapılan rücu talepleri sonucunda iyi niyetli olarak garame usulüne göre zarar gören araçların sigorta şirketlerine toplam 11.000 TL ödendiğini, trafik poliçesi limitinde kalan 500 TL kısmı için bu davada taraf sıfatlarının bulunduğunu, davadan önce temerrüde düşmediklerini belirterek davanın reddini savunmuştur.
@@ -35,6 +37,8 @@ Bu durumda mahkemece, aracın ... olan davalı ... şirketinin dava dışı zara
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... A.Ş vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalı ... Sigorta A.Ş vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davalı ... şirketine geri verilmesine 14.10.2010 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2010/3535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792743200)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 22.000 TL hasar bedelinin sigortalıya ödendiğini, davalı sürücünün olayda tam kusurlu olduğunu 9.100 TL sovtaj bedeli ile davalı aracının trafik sigortasınca ödenen 6.000 TL'nin mahsubu ile bakiye 6.900 TL'nin ödeme tarihinden işleyecek en yüksek banka faizi ile davalılardan tahsilini talep etmiştir.
 
@@ -52,6 +56,8 @@ Bu durumda mahkemece, tutanak mümzilerinin tanık sıfatı ile dinlenerek, gere
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ...'nin temyiz itirazının reddi ile aleyhindeki hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2010/1737 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008836000)
 
 Davacı vekili, müvekkilinin Ürdün' deki bir alıcıya sattığı 3000 tava kutu bira emtiasının taşınmasını davalılardan... Ltd. Şti.'nin üstlendiğini, bu davalının ...
 
@@ -74,6 +80,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle açıklanan nedenlerle 
 
 ## Yargıtay 17. HD 2009/4546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879649800)
+
 Davacılar vekili dava dilekçesinde davalı ... Süt Ür. Ve Gıy.
 
 …
@@ -92,6 +100,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazların
 
 ## Yargıtay 17. HD 2007/4203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871754600)
+
 Davacı vekili müvekkili şirkete kasko sigortalı terteli yarı römorkun tamir amacı ile davalının işyerine bırakıldığını daha sonra römorkun alimünyum kasa kapaklarının işyerinden çalındığını bu olay nedeniyle 3.195 YTL hasar bedelinin sigortalıya ödendiğini belirterek bu meblağın ödeme tarihinden işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı ... duruşmalara gelmediği gibi davaya yazılı olarakta cevap vermemiştir.
@@ -105,6 +115,8 @@ Mahkemece, toplanan delillere göre, davanın reddine karar verilmiş; hüküm d
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 21. HD 2007/2765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78431500)
 
 Davacı murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -125,6 +137,8 @@ Teknik arıza mesuliyeti kaldıran veya daraltan bir sebep değildir. BK'nun 332
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2007/875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870500800)
 
 Davacı vekili, davalı ...'e ait ... plakalı aracın müvekkili tarafından kasko sigortalı ... plakalı araca çarptığını belirterek sigortalıya ödenen 3.233.00.YTL'sı tazminatın 20.10.2004 ödeme tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -187,6 +201,8 @@ Maddesine göre işletenin, çalınan aracın verdiği zarar nedeni ile kendisin
 
 ## Sakarya BAM 3. HD 2026/845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204080300)
+
 Davalı vekili cevap dilekçesinde; davalı taraf, davacının iddialarının asılsız ve hukuki dayanaktan yoksun olduğunu, müvekkili şirketin trafik kurallarına titizlikle uyduğunu ve çalışanlarına gerekli eğitimleri verdiğini, kazada müvekkili şirkete atfedilebilecek bir kusur bulunmadığını, kazanın dışsal nedenlerden kaynaklandığını, üstelik şirket aracının daha fazla zarar gördüğünü, ayrıca, zarar görenin dava açmadan önce sigorta şirketine başvurma yükümlülüğünü yerine getirdiğini ve poliçe kapsamında ödeme yapıldığı halde ek taleplerin haksız olduğunu bu nedenle davanın reddi ve davanın sigorta şirketine ihbarını talep etmiştir.
 
 …
@@ -208,6 +224,8 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 
 ## İstanbul BAM 14. HD 2026/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205370100)
+
 Dava, davacılara ait aracın dava dışı taşıyıcı şirket tarafından taşınması sırasında meydana gelen hasar bedelinin taşıyıcının sigortacısı davalıdan tahsili istemine ilişkindir.
 
 …
@@ -219,6 +237,8 @@ Taşıyıcının sorumluluktan kurtulmasında genel sebepler ve özel sebepler a
 Ayrıca, davalı vekili, poliçe özel şartları gereğince sefere başlamadan önce yük taşıma detaylarının bildirilmemesi nedeniyle hasarın teminat dışında olduğunu savunmuş ise de, mahkeme gerekçesinde de belirtildiği üzere davaya konu taşıma işi, karayollarında yasal izinle ve belgesi alınmış ağır tonajlı, geniş çaplı ve gabari dışı taşımalara ilişkin ağırlık veya boyutları bakımından bölünmeyen özel yük kapsamında değerlendirilemeyeceğinden hasarın teminat dışı olduğu yönündeki istinaf sebebi yerinde görülmemiştir. Bu açıklamalara göre davalı vekilinin istinaf başvuru sebepleri yerinde görülmediğinden, istinaf başvurusunun reddine karar vermek gerekmiştir.Davacılar vekilinin istinaf başvurusu yönünden yapılan incelemede; Dava konusu alacak, bilirkişi incelemesi ile tespit edilebileceğinden likit nitelikte değildir. Bu sebeple mahkemece icra inkâr tazminatı talebinin reddine karar verilmesinde usul ve yasaya aykırılık görülmemiştir.Davacılar, konteyner hasar bedeli için ödeme tarihinden itibaren faiz işletilmesi gerektiğini araç hasar bedeline ise kaza tarihinden itibaren faiz işletilmesi gerektiğini, bu kabul edilmez ise Bakırköy 2.
 
 ## İstanbul BAM 8. HD 2026/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192161900)
 
 İstinaf nedenleri; ilk derece mahkemesince verilen davanın kabulüne ilişkin karar, miktar itibariyle kesin olmadığı halde kararın kesin olarak verilmesinin hatalı olduğu, ayrıca yetki itirazlarının mahkemece değerlendirilmediği gibi vekil edenine ait araç kiralık bir araç olması nedeniyle müvekkilinin işleten sıfatı bulunmadığına ve somut olayda 2918 sayılı KTK'nın 86.maddesi gereğince işleten sorumluluğunu kesen haller mevcut olduğuna ilişkin itirazları üzerinde hiç durulmadan karar verilmiş olmasının da isabetsiz bulunduğu; kabule göre de, hükme esas alınan bilirkişi raporunun hüküm vermeye elverişli olmadığının da karar yerinde gözetilmediği, tüm bu nedenlerle ilk derece mahkemesince verilen kararın kaldırılarak, müvekkili aleyhine açılan davanın reddine karar verilmesi gerektiğine yöneliktir.Dava; ... sigorta poliçesi kapsamında sigortalıya yapılan ödemenin, zarar sorumlularından rücuen tahsili isteğine ilişkindir.Her ne kadar mahkemece yapılan yargılama neticesinde verilen davanın kabulüne ilişkin kararın miktar itibariyle kesin olduğu sonucuna varılmış ise de; davalı tarafın sorumluluğu yoluna gidilen tazminat miktarının 59.860,00-TL olduğu ve karar tarihinin de 16/07/2025
 bulunduğu yani 04/06/2025 tarihinde yürürlüğe giren 7550 sayılı Yasanın 20.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ek-1 maddesi ikinci fıkrasında yapılan değişiklik dikkate alındığında kesinlik sınırının dava tarihi olan 2023 yılı itibariyle belirlenmesi gerektiği ve buna göre kesinlik sınırı 17.830,00-TL olduğu konusunda tereddüt bulunmadığından, diğer bir ifadeyle kabule ilişkin karar kesin nitelikli olmadığından, davalının istinaf başvurusunun incelenmesi gerektiği sonucuna varılarak, esasa ilişkin istinaf incelemesine geçilmiştir.Dosya kapsamından ... plaka sayılı araçla, ... plaka sayılı aracın çarpışması neticesinde meydana gelen 06/03/2021 günlü trafik kazasında, davacı sigorta şirketi nezdinde ... sigortalı bulunan ... plaka sayılı aracın hasarlandığı, davacı sigortacı tarafından bu nedenle sigortalısı ...

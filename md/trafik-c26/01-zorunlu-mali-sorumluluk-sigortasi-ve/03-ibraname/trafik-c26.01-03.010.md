@@ -144,6 +144,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 sa
 
 ## Ankara BAM 26. HD 2026/778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208830900)
+
 Davacı vekili, 21.02.2019 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı aracın yapmış olduğu kazada araçta yolcu olarak bulunan davacının ağır şekilde yaralandığını, geçici iş göremezlik ve sürekli iş göremezlik zararlarının tazmini talebiyle belirsiz alacak davası olarak olarak açıldığını, davalı tarafça yapılan ödemeden sonra davacının maluliyetinin arttığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 500,00 TL geçici iş göremezlik tazminatı, 500,00 TL sürekli iş göremezlik tazminatının olay tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, 22.02.2021 tarihli dilekçe ile davalı tarafından davacıya ödeme yapıldığını ancak bu ödemenin ardından davacının maluliyetinin arttığını, davanın artan maluliyete ilişkin olduğunu, arabuluculuk anlaşmasının tarafı olmadıklarını belirtmiş, yargılama sırasında sürekli iş göremezlik tazminatı talebini 280.200,00 TL olarak ıslah etmiştir.
 
 Davalı vekili, davalı sigorta şirketi ile davacı taraf arasında 23.11.2019 tarihinde 2019/136602 arabuluculuk numaralı dosya ile arabulucu nezdinde anlaşma sağlandığını ve 06.12.2019 tarihinde 87.800,00 TL ödeme yapıldığını, kusur raporu alınarak sigortalı araç sürücüsünün kusurunun tespit edilmesi gerektiğini, avans faizi talebinin yerinde olmadığını belirterek davanın reddini savunmuştur.
@@ -198,6 +200,8 @@ Davacı asilin imzasının içeren ibranamede "... için 210.937-TL tazminatı S
 
 ## İstanbul BAM 9. HD 2026/712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202995800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -215,6 +219,8 @@ O halde İlk Derece Mahkemesince yapılması gereken öncelikle davalı ... tara
 Davacılar vekili, davalı .... Şti. vekili, davalı ...Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2026/704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206608100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı vekili Av..... imzalı 21.07.2020 tarihli arabuluculuk anlaşma tutanağı içeriğinde, davalı sigorta şirketi tarafından davacı tarafa 11.11.2018 tarihli kaza ile ilgili olarak geçici iş göremezlik, sürekli iş göremezlik, tedavi, geçici-sürekli bakıcı gideri ve maddi tazminat alacakları kapsamında 133.400,00 TL maddi tazminatın 07.08.2020 tarihine kadar davacı vekilinin hesabına aktarılacağının ve belirtilen kalemler bakımından sigorta şirketinin ibra edildiğinin bildirildiği ve belge içeriğinde bu kaza ile ilgili başka alacağının kalmadığının belirtildiği, sigorta şirketince ödemenin yapıldığı, davacının eldeki davayı, “zararının ödenen miktardan fazla olduğu” iddiasıyla bakiye zarar için 22.05.2023 tarihinde açtığı, dava tarihi itibarıyla 2918 sayılı KTK’nın 111/2 maddesindeki iki yıllık hak düşürücü sürenin geçtiği gerekçesiyle davanın reddine karar verilmiştir.
 

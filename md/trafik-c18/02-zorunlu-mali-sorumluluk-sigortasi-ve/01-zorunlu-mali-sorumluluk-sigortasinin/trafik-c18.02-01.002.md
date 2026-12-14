@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2015/1302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115797100)
+
 Davalı Z.. B.. vekili, davalının aracı A....
 
 …
@@ -46,6 +48,8 @@ SONUÇ: Davacılar vekilinin temyiz itirazlarının kabulü ile, direnme kararı
 
 ## Yargıtay HGK 2013/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87154700)
+
 Mahkemece, tekel şeklinde hizmet yürüten kamu kuruluşlarının sözleşme yapma serbestisi olmadığı gibi sözleşme fesih özgürlüğü de bulunmadığı gerekçe gösterilerek davanın reddine, davacı İ.. M..nün davalı ile abonelik sözleşmesini devam ettirip abonelik uyarınca tüketilen su bedelini tahakkuk ettirerek tahsili için davalı aleyhine yasal yollara başvurmakta muhtariyetine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
 
 …
@@ -61,6 +65,8 @@ Diğer bir örnek olarak; 2918 sayılı Kanun'un 101.maddesi uyarınca Trafik Zo
 S O N U Ç : Davacı İSKİ vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 Sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/74 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52038700)
 
 Davalı vekili, kazada ölen sürücü ve işleten için tazminat istenemeyeceğini, yolcu olarak bulunan Ö. Tekir için de oğlu E.
 
@@ -80,6 +86,8 @@ Bu yasal düzenlemelere göre, destek zararı; ölenin değil üçüncü kişile
 
 ## Yargıtay HGK 2011/710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17157500)
+
 Davalılar vekilleri, davanın 2 yıllık zamanaşımından sonra açıldığını, davanın reddini savunmuşlardır.
 
 Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, muris yönünden ceza zamanaşımının uygulanamayacağı, davanın 2 yıllık zamanaşımı içinde açılmadığı gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
@@ -93,6 +101,8 @@ Kasko sigortası ile kısaca "trafik sigortası" olarak da anılan "motorlu ara�
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen "Geçici madde 3" atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429.Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2011/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77024500)
 
 Davalı vekili, kaza anında karşı tarafın alkollü olduğunu hatalı ödemenin kendilerinden talep edilemeyeceğini savunmuştur.
 
@@ -113,6 +123,8 @@ Trafik sigortası olarak da adlandırılan, Zorunlu Mali Sorumluluk Sigortası, 
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda ve Özel Dairenin bozma kararının (2). bendinde gösterilen nedenlerden dolayı HUMK’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2005/599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76965400)
 
 Davalı M. k.. Konya’da meydana geldiği gibi ikametgahının da Konya olduğundan mahkemenin yetkisiz olduğunu, esas açısından da davanın reddi gerektiğini savunmuştur.
 

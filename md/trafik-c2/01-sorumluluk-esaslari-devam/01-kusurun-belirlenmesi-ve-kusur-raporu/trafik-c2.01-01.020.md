@@ -196,6 +196,8 @@ Davacı ve davalı vekilinin istinaf başvurusunun kabulü ile ... Asliye Ticare
 
 ## Adana BAM 3. HD 2026/1446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205514000)
+
 Davalı ... vekili cevap dilekçesinde özetle; davayı kabul mahiyetinde olmamak kaydıyla, müvekkil şirketin yerleşim yeri itibariyle huzurdaki dava yetkisiz mahkemede açıldığını, huzurda görülmekte olan dava HMK 5, 6 ve devamı maddelerine hilafına, yetkisiz mahkemede açılmıştır. Zira dava dilekçesinden görüleceği üzere müvekkil şirketin adresi; "..., ...
 
 …

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/1602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159687700)
+
 Davacı vekili dava dilekçesinde özetle; Davalı sigorta şirketine 20/12/2018 ile 20/12/2019 tarihleri arasında geçerli ... poliçe nolu sigorta poliçesi Mersin yetkili acentesi tarafından tanzim edilen 66.800.TL bedelle kasko sigortalısı olan davacı şirketin maliki olduğu ... plakalı 2018 model ... Marka tipindeki araç kasko sigortası ile sigortalandığını, davacının 22/11/2019 tarihinde ...'a kiralamış olduğu ... Plakalı ...
 
 …
@@ -43,6 +45,8 @@ Somut olayda, davalı sigorta şirketi nezdinde kasko sigorta poliçesi ile temi
 Maddesi gereğince zamanaşımının durması karşısında ıslah tarihi itibariyle iki yıllık zamanaşımı süresinin dolmadığı, ilk derece mahkemesince araçta oluşan hasarın tespiti için, konusunda bilirkişiden alınan ve dairemizce denetime ve hüküm kurmaya elverişli bulunan rapora göre, dava konusu araçta meydana gelen hasarlar bedelinin 57.672,00.TL olduğunun tespit edildiği, kasko sigorta poliçesinde hasar tutarı üzerinden 1.500,00 TL muafiyet uygulanacağının belirtildiğinden mahkemece poliçedeki muafiyet hükmün gözetilmeksizin araç mahrumiyet bedelinin kasko sigorta poliçe kapsamında olmadığının gözetilmemesinin yerinde olmadığı anlaşılmıştır, …
 
 ## Ankara BAM 26. HD 2025/1444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183650800)
 
 Davacılar vekili, 15.06.2018 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı, ... adına kayıtlı, ... sevk ve idaresindeki ... plakalı aracın, davacı ... adına kayıtlı, dava dışı ... sevk idaresindeki ... plakalı araca çarpması sonucu meydana gelen trafik kazasında, ... plakalı araçta yolcu olarak bulunan davacı ...'ın yaralandığını ve ... plakalı araçta hasar meydana geldiğini belirterek HMK'nın 107.maddesi gereğince belirsiz alacak davası olarak 10.000,00TL hasar bedelinin temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalı şirketten tahsili ile davacı ...'a ödenmesine, 1.000,00TL geçici iş göremezlik, 9.000,00TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalı sigorta şirketinden alınarak davacı ...'a ödenmesine, 50.000,00TL manevi tazminatın kaza tarihinden itibaren işleyecek faiziyle davalılar ... ve ...'tan alınarak davacı ...'a ödenmesine karar verilmesini istemiştir.
 
@@ -99,6 +103,8 @@ Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlar�
 
 ## İstanbul BAM 9. HD 2025/479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130184100)
+
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -112,12 +118,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin isti
 
 ## İstanbul BAM 8. HD 2025/355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129892700)
+
 HGK 22.12.2010 gün ve 2010/17-655-688 sayılı ilâmları) Açıklamalardan sonra somut olaya gelince, kaza tespit tutanağına ve hasarın şekline göre ispat yükünün yer değiştirdiği, araç sürücüsünün yolcu olduğunu iddia eden ... olduğu, davacı tarafça aksinin ispat edilemediği, sonucuna varılmıştır.Bu belirlemeden sonra yine kaza tespit tutanağında belirlendiği üzere tek taraflı maddi hasarlı trafik kazasında mahkemece kusur tespiti için rapor alınmamış ise de; kaza tespit tutanağındaki belirlemeler ve hasarın biçimi itibariyle kazanın araç sürücüsü ...'nin %100 kusuru ile meydana geldiği aynı zamanda sürücünün kaza anında 1.10 promil alkollü olduğu bu haliyle kazanın alkol etkisi altında olduğu ve rizikonun Kara Taşıtları Kasko Sigortası Genel Şartlarına göre; teminat dışı kalan haller A.5.5 maddesi kapsamında teminat dışında kaldığı hususunda kuşku bulunmamaktadır.Hal böyle olunca; somut olayın özelliklerine göre ispat yükünün sigortalıya (somut olayda rehin hakkı sahibine) ait olacağı ve dosyadaki mevcut delillere göre hasarın teminat kapsamında kaldığı hususunun davacı tarafından ispatlanamadığı görüşünden hareketle, mahkemece davanın reddine karar verilmesi gerekirken, yanılgılı
 değerlendirmeyle Dairemizce tespit edilen hususlar hiç değerlendirilmeden davanın kabulüne karar verilmesi hatalı olmuştur.Ne var ki, bu hatalı uygulamanın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin kararının kaldırılması ve HMK'nın 353/1-b/2.maddesi hükmü gereğince davanın reddine dair esas hakkında yeniden karar verilmesi gerekmiştir.
 
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 06/10/2020 tarih ve 2017/449 Esas 2020/443 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun KABULÜNE, a/İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine, b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 06/10/2020 tarih ve 2017/449 Esas - 2020/443 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127401400)
 
 Dava yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -136,6 +146,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile daval�
 
 ## İstanbul BAM 40. HD 2025/278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129330400)
+
 Dava, İhtiyari Mali Mesuliyet Sigortası (İMSS) teminatı içeren genişletilmiş kasko poliçesini düzenleyen davacının, dava dışı üçüncü kişiye ödediği tazminatı, sözleşmeye aykırı davrandığını ileri sürdüğü davalı sigortalıdan tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -151,6 +163,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... Şirketi vekili
 
 ## Adana BAM 3. HD 2024/2738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087954300)
+
 Davalı ... vekili cevap dilekçesinde; kazanın meydana gelmesinde müvekkilinin tam ve asli kusurlu olmadığını, müteveffanın SGK’lı çalışmasının fiili bir çalışma olmadığını, ayrıca okuldan mezun olacağının muğlak olması nedeniyle hesaplamaya esas alınamayacağını, manevi tazminat talebini de kabul etmediklerini, müteveffanın emniyet kemerini takmaması ve alkollü olduğunu bildiği müvekkilinin aracına binmesi hususu nazara alındığında müteveffanın da müterafik kusurlu olduğunu, olayda hatır taşımasının bulunduğunu, müvekkilinin kazaya karışan aracı diğer davalıdan satın aldığını ancak devrini almadığını bu bakımdan müvekkilinin aynı zamanda araç işleteni olduğunu savunularak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -162,6 +176,8 @@ Davalı ... vekili cevap dilekçesinde; kazanın meydana gelmesinde müvekkilini
 Kaza ile ilgili tutulan kaza tarihli trafik kazası tespit tutanağında, davalı ...’ın 2918 Sayılı K.T.K.’nun 84. Maddesinde yer alan 52/1-A bendini ihlal ettiği kanaatine varıldığı belirtilmiş, olayla ilgili açılan ... . Asliye Ceza mahkemesi ... Es. sayılı dosyasında yapılan keşif neticesinde alınan 08.01.2018 tarihli bilirkişi raporunda; davalı sürücü ...’ın gece karanlığında sola keskin virajlı dar kaplamalı yolda almış olduğu yasal sınır üzerindeki 2,02 promil alkolünde etkisi ile doğabilecek muhtemel tehlikelere karşı gerekli ön tedbirleri almaksızın aracını gidiş şeridinde kalacak şekilde sevk ve idare etmediği, yoldan çıkarak yolun en sağında bulunan beton elektrik direğine tek taraflı çarparak kazanın oluşumuna tamamen kendi kişisel hatasının neden olduğu, 2918 Sayılı Kanunun 48/5 maddesini ihlalle “yasal sınır üzerinde alkollü araç kullanmak” aynı kanunun 52/1a maddesini ihlalle “araç sürücüleri her halükarda aracının hızını görüş, yol, hava trafik durumunun gerektirdiği şartlara uydurmak zorundadır” hükümlerini ihlal ettiği ve kazanın oluşumunda tamamen asli kusurlu olduğu belirtilmiştir.
 
 ## İstanbul BAM 9. HD 2024/2213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108449400)
 
 Ayrıca, sigorta ettiren, aldığı bilgi ve belgenin niteliğine göre, rizikonun gerçekleştiği veya diğer ilgili yerlerde sigortacının inceleme yapmasına izin vermekle ve kendisinden beklenen uygun önlemleri almakla yükümlüdür. (2)Bu yükümlülüğün ihlal edilmesi sebebiyle ödenecek tutar artarsa, kusurun ağırlığına göre tazminattan indirim yapılır." hükmünü içermektedir.
 Yine 01/06/2015 tarihinde yürürlüğe giren ZMMS Genel Şartları B.1.1.c maddesine göre rizikonun gerçekleşmesi halinde sigortalı "Rizikonun gerçekleşmesinden sonra, sözleşme uyarınca veya sigortacının istemi üzerine, rizikonun veya tazminatın kapsamının belirlenmesinde gerekli ve beklenebilecek olan her türlü bilgi ile belgeyi sigortacıya makul bir süre içinde sağlamak, ayrıca, aldığı bilgi ve belgenin niteliğine göre, rizikonun gerçekleştiği veya diğer ilgili yerlerde sigortacının inceleme yapmasına izin vermekle ve kendisinden beklenen uygun önlemleri almak ile sigortacının talebi üzerine, olayın ve zararın nedeni ile hangi hal ve şartlar altında gerçekleştiğini ve sonuçlarını tespite, tazminat yükümlülüğü ve miktarı ile rücu hakkının kullanılmasına yararlı, elde edilmesi mümkün bilgi ve belgeleri gecikmeksizin vermek" yükümlülüğü altındadır.

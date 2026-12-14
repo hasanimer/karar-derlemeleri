@@ -44,6 +44,8 @@ Somut olayda, kaza tarihi itibarıyla davalı ... (Güvence Hesabı) nın soruml
 
 ## İstanbul BAM 9. HD 2025/2178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187395400)
+
 Davalı ... A.Ş. vekili cevap dilekçesinde özetle; müvekkili şirkete yapılan başvurunun usul ve yasaya uygun olmadğını, davanın usulden reddine karar verilmesini, poliçeden doğan sorumluluğun sigortalının kusuru oranında olmak üzere poliçe limiti ile sınırlı olduğunu, davacı tarafın tedavi yol giderleri ve varsa geçici iş göremezlik giderlerine itiraz edildiğini, bunlardan Sosyal Güvenlik Kurumu'nun sorumlu olduğunu, davacının gelir durumuna ilişkin dosyaya herhangi bir belge sunulmadığından hesaplamada asgari ücretin esas alınması gerektiğini belirterek davanın reddini talep etmiştir.Davalı ....
 
 …
@@ -61,6 +63,8 @@ Davacı vekili ve davalı .... Genel Müdürlüğü vekili vekilinin yukarıda e
 
 ## İstanbul BAM 9. HD 2025/2169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185564500)
+
 Dava trafik kazası nedeniyle maddi istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -76,6 +80,8 @@ Dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uz
 A-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2025/2138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185497500)
 
 Davalı ...Anonim Şirketi vekili cevap dilekçesinde özetle;
 Davanın yetkisiz mahkemede açıldığını, davayı kabul anlamına gelmemek kaydıyla, kazaya karışan ... plaka sayılı aracın 04/01/2021 - 04/01/2022 dönemine ilişkin olarak ... nolu poliçe ile zorunlu mali mesuliyet sigortası ile sigortalı olduğunu, ancak poliçede manevi tazminat klozu olmadığını, bu nedenle müvekkili şirketin talep edilen manevi tazminattan hiçbir şekilde sorumlu olmadığını, bu poliçeden dolayı sorumluluğunun sigortalının kusuru oranında olmak üzere, ölüm/sakatlık halinde azami 430.000,00 TL ile sınırlı olduğunu, kaza nedeniyle geçici iş göremezlik, tedavi ve bakıcı giderinden müvekkili şirketin sorumlu olmadığını, bu hususta sorumluluğun sosyal güvenlik kurumunda olduğunu, bu nedenle hükmedilen geçici iş göremezlik tazminatına itirazları bulunduğunu, kaza tespit tutanağında davacının emniyet kemeri kullanmadığının belirtildiğini, davacının emniyet kemeri takmaması ile sakatlık arasında illiyet bağı olduğunu, davacıya ait tazminattan müterafik kusuru oranında tazminat miktarında indirim yapılması gerektiğini belirterek davanın dava şartı eksikliği sebebiyle usulden reddine, davanın yetkili mahkemede açılmamış olması nedeniyle usulden reddine, aksi halde hukuki
@@ -96,6 +102,8 @@ SGK tarafından davacıya rücuya tabi bir ödeme yapılmadığının belirlenmi
 Yukarıda izah edilen sebeplerle; dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve esas yönünden yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin, davalı ... vekilinin, davalı ...A.Ş. vekilinin ve davalı ... Şirketi vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 maddesi gereğince esastan reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 40. HD 2025/1910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196366400)
 
 Davacı vekili dava dilekçesinde özetle; davacının yolcu olarak bulunduğu ve davalıya ... ile sigortalı aracın karıştığı çift taraflı trafik kazasında yaralandığını belirterek belirsiz alacak davası niteliğindeki dava ile fazlaya ilişkin hakları saklı kalmak kaydıyla 7.500 TL maddi zararın davalıdan tahsiline karar verilmesini talep etmiş; 18/02/2022 tarihli ıslah dilekçesiyle dava değerini 275.493,91 TL olarak belirlemiştir.Davalı vekili cevap dilekçesinde özetle; sigorta şirketine usulüne uygun başvuru yapılmadığını belirterek ve yine esasa ilişkin itirazlarını ileri sürerek davanın reddini istemiştir.
 
@@ -125,6 +133,8 @@ Keza Kaza tarihi itibariyle 6098 sayılı TBK md. 54 gereğince vücut bütünl�
 
 ## İstanbul BAM 40. HD 2025/1783 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190138200)
+
 Davacı vekili dava dilekçesinde özetle; davalının sürücüsü olduğu ... plakalı aracın karşı şeride geçerek... plakalı araca çarpması sonucunda bu araçta yolcu olan müvekkilinin yaralandığını belirterek 20.000 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan, sigorta şirketinden poliçe limiti ile sınırlı olmak kaydıyla ve faizin dava tarihinden itibaren olmak üzere müştereken ve müteselsilen işleyecek yasal faizi ile 20.000 TL manevi tazminatın davalılardan ...'ten kaza tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... AŞ vekili cevap dilekçesinde, davanın reddini savunmuştur.Davalı ... vekili cevap dilekçesinde; davanın reddini istemiştir.
@@ -142,6 +152,8 @@ Yine tedavi giderlerine ilişkin Plastik ve Rekonstrüktif Cerrahi uzmanının d
 25/02/2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6111 sayılı Kanun ile değişik 2918 sayılı Karayolları Trafik Kanununun 98. maddesinde belirtilen tedavi giderleri yönünden sorumluluğun SGK'ye geçmesine karşın belgeye dayanmayan tedavi giderlerinden (geçici iş göremezlik, bakıcı gideri, tedavi yol gideri vb.) zorunlu mali sorumluluk sigortası poliçesini düzenleyen sigorta şirketi ile araç işleteni ve sürücüsünün sorumluluğunun devam ettiği anlaşılmaktadır. Bu nedenle davalı sigorta şirketi vekilinin tedavi giderlerinden sorumlu olmadıklarına ilişkin istinaf itirazı yerinde değildir. Dosya içeriğinde, davacı tarafından eğitim giderine ilişkin ispata elverişli delil sunulamadığı görülmüştür. Bu durumda, davacının eğitim gideri zararına ilişkin somut olayın özellikleri nazara alınarak ispat edilemediğinden davanın reddine karar verilmesi yerindedir.
 
 ## Kayseri BAM 3. HD 2025/1763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176761200)
 
 Davalı ... A.Ş.
 
@@ -164,6 +176,8 @@ Tüm tedavi giderlerinin belge ile ispatlanması mümkün değildir. Bu gibi gid
 
 ## İstanbul BAM 40. HD 2025/1726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179212400)
+
 Davacı vekili dava dilekçesinde özetle, davalı ... Sigorta Şirketine Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı, davalı işleten ... Otomotiv ve İnşaat Sanayi Ticaret Limited Şirketine ait sürücüsü davalı ...'nun yönetimindeki ... plakalı aracın, müvekkili yaya davacı ...'e çarparak yaralanmasına neden olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak koşuluyla güç kaybı tazminatı, tedavi gideri, iyileşme sürecinde ve sonradan yapılan harcamadan kaynaklanan zararları için 2.000 TL maddi tazminat ile 30.000 TL manevi tazminatın davalılar ..., ...
 
 …
@@ -179,6 +193,8 @@ davacının tedavi gideri ve bakıcı gideri tazminatı taleplerinin hükmün ge
 Davacı ...'ün vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## Sakarya BAM 3. HD 2025/1726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172878800)
 
 Davalı .... Sigorta vekili cevap dilekçesinde; poliçe limiti olan 330.000 TL ile sınırlı sorumlu olduklarını, talep konusu istemlerin teminat dışı olduğunu, maluliyet ve kusurun tespiti gerektiğini, kabule göre ise ve ancak dava tarihinden faize hükmedilebileceğini beyanla, davanın reddini istemiştir.
 

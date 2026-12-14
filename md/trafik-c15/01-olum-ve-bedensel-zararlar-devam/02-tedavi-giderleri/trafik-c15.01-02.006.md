@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2019/2393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503668600)
+
 Davacı vekili, davalının trafik ve kasko poliçesi kapsamında ihtiyari mali sorumluluk sigortacısı olduğu aracı sevk ve idare eden davacının direksiyon hakimiyetini kaybetmesiyle gerçekleşen kazada yaralandığını, birçok tedavi gideri yapmak zorunda kaldığını ve çalışamadığı için kazanç kaybına uğradığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 7.000,00 TL. maddi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş; 24.04.2015 tarihli dahili dava dilekçesiyle, tedavi giderleri yönünden SGK Başkanlığı'nı davaya dahil etmiştir.
 
 Davalı ... şirketi vekili, davanın reddini savunmuştur.
@@ -42,6 +44,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, dahili davalı SGK Ba
 
 ## Yargıtay 17. HD 2019/1643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490872900)
+
 Davalı ...vekili, davanın reddini savunmuştur.
 
 …
@@ -58,9 +62,13 @@ Sonuç: Yukarıda açıklanan nedenlerle davalı ...Ş. vekilinin temyiz itirazl
 
 ## Yargıtay 10. HD 2019/1466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479898100)
+
 Kurum sigortalısına çarpması ile meydana gelen trafik kazası sonucu ödenen geçici iş göremezlik ödeneği ve yapılan tedavi masraflarının davalıdan tahsilinin istendiği eldeki davada, davalı tarafından kullanılan aracın zorunlu mali mesuliyet sigorta poliçesinin ilgili sigorta şirketinden celbi ile eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 20.02.2019 günü oybirliği ile karar verildi.
 
 ## Yargıtay 17. HD 2019/801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490357400)
 
 Davacı vekili, davacının sağlık sigortacısı olduğu dava dışı sigortalının geçirdiği trafik kazasında yaralandığını, durumunun acil ve ağır olması ile hastane sevki nedeniyle özel ... Hastanesi'nde 1 aydan fazla yatarak tedavi gördüğünü, tedavi masraflarını ilgili hastaneye ödeyen davacının sigortalısının haklarına halef olduğunu, acil sağlık hizmeti kapsamındaki tedavi giderlerinden SUT hükümlerine göre davalının sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 27.123,22 TL'nin ödeme tarihinden işleyecek ticari faiziyle birlikte davalıda tahsilini talep etmiş; 05.02.2015 tarihli ıslah dilekçesiyle taleplerini 36.826,81 TL'ye yükseltmiştir.
 
@@ -73,6 +81,8 @@ Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; dava
 Trafik Kanunu'nun 98. maddesinde yapılan değişiklik ve KTK'nun 8. maddesi gereği, davalı SGK'nın sorumlu olduğu tedavi gideri bedellerinin, konusunda uzman bilirkişi tarafından düzenlenen raporla, dosya kapsamına uygun biçimde saptanmış olmasına ve bu raporun hükme esas alınmış olmasına göre; davalı SGK Başkanlığı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA; 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davalıdan harç alınmamasına 04/02/2019 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2019/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505982100)
 
 Davalı ... Sigorta ...vekili davanın reddini savunmuştur.
 
@@ -87,6 +97,8 @@ Yukarıda açıklanan yasal düzenlemelere göre eldeki davada; 2918 sayılı Ya
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE;(2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2019/614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481476900)
 
 Dava, rücuan tazminat istemine ilişkindir.
 
@@ -111,6 +123,8 @@ Hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 17. HD 2019/10 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491800100)
+
 Davacı vekili, davalıların işleten/ sürücüsü ve trafik sigortacısı olduğu araçların karıştığı kazada, davacının sağlık sigortacısı olduğu dava dışı ... yaralandığını, Sağlık Sigorta Poliçesi kapsamında sigortalıları için 4.831,55 TL. tedavi giderini 06.02.2009'da ödediklerini, kazaya karışan her iki araç sürücüsünün de kusurlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 4.831,55 TL'nin ödeme (sigortacılar için dava) tarihinden işleyecek avans faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiştir.
 
 Davalı ...Ş. vekili, şirketlerine sigortalı araç sürücüsünün kusuru oranında ve poliçe limitiyle sınırlı biçimde zarardan sorumlu olduklarını, avans faizi isteminin yersiz olduğunu belirterek davanın reddini savunmuştur.
@@ -133,6 +147,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, dahili davalı SGK Ba
 
 ## Yargıtay 17. HD 2018/11897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472174200)
+
 Davacı vekili, davacının yaşı küçük oğlunun geçirdiği trafik kazasında yaralanıp kafa travmasına maruz kaldığını, davalı tarafın SGK ile anlaşmalı kurum olduklarını belirtmesi üzerine çocuğun tedavisinin davalı hastanesinde yapıldığını, davacıdan tedavi bedellerinin talep edildiğini ve başlatılan icra takibinin kesinleştiğini, davacının maaşından kesinti yapıldığını, davalının tedavi bedellerini SGK'dan tahsil etmesi gerekirken davacıdan talepte bulunmasının haksız olduğunu belirterek icra takibine konu edilen 56.910,38 TL'lik bedel ile fer'ileri yönünden davacının borçlu olmadığının tespitini, davacının ödediği bedellerin istirdatını ve takibin durdurulmasını talep etmiştir.
 
 Davalı vekili, SGK ile kurumları arasındaki anlaşma gereği, davacının oğlu için yapılan tedaviye ilişkin giderlerin birkısmının SGK'dan tahsil edildiğini, SGK ile aralarındaki sözleşmenin davacının bakiye tedavi giderlerini ödeme yükümlülüğünü ortadan kaldırmayacağını ve icra takibinin usule uygun olduğunu belirterek davanın reddini savunmuştur.
@@ -148,6 +164,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin tü
 
 ## Yargıtay 17. HD 2018/10288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481053200)
+
 Davalı ... şirketi vekili ve davalı ... vekili davanın reddini savunmuştur.
 
 …
@@ -157,6 +175,8 @@ Davalı ... şirketi vekili ve davalı ... vekili davanın reddini savunmuştur.
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle dahili davalı SGK vekilinin temyiz isteminin mahkeme hükmünün belirtilen yönlerden kesin olması nedeniyle REDDİNE, (3) nolu bentte açıklanan nedenlerle dahili davalı SGK vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/10130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460573300)
 
 Davalılar vekilleri, davanın reddini savunmuştur.
 
@@ -174,6 +194,8 @@ Bu durumda mahkemece, dava tarihi itibariyle davacının tedavi giderine ilişki
 SONUÇ: Yukarıda açıklanan nedenlerle dahili davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2018/9896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471739200)
 
 Dava, rücuan tazminat istemine ilişkindir.
 
@@ -193,6 +215,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/9810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463120500)
+
 Davalı ... Tur.
 
 …
@@ -201,6 +225,8 @@ Hükme esas alınan bilirkişi raporu incelendiğinde ise; hesaplanan tedavi gid
 (asıl dava bakımından) yargılamanın devamı sırasında 6111 sayılı Kanun'un yürürlüğe girdiği ve tedavi giderleri yönünden SGK Başkanlığı'nın yasal hasım haline geldiği gözetilip SGK Başkanlığı'nın davaya dahil edilmesi; davacı ...'nin yaralanması nedeniyle aldığı fizik tedavi hizmetini yurtiçinde de alabileceği, bu hizmet için İngiltere'ye gitmesinde zorunluluk bulunmadığı (bu yönde davacının iddia ve ispatı olmadığından), tedaviye hizmet eden zorunlu gider olmadığı için de uçak bileti-vize masrafı- yurtdışı fizik tedavi masrafları gibi bedellerin zarar sorumlularına yüklenemeyeceği hususları dikkate alınmak suretiyle, davaya konu edilen tedavi giderlerinden, KTK'nun 98. maddesinde 6111 sayılı Kanun ile yapılan değişiklik gereği, SGK'nın sorumluluğunda bulunan ve bulunmayan tedavi giderlerinin belirlenmesi için konusunda uzman başka bir doktor bilirkişiden denetime elverişli, ayrıntılı, gerekçeli bir rapor alınarak SGK'nın sorumlu olduğu tedavi giderlerinin saptanması;
 
 ## Yargıtay 17. HD 2018/8924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451534100)
 
 Davacı vekili; davalı ...'ın sevk ve idaresindeki ... plakalı aracın 10.07.2008 tarihinde neden olduğu trafik kazasında yaralandığını, diğer davalının ise aracın maliki olduğunu ileri sürerek 10.000,00 TL manevi tazminat, gelir kaybı, tedavi giderleri ve muhtemel iş gücü kaybının da tazmini için fazlaya dair haklarının saklı tutulmak kaydıyla 1.000,00 TL maddi tazminatın, her iki tazminatın da 10.07.2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -217,6 +243,8 @@ Bu durumda mahkemece, davacı tarafından talep edilen tedavi giderlerinden 2918
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının kabulüne, (2) numaralı bentte açıklanan nedenlerle, davalı SGK vekilinin diğer temyiz itirazlarının kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/8629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444406600)
 
 Davacı vekili, 08/07/2009 günü plakası ve sürücüsü tespit edilemeyen motosikletin karşıdan karşıya geçmek isteyen müvekkiline çarptığını, kaza sonucu müvekkilinin sağ ayak bileğinin kırıldığını, iş ve güçten kaldığını, tedavi giderlerini müvekkili tarafından ödendiğini belirterek 10.000 Pound iş ve güçten kalma tazminatı ile 5.000 Pound tedavi giderleri olmak üzere toplamda 15.000 Pound tazminatın yasal faizi ile davalıdan tahsilini talep etmiş, 09.04.2014 tarihli açıklama dilekçesi ile müvekkilinde işgücü kaybı oluşmadığını maddi tazminat taleplerinin tedavi giderleri ve yol giderlerine ilişkin olduğunu belirtmiştir.
 
@@ -236,6 +264,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle dahili davalı SGK
 
 ## Yargıtay 4. HD 2018/7039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462600500)
+
 Dava, trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -253,6 +283,8 @@ Sigorta şirketinin, işleten ve sürücünün kanundan ve sözleşmeden doğan 
 SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/5773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429865700)
 
 Davacı vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu araçların karıştığı kazada, davalı ... idaresindeki araçta yolcu olan Alman vatandaşı 3. kişinin ağır biçimde yaralandığını, davacı şirketin hastalık kasası mensubu olup kazada ağır yaralanan sigortalı için tedavi gideri ödemesi yaptıklarını, sigortalı için ödenen bedelden davalıların sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla bugüne kadar ödenen 26.198,68 Euro'nun kaza tarihinden işleyecek en ... mevduat faiziyle birlikte, davalıların kusurları oranında müştereken ve müteselsilen tahsilini talep etmiştir.
 

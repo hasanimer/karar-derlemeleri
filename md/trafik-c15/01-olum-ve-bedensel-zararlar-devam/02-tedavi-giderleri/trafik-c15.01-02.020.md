@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2024/278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995198300)
+
 İlk derece mahkemesince yapılan yargılama sonucunda; Davanın kabulü ile 13.948,20-TL geçici iş göremezlik zararı, 500.517,50-TL sürekli iş göremezlik zararı, 5.886,00-TL bakıcı gideri zararı, 25.000,00-TL protez bacak gideri (tedavi zararı) ve 100,00-TL tedavi yol gideri (tedavi gideri zararı) zararı olmak üzere toplam 545.451,70-TL maddi tazminatın davalı ...
 
 …
@@ -39,6 +41,8 @@ A.Ş. vekili, kazaya karışan ... plaka sayılı aracın uzun süreli olarak ki
 
 ## İstanbul BAM 40. HD 2024/155 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005921200)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -50,6 +54,8 @@ Hukuk Dairesinin 2021/6911 E. ve 2021/10351 K., 2021/5305 E. ve 2021/7685 K. say
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ vekili ile davalı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
 
 ## Ankara BAM 35. HD 2024/93 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993965000)
 
 Mahkemece, yapılan yargılama ve toplanan deliller neticesinde; kusur ve hesap raporlarının denetime elverişli olması sebebiyle mahkeme kabul edildiği, bakıcı giderinin davayla müracaat tarihinde doğmuş bir gider olması nedeniyle temerrüt tarihinden itibaren, protez bedelinin ise başvuru tarihinden sonra doğmuş gider olması nedeniyle ilk protez ihtiyacının doğduğu 05/10/2011 tarihinden itibaren avans faizi işletildiği gerekçesi ile davanın kısmen kabulüne, kısmen reddine, 82.480,00 TL protez gideri ve 1.355,76 TL bakıcı gideri olmak üzere toplam 83.835,76 TL maddi tazminatın, 1.355,76 TL’ye 02/06/2011 tarihinden, 82.480,00 TL’ye 05/10/2011 tarihinden itibaren işleyecek avans faizi ile davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiş; karara karşı davacı vekili ve davalı vekili tarafından istinaf yoluna başvurulmuştur.
 
@@ -69,6 +75,8 @@ Sosyal Güvenlik Kurumu'nun sorumluluğunu düzenleyen ve kaza tarihinde yürür
 Henüz yapılmamış olması nedeniyle Sosyal Güvenlik Kurumu'ndan talep edilemeyen tedavi giderleri, 2918 sayılı Yasanın 98. maddesi kapsamında ise ileride yapılacak giderler olarak dahi sürücü, işleten ve sigorta şirketinden talep edilemez.
 
 ## İstanbul BAM 40. HD 2024/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002597700)
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik sigortası bulunmayan aracın sebebiyet verdiği trafik kazasından kaynaklanan geçici ve sürekli iş göremezlik tazminatı ile bakıcı gideri tazminatı istemine ilişkindir.Dava tarihi itibariyle 2918 sayılı Karayolları Trafik Kanunu'nun (KTK) 97. maddesinde yapılan değişiklik yürürlükte olup davalı tarafça dava tarihinden önce davalı sigorta şirketine başvurulduğu ve bir miktar ödeme yapıldığı hususunda taraflar arasında bir ihtilaf bulunmamaktadır. Ancak davalı vekilince ek tazminat talebi için başvuru yapılmadığı ve eksik belge nedeniyle işlem yapılamadığı belirtilmektedir. Davacı tarafça başvuru şartının yerine getirildiği sabit olup, eksik belge ile müraacat yapılmış olsa dahi başvuru koşulunun yerine geldiğinin kabulü gerekeceğinden bu yöndeki istinaf itirazının reddi gerekmiştir. Sigorta şirketleri KTK'nin 98. madde dışında kalan sağlık gideri teminatı kapsamındaki geçici bakıcı gideri tazminatından poliçe limiti ile sorumludur.
 Kazanın meydana geldiği tarih itibariyle yürürlükte bulunan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları ve Yargıtay uygulamalarına göre, bakıcı gideri, tedavi giderleri kapsamında olup, trafik sigortasının "tedavi giderleri" klozundan ödenmesi gereken bir tazminattır. Dolayısıyla davalı vekilinin geçici bakıcı gideri tazminat talebinin "sakatlanma teminatı" kapsamında olması gerektiği yönündeki istinaf itirazı yerinde değildir. 111/2. maddesi uyarınca, tazminat miktarlarına ilişkin olup da, yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten başlayarak iki yıl içinde iptal edilebilir.Yasa’nın bu hükmünden yararlanmak için ibra belgesinin iptalinin açıkça ve ayrıca istenmesine gerek olmayıp, dava sırasında bu husus ileri sürülebileceği gibi, yapıldığı tarihten itibaren iki yıl içinde hükümlerinin kabul edilmediğine ilişkin bir irade açıklaması da yeterlidir. Somut olayda, davalı tarafından davacıya davadan önce 29/01/2019 tarihinde ödeme yapılmış, ibraname imzalanmıştır.
@@ -102,6 +110,8 @@ Davalı vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayıl�
 
 ## İstanbul BAM 45. HD 2024/17 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988798800)
+
 Dava, "Grup Sağlık Sigorta Poliçesi" kapsamında trafik kazası nedeniyle karşılanan tedavi giderinin rücuen tahsili istemine ilişkindir.
 
 …
@@ -132,6 +142,8 @@ Davalı sigorta şirketi aracın trafik sigortacısı olup kaza tarihi itibari i
 
 ## İstanbul BAM 8. HD 2023/2115 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982523700)
+
 Asliye Ceza Mahkemesi'nin 2016/410 Esas sayılı dosyasında ATK Trafik İhtisas Dairesi'nden alınan rapora göre kazanın meydana gelmesinde davalı sürücünün asli, davacının tali kusurlu olduğu, mahkemece aldırılan ve ceza yargılamasındaki tespitler ile uyumlu bilirkişi raporuna göre kazanın meydana gelmesinde davacının %25, davalının ise %75 oranında kusurlu olduğu, davacının %4 oranında maluliyetinin bulunduğu ve iyileşme süresinin kaza tarihinden itibaren 9 ay olduğu, denetime elverişli bilirkişi raporuna göre davacının geçici iş göremezlik zararının 9.047,09-TL, sürekli iş göremezlik zararının 21.599,11-TL, motosikletindeki değer kaybının 1.125,00-TL olduğu, davacı tarafça tedavi giderine ilişkin sunulan fatura bedelinin toplam 3.888,52-TL olduğu ve taleple bağlı kalındığında tedavi gideri zararının 3.483,02-TL olduğu, bu hali ile maddi tazminat talebinin kısmen kabulü gerektiği, kazanın oluş şekli, tarafların sosyo ekonomik durumu, kaza tarihi, davacının yaralanmasının niteliği göz önünde bulundurularak manevi tazminat isteminin de kısmen kabulü gerektiği kanaati ile;"Davanın kısmen kabul kısmen reddi ile ;Maddi Tazminat:
 9.047,09 TL geçici tam iş göremezlik , 21.599,11 TL sürekli kısmi iş göremezlik ,1.125,00 TL araç değer kaybı , ve 3.483,02 TL tedavi masrafı olmak üzere 35.254,22 TL maddi tazminat alacağının davalılardan alınarak davacıya verilmesine, Maddi tazminat alacağına 13.07.2016 tarihinden itibaren yasal faiz uygulanmasına, fazlaya ilişkin talebin reddine Manevi tazminat : 6.000,00 TL manevi tazminat alacağının davalı ... dan alınarak davacı tarafa verilmesine Alacağa 13.07.2016 tarihinden itibaren yasal faiz uygulanmasına, fazlaya ilişkin talebin reddine" karar verilmiş, karara karşı davalı sigorta şirketi vekili ve davalı ... vekilince istinaf kanun yoluna başvurulmuştur. Davalı sigorta şirketi vekilinin istinaf nedenleri; geçici iş göremezlik ve tedavi giderinden sorumluluğun SGK'ya ait olduğu ve sigorta poliçe teminatı kapsamında olmadığı hususuna ilişkindir.
 
@@ -142,6 +154,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1- İstanbul Anadolu 1. Asliye Tica
 …
 
 ## Sakarya BAM 3. HD 2023/1809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977795500)
 
 Davacı vekili dava dilekçesinde; davacı ...’nın sevk ve idaresinde olan ... plakalı motosiklet ile davalılardan Ulaşımpark Ulaştırma Hizmetleri Ticaret A.Ş.'nin işleteni olduğu ve diğer davalı ...’ın sevk ve idaresinde olan ... plakalı otobüsün Bosna Caddesi 19/1 sokak kavşağında çarpıştığını, bu kazaya ise tutanakta belirtildiği üzere tamamen davalı tarafın kullandığı aracın sebebiyet verdiğini, davalı yana ait aracın kontrolsüz olarak ve durmadan sola dönüş yaptığını ve şerit ortasına geldiğinde de çarpışma sonucu çift taraflı maddi hasarlı ve yaralamalı trafik kazasının meydana geldiğini, kaza tutanağında ...’nın aracının hızını kavşaklara gelirken azaltmak kuralını ihlal ettiği yazsa da kaza mahalline gelmeden hemen önce yol üzerinde bulunan kasislerin davacının zaten yasal sınırlara uygun olan daha da azaltmış olup, tutanakta iddia edilenin aksine davacının kontrollü bir şekilde ilerlemekte olduğunu, zira kazanın meydana geldiği yol kasislerinin olduğu bir yer olmakla birlikte hızlı gitme ihtimali, davacının aracının motosiklet olduğu da göz önüne alındığında hayatın olağan akışına aykırı olduğunu, davalının TBK m.
 

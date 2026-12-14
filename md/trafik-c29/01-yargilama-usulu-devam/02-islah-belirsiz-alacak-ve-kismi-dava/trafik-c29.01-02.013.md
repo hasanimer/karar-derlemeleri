@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/1952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966873400)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -38,6 +40,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 8. HD 2023/1818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959172800)
+
 Yönetmeliği'nin 9/1-ç hükmüne göre "Sigorta şirketinin malî bünye zaafiyeti nedeniyle sürekli olarak bütün branşlarda ruhsatlarının iptal edilmesi ya da iflası halinde ödemekle yükümlü olduğu maddi ve bedensel zararlar için" ...'na başvurulabileceği, 28/06/2011 tarihinde içinde yolcu olarak bulunduğu ... plakalı aracın yaptığı trafik kazası sonucu ...'un vefat ettiği, kızını kaybeden davacıya davalı ...'nın meydana gelen zararı tazminle yükümlü bulunması gerektiğinden, hükme elverişli görünen bilirkişi raporu doğrultusunda davanın kabulüne karar verilmesi gerekmiştir." gerekçesi ile; Davanın ıslah edilmiş hali ile KABULÜ ile 51.405,25.-TL 'nin dava tarihinden (28/12/2018) itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, verilen karar davalı vekili tarafından istinaf edilmiştir. Davalı vekilinin istinaf sebepleri;
 Dava tarihinden önce müvekkili kuruma gerekli belgelerle başvuru yapılmadığından, tazminat talebi için başvuru şartı yerine getirilmeden ikame edilen bu davanın usulden reddi gerekirken kabulünün hatalı olduğu, bu davadan ötürü müvekkili kurumun herhangi bir sorumluluğu bulunmadığı, ... plakalı aracın kaza tarihini kapsayan Trafik (ZMSS) Sigortası bulunduğu, bu hususun mahkemece de kabul edildiği, davanın ...
 
@@ -49,6 +53,8 @@ gerektiği düzenlenmiş, aynı değişiklikle sigorta kuruluşunun başvuru tar
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Davalı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 19. Asliye Ticaret Mahkemesi'nin 06/07/2020 tarih ve 2018/1255 Esas 2020/303 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2023/1796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952136900)
 
 Mahkemece yapılan yargılama sonucunda; iddia, savunma, toplanan deliller, bilirkişi raporları ve tüm dosya kapsamı değerlendirilerek; "18/10/2014 tarihli kazada, ... plakalı araç sürücüsü ...nun sevk ve idaresindeki aracı ile bölünmüş olan karayolunda aracının hızını aracın yük ve teknik özelliğine, yol koşullarına, hava ve trafik durumunun gerektirdiği şartlara uydurmak ve yolda önünde seyreden araçları güvenli takip mesafesinden takip etmek zorunda iken bu kurallara uymayarak ve ıslak zemin koşullarından aracın fren mesafesinin daha uzun olacağını göz önüne alarak önünde seyretmekte olan sürücü ... sevk ve idaresindeki ... plakalı aracı güvenli mesafeden takip etmesi gerekirken buna riayet etmeyerek dikkatsiz, tedbirsiz ve özen yükümlülüğüne aykırı hareketiyle bu kazanın meydana gelmesinde ... plakalı araç sürücüsü KTK m. 52-b, 84-d maddeleri gereği asli, tam yani % 100 kusurlu olduğuna kanaat getirilmiştir. ...
 Plakalı araç sürücüsü ...' in sevk ve idaresindeki aracıyla Küçükçekmece istikametinde E5 Karayolunda aracı ile giderken aracına diğer aracın arkadan çarpması ile sonuçlanan kazada, kazayı önleyebilmek için alabileceği bir önlem olmayıp, bu olayda herhangi bir kusurunun söz konusu olmadığı anlaşıldığından kusursuz olduğu kanaatine varılmıştır. Bilimsel veriler kullanılarak, araca ait tüm bilgiler gözetilerek, kazanın tarihi itibarı ile hesaplanan dava konusu değer kaybının toplam 10.887,00 TL olduğu kanaatine varılmıştır. Davacı taraf, 24/04/2019 tarihinde davasını ıslah etmiştir. Saptanan ve hukuksal durum karşısında; aracın dava konusu trafik kazası sonucu değer kaybı bedelinin 10.887,00 TL olduğu ve davacının ıslah beyanı da dikkate alındığında taleple bağlılık ilkesi gereğince haksız fiil sonucu fiil ile zarar arasında illiyet bağı bulunmakla ve davalı taraf araç sürücüsü % 100 kusurlu olmakla, zararın kusurlu aracın sigorta şirketi olan davalıdan tazmini gerektiği..." gerekçesiyle; -Davacının davasının kabulü ile;
@@ -62,6 +68,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yuka
 
 ## İstanbul BAM 8. HD 2023/1735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955036100)
+
 Mahkemece yapılan yargılama sonucunda; ''... olayın meydana gelmesinde davalıya sigortalı araç sürücüsünün tam kusurlu olduğu, davalının zararı karşılamak zorunda olduğu, hasar bedelinin ek raporda hesaplandığı, yapılan hesaplamanın denetlenebilir ve hüküm kurmaya elverişli olduğu, davacının, davalı sigorta şirketinden talep edebileceği hasar tazminatının 14.700,00 TL olduğu, aracın raporda tespit edildiği üzere daha önce defalarca kaza yaptığı ve bu kazalar sonucu aracın değer kaybına uğramayacağı anlaşılığından değer kaybına yönelik talebin reddine karar vermek gerektiği,davacının ıslah ile hasar bedeline ilişkin talebini artırdığı, bu bedelinde ıslah ile artırılan miktar üzerinden kabulünün gerektiği, davacı taraf hasar bedeli ve değer kaybı yanı sıra ekspertiz ücreti de talep etmiş olup, ekspertiz ücreti yargılama gideri olarak talep edilebileceğinden 250,00-TL ekpertiz ücretinin yargılama giderleri kısmında değerlendirmeye alındığı ''gerekçesiyle, Davanın KISMEN KABULÜNE, 14.700,00 TL hasar bedelinin temerrüt tarihi olan 18/11/2017 tarihinden itibaren yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, Değer kaybı talebinin reddine, karar verilmiştir.
 Karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri: davalı vekili, müvekkili şirket tarafından atanan ekspere araç fiziken gösterilmediğinden hasar dosyasının sonuçlandırılamadığını, bu nedenle davanın reddi gerektiğini, davacının taleplerinin fahiş olduğunu, davacının sunduğu ekspertiz raporunu kabul etmediklerini, müvekkili şirketin ekspertiz ücretinden sorumlu olmadığını, müvekkili şirketin sadece anlaşmalı servislerde yapılan onarım, tedarik ve işçilik bedellerinden sorumlu olabileceğini, araç geçmişte de kazalı olduğundan orjinal parçalarla onarılamayacağını, orjinal parçaların hasar bedeli tespitinde esas alınmasının hatalı olduğunu, hesabın trafik sigortası genel şartlarına göre yapılması gerektiğini, başvuru tarihinden itibaren faiz işletilmesinin de hatalı olduğunu belirterek kararın kaldırılmasını istemiştir.
 
@@ -70,6 +78,8 @@ Karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## İstanbul BAM 9. HD 2023/1652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947168000)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -88,6 +98,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A- Davacılar vekili, dava
 
 ## İzmir BAM 20. HD 2023/1651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956979400)
+
 Mahkemece; davanın reddine karar verilmiş olup, karara karşı davacı vekilince istinaf başvurusunda bulunulmuştur.
 
 …
@@ -95,6 +107,8 @@ Mahkemece; davanın reddine karar verilmiş olup, karara karşı davacı vekilin
 Somut olayda; davacı tarafça değer kaybı tazminatının 15.000,00 TL olacağının beyan edildiği, dava her ne kadar belirsiz alacak davası olarak açılmış ise de bilirkişi raporu alındığı ve alacağın artık belirli hale geldiği, bilirkişi raporu ile belirlenen tutarlarında kesinlik sınırının altında kaldığı, dolayısıyla dava değeri her halükarda karar tarihi itibarı ile HMK.'nun 341-(2) maddesinde düzenlenen kesinlik sınırının altında olup, ilk derece mahkemesince verilen karar kesin niteliktedir.
 
 ## İstanbul BAM 8. HD 2023/1453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940959300)
 
 Bu bakımdan sonuç doğuracak nitelikte de değildir. Öyle ise Mahkemenin hakim tarafından verilmiş, usulüne uygun bir kararı ve tebligatı bulunmadığından hakim imzasından yoksun bildirimin hukuken geçerli kabul edilmesi mümkün olmadığı gibi, usule aykırı ve geçersiz bu belgenin hak kaybına yol açacak şekilde sonuç doğurması da kabul edilemez. Dolayasıyla bu tebligatın anılan kanun hükmüne uygun oladığından gerekleri süresi içerisinde yerine getirilmemiş olsa dahi, buna dayanılarak isitnaf eden davacı vekilinin istinaf talebinden vazgeçmiş sayılmasına imkan yoktur. (Yargıtay 17.
 HD'nin 13.12.2017 tarihli 2016/15980 Esas ve 2017/11654 Karar sayılı ilamı)Bu nedenle, davacı vekilinin yerinde görülen istinaf talebinin kabulü ile ilk derece mahkemesinin 08.01.2020 tarihli davacı vekilinin istinaf talebinden vazgeçmiş sayılmasına ilişkin ek kararının kaldırılarak 15.11.2019 tarihli ek kararının incelenmesine geçilmesi gerektiği kanaatine varılmıştır.(2) Davacı vekilinin 15.11.2019 tarihli, gerekçeli kararın kesin nitelikte olduğundan bahisle verilen istinaf isteminin reddine yönelik ek karara karşı istinaf nedenlerinin incelenmesinde;Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat isteğine ilişkin olup; dava dilekçesinde fazlaya ilişkin haklar saklı tutulmak kaydıyla ve davanın belirsiz alacak davası olduğu belirtilmek suretiyle eldeki davanın açıldığı anlaşılmıştır. Belirsiz alacak davasında davacı, alacağının tam ve kesin olarak belirlenmesinden sonra HMK 107.maddesine dayalı olarak bir kez alacağını artırabilir.Ayrıca davasını HMK 176. ve devamı maddelerine göre bir kez de ıslah edebilir.Somut olayda, dava dilekçesinin içeriği dikkate alındığında dava belirsiz alacak davası olarak açılmıştır.
@@ -104,6 +118,8 @@ HD'nin 13.12.2017 tarihli 2016/15980 Esas ve 2017/11654 Karar sayılı ilamı)Bu
 -MUHALEFET ŞERHİ- Dava, trafik kazasından cismani zarar nedeniyle geçici-kalıcı iş göremezlik tazminatı ve bakıcı gideri istemine ilişkin belirsiz alacak davasıdır.Davacı tarafça, kaza tarihinde yaşı küçük olan (2003 doğumlu) ...'in yaralanmasıyla sonuçlanan kazada, davalıya ZMMS poliçesi ile sigortalı aracın dava dışı sürücüsünün kusurlu eyleminin bulunduğu iddiasıyla davalı tarafa husumet yöneltilmiş; davalı sigorta şirketince, kazanın meydana gelmesinde tarafların kusur durumlarının tespiti için rapor alınması istenilmiş, mahkemece; dosya kapsamında alınan ATK kusur raporuna göre kazanın meydana gelmesinde araç sürücüsünün kusurunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.Somut olaya bakıldığında; dava konusu kazaya ilişkin kaza tespit tutanağı düzenlenmediği …
 
 ## İzmir BAM 20. HD 2023/1425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942943200)
 
 Davacı vekili dava dilekçesinde özetle; 16.08.2018 tarihinde davalı ... ... San. ve Tic. A.Ş 'ye ait ve dava dışı ... isimli kişinin kontrolündeki ... plakalı aracın kontrolünü kaybetmesi neticesinde müvekkili ... sevk ve idaresindeki ... plakalı araç ile çarpışması neticesinde maddi hasarlı trafik kazası meydana geldiği, kaza sonrası tutulan kaza tespit tutanağında taraflara %50 oranında kusur dağılımı yapıldığı, müvekkilinin aracında meydana gelen hasarın, değer kaybının ve ikame araç bedelinin tespiti için İzmir 6.
 
@@ -127,6 +143,8 @@ Davalı ... San. ve Tic. A.Ş. yönünden yukarıda belirtilen gerekçeye göre 
 
 ## İstanbul BAM 40. HD 2023/1416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043771100)
+
 Sigorta AŞ'yi her türlü hak, dava ve alacaktan tamamen ibra ettiğini kabul ettiğini, başvuranın feragat dilekçesi sunmayarak davaya devam etmesinin dürüstlük ve iyi niyet kurallarına aykırı olduğunu, hak düşürücü süre dolduktan sonra davanın ıslahının mümkün olmadığını, davacının maluliyet artışı iddiasını destekler nitelikte delil sunmadığını, davacının maluliyet artışı iddiası değerlendirilirken ödeme tarihi olan 29/12/2016 tarihinden sonra bir artış yaşanıp yaşanmadığının ve illiyet bağının tespitinin gerektiğini, karara dayanak alınan bilirkişi raporunda amir mevzuat hükümlerine ve kanuna aykırı değerlendirme yapıldığını, poliçe tanzim tarihi itibarıyla geçici iş görmezlik tazminatı ve tedavi giderinin poliçe kapsamında olmadığını, ilgili maddenin lafzından da açıkça anlaşılacağı üzere, zarar gören üçüncü kişinin tedavisine başlanmasından sürekli sakatlık raporu alınıncaya kadar ortaya çıkan geçici iş göremezlik ve geçici bakıcı giderleri ve tedaviyle ilgili diğer giderler sağlık gideri teminatı kapsamında olduğundan SGK tarafından karşılanması gerektiğini, sigorta şirketinin ve ...nın bu teminat kapsamında sorumluluğunun sona erdiğini belirterek istinaf kanun yoluna
 başvurmuştur.HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.1-2918 sayılı Karayolları Trafik Kanununun (KTK) 109. maddesinin 1. fıkrası uyarınca; motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrar. Aynı maddenin 2. fıkrasına göre de dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uzun bir zamanaşımı süresi öngörmüş bulunursa, bu süre, maddi tazminat talepleri için de geçerlidir.
 
@@ -141,6 +159,8 @@ Yine, Türk Borçlar Kanunu'nun 168. maddesi uyarınca ödediği miktar oranınd
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 35. HD 2023/1401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960114200)
 
 Davacı vekili dava dilekçesinde; müvekkil desteği ...’ın sevk ve idaresindeki kamyona maden ocağından almış olduğu yük ile ocaktan çıktığı esnada aracının direksiyon hâkimiyetini kaybedip şarampole devrilmesiyle ölümlü ve maddi hasarlı trafik kazası meydana geldiğini, kaza sebebiyle müvekkili ...'ın vefat ettiğini, aracın ...
 

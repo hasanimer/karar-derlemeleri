@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893545900)
+
 Davacı vekili dava dilekçesinde; 07/02/2017 günü müvekkilinin yolcu olarak bulunduğu ... Sigorta A.Ş. tarafından ZMMS ile sigortalı araç ile davalı... Sigorta Şirketi tarafından ZMMS ile sigortalı aracın karıştığı kazada müvekkilinin yaralandığını ve maluliyetinin meydana geldiğini, kazanın meydana gelmesinde iki araç sürücüsünün de kusurlu olduğunu, kaza ile ilgili Çorum Cumhuriyet Başsavcılığı'nın 2017/1916 sayılı soruşturmasının devam ettiğini, zararlarından davalıların sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla geçici ve sürekli iş göremezlik nedeniyle toplam 3.200,00 TL maluliyet zararının temerrüt tarihlerinden itibaren işletilecek avans faiziyle birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 …
@@ -37,6 +39,8 @@ Trafik kazasından kaynaklanan maddi tazminat istemli davalarda kusur durumunun 
 Davacı vekilinin istinaf başvurusunun KABULÜ ile Ankara 13. Asliye Ticaret Mahkemesi tarafından verilen 28/02/2020 tarihli 2017/409 Esas 2020/150 Karar sayılı kararın, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881548600)
 
 Davalı ... davaya cevap vermemiştir.
 
@@ -78,6 +82,8 @@ Davacının tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'
 
 ## İstanbul BAM 9. HD 2023/530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884864400)
+
 Müvekkili kurumun davaya konu olayda kusuru bulunmadığını, SSK tarafından 25/01/2016 tarihinde ödeme yapıldığı belirtildiği halde müvekkil kurumda ayrıca böyle bir dava yoluyla ödeme talep edilmesinin usul ve yasaya aykırı olduğunu, davaya konu olayda müvekkili belediye çalışanının kusurunun bulunmadığı halde kusur yükleyen eksik ve hatalı bilirkişi raporuna dayanılarak müvekkil kurumun sorumlu tutulmasının usul ve yasaya aykırı olduğunu, davacının kusurlu olduğunu, bilirkişilerce hesaplanan miktarların da hatalı olduğunu, deliller toplanmadan karar verildiğini, müvekkili kurum yönünden davanın reddinin gerektiğini belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 Dosya kapsamından, 31/03/2011 tarihinde, davacı sürücü ... yönetimindeki ... plaka sayılı, içerisinde hasta bulunan ambulans ile tepe lambası yanar ve sireni açık şekilde yerleşim yerinde gündüz vakti iki yönlü yolda açık havada Karadon istikametinden Zonguldak istikametine seyir halinde iken olay yeri kavşak mahalline geldiğinde aracının ön muhtelif kısımları ile, istikametine göre sol taraftaki yoldan gelerek Zonguldak-Karadon karayoluna çıkıp karşıya Kilimli Beldesi istikametine geçmek isteyen Kilimli Belediyesine ait araç sürücüsü davalı ... yönetimindeki ... plaka sayılı kamyonetin ön sağ yan muhtelif kısımlarının çarpışması sonucu, davacı sürücünün yaralandığı dava konusu kazanın meydana gelmesi nedeniyle maluliyet tazminatı talep edildiği anlaşılmıştır. Davacının kaza nedeniyle hakkında düzenlenen maluliyet raporlarına göre; Zonguldak Atatürk Devlet Hastanesi'nin 21/01/2016 tarihli raporunda davacının engel oranının % 13 olduğu, 29/09/2017 ATK raporunda özetle;
 
@@ -115,6 +121,8 @@ Davalı ... Sigorta A.Ş. vekilinin ve davalı ... Sigorta A.Ş. vekilinin yerel
 
 ## Ankara BAM 21. HD 2023/511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884028600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirkete... numaralı kasko sigorta poliçesi ile sigortalı ....
 
 …
@@ -142,6 +150,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 9. HD 2023/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882244400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -161,6 +171,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekilinin yuka
 
 ## Ankara BAM 35. HD 2023/422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884138300)
+
 Davacı vekili dava dilekçesinde; 26/11/2015 tarihinde dava dışı sürücü ...'in sevk ve idaresindeki araç ile seyri sırasında davacının sevk ve idaresindeki motorsiklet ile çarpışması neticesinde yaralamalı maddi hasarlı trafik kazasının meydana geldiğini, kaza neticesi davacının yaralandığını, davalı tarafından sigortalanan araç sürücüsünün kazanın meydana gelmesinde asli ve tam kusurlu olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile kalıcı iş göremezlik bedeli olarak şimdilik 100,00 TL, geçici iş göremezlik bedeli olarak şimdilik 100,00 TL, bakıcı gideri tazminatı olarak şimdilik 100,00 TL olmak üzere toplam 300,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı, yasal süre içerisinde cevap dilekçesi sunmamıştır.
@@ -179,6 +191,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 reddine karar verilmesinde bir isabetsizlik görülmemesine ve mahkemenin gerekçesine göre, yerel mahkeme kararı usul ve esas yönünden hukuka uygun bulunduğundan HMK'nın 355. maddesi gereğince istinaf sebepleri ile bağlı kalınarak yapılan inceleme sonunda davacı vekilinin yerinde görülmeyen tüm istinaf taleplerinin HMK’nın 353/1-b-1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 9. HD 2023/420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881003700)
 
 Davacı vekili dava dilekçesinde özetle; 15.05.2011 tarihinde meydana gelen trafik kazasında ... marka tescilsiz, plakasız motosiklette yolcu olan davacının yaralandığını, kaza tarihinde 15 yaşında olan davacının boyunun bir daha uzamadığını, müvekkiline verilen sağlık kurulu raporunda %15 daimi sakatlığı olduğunun belirtildiği halen Yozgat Üniversitesi İktisat Fakültesine yeni kayıt yaptırdığını, müvekkilinin mezuniyetten sonra yapacağı işe göre emsal ücret araştırması yapılmasını, davalının bir miktar ödeme yaptığını ancak bu ödemenin yetersiz olduğunu belirterek belirsiz alacak olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL daimi maluliyet tazminatının kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir. Davacı ıslah dilekçesi ile talebini 156.557,00 TL'ye yükseltmiştir.
 

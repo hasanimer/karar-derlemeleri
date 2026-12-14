@@ -43,6 +43,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 9. HD 2025/633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136481300)
+
 Dava, yaramalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -55,6 +57,8 @@ Bu durumda dava, TTK'da düzenlenmiş olan sigorta hukukuna dayandığından TTK
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/4. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148900400)
 
 Davacı vekili dava dilekçesinde; 24.12.2011 tarihinde, plakası tespit edilemeyen aracın firari sürücüsünün karşıya geçiş için yaya geçidinde bulunan müvekkiline çarpması sonucu oluşan kazada müvekkilinin ağır yaralandığını, davacının kaza tarihinde 11 yaşında olduğunu ve gelirinin asgari ücret düzeyinde bulunduğunu, kazaya sebep olan araç sürücüsünün firari olması nedeni ile davacının zararından davalının sorumlu olduğunu, davacının zararının karşılanması talebi ile 02.12.2019 tarihinde yazılı başvuruda bulunulduğunu, arabuluculuk görüşmelerinin de olumsuz sonuçlanması nedeni ile iş bu davanın açılması zaruretinin hasıl olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 6.000,00.-TL sürekli maluliyet tazminatının başvuru tarihi olan 02.12.2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -69,6 +73,8 @@ Bu durumda, ... hakkında dava KTK'nın 109/2 maddesi gereğince ceza kanunundak
 
 ## İstanbul BAM 9. HD 2025/540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128495100)
+
 HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonucunda: Dava, kasko sigorta poliçesi ile sigortalı aracın, trafik kazasında hasara uğraması nedeniyle dava dışı sigortalısının zararını ödeyen sigorta şirketinin 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesi uyarınca ödediği tazminatın rücuen tahsili için başlatılan takibe itiraz üzerine itirazın iptali istemine dayanmaktadır. Uyuşmazlık, davanın zorunlu arabuluculuğa tabi olup olmadığı noktasında toplanmaktadır. 18/12/2018 tarihli Resmi Gazete'de yayınlanan 7155 sayılı Kanun'un 20. maddesi ile 6102 sayılı TTK'na eklenen 5/A maddesi ile; "(1) Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." ve geçici 12. maddesi ile de "(1) Bu Kanunun dava şartı olarak arabuluculuğa ilişkin hükümleri, bu hükümlerin yürürlüğe girdiği tarih itibarıyla ilk derece mahkemeleri ve bölge adliye mahkemeleri ile Yargıtayda görülmekte olan davalar hakkında uygulanmaz." düzenlemesi getirilmiştir.
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na (HUAK) "Dava Şartı Olarak Arabuluculuk" başlığı ile eklenen 18/A maddesinin 2. fıkrasında; "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi getirilmiştir.
 
@@ -80,6 +86,8 @@ Bu yasal düzenlemeler gereğince 01/01/2019 tarihinden sonra konusu bir miktar 
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/3. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118956000)
 
 Davacı vekili dava dilekçesinde; 11.06.2013 tarihinde davacı ...’e, evlerinin önünde mavi renkli, sepetli, plakası alınamayan bir motosikletlinin çarptığını ve yaralanmasına sebebiyet verdiğini, meydana gelen kaza ile ilgili Ankara Batı Cumhuriyet Savcılığı’nın 2013/16883 Hz. numarası ile soruşturma başlatıldığını ancak çarpan şahsın bulunamadığını, kaza nedeniyle davacı ...’nın vücudunda kırıklar oluştuğunu uzun süre yatağa bağımlı olarak hayatını sürdürdüğünü, başka birinin bakımına muhtaç kaldığını, zararların karşılanması için davalı ... başvuru yapıldığını ancak herhangi bir ödeme yapılmadığını belirterek, belirsiz alacak davasında tahkikat sonucunda davacının maddi zarar değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğu anda artırılmak üzere şimdilik, geçici iş göremezlik zararı için 100-TL, sürekli iş göremezlik zararı için 100-TL, bakıcı gideri için 100-TL, H.Ü.
 
@@ -107,10 +115,14 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1.
 
 ## İstanbul BAM 3. HD 2024/2242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063995400)
+
 Davacı tarafça dosyaya 04.08.2022 Tarihli Arabuluculuk Son Anlaşmama Tutanağı ibraz edilmiş olup,dava şartı eksikliği bulunmadığından bu yöne ilişkin davalı istinaf sebepleri yerinde görülmemiştir. Diğer istinaf sebeplerinin incelenmesiyle ; TBK m. 470 ve devamı maddelerinde düzenlenen eser sözleşmesi; yüklenicinin bir eser meydana getirmeyi, iş sahibinin de bunun karşılığında bir bedel ödemeyi üstlendiği sözleşmedir. Eser sözleşmesi, “iş sahibi” ile “yüklenici” arasında yapılan bir anlaşma uyarınca ve önceden kararlaştırılan belli bir bedel karşılığında, iş sahibinin denetimi ve gözetimi olmaksızın “bağımsız” bir çalışmayla bir nesnenin “yapımı veya bakımı-onarımı ya da üstlenilen bir işin yerine getirilmesidir. Eser sözleşmesinden kaynaklanan uyuşmazlıklarda, işin yapılıp teslim edildiğini ve iş bedeline hak kazanıldığını kanıtlama yükü yükleniciye, iş bedelinin ödendiğini ispat külfeti ise iş sahibine düşer. Somut olayda ;taraflar arasında araç tamirine dair yazılı bir sözleşme bulunmamaktadır. TBK’nın 12. maddesi uyarınca sözleşmelerin geçerliliği, kanunda aksi öngörülmedikçe, hiçbir şekle bağlı değildir.
 Eser sözleşmeleri de geçerliliği şekle bağlı olmayan sözleşmelerden olmakla sözlü, yazılı veya resmi şekilde akdedilebilirler. Ancak uyuşmazlık ve karşı tarafın hukuki ilişkiyi inkarı hâlinde eser sözleşmesinin varlığının da HMK'nın 200 ve devamı maddelerine göre ispatlanması gerekir. Dava konusu olayda ; cevap dilekçesi içeriği, servis kayıtları,faturalar ve diğer yazılı delillerle eser sözleşmesinin varlığı ispatlandığından,bu yönlere ilişkin istinaf sebepleri de yerinde görülmemiştir. Dosyadaki bilgi ve belgelere göre ; davacıya ait aracın davalı işyerinde 40.000,-km bakımının yapıldığı,sonrasında arızalanan aracın davalı servise çekici ile geterildiği,motor değişimi yapıldığı anlaşılmaktadır.Bu bakım/ onarım işleminin fen ve tekniğine uygun yapılıp yapılmadığı,kazanç kaybı oluşup oluşmadığı, araçta değer kaybına yol açıp açmadığı konularında uyuşmazlık bulunduğu anlaşılmaktadır. Tesbit dosyası kapsamında alınan bilirkişi raporunda ;
 
 ## İstanbul BAM 8. HD 2024/1837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090526200)
 
 A.Ş.'ye kiraya verildiğinin ve ruhsat sahibi ...şirketinin işleten olmadığının öğrenilmesi üzerine ...şirketinin davalı olmaktan çıkartılmasını talep ettikleri ve taleplerinin kabul edilerek ...şirketinin davalı olarak davaya katılmasına karar verildiği, yargılama sonucunda davanın kabul edilmesine rağmen taraf olmaktan çıkartılan ...lehine vekalet ücretine hükmedilmesinin hatalı olduğu hususuna ilişkindir. Davalı ...
 A.Ş. vekilinin istinaf nedenleri; trafik kazasına istinaden açılan maddi tazminat talebinin zorunlu arabuluculuğa tabi olmasına rağmen herhangi bir arabuluculuk görüşmesi yapılmaması nedeniyle davanın usulden reddine karar verilmesi gerektiği, kaza tespit tutanağı ile atfedilen kusuru kabul etmedikleri, sadece kaza tespit tutanağına dayanılarak tüm kusurun müvekkili tarafından kiralanan araç sürücüsüne verilmesinin hatalı olduğu, kusur durumunun bilirkişi aracılığı ile tespiti gerektiği, deliller sunulmadan ve tanıklar dinlenilmeden yokluklarında oluşturulan bilirkişi raporunun hüküm kurmaya elverişli olmadığı, tazminatı kabul etmemekle birlikte işletilecek faizin yasal olması gerektiği, HMK'nın 124/3 maddesi uyarınca taraf değişikliği yapılmasının hatalı olduğu, kazaya karışan aracın işleteninin müvekkili şirket olmadığı, mahkemece yeterli araştırma yapılmaksızın karar verildiği hususlarına ilişkindir.Dava, trafik kazasına bağlı araç hasarı nedeniyle değer kaybı ve kazanç kaybı istemine ilişkindir.
@@ -123,6 +135,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Başlıkta bilgileri yazılı bulun
 
 ## İstanbul BAM 8. HD 2024/1596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076329200)
+
 Davanın esası hakkında inceleme yapılabilmesi için varlığı gerekli hallere, olumlu dava şartları (mesela, görev, hukuki yarar gibi); yokluğu gerekli hallere ise olumsuz dava şartları denilmektedir (mesela, kesin hüküm gibi). Olumsuz dava şartlarından birisi mevcutsa veya olumlu dava şartlarından biri mevcut değilse, davanın esası incelenemez. Bunun amacı, bir davanın esası hakkında incelemeye geçilebilmesi için gerekli bütün şartları ve bunların incelenmesi usulünü tespit etmek, böylece davaların daha çabuk, basit ve ekonomik bir şekilde sonuçlanmasına yardımcı olmaktır. Dava şartlarından biri olmadan açılan dava da, nasıl bir usul işlemi yapılacağı, 6100 sayılı HMK’nın 115. maddesinde belirlenmiştir. Anılan maddenin ikinci fıkrasına göre “Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir.
 (-bkz..Yargıtay 8.Hukuk Dairesi'nin 2019/3280 esas, 2021/5603 karar sayılı 29/06/2021 tarihli kararı-) Öncelikle belirtilmelidir ki; arabuluculuk dava koşulunun gerçekleşmiş olduğu ve tutanağın sunulduğu incelenen dosya kapsamından tespit edilmiş olmakla, ilk derece mahkemesinin; davanın arabuluculuk dava koşulu sağlanmadığından reddi yönündeki kararında isabet bulunmamaktadır. Bu nedenle davacı vekilinin bu hususa temas eden istinaf başvurusu yerindedir. Ne var ki; itirazın iptali davası bakımından özel dava koşullarının somut olay bakımından değerlendirilmesi için trafik kazasından kaynaklanan tazminat istemli davalarda yetkili mahkemenin (icra dairesinin) hangi mahkeme olduğu ve trafik kazasına bağlı tazminat istemli davalarda, itirazın iptali davasına özgü koşulların gerçekleşip gerçekleşmediğinin belirlenmesi gerekir. İstanbul ...
 
@@ -134,6 +148,8 @@ Davanın esası hakkında inceleme yapılabilmesi için varlığı gerekli halle
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 19. Asliye Ticaret Mahkemesi'nin 29/04/2024 tarih ve 2024/15 Esas-2024/315 Karar sayılı kararına karşı davacı vekilinin istinaf başvurusunun gerekçe bölümünde açıklanan hususta kabulüne,a/İstinaf yasa yoluna başvuran davacı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davacıya iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran davacı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul 19. Asliye Ticaret Mahkemesi'nin 29/04/2024 tarih ve 2024/15 Esas- 2024/315 Karar sayılı kararının HMK'nın 353/1-b/2 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/1587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097300800)
 
 Davacılar vekili dava dilekçesinde; davalıların işleten, sürücü ve sigortacısı olduğu ... plaka sayılı araç ile davacıların ölen yakınları ...'ın yolcu olarak bulunduğu ... plaka sayılı aracın 22/01/2021 tarihinde neden oldukları kaza sonucu ...'ın öldüğünü, ölüm olayı nedeni ile davacılardan ...'in ölenin desteğinden yoksun kaldıklarını belirterek, her bir davacı için 100,00 TL destekten yoksun kalma alacağının tüm davalılardan, yine ölüm olayı nedeni ile acı ve üzüntü duyan tüm davacılardan kardeş olanlar ... için ayrı ayrı 10.000,00 TL, eş ve çocuklardan oluşan diğer davalı gurubunun her biri için 50.000,00 TL, davacı anne-baba için ayrı ayrı 20.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan kaza tarihinden işleyecek avans faizi ile tahsiline karar verilmesini istemiştir.
 

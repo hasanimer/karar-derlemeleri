@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009384200)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -41,6 +43,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekili, daval�
 
 ## Sakarya BAM 3. HD 2024/249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993626300)
+
 Davacı vekili istinaf dilekçesinde; mahkemece hüküm kurulurken kaza tarihi itibariyle işleyecek yasal faiz taleplerinin gözden kaçırıldığını, ilk derece mahkemesince hüküm altına alınmayan hükmedilen tazminatın kaza tarihinden itibaren işleyecek yasa faizi ile beraber davalıdan tahsili taleple davanın kabulüne karar verilmesini talep ettiklerini belirterek istinaf taleplerinin kabulü ile yerel mahkeme kararında hüküm altına alınmayan faiz taleplerinin kaza tarihinden itibaren ödenmesi yönünde karar verilmesini talep etmiştir.
 
 …
@@ -57,6 +61,8 @@ taraf vekillerinin bu hususlardaki istinaf isteminin kabulü gerekmiştir.
 Mahkemece yapılan yargılamada eksiklik bulunmamakla beraber, davalı sürücü bakımından kaza tarihi, davalı sigorta şirketi bakımından temerrüt tarihi esas alınarak yasal faize hükmedilmesi, yine davalı sigorta şirketi bakımından poliçe teminat limiti ile sınırlı olarak sorumluluğuna karar verilmesi gerektiğinin gözetilmemesi hatalı bulunmuş ise de; anılan yanılgıların giderilmesi için yeniden yargılama yapılmasına ihtiyaç duyulmadığından, HMK 353/1-b-2 maddesi gereğince taraf vekillerinin anılan hususlara ilişkin istinaf itirazları kabul edilerek, ilk derece mahkemesinin kararındaki hatalar düzeltilmek suretiyle yeniden hüküm kurmak gerekmiştir.
 
 ## Ankara BAM 35. HD 2024/218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005384700)
 
 Davacılar vekili dava dilekçesinde; 15/03/2018 tarihinde, davacı ... ve ...’in annesi olan ...’ın yolcu olarak bulunduğu davalı tarafından ZMMS ile sigortalı aracın kazası neticesinde vefat ettiğini, müvekkillerin ölenin desteğinden mahrum kaldığını, davalı ... Şirketi tarafından bir miktar ödeme yapılmış ise de ödemenin yetersiz olduğunu ileri sürerek, her bir davacı için 50.000,00'er TL'nin kaza tarihi olan 15.03.2018 tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan tahsilini istemiştir.
 
@@ -80,6 +86,8 @@ Desteğinin gelirinin asgari ücretin üzerinde olması durumunda, davadan önce
 Hukuk Dairesi kararları gereğince "borcun ifasına yönelik" olması nedeniyle güncellenmek suretiyle toplam tazminattan mahsup edilerek, kalan sigorta teminat limitini aşmamak üzere ve her bir davacı yönünden daha önceki yapılan ödemler nedeniyle kalan teminat miktarları nazara alınmak suretiyle karar verilmesi gerekirken, eksik inceleme ile karar verilmiş olması doğru görülmemiştir.
 
 ## Ankara BAM 35. HD 2024/191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994165900)
 
 Davalı ... Sigorta vekili cevap dilekçesinde; davadan önce usulüne uygun başvuru yapılmadığını, Yeni Genel Şartlara göre hesaplama yapılması gerektiğini, geçici iş göremezlik tazminatı, bakıcı gideri talebinin poliçe kapsamında olmadığını, kusur tespiti için rapor alınması gerektiğini, müterafik kusur indirimi ve hatır taşıması indirimi yapılması gerektiğini bildirerek davanın reddini istemiştir.
 
@@ -122,6 +130,8 @@ Somut olayda; poliçeye göre ölüm halinde kişi başına teminat limitinin 30
 
 ## Ankara BAM 26. HD 2024/144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999076700)
+
 Davacılar vekili dava dilekçesinde özetle; 19.05.2017 tarihinde, davacılar desteği ...’ün sevk ve idaresindeki ... plakalı kamyona, karşı yönden gelen ... sevk ve idaresindeki, davalı ...
 
 …
@@ -140,6 +150,8 @@ Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanun
 
 ## Ankara BAM 26. HD 2024/112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998256300)
+
 Mahkemece, esas ve birleşen davanın destekten yoksun kalma tazminatı ile manevi tazminat istemine ilişkin olduğu, dava konusu kazanın oluşumunda desteğin kusursuz, davalı sürüsünün asli ve tam kusurlu olduğu, hükme esas alınan bilirkişi raporunda desteğin eşi ... ... ile, kızı ... ...'ın destekten yoksun kalma tazminatının kalmadığı, kızı ...'ın destekten yoksun kalma tazminatının 13.298,34 TL oğlu ...'ın destekten yoksun kalma tazminatının 27.635,41 TL, babası ...'ın destekten yoksun kalma tazminatının 58.992,04 TL, annesi ... ...'ın destekten yoksun kalma tazminatının 66.224,96 TL olduğunun bildirildiği, manevi tazminatlar bakımından yapılan incelemede; davacılar ... ...’ın müteveffanın ikinci evliliğinden eşi, ... ... ve ...’ın kızı, ...’ın oğlu, ...’ın babası ve ... ...’ın annesi olduğu, meydana gelen kazada destekleri olan ...'ın yaşamını yitirdiği, davacıların desteklerinin ölümü nedeniyle manevi olarak zarara uğradıkları, tarafların sosyal ve ekonomik durumları, haksız eylemin ağırlığı, kusur durumu ve diğer hususlar dikkate alınarak manevi tazminat şartlarının oluştuğu, asıl dava yönünden maddi tazminat konusunda daha önce ödeme yapıldığından, bu durumun bilirkişi raporu
 ile sabit hale gelmesi nedeniyle reddine dair karar verilmesi, diğer davacıların maddi tazminat talepleri yönünden davacıların ilk ek rapora göre artırım yaptığı, davacı ... ...'ın (kızı) destekten yoksun kalma tazminatı kalmadığı, davacı ... ... için ıslah ile fazla talep edilen miktar yönünden reddine karar verildiği, sigorta şirketinin sorumluluğunun poliçe limiti ile sınırlı olduğu, daha önce ödemeler yaptığı anlaşılmakla, poliçe limitinden kalan miktarla sınırlı olmak üzere sorumlu tutulması gerektiği, zamanaşımı definin reddi gerektiği, sigorta şirketine açılan manevi tazminat ayrı bir sebebe dayanılarak reddedildiğinden ayrı ayrı ücreti vekalet takdir edilmesi gerektiği belirtilerek; asıl dava yönünden, davacı ... ...'ın davalılar ...
 
@@ -156,6 +168,8 @@ Birleştirilen dava davacılar vekilinin istinaf başvurusunun KABULÜ İLE; HMK
 
 ## İzmir BAM 11. HD 2024/109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996235800)
+
 Davalı ... sigorta şirketi poliçe limiti ile sorumludur. Davalı nezdinde düzenlenen zorunlu mali mesuliyet sigorta poliçe limitinin gerek KTK'da gerek Motorlu Taşıtlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında temerrüt tarihindeki yabancı para birimine göre belirleneceğine dair açık hüküm bulunmaması karşısında, limiti aşmayacak şekilde infazda terettüe neden olmamak üzere davacının TBK’nın 99. maddesi uyarınca seçimlik hakkını yabancı para alacağının fiili ödeme günündeki Türk Lirası karşılığı olarak tahsil edilmesi yönünde de kullandığı da gözetilerek davalının sorumluluğu cihetine gidilmesi, dava değeri yapılan yabancı paranın dava tarihindeki efektif döviz kuru karşılığı olan Türk Lirası esas alınarak harç ile karar tarihindeki tarifeye göre kabul edilen miktar üzerinden vekalet ücreti hesaplanması, kabul edilen dava değerinin poliçe limitini aşması halinde yargılama gideri ve vekalet ücreti yönünden sigorta şirketinin sorumluluğunun kabul edilen dava değerinin limite oranı dahilinde belirlenmesi hükmedilmesi gerekir.
 
 …
@@ -163,6 +177,8 @@ Davalı ... sigorta şirketi poliçe limiti ile sorumludur. Davalı nezdinde dü
 İzmir 3.Asliye Ticaret Mahkemesinin 21.01.2021 tarih 2016/705 E. - 2021/42 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2024/87 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996064700)
 
 Kaldırma kararı sonrası yapılan yargılama neticesinde, ''...somut olaya konu tek taraflı trafik kazasında sürücü ... ve yolcu ...'nın olay yerinde vefat ettiği, yolcular ... ve ...'nın yaralandığı, kazanın meydana gelmesinde sürücü müteveffa ...'nın asli ve %100 kusurlu olduğu; dosya içerisindeki nüfus kaydına göre, davacının ölenlerin annesi ve eşi olarak mirasçısı olduğu; alınan aktüer bilirkişi raporuna göre davacının müteveffa oğlu ...'nın ölümü sebebiyle kızı ...'a 17.07.2013 tarihinde ödenen 20.092-TL, imam nikahlı eşi ...'e 21.12.2015 tarihinde ödenen 59.908- TL sebebiyle kaza tarihinde cari olan 80.000-TL teminat limitinin tüketildiği; ancak davanın 05.11.2014 tarihinde ikame edildiği; dolayısıyla imam nikahlı eşe ödeme yapıldığı tarihte davalı sigorta şirketinin başkaca hak sahibi olduğunu bildiği; bu nedenle KTK'nın 96/f.2 maddesinde yer alan '' Başka tazminat taleplerinin bulunduğunu bilmeksizin zarar görenlerin birine veya birkaçına kendilerine düşecek olandan daha fazla ödemede bulunan iyi niyetli sigortacı, yaptığı ödeme çerçevesinde, diğer zarar görenlere karşı da borcundan kurtulmuş sayılır.'' düzenlemesinden yararlanamayacağı, ihmali sebebiyle oluşan zarardan
 sorumlu olduğu, bu nedenle her üç hak sahibinin bu dava tarihi itibariyle davalıya müracaat etmesi ve bu tarihteki ücret verilerine göre, hesaplanan zararların teminat limitini aştığı; dosya kapsamında alınan hükme esas alınmaya elverişli bilirkişi raporuna göre, kaza tarihindeki teminat limitine hesaplanan zararların oranlaması sonucu hak sahiplerine isabet eden tutara nazaran, davacı müteveffanın annesi ...'ye isabet eden tutarın 18.245,61- TL olduğu; davacı vekili tarafından 10/05/2023 tarihli dilekçesi ile talebini 18.245,61-TL olarak artırdığı, davalı sigorta şirketinin bundan sorumlu olduğu, davacının müteveffa eşi ...'nın ölümü sebebiyle destekten yoksun kalma tazminatı yönünden ise Sakarya 1.Asliye Hukuk Mahkemesi'nin 2009/36 E.
@@ -172,6 +188,8 @@ sorumlu olduğu, bu nedenle her üç hak sahibinin bu dava tarihi itibariyle dav
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı sigorta şirketi vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## İstanbul BAM 9. HD 2024/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993549900)
 
 İşbu sigorta, sigorta ettirenin haksız taleplere karşı müdafaasını da temin eder," hükmü ile poliçede teminat kapsamında olmak kaydı ile ZMMS üzerinde kalan kısmın İhtiyari Mali Mesuliyet Sigortasının kapsamına gireceği açıklanmıştır.Somut olayda 23/03/2015 tarihli iki taraflı trafik kazası ile davacı tarafın karşı araç ZMMS ihbar olunan ... Sigorta tarafından 22/06/2015 tarihinde davacı şirkete 21.700 TL ödendiği, ödemeye ilişkin dekontun ihbar olunan ... Sigorta A.Ş. tarafından sunulduğu, kaza tarihi itibariyle maddi hasara ilişkin ZMMS poliçe limitinin 29.000 TL olduğu, bu durumda ZMMS limitinin tüketilmediği görülmektedir. Davacı tarafından 18/09/2016 tarihli dilekçesi ile aracın onarıldığını, talebinin pert nedeni ile tazminat olmadığını, yüksek hasar nedeni ile tazminat olduğunu beyan ettiği, kaldıki ZMMS poliçesi kapsamında ... A.Ş. yetkili servisine 28.03.2015 tarihinde 21.700,00TL hasar ödemesi yapıldığı anlaşılmaktadır.
 Bu doğrultuda hasarın yetkili servis tarafından onarılmak suretiyle giderildiği, davacının 18/09/2016 tarihli dilekçesi ile de aracın onarıldığına ilişkin beyanda bulunduğu gözetildiğinde, bilirkişi raporunda aracın pert total olmadığına yapılan ödemenin yeterli olduğu yönelik değerlendirmenin yerinde olduğundan mahkemece bilirkişi raporunun hükme esas alınarak karar verilmesinde isabetsizlik bulunmamaktadır. Davacı vekilinin bilirkişi raporuna ve mahkeme kabulüne ilişkin istinaf başvurusu yerinde olmadığından davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilmiştir.

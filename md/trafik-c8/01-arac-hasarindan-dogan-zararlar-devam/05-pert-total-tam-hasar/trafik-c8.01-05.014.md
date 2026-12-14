@@ -21,11 +21,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2021/362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657474800)
+
 Yine davaya konu trafik kazası edeniyle Viranşehir Cumhuriyet Başsavcılığının 2013/22217 soruşturma sayılı dosyasında davacı tarafın iddiaları gerekli ve yeterli şekilde araştırılmış ve bu araştırma sonucunda düzenlenen Diyarbakır Kriminal Polis Laboratuvar Müdürlüğünün 08/10/2013 tarihli ekspertiz raporunda, olay yerinde bulunan parçalar ve materyalin tümünün ... plakalı motosiklete ait olduğu, başkaca bir araca ait olmadığının tespit edilmesi üzerine 02/06/2014 tarihinde bahse konu ölüm olayının gerçekleşmesinin, ölenin kendi dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle gerçekleştiği, 3. kişilere atfedilebilecek suç teşkil eden bir eylemin bulunmadığı gerekçesiyle kovuşturmaya yer olmadığına kararı verilmiştir. Bu durumda, trafik kazası iddia edildiği gibi plakası tespit edilemeyen kırmızı brandalı bir tırın sebep olduğu, bir başka deyişle çift taraflı bir trafik kazasının gerçekleştiği davacı tarafça ispat edilemediğinden, İlk Derece Mahkemesince de bu gerekçeyle davanın reddine karar verilmesinde herhangi bir isabetsizlik bulunmamaktadır. Bu nedenle davacı vekilinin istinaf başvurusundaki iddia ve itirazlar yerinde görülmemiştir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2021/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641318200)
 
 Bilirkişi incelemesine itirazlarının dikkate alınmadan yalnızca davacı yanın dosyaya sunduğu faturadan yola çıkılarak hükmün oluşturulduğunu, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.2.2.2 maddesinde ise;“Hak sahibi aracının, bu madde uyarınca Hazine Müsteşarlığınca belirlenen ölçütleri karşılayan, dilediği onarım merkezinde onarılmasını talep edebilir. Bu durumda sigortacı, araç kaza tarihi itibariyle anlaşmalı olduğu onarım merkezinde onarılsaydı uygulanacak parça, tedarik, işçilik ve diğer hususlara göre belirlenecek bedele göre ödeme yapabilir. Sigortacı söz konusu bedel uygulaması hakkında hak sahibini hasar ihbarından itibaren 2 iş günü içinde bilgilendirir.
 Sigortacı bu süre içinde anılan bildirimi yapmadığı takdirde bildirim konusu bedeli hak sahibine karşı ileri süremez." hükmü düzenlendiğinden gerek bilirkişi incelemesinde gerekse de hükümde %20 iskonto uygulanması hususunun dikkate alınmadığını, yine somut olayda muhatap, kanun, genel şart ve poliçe özel şartları düzenlemeleri gereği riziko ve hasarı ihbar edip gerekli bilgi ve belgeleri sigorta şirketine iletmesi ve Zorunlu haller dışında, rizikonun gerçekleştiği yer veya şeylerde bir değişiklik yapmaması gerekirken, tam aksi yönde davranması yükümlülüklerin kasten ihlali niteliğinde olduğunu, başvuranın müracaatı üzerine, 18.07.2017 tarihli cevabi yazı ile zarar miktarının tespiti ve denetlenmesi bakımından araç üzerinde ekspertiz incelemesine imkan tanınması için aracın bulunduğu adresin bildirilmesi ve aracın bildirildiği adreste hazır edilmesi ihtar edildiği, ancak yazıya herhangi bir cevap verilmeyerek huzurdaki davanın ikame edildiğini, bu nedenle de fatura üzerinden yapılan bilirkişi incelemesi ve kurulan mahkeme hükmünün usul ve yasalara aykırı olduğunu belirterek istinaf talep etmiştir.
@@ -36,6 +40,8 @@ Dava, maddi hasarlı trafik kazası nedeniyle girişilen takibe yönelik itiraz�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Bursa BAM 13. HD 2021/251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700439400)
 
 Davacı vekili dilekçesinde, müvekkiline ait ... plakalı aracının Bursa, Nilüfer, İhsaniye Mh., Barbaros Cd. 2. Vatan Sk.
 
@@ -57,6 +63,8 @@ Bursa 1. Asliye Ticaret Mahkemesinin 27/12/2018 tarih ve 2017/384 - 2018/1740 sa
 
 ## İstanbul BAM 9. HD 2020/3738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607252300)
+
 Şti. kaşe ve imzası bulunan, özetle "... plaka nolu aracın sigortadan tamir olmak üzere servise alındığı, ... daha sonra çalışanlarından ... nın 30 nisan 2014 günü akşamı aracı izinsiz olarak aldığı" açıklamasını içeren yazı fotokopisinin olduğu görülmüştür.Mahkemenin "dosyaya sunulan ekspertiz raporu kapsamında kazaya neden olan ... plakalı aracın bakım/onarım için bırakıldığı oto servisinde kaporta kalfası olarak çalışmakta olan muris ...' nın sevk ve idaresindeyken ölümlü trafik kazasının meydana geldiği" yönünde kabulü var ise de; müteveffanın SGK kayıtları da getirtilip incelenerek, aracın tamir için servise bırakılıp bırakılmadığı, bırakıldı ise ne zaman bırakıldığı konusunda, tamir için bırakan sigorta şirket kayıtları, tamire bırakılan ... Ltd. Şti. kayıtları, tamire ilişkin ekspertiz kayıtları ve dosyası ve gerektiğinde ihbar olunan ...San. Tic. Ltd. Şti. kayıtları incelenerek sonucuna göre değerlendirme yapılarak karar verilmesi gerekirken eksik inceleme ile yazılı olduğu şekilde karar verilmesi doğru olmamıştır.
 
 …
@@ -64,6 +72,8 @@ Bursa 1. Asliye Ticaret Mahkemesinin 27/12/2018 tarih ve 2017/384 - 2018/1740 sa
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577185100)
 
 Dava, tek taraflı trafik kazasından kaynaklanan maddi tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 
@@ -78,6 +88,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 8. HD 2020/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575766500)
+
 A.Ş.'nin kısmi hasarın ödenmesine muvafakat ettiğini, aracın pert olması durumunda alacağın kendisine ait olacağını belirttiği, davacının sigorta poliçesine dayalı olarak talepte bulunabilmesi için rehin hakkı sahibinden muvafakat alması gerektiği, bu nedenle davacının taraf sıfatını haiz olmadığı, araç hasar bedelinin 13.000,00-TL olarak tespit edildiği ve bu miktarın sigortalıya ödendiği, sigorta şirketinin gerçek hasar miktarından sorumlu olduğu, aracın pert kabûl edilmesinin mümkün olmadığı, bilirkişi raporunun hatalı olduğu, aracın sovtaj değeri olarak belirlenen miktar aracın rayiç değerinden indirildikten sonra sigortalıya yapılan 13.000,00-TL ödemenin de mahsup edilmesi gerektiği hususlarına ilişkindir.Dava, trafik kazası nedeniyle kasko sigorta şirketine yönelik maddi-manevi tazminat talebine ilişkin bulunmaktadır.1)İstinaf edenin sıfatına, istinafın kapsam ve nedenine, dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, hükme esas alınan 02/03/2015 tarihli bilirkişi heyeti raporu ile 07/09/2015 tarihli bilirkişi ek raporunun olaya, oluşa ve Yargıtay uygulamalarına uygun
 denetlenebilir gerekçeler içermesine, bu raporun hükme esas alınmasında bir isabetsizlik bulunmamasına, söz konusu raporlar ile davacıya ait aracın trafik kazası sonucu uğradığı hasar nedeniyle pert-total işlemine tabi tutulması gerektiğinin belirlenmesine, aracın ikinci el rayiç değerinin 33.000,00-TL olarak belirlenmesine, 13/05/2014 tarihli yazı ile dava dışı dain mürtehin ...
 
@@ -90,6 +102,8 @@ HÜKÜM: Gerekçe uyarınca;1- İstanbul 4. Asliye Ticaret Mahkemesi'nin 03/04/2
 
 ## İstanbul BAM 8. HD 2019/3827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539492200)
+
 Mahkemece;
 " davacı tarafın iddiaları, davalının beyanları, tanzim olunan bilirkişi raporları ve tüm dosya kapsamı birlikte değerlendirildiğinde; her ne kadar davacı tarafça meydana gelen kaza sebebiyle aracında oluşan hasarın tazmini amacıyla dava açılmış ise de, davacı tarafın iddialarına göre meydana gelen kazanın davacı ...'nun yaralandığı ve bu yaralanma sebebiyle davacının Okmeydanı Eğitim ve Araştırma Hastanesinde tedavi gördüğü, 2918 sayılı Karayolları Trafik Kanunun 5.ve 81.maddeleri ile Hazine Müsteşarlığının 2007/27 sayılı genelgeleri uyarınca tarafların sadece maddi hasarlı trafik kazalarında anlaşma halinde trafik zabıtası olmaksızın kaza tutanağı tutabileceği, bunun dışında yaralamalı yada ölümlü kazalarla, taraflar arasında anlaşma sağlanamayan kazalarla, yine sürücüsünün yaşı küçük, ehliyeti olmayan. . .vs.gibi kazalarda kaza tespit tutanağının mutlak suretle trafik zabıtası tarafından düzenlenmesi gerektiği, davacı iddiasına göre davacının söz konusu kazada yaralandığı, ancak tutulan tutanağın taraflar arasında anlaşmalı şekilde tutulmuş olduğu, yine davalı sigorta şirketi tarafından yaptırılan ekspertiz çalışmaları ve mahkememiz gözlemi sonucunda da, meydana geldiği ileri
 sürülen kaza sonucu oluşan hasar ile kaza fotograflarının uyumsuz olduğu, yine davacının yaralamalı trafik kazası olduğu iddiasına rağmen, zabıtaya tutanak tutturmayarak bildirim yükümlülüğüne aykırı davrandığı gerekçesiyle davanın reddine karar verilmiştir. Davacı vekili istinaf yoluna başvurmuştur. Davacı vekili istinaf dilekçesinde; dava konusu kazanın gerçek olduğunu, bilirkişi raporlarının hatalı olduğunu belirterek istinaf yoluna başvurmuştur. İstinaf edenlerin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede; davalı sigorta şirketi tarafından sigortalı ... plakalı araç ile davacıya ait ... plakalı aracın 24/04/2013 tarihinde çarpışmak suretiyle maddi hasarlı trafik kazasının meydana geldiği iddia edilmiştir.
@@ -100,6 +114,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve başlıkta yazılı 
 
 ## İstanbul BAM 40. HD 2019/548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561154700)
+
 Dava konusu kazanın, davalı sigorta şirketi nezdinde trafik sigortası ile sigortalı bulunan diğer davalı tarafa ait ... plaka sayılı aracın, park yerinden harekete geçtiği sırada arka tarafını kontrol etmemiş olması nedeniyle arka tarafta park halinde bulunan davacı tarafa ait yabancı plakalı araca çarpması şeklinde gerçekliştiği ve davalının, nizami park halinde bulunan araca çarpma kuralını ihlal etmesi nedeniyle tam kusurlu olduğu anlaşılmaktadır. Esasen kusur durumuna ilişkin taraflar arasında ihtilaf bulunmamaktadır.İlk Derece Mahkemesince hükme esas alınan zarar hesabına ilişkin bilirkişi raporunun incelenmesinde; Yargıtay 17.
 Hukuk Dairesinin 2015/3870 karar sayılı kararına atıfla, hasarın yabancı para birimi üzerinden hesaplanması gerektiği açıklanmış olmasına rağmen yabancı para birimi üzerinden yapılan hesaplamanın hatalı bir şekilde olay tarihi itibariyla satış kuru üzerinden Türk Lirasına çevrildiği, hasarlanan parçaların kalem kalem parça tutarlarının belirtilmediği, hasarlanan parça tutarlarının ne şekilde tespit edildiğinin, hangi bilgi ve belgelere dayalı olarak hesap yapıldığının açıklanmadığı, davacı tarafından Almanya'da yaptırılan ekspertiz işlemi neticesinde düzenlenen raporda belirtilen hasar tutarının, hangi gerekçelerle fazla bulunduğu rapor içeriğinden anlaşılamadığı gibi ülke şartlarından bahsedilmiş ise de hangi ülke şartları ve neye istinaden değerlendirme yapıldığının belirtilmediği, değer kaybına ilişkin yapılan değerlendirmenin de soyut ve afaki olduğu, ekspektiz bedelinin 873,46 Euro olarak mı yoksa 873,46 Türk Lirası olarak mı makul görüldüğünün anlaşılamadığı, bilirkişi raporunun bu haliyle hükme esas alınabilecek nitelikte olmadığı anlaşılmaktadır.O halde, Yargıtay 17.
 
@@ -108,6 +124,8 @@ Hukuk Dairesinin 2015/3870 karar sayılı kararına atıfla, hasarın yabancı p
 KARAR :Yukarıda açıklanan gerekçe ile;1-Taraf vekillerinin istinaf başvurusunun ayrı ayrı KABULÜNE,2-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-a/6. maddesi uyarınca İlk Derece Mahkemesi kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/1793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457396700)
 
 Davacı vekili, dava dilekçesinde; davalının sigortalısı olan ... plakalı araç tarafından 19/05/2016 tarihinde ...e ait ...plakalı araca çarpmak suretiyle İstanbul İlinin Eyüp İlçesinde maddi hasarlı trafik kazası meydana geldiğini, temlik edenin aracında oluşan değer kaybının ekte sunulan bağımsız eksper tarafından düzenlenen 04/05/2017 tarihli eksper raporuyla tespit edildiğini, buna göre kaza nedeniyle araçta en az 11.700,00 TL değer kaybı meydana geldiğini, temlik edenin aracında oluşan değer kaybı sebebiyle oluşan alacağın müvekkile temlik edilmekle bu alacağı talep ve dava haklarının müvekkile geçtiğini, sigorta şirketinin kaza sebebiyle oluşan her türlü zararı karşılamakla mükellef olduğundan oluşan değer kaybının da tazmin edilmesi gerektiğinin açık olduğunu, davalıya gönderilen ihtarnamenin sonuçsuz kaldığını beyanla, kaza sebebiyle oluşan değer kaybı için 11.700,00 TL ve bunun tespiti için yapılan ekspertiz ücreti masrafı olarak 354,00 TL olmak üzere toplam 12.054,00 TL alacağın fazlaya ilişkin haklar saklı kalmak üzere şimdilik 654,00 TL'sinin (354,00 TL tutarındaki kısmı ekspertiz ücreti ve 300,00 TL tutarındaki kısmı şimdilik değer kaybı alacağı olmak üzere) ticari
 işlerde uygulanan en yüksek temerrüt faiz oranı üzerinden ve kaza tarihinde kabul görülmez ise ihtar tarihinden itibaren işletilecek en yüksek temerrüt faizi ile birlikte davalıdan tazminine, yargılama giderleri ile vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep etmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2026/22 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189345300)
+
 Davalı vekili cevap dilekçesinde; ... plaka sayılı aracın müvekkili şirket nezdinde Karayolları Trafik Kanunun Zorunlu Mali Sorumluluk Sigorta Poliçesi ile sigortalı olduğunu, müvekkilinin sorumluluğunun poliçe limiti ile sınırlı ve sigortalı araç sürücüsünün kusuru oranında ve zarar nispetinde olduğunu, kabul anlamına gelmemekle beraber kazaya sebep olan olayda öncelikle kusur durumunun tespiti gerektiğini, davacının, sigortalısı olan davalı araç sürücüsüne ilişkin kusur ve zararını kanıtlaması gerektiğini, zararın kanıtlanamaması halinde müvekkili şirketin sorumluluğunun olmayacağını, mahkemece alınacak raporun Sakatlık Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporlarına ilişkin mevzuata göre düzenlenmesi gerektiğini, dava konusu sigortalı araç poliçesi genel şart değişikliği sonrasında yapılmış olup yeni genel şartların uygulanması gerektiğini, geçici iş göremezlik talebi, geçici bakıcı gideri, tedavi gideri ve yol giderinin sigorta teminatı kapsamında olmadığını, bu nedenle davanın reddi gerektiğini, kabul anlamına gelmemek kaydı ile, hazine müsteşarlığı tarafından, 14.05.2015 tarihli ve 29355 Sayılı Resmi Gazete’de Yayımlanan, 01.06.2015 tarihinde
 yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (trafik) Sigortası Genel Şartları kapsamında mahkemece yaptırılacak tazminat hesaplamalarında TRH 2010 kadın/ erkek mortalite tablosunun dikkate alınması gerektiğini bildirerek açılan davanın reddini istemiştir.
 
@@ -76,6 +78,8 @@ Somut olaya bakıldığında; davaya konu trafik kazası yaralamalı trafik kaza
 
 ## İstanbul BAM 9. HD 2025/2184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187360200)
+
 Davacı vekili dava dilekçesinde özetle; 12/01/2010 tarihinde ... Üniversitesi Hastanesi polikinlinikleri sağ kısmında beklediği esnada hastanede güvenlik görevlisi olarak çalışan davalı ... ...'nın yönetimindeki ... plakalı aracın davacıya birkaç kez üst üste çarparak yaralanmasına neden olduğunu, kaza nedeniyle davacının her iki iskium kolunad (oelviste) nondeplase kırıkların meydana geldiğini, kaza nedeniyle çalışmadığı ve tedavi masrafları sebebiyle ekonomik durumunun bozulduğunu ayrıca hayat fonksiyonlarının ağır derecede etkilediğinden büyük üzüntü yaşadığını belirterek 1.000,00 TL maddi, 100.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... cevap dilekçesinde özetle; olay günü park görevlisinin gelerek aracın yerini değiştirmek için anahtarı istediğini, işini bitirip araca döndüğünde aracın kaza yaptığı söylendiğini, kazayı yapanın güvenlik görevlisi olduğunu öğrendiğini, davanın hizmet kusuru sebebiyle açılması gereken bir dava olduğunu, davacının mütefarik kusurunun olduğunu belirterek davanın reddini talep etmiştir.
@@ -98,6 +102,8 @@ Bu madde hükmü gereğince, tazminat miktarlarına ilişkin olup da yetersiz ve
 
 ## Sakarya BAM 3. HD 2025/2024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178565200)
+
 Davacı vekili dava dilekçesinde; 01/08/2013 tarihinde müvekkili şirket çalışanı ... sevk ve idaresinde bulunan müvekkili şirkete ait 34 ... 0745 plakalı araç ile dava dışı ... tarafından kullanılan 06 ... 1387 plakalı araç arasında trafik kazası meydana geldiğini, 06 ...
 
 …
@@ -116,6 +122,8 @@ Her ne kadar mahkemece davaya uygulanması gereken 8 yıllık uzamış ceza zama
 
 ## İzmir BAM 11. HD 2025/1869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186095100)
+
 Davalı... A.ş.(...
 
 …
@@ -128,6 +136,8 @@ Yerel mahkemenin de kabulünde olduğu üzere KTK'nun 109/2 maddesi uyarınca ce
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/1757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183423100)
 
 Davacılar vekili dava dilekçesinde özetle; 24/12/2014 tarihinde, ... plakalı tırın şöförü ... ...'nun olayın meydana geldiği yerdeki şantiyeye inşaat demirleri getirdiğini ve demirleri boşaltmak için hiçbir tedbir almadan ve yalnız olarak inşaat demirlerini boşaltmak istediğini, adı geçenin; inşaat demirlerini boşaltmak için aracın kolunu çektiğinde o sırada yoldan geçmekte olan müvekkillerinin murisi l ...'ın üzerine ... bloğun düşmesi sonucunda vefat ettiğini, ölümü ile birlikte eş ve çocuklarının destekten yoksun kaldığını ve tüm davacıların manevi zarara uğradıklarını ileri sürerek, 1.000,00.-TL maddi tazminatın (belirsiz alacak davası) ve her bir davacı için 60.000'er-TL den toplam 240.000,00-TL manevi tazminatın olay tarihinden itibaren işletilecek faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.Davacı vekili 22.12.2020 tarihli dilekçesi ile maddi tazminat talebini davacı ... ... için 234.3371,11- TL,r ... için 61.034,86- TL, ... ... için 77.615,86-TL ve davacı ... için 72.878,43-TL olarak artırmış ve kaza tarihinden itibaren avans faizi talep etmiş;
 22.12.2021 tarihli dilekçesi ile maddi tazminat talebini davacı ... ... için 381.429,87-TL, ... için 69.587,27 TL, ... ... için 106.960,84-TL ve ... ... için 123.778,95 TL olarak ıslah etmiştir.Davalı ...
@@ -164,6 +174,8 @@ Davacıların desteği olan . .. kaza sonucu ölümüyle sonuçlanan trafik kaza
 
 ## İstanbul BAM 8. HD 2025/1638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175496200)
+
 Davacı vekili dava dilekçesi ile; müvekkilinin maliki olduğu, davalıya kasko poliçesi ile sigortalı çekici ve bağlı yarı römorkunu 11.12.2015 tarihinde parkedip evine gittiğini ancak ertesi gün aracını park ettiği yerde bulamadığını, araca ait asıl ve yedek anahtarları ile ruhsatının müvekkilinde olduğunu, aracının çalınması ile ilgili yaptığı şikayete ilişkin başlatılan cezai soruşturmanın halen derdest olduğunu, müvekkilinin zararının giderilmesi için davalı tarafa başvuruda bulunulmuş ise de aracın çalınmasının şaibeli olduğu gerekçesi ile herhangi bir ödemede bulunulmadığını, davalı şirkete riziko ihbarı telefonla yapılmış olmakla birlikte 26.12.2015 tarihinde mail atıldığını, TTK'nın 1427/2 madde hükmü gereğince ihbar tarihinden itibaren 45 gün geçmesi ile müvekkilinin alacağının muaccel hale geldiğini belirterek müvekkiline ait yarı römorkun rayiç değerinin tespiti ile fazlaya ilişkin hakları saklı kalmak kaydı ile (belirsiz alacak) 38.000,00-TL tazminatın davalı sigorta şirketinin temerrüde düştüğü 10.02.2016 tarihinden itibaren ticari işlere yönelik temerrüt faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.Davalı vekili cevap dilekçesi ile; talebin
 riziko tarihi itibariyle zamanaşımına uğradığını, belirsiz alacak davası açılmasının kanuna aykırı olduğunu, müvekkili şirkete rizikonun, 7 ay sonra ihbar edilmesi nedeniyle doğru ihbar yükümlülüğünün yerine getirilmediğini savunarak davanın reddine karar verilmesini talep etmiştir.İlk derece mahkemesince;
 6102 Sayılı TTK 1420. maddesinde, sigorta sözleşmelerinden doğan bütün taleplerin iki yılda zamanaşımına uğrayacağının genel kural olarak düzenlendiği, davaya konu olayda, sigortalı aracın 11/12/2015 tarihinde çalındığının beyan edildiği, savcılık şikayetinin 20/12/2015 olduğu, 24/12/2015 tarihinde dosyanın daimi aramaya alındığı, davacının dava açmadan önce davalı sigorta şirketine 26/12/2015 tarihinde başvurduğu, bu davanın ise 20/02/2023 tarihinde açıldığı, olayda uygulanması gereken zamanaşımı süresinin 2 yıl olduğu, dava tarihi dikkate alındığında zamanaşımı süresinin dolduğu, davanın kasko sigorta poliçesine dayalı tazminat istemine ilişkin olması nedeniyle 2918 sayılı KTK'nın 109. maddesinde yer verilen uzamış ceza zamanaşımının uygulanamayacağı gerekçesi ile;"Davanın zamanaşımı nedeniyle REDDİNE" karar verilmiş, karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; davaya konu çalınma olayı ile ilgili yürütülmekte olan cezai soruşturmanın halen devam ettiği, TBK m.
@@ -178,6 +190,8 @@ HD'nin 06.07.2020 tarihli 2019/1089 E. - 2020/4351 K. sayılı ilamları)Açıkl
 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/1526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185180400)
 
 Davacı vekili dava dilekçesinde; davalı ... Sigorta A.Ş. 'ye trafik sigorta poliçesiyle sigortalı, diğer davalı ... İnş.
 
@@ -205,6 +219,8 @@ Davalı ... Sigorta A.Ş. vekilinin ek karara karşı ve davalı ... A.Ş. vekil
 
 ## İstanbul BAM 40. HD 2025/1447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171951500)
+
 Davacı vekili dava dilekçesinde özetle; davalıya zorunlu mali sorumluluk sigortası (ZMSS) poliçesi ile sigortalı, davacının eşi ...'nun idaresindeki ... plakalı araç ile tamamen kusurlu olarak 05/04/2009 tarihinde ... plakalı araca çarpması sonucu davacının eşinin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 500 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 16/04/2021 tarihli bedel belirleme dilekçesiyle talebini 150.000 TL olarak belirlemiştir.
 
 …
@@ -217,12 +233,16 @@ A-Davalı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince 
 
 ## İstanbul BAM 8. HD 2025/1306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167387100)
+
 Gerek TBK, gerekse genel şartlarda, motorlu araç kazalarında birlikte sorumluların birbirlerine rücu edebilmeleri için öngörülen süre, sorumlunun öğrenildiği tarihten itibaren 2 yıl olarak düzenlenmiş olup, KTK'nın 109. maddesindeki uzamış zamanaşımı süresinin zarar sorumlularının birbirlerine karşı açacakları rücu davalarında uygulanamayacağı açıktır. (-bkz..Yargıtay 4.
 Hukuk Dairesi'nin 2022/12393 E. - 2025/8608 K. sayılı kararı-) Davacının istinaf dilekçesinde belirttiği zamanaşımı sürelerinin somut olayda uygulanma imkânının bulunmaması, trafik kazası sonucu zarar gören kişiler tarafından zarar verene karşı açılacak davalarda uygulanmasının söz konusu olması, iş bu ... şirketi tarafından zarar görenlerin zararı giderildikten sonra tazminatın teminat kapsamında kalmadığından bahisle kendi akidi (sigortalısı) aleyhine açılacak davalarda zamanaşımı süresinin KTK’nın 109/4 maddesinde ayrıca düzenlenmiş olmasına göre buna ilişkin istinaf talepleri yerinde görülmemiştir.Bu itibarla; dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere göre; kanunun olaya uygulanmasında hata edilmediği, ihtilafın doğru olarak tanımlandığı, inceleme konusu kararın usul ve esas yönünden hukuka uygun olduğu, kararda kamu düzenine aykırılık bulunmadığı anlaşıldığından, davacı vekilinin yerinde bulunmayan istinaf kanun yolu başvurusunun HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/1054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158821000)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

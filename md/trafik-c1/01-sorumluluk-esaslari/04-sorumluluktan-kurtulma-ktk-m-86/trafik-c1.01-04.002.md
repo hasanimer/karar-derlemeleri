@@ -40,6 +40,8 @@ Yukarıda (2) numaralı bentte açıklanan sebeplerle davalılar vekilinin temyi
 
 ## Yargıtay 4. HD 2025/15791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198119300)
+
 Davacı vekili dava dilekçesinde; davalının işleteni olduğu ve kendilerine sigortalı olan araç sürücüsünün 09.06.2004 tarihinde dava dışı ...'a kasten çarptığı ve yaralanmasına neden olduğunu, ...'ın maluliyeti nedeni ile yapılan aktüer hesaplama ile zararının 90.333,15 TL olarak belirlendiği ancak poliçe limitinin 40.000,00 TL olduğunu ve bu miktarın 12.11.2012 tarihinde ödendiğini, söz konusu kasti eylem nedeni ile ödenen miktarı davalıdan rücu edebileceklerini beyanla 40.000,00 TL'nin 12.11.2012 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -55,6 +57,8 @@ Karayolları Trafik Kanununun 86. maddesine göre; işleten, kendisinin veya eyl
 Davacı ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/15717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189383000)
 
 Davacı vekili dava dilekçesinde; davalının ZMSS poliçesi ile sigortaladığı ve davacının desteğinin sevk ve idaresindeki aracın bariyerlere çarpıp takla atması ile 24.08.2010 tarihinde ölümlü tek taraflı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının eşi olan desteğinin vefat ettiğini, davalı tarafa başvuru yapıldığını beyanla fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 45.000,00 TL destekten yoksun kalma tazminatının 01.06.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiş ve ıslah dilekçesiyle talebini 140.602,71 TL'ye yükseltmiştir.
 
@@ -90,6 +94,8 @@ Yukarıda açıklanan sebeplerle davacılar vekilinin temyiz itirazlarının kab
 
 ## Yargıtay 4. HD 2025/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162673800)
+
 Davacı vekili dava dilekçesinde; davalı ... nezdinde zorunlu mali sorumluluk sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp fazlaya dair hakları saklı kalmak kaydı ile toplam 5.000,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -112,6 +118,8 @@ Yukarıda açıklanan sebeplerle davacı vekilinin temyiz itirazının kabulü i
 
 ## Yargıtay 4. HD 2024/8324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115192600)
+
 Davacı vekili dava dilekçesinde; 05.10.2019 tarihinde davacının sevk ve idaresindeki araç ile zorunlu trafik sigortası olmayan aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak maluliyetinin oluştuğunu, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydı ile sürekli iş göremezlik tazminatı olarak 20.000,00 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, talebini 178.839,04 TL'ye yükseltmiştir.
 
 …
@@ -127,6 +135,8 @@ Davalı ... vekili cevap dilekçesinde; kazaya karışan aracın geçerli bir tr
 Değerlendirme bölümününde açıklanan sebeplerle davalı ... vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/5315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071448100)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın husumet yokluğundan usulden reddine, birleşen davanın kabulüne karar verilmiştir.
 
@@ -148,6 +158,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2024/4614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107678000)
+
 Davacı vekili; davalı şirkete sigortalı araçta yolcu olarak bulunan müvekkilinin meydana gelen tek taraflı kazada yaralandığı ve omurilik kırığı oluştuğunu, davalı ... şirketinin 05.06.2018 tarihinde yaptığı 11.000,00 TL ödemenin zararı karşılamadığını belirterek fazla hakları saklı kalmak üzere şimdilik 100,00 TL geçici ve 100,00 TL sürekli iş gücü kaybı tazminatının 27.04.2018 tarihinden faiziyle davalıdan tahsilini istemiştir.
 
 Davalı ... şirketi vekili; istemin zamanaşımına uğradığını, emniyet kemeri takılı olmayan davacının müterafik kusurlu olduğunu, olayda hatır taşıması bulunduğunu, geçici iş göremezlik zararının poliçe teminat dışı olduğunu, müvekkili şirketin davacının zararını giderdiğini savunarak davanın reddini istemiştir.
@@ -167,6 +179,8 @@ Karayolları Trafik Kanunu'nun (KTK) 91 inci maddesinde; "İşletenlerin, bu Kan
 
 ## Yargıtay 4. HD 2024/1140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118999800)
+
 Davacı vekili dava dilekçesinde; 10.08.2013 tarihinde davacının yolcu olduğu davalıya ZMMS poliçesi ile sigortalı aracın yaptığı tek taraflı trafik kazası sonucu müvekkilinin yaralandığını, davalı tarafından 64.258,11 TL yapılan ödeme düşülmek suretiyle, sürekli ve geçici iş göremezlik tazminatı ile geçici bakıcı gideri için fazlaya ilişkin hakları saklı tutularak 150,00 TL tazminatın temerrüt tarihinden işleyecek temerrüt faizi ile birlikte davalıdan tahsilini talep etmiş, talebini 15.10.2021 tarihli dilekçe ile 66.098,80 TL'ye yükseltmiştir.
 
 …
@@ -185,6 +199,8 @@ Değerlendirme bölümün (1) numaralı bendinde açıklanan sebeplerle davalı 
 
 ## Yargıtay 10. HD 2023/13486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021364700)
+
 Davalılar vekili cevap dilekçesinde özetle; kazanın kamyonun ön sol lastiğinin patlaması neticesinde hakimiyetten çıkarak meydana geldiğini, davalı ... ile o tarihte tescil maliki olan ... Nakliyat Tic. ve San.
 
 …
@@ -201,6 +217,8 @@ Davaya konu olay iş kazası olmakla beraber trafik kazası niteliğinde olması
 
 ## Yargıtay 4. HD 2023/11288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115323000)
+
 Davacı vekili dava dilekçesinde; davacının maliki olduğu araç ile davalıca zorunlu mali sorumluluk sigorta poliçesi ile sigortalı aracın 19.02.2021 tarihinde karıştığı çift taraflı maddi hasarlı trafik kazası sonucu davacının aracının hasara uğradığını belirterek fazlaya dair hakları saklı kalmak kaydı ile şimdilik 5.000,00 TL hasar bedeli, 761,00 TL ekspertiz ücreti ile 1,00 TL araç değer kaybı olmak üzere toplam 5.762,00 TL tazminatın yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslahla talebini 43.000,00 TL hasar bedeli tazminatına yükseltmiştir.
 
 …
@@ -216,6 +234,8 @@ Davalı vekili cevap dilekçesinde; hasar onarım hesabında basit bir onarımla
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/10969 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115402900)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -237,6 +257,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2023/6587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990434300) ⚠ Bedesten künyesindeki karar tarihi (17.05.2023) metindeki hüküm tarihiyle (05.04.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davalı vekili cevap dilekçesinde; davanın reddini istemiştir.
 
 …
@@ -252,6 +274,8 @@ Davacı vekili temyiz dilekçesinde; hukuka aykırı olarak lehlerine 3.400 TL v
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davacı vekilinin temyiz itirazının kabulü ile ... kararının 6.2. bendinde yer alan "3.400 TL" ibaresi çıkartılarak yerine "9.200,00 TL" ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA;
 
 ## Yargıtay 4. HD 2023/1624 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982646800)
 
 Davacı vekili dava dilekçesinde; davalının trafik sigortacısı olduğu aracın davacının idaresindeki araca çarpmasıyla 18.10.2019 tarihinde meydana gelen kaza sonucunda davacının yaralanıp % 8 oranında malul kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 200,00 TL tazminatın ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 03.06.2021 tarihli ıslah dilekçesiyle taleplerini 46.916,00 TL'ye yükseltmiştir.
 
@@ -270,6 +294,8 @@ Zorunlu Mali Sorumluluk Sigortası, motorlu bir aracın karayolunda işletilmesi
 Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2022/15027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858867800)
 
 Davacı vekili; davalının, müvekkiline ait ... plakalı kamyonda şoför olarak çalışmakta iken sevk ve idaresinde bulunan bu aracı dava dışı ...a kullandırdığını, ...ın alkollü araç kullanırken 03.07.1994 tarihinde iki kişinin ölümüne, bir kişinin yaralanmasına sebep olacak şekilde kaza yaptığını, bunun üzerine Lüleburgaz Asliye Hukuk Mahkemesinin 1996/579 Esas sayılı dosyası ile ölen ve yaralananların hak sahipleri tarafından açılan maddi ve manevi tazminat davası üzerine davacılar ile yapılan görüşme sonucunda anlaşma ile maddi ve manevi tazminat konusunda toplam 17.000,00 TL ödendiğini, 17.000,00 TL'nin taraflarına ödenmesi için ihtarname çektiklerini ancak bugüne kadar herhangi bir ödeme yapılmadığını ileri sürerek 17.000,00 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -291,6 +317,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/2414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801901300)
+
 Buna göre kazanın oluşumunda araç işleten davalı ...’nin kaza tarihinde sinir krizi geçiren ...’ı kolluk görevlisi eşliğinde sağlık görevlileri ile birlikte hasta nakil aracı ile hastaneye nakletmesi gerekirken gerekli önlemleri almayarak kendi özel aracıyla hastaneye götürmesi eylemi nedeniyle kusurlu olduğu, 2918 sayılı Karayolları Trafik Kanunu’nun 86/1. maddesinde araç işletenin kazanın üçüncü bir kişinin ağır kusurundan ileri geldiğini ispat ederse sorumluluktan kurtulacağı hüküm alıntına alınmış olmakla birlikte, davalı ...’nin kazanın oluşumunda kusurlu olduğu anlaşılmasına göre olayımızda anılan Kanun maddesinin uygulanma imkânının olmadığı görülmüştür.
 
 …
@@ -298,6 +326,8 @@ Buna göre kazanın oluşumunda araç işleten davalı ...’nin kaza tarihinde 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin tüm, davacı vekilinin diğer temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797202600)
 
 Davacı vekili, davalıya sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada davacının yaralandığını ve malul kaldığını açıklayıp 334.601,00 TL maddi tazminatın tahsiline karar verilmesini talep etmiştir.
 
@@ -312,6 +342,8 @@ Karayolları Trafik Kanununun (KTK) 104. maddesine göre; Motorlu araçlarla ilg
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/8806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799548000)
 
 Davacı vekili; davalının trafik sigortacısı olduğu aracın davacıya çarpmasıyla oluşan kaza sonucunda davacının yaralanıp % 8 oranında malul kaldığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 40.050,00 TL tazminatın avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
 

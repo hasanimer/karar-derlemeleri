@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2008/2278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870832100)
+
 Davacılar vekili, müvekkillerinin sürücüsü ve maliki olduğu... plaka sayılı aracın, davalının sevk ve idaresindeki....plaka sayılı araçla çarpışması sonucu hasarlandığını belirtip, fazlaya ilişkin haklarını saklı tutarak, 4.691,00 YTL. hasar ve 4.000,00 YTL değer kaybı olmak üzere toplam 8.691,00 YTL tazminatın 22.08.2005 kaza tarihinden, 130,00 YTL hasar tespit giderinin de 24.08.2005 ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, yetkiye, kusura ve hasar miktarına itiraz ederek davanın reddini savunmuştur.
@@ -37,6 +39,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle, davalının sair temyiz
 
 ## Yargıtay 13. HD 2007/9871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839239500)
+
 Davacı, davalı ... Oto Pazarlama A.Ş..den satın aldığı araç ile iki kez kaza yaptığını ve yetkili servise götürdüğünü, onarıma ilişkin faturalardan birinin de aynı davalı şirket tarafından düzenlendiğini, yapılan onarımların usulüne uygun olmadığını öne sürerek, ayıplı hizmet nedeniyle satım sözleşmesi feshedilerek, araç bedeli kadar maddi tazminata hükmedilmesini talep etmiştir.
 
 Davalı, taraf, davanın reddini savunmuştur.
@@ -51,6 +55,8 @@ SONUÇ: Birinci bentte açıklanan nedenlerle davalının diğer temyiz itirazla
 
 ## Yargıtay 13. HD 2007/9571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838965500)
+
 Davacı, satın aldığı aracın, ... süresi içinde sık sık arızalandığını ve pek çok kez servise götürülmesine rağmen arızaların giderilemediğini, ayıplı olduğunu, araçtan faydalanamamasının sürekli hale geldiğini bildirerek araç için ... olduğu bedelin kendisine iadesini ve eğer bu mümkün olmazsa, araç bedelinden ayıp oranında indirim yapılmasını istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -63,6 +69,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalının sair temyi
 
 ## Yargıtay 14. HD 2007/7558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850353300)
+
 Az yukarıda sözü edildiği üzere, bilirkişilerin 13.2.2003 tarihli raporlarında saptadıkları “prefabrik konut” bütünleyici parça (yapı) niteliği taşımayıp daha çok menkul hükmünde olduğundan temliken tescil davasına konu olamaz. Her ne kadar, prefabrik konut içindeki bazı unsurların yapının sökülüp götürülmesi halinde yapıya değer kaybettireceği bilirkişilerce ileri sürülmüşse de bu değer kaybı prefabrik konut niteliğindeki menkul eşyaya yapı niteliği kazandırmaz.
 
 …
@@ -71,11 +79,15 @@ SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle hükmün temyiz eden daval�
 
 ## Yargıtay 15. HD 2007/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857927700)
+
 Davacı tarafından keşide edilen 15.4.2003 tarihli ihtarnamede yalnızca değer kaybının ödenmesi talep edilmiş, noksan işler bedeli ve gecikme tazminatı yönünden miktar gösterilmek suretiyle bir ödeme talebinde bulunulmamıştır. Bu haliyle ihtarname ancak değer kaybı yönünden temerrüt oluşturmakta, diğer alacaklar yönünden temerrüt oluşturmamaktadır. İhtarname davalı kooperatife 25.4.2003 tarihinde tebliğ edilmiş, tanınan 15 günlük sürenin ilavesiyle temerrüt 10.5.2003 tarihinde oluşmuştur. Davacı değer kaybı alacağı yönünden bu tarihten itibaren faize hak kazanmış ise de dava dilekçesinde 5.3.2004 tespit tarihinden itibaren faiz talep ettiğinden HUMK.m.74 hükmü gereği taleple bağlı kalınarak faize 5.3.2004 tespit tarihinden itibaren hükmedilmesi gerekir. Noksan işler bedeli ve gecikme tazminatı yönünden dava öncesi temerrüt gerçekleşmediğinden bu kalem alacaklar bakımından ise faize dava tarihinden itibaren hükmedilmesi gerekir. Mahkemece faize başlangıç alınan tarihlerin hatalı saptanması doğru olmamış, kararın bu yönden de bozulması gerekmiştir.
 
 SONUÇ: Yukarıda 1.bentte yazılı nedenlerle davalı kooperatifin sair temyiz itirazlarının reddinde. 2,3 ve 4.bentler uyarında kararın temyiz eden davalı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2006/8699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873379800)
 
 Davacı vekili, davalının sevk ve idaresinde ... plakalı aracıyla müvekkiline ait ... plakalı aracına çarptığıın belirterek değer kaybı ve araç kiralama ücreti olarak toplam 2.296.50.YTL'sı tazminaın davalıdan tahsilini talep etmiştir.
 
@@ -90,6 +102,8 @@ Somut olayda davacının 2000 model Nissan Primera 1.6 Comfort tipindeki aracı 
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine (2) nolu bentte açıklanan nedenlerle usul ve kanuna uygun bulunmayan hükmün davacı yararına BOZULMASINA ve peşin alınan harcın istek halinde temyiz edene geri verilmesine 28.11.2006 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 7. HD 2006/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16492300)
 
 Dava, niteliği ve içeriği itibariyle tacir yada (tacir sayılan) taraflar arasında haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
 

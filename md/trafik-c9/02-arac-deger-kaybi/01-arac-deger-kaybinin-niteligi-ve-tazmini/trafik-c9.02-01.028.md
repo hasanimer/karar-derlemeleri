@@ -38,6 +38,8 @@ Keza duruşma tarihinde yürürlükte olan 100 sayılı HMK'nın 141. maddesi uy
 
 ## İstanbul BAM 9. HD 2022/1816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821852900)
+
 Dava, yaralamalı ve maddi hasarlı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -54,6 +56,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalılar ... ile Siv
 
 ## İzmir BAM 11. HD 2022/1704 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829421200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, ilk derece mahkemesince davanın kabulü ile 5.383,94 TL hasar 236,00 TL eksper ücreti ve 76,00 TL değer kaybı olmak üzere toplam 5.695,94 TL'nin 13/04/2018 tarihinden işleyecek ticari faizi ile davalıdan alınıp davacıya verilmesine karar verilmiştir.
 
 …
@@ -68,6 +72,8 @@ Kabule göre ise, ilk derece mahkemesince davanın kabul edilen miktarı içeris
 İzmir 1. Asliye Ticaret Mahkemesinin 22.10.2019 tarih 2018/1138 Esas 2019/1088 Karar sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2022/1699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839712900)
 
 Davalı Türkiye Sigorta A.Ş. vekili cevap dilekçesinde; huzurdaki davanın iki ve on yıllık zamanaşımı süreleri geçtikten sonra açılmış olması nedeniyle zamanaşımı yönünden reddi gerektiğini, müvekkili şirkete hasar aşamasında yapılmış olan herhangi bir başvuru bulunmadığını, bu nedenle davanın, anılan dava şartına haiz olmadığından reddi gerektiğini,10.01.2019 tarihinde meydana gelen uyuşmazlık konusu trafik kazasının akabinde Gebze Trafik Şube Müdürlüğü’ne bağlı polis memurları tarafından düzenlenen Trafik Kazası Tespit Tutanağında, kazanın ... plaka sayılı araç sürücüsü ...’ın 2918 Sayılı KTK’nun 56.
 
@@ -97,6 +103,8 @@ Yukarıda da açıklandığı üzere, olay ve karar tarihi itibariyle değer kay
 
 ## Ankara BAM 22. HD 2022/1672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845179700)
+
 Mahkemece, davacının süresi içerisinde ayıp ihbarını yaptığı, davalının zamanaşımı itirazında bulunduğu, TBK m 231 gereğince iki yıllık sürenin geçmemesi nedeniyle zamanaşımı itirazına itibar edilmediği, ispat yükünün davacı üzerinde olduğu, davacının "0" km aldığı aracında şase numarasının hatalı basılmasının gizli ayıp niteliğinde olduğu, satım sözleşmesi esnasında araç şase numarasının fabrikadan kaynaklı hatalı basılmış olduğunun sabit olduğu, davacının üzerinde bulunan ayıba ilişkin ispat külfetini yerine getirdiği, davacının dava konusu aracın ayıpsız misli ile değiştirilmesini talep ettiği, aldırılan bilirkişi raporunda aracın şase numarasının hatalı basılmasından dolayı değer kaybının oluşacağı ve bu bedelin 5.000,00TL olduğu, davacıya ait aracın 2005 model olduğu dikkate alındığında "0" km 2015 yılına ait bir araç ile değişimin mümkün olmadığından davacının talebinin yasal koşulları oluşmadığından davanın reddine karar verilmiştir.
 
 …
@@ -107,6 +115,8 @@ tarafından tercih edebileceği, dosyada yapılan incelemede dava konusu aracın
 bulunduğu, dosya konusu aracın ayıpsız halinin dosva tevdi tarihindeki 2. el piyasa değerinin 55.000,00-TL edebileceği, araçtaki ayıp sebebiyle oluşan değer kaybının 5.000,00-TL miktarında olduğu ve bu haliyle 50.000,00-TL edebileceği bildirilmiştir.
 
 ## İzmir BAM 20. HD 2022/1626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824182500)
 
 Davalı ... vekili sunduğu cevap dilekçesinde özetle; müvekkili davalının araç maliki olup kusursuz sorumlu olduğunu, kazada zarar gören davacıya ait araçtaki hasarın gerekli onarımlar ile giderildiğini, bu yüzden davanın haksız v olup reddi gerektiğini, kusur tespitinde davalı araç sürücüsüne %100 kusur verilmesinin kabul edilemeyeceğini, dolayısıyla kusur oranına göre değer kaybını da kabul etmediklerini, araç hasarının 1.761,54 TL olup, değer kaybı için çıkarılan 25.000,00 TL'yi kabul edemeyeceklerini, ... Sigorta A.Ş tarafından davacıya ödeme yapıldığını, olay tarihinden faiz isteminin de doğru olmadığını bildirerek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -129,6 +139,8 @@ Dosya kapsamına, kararın dayandığı delillerle, yasaya uygun gerektirici ned
 
 ## İstanbul BAM 12. HD 2022/1588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827908700)
+
 İLK DERECE MAHKEMESİ KARARI :
 Mahkemece, ... firmasınca tanzim edilen 20.10.2014 tarihli faturanın tercümesinin dosya arasına alındığı, bilirkişi raporunda, 3 ayrı taşıma süreci sonunda tespit edilen toplam 30 adet emtianın zayii, 900 adet emtianın ise her birinde 18-euro değer düşmesi şeklinde tespit edilen hasar toplamının doğrudan emtia zararı olarak 19.140 -euro olduğu, üç ayrı taşıma süreci sonunda toplam hasar ve zayi kaynaklı masraf-dolaylı zararın ise 10.105-euro olduğu, zararın müterafik kusurla meydana geldiği ve davalının ancak %25 kusurlu addedilebileceği, kusur oranı gözetildiğinde davalının sorumlu tutulabileceği tazminatın 7.311,25-euro miktarında olduğu, her üç seferde sefer başına sınırlı sorumluluk hesabı yapıldığında, hesaplanan tazminatın her halde sınırlı sorumluluk dahilinde kaldığı, kadri marufunda olduğu, CMR Konvansiyonunun 23 ve 25. maddeleri gereğince sınırlı sorumluluk tutarları her bir taşıma için ayrı ayrı belirlendiği, zararın taşıma sonrası hatalı yükleme ve istifleme nedeniyle dorse içindeki yüklerin birbirlerine sürtünmesinden kaynaklandığı, davalı taşıyıcının yükleme ve istiflemede göndereni uyarmadığı, nezaret ve denetim yükümlülüğü bulunduğu, oluşan hasardan % 25 müterafik
 kusurlu olduğunun kabul edilmesi gerektiği, % 25 mütarafik kusur oranına göre birleşen dosya davalısı ...
@@ -143,6 +155,8 @@ Dairemizin 08.02.2018 tarihli iş bu davaya konu kaldırma kararında belirtildi
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1- Asıl davada davacı vekilinin -Birleşen davada davalı vekilinin istinaf başvurusunun HMK.'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820352000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalı ... şirketinde sigortalı... plakalı aracın kazanın oluşunda % 100 oranında asli ve tam kusurlu olduğu ve davacının kazanın oluşumunda kusursuz olduğu, dava konusu araçta 5.964,55-TL hasar meydana geldiği, değer kaybı oluşmadığı, bu miktarın sigorta poliçe limiti dahilinde kaldığı, davacının davayı açmakta hukuki yararının olduğu, davalı ... şirketinin sigortalısının vermiş olduğu zarardan sigortalının kusur oranında ve poliçe limiti ile sorumlu olduğu, belirtilerek; davacının davasının kısmen kabulüne, fazlaya ilişkin talebin reddine karar verilmiştir.
 
@@ -165,6 +179,8 @@ Bu itibarla, kazaya karışan araçların konumu, oluşan hasar, çarpma noktas�
 
 ## Adana BAM 3. HD 2022/1524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791764900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, 14.12.2021 tarihli ara karar ile davacı vekilinin ihtiyati tedbir talebinin reddine karar verilmiştir.
 
 …
@@ -175,6 +191,8 @@ Trafik kazaları dayanağını, 2918 sayılı KTK'den alan haksız fiillerdir. 6
 
 ## İstanbul BAM 9. HD 2022/1357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785871000)
+
 Davacının değer kaybı dahil tüm masrafları aracın sigortasından alması mümkün iken kötü niyetli olarak davayı açtığını, kazada %100 kusurlu bulunmasının hatalı olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından; 25/05/2016 tarihinde saat 14.20 sularında davalı sürücü ... sevk ve idaresindeki ... plaka nolu aracı ile, Esenyurt, ... Mahallesi, ... Sokakta seyri sırasında yolun sağında park halinde bulunan aracı sollamak için karşıdan gelen aracın şeridine girip aracının ön kısmı ile, karşı istikametten gelen davacı sürücü ... sevk ve idaresindeki ... plaka nolu aracın çarpışması nedeniyle meydana gelen trafik kazasında, maddi tazminat talep edildiği anlaşılmaktadır.
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 281. maddesinde tarafların, bilirkişi raporunun, kendilerine tebliği tarihinden itibaren iki hafta içinde, raporda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını; belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilecekleri hüküm altına alınmıştır. HMK'nun 357/1. maddesi uyarınca, Bölge Adliye Mahkemesince re'sen göz önünde tutulacaklar dışında, İlk Derece Mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemez, yeni delillere dayanılamaz Dosya kapsamında 25/09/2019 uyap kayıt tarihli bilirkişi raporu ile kusur açısından değerlendirme yapılarak davalı sürücü ...'ın % 100 kusurlu olduğu açıklanmış, değer kaybı açısından ön değerlendirme yapılmış, eksiklerin ikmali talep edilmiştir. Eksiklerin ikmali ile 13/02/2019 tarihli bilirkişi ek raporu sunulmuş, ek raporda yine aynı kusur oranı açıklanmış ve günlük kira 90,00 TL hesabıyla 15 günlük süre için 1.350,00 TL hesaplama yapılmıştır.
 
@@ -183,6 +201,8 @@ Davacının değer kaybı dahil tüm masrafları aracın sigortasından alması 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili, davalı ... Gıda San. Tic. Paz. Ltd. Şti. Vekili ile davalı ...'ın yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2022/1341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839387000)
 
 Davacı vekili, müvekkilinin davalı ... Motor Servis .A.Ş'den 04/05/2016 tarihinde ... motor, ... şasi numaralı aracı 0 km olarak satın aldığını, satın aldığı aracı ... plakasına tescil ettirdiğini, aracın satın alındıktan sonra 6 ay sonra ilk arızasının verdiğini, sonrasında ise Mayıs 2017 ve Mayıs 2018 aylarında da aynı arızayı verdiğini, araçta bir türlü tamir edilemeyen motor arızası bulunduğunu, aracın devamlı su eksilterek stop ettiğini, araçtan beklenen asgari faydanın sağlanamadığını belirterek aracın ayıplı olduğunu iddia ederek aracın aynı özellikte ayıpsız misliyle değiştirilmesine karar verilmesini talep ve dava etmiştir.
 

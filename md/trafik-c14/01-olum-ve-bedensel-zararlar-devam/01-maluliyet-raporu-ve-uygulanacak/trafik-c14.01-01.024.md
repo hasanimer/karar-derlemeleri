@@ -67,6 +67,8 @@ Mahkemece bu hususta gerekli rapor alındıktan sonra gelişen durumun varlığ�
 
 ## İzmir BAM 11. HD 2021/346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638345100)
+
 Davalı sigorta vekili, sigortalı araç sürücüsünün kusuru oranında ve teminat limiti ile sınırlı sorumlu olabileceğini, maluliyet raporunun alınması gerektiğini, belirlenebilir bir ücret yoksa asgari ücretin esas alınması gerektiğini, davadan önce müvekkili şirkete başvuru olmadığından temerrüdünden bahsedilemeyeceğini, araçların ticari araç olmaması nedeniyle haksız fiilden kaynaklanan davada ancak yasal faizle sorumlu tutulabileceğini savunarak davanın reddini istemiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:
@@ -88,6 +90,8 @@ Bu durumda, istinaf kanun yoluna başvuranların dilekçesinde yer verdiği itir
 
 ## İstanbul BAM 9. HD 2021/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639433200)
+
 Dava, yaralamalı trafik kazası nedeniyle sürekli bakım gideri istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -102,6 +106,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 8. HD 2021/256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629296400)
+
 Her ne kadar dava konusu taleplerin teminat dışı olması sebebiyle davayı kabul anlamına gelmese de müvekkili şirkete sigortalı aracın işleteni ...'a ihbar edilmesine, huzurdaki davada sigortalı araç sürücüsü müteveffa ...'un kaza anında 1,87 promil alkollü olması sebiyle iş bu dava sonucu tazminata hükmedilmesi halinde işletene rücu hakkını saklı tutuklarını, davacıların 19/10/2015 tarihinde meydana gelen trafik kazası nedeniyle vefat eden muris ...'un desteğinden yoksun kaldıkları ididasıyla maddi tazminat davası açılmış olduğunu, bu davanın hukuku dayanaktan yoksun olduğunu, ... plakalı aracın müvekkili şirket nezdinde ... numaralı Karayolları Motorlu araçlar ZMMS (trafik) sigorta poliçesi ile 20/07/2015-20/07/2016 tarihleri arasında ... adına sigortalı olduğunu, kusur oranıyla sınırlı olmak üzere kaza tarihi itibariyle kişi başı azami teminatın 290.000,00-TL olduğunu, ...'un sigortalı araç sürücüsü olup kazada asli kusurlu olduğunu, 01/06/2015 tarihinde yürürlüğe giren Zorunlu Mali Sorumluluk Sigorta Poliçesine göre teminat dışı olduğunu, davacının taleplerinin 14/05/2015 tarihinde 29355 sayılı Resmi Gazetede yayımlanan Trafik Poliçesi Genel Şartları ile açıkça teminat dışı
 bırakıldığını, kazanın yürürlük tarihinden sonra 19/10/2015 tarihinde meydana geldiğini, davanın reddi gerektiği , kusur durumunun tespiti için Adli Tıp Kurumundan rapor alınması gerektiğini, davayı kabul anlamına gelmemekle birlikte müvekkili şirketin dava tarihinden itibaren faizden sorumlu olduğunu, avans faiz talebinin haksız olduğunu, açıklanan nedenlerle fazlaya ilişkin dava ve talep hakları saklı kalmak kaydıyla davacı taleplerinin 01/06/2015 tarihli trafik sigortası genel şartlarına göre teminat dışı kalması nedeniyle davanın reddine, huzurdaki dava sonucunda müvekkili şirket sigortalısına rücu hakkı doğacağından sigortalı ...'a ihbarına, Adli Tıp Kurumundan kusur raporu alınmasına, haksız ve hukuki dayanaktan yoksun davanın reddine, karar verilmesini istemiştir. Mahkemece yapılan yargılama sonunda "Dava, hukuki niteliği itibariyle trafik kazasına dayalı olarak açılan destekten yoksun kalma tazminatı talebine yöneliktir.
 
@@ -114,6 +120,8 @@ Destekten yoksun kalan hak sahibinin, sigortalının sorumluluk riski kapsamınd
 MUHALEFET ŞERHİ Görülmekte olan davada, davacı taraf davalı sigorta şirketi nezdinde ZMM sigortalı bulunan ... plaka sayılı araç sürücüsü ...'un direksiyon hakimiyetini kaybetmesi neticesinde meydana gelen tek taraflı trafik kazasında hayatını kaybettiğini, vekil edenlerinin kaza sonucunda ölen ...'un desteğinden yoksun kaldıklarını ileri sürerek, fazlaya ilişen haklar saklı kalmak kaydıyla davacı eş ... için 2.000,00-TL, davacı çocukların her biri içinde ayrı ayrı 1.000,00-TL olmak üzere toplam 5.000,00-TL destekten yoksun kalma tazminatının kaza tarihiden işletilecek avans faizi ile birlikte davalı sigorta şirketinden tahsiline karar verilmesini talep etmiş; davalı sigorta şirketi ise kazanın meydana geldiği tarihte yürürlükte bulunan ZMM sigortası genel şartlarına göre; talebin teminat dışı olduğunu belirterek davanın reddine karar verilmesini savunmuştur. Mahkemece yapılan yargılama sonucunda; destek sürücü ...'un alkollü sevki sırasında ve tam kusuru neticesinde meydana gelen 19/10/2015 günlü tek taraflı trafik kazasında hayatını kaybettiği …
 
 ## İstanbul BAM 8. HD 2021/231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629173500)
 
 Dava, trafik kazasından kaynaklanan ve sürücü, işleten ve ZMM sigortacısına karşı açılmış maddi ve manevi tazminat isteğine ilişkindir.
 
@@ -132,6 +140,8 @@ Hal böyle olunca davalılar ... ve ... vekilinin istinaf itirazlarının yukar�
 HÜKÜM: Gerekçe uyarınca; 1-Davalı ... Anonim Şirketi vekili ile davalılar ... ve ... vekilinin istinaf başvurusunun yukarıda açıklanan nedenle KABULÜ ile İSTANBUL 18. ASLİYE TİCARET MAHKEMESİNİN 15/10/2018 gün ve 2018/416 E. - 2018/1096 K. sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## Bursa BAM 13. HD 2021/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700441000)
 
 Davalı ... vekili cevap dilekçesinde, davanın Asliye Hukuk Mahkemesinde görülmesi gerektiğini belirterek görevsizlik ve dava konusu kazanın Bursa ile ilgisi bulunmadığını, kendisinin ikamet adresinin Bursa olmadığını belirterek yetkisizlik kararı verilmesini, esasa ilişkin ise, kazanın oluşumunda kusurun kendisinde olmadığını belirterek davanın reddini talep etmiştir.
 
@@ -156,6 +166,8 @@ Tazminat hesabına esas alınan maluliyet raporunda, kaza tarihi itibariyle KTK 
 Davacı ve davalı Mapfre Sigorta vekilinin istinaf talebinin KABULÜ ile Bursa 2. Asliye Ticaret Mahkemesi'nin 01/04/2018 tarih ve 2016/1460 - 2019/537 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635851200)
 
 Asliye Ceza Mahkemesinin 2014/804 Esas sayılı dosyasında trafik kusur uzmanı ... tarafından tanzim edilen 13/03/2015 tarihli raporda yaya müşteki ... asli kusurlu ... plakalı aracı kullanan sanık ... tali kusurlu olduğu yönünde rapor tanzim ettiğinden bahsedilerek kusur noktasında hiçbir tereddütün kalmaması yönünden dava dosyasının tomarıyla birlikte İTÜ öğretim üyelerinden oluşturulacak bilirkişilere tebliğine karar verildiğini, bilirkişi heyeti tarafından tanzim edilen 14/07/2017 tarihli rapora göre bedeni zararla sonuçlanan trafik kazasında davacı yaya ... asli olarak %75, davalı sürücü ... tali olarak %25 oranlarında kusurlu olduğunun belirlendiğini, bu kapsamlı rapora rağmen mahkemece raporun esas alınmadan davacının sırf üst geçidi kullanmadığı gerekçesiyle müvekkilinin kusurlu davalının kusursuz olduğu kabul edilerek usul ve yasaya aykırı hüküm kurulduğunu belirterek yerel mahkeme kararının kaldırılmasını talep etmiştir.
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından; 31/05/2013 tarihli kaza tespit tutanağına göre saat 19.48 sıralarında sürücü ..., idaresinde bulunan ... plakalı aracı ile Büyükçekmece istikametinden Eski Londra Asfaltı üzerinden Mimarsinan istikametine seyrederken ... önüne geldiğinde aracının ön sağ tampon, ön sağ çamurluk ve sağ ayna kısımlarıyla İETT otobüsü durağı yanından çıkıp yolun karşısına ... olan kısma geçmek isteyen yaya ... çarpması sonucu yaralamalı ve maddi hasarlı trafik kazası meydana gelmiştir.Tutanakda kazanın oluşumunda araç sürücüsü ... 2918 sayılı KTK'nın 47/1d (trafik güvenliği ve düzeni ile ilgili olan ve yönetmelikte gösterilen diğer kural, yasak, zorunluluk veya yükümlülüğe uymamak), yaya ... KTK'nın yaya kusurlarından olan 68/1 (yaya yollarında, geçitlerde veya zorunlu hallerde taşıt yolu üzerinde trafiği tehlikeye düşürecek davranışlarda bulunmak) kusurunu ihlal ettiği belirlenmiştir.

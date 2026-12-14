@@ -43,6 +43,8 @@ Davalı ... A.Ş. vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b
 
 ## İstanbul BAM 40. HD 2021/598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658935500)
+
 Asliye Ticaret Mahkemesinin dosyası üzerinden alınan kusur raporunun hükme esas alınmasının usule aykırı olduğunu, rapora yönelik itirazlarının değerlendirilmediğini, öncelikle keşif yapılarak mümkün görülmez ise tanıklar dinlendikten sonra itirazlarının değerlendirildiği bir bilirkişi raporu alınarak sonuca gidilmesi gerektiğini, davacının çalışma izni bulunmayan bir kişi konumunda olduğunu, bu nedenle asgari ücret karşılığı çalıştığı farz edilerek hesaplama yapılmasının kabul edilemez olduğunu, davacının maluliyet oranının gerçeği yansıtmadığını, yaralanma BTM ile giderilebilir iken maluliyet verilmesinin doğru olmadığını, Azerbaycan geçim standartlarının. hesaplamada baz alınmamasının hatalı olduğunu, hatır taşımacılığı nedeniyle indirim yapılmadığını, davacının kusurunun bulunması, hatır taşıması yapılması, talimatlara aykırı bir kullanım olması göz önünde bulundurulduğunda manevi tazminatın haksız ve fahiş hükmedildiğini belirterek istinaf başvurusunda bulunmuştur. Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 Dosya içerisindeki bilgi ve belgelere göre davacının, davalı tarafın işleteni bulunduğu aracın sürücüsü olan ... alkollü olduğu bir halde hızını görüş yol ve hava durumunun gerektirdiği şartlara uydurmadan sevk ve idaresindeki otomobil ile direksiyon hakimiyetini kaybederek tek taraflı trafik kazasına sebebiyet verdiği, kazanın gerçekleşme biçimine göre araç sürücüsünün kusurlu olup olmadığı meselesinin tespit ve tayininin uzmanlık gerektiren bir yanının bulunmadığı, kazanın oluş şekline göre davalının işleteni olduğu araç sürücüsünün, gerçekleşen kazada kusurlu olduğuna ilişkin kabul şeklinde usul ve yasaya aykırılık bulunmadığı, araç sürücüsünün kusuruna bağlı olarak sorumluluğu bulunan araç işleteni olan davalının, 2918 sayılı KTK'nun 85, 88 ve 6098 sayılı TBK'nın 61 ve 62. maddeleri uyarınca haksız fiilden dolayı meydana gelen zarardan müteselsilen sorumlu olduğu ve araçta yolcu olarak bulunup kazanın meydana gelmesinde kusuru bulunmayan davacının, sözü geçen yasanın 163/1. maddesi uyarınca zararı dilediği borçludan talep edebileceğinden, araç sürücüsünün kusurunu azaltacak nitelikte başka bir etkenin kazanın gerçekleşmesinde rol oynayıp oynamadığı hususunun, sonuca etkili
@@ -53,6 +55,8 @@ olmadığı karşısında, davalı vekilinin kusura yönelik istinaf itirazları
 KARAR: Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1 maddesi hükmü uyarınca davalı ... Ltd. Şti. vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649142100)
 
 Dava, yaralamalı trafik kazası nedeni ile tedavi gideri ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -67,6 +71,8 @@ Bu açıklamalar çerçevesinde, dosyadaki deliller ve İlk Derece Mahkemesi kar
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili, davalı ... ile davalı İETT vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesinin maddi tazminata ilişkin kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 352/1-b maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645094900)
 
 Dava, tek taraflı yaralamalı trafik kazası nedeniyle sürekli bakım giderine ilişkin maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -84,6 +90,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 8. HD 2021/319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635704300)
+
 Davanın Kabulü ile, Davacı ... yönünden 135.727,79 TL, Davacı ... yönünden 6.371,52 TL, Davacı ... yönünden 7.900,69 TL destekten yoksun kalma tazminatının davalıdan 01/11/2016 tarihinden itibaren işleyecek yasal faiziyle tahsil edilerek davacılara ödenmesine karar verilmiş, verilen karar davalı vekili tarafından istinaf edilmiştir. Davalı vekili istinaf dilekçesinde; davanın zamanaşımı nedeniyle usulden reddi gerekirken kabulüne karar verilmesinin usul ve yasaya aykırı olduğunu, davacıların murisi ...'ın tek taraflı kazada kendi kusuru sonucu vefat ettiğini, mirasçılarının destekten yoksun kalma tazminatı isteyemeyeceğini, ilk derece mahkemesince müteveffanın davacı ...'e desteğinin olup olmadığını araştırmadığını, müteveffanın davacı ... ile 9 yıldır ayrı yaşadığını, hatta müteveffanın kardeşinin, müteveffanın başka bir kadınla yaşadığına dair beyanı olduğunu belirterek, kararın kaldırılmasını, yeniden inceleme yapılarak davanın reddine karar verilmesini talep etmiştir. İstinaf edenin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan inceleme sonunda; Dava, trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkindir.
 16/03/2009 tarihinde sürücü ...'ın sevk ve idaresindeki ... plaka sayılı aracı ile seyir halinde iken gişelerde bulunan şerit ayırıcı beton bariyerine çarpması sonucunda meydana gelen trafik kazası sonucu vefat ettiği, olayda sürücü ...'ın tam kusurlu olduğu, anlaşılmıştır.
 
@@ -93,6 +101,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve başlıkta yazılı 
 
 ## İstanbul BAM 8. HD 2021/77 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625014300)
+
 O halde somut olayda objektif iyi niyet kurallarına (TMK m.2) göre; davacıların murisinin %100 tam kusurlu sayıldığı, kazaya ve zarara kendi kusuruyla sebebiyet verdiği zararın oluşumuna neden olduğu ve ölenin kendi sorumlu olduğu zararının ödettirilmesi meydana gelen kaza sonucu ölümü nedeni ile davacıların talep ettiği destekten yoksunluk tazminatından davalı kazaya karışan araç sigortalısı işletenin destek sürücünün tam kusurunun bulunması karşısında sorumlu olmadığı buna bağlı olarak da davalı ... şirketlerinin sorumluluğunun bulunmadığı kabul edilmelidir. Tazminata hükmolunması için aranan yasal şartlar oluşmamıştır." gerekçesi ile Davacıların davasının reddine, karar verilmiştir. Davacılar vekili tarafından istinaf yoluna başvurulmuştur. Davacılar vekili istinaf dilekçesinde; zarar gören davacıların üçüncü kişi konumunda olduklarını ve taleplerinin kabulü yerine reddine karar verilmesinin hatalı olduğunu belirterek istinaf yoluna başvurmuştur. İstinaf edenlerin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede;
 27/06/2012 tarihinde meydana gelen tek taraflı trafik kazasında, davacıların desteği sürücünün kendi kusuru ile vefat ettiği, ve davacıların destekten yoksun kaldığı anlaşılmıştır.Dava, trafik kazası nedeniyle destekten yoksun kalma tazminatı talebine ilişkin bulunmaktadır.
 
@@ -101,6 +111,8 @@ O halde somut olayda objektif iyi niyet kurallarına (TMK m.2) göre; davacılar
 HÜKÜM: Gerekçe uyarınca;1-Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2020/3987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618455300)
 
 29/08/2016 bulunan ... no'lu ZMS sigorta poliçesi ile sigortalı olan ... plaka sayılı aracın sürücüsü bulunan ...'nın direksiyon hakimiyetini yitirmesi sonucunda 14/04/2016 tarihinde meydana gelen tek taraflı trafik kazasında hayatını kaybettiği konusunda bir uyuşmazlık bulunmamaktadır. Taraflar arasındaki uyuşmazlık böyle bir kazada desteğin kusurlu olup olmadığı, varsa kusurunun davacılara yansıtılıp yansıtılamayacağı ve sonucu itibariyle de davacıların destekten yoksun kalma tazminatı talep etme hakkı bulunup bulunmadığına ilişkindir. Somut olayda davacılar, destek sürücünün ölümü ile sonuçlanan trafik kazasının oluşumunda kusurunun bulunmadığını ileri sürmüşler ve bu iddiayı da "Müteveffa gece vakti eğimli yol seyir halindeyken fren yaptığı ve sonrasında eğimli yol sebebi ile sağ şeride geçtiği ve buradan bariyerlere çarptığı anlaşılmıştır. Tarafımızca da savcılık dosyası incelenmek üzere Söğüt/Bilecik’e gitmek istediğimiz sırada yolda köpeklere rastlanılmış birkaç defa de tilkiye denk gelinmiştir. Gece vakti müteveffanın bu veya benzeri sebeple yolda fren yaptığı ve durmak isterken eğimli yol sebebi ile direksiyon hâkimiyetini kaybettiği anlaşılmaktadır.
 Müteveffanın kazada bir kusuru bulunmamaktadır." şeklindeki açıklamaya dayandırmışlardır. Ancak olayla ilgili olarak Söğüt Cumhuriyet Başsavcılığınca yapılan soruşturma kapsamında alınan 22/04/2016 günlü alkol raporunda, müteveffa ...'nın 2,385 promil alkollü olduğu bildirildiği görülmüştür. Bu durumda, davacı tarafın söz konusu kazanın oluşumunda destek sürücünün kusurlu olmadığına ilişkin iddiasını somut bir belge ve bilgi ile kanıtlayabildiğinden söz edilemeyeceğine diğer bir ifade ile yola giren hayvanlar dışında kazanın oluşumunda etkili herhangi bir kişi veya durumun varlığından söz edilmediğine göre mahkemece tek taraflı trafik kazasının desteğin kusuru neticesinde meydana geldiği konusunda değerlendirmesinde herhangi bir isabetsizlik bulunmamaktadır. Hal böyle olunca, destekten yoksun kalan davacıların 3.kişi konumunda olup olmadıkları ve desteğin kusurunun kendilerine yansıtılıp yansıtılmayacağı konusunun değerlendirilmesi gerekir.
@@ -114,6 +126,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlık
 
 ## İstanbul BAM 9. HD 2020/3753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605710800)
+
 Yukarıda açıklanan madde hükümlerinden, Zorunlu Mali Sorumluluk Sigortası; motorlu bir aracın kara yolunda işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına neden olması halinde, o aracı işletenin zarara uğrayan 3. kişilere karşı olan sorumluluğunu belli limitler dahilinde karşılamayı amaçlayan ve yasaca yapılması zorunlu kılınan bir zarar sigortası türü olduğu anlaşılmaktadır. Motorlu araçların işletilme tehlikesine karşı, zarar gören üçüncü şahısları, korumak amacıyla getirilmiş olan bu düzenleme ile öngörülen sorumluluğunun bir kusur sorumluluğu olmayıp, sebep sorumluluğu olduğu; böylece araç işletenin sorumluluğunun sebep sorumluluğunun ikinci türü olan tehlike sorumluluğuna ilişkin bulunduğu, öğretide ve yargısal içtihatlarla kabul edilmektedir (..., Borçlar Hukuku, 9. Bası, s. 631 vd.; Ahmet Kılıçoğlu, Borçlar Hukuku, Genişletilmiş 10. Baskı, s. 264 vd).
 Kanun koyucu, açıklanan düzenlemeler yanında 2918 sayılı KTK’nun 91. maddesiyle de; işletenin Aynı Kanunun 85. maddesinin birinci fıkrasına göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası (Karayolları Zorunlu Mali Sorumluluk Sigortası) yaptırma zorunluluğunu getirmiştir. Somut olayda ise; dosya davacısı ... sevk ve idaresindeki araçla tek taraflı kaza sonucu araçta yolcu olan kızı ...'un vefatı üzerine destek tazminatı talebinde bulunmuştur. Ölen kişi yukarıda açıklanan ilkeler ışığında 3. kişi ise de, davacı sürücü olup kendi kusuruna dayanarak tazminat talebinde bulunduğuna göre davalı ... şirketi karşısında 3. kişi durumunda olmayıp, kazaya bizzat sebep olan kişi olduğundan KTK.nun 92/a ve ZMSS Genel Şartlarının A.1. ve A.3. maddeleri gereğince işletenin (sürücünün) eylemlerinden sorumlu tutulduğu kişilere karşı yöneltilebileceği talepler ZMSS kapsamı dışında tutulduğu tazminat talebinde bulunamayacağından davanın reddine karar verilmesi gerekirken yazılı olduğu şekilde karar verilmesi doğru görülmemiştir. Bu nedenle;
 
@@ -122,6 +136,8 @@ Kanun koyucu, açıklanan düzenlemeler yanında 2918 sayılı KTK’nun 91. mad
 Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2020/3354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592923400)
 
 30/10/20016 bulunan ZMM sigorta poliçesi ile sigortalı olan ... plaka sayılı aracın sürücüsü bulunan ...'ın kusuru neticesinde 17/04/2016 tarihinde meydana gelen tek taraflı trafik kazasında hayatını kaybettiği ve sürücü ...'ın aynı zamanda aracın işleteni olduğu konusunda bir uyuşmazlık bulunmamaktadır. Uyuşmazlık bu durumda destekten yoksun kalan davacı eş ve çocuklar ile davacı anne ve babanın üçüncü kişi konumunda olup olmadığı ve desteğin kusurunun kendilerine yansıtılıp yansıtılamayacağı, sonucu itibariyle de davacıların desteğin sürücüsü-işleteni olduğu aracın ZMM Sigortacısı olan davalı şirketten destekten yoksun kalma tazminatı talep etme hakları bulunup bulunmadığına ilişkindir.01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları; yürürlüğe girmesinden sonra düzenlenen poliçelerde geçerli olacağından, poliçenin düzenlendiği tarih itibariyle Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortasının kapsamı tüm taraflarca bilinmektedir.
 Genel şartlarda içeriği belirlenmiş tazminatlara ilişkin talepler bakımından sigortacının sorumluluğu, kaza tarihinde geçerli olan poliçe kapsamında ve sigorta limitleri dahilinde üçüncü kişilerin uğradıkları zararları tazmin etmekte sınırlıdır. 2918 sayılı Karayolları Trafik Kanununun 92.maddesinin (a) ve (c) bentleri, Trafik Sigortası Genel Şartları A.1 ve A.3 maddesi, A.5 maddesinin (ç) bendi ve yine A.6 maddesinin (c) ve (d) bentleri birlikte değerlendirildiğinde; bir motorlu aracın işletilmesi sırasında meydana gelen ölüm olayına bağlı olarak destekten yoksun kalma halinde , destekten yoksun kalınan zararın ZMM sorumluluk kapsamında olması için ölenin üçüncü kişi olması ve desteğin kusursuz bulunması gerekmektedir.Somut olayda; davacıların desteği sürücü ...'ın kendisine ait, sevk ve idaresindeki ... plaka sayılı araç ile 17/04/2016 tarihinde yapmış olduğu tek taraflı trafik kazasında öldüğü ve tam kusurlu bulunduğu anlaşılmaktadır.
@@ -132,6 +148,8 @@ Kaza tarihinde yürürlükte bulunan Karayolları Trafik Kanununda da sigortalı
 HÜKÜM: Gerekçe uyarınca; 1-Yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacılar vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2020/2524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583695800)
 
 Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde diğer bir ifadeyle zarara uğrayan, zarar doğuran eyleme razı olmuş veya kendisinin sebep olduğu hal ve şartlar zarar meydana gelmesine etki yapmış veya zarar sorumlusunun durumunun ağırlaştırmış ise kaza tarihinde yürürlükte bulunan 6098 sayılı Türk Borçlar Kanunu 52. maddesi uyarınca hakim tazminat miktarını hafifletebilir.Somut olayda, dosya kapsamından ölen bebeğin babasının sevk ve idaresindeki sigortalı araçla yapmış olduğu tek taraflı trafik kazası sonucunda davacının kızı ile birlikte bir diğer kişinin daha hayatını kaybettiği, araç içinde sürücü dahil toplam 7 kişi olduğu, dolayısıyla aracın niteliğine göre istiap haddi üzerinde yolcu taşındığı, 16/08/2015 günlü olay yeri inceleme ve ölü muayene tutanağında, ölen kişilerin araç dışında aracın birkaç metre gerisinde yatar vaziyette oldukları ve müteveffa bebeğin ölüm nedeninin kafa tası kırığına bağlı beyin hasarı, dolaşım ve sonrasında gelişen solunum yetmezliği olarak açıklandığı, ayrıca başın her iki yanında çökme kırığı tariflendiği, bunun dışında cesedin göğüs, karın ve sırt bölgesinde herhangi bir darp cebir izi ile yaralayıcı bereleyici
 iz ve emarenin olmadığının belirlendiği anlaşılmaktadır. İstiap haddi üzerinde yolcu taşıdığı açık olan aracın yapmış olduğu kazada ölen bebeğin, çocuk koltuğunda taşındığı ileri sürülerek bu konuda tanık dinletilmiş ve tanık kaza anındı bebeğin çocuk koltuğunda olduğunu belirtmiş ise de; ölen bebek gerçekten de çocuk koltuğunda emniyet kemeri takılı olarak seyahat etmiş olsa araçtan fırlaması pek mümkün olmadığı gibi fırlamış olsa bile bedeninde mutlaka bir iz bulunması gerekir.

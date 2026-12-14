@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115014000)
+
 A.Ş 'ye yönelik olarak açılan manevi tazminat talepli davaların reddine karar verilmesi ve bu ret kararına bağlı olarak da ... lehine ret vekalet ücreti takdir edilmesi kural olarak doğru bulunmakla birlikte; davalı ... nezdinde düzenlenen böyle bir poliçenin manevi tazminatlar bakımından güvence sağlayıp sağlamadığı, yani poliçenin içeriğinin ve kapsamının ne olduğunun bilinmesinin, davacı taraf yönünden hakkaniyete uygun olmadığından, davalı... aleyhine açılan manevi tazminat talepli davanın reddi nedeniyle iş bu davalı yararına ret vekalet ücreti takdir edilmemesi ( maddi tazminata ilişkin olarak yapılan doğru değerlendirme gibi) gerekirken, bunun yapılmamış olması isabetsiz olmuştur. b-Bunun yanında; görülmekte olan davada davacılar zorunlu dava arkadaş olmayıp ihtiyari dava arkadaşı konumunda bulunduklarından, ilk derece mahkemesince, her bir davacının maddi ve manevi tazminat talepleri bakımından ayrı ayrı değerlendirilerek, vekalet ücretleri yönünden taraf sorumluluğu da buna göre ayrı ayrı belirlenmesi ve dahi karar tarihinde yürürlükte bulunan AAÜT'nin 3/2 madde hükmü gözetilerek ret sebebi aynı olan davalılar bakımından tek, ret sebebi farklı olan davalılar bakımından ise
 ayrı ret vekalet ücreti takdir edilmiş bulunması gerekmektedir.Bu kapsamda davalı ... hakkında açılan maddi ve manevi tazminat talepli davaların pasif husumet yokluğu gerekçesiyle verilen ret kararı nedeniyle, görülmekte olan davada esasen birden çok davacı olduğu, dolayısı ile de birden çok dava bulunduğu gözetilerek ve karar tarihinde yürürlükte bulunan AAÜT'nin 10. madde hükmü dikkate alınarak reddedilen maddi ve manevi tazminatlar bakımından davalı ... yararına her bir davacı bakımından ayrı ayrı ret vekalet ücretine hükmedilmesinde kural olarak bir yanılgı bulunmamakla birlikte; olaydan sonra kolluk kuvvetlerince düzenlenen kaza tespit tutanağında ...'in ölümüyle sonuçlanan trafik kazasına karışan ... plaka sayılı araç sürücüsünün kim olduğunun tespit edilemediği açıklanmış olup, bu nedenle İstanbul Cumhuriyet Başsavcılığınca başlatılan 2014/66552 sayılı soruşturma kapsamında hem ... hem de ... hakkında işlem başlatıldığı ve soruşturma sonucunda araç sürücüsünün ... olduğu kabul edilerek, bu kişi hakkında kamu davası açıldığı, iddianamenin 17/07/2014 tarihinde düzenlendiği, bu iddianame üzerine İstanbul 15.
 
@@ -34,6 +36,8 @@ kaynaklanmaktadır. 2918 sayılı KTK'nun 88 ve TBK'nun 61 ve devamı madde hük
 vekili tarafından yapılan istinaf başvurusunun yukarıda (3) ve (4) nolu bentlerde açıklanan sebeplerle; davacılar vekili tarafından yapılan istinaf başvurusunun ise (2) nolu bentte işaret edilen sebeplerle KABULÜNE, davacılar vekilinin öteki istinaf itirazlarının ise (1) ve (2) sayılı bentte gösterilen nedenlerle REDDİNE, a/İstinaf yasa yoluna başvuran davacılar tarafından ilk derece mahkemesince verilen önceki karara karşı yapmış oldukları istinaf başvuru sırasında peşin olarak yatırıldığı ve kendilerine iade edilmediği anlaşılan istinaf karar ve ilam harcının talep halinde davacı tarafa iadesine,b/İstinaf yasa yoluna birlikte başvuran davalılar ...ve ... tarafından peşin olarak yatırıldığı anlaşılan 5.615,00-TL istinaf karar ve ilam harcının talep halinde adı geçen davalılara iadesine, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,d/İstinaf yasa yoluna başvuran taraflarca, istinaf aşamasında yapılan diğer yargılama giderlerinin ise takdiren yapan taraf üzerinde bırakılmasına, 2/İstanbul 8. Asliye Ticaret Mahkemesi'nin 14/03/2024 tarih ve 2021/297 Esas -2024/264 Karar sayılı kararının HMK. m.353/1-b/2 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117338000)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -50,6 +54,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekili ve dava
 
 ## İstanbul BAM 9. HD 2025/63 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115798500)
+
 Dava, yaralamalı ve maddi hasarlı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -63,6 +69,8 @@ Davacı sürücü ...'ın sevk ve idaresinde bulunan davacı ...'nin işleteni o
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2025/11 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111109400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ...'ın 18/05/2018 tarihinde sevk ve idaresinde bulunan ... plaka sayılı motosikleti ile, davalı sürücü ...'a ait sevk ve idaresindeki ... plaka sayılı aracın çarpması sonucunda ağır bir şekilde yaralandığını, müvekkiline çarpan araç sürücüsünün asli kusurlu olduğunu, kazaya sebebiyet veren aracın ZMMS sigortacısının davalı sigorta şirketi olduğunu, bu nedenle davalının müvekkilinin uğradığı zararın tümünden sorumlu olduğunu, davalı ... firması adına kayıtlı ... plaka sayılı araç kayıtlarına ihtiyati tedbir ya da uygun görülmesi halinde ihtiyati haciz konulmasını, sigorta şirketinin sorumluluğunun poliçe limitleri ile poliçe kapsamı ile sınırlı olmak üzere; maddi tazminat yönünden belirsiz alacak davasının kabulü ile şimdilik 100 TL kalıcı iş göremezlik tazminatı ve 100 TL geçici iş göremezlik tazminatı olmak üzere toplam 200 TL maddi tazminatın, müvekkil için 60.000,00.-TL manevi tazminatın, davalılardan dava tarihinden itibaren işleyecek ticari avans faizi ile birlikte müştereken ve müteselsilen tahsiline, yargılama giderleri ve vekalet ücretinin davalılara yükletilmesine karar verilmesini talep etmiştir.
 
@@ -83,12 +91,16 @@ Bu kapsamda somut olay değerlendirildiğinde, davacı ...'ın sol uyluk kemiği
 
 ## İstanbul BAM 8. HD 2025/10 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102616000)
+
 K A R A R:Taraflar arasındaki trafik kazasından kaynaklanan maddi ve manevi tazminat istemli davanın ilk derece mahkemesi tarafından yapılan yargılaması sonucunda verilen karara karşı davalı ... vekili, davalı ... vekili, davalı ... Sigorta Şirketi vekili ve katılma yoluyla da davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. Dosya üzerinde yapılan ön incelemede; (1)İstinaf dilekçesi verilirken, istinaf kanun yoluna başvuru harcı ve tebliğ giderleri de dahil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. Bu karara karşı istinaf yoluna başvurulması halinde 346. maddenin ikinci fıkra hükmü kıyas yoluyla uygulanır.
 (HMK. m.344) Ne var ki dosya kapsamına göre; istinaf yasa yoluna başvuran davalı ... ve davalı ...'dan ayrı ayrı alınması gereken istinaf yasa yoluna başvuru harcının ve istinaf karar ve ilam harcının noksan olduğu, mahkemece adı geçen davalılara ayrı ayrı noksanlığın giderilmesi için muhtıra düzenlendiği ve davalıların avukatlarına tebliğ edildiği, mahkemece müteakip başkaca bir işlem yapılmadığı ve karar verilmediği anlaşılmıştır.(2)Dosya içerisindeki bilgi ve belgelere göre; davacı vekili tarafından katılma yoluyla verilen istinaf başvuru dilekçesinin davalı .. Sigorta A.Ş.'ye tebliğ edildiğine dair dosyada ve Uyap kayıtlarında herhangi bir tebligat kaydı ve belgesine rastlanılmamıştır.HMK'nın 347. maddesinde "(1)İstinaf dilekçesi, kararı veren mahkemece karşı tarafa tebliğ olunur. (2)Karşı taraf, tebliğinden itibaren iki hafta içinde cevap dilekçesini kararı veren mahkemeye veya bu mahkemeye gönderilmek üzere başka bir yer mahkemesine verebilir.
 (3)Kararı veren mahkeme, dilekçeler verildikten veya bunun için belli süreler geçtikten sonra, dosyayı dizi listesine bağlı olarak ilgili bölge adliye mahkemesine gönderir" düzenlemesine yer verilmiştir.Yasal düzenleme karşısında istinaf dilekçesinin, kararı veren mahkemece yukarıda adı geçen davalı sigorta şirketine tebliğ edilmesi zorunludur.Hal böyle olunca, davacı vekili tarafından sunulan katılma yoluyla istinaf dilekçesinin, davalı sigorta şirketine tebliğine ilişkin varsa tebligat bilgi ve belgelerinin dosyaya eklenmesi, bilgi ve belge yok ise HMK'nın 347.maddesi gereğince davacı vekili tarafından sunulan istinaf dilekçesinin adı geçen davalıya tebliğ edilmesi, istinafa cevap süresinin beklenerek cevap vermesi halinde cevap dilekçesinin, verilmemesi halinde ise tebligata ilişkin bilgi ve belgelerin dava dosyasına eklenerek Dairemize gönderilmesi gerekmektedir.Yukarıda bentler halinde belirtilen hususlar ile gerekli işlemlerin yapılması, sonucun beklenilerek değerlendirilmesi gerektiğinden, açıklanan noksanlıkların giderilmesini müteakip dosyanın istinaf incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın ilk derece mahkemesine geri çevrilmesi gerektiği sonuç ve
 kanaatine varılmıştır.
 
 ## İstanbul BAM 8. HD 2024/2057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100330700)
 
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir.
 
@@ -106,6 +118,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davacı vekili, davalılar ..., ..
 
 ## İstanbul BAM 9. HD 2024/1970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097639900)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -121,6 +135,8 @@ esastan reddine karar verilmiştir.
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/1966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109729800)
 
 İlk derece mahkemesince 25/10/2024 tarihli ara kararıyla; "Davacı asil... yönünden geçici ödeme talebinin kabulüne, 200.000 TL geçici ödeme bedelinin davalılardan müştereken ve müteselsilen tahsiline" karar verilmiştir.İlk derece mahkemesince 28/10/2024 tarihli ara kararıyla manevi tazminat talebi yönünden; "1-İhtiyati haciz talebinin, davalılar ... ve... AŞ yönünden %15 teminat karşılığında kabulüne,İİK’nin 257/1 maddesi gereğince alacaklının, 300.000 TL alacağının alınabilmesini sağlamak için davalılar ... ve ...
 
@@ -138,6 +154,8 @@ Hastanesinin 26/05/2023 tarihli genel adli muayene raporu ve aynı tarihli radyo
 KARAR:Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... AŞ vekilinin ilk derece mahkemesinin geçici ödeme talebinin kabulüne ilişkin 25/10/2024 tarihli ara kararına yönelik istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2024/1907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097306000)
 
 Hukuk Dairesinin istikrar kazanan içtihatları doğrultusunda aracın serbest piyasa koşullarına göre kaza tarihi itibariyle hasarsız haldeki ikinci el rayiç değeri ile aracın yaşı, özellikleri, hasar miktarı ve hasarlı kısımların özelliği dikkate alınarak kazadan sonraki onarılmış halinin rayiç değeri tespit edilip bu iki miktar arasındaki azalmaya (farka) göre hesaplanması gerektiği, dosya kapsamındaki bilirkişi raporuna göre değer kaybı zararının 1.000,00-TL olduğu, taleple bağlılık ilkesi nazara alınarak davanın 500,00-TL üzerinden kabulünün gerektiği, davacının maluliyeti kalıcı olmasa da davalı ...'ın haksız eylemi neticesinde yaralandığı ve böylece bedensel bütünlüğünün zedelendiği, bu nedenle meydana gelen trafik kazası sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla tarafların ekonomik gücü, manevi tazminatın zenginleşme aracı olamayacağı hususları gözetilerek manevi tazminat isteminin kısmen kabulü gerektiği kanaati ile;
 " Davanın KISMEN KABUL KISMEN REDDİ İLE,-Davacının bedensel zararları nedeniyle açılmış olan maddi tazminat davasının tüm davalılar bakımından REDDİNE,-Davacının araçta meydana gelen değer kaybı isteminin kabulü ile 500-TL maddi tazminatın davalı sigorta yönünden temerrüt tarihi olan 27/08/2016 tarihinden, diğer davalılar yönünden kaza tarihi olan 02/01/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan alınarak davacıya verilmesine, -Manevi tazminat isteminin kısmen kabulü ile , 3.000-TL manevi tazminatın 02/01/2016 tarihinden itibaren işleyecek yasal faizi ile davalılar ... ve ... ŞTİ.'den alınarak davacıya verilmesine" karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri;

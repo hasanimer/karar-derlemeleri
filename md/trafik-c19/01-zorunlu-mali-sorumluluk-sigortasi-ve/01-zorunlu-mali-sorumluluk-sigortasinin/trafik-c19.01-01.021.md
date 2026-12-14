@@ -44,6 +44,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi karar�
 
 ## İstanbul BAM 9. HD 2026/513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197236300)
+
 Davacı vekili dava dilekçesi özetle; 13.05.2017 günü TEM otoyolu ... mevkiinde sürücü ... yönetimindeki ... plakalı aracın ... plakalı araca arkadan çarpması ve bu aracın arkasından gelen sürücü ... yönetimindeki ... plakalı aracın da ... plakalı araca arkadan çarpması sonucu 3 araçlı kaza meydana geldiğini, kaza tutanağında ... plakalı araç sürücüsünün ve ... plakalı araç sürücüsünün arkadan çarpmaktan eşit kusurlu bulunduğunu, olayda yaralanan davacının ... plakalı araçta yolcu olduğunu, olayda kusursuz olduğunu, davacının yaralandığını, tedavi gördüğünü belirterek, şimdilik 500 TL sürekli işgöremezlik tazminatı ve 500 TL geçici iş göremezlik olmak üzere 1.000,00 TL maddi tazminat, bakıcı gideri ve 50.000,00 TL manevi tazminatın tahsiline karar verilmesini talep ve dava etmiştir.Davalı ...
 
 …
@@ -53,6 +55,8 @@ A.Ş.'ye trafik sigortalı ... plakalı araç ile, davalı ...A.Ş.'ye trafik si
 ATM'nin 2018/881 Esas sayılı dosyasınd açtığı davada alınan kusur raporunda da araç sürücüleri olan ... ve ...'in %50'şer kusurlu olduklarının belirtildiği ve kusur raporunun işbu dosyada alınan raporla uyumlu olduğu, işbu dava açısından bekletici mesele yapılmamasında bir isabetsizlik olmadığı anlaşılmakla, kusura dair istinaf itirazları yerinde görülmemiştir.
 
 ## İstanbul BAM 40. HD 2026/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204411900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili adına kayıtlı, dava dışı ... idaresindeki ... plakalı araç ile davalıya kasko sigortalı ... plakalı aracın dahil olduğu üç aracın trafik kazasına karıştığını, davalı tarafından sigortalısına yapılan ödemenin rücuen tahsili için müvekkili hakkında İstanbul Anadolu 11. İcra Müdürlüğünün ... E. sayılı dosyası ile takip başlattığını, ödeme emrinin müvekkiline usulüne uygun tebliğ edilmeden kesinleştiğini, usulsüz tebligata dair hukuki sürecin müvekkili aleyhine geliştiğini, bu arada müvekkilinin maaşından haciz yoluyla kesintiler yapılmaya başlandığını, kusuru kabul etmemekle birlikte davalının ödediği hasar tutarını müvekkilinin aracının ... sigortacısından talep etmesi gerektiğini, müvekkilinin maaş haczi sonucu ödenen 6.135 TL’nin istirdadı gerektiğini belirterek müvekkilinin borçlu olmadığ halde İstanbul Anadolu 11 İcra Müdürlüğünün ...
 
@@ -72,6 +76,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince es
 
 ## Adana BAM 3. HD 2026/456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194422000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kısmen kabulü ile; 109.164,42 TL destekten yoksun kalma tazminatının ... tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya ödenmesine, fazlaya yönelik talebin reddine karar verilmiştir.
 
 …
@@ -84,6 +90,8 @@ Dava, ölümlü trafik kazası nedeni ile destekten yoksun kalma tazminatı iste
 
 ## Diyarbakır BAM 6. HD 2026/445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204888500)
+
 Davacı vekili; avukat olan müvekkilinin vekilliğini üstlendiği dava dışı ........ Şti.'nin (....Merkezi) .....poliçe numarası ile dava dışı ...'in ise ....... poliçe numarası ile davalı şirketin sigortalısı olduğunu, müvekkilin vekilliğini üstlenmiş olduğu şirket ile Op. Dr. .....aleyhine ... tarafından 5.000,00 TL maddi ve 50.000,00 TL manevi tazminat istemli olarak Diyarbakır 1.
 
 …
@@ -95,6 +103,8 @@ Davacı vekili; avukat olan müvekkilinin vekilliğini üstlendiği dava dışı
 ►Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk poliçesinin (...... poliçe no) incelenmesinde; sigortacının........ Sigorta Şirketi, sigorta ettirenin...olduğu, poliçe başlangıcının 06/08/2017, bitiş tarihinin 06/08/2018 olduğu poliçe bedelinin olay başına 600,000,00 TL, poliçe süresince toplam 1.800,000,00 TL olduğu, Mesleki Sorumluluk Poliçesinin (....... poliçe no ) incelenmesinde; sigortacının Anadolu Anonim Türk Sigorta Şirketi, sigorta ettirenin ...... Tic. Ltd. Şti. olduğu, poliçe başlangıcının 08/08/2018, bitiş tarihinin 08/08/2019 olduğu, poliçe bedelinin 500,000,00 TL olduğu, …
 
 ## Ankara BAM 35. HD 2026/407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201388700)
 
 Davacı vekili dava dilekçesinde; 08.03.2013 tarihinde, davalı ...
 
@@ -120,6 +130,8 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## Ankara BAM 26. HD 2026/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200717100)
+
 Davacı vekili, 18.09.2021 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ... adına kayıtlı ve ... sevk ve idaresindeki ... plakalı aracın, karşıdan karşıya geçmekte olan davacı yaya ...'a çarpması sonucu meydana gelen trafik kazası neticesinde, davacının ağır şekilde yaralandığını ve sol transvers proçeste deplase fraktür meydana geldiğini, kazanın meydana gelmesinde davacının herhangi bir kusurunun bulunmadığını, Ankara Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı tarafından Erişkinler İçin Engellilik Değerlendirilmesi Hakkında Yönetmelik hükümlerine göre düzenlenen 23.01.2023 tarihli rapora göre, davacının engel oranının %8 olduğu, 6 ay süre ile iş göremez hâlinde kaldığının tespit edildiğini belirterek HMK'nın 107.maddesi gereğince belirsiz alacak davası olarak 1.000,00TL geçici iş göremezlik, 49.000,00TL sürekli iş göremezlik, 100,00TL bakıcı gideri tazminatı olmak üzere toplam 50.100,00TL maddi tazminatın kaza tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalıdan tahsilini istemiş, yargılama sırasında talebini 14.397,66TL geçici iş göremezlik, 415.602,34 TL sürekli iş göremezlik
 ve 5.724,00TL bakıcı gideri olmak üzere artırmıştır.
 
@@ -140,6 +152,8 @@ Davalı vekilinin istinaf başvurusunun kabulü ile; 6100 sayılı HMK’nın 35
 
 ## İzmir BAM 11. HD 2026/326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196383200)
+
 01.06.2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları yürürlüğe girmeden önce düzenlenen poliçelerle ilgili olarak Yargıtay 17. H.D. sigortacının rücu hakkının kabulü için kazanın münhasıran alkolün etkisiyle gerçekleşmiş olma koşulunu aramaktadır. Uyuşmazlık, yeni genel şartların yürürlükte olduğu tarihte düzenlenen poliçeler yönünden de yine eski yargısal içtihatlara göre münhasır alkol şartı aranıp aranmayacağı noktasında toplanmaktadır.
 
 …
@@ -147,6 +161,8 @@ Davalı vekilinin istinaf başvurusunun kabulü ile; 6100 sayılı HMK’nın 35
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198883600)
 
 Davacı vekili dava dilekçesinde özetle; 26.10.2022 tarihinde davacı tarafından zorunlu mali mesuliyet sigorta poliçesi ile sigortalı davalıya ait iş makinesi ile dava dışı sürücü ... sevk ve idaresindeki ... plaka sayılı aracın çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, düzenlenen kaza tespit tutanağı ile davalıya ait iş makinası sürücüsü ...’ın 2918 sayılı Karayolları Trafik Kanununun 57/B-7 maddesi ihlal ettiği ve iş makinası kullanımı için yeterli sürücü belgesine sahip olmadığının saptandığını, mevcut olay sebebiyle meydana gelen zarar için 29.09.2023 tarihinde 28.627,78-TL ödeme yapıldığını, buna ek olarak 1.034,20-TL KDV tevkifatı ve 2.068,40-TL stopaj ödendiğini, davalıya ait aracın sürücüsünün iş makinesi kullanmak için yeterli sürücü belgesine sahip olmadığını, bu nedenle ZMSS Poliçesi genel şartları uyarınca davacının ödediği tazminattan dolayı sigortalısına rücu hakkına haiz olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 31.730,38-TL’nin ödeme tarihi olan 29.11.2022’den itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -167,6 +183,8 @@ Davacı sigorta şirketi ile davalı arasındaki ilişki sigorta sözleşmesinde
 Davalı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2026/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195368900)
 
 Davalı ... vekili; davada, dava dilekçesinin usulüne uygun olarak davalıya tebliğ edilmediğini, müvekkilinin, 28/02/2021 tarihli bilirkişi raporunun, 03/08/2021 tarihinde adresinde tebliğiyle davadan haberdar olduğunu, UYAP üzerinden dosyada yapılan incelemede de, davalıya dava dilekçesi ve Tensip Zaptının tebliği için 06/11/2017 tarihinde UYAP tan kapalı tebligat evrakı hazırlandığı ancak tebliğ mazbatasının ya dönmediği veya UYAP a taranmadığını, bunun dışında UYAP üzerinden davalıya dava dilekçesinin tebliğine yönelik yeni bir tebligat evrakı da hazırlanmadığını , müvekkilininde davadan haberi olmadığını, daha sonra çıkartılan tebligatlarında hiçbir şekilde müvekkiline ulaşmadığını, bu durumda dava dilekçesinin ile Tensip Zaptının ve diğer tebligatların davalı ... na tebliğ edilmediğini gösterdiğini, müvekkiline dava dilekçesi ve diğer yargılama evraklarının usulüne uygun şekilde tebliğ edilmediğinden davadan haberdar olamadığını, davadan haberdar olduktan sonra süresi içerisinde cevap dilekçelerini ve yokluklarında yapılan usulü işlemlere ilişkin beyanlarını bu aşamada ibraz ettiklerini, bu nedenle ön inceleme duruşmasının tekrarlanması gerektiğini, müvekkilinin davadan
 habersiz olduğundan, yokluklarında gerçekleştirilen ve müvekkili aleyhine olan bütün usulü işlemlere itiraz ettiklerini, davalı müvekkilinin soruşturma aşamasında, kendisinin ...plakalı aracı kullandığını, olay günü .... ile ticari bir görüşme yapmak için Anadolu Hastanesinde buluştuklarını, Anadolu Hastanesinden ....’ı ile eşi ... ve .... isimli şahısları alarak bir kafeye geçtiklerini, konuştuktan sonra şahısları tekrardan aynı yere bırakmak için aynı güzergahtan hareket ettiklerinde kazanın meydana geldiğini beyan ettiklerini, olayın oluşunda müvekkilinin bir kusurunun olmadığını, bu nedenle müvekkili yönünden davanın reddine karar verilmesini, davacıların, meydana gelen kaza neticesinde müteveffanın desteğinden yoksun kaldıklarını ileri sürülerek huzurdaki davayı açmış ise de; destekten yoksun kalma tazminatı bir zenginleşme aracı olmayıp, ancak gerçek zararın olması halinde ileri sürülebileceğini, bu nedenle müteveffanın davacılara destek olduğunun veya yakın zamanda destek olacağının somut olarak ispatı gerektiğini, mahkemece müteveffanın ikameti, medeni durumu, geliri, davacılarında gelirleri ve başkaca gelirleri bulunup bulunmadığı, çocuklarının bulunup bulunmadığının
@@ -204,6 +222,8 @@ Tazminat hesabı yönünden yargı kurumları ile .. gibi diğer kurumlar arası
 5\. .. Trafik Kanunu'nun 98. maddesi gereğince . . Kurumu'nun sorumluluğu belgeye dayalı sağlık hizmeti giderleriyle sınırlı olup, bakıcı gideri ve geçici iş göremezlik tazminatı yönünden zorunlu trafik sigortacısının sorumlu tutulmasında da bir isabetsizlik görülmemiştir.
 
 ## Ankara BAM 35. HD 2026/259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194901800)
 
 Davacı vekili dava dilekçesinde; 22.04.2019 tarihinde, ..., ... ve ... plaka sayılı araçların çarpışması neticesinde meydana gelen trafik kazasında müvekkilinin yaralanarak malul kaldığını, kazaya kusuruyla sebebiyet veren... plaka sayılı aracın ZMMS sigortacısının ... Sigorta A.Ş. olduğunu, müvekkili hakkında T.C. Sakarya Üniversitesi tarafından düzenlenen rapora göre, %12 oranında maluliyetinin oluştuğunu, mahkeme tarafından yeniden rapor aldırılabileceğini, davalı tarafından dava açmadan önce yapılan ödemenin gerçek zararlarını karşılamadığını ileri sürerek, HMK 107.1-2 maddesi uyarınca, belirsiz alacak davası olmak üzere şimdilik; 5.000,00 TL daimi iş göremezlik tazminatının, temerrüt tarihinden itibaren işleyecek ticari temerrüt-avans faizi ile birlikte, davalıdan müşterek ve müteselsilen tahsiline karar verilmesi talep etmiştir.
 

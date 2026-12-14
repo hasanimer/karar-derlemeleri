@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/13220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117334400)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -44,6 +46,8 @@ Dahili davalı SGK Başkanlığı vekilinin yerinde görülmeyen tüm temyiz iti
 
 ## Yargıtay 8. HD 2019/7741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646800600)
+
 Davacı üçüncü kişi vekili, 15.02.2013 tarihinde borçlu şirket adresinde, ancak dava dışı ...... elinde haczedilen forkliftin mülkiyetinin müvekkiline ait olup, 01.11.2012 tarihli kira sözleşmesi ile dava dışı ......’e kiraya verildiğini öne sürerek, istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
 Davalı alacaklı vekili, davanın reddine karar verilmesi gerektiğini savunmuştur.
@@ -61,6 +65,8 @@ kira sözleşmesinin ticari defterlere işlenip işlenmediği, fatura ve kira be
 SONUÇ: Davacı üçüncü kişi vekilinin karar düzeltme isteminin kabulü ile; Dairemizin 26.10.2017 tarihli ve 2015/10124 Esas, 2017/13884 Karar sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 17. HD 2013/864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/252262700)
 
 Davacı vekili, müvekkilinin trafik sigortacısı olduğu aracın alkollü sürücü tarafından kullanılması sırasında meydana gelen kaza sonucunda hayatını kaybeden kişinin yakınlarına tazminat ödediğini ileri sürerek ödenen 37.585,00 TL tazminatın rücuan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -93,6 +99,8 @@ LİMİTED ŞİRKETİ'nin istinaf yoluna başvurduğu, ancak ilk derece mahkemesi
 
 ## İstanbul BAM 40. HD 2025/418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139802300)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, davalı ZMSS poliçesinden kaynaklanan araç hasar bedeli ile ekspertiz ücretinin tahsili istemine ilişkindir. Söz konusu olaya dair, Sigorta İtiraz Hakem Heyeti'nin 02/10/2020 Tarih, 2020.İ.21999 2020/İHK-21514 sayılı kararında talebin "başvuru sahibi tarafından hasarın tazmini için gerekli ve elzem belgeleri Sigorta Şirketi'ne sunarak talepte bulunması dava ön şartı olduğundan, bu eksikliğin tamamlanması için ara karar ile hakem tarafından verilen kesin süre içerisi de de bu belgeleri sunulmadığı anlaşıldığından, eksik evrak ile sigorta şirketine başvurulması nedeniyle talebin usulden red edilmesi gerekirken esasa girerek, talebin reddine karar verilmesi hatalı görülmüş ve neticen İtiraz Hakemliği'nin resen Hakem kararının kararın kaldırılmasına karar verilerek, talebin usulden reddine karar verildiği" görülmüştür.
 Bu durumda, Sigorta İtiraz Hakem Heyeti'nin 02/10/2020 Tarih, 2020.İ.21999 2020/İHK-21514 sayılı kararının içeriğinin usule ilişkin olduğundan taraflar arasında kesin hüküm oluşturmadığı yönünde mahkemenin değerlendirmesi yerindedir. Kazaya karışan araç davalı sigorta şirketine ZMSS poliçesi ile sigortalı olup davacı vekili sigorta şirketine 20/05/2020 tarihinde ve 28/10/2020 tarihinde başvurular yaptıktan sonra verilen olumsuz yanıt üzerine dava açtığına göre KTK'nin 97.maddesindeki başvuru koşulu yerine getirildiğinin kabul edilmesinde usul ve Yasaya bir aykırılık yoktur.
 
@@ -101,6 +109,8 @@ Bu durumda, Sigorta İtiraz Hakem Heyeti'nin 02/10/2020 Tarih, 2020.İ.21999 202
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun kabulü ile, Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2025/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126720200)
 
 Dava, yaralamalı trafik kazasından kaynaklanan maluliyet tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -119,12 +129,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 8. HD 2025/10 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102616000)
+
 K A R A R:Taraflar arasındaki trafik kazasından kaynaklanan maddi ve manevi tazminat istemli davanın ilk derece mahkemesi tarafından yapılan yargılaması sonucunda verilen karara karşı davalı ... vekili, davalı ... vekili, davalı ... Sigorta Şirketi vekili ve katılma yoluyla da davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. Dosya üzerinde yapılan ön incelemede; (1)İstinaf dilekçesi verilirken, istinaf kanun yoluna başvuru harcı ve tebliğ giderleri de dahil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. Bu karara karşı istinaf yoluna başvurulması halinde 346. maddenin ikinci fıkra hükmü kıyas yoluyla uygulanır.
 (HMK. m.344) Ne var ki dosya kapsamına göre; istinaf yasa yoluna başvuran davalı ... ve davalı ...'dan ayrı ayrı alınması gereken istinaf yasa yoluna başvuru harcının ve istinaf karar ve ilam harcının noksan olduğu, mahkemece adı geçen davalılara ayrı ayrı noksanlığın giderilmesi için muhtıra düzenlendiği ve davalıların avukatlarına tebliğ edildiği, mahkemece müteakip başkaca bir işlem yapılmadığı ve karar verilmediği anlaşılmıştır.(2)Dosya içerisindeki bilgi ve belgelere göre; davacı vekili tarafından katılma yoluyla verilen istinaf başvuru dilekçesinin davalı .. Sigorta A.Ş.'ye tebliğ edildiğine dair dosyada ve Uyap kayıtlarında herhangi bir tebligat kaydı ve belgesine rastlanılmamıştır.HMK'nın 347. maddesinde "(1)İstinaf dilekçesi, kararı veren mahkemece karşı tarafa tebliğ olunur. (2)Karşı taraf, tebliğinden itibaren iki hafta içinde cevap dilekçesini kararı veren mahkemeye veya bu mahkemeye gönderilmek üzere başka bir yer mahkemesine verebilir.
 (3)Kararı veren mahkeme, dilekçeler verildikten veya bunun için belli süreler geçtikten sonra, dosyayı dizi listesine bağlı olarak ilgili bölge adliye mahkemesine gönderir" düzenlemesine yer verilmiştir.Yasal düzenleme karşısında istinaf dilekçesinin, kararı veren mahkemece yukarıda adı geçen davalı sigorta şirketine tebliğ edilmesi zorunludur.Hal böyle olunca, davacı vekili tarafından sunulan katılma yoluyla istinaf dilekçesinin, davalı sigorta şirketine tebliğine ilişkin varsa tebligat bilgi ve belgelerinin dosyaya eklenmesi, bilgi ve belge yok ise HMK'nın 347.maddesi gereğince davacı vekili tarafından sunulan istinaf dilekçesinin adı geçen davalıya tebliğ edilmesi, istinafa cevap süresinin beklenerek cevap vermesi halinde cevap dilekçesinin, verilmemesi halinde ise tebligata ilişkin bilgi ve belgelerin dava dosyasına eklenerek Dairemize gönderilmesi gerekmektedir.Yukarıda bentler halinde belirtilen hususlar ile gerekli işlemlerin yapılması, sonucun beklenilerek değerlendirilmesi gerektiğinden, açıklanan noksanlıkların giderilmesini müteakip dosyanın istinaf incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın ilk derece mahkemesine geri çevrilmesi gerektiği sonuç ve
 kanaatine varılmıştır.
 
 ## İzmir BAM 20. HD 2024/1849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109043900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ...
 
@@ -152,6 +166,8 @@ Davalı vekilinin İzmir 6. Asliye Ticaret Mahkemesi'nin 27/04/2022 tarihli, 202
 
 ## İstanbul BAM 8. HD 2024/1637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075769800)
+
 7155 sayılı kanun ile 6102 sayılı Türk Ticaret Kanunu'na eklenen ve 01/01/2019 tarihinde yürürlüğe giren 5/A maddesi ile bu kanunun 4.maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartı olarak düzenlenmiştir. 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesinin 2.fıkrasının 4.cümlesine göre arabulucuya başvurulmadan dava açıldığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilmesi gerektiği hüküm altına alınmıştır.Dava şartı olan zorunlu arabuluculuk hükümlerinin uygulanabilmesi için taraflar arasındaki uyuşmazlığın ticari dava olması gerekir. TTK'nın 4/1.maddesi uyarınca her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın bu kanunda (-Türk Ticaret Kanunu'nda-) öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.
 Sigorta hukuku 6102 sayılı TTK'nın 1401 ve devamı maddelerinde, zorunlu sorumluluk sigortası aynı yasanın 1483 ve devamı maddelerinde düzenlenmiş olup, zarar gören üçüncü kişi tarafından zarar verenin zorunlu mali sorumluluk sigortacısı aleyhine açıtığı davalar TTK'nın 4/1-a maddesi uyarınca mutlak ticari dava kapsamında kalmaktadır. 07.06.2012 tarih ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “Arabuluculuk” müessesesi benimsenmiştir. Hukuk uyuşmazlıklarının arabuluculuk yöntemi ile çözülmesi ihtiyari olmakla birlikte, 6325 sayılı kanunda 06.12.2018 tarihli ve 7155 sayılı kanun ile yapılan değişiklikle, mahkemelerin iş yükünün azaltılması için bazı tür uyuşmazlıklar için mahkemeye başvurmadan önce bir dava şartı olarak “zorunlu arabuluculuk” getirilmiştir.
 
@@ -165,6 +181,8 @@ Sonuç olarak; davacı vekilinin istinaf başvurusunun kabulü ile, istinaf ince
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davacı vekilinin istinaf başvurusunun kabulü ile karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararının HMK'nın 353/1-a/4. maddesi hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2024/1460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098622700)
 
 Dava, maddi hasarlı trafik kazası nedeniyle karşı aracın işleteni, sürücüsü ve ZMS sigortacısı olan davalılardan hasar tazminatı ve değer kaybı tazminatı istemine ilişkindir.
 

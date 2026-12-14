@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033433600)
+
 Mahkememizce yapılan tüm yargılamalar neticesinde, Davalı sigorta şirketi tarafından ZMMS poliçeli aracın sürücüsü ... olayda % 100 (yüzde yüz) oranında kusurlu davacı ... olayda kusursuz olduğu anlaşılmakla, davacının talep edebileceği hasar onarım bedelinin 1.133,31.-Euro olduğu, Hazine Müsteşarlığı tarifesine göre talep edebilebileceği yurt içindeki ekspertiz ücretinin 181,7.-TL olacağı hususunda mahkememize tam kanaat geldiğinden, kaldı ki aksinin davalı tarafından ispatlanamadığı anlaşılmakla; ve bu haliyle hüküm kurmaya elverişli nitelikteki teknik bilirkişi raporu doğrultusunda davanın kısmen kabulü ile 1.133,31.-EURO tazminat bedelinin 04/12/2018 tarihinden itibaren 3095 sayılı kanunun 4/a maddesi uyarınca işleyecek faiziyle birlikte davalıdan alınarak davacıya verilmesine, 181,71.-TL ekspertiz ücretinin yargılama gideri olarak davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur." gerekçesiyle; -Davanın KISMEN KABULÜ ile , -1.133,31.- EURO tazminat bedelinin 04/12/2018 tarihinden itibaren 3095 sayılı kanunun 4/a maddesi uyarınca işleyecek faiziyle birlikte davalıdan alınarak davacıya
 verilmesine, -181,71.-TL ekspertiz ücretinin yargılama gideri olarak davalıdan alınarak davacıya verilmesine, - Fazlaya ilişkin istemin reddine, karar verilmiştir.Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.
 
@@ -33,6 +35,8 @@ Yine davacı tarafça Almanya'da yapılan ekspertiz masrafının karar tarihinde
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul 19. Asliye Ticaret Mahkemesi'nin 11/01/2021 tarih ve 2018/1376 Esas-2021/24 Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun yukarıdaki (2) nolu bentte gösterilen nedenlerle KABULÜNE, öteki istinaf itirazlarının ise (1) nolu bentte açıklanan sebeplerle REDDİNE, a-)İstinaf yasa yoluna başvuran davacı tarafından peşin olarak yatırıldığı anlaşılan 59,30-TL maktu istinaf karar ve ilam harcının talebi halinde davacıya iadesine, b-)İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c-)İstinaf yasa yoluna başvuran davacı tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin takdiren üzerinde bırakılmasına, 2-)İstanbul 19. Asliye Ticaret Mahkemesi'nin 11/01/2021 tarih ve 2018/1376 Esas-2021/24 Karar sayılı kararının HMK.m. 353/1-b/2 hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2024/606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032644700)
 
 Davacı vekili; 02.08.2019 tarihinde davalı ...’a ait, davalı ...’ın idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı olan ... plakalı araç ile davacıya ait ... plakalı aracın çarpışması sonucunda meydana gelen trafik kazasında davacıya ait aracın hasar gördüğünü, kazanın meydana gelmesinde davalı araç sürücüsünün asli kusurlu olduğunu, davacıya ait araç hasarının KDV hariç 42.534,21 TL olarak tespit edildiğini, 295,00 TL kusur raporu ücreti ödendiğini, davalı sigorta şirketine başvuruya rağmen ödeme yapılmadığını, arabuluculuk aşamasında anlaşma sağlanamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL hasar tazminatı ve 295,00 TL ekspertiz ücreti olmak üzere toplam 1.295,00 TL’nin kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini istemiş, yargılama sırasında talebini 16.403,25 TL’ye artırmıştır.
 
@@ -47,6 +51,8 @@ Mahkemece, davanın ve bileşen davanın trafik kazasından kaynaklanan araç ha
 Somut olayda, kazanın 02.08.2019 tarihinde gerçekleştiği, kaza sonucunda davalı ...'ın yaralandığı anlaşılmıştır. Davacı tarafından, yaralamalı trafik kazası nedeniyle aracında oluşan hasar bedelinin tahsili talebiyle açılan eldeki davada uygulanması gereken zamanaşımı süresi, kaza tarihinde yürürlükte bulunan 5237 Sayılı TCK'nın 89/4. ve 66/1-e maddelerine göre 8 yıl olduğu, kaza tarihi ile ıslah dilekçesinin tarihi olan 02.11.2021 tarihi arasında 8 yıllık uzamış ceza zamanaşımı süresinin dolmadığı anlaşıldığından davalılar vekilinin bu yöne değinen istinaf gerekçeleri yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2024/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033378600)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacı tarafın dava dilekçesindeki iddialarını kabul etmediklerini, davacı tarafın dava dilekçesindeki beyanlarının tamamı gerçek dışı olup haksız ve hukuki dayanaktan yoksun olduğunu, öncelikle kaza yapan müvekkilinin olmadığını, kazayı yapan kişinin müvekkilimin aracı kiralayan üçüncü şahıs ... olduğunu, müvekkilim rent a car işi ile uğraştığını, bu kapsamda müvekkili tarafından kazaya karışan araç ekte sunmuş kira sözleşmesinden de anlaşılacağı üzere üçüncü şahıs ...'a kiraya verildiğini ve bu kapsamda söz konusu aracın kiralandığı Emniyet Genel müdürlüğüne bildirildiğini, Emniyet Genel Müdürlüğü tarafından bu kayıtlar istenildiğinde müvekkilimin kaza anında aracı kullanmadığı görüleceğini, bu nedenlerle davanın reddini istemiştir.
 
@@ -69,6 +75,8 @@ Makine mühendisi bilirkişi ...'dan alınan raporda özetle; ... plakalı araç
 Eskişehir Asliye Ticaret Mahkemesi'nin 18/11/2021 tarih ve 2021/236 Esas 2021/1000 Karar sayılı kararının HMK'nın 353/(1).b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020131700)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -100,6 +108,8 @@ Somut olayda, 22/02/2021 tarihli bilirkişi heyeti raporunda, kazanın meydana g
 
 ## İstanbul BAM 12. HD 2024/435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011908500)
+
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece; davacı tarafından davalı ...'den ... plakalı aracın satın alındığı, diğer davalı ...'un ise dava konusu araca garanti veren distribütör olduğu, aracın satın alınmasından bir süre sonra aracın boyasında dökülmelerin başladığı, araçtaki boya dökülmesinin satış anında mutad muayene ile anlaşılabilecek açık ayıp niteliğinde değil, zamanla ortaya çıkan gizli ayıp niteliğinde olduğu, davacı tarafından çekilen 27/02/2017 tarihli ihtarnameyle ayıbın ihbar edildiği, hükme esas alınan bilirkişi raporuna göre, dava konusu ayıp nedeniyle aracın değerinde 15.000-TL azalma olduğu, aracın onarım bedelinin ise 4.000-TL olduğu, TBK nın 219 vd. maddeleri uyarınca davacının değer azalma bedeli ve onarım bedeli olarak toplam 19.000-TL'nin satış bedelinden düşülmesini davalı ...'den talep edebileceği, dava dilekçesinde faiz talep edilmemesi ve ıslah dilekçesinde faiz başlangıç tarihinin belirtilmemesi nedeniyle, bedele ıslah tarihi olan 18/02/2019 tarihinden itibaren yasal faiz işletilmesi gerektiği, dosya içerisinde bulunan garanti sözleşmesi kapsamında değer azalışı ve bedelde indirim bulunmadığından, bu taleplerin davalı ...'a yöneltilemeyeceği gerekçesiyle, davanın davalı ... yönünden
 reddine, davalı ... yönünden ise kabulü ile 19.000-TL'nin 18/02/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'den alınarak davacıya verilmesine karar verilmiştir.
@@ -122,6 +132,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ... AŞ vekilinin istinaf baş
 
 ## İstanbul BAM 13. HD 2024/432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009886100)
+
 Dava; taraflar arasında akdedilen ikinci el araç satış sözleşmesine konu aracın gizli ayıplı olduğu iddiası ile ayıbın giderilmesine ilişkin yapılan onarım bedelinin ve değer kaybı zararının tazmini talebine ilişkindir.
 
 …
@@ -134,6 +146,8 @@ Dava konusu araç ve servis kayıtları üzerinde inceleme yapılmak suretiyle; 
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007586800)
 
 Davalı vekili cevap dilekçesinde özetle; kasko sigortasında değer kaybı tazminatı bulunamadığını, sigorta eksperi tarafından gerekli inceleme yapılarak inceleme sonrasında araç tamir edilerek davacıya teslim edildiğini, bedelinin ödendiğini, kaza tarihinin 2017 olup davacının dava dilekçesinde belirttiği tamir faturasının 2019 tarihli olduğunu, kaza üzerinden 2 sene geçtikten sonra yapılan tamirin kaza ile illiyet bağı olduğunun söylenemeyeceğini, daha sonradan oluşan zararların nedeninin taraflarınca bilinmesinin mümkün olmamakla beraber kullanım hatasından kaynaklı olması ve tamirat ile ilgili bulunmamasının mümkün olduğunu, dava dilekçesinde belirtilen hususların müvekkilinin işlemlerinden kaynaklanmadığını bildirerek davanın reddini istemiştir.
 
@@ -170,6 +184,8 @@ Maddi olaya konu trafik kazasının gerçekleşmesinde davalı sürücü tam kus
 Davalı taraf davadan önce davacının zararını tamamen karşılamadığı ve davacının açtığı kısmi davada 500,00 TL hasar bedelini talep ettiği, yargılama sırasında ancak ıslahtan önce dava dilekçesiyle istenilen 500,00 TL ile birlikte dava dilekçesiyle istenilmeyen 21.375,00 TL'nin de ödendiği dikkate alındığında, ilk derece mahkemesince dava konusu edilen 500,00 TL hasar bedelinin yargılama sırasında ödenmesi nedeniyle 500,00 TL hasar bedeli için davanın konusu kalmadığından esas hakkında karar verilmesine yer olmadığına, 72.000,00 TL hasar bedelinin üstünde ıslahla talep edilen 29.000,00 TL hasar bedeli yönüyle davanın reddine karar verilmesi gerekirken, dava dilekçesiyle talep edilen 500,00 TL hasar bedelini de kapsayacak şekilde bakiye hasar bedeli davasının tümden reddine karar verilmesi doğru görülmemiştir.
 
 ## İstanbul BAM 8. HD 2024/70 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992364100)
 
 Genel Şartların bu maddesinde “tam kusur” dan değil, “kasıt” veya “ağır kusur”'dan söz edilmekte olup, ağır kusur kavramının kasta yakın bir kusurun varlığını ifade ettiği kabul edilmektedir. İlgili madde de tam kusurdan değil kasıt veya ağır kusurdan söz edilmektedir. Somut olay değerlendirildiğinde, davaya konu trafik kaza tutanağına göre, davacıya ait araç sürücüsünün kırmızı ışık ihlali yaparak kazaya neden olmuştur. Ağır kusur kavramı bir özel hukuk kavramı olup, kasıtlı olmamakla beraber kasta yakın bir kusurun mevcudiyetini ifade eder. Dava konusu olayda ise sigortalı araç sürücüsü kırmızı ışıkta geçmesinden dolayı %100 kusurlu olmakla, ağır kusurlu olmadığının kabulü gerekir. (Emsal Yargıtay Kapatılan 17 HD'nin 2015/16576 E-2016/3671 K.sayılı kararı) Davaya konu kazada, Bu nedenle davalı sigortacının 3.kişiye ödediği hasar bedelini sigortalısı olan davacıdan tahsil etmesinin yasal dayanağı bulunmayıp, davacı sebepsiz zenginleşme hükümleri uyarınca ödediği parayı geri istemekte haklıdır. Davacı vekili davaya konu icra takibinde asıl alacak, 1.507,86-TL işlemiş yasal faiz talep etmiştir.
 Faiz hesabı mahkeme hakiminin basit matematik bilgisiyle yapabileceğinden, asıl alacak tutarı olan 58.000-TL'nin 01/07/2022 tarihinden, takip tarihi olan 13/10/2022 tarihine kadar işlemiş yasal faizi Mahkememizce de 1.507,86-TL olarak hesaplanmıştır.

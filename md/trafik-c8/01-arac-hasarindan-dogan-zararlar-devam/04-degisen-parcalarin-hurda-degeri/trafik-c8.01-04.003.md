@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2022/847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765325600)
+
 Davalı ..., kazanın Düzce ili ile Hendek ilçesi arasında meydana geldiğini, yetkili mahkemenin Düzce veya Hendek Mahkemeleri olduğunu, yabancı plakalı davacı aracının yeşilkart olmadan ülkeye giremeyeceğini, Türkiye Motorlu Taşıt Bürosuna müracaatı gerektiğini, yabancı plakalı araç için gerçek kişilerin muhatap alınmasına gerek olmadığını, meydana gelen trafik kazasında talep edilen zararın oluşmayacağını, sigortaya yasal süre içinde başvuru yapılması halinde limit dahilinde sigortadan zararın karşılanacağını, kazada şahsi kusurunun olmadığını, davacı aracının çok süratli olduğunu savunarak davanın reddini istemiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kazanın oluşumunda davalı sürücünün %100 kusurlu olduğu, kullanımında bulunan aracın kaza tarihinde ...
@@ -57,6 +59,8 @@ Davalı ... vekilinin tüm istinaf nedenleri yerinde görülmediğinden istinaf 
 
 ## İzmir BAM 20. HD 2022/153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724875000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkiline ait ... plakalı araca 02.08.2017 tarihinde davalı sigorta şirketine sigortalı ... plakalı ve sigortasız ... plakalı araçların çarptığını, müvekkilinin aracının park halinde olduğundan kusursuz olduğunu, 45.000,00 - 50.000,00 TL civarındaki aracın zarara uğradığını, davalı sigorta şirketinin sadece kendi aracının kusurundan ...n zararı ödemeyi teklif ettiğini, ... plakalı aracın sigortacısının davalı olduğunu, ... Plakalı aracın sigortasız olduğunu, kazanın oluşumunda müvekkilinin hiçbir kusurunun bulunmadığını, KTK m. 88 gereği ...
 
 …
@@ -86,6 +90,8 @@ Yargılama sırasında, otomotiv bilirkişisi ...'den alınan 10.10.2018 tarihli
 
 ## İstanbul BAM 8. HD 2020/3988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618458800)
+
 Dava, trafik kazası sonucunda hasarlanan araç nedeniyle uğranılan maddi zararın tazmini isteğine ilişkindir.
 
 …
@@ -95,6 +101,8 @@ Makine Yüksek Müh. ... tarafından düzenlenen 12/06/2017 günlü kusur raporu
 HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı ... Sigorta A.Ş. vekili ile ... Ltd. Şti. tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2020/365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577693100)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -106,6 +114,8 @@ kusurlu olduğu, davacının halefiyet hakkı uyarınca davalıya ödediği bede
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapılan istinaf başvurusunun HMK'nin 353/1-b/1'inci maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2019/40 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529887900)
 
 Bu itibarla yeni dikilen elektrik direği için yapılmış olması lazım gelen masraf tutarının, haksız fiil sorumlusu olan davalılar araç sürücüsü ve araç işleteni ile yürürlük tarihindeki genel şartların A.1. maddesinin 1. fıkrası uyarınca trafik kazası neticesinde direkte meydana gelen zararı teminat altına alan trafik sigortacısı olan davalı şirketten müteselsilen tahsiline karar vermek gerekirken bu talebin reddine karar verilmiş olması doğru olmamıştır.O halde davacı vekilinin bu yöne ilişkin istinaf itirazlarının kabulü ile HMK 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırılarak dairemizce de usul ve yasaya uygun görülen bilirkişi raporunda tam kusura göre hesaplanan elektrik direğine ilişkin (yenilenen direk gövde bedelinden %10 eskime payı ve hesaplanan toplam zarar kaleminden hurda bedeli düşürüldükten sonra kalan) KDV dahil 16.087,74 TL hasar onarım bedelinin davalı taraftan tahsiline karar vermek gerekmiştir.
 

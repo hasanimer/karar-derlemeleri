@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882095400)
+
 İhtisas Kurulu ile bilirkişi Dr. ...'un görüşünü irdeleyen, aralarındaki çelişkiyi giderici, denetime elverişli, açıklayıcı nitelikte rapor alınarak hasıl olacak sonuca göre bakıcı gideri talebine yönelik değerlendirme yapılması, Ayrıca davacı ...'in kaza tarihinde 8 yaşında olup gelir getiren bir işte çalıştığı iddia ve ispat edilemediği için geçici iş göremezlik tazminatı verilemeyecek ise de, hayatını sürdürebilmek için yaşıtlarına göre, daha fazla güç ve çaba harcayacağı ve bu nedenle efor kaybı zararı bulunup bulunmadığı, dolayısıyla da iyileşme süresi olarak belirlenen 9 aylık dönem için efor kaybı tazminatı isteyip isteyemeyeceği hususunun değerlendirilmesi gerekirken, bu hususa ilişkin herhangi bir değerlendirme ve gerekçeye yer verilmeksizin eksik inceleme ve yetersiz araştırma ile yazılı şekilde karar verilmesi isabetli değildir. (2) Davalı ... San. Ve Tic. AŞ vekilinin istinaf nedenlerine yönelik yapılan incelemede; Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde söz konusu olan müterafik kusur, 6098 sayılı TBK 52. maddesinde düzenlenmiştir.
 Mağdurun kusurunun zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması söz konusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılmasını da gerektirebilir. Somut olayda; davacı ...'in kaza tarihi itibariyle 8 yaşında olduğu anlaşılmakla birlikte kaza tespit tutanağının tüm sayfalarının dosya arasında bulunmaması nedeniyle oturduğu yer belirlenememiştir. 2918 sayılı Karayolları Trafik Kanunu'nun 78. maddesinde "belirli sürücülerin ve yolcuların, araçların sürülmesi sırasında koruyucu tertibat kullanmaları zorunludur... kullanma ve yolların özelliği gözetilerek hangi tip araçlarda sürücülerinin ve yolcularının şehiriçi ve şehirlerarası yollarda hangi şartlarda hangi koruyucu tertibatı kullanacakları ve koruyucuların nitelikleri ve nicelikleri ile emniyet kemerlerinin hangi araçlarda hangi tarihten itibaren kullanılacağı yönetmelikte belirtilir" düzenlemesi yapılmıştır.
 
@@ -34,6 +36,8 @@ AŞ. vekilinin yerinde görülen istinaf taleplerinin kabulü ile ilk derece mah
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacılar vekili ile davalı ... San. Ve Tic. AŞ. vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2023/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876512400)
 
 İlk derece mahkemesince; "... davanın reddine ..." şeklinde hüküm kurulmuştur.
 
@@ -48,6 +52,8 @@ H.D.'nin 04/12/2020 tarih, 2020/73 E., 2020/1605 K. sayılı ilamı), kasti yahu
 sigortası dışında kalan hususlar arasında sayıldığı, 2918 sayılı yasanın 92/i. maddesinin Anayasa Mahkemesi'nin 17.07.2020 tarihli ve 2019/40E. 2020/40K.sayılı kararı ile de iptal edildiği, bu iptal kararının görülmekte olan tüm davalara uygulanmasının hak ve nesafet kurallarına uygun olacağı bu halde de Anayasa'ya aykırı görülerek iptal edilen genel şartlar nedeniyle rücu talebinde bulunulamayacağı anlaşılmakla, aksi yöndeki bilirkişi raporuna itibar edilmeyerek ispatlanamayan davanın reddine şeklinde karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, hukuki değerlendirme ve varılan sonucun yerleşik Yargıtay İçtihatlarına ve Daire'mizin uygulamalarına da uygun olduğu, yapılan tahkikatın yeterli ve ilk derece mahkemesi gerekçesinin davacının istinaf nedenlerini karşılar nitelikte bulunduğu anlaşıldığından, davacının istinaf nedenleri yerinde görülmemiştir.
 
 ## Ankara BAM 35. HD 2023/261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871575200)
 
 Davacılar vekili dava dilekçesinde; ...'nun idaresindeki ... plakalı aracın, ... plakalı ... idaresindeki araçla çarpışması neticesinde dava konusu kazanın meydana geldiğini, kaza tutanağında davacı aracının girilmez tabelası olan sokakta ters yönden gelmesi nedeniyle asli kusurlu, diğer aracın da tali kusurlu olduğunun gösterildiğini, ancak sunulan 25.03.2014 tarihli Ankara Büyükşehir Belediye Başkanlığı Ego Genel Müdürlüğü Ulaşım Daire Başkanlığı'nın yazısından çok net bir şekilde anlaşılacağı üzere davacıya ait aracın gelmekte olduğu istikametin kesinlikle tek yönlü ve girilmesi yasak olan bir yol olmadığının belirtildiğini, kusur hususunda yapılacak olan yeni bir incelemede davacının kusurunun olmadığının anlaşılacağını, aracı hurdaya dönen davacının tamamen kusurlu bulunarak mağdur bırakılmış olunduğu belirtilerek, davacı aracında meydana gelen hasarın şimdilik 15.000,00 TL'lik kısmının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini, davacı ...'nun yaralanması nedeniyle duymuş olduğu manevi ızdırabın karşılığı olarak 5.000,00 TL manevi tazminatın da davalı ...'dan haksız fiilin gerçekleştiği tarihten itibaren yasal
 faiziyle birlikte tahsilini talep etmiştir.
@@ -87,6 +93,8 @@ Dava dışı sürücünün tamircide çalıştığı olduğu bu durumun tanık b
 
 ## Sakarya BAM 7. HD 2022/2327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851267900)
+
 Davalı vekili cevap dilekçesinde özetle; ... plaka sayılı aracın davalı şirket nezdinde 24.07.2018-02.07.2019 tarihleri arasında 64814661 numaralı Genişletilmiş Kasko Sigorta Poliçesi ile davacı adına sigortalı olduğunu, kazanın 27/08/2018 tarihinde saat 16:30 sularında Kocaeli ili, Derince İlçesi, İshakçılar Mahallesi mevkinde meydana geldiğini, kaza tespit tutanağına göre ... ...'nın kusurlu olduğu ve diğer araç sürücüsüne kusur atfedilmediğini, olay günü kaza yerine gidildiğinde ... plakalı traktör ve sürücüsünün olay yerinde iken, davalı şirketçe kasko sigortalı ... plakalı kamyonet ve sürücüsünün olay yerinde bulunmadığının tespit edildiği, sigortalı araç sürücüsünün olay yerini terk ettiğini ve 20 dk sonra geri döndüğünü, davalı şirketçe alınan 10.12.2018 tarihli Hasar Komitesi Kararına göre yapılan araştırmalar neticesinde ilgili kazada sürücü değişikliği yapıldığı kanaatine varıldığını ve bu nedenle 32.327,98-TL hasarın ödemesinin reddedilmesine karar verildiğini, işbu hasar dosyasında şüpheli hasar nedeniyle davalı şirketçe ödeme yapılmadığı, mahkemece sigortalı araçta sürücü değişikliği yapılıp yapılmadığı hususunun araştırılması gerektiğini, davalı şirketin sorumluluğu
 bakımından önem arz ettiğini, kabul anlamına gelmemek üzere talep edilen hasar bedelinin davacı tarafından ispatlanması gerektiğini, tarafların kusur durumlarının tespit edilmesi gerektiğini, davalının yapılan başvuruyu haklı olarak reddetmesi nedeniyle temerrüte düşmediğini, avans faiz talep edilemeyeceğini beyanla davanın reddine karar verilmesini talep etmiştir.
 
@@ -123,6 +131,8 @@ TBK 50 maddesi gereğince zarar gören, zararını ve zarar verenin kusurunu isp
 
 ## İzmir BAM 20. HD 2022/2079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857047600)
+
 Davalı vekili cevap dilekçesinde özetle; dava konusu trafik kazasına karışan ... plakalı aracın Karayolları Zorunlu Mali Sorumluluk Trafik Poliçesi ile müvekkili şirket tarafından teminat altına alındığını, davacı tarafın müvekkili şirkete hasar başvurusunda bulunduğunu, ancak yapılan ekspertiz incelemesi sonucunda talep edilen hasar ile ilgili kazanın uyumsuz olduğunun tespit edildiğini, kaza ve hasar arasında illiyet bağı bulunmadığının anlaşıldığını, davayı kabul anlamına gelmemek kaydı ile davacı tarafın talep ettiği tazminattan müvekkili şirketin poliçe limitleri ve sigortalısının kusuru oranında sorumlu olacağını, ayrıca davacı tarafın talep ettiği maddi tazminatın ne kadar olduğunu ispat edilmesi gerektiğini bildirerek, davanın reddine karar verilmesini talep ettiği görülmüştür.
 
 …
@@ -145,6 +155,8 @@ Davaya konu somut olay yönünden yapılan değerlendirmede, davacıya ait ... p
 
 ## İstanbul BAM 9. HD 2022/1874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824380400)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -158,6 +170,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 8. HD 2022/1859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844249300)
+
 Bankası A.Ş Mercan Şubesi'nin dain mürtehin kaydı bulunduğunu, müvekkili şirketin merkezinin Beykoz ilçesinde bulunması nedeniyle İstanbul Anadolu Mahkemelerinin yetkili olduğunu, davacının aktif husumetinin bulunmadığını, dain-i mürtehinin açık muvafakatinin gerektiğini, sigortalı aracın ne şekilde hasara uğradığı, kazanın nedere ne zaman meydana geldiğinin belirli olmadığını, kaza tespit tutanağı da bulunmadığını, hasarın teminat kapsamında olduğuna ilişkin belge ibraz edilmediğini, müvekkiline hasarın doğru bir şekilde ihbar edilmediğinden tazminat ödeme borcunun bulunmadığını, hasarın poliçe teminatı kapsamında olduğuna dair ispat yükünün davacı tarafta müvekkili şirketin ancak gerçek zarardan sorumlu tutulabileceğini savunarak davanın reddini istemiştir.İlk derece mahkemesince; somut olayda riskin gerçekleştiği sabit olmakla, bu riskin farklı şekillerde gerçekleştiği iddiasını davalı sigortacının ispat etmek zorunda olduğu ancak davalı tarafça ispata yarar somut delil sunulamadığı, aldırılan bilirkişi raporunun denetime elverişli ve yeterli bulunduğundan hükme esas alındığı gerekçesi ile;
 "Davanın kabulü ile 9.493,63 TL hasar bedelinin temerrüt tarihi olan 05/05/2018 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan alınarak davacıya verilmesine" karar verilmiş, karara karşı davalı vekilince istinaf kanun yoluna başvurulmuştur. Davalı vekilinin istinaf nedenleri; temliknamenin geçerliliği bakımından davacının ticari defterlerinin incelenmesi gerektiği, dain-i mürtehin ... Bankası Mercan Şubesi'nin açık muvafakatinin alınmasının gerektiği, davacının aktif husumetinin bulunmadığı, ...
 
@@ -167,6 +181,8 @@ Bankası tarafından dava dışı sigortalının müşterileri olmadığı bildi
 K A R AR/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2022/739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744091100)
 
 Davalı ... vekili cevap dilekçesinde özetle; Mahkemenin yetkisiz olduğunu, davacı ile davalı arasında hiçbir alım satım ilişkisinin olmadığını, kendisinin tek sorumluluğunun garanti kapsamında olduğunu, bedel iadesi ve araç değişimi taahhütlerinin bulunmadığını, süresinde yapılmış bir ayıp ihbarının olmadığı, garanti verilmesi halinde ayıp ihbar yükümlülüğünün ortadan kalkacağını, davacının onarım hakkını kullandığını, talebin hak ve menfaatler dengesine aykırı olduğunu, araçtan elde edilen faydanın dikkate alınması gerektiğini, araç bedelinin fatura rakamından ibaret olduğunu, araçta hasar incelemesinin yapılması ve borçtan ari iadesinin zorunlu olduğu ile davanın reddini talep etmiştir.
 

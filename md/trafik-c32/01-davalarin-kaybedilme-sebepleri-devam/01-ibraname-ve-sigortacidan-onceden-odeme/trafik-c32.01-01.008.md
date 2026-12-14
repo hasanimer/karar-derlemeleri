@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2019/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481398600)
+
 Bir hüküm ancak, davada veya karşılık davada ileri sürülen taleplerden sadece hükme bağlanmış olanlar hakkında kesin hüküm teşkil eder.Somut olaya dönüldüğünde; mahkemece kesin hüküm olduğu sonucuna varılan Adana 3.Asliye Ticaret Mahkemesinin 2012/72 esas sayılı dava dosyasına konu dava dilekçesinde davacı, davalı sigorta şirketi nezdinde trafik sigortalı bulunan.......plaka sayılı aracın 24/02/2010 tarihinde vekil edenine çarpması sonucunda davacının yaralanarak sakatlandığını ileri sürerek, fazlaya ilişen haklar saklı kalmak kaydıyla iş göremezlik, kalıcı sakatlık, meslekten kazanma gücü ve gelir kaybı zararına karşılık olarak 8.000,00-TL tazminatın davalı ....
 A.Ş'den tahsiline karar verilmesini istediği; yargılama sırasında davalı sigorta şirketinin davacının maddi tazminata ilişkin talebiyle ilgili olarak davacıyla sulh olduklarını, sulh sözleşmesi uyarınca belirlenen 25.500,00-TL'nin davacıya ödendiğini ileri sürerek, davacı vekilince imzalanan 08/08/2012 günlü ibraname-makbuz-feragatname başlıklı belgeyi mahkemeye sunduğu, davacı vekilinin de 19/09/2012 günlü dilekçe ile davada feragat ettiklerini açıkladığı ve mahkemece bu feragat nedeniyle davanın reddine karar verildiği ve kararın temyiz edilmeksizin 03/11/2012 tarihinde kesinleştiği anlaşılmıştır.Adana 3.Asliye Ticaret Mahkemesinde görülerek sonuçlandırılan davanın yargılaması sırasında alınmış, davacının beden gücü kaybı oranını gösterir bir rapor olmadığı gibi uğradığı zararın kapsam ve miktarını belirleyen bir hesap bilirkişisi raporu da bulunmamaktadır.
 
@@ -29,6 +31,8 @@ A.Ş'den tahsiline karar verilmesini istediği; yargılama sırasında davalı s
 HÜKÜM: Gerekçe uyarınca;1-Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2019/275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473819400)
 
 Davacı vekili dava dilekçesi ile; 22/08/2014 tarihinde, davalı ...’e ait, davalı ...Ş. tarafından 76917735 numaralı zorunlu mali sorumluluk sigorta poliçesi ile teminat altına alınmış, davalı sürücü ...'in sevk ve idaresindeki ... plakalı aracın davacı ... adına kayıtlı ... plakalı park halindeki araca çarpması şeklinde gerçekleşen trafik kazası sonucu davacıya ait aracın hasara uğradığını, kazanın meydana gelmesinde davalı sürücünün tam kusurlu olduğunu, davacının 08/09/2014 tarihinde ikamet ettiği ülke olan Almânya'da KDV (%19) dahil 537,80-Avro bedel ödeyerek yaptırdığı hasar tespiti ile araçta KDV (%19) dahil 2.983,94-Avro tutarında hasar oluştuğunu tespit ettirdiğini, davaya konu aracın Türkiye’de onanmma yönelik herhangi bir kayıt açılmadığından, 20/10/2014 tarihinde davalı ...Ş. tarafından yapılan ekspertiz incelemesine binaen davacıya söz konusu hasara karşılık 6.100,39-TL tutarında ödeme yapıldığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla bakiye zarar olan 1.397,72 Avro zararın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -42,6 +46,8 @@ Davacının davasının kabulü ile 1.397,72 EURO nun davalılar ... ve ... yön
 
 ## İstanbul BAM 40. HD 2019/269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536511700)
+
 Kaza tespit tutanağı ve bilirkişi raporuna göre davalı şirketin işleteni olduğu, sürücüsü ... olan davaya konu kamyonun yine işleteni olduğu sürücüsü ... olan dava dışı bir başka kamyona arkadan çarpması neticesinde çarpmanın etkisiyle ...'in idaresindeki kamyonun sağ tarafa savrularak park halindeki 8 adet araca çarptığı, yine olayda kusuru bulunmayan ... idaresindeki kamyonun da çarpmanın etkisiyle aralarında davacının da aracının olduğu park halinde bulunan 3 adet araca çarptığı, bu şekilde çoklu trafik kazası meydana geldiği, kazanın oluşumunda ... tam kusurlu olduğu, diğer araç sürücüsünün kusursuz olduğu, davacının, kazanın gerçekleşmesine dair herhangi bir kusurunun bulunmadığı anlaşılmaktadır.Öte yandan davacı vekili tarafından yargılama sırasında 21/07/2015 tarihli ibraname ve sulh anlaşması gereğince davalı ... şirketini ibra ettiği, hakkındaki davadan haricen feragat ettiği anlaşılmaktadır.
 6098 sayılı BK'nın 165. maddesi uyarınca müteselsil borçlulardan biri, kendi davranışıyla diğerinin durumunu ağırlaştıramaz.2918 sayılı KTK’nın 96. maddesi uyarınca zarar görenlerin tazminat alacakları, sigorta limitinden fazla ise, sigortacıya karşı yöneltilebilecek tazminat talebi, sigorta tutarının tazminat alacakları toplamına olan oranına göre indirime tabi tutulacağı, garamaten ödeme yapılacağı (garameten-oranlı eşit paylaştırma esasına göre) düzenlenmiştir.
 Ancak başka tazminat taleplerinin bulunduğunu bilmeksizin ödeme yapan sigortacı, yaptığı ödeme çerçevesinde diğer zarar görenlere karşı da borcundan kurtulmuş sayılacaktır.Öncelikle somut olay bakımından kaza tespit tutanağına göre aralarında davacının da aracının bulunduğu çoklu trafik kazası meydana geldiği, davacının dava öncesinde sigortaya başvuru yaptığı, dolayısıyla sigortacının başkaca tazminat taleplerinin bulunduğunu bilmeden ödeme yapmasının, giderek davacı bakımından da borcundan kurtulmuş sayılmasının mümkün olmadığı karşısında davacıya karşı garameten ödeme yapmakla yükümlü olduğu anlaşılmaktadır.Bu durumda kazaya karışan ... ve ... kullanımında olan her iki kamyonun işleteni ve sigortacısının davalılar ... şirketi ile ...
@@ -52,6 +58,8 @@ gönderilmesi karar vermek gerekmektedir.
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-a/6. maddesi uyarınca davalı vekilinin istinaf kanun yoluna başvuru talebinin gerekçeli kararın B.2 numaralı madde bendinde belirtilen sebeple KABULÜNE,2-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-a/6. maddesi uyarınca davacı vekilinin istinaf kanun yoluna başvuru talebinin gerekçeli kararın A.1 numaralı madde bendinde belirtilen sebeple KABULÜNE,3-İlk Derece Mahkemesi KARARININ BÜTÜNÜYLE KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435183500)
 
 Davalı vekili cevabında; davanın reddini talep etmiştir.
 
@@ -66,6 +74,8 @@ Yapılan değerlendirilmede;Davacıların murisi ...nin sürücüsü, davalını
 Usul ve yasaya uygun mahkeme kararına yönelik davacılar vekilinin istinaf başvurusunun HMK.m.353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2018/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407048500)
 
 Davalı vekili cevap dilekçesinde; davacıların müracatı üzerine, müvekkili şirket tarafından ödeme yapıldığını, yapılan ödemeler nedeniyle sorumluluklarının kalmadığını, bakiye tazminat tespitinde, ödeme tarihi verilerinin dikkate alınması gerektiğini, yapılan ödemenin yetersiz olduğunun anlaşılması halinde, ödenen tazminatın, faizi ile birlikte güncellenmesi gerektiğini ve müvekkili şirketin dava tarihinden itibaren faiz sorumluluğunun sözkonusu olacağını beyan etmiştir.
 
@@ -88,6 +98,8 @@ Bu durumda, davalı ... şirketine yazılan yazının akıbeti araştırılarak,
 Davacılar vekilinin istinaf başvurusunun KABULÜ ile, HMK'nın 353/1(a)6. Maddesi uyarınca, İstanbul 8. Asliye Ticaret Mahkemesi'nin 29/11/2016 tarih, 2016/266 E. 2016/896 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406312400)
 
 Davacı vekili Sigorta Tahkim Komisyonu'na sunduğu başvuru dilekçesi ile; 11/05/2007 tarihinde Antalya ili Kumluca İlçesinde meydana gelen trafik kazası sonucunda, davacının oğlu ve desteği olan...'un vefat ettiğini, kazanın oluşumunda davalı ...Sigorta A.Ş. tarafından ZMSS poliçesi ile sigortalanan ... plakalı araç sürücüsünün kusurlu olduğunu, müteveffanın araçta yolcu olarak bulunduğunu, herhangi bir kusurunun bulunmadığını, davalı sigorta şirketine yapılan başvuru üzerine sigorta şirketince kaza nedeniyle 02/07/2007 tarihinde hak sahiplerine 15.087,00-TL ödeme yapıldığı, bu şekilde sorumluluklarının sona erdiğinin bildirildiğini, ancak yapılan ödemenin yetersiz olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 1.000,00-TL destekten yoksun kalma tazminatının davalı sigorta şirketinden tahsiline karar verilmesini talep etmiş, 24/06/2016 tarihli ıslah dilekçesi ile talebini 44.716,89-TL'ye yükseltmiştir.
 

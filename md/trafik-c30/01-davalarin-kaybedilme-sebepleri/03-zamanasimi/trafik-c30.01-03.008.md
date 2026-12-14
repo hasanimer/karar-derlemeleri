@@ -35,6 +35,8 @@ Esas...Karar sayılı ilamı ile "Dairemiz ortadan kaldırma kararından sonra a
 
 ## Adana BAM 3. HD 2026/1243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203666600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kısmen kabulü ile; 73.381,70-TL sürekli iş göremezlik tazminatının 24/07/2021 tarihinden işleyecek yasal faizi bilirlikte davalıdan tahsili ile davacıya verilmesine, bakıcı giderine yönelik talebin reddine karar verilmiştir.
 
 …
@@ -112,6 +114,8 @@ Davacı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemes
 
 ## Sakarya BAM 3. HD 2026/878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204346900)
+
 Davalı vekili cevap dilekçesinde; 34 ... plaka sayılı aracın müvekkili nezdinde ... nolu 28.06.2020-28.06.2021 vadeli Zorunlu Mali Mesuliyet Sigorta Poliçesi ile sigortalı olduğunu, müvekkilinin sorumluluğunun sigortalı araç sürücüsünün kusur oranı ve poliçe limiti ile sınırlı olduğunu, davalının söz konusu kazadan kaynaklı herhangi bir tazminat sorumluluğu kalmadığını, kazanın tarihi 25.12.2020 olduğunu ve taleplerin 2 yıllık zamanaşımına tabi olduğunu ve taleplerin zamanaşımına uğradığını, davacı tarafın dava konusu kazaya ilişkin şirkete yaptığı başvuda Genel Şartlarda belirlenen Yönetmeliğe göre düzenlenmiş sağlık kurulu raporu, gerekli olan tüm tedavi evrakları ve tarafların kusur durumunun tespiti için gerekli evraklarının sunulmadığını, bakıcı giderinin ZMMS 5.
 
 …
@@ -166,6 +170,8 @@ Buna göre, yukarıda açıklandığı üzere, trafik kazası sonucu davacının
 
 ## Adana BAM 3. HD 2026/677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195634700)
+
 Davalı vekili cevap dilekçesinde özetle; Davacıya ait ...
 
 …
@@ -184,6 +190,8 @@ Bu açıklamaya göre, kazanın ... tarihinde meydana geldiği, 2918 sayılı ya
 
 ## Ankara BAM 26. HD 2026/593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205178300)
+
 Davacı vekili dava dilekçesinde özetle; 02.08.2016 tarihinde davacının sevk ve idaresindeki ... plakalı motosiklete davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ...’un sevk ve idaresindeki ... plakalı araçla çarpması sonucu davacının yaralandığını ve malul kaldığını, davacının kusursuz olduğunu, davalıya 09.09.2016 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek, HMK'nın 107. maddesine göre şimdilik 20.000-TL sürekli ve geçici iş göremezlik tazminatının kaza tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 13.02.2020 tarihli bedel arttırım dilekçesi ile 1.000,00-TL geçici işgöremezlik tazminatının 9.093,21-TL’ye, 19.000,00-TL sürekli işgörmezlik tazminatını 215.307,39-TL olarak belirlemiş, ıslah dilekçesi ile geçici iş göremezlik tazminatı talebini 9.093,21TL, sürekli iş göremezlik tazminatı talebini 310.000,00TL olarak ıslah etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; ... plakalı aracın 30.05.2016 - 30.05.2017 tarihleri arasında davalı şirket nezdinde zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olup sorumluluklarının gerçek zarar, sigortalının kusuru oranında poliçe limiti ile sınırlı olduğunu, davacının dava öncesi başvuru üzerine % 18 maluliyet oranına göre ödeme teklifinde bulunmalarına rağmen davacı tarafından geri dönüş yapılmadığından ödeme yapılamadığını, bu nedenle davalının yargılama gideri ve vekalet ücretinden sorumlu tutulamayacağını, kabul anlamına gelmemek üzere kusur ve maluliyet yönünden ATK’dan, zarar yönünden aktüer bilirkişiden rapor alınması gerektiğin, dava tarihinden yasal faiz istenebileceğini belirterek, davanın reddine savunmuştur.
@@ -200,6 +208,8 @@ Somut olaya bakıldığında; meydana gelen kaza sonucunda davacı yaralanmış 
 Maddesi gereğince belirsiz alacak davası olarak açılan davada 13.02.2020 de değer artırımı yapılmış, kaldırma kararı sonrasında da 03.05.2024 tarihinde ıslah edilmiş olması dikkate alındığında davanın uzamış zamanaşımı süresinde açıldığı, değer artımı yapıldığı ve ıslah edildiğinin anlaşılmasına göre davalının zamanaşımı definin yerinde olmadığı, belirsiz alacak davası şeklinde açılan davada, dava açılmakla alacağın tamamına ilişkin zamanaşımı kesildiği için artırılan kısma yönelik alacağın zamanaşıma uğramayacağı gibi davalının süresi içerisinde zamanaşımı definde de bulunmadığının anlaşılması karşısında davalı tarafın zamanaşımına yönelik istinaf itirazları yerinde görülmemiştir.
 
 ## Ankara BAM 35. HD 2026/512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202353600)
 
 Davalı vekili cevap dilekçesinde; mezkur kaza neticesi davacı yanda kalıcı araz meydana gelmemiş olduğundan müvekkil şirketin dava konusu taleplerden sorumluluğu bulunmadığını, davacı yanın, mezkur kaza nedeniyle uğramış olduğu iddia olunan iş göremezlik zararına, bakıcı gideri ve sağlık harcamalarına yönelik taleplerinden müvekkil şirketin sorumluluğu bulunmadığını, davacı yanın maddi tazminat taleplerine karşı sunmuş oldukları itirazları bâki kalmak kaydı ile davacı yanın avans faiz talepleri usul ve yasaya aykırılık teşkil ettiğinden reddi gerektiğini, bu nedenlerle davanın öncelikle dava şartı yokluğu sebebiyle reddine, davanın esastan dahi reddine, müvekkil davanın açılmasına sebebiyet vermediğinden dava masrafları ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -220,6 +230,8 @@ Somut olayda; dava konusu yaralamalı trafik kazasının 22/08/2011 tarihinde me
 Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203929500)
 
 Davacı vekili 25/11/2020 tarihli birleşen davaya ilişkin dilekçesinde özetle, müvekkilinin; yolcu olarak bulunduğu ... plakalı aracın 24/03/2018 tarihinde karıştığı trafik kazasında yaralandığını, kazaya karışan aracın genişletilmiş kasko sigorta poliçesi kapsamın da, ferdi kaza sigorta teminatının sakatlık halinde limitinin 5.000,00 Euro olduğunu, davalı ... Anonim Şirketi'ne yapılan başvurunun sonuçsuz kaldığını beyan ederek; 100,00 TL maddi tazminatın (HMK 107) 25/03/2019 tarihinden itibaren avans faiziyle birlikte tahsil ine karar verilmesini talep ve dava etmiş, davacı vekili 24/08/2021 tarihli ıslah dilekçesi ile; fazlaya ilişkin haklarını saklı tutarak, asıl dava yönünden 100,00-TL tazminat talebini 13.900,00-TL artırarak, 14.000,00-TL, birleşen dava yönünden 100,00-TL tazminat talebini 3.325,87-TL artırarak, 3.425,87-TL'nin tahsilini talep etmiştir. Asıl davada davalı ...
 

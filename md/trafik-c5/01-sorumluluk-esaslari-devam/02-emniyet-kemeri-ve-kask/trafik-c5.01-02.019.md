@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140263300)
+
 Dava maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -34,6 +36,8 @@ Davalı cevap dilekçesinde bu poliçe kapsamında davacının aracının hasar�
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2025/667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154752800) ⚠ Bedesten künyesindeki karar tarihi (02.05.2025) metindeki hüküm tarihiyle (28.03.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davalı ... Turizm Seyahat Org. ve Tic.
 
@@ -56,6 +60,8 @@ Davacı vekilinin ve davalı ... Turizm Seyahat Org. ve Tic. Anonim Şirketi vek
 
 ## Erzurum BAM 3. HD 2025/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162972200)
+
 Davalı ... (...) Sigorta A.Ş. vekili cevap dilekçesinde özetle; açılan dava hukuki dayanaktan yoksun olduğu için reddi gerektiğini, davacı tarafından yapılan başvuruda defalarca istenmesine rağmen taraflarına gerekli belgeleri sunmadıklarını, haksız ve yersiz açılan davanın reddine karar verilmesini savunmuştur.
 
 …
@@ -68,6 +74,8 @@ Dairemizce müterafik kusur indirimi yapılıp yapılmayacağı hususu yönünde
 2022/1387 K. Yargıtay 4. Hukuk Dairesi 2021/3154 E. 2022/10841 K.). yani tespit edilen en son rakam üzerinden değil ilk başta tespit edilen gerçek zarar miktarı üzerinden indirim yapılması şeklinde müterafik kusur indirimi yapılmak suretiyle karar verilmesi gerekirken, eksik incelemeyle karar verilmesi yerinde görülmemiştir. (Yargıtay 4. Hukuk Dairesi 2021/5622 E. 2021/7246 K.)
 
 ## Ankara BAM 26. HD 2025/500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141160200)
 
 Davacı vekili, 14.01.2021 tarihinde davalı ...’a ait olup davalı ...’ın idaresindeki ve davalı sigorta şirketine ihtiyari mali sorumluluk sigortası ile sigortalı ... plakalı aracın, davacının kardeşi müteveffa ...’un idaresindeki ... plakalı araç ile çarpışması sonucunda meydana gelen kazada ...’un vefat ettiğini, ceza soruşturmasında kazanın meydana gelmesinde davalı sürücünün tam kusurlu olduğu, müteveffanın kusurunun bulunmadığının belirtildiğini, ablasının vefatı nedeniyle davacının manevi olarak zarar gördüğünü belirterek, 30.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek reeskont faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesin istemiştir.
 
@@ -89,6 +97,8 @@ Davalı ... vekili, davalı ... vekili ve davalı sigorta şirketi vekilinin ist
 
 ## İstanbul BAM 8. HD 2025/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128815400)
+
 İstanbul Adli Tıp Kurumu tarafından düzenlenen 17.08.2020 tarihli rapora göre; davacı ...'ın 20/12/2016 tarihinde maruz kaldığı trafik kazasına bağlı yaralanması nedeniyle "Özürlülük Ölçütü ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" çerçevesinde vücut fonksiyon kaybı oranının %0 olduğu, iş göremezlik süresinin (1) aya kadar uzayabileceği tespit edildiği; bilirkişi ... tarafından düzenlenen 26.10.2020 tarihli raporda; ...'ın vefatı nedeniyle eşi ...'ın TRH-2010 yaşam tablosu ve yıllık%1,8 teknik faiz oranına göre 118.691,73-TL, PMF yaşam tablosu ve progressif rant tekniğine göre ise 115.518,37- TL destekten yoksun kalma zararınını oluştuğu, davacı ...'ın sürekli iş göremezlik zararı oluşmadığının tespit edildiği; destek ...'ın kaza tarihinde emekli olduğu, davacı ...'ın muhtemel yaşam süresinde eşinin desteğinden mahrum kaldığı, hesaplanan zarardan davalıların müteselsilen sorumlu olduğu; kaza tespit tutanağında, destek için emniyet kemeri belirlemesi yapılmadığı ve emniyet kemeri takmadığına dair dosyada delil bulunmadığı, emniyet kemerinin varlığı ile vefat olayı arasında illiyet bağı bulunmadığı gözetildiğinde, tazminattan müterafik kusur indirimi
 yapılmasının söz konusu olmadığı; davacı vekilince verilen 19.02.2020 tarihli beyan dilekçesinde, davacı ... için talep edilen maddi tazminatın geçici iş göremezlik zararına ilişkin olduğunun belirtildiği; davacı ... kaza tarihinde 20 yaşında olup, hükme esas alınan ATK raporuna göre davacının sürekli maluliyet oranı tayinine mahal olmadığı, iyileşme süresinin 1 aya kadar uzayabileceği, bu süre zarfında mesleğini icra edemeyeceği ve %100 malul sayılması gerektiği tespit edildiği, davacı, kaza tarihinde öğrenci olup gelir getiren bir işte çalıştığının iddia ve ispat edilemediği, dolayısıyla tedavi süreci boyunca mahrum kaldığı herhangi bir kazancı olmadığı, geçici işgöremezlik zararı bulunmadığı anlaşıldığından bu yönden davanın reddine karar vermek gerekiği; somut olayda; maddi tazminat davası yönünden alınan bilirkişi raporlarının olaya ve denetime uygun olduğu, manevi tazminat davasının konusuz kaldığı, davalı sigorta şirketine 17/07/2017 tarihinde başvurulduğu, yasal faiz talebinin yerinde olduğu; davacı vekili tarafından verilen 14.09.2021 tarihli beyan dilekçesi ile "Sulh Protokolü" sunulduğu, 14.09.2021 tarihli oturumda taraf vekillerince manevi tazminat davası yönünden sulh
 olunduğunun beyan edildiği, vekaletnamede buna ilişkin özel yetkinin bulunduğu; uyuşmazlıkların çözümünde en hakkaniyete uygun yol olan sulh ile tarafların manevi tazminat tutarını belirlediği anlaşıldığından manevi tazminat yönünden konusuz kalan davada karar verilmesine yer olmadığına karar vermek gerektiği'' gerekçesiyle,1-a)Davacı ... tarafından davalılar aleyhine açılan maddi tazminat davasının reddine,b)Davacı ... tarafından davalı... ve ... aleyhine açılan manevi tazminat davasında karar verilmesine yer olmadığına, 2-Davacı ... tarafından davalı... ve ... aleyhine açılan manevi tazminat davasında karar verilmesine yer olmadığına, 3-Davacı ... tarafından davalı... ve ... aleyhine açılan manevi tazminat davasında karar verilmesine yer olmadığına, 4-a)Davacı ... tarafından davalılar aleyhine açılan davanın kabulüne, 115.518,37 TL \[destek ...'ın vefatı nedeniyle] destekten yoksun kalma tazminatının davalılar... ve ... yönünden 20.12.2016 kaza tarihinden, davalı sigorta şirketi yönünden ise 27.07.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline, davacıya ödenmesine (davalı sigorta şirketi 290.000,00 TL limit ile sınırlı sorumludur), aşan istemin reddine,
@@ -99,6 +109,8 @@ b)Davacı ... tarafından davalı... ve ... aleyhine açılan manevi tazminat da
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/ İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 14/09/2021 tarih ve 2017/1007 Esas 2021/873 K. sayılı kararının HMK'nın 353/1-a/4 madde hükmü uyarınca re'sen KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140510900)
 
 Davacı vekili dava dilekçesinde; 07/03/2022 tarihinde davacıya ait araç ile davalı tarafından ZMMS ile sigortalı aracın karıştığı kazada, müvekkilinin aracının hasarlandığını ve değer kaybına uğradığını, zararlarından davalının sorumlu olduğunu ileri sürerek, 20.000,00 TL değer kaybı tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte, davalıdan tahsilini istemiştir.
 
@@ -122,6 +134,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 8. HD 2025/461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128463400)
+
 22/05/2019 tarihli bilirkişi raporunda; aracın saat 11.00' deki yükleme işleminden sonra yaklaşık 25 kilometre ve 40 dk. boyunca trafikte yol aldığını, bu süre zarfında kazaya karışan sürücünün ifadelerinden aracın frenleri ve teknik aksamı konusunda herhangi bir olumsuzluk beyanın olmadığı, kaza mahalli olan nokta ve öncesindeki yolda aracın fren izlerine rastlanılmadığı, yolda fren izlerinin bulunmadığı, ayrıca frenlerin patladığı / tutmadığı yönünde teknik bir tespitin de bulunmadığı, aracın fazla yük taşıma nedeniyle frenlerinin tutmadığına ilişkin resmi memurlar tarafından tutulan bir tutanak veya bilgi dahi olmadığını, aksine aracın ruhsat kayıtlarında muayenesinin tam ve zamanında yapıldığının belirlendiğini, bu kapsamda davalı sigorta şirketinin ve ihbar olunanın aracın bakımsız ve frenlerinin fazla yük nedeniyle tutmadığına yönelik savunmalarının dosya kapsamındaki deliller bağdaşmadığından yerinde olmadığını, ayrıca kaza mahalli olan noktanın yokuş aşağı gidilen bir yer olmadığını, yük kaynaklı fren tutmama gibi bir durumun da söz konusu olamayacağını, aksine kaza mahallinin düz ve eğimsiz bir yol olduğunu, bu nedenle kazaya karışan sigortalı araç sürücüsünün aracının
 durumuna ve trafik şartlarına göre yeterli takip mesafesini koruyamaması, aracın hızını ayarlayamaması nedeniyle sevk ve idaresinde hatası sonucunda kazanın meydana geldiğini, bu nedenle ihbar olunan / kazaya karışan sürücünün 2918 sayılı KTK' nın 52/1-b maddesi uyarınca asli ve % 100 oranında kusurlu olduğu; kazaya karışan ... plaka sayılı aracın dosyada bulunan resimleri, hasarlı kısımları, ekspertiz raporu, değişmesi gereken parçaların listesi ve fiyatları ile işçilik masrafları hesaplandığında, aracın tamir bedelinin rayiç değerine yaklaştığı, tamirinin objektif olarak ekonomik olmadığı, bu kapsamda ekspertiz raporundaki verilerin doğru olduğu ve zarar tutarına yönelik tespit edilen miktarların piyasa rayiçlerine uygun ve kadri maruf olduğu, açıklanan nedenlerle aracın pert total sayılması gerektiği, aracın kaza tarihindeki hasarız 2.el piyasa rayiç değerinin 150.000,00 TL, sovtaj değerinin ise 48.199,00 TL olduğu hesaplanarak pert total bedelinin 101.801,00 TL olarak tespit edildiği; bilirkişi raporunun kapsamlı, gerekçeli, dosya kapsamındaki ifadeler, bilgi, belge ve delillerle uyumlu olması, aracın yükü, taşıma kapasitesi, teknik aksamı ve frenle ilgili bilimsel yönden
 yapılan açıklamaların detaylı ve uyuşmazlığı giderici mahiyette olması gözetilerek rapora itibar edildiği; davacı icra takibinde aracın kullanılamaması nedeniyle kazanç kaybı tazminatının tahsilini talep etmiş ise de; taraflar arasında kasko sigorta sözleşmesinin akdedildiği, kasko sigortası genel şartları uyarınca kazanç kaybı zararının kasko poliçesi kapsamındaki teminatlardan olmadığı, bu konuda taraflar arasında imzalanmış poliçe hükümlerine bakıldığında kazanç kaybına yönelik zararların ayrıca poliçe ile teminat altına alınmadığı, dolayısıyla kazanç kaybı zararının davalı kasko sigortacısından talep edilemeyeceği anlaşılmakla, davacının kazanç kaybı tazminatı talebinin reddine, ayrıca alacağın likit ve muayyen olmadığı, yargılamayı gerektirdiği sabit olduğundan davacının yasal koşulları bulunmayan icra inkar tazminatı talebinin reddine karar vermek gerektiği '' gerekçesiyle, Davanın KISMEN KABUL KISMEN REDDİ ile;
@@ -131,6 +145,8 @@ yapılan açıklamaların detaylı ve uyuşmazlığı giderici mahiyette olması
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili ve davalı vekili tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129296200)
 
 Davacı vekilinin asıl dava dilekçesinde özetle; nezdinde ZMMS poliçesi kapsamında sigortalı davalı şirkete ait ... sevk ve idaresindeki ... plakalı aracın dava dışı ... sevk ve idaresindeki ... plakalı araçla çarpışması neticesinde meydana gelen ölümlü ve yaralamalı trafik kazası nedeniyle hak sahiplerine ödenen tazminatın, sigortalısı araç sürücüsünün kaza yaptığı sırada alkollü olduğu, kırmızı ışıkta geçtiği ve kazadan sonra olay yerini terkettiği iddia ve beyan olunarak ödenen bedelin, ödeme tarihinden itibaren işleyecek avans faiziyle birlikte rücuen tahsiline, karar verilmesini talep ve dava etmiştir.
 
@@ -149,6 +165,8 @@ Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; dava dilekçesind
 durmayarak yola devam etmesi sonucu da eylemi bilinçli taksirle işlediğini, ... plaka sayılı aracın sürücüsü müteveffa ...'in kazanın meydana gelişinde alabileceği bir tedbir bulunmadığından kazanın oluşumunda atfı kabil kusuru olmadığı (kusursuz) yönünde görüş bildirilmiş olduğu görülmüştür.
 
 ## Ankara BAM 35. HD 2025/324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124246400)
 
 Davacı vekili dava dilekçesinde; 20.03.2022 tarihinde müvekkili Şirkete ait ... plakalı aracın sürücü ... tarafından kullanılırken ... plakalı araç sürücüsü ...'ün kontrolsüz şekilde yan yoldan çıkması ve ana yolda ilerleyen müvekkili Şirketin aracına çarpması sonucunda maddi hasarlı trafik kazası meydana geldiğini, davalının %100 kusurlu olduğunu belirterek, fazlaya ve ıslaha ilişkin tüm hakları saklı kalmak kaydıyla şimdilik araçta oluşan 500 TL değer kaybının davalılardan kaza tarihinden itibaren işleyecek reeskont faiziyle beraber müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini 19.200TL’ye yükseltmiştir.
 
@@ -172,6 +190,8 @@ Davalı Sigorta vekilinin istinaf başvurusunun KABULÜ İLE; Eskişehir Asliye 
 
 ## Ankara BAM 26. HD 2025/302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130141800)
+
 Davacı vekili dava dilekçesinde özetle; 18.06.2016 tarihinde, davacının yolcu olarak bulunduğu ... plakalı araç ile davalı ... yönetimindeki, davalı ...’e ait, davalı şirkete zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın çarpışması sonucu davacının yaralandığını, yüzünde sabit iz kaldığını belirterek 20.000,00 TL manevi tazminatın davalı ... ve ...'ten tahsiline, şimdilik geçici ve sürekli işgöremezlik tazminatı ile bakıcı gideri olarak 100,00 TL maddi tazminatın tüm davalılardan, davalı sigorta şirketi için temerrüt tarihi olan 01.09.2016 tarihinden, diğer davalılar için kaza tarihinden itibaren işleyecek avans faizi ile tahsilini talep etmiş; ıslah dilekçesi ile talebini, geçici işgöremezlik tazminatı için 11.307,64 TL’ye, sürekli işgöremezlik tazminatı için 339.798,76 TL’ye, bakıcı gideri için 7.386,50 TL’ye yükseltmiştir.
 
 Davalı sigorta şirketi vekili cevap dilekçesinde özetle; davacının başvurması üzerine maluliyet oranının tespit edilebilmesi için gerekli belgelerin talep edildiğini, davacının bu belgeleri ibraz etmeden dava açtığını, dava şartı yerine getirilmediğinden başvurunun usulden reddi gerektiğini, davacının sürekli iş görememezlik tazminatı dışındaki taleplerinin poliçe teminatı kapsamında olmadığını belirterek davanın reddini savunmuştur.
@@ -182,6 +202,8 @@ Mahkemece davacının kaza sırasında emniyet kemerinin takılı olmamasının 
 parçaları girerek yaralanması arasında illiyet bağının tereddüte neden olmayacak şekilde ortaya konulamadığı, davalı tarafca illiyet bağının ispat edilmeediği anlaşılmakla tazminattan müterafik kusur nedeniyle indirim yapılmış olması doğru görülmemiştir.
 
 ## İstanbul BAM 40. HD 2025/280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129400700)
 
 Şirketine ait... plakalı otomobile ilişkin 23/3/2017 başlangıç 21/3/2018 bitiş tarihleri arasında geçerli genişletilmiş kasko sigorta poliçesinin akdedildiği konusunda uyuşmazlık bulunmamaktadır. Somut olayda tartışılması gereken hukuki sorun davacıya ait otomobilde, kasko poliçesinin geçerli olduğu 12/2/2018 tarihinde meydana gelen kaza nedeniyle oluşan zarardan, kasko poliçesini düzenleyen sigorta şirketinin sorumlu olup olmadığına ilişkindir.... sigortası,... Sigortası Genel Şartlarının (KSGŞ) A.1'inci maddesine göre gerek hareket gerekse durma halinde iken sigortalının veya aracı kullananın iradesi dışında araca ani ve harici etkiler neticesinde sabit veya hareketle bir cismin çarpması veya aracın böyle bir cisme çarpması, müsademesi, devrilmesi, düşmesi yuvarlanması gibi kazalar ile üçüncü kişilerin kötü niyet ve muziplikle yaptıkları hareketler, aracın yanması, çalınması veya çalınmaya kalkışılması sonucu oluşan maddi zararları hasar tarihi itibarıyla rayiç değerine kadar teminat altına altına alan mal sigortası türüdür.
 Dosyaya eklenen davacı ve davalı arasında akdedilen genişletilmiş kasko poliçesinin incelenmesinde, davalı sigorta şirketinin sigortaya konu aracın hasar tarihi itibarıyla rayiç değerine kadar teminat altına aldığına; kaza sonucu oluşacak kısmi kasko hasarı durumunda ilk belirtilen koşullar dahilinde olmak üzre ikame araç hizmeti verileceğine ilişkin hükümlere yer verildiği anlaşılmıştır.İstanbul Teknik Üniversitesi öğretim üyesi bilirkişi tarafından, 5684 sayılı Sigortacılık Kanunu'nun 22'nci maddesinin 17'nci fıkrası uyarınca maddî hasarla sonuçlanan trafik kazaları için kanıt niteliğini taşıyan sigorta ekspertiz raporu da incelenerek düzenlenen raporda, onarımı sırasında ortaya çıkabilecek diğer giderler de göz önüne alındığında pert kabul edilmesi ve hasarlı haliyle satışının uygun olacağı değerlendirilen... plakalı aracın, hasarlı hali ile değerinin piyasa koşullarına göre 155.000 TL, kök rapordaki kaza tarihindeki hasarsız rayiç değerinin ise 200.000 TL olduğu belirtilmiş;

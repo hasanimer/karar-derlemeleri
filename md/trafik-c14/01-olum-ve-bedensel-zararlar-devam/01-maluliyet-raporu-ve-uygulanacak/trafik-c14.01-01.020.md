@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2021/1955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722155400)
+
 Sigorta AŞ.'nin ZMS sigortacısı, davalı ...'ün maliki ve davalı ...'ın sürücüsü olduğu ... plakalı araç ile davalı ...Sigorta AŞ.'nin ZMS sigortacısı ve davalı ...'in maliki - sürücüsü olduğu ... plakalı aracın çarpışması nedeniyle meydana gelen trafik kazası neticesinde, ... plakalı araçta yolcu olarak bulunan davacı ...'ın yaralandığı; davacı ... adına velayeten anne ve babası tarafından açılan işbu davada, maddi ve manevi tazminat talep edildiği; ve Mahkemece, yapılan yargılama neticesinde yukarıda belirtildiği şekilde karar verildiği anlaşılmıştır. A- ... Hesabı'nın istinaf başvurusunun değerlendirilmesi: 2918 sayılı Karayolları Trafik Kanunu'nun "Sigorta sözleşmesinin verilmesi ve işletenin değişmesi halinde yapılacak işlemler" başlıklı 94. maddesinde, "Sigortalı aracı işletenlerin değişmesi halinde, devreden kişi 15 gün içinde sigortacıya durumu bildirmek zorundadır. Sigortacı sigorta sözleşmesini durumun kendisine tebliği tarihinden itibaren onbeş gün içinde feshedebilir. Sigorta fesih tarihinden onbeş gün sonrasına kadar geçerlidir." şeklinde düzenlemeye yer verilmiştir. Somut uyuşmazlıkta; davalı ...
 Sigorta AŞ. vekili cevap dilekçesinde; müvekkili nezdinde ZMSS poliçesi ile sigortalı bulunan ... plakalı aracın 29/08/2013 tarihinde satış görmesi nedeniyle el değiştirdiğini ve satıştan dolayı poliçenin iptal edildiğini, iptal kaydının TRAMER'e bildirildiğini belirtmiştir. Bunun üzerine davacı vekili 08/07/2014 tarihli dilekçesi ile; davacının içerisinde yolcu olarak bulunduğu ... plakalı aracın 29/08/2013 tarihinde satış gördüğünden HMK'nın 124/4. maddesi gereğince davalı ...'nın, iradi taraf değişikliği yapılarak davaya dahil edilmesini talep etmiştir. Mahkemece 08/07/2014 tarihli 1. celsenin 1 nolu ara kararıyla, davacı tarafın iradi taraf değişikliğinin kabulüne ve davalı ...'nın davalı olarak davaya dahil edilmesine karar verilmiştir. Ancak, dosyadaki belgelere ve TRAMER kayıtlarına göre; kazaya karışan ... plakalı aracın 29/08/2013 tarihinde satış görmesine rağmen, ZMSS poliçesinin 13/09/2013 tarihinde iptal edildiği görülmektedir.
 
@@ -31,6 +33,8 @@ Bu dosyada aldırılan ve Mahkemece karara dayanak yapılan 16/04/2018 tarihli b
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekili ile davalı ... vekilinin istinaf başvurularının kabulü ile İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## Gaziantep BAM 17. HD 2021/1912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718560100)
 
 Davacı vekili dava dilekçesinde özetle; 09/12/2017 tarihinde davalı ... şirketi nezdinde ZMMS poliçe ile sigortalı olan dava dışı ...'un sevk ve idaresindeki .... plaka sayılı aracın yaya olan müvekkiline çarpması sonucu gerçekleşen kazada müvekkilinin yaralandığını, müvekkilinin kazanın oluşunda herhangi bir kusurunun olmadığını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydıyla 800,00 TL geçici iş göremezlik, 100,00 TL kalıcı maluliyet ve 100,00 TL bakıcı gideri olmak üzere toplam 1.000,00 TL tazminatının sigorta şirketi yönünden sigorta limitini aşmamak üzere davalıdan tahsiline yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesini talep etmiş, yargılama aşamasında talebini HMK'nın 107/2. maddesi gereğince 30.056,98 TL olarak arttırmıştır.
 
@@ -74,6 +78,8 @@ Davalı vekilinin istinaf taleplerinin yukarıda belirtilen gerekçelerle HMK.n�
 
 ## İstanbul BAM 40. HD 2021/1752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716503600)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -91,6 +97,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ... ve ... Lim
 
 ## İstanbul BAM 40. HD 2021/1657 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714718500)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -107,6 +115,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalılar ... vekili i
 
 ## İstanbul BAM 40. HD 2021/1636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709786100)
+
 AŞ'nin ZMS sigortacısı, davalı ...'nın maliki - işleteni ve davalı ...'ın sürücüsü olduğu aracın çarpışması nedeniyle meydana gelen trafik kazası neticesinde, davacıların desteği ...'ın vefat ettiği, dava öncesinde, davacılar tarafından davalı ... Şirketi'ne başvurulduğu ve davacılara ödeme yapıldığı ancak davacıların bu ödemeyi yetersiz görerek işbu davada bakiye destekten yoksun kalma tazminatı ve manevi tazminat talep ettikleri ve Mahkemece yapılan yargılama neticesinde yukarıda belirtildiği şekilde karar verildiği anlaşılmıştır. Mahkemece karara dayanak yapılan Adli Tıp Kurumu İstanbul Trafik İhtisas Dairesinin 12/05/2017 tarihli raporunda; kazanın meydana gelmesinde davalı sürücü ...'ın %70, müteveffa sürücü ...'ın %30 oranda kusurlu oldukları mütalaa edilmiştir. Kusur bilirkişi raporunun incelemesinde; raporun, HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, trafik kazası tespit tutanağındaki tespit ve olgularla uyumlu, savcılık aşamasında aldırılan 25/12/2015 tarihli bilirkişi raporu ile davalı ...
 Şirketi tarafından yaptırılan kısmi ödemeye esas alınan kusur raporuyla örtüştüğü kanısına varıldığından, davalıların bu yöne ilişkin istinaf itirazları yerinde görülmemiştir. Yine Mahkemece karara dayanak yapılan 23/02/2018 tarihli bilirkişi raporunda; davacı ...'ın bakiye destekten yoksun kalma tazminatının 59.086,30 TL, davacı ...'ın ise 52.753,06 TL olduğu mütalaa edilmiştir. Bilirkişi raporunun, HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, davalı ... Şirketi tarafından yapılan ödemelerin hesaplamada indirime tabi tutulduğu, Mahkemece, yapılan araştırma sonucu dosyaya gelen bilgi ve belgelere göre müteveffanın hesaplamaya esas alınan gelirinin, asgari ücretin %30 fazlası olarak dikkate alınmasının dosya içeriğine uygun olduğu; SGK'nın 12/12/2016 tarihli yazısına göre, rücuya tabi bir ödeme bulunmadığının bildirildiği; raporun dosya kapsamına uygun, denetim ve hüküm kurmaya elverişli olduğu kanısına varıldığından, davalı vekillerinin bu yönlere ilişkin istinaf itirazları da yerinde görülmemiştir. Ayrıca, davalı ...
 
@@ -115,6 +125,8 @@ AŞ'nin ZMS sigortacısı, davalı ...'nın maliki - işleteni ve davalı ...'ı
 KARAR: Gerekçesi yukarıda açıklandığı üzere: A-Davalılar ... ve ... vekili ile davalı ... AŞ. vekilinin istinaf başvurularının ayrı ayrı kabulü ile; Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2021/1620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694043800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi( sürekli ve geçici maluliyet) tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -131,6 +143,8 @@ Mağdurun kusurunun zararın meydana gelmesinde başlıca etken olması halinde 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2021/1494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701568800)
 
 AŞ.'nin işleteni ve davalı ...'nin sürücüsü olduğu beton mikseri niteliğindeki ... plakalı kamyonun, 07/07/2011 tarihinde geçişin yasak olduğu saatte Boğaz Köprüsü yoluna girdiği, trafik denetlemede görevli davacı ve arkadaşları tarafından kendisine müdahale edildiği ve köprü gişelerine kadar birlikte gelindiği, bu esnada davacının, gerekli yasal işlemleri yapmak için aracın kapı basamağına çıktığı, davalı sürücüden belgeleri istediği ancak davalı sürücünün aracını sürerek kaçması nedeniyle davacının araçtan düşerek yaralandığı; Yargıtay 3. Ceza Dairesinin 10/05/2016 tarih ve 2015/31484 Esas ile 2016/11719 Karar sayılı ilamıyla onanmasına karar verilen İstanbul Anadolu 32. Asliye Ceza Mahkemesinin 23/01/2014 tarih ve 2011/399 Esas ile 2014/9 Karar sayılı kararıyla, davalı sürücü ...'nin, görevi yaptırmamak için direnme ve görevli polis memurunu olası kasıt ile nitelikli şekilde yaralamak suçlarından mahkumiyetine karar verildiği ve olayın oluşuna ilişkin maddi vakaların bu şekilde kesinleştiği kanısına varılmıştır. Somut uyuşmazlıkta, davalılar arasında zorunlu mali mesuliyet sigortacısı da bulunmaktadır.
 Sigorta hukuku 6102 sayılı Türk Ticaret Kanunu'nun 6. kitabında 1401 ve devamı maddelerinde, zorunlu sorumluluk sigortası ise 1483 ve devamı maddelerinde düzenlenmiştir. Bu durumda Türk Ticaret Kanunu'nda düzenlenen hususlardan olması nedeniyle mutlak ticari bir dava söz konusu olup, asliye ticaret mahkemesi görev alanı içinde bulunmaktadır (Yargıtay 17. Hukuk Dairesi'nin 26/09/2017 gün ve 2016/15755-2017/8206 sayılı kararı). Bu nedenle davalı ... AŞ. vekilinin bu yöne ilişkin istinaf iddia ve itirazında isabet bulunmamaktadır. 2918 sayılı KTK'nın 109/1. maddesinde "Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak 2 yıl ve her halde, kaza gününden başlayarak 10 yıl içinde zamanaşımına uğrar." hükmüne, yine aynı Kanun'un 109/2. maddesinde ise, "dava, cezayı gerektiren bir fiilden doğar ve Ceza Kanunu bu fiil için daha uzun bir zamanaşımı süresi öngörmüş ise bu süre maddi tazminat talepleri için de geçerlidir." hükmüne yer verilmiştir.

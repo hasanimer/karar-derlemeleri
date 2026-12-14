@@ -67,6 +67,8 @@ Davalıyaaitaracın Türk Telekoma ait rögar kapağına çarpması nedeniyle ka
 
 ## Yargıtay HGK 2021/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724734200)
+
 Davacı vekili nöbetçi asliye ticaret mahkemesine sunduğu dava dilekçesinde; müvekkiline kasko sigortalı aracın davalının yol bakım çalışması yaparken yola mucur dökmesi ve işaretleme yapmaması nedeniyle kaza yaparak hasarlandığını, kazanın meydana gelmesinde davalının kusurlu olduğunu, aynı kazadan ötürü Ankara 17. İdare Mahkemesinin 20.12.2012 tarihli ve 2012/173 E, 2012/2167 K. sayılı kararı ile idare mahkemesinin görevsizliğine karar verildiğini ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla sigortalısına ödenen 2.780TL'nin ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -78,6 +80,8 @@ Davalı vekili cevap dilekçesinde; davanın tam yargı davası olarak idari yar
 Kısaca özetlemek gerekir ise, 110. maddede yapılan değişiklik ile “kamu araçlarının” verdiği zararlar nedeniyle işletenin sorumluluğuna ilişkin olarak 2918 sayılı Kanun’un amacına uygun biçimde adli yargıda görüm ve çözüm esası benimsenmiş, bu çözümün adli ve idari yargı görev ayrımına ilişkin anayasal normlarla da uyum içinde olduğu vurgulanmış, düzenlemede, taslak ve komisyon gerekçelerinde, hizmet kusurundan kaynaklanan hukukî uyuşmazlıkların da bu kapsamda değerlendirileceğine yönelik herhangi bir ifadeye yer verilmemiştir.
 
 ## Yargıtay HGK 2021/426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686429000)
 
 Davacı vekili 24.03.2014 harç tarihli dava dilekçesinde; müvekkilinin 18.08.2010 tarihinde işleteni/sürücüsü olduğu aracıyla seyir halindeyken yol üzerinde bulunan rögar kapağının açılması nedeniyle direksiyon hakimiyetini kaybederek orta refüje çarptığını, araçtaki hasar bedelinin tespit dosyasında alınan bilirkişi raporuyla 2.875TL olarak hesaplandığını, davalı aleyhine ... 8.
 
@@ -91,13 +95,19 @@ Bir kamu hizmeti görmekle yükümlü olan davalı ... başkanlığının, karay
 
 ## Yargıtay HGK 2021/425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686427000)
+
 Somut uyuşmazlıkta, davalının yol yapım çalışmaları sırada gerekli önlemi almadığından kopan kaya parçalarının araca çarpması temelinde ifade olunan zararın, hizmet kusuru teşkil eden eyleme dayandığı hususu ise kuşkusuzdur. Hizmet kusuruna dayalı olarak açılan bu davanın tam yargı davası ile idari yargı yerinde çözümlenmesi gerekeceğinden, mahkemece davanın HMK'nın 114/1-b maddesi gereğince yargı yolu caiz olmadığından HMK'nın 115/2. maddesi gereğince dava şartı yokluğu nedeniyle usulden reddine karar verilmelidir.
 
 ## Yargıtay HGK 2021/424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686421100)
+
 Somut uyuşmazlıkta, davalının trafik ışıklarındaki arızanın giderilmesine ilişkin hizmetinin ve temelinde ifade olunan zararın, hizmet kusuru teşkil eden eyleme dayandığı hususu ise kuşkusuzdur. Hizmet kusuruna dayalı olarak açılan bu davanın tam yargı davası ile idari yargı yerinde çözümlenmesi gerekeceğinden, mahkemece davanın HMK'nın 114/1-b maddesi gereğince yargı yolu caiz olmadığından HMK'nın 115/2. maddesi gereğince dava şartı yokluğu nedeniyle usulden reddine karar verilmelidir.
 
 ## Yargıtay HGK 2021/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686404300)
 
 Davacı vekili 08.03.2013 harç tarihli dava dilekçesinde; müvekkiline kasko sigortası ile sigortalanan aracın yolda bulunan çukura düşmesi sonucu hasarlandığını, yol üzerinde uyarı levhası konulmadığından idarenin hizmet kusurunun bulunduğunu, hasar bedeli sigortalısına ödendikten sonra müvekkili şirket tarafından davalı aleyhine ... 3.
 
@@ -132,6 +142,8 @@ Kısaca özetlemek gerekir ise, 110. maddede yapılan değişiklik ile “kamu a
 
 ## Yargıtay HGK 2016/909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232793000)
+
 Davalı ... vekili, davanın idari yargının görevi kapsamında olduğunu belirterek davanın reddini savunmuştur.
 
 Mahkemece yargı yolu itirazı reddedilerek, davanın kısmen kabulü ile davalının İstanbul 28. İcra Müdürlüğü'nün 2012/8611 Esas sayılı dosyasına vaki itirazının iptali ile takibin devamına karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
@@ -164,9 +176,13 @@ Mahkemelerin görevi ancak kanunla belirlenir. Ve kamu düzenini ilgilendiren ku
 
 ## Yargıtay HGK 2012/1191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52079000)
+
 Hizmet kusuruna dayanılan eldeki davada zararın, idarenin bir eyleminden meydana geldiği, yukarıda yapılan açıklamalar ışığında idarenin eylemlerine karşı ise idari yargıda tam yargı davası açılması gerektiği kuşkusuzdur.
 
 ## Yargıtay HGK 2012/441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52577600)
 
 Dava, trafik kazasında ölen sürücü yakınının maddi tazminat istemine ilişkindir.
 
@@ -177,6 +193,8 @@ Mahkemece, ölen araç sürücüsünün kazanın meydana gelmesinde tam kusurlu 
 Şu durumda, davanın işletenin sorumluluğuna dayanılarak açılmış bulunması ve yerel mahkemenin 2918 sayılı KTK’nun değişik 110. maddesini gözönünde tutarak, davada idari yargının görevli olduğuna işaret eden Özel Daire bozma ilamına karşı direnmesi usul ve yasaya uygundur.
 
 ## Yargıtay 4. HD 2025/16922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203662900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin noter vasıtasıyla dava dışı kişiden 25.10.2019 tarihinde araç aldığını, 20.06.2020 tarihinde kolluk görevlilerince yapılan kontrol sonucunda aracın üzerinde arama kaydı olduğundan bahisle yediemine teslim edildiğini, Erzurum Krıminal Polis Laboratuvarı Müdürlüğü tarafından 02.07.2020 tarihinde yapılan inceleme sonrasında araç üzerinde bulunan şasi numarasının, başka bir araçtan kesilerek inceleme konusu araca kaynak marifetiyle monte edildiğinin ve motor numarasının şasi numarasıyla uyumlu olmadığının, yapılan bu işlemlerin aracın kimliğini değiştirmeye yönelik olduğunun tespit edildiğini, müvekkiline ait aracının change araç olduğunu ve bu aracın aslında 09.06.2018 tarihinde çalınmış olduğunu, aracın Kocaeli Cumhuriyet Başsavcılığı'nca sahibine teslim edildiğini ve müvekkilinin zarara uğradığını, davalının trafik sicil kayıtlarını tutmakla sorumlu olduğunu ve müvekkilinin bu aracı sicil kayıtlarına güvenerek satın aldığını beyanla kısmi dava olarak fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 40.000,00 TL'nin el koyma tarihi olan 26.06.2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep
 etmiştir.
@@ -199,6 +217,8 @@ davaya konu uyuşmazlıkta öncelikli olarak uygulanması gerektiği meydana gel
 
 ## Yargıtay 3. HD 2025/2842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158095400)
+
 Davacı vekili; müvekkilinin, ... ana bayisi olan davalı ...'ten 25.12.2006 tarihinde sıfır km ... plakalı traktör satın aldığını, fatura bedelinin KDV dahil 40.000,00 TL olduğunu, traktör krediyle alındığı için bankaya yapılan ödemelerle birlikle traktörün müvekkiline toplam 43.000,00 TL'ye mâl olduğunu, traktörün ilk bir ay içerisinde arıza yaptığını ve arızaların giderilemediğini, davalı ...'in tamir ettirmek üzere aracı teslim aldığını ve geçici olarak müvekkilinin kullanması için eski model bir traktör verdiğini, tamir edilmeyeceğini anlayınca 26.000,00 TL değerinde daha alt tip ve model bir traktörü vermeyi teklif ettiğini, müvekkilinin bu teklifi kabul etmediğini belirterek, ödenen 43.000,00 TL'nin satın alma tarihi olan 25.12.2006 tarihinden itibaren işleyecek en yüksek banka mevduat faiziyle birlikte tahsilini istemiştir.
 
 …
@@ -216,6 +236,8 @@ Taşınırlar üzerindeki hâkimiyetin belirlenmesi yukarıda açıklandığı �
 Davalı ....A.Ş. vekilinin, vekalet ücretinde tavzih ile yapılan düzeltmeye ilişkin temyiz itirazlarının kabulüyle; temyiz olunan Mahkeme kararının hüküm fıkrasının (9) numaralı bendinin hükümden çıkartılarak yerine; "Davalı ... ve Ziraat Makineleri A.Ş. kendisini vekil ile temsil ettirdiğinden, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 9.200,00 TL vekalet ücretinin dahili davacılardan alınarak davalı ... ve Ziraat Makineleri A.Ş.'ye verilmesine," ifadeleri yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2024/3823 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077545600)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -237,6 +259,8 @@ Aynı tür davaların aynı yargı yolunda çözümlenmesi sağlanarak davaları
 Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2024/3470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063659200)
 
 Davacı vekili dava dilekçesinde; davalı ... Belediyesi denetiminde toplu taşımacılık hizmeti veren davalı...
 
@@ -263,6 +287,8 @@ Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile
 
 ## Yargıtay 4. HD 2024/3136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115450300)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; da...ın kısmen kabulüne karar verilmiştir.
 
 …
@@ -283,6 +309,8 @@ Aynı şekilde anılan yasanın görev ve yetkiye ilişkin 11.01.2011 tarihinde 
 Davalı ...Ş vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 7. HD 2024/2828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053557800)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın ve birleştirilen davanın reddine, ... Belediyesi yönünden davanın konusu kalmadığından karar verilmesine yer olmadığına karar verilmiştir.
 

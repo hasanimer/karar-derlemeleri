@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197052300)
+
 Davacı vekili, 18.11.2016 tarihinde, davalı sigorta şirketine ihtiyari mali mesuliyet sigorta poliçesi ile sigortalı, davalı ... Uluslararası Taşımacılık Petrol İnşaat Sanayi ve Ticaret Limited Şirketi adına kayıtlı ve dava dışı sürücü ... sevk ve idaresindeki ... plakalı çekicinin davacı ... sevk ve idaresindeki motosiklete çarpması sonucu meydana gelen trafik kazası neticesinde, davacının yaralandığını ve %89 oranında malul kaldığını, kazanın meydana gelmesinde davacıya atfedilecek bir kusurun bulunmadığını, davalı sürücünün tam kusurlu olduğunu belirterek 300.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyen avans faizi ile birlikte davalılardan müşterek ve müteselsilen tahsilini istemiştir.
 
 Davalı ... Uluslararası Taşımacılık Petrol İnşaat Sanayi ve Ticaret Limited Şirketi vekili, kazanın meydana gelmesinde davacı araç sürücüsünün kusurlu, dava dışı ...'in kusursuz olduğunu, talep edilen manevi tazminat miktarının fahiş olduğunu belirterek davanın reddini savunmuştur.
@@ -50,6 +52,8 @@ Davalı ... Anonim Şirketi vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 m
 
 ## Ankara BAM 35. HD 2026/202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197254900)
+
 Davacılar vekili dava dilekçesinde; 29.09.2021 tarihinde davalılardan ...’un sevk ve idaresindeki araçla seyir halinde olduğu sırada bisiklet ile hareket halinde ilerleyen davacı ...'a çarptığını ve çarpma nedeniyle bu davacının ciddi şekilde yaralandığını, davacı ...'ın, ... ...'ın babası olduğunu, bu süreçte oğluna refakatçi olmak zorunda kaldığından işine devam edemediğini, davacı ...'ın ... ...'ın annesi olduğunu, bu davacının ev hanımı olduğunu, yeni doğum yaptığını, kaza tarihinde 2 yaşındaki ... ve 4 yaşındaki ...'in bakımıyla ilgilendiğini, tedavi sürecinde psikolojik olarak çok yıprandığını belirterek, davacı ... için HMK'nın 107. madde kapsamında belirsiz alacak davası olarak şimdilik, 1.000 TL maddi tazminatın kaza tarihinden itibaren işleyecek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline (fazlaya dair hakları saklı kalmak kaydıyla), davacı ... için, 50.000 TL, davacı ... için 20.000 TL, davacı ... için 20.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek faizi ile birlikte davalı ... ve davalı ...'dan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... Sigorta Şirketi vekili cevap dilekçesinde; davanın reddine karar verilmesini istemiştir.
@@ -70,6 +74,8 @@ sigorta şirketine ZMM sigorta poliçesi ile sigortalandığı, mahkemece Adli T
 Davalı ... vekilinin istinaf başvurusunun HMK'nın 3531-b.1 maddesi gereğince esastan reddine …
 
 ## Ankara BAM 35. HD 2026/147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191857500)
 
 Davacı vekili dava dilekçesinde; 12.06.2022 tarihinde davalının sigortalısı ... plakalı aracın sürücüsü Çankırı ilinde alkollü şekilde araç kullanırken Çayyolu Sokak ve Bayramlar Sokak kesişimine geldiğinde zorunlu olarak sağa dönüş yapması gerekirken bordürlü orta refüjü geçerek müvekkilinin içerisinde olduğu ... plakalı araca yandan çarparak müvekkilinin yaralanmasına ve malul kalmasına sebebiyet verdiğini, dava dışı ...'ün olay günü alkollü şekilde araç kullandığını ve yol ayrımına geldiğinde alkolün ve hızın etkisiyle refüjü aşarak müvekkilinin içerisinde olduğu araca çarptığını, dava dışı sürücü ...'ün kazanın meydana gelmesinde asli kusurlu olduğu ve müvekkilinin içerisinde olduğu aracın sürücüsünün kusursuz olduğunun Çankırı 2.
 
@@ -95,6 +101,8 @@ Yerel mahkemece dava konusu kaza nedeniyle dosyada mevcut Adli Tıp Kurumu rapor
 Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191732900)
 
 Söz konusu belirlemenin, bağlı oldukları mevzuat uyarınca sağlık kurulu raporu vermeye yetkili hastaneler veya sağlık kuruluşları tarafından çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetince kaza tarihinde yürürlükte bulunan mevzuata göre yapılması gerekir.Maluliyete ilişkin raporun, 11/10/2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik, 01/09/2013 tarihinden sonra Maluliyet Tespiti İşlemleri Yönetmelik, 01/06/2015 tarihi ile 20/02/2019 tarihleri arasında Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik, 20/02/2019 tarihinden sonra da Erişkinler İçin Engellilik Değerlendirilmesi Hakkındaki Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir.Dosyada mevcut, İstanbul 11 Asliye Hukuk Mahkemesi 2010/203 Esas 2012/471 Karar sayılı dosyasından aldırılan Adli Tıp Kurumu Üçüncü Adli Tıp İhtisas Kurulunun 31.01.2011 tarihli raporu ile;
 "sol hemitoraksta multipl kot kırığı sekelleri, sol humerus boyunda kırık sekelleri, 08.03.2009 tarihli sol iskion pubis kollarında kırık sekelleri olduğu, 28.12.2007 tarihinde geçirdiği trafik kazasına bağlı sol proksimal humerus kırığı arızasının 85/9529 karar sayılı Sosyal Sigortalar Sağlık İşlemleri Tüzüğü Hükümlerine göre %19.2 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, %19.2 oranındaki maluliyet oranının sürekli olduğu, hastanelerde tedavilerinin devam ettiği iyileşme süresinin 28.12.2008 tarihinden itibaren 6 aya kadar uzayabileceği ve bu süre zarfında %100 malul sayılması gerektiği",kanaatine varıldığının bildirildiği,Eldeki davadan aldırılan, 21/04/2021 tarihli İstanbul 2.
@@ -130,6 +138,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, yukarıda esas ve karar num
 
 ## İstanbul BAM 8. HD 2026/26 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188160000)
+
 Esas sayılı 21.12.2021 tarihli arabuluculuk anlaşma tutanağının bizzat tarafların katılımıyla gerçekleşerek imza altına alındığı, dosya kapsamında sunulan ve davacı ... şirketi tarafından başvuru üzerine sağlık uzmanları tarafından düzenlenen 26.11.2021/25.12.2021 atama ve değerlendirme tarihli raporda Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerince %0 oranında engelliliğe neden olacak nitelikte olduğu, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerince yaşına göre %4,1 oranında iş göremezlik kaybına neden olacak nitelikte olduğu, yine dosya kapsamında sunulan 13.12.2021 müracaat ve rapor tarihli sağlık kurulu raporundan da davacı vekilinin dava dilekçesinde belirtildiği üzere haberdar olduğu, bu rapor sonucunda görülen lüzum üzerine tekrar davacı ... şirketinin talebi üzerine davalı tarafın hastaneye ikinci kez müracaat ettiği, bunun üzerine 20.01.2022 tarihli sağlık kurulu raporunun düzenlendiği, bu sırada düzenlenen tüm sağlık kurulu raporlarına rağmen davaya konu arabuluculuk anlaşma tutanağı gereği 24.12.2021 tarihinde davalı vekiline vekalet ücretinin havale edildiğinin dosya kapsamından anlaşıldığı, bu
 haliyle meydana gelen kaza sebebiyle oluşan zarara yönelik bedelleri davacının kendi isteği ile, karşı tarafın yanıltma, aldatma gibi hiçbir eylemi olmadan kendi iradesiyle ödediği, davacının bu aşamada basiretli bir tacir gibi davranmadığı, ayrıca davaya konu taleplerin bir kısmının belli miktarda paranın iadesine yönelik olduğu ve dosya kapsamında bu alacak talebine ilişkin arabuluculuk anlaşma tutanağı da sunmadığı gerekçesi ile;"Davanın REDDİNE" karar verilmiş, karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; müvekkiline zorunlu trafik sigortalı aracın karıştığı trafik kazası neticesinde, davacının sürekli maluliyeti oluşmadığının raporlar ile sabit olduğu, buna rağmen arabuluculuk anlaşma tutanağının, TBK m.
 
@@ -138,6 +148,8 @@ haliyle meydana gelen kaza sebebiyle oluşan zarara yönelik bedelleri davacın�
 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2026/4 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186517800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Mahkemece tarafların iddia ve savunmaları ve tüm dosya kapsamına göre 07/06/2021 tarihinde meydana davacı sürücü ... sevk ve idaresindeki ... plakalı araçla dava dışı sürücü ....'ın sevk ve idaresindeki.... plaka sayılı aracın çarpıştığı, alınan bilirkişi raporuna göre davacının kazanın meydana gelmesinde %100 oranında kusurlu olduğu gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -150,6 +162,8 @@ Somut olayda, yerel mahkemece aldırılan 10/05/2022 havale tarihli bilirkişi r
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2025/2922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185605400)
 
 Dava, ölümlü trafik kazasından kaynaklı maddi (destek) ve manevi tazminat istemine ilişkindir.
 

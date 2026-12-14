@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208269600)
+
 Davacı vekili, 26.12.2021 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ve ihtiyari mali sorumluluk sigorta poliçesi ile sigortalı, davalı ... sevk ve idaresindeki ... plakalı aracın, davacı adına kayıtlı, dava dışı ... sevk ve idaresindeki ... plakalı araca çarpması sonucu meydana gelen trafik kazası neticesinde, davacının aracının hasara uğradığını ve pert olduğunu, davalı sigorta şirketine 28.12.2021 tarihinde yaptıkları başvuruya, 07.01.2022 tarihinde olumsuz cevap verildiğini, arabuluculuk görüşmelerinden de sonuç elde edilemediğini belirterek HMK'nın 107. maddesi gereğince belirsiz alacak davası olarak 10.000,00TL araç mahrumiyet bedeli, 10.000,00TL değer kaybı olmak üzere toplam 20.000,00TL maddi tazminatın temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen tahsilini istemiş, yargılama sırasında, araç hasar bedeli talebini 72.444,92 TL, mahrumiyet bedeli talebini de 19.470,00 TL olarak artırmıştır.
 
 Davalı ... vekili, kaza anında davalı sürücünün geldiği yönde trafik ışıklarının kırmızı fasılalı, davacı araç sürücüsü ...'ın geldiği yönde ise sarı fasılalı olarak yandığını, ancak köprülü kavşak üzerinde bulunan Ankara Büyükşehir Belediyesine ait reklam panosunun her iki aracın da diğer taraftan gelen araçları tam olarak kontrol etmelerini engellediğini, davacı araç sürücüsünün kavşağa yaklaşırken hızını azaltmadığını ve kavşak içerisindeki araca yol vermemesi nedeniyle asli ve tam kusurlu olduğunu, davalı araç sürücüsünün kazanın meydana gelmesinde kusurunun bulunmadığını belirterek davanın reddini savunmuştur.
@@ -72,6 +74,8 @@ Ne var ki dava konusu trafik kazası 21.07.2019 tarihinde gerçekleşmiştir. 13
 
 ## İstanbul BAM 9. HD 2026/699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203931600)
+
 Davalı ...Ş. vekili cevap dilekçesinde; huzurdaki davanın belirsiz alacak davası şeklinde açılmasının mümkün olmadığını, davaya konu kazaya karışan ...plaka sayılı araç müvekkil şirket nezdinde ...ile 13.11.2019/2020 tarihleri arasında sigortalı olduğunu, müvekkil sigorta şirketi ...poliçesi gereği ancak gerçek zararı ödemekle yükümlü olduğunu, KTK. m.86 gereğince araç işleteninin ve sürücünün kusursuz olduğu hallerde sigortacının da tazminat ödeme yükümlülüğü olmayacağını, haksız fiilden doğan borçlar haksız fiilin işlendiği ülke hukukuna tabi olduğunu, davacı, talebini kanıtlar nitelikte hiçbir belge ibraz etmediğini, onarılmış bir araç hakkında talep olunan işbu talep haksız olduğunu belirterek davanın öncelikle usulden aksi halde esastan reddine karar verilmesini talep etmiştir.
 
 …
@@ -90,6 +94,8 @@ ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oran
 Bu nedenle; davalı ...Ş. vekilinin istinaf başvurusunun reddine, davacı vekilinin istinaf başvurusunun kabulüne, HMK'nın 353/1-b/2. maddesi gereğince, İlk Derece Mahkemesi kararı düzeltilerek aşağıda yazılı olduğu şekilde esas hakkında yeniden hüküm kurulmasına karar verilmiştir.
 
 ## İstanbul BAM 9. HD 2026/687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202198700)
 
 Davacı Axa Wınterthur ... vekili dava dilekçesinde özetle; 28/08/2008 tarihinde Denizli, ...... ilçesinde davalı sigorta tarafından sigortalanan diğer davalıya ait ...plakalı ...'ın kullandığı araç ile ... plakalı ...'ın kullandığı aracın karıştığı trafik kazasında ...'ın ağır şekilde yaralandığını, kazada davalı araç sürücüsü tamamen kusurlu olup davalı sigorta hem ... hem de ........ poliçesi mevcut olduğunu, kazada malul kalan ...'nin İsviçre vatandaşı olduğunu vücut bütünlüğü ve sağlığına ilişkin tedaviler, yardımlar ve iş göremezlik sebebi ile ödenen dilekçede belirtilen bedeli ve masraflar kendisine ya da tedavi gördüğü sağlık birimlerine ödendiğini, müvekkilinin sigortalısına yaptığı ödemeler davalılar tarafından çeşitli gerekçeler ile reddedildiğini, sigorta tarafından 6111 sayılı yasa ile meydana gelen değişiklik gerekçe gösterildiğini, oysa...
 
@@ -129,6 +135,8 @@ Somut olayda, 15.09.2022 günü, saat 09.00 sıralarında davacı sürücü ... 
 
 ## Ankara BAM 26. HD 2026/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206970300)
+
 Davacılar vekili dava dilekçesinde; 01.11.2020 tarihinde, davalı şirkete ihtiyari mali mesuliyet sigorta poliçesi ile sigortalı, sürücü ... sevk ve idaresindeki ... plakalı aracın, davacılar desteği ... sevk ve idaresindeki ... plakalı araca arkadan çarpması sonucu ölümüne neden olduğunu, davacıların müteveffanın annesi ve babası olduğunu, ... plakalı aracın zorunlu mali sorumluluk sigortacısı ... Sigorta AŞ tarafından davacılara poliçe limiti tutarında ödeme yapıldığını, ödemenin yetersiz olduğunu belirterek HMK’nın 107. maddesi uyarınca davacıların her biri için 10.000,00 TL olmak üzere toplam 20.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesi ile, talebini davacı ... için 585.407,02 TL’ye, davacı ... için 414.492,63 TL’ye yükseltmiştir.
 
 Davalı vekili cevap dilekçesinde; dava açılmadan önce arabuluculuk yoluna ve davalı şirkete başvurulmamış olması nedeni ile davanın usulden reddi gerektiğini, dava konusu trafik kazasına karışan ... plakalı aracın davalı şirkete 10.06.2020-10.06.2021 tarihleri arasında geçerli olmak üzere Tüm Oto Sigorta Poliçesi ile sigortalı olduğunu, davalı şirketin sorumluluğunun sigortalı aracın kusuru oranında ve poliçe limiti ile sınırlı olduğunu, öncelikle zararın zorunlu mali sorumluluk sigorta poliçesinden karşılanması gerektiğini, zararın karşılanamaması halinde ihtiyari mali sorumluluk sigortasının devreye gireceğini savunmuştur.
@@ -147,6 +155,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 mali sorumluluk sigorta poliçesinin bakiye teminatlarının üzerinde olması nedeniyle davalı sigorta şirketinin artan zarardan poliçe limitiyle sınırlı şekilde sorumlu tutulmuş olmasının yerinde olmasına, davacıların zararının poliçe teminat limiti üzerinde olması nedeniyle diğer indirim nedenlerinin sonuca etkili olmamasına, SGK'na yazılan yazıya verilen cevapta davacılara rücuya tabi ödeme yapılmadığının belirtilmiş olmasına, davalı sigorta şirketi tarafından kendi sigortalısının kasko sigorta şirketine karşı sorumlu olup olmadığı ve ödeme yaptığı iddiasının davacılara karşı ileri sürülememesine ve ödemeye ilişkin belge sunulmamış olmasına, davacıların yargılama gideri ile talebinin HMK'nın 305/a maddesi gereğince ek karar ile hüküm altına alınmış olmasına göre davacılar vekilinin ve davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 ## Ankara BAM 26. HD 2026/674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206970900)
 
 Davacı vekili dava dilekçesinde özetle; 10.01.2015 tarihinde, davalı şirkete zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı aracın tek taraflı kaza yapması sonucu araçta yolcu olarak bulunan davacının yaralandığını ve malul kaldığını belirterek HMK’nın 107. maddesi uyarınca 29.500,00 TL sürekli iş göremezlik tazminatı, 300,00 TL geçici iş göremezlik tazminatı, 200,00 TL bakıcı gideri olmak üzere toplam 30.000,00 TL maddi tazminatın temerrüt tarihinden işleyecek avans faizi ile davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçe ile, geçici iş göremezlik tazminatı için 5.709,86 TL'ye, sürekli iş göremezlik tazminatı için 290.000,00 TL'ye, bakıcı gideri için 2.403,00 TL'ye yükseltmiştir.
 

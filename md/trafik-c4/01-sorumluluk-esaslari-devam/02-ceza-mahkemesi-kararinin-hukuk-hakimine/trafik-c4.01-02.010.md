@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/59 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722516900)
+
 Manevi tazminat talepleri kötüniyetli olarak zenginleşme amacıyla sırf karşı tarafa zarar vermek kastıyla kullanılamayacağını, bunun hukuka aykırı olduğunu, olay yerinde keşif yapılması taleplerinin red edilerek sadece kolluk görevlilerinin tutmuş olduğu tutanaklar esas alınmak sureti ile kusur incelemesine gidilmeden ve aleyhine tam kusurlu raporu oluşturulduğunu, buna göre de mahkumiyetine karar verildiğini, tazminat kararı usul ve yasaya aykırı olduğunu, davalı taraftan haksız olarak kazanç elde etmek amacıyla tazminat talebinde bulunduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 Dosya kapsamından 19/11/2016 tarihinde sürücü ...'in sevk ve idaresindeki tescilsiz motosiklet ile davalı sürücü ...'nın sevk ve idaresindeki otomobilin çarpışması sonucu meydana gelen trafik kazasınd motosiklette yolcu olan davacının yaralandığı, bu yaralanma nedeni ile maddi ve manevi tazminat talep ettiği, İstanbul Adli Tıp Kurumu 3. İhtisas Dairesi tarafından düzenlenen maluliyet raporunda davacının trafik kazasına bağlı yaralanması sonucu %12.2 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme süresinin olay tarihinden itibaren 9 aya kadar uzayabileceğinin rapor edildiği anlaşılmıştır. Yargılama sırasında davalı ... şirketi tarafından ödeme yapıldığı için maddi tazminat talebinden feragat edilmiş olup istinaf manevi tazminata ilişkindir. Kaza tespit tutanağında, davalı sürücü doğrultu değiştirme manevralarını yanlış yapma kuralını ihlal ettiğinden asli, dava dışı motosiklet sürücüsü ise kavşaklara girerken hız azaltmama kuralını ihlal ettiğinden tali kusurlu olarak belirtilmiştir. Ceza Mahkemesince ATK Trafik İhtisas Dairesi'nden alınan raporda ise,".. sürücü ..., yönetimindeki otomobil ile olay mahalline geldiğinde ...
 
@@ -36,6 +38,8 @@ Manevi tazminat takdir edilirken, tarafların sosyal ve ekonomik durumları ile 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ve davalı ...'nın yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/1932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704197000)
 
 Dava kasko sözleşmesinden kaynaklanan tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -53,6 +57,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile daval�
 
 ## İstanbul BAM 40. HD 2021/1636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709786100)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava ve uyuşmazlık; TBK'nın 53/3. ve 56/2. maddeleri kapsamında, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemlerine ilişkindir. İlk Derece Mahkemesince; "Toplanan deliller ve tüm dosya kapsamına göre; dava konusu kazaya karışan ... plakalı otobüsün malikinin davalı ... ve sürücüsünün davalı ... olduğu, aracın ticari amaçla kullanıldığı, ... plakalı motosiklet sürücüsünün ... olduğu, 12/05/2017 tarihli ATK raporunun kusur yönünden esas hakkında karar vermeye elverişli olduğu, kazanın meydana gelmesinde sürücü davalı ...'ın %70, kazada vefat eden sürücü ...'ın %30 oranında kusurlu olduğu, davalı ... şirketinin ... plakalı aracın sigortacısı olduğu, davalı ... şirketine sigortalı aracın ticari araç olduğu bu nedenle ticari faize hükmedilmesi gerektiği, davacıların kazada vefat eden ...'ın anne ve babası olmakla destekten yoksun kalma tazminatı talep edebilecekleri anlaşılmakla 23/02/2018 tarihli gerekçeli, ayrıntılı ve denetime elverişli bilirkişi raporu hükme esas alınarak 111.839,36-TL destekten yoksun kalma tazminatı davasının kabulüne karar verilmiştir.
 Manevi tazminatın tutarını belirleme görevi hakimin takdirine bırakılmış ise de hükmedilen tutarın uğranılan manevi zararla orantılı, duyulan üzüntüyü hafifletici olması gerekir.
 
@@ -61,6 +67,8 @@ Manevi tazminatın tutarını belirleme görevi hakimin takdirine bırakılmış
 KARAR: Gerekçesi yukarıda açıklandığı üzere: A-Davalılar ... ve ... vekili ile davalı ... AŞ. vekilinin istinaf başvurularının ayrı ayrı kabulü ile; Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2021/1582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695129900)
 
 Aynı şekilde, ceza hâkiminin kusurun değerlendirilmesine ve zararın belirlenmesine ilişkin kararı da, hukuk hâkimini bağlamaz. Hukuk Mahkemesi, Ceza Mahkemesinde kesinleşen maddi olgu ile bağlı ise de, maddi olguya göre belirlenen kusur oranı hukuk hakimi için bağlayıcı değildir.( Bknz. Yargıtay 17. HD, 06.04.2017 tarih, 2014/21760 E., 2017/3751 K.)Somut olayda; davacı taraf, kazanın meydana gelmesinde davalı tarafın aracın hızını yol, trafik ve hava şartlarına göre ayarlamadığından kusurlu olduğunu ve alkollü olduğunu ileri sürmüş, davalı sigorta şirketi ise kazada davacının KTK m.68/1-b-3 kuralını ihlal ettiğini ve kusurlu olduğunu, kazada müvekkili şirket sigortalısının bir kusuru olmadığını savunmuş, yerel mahkemece hükme esas alınan Prof Dr.
 Mühendis ... ve aktüer bilirkişi ... tarafından hazırlanan 15/03/2019 tarihli raporda; fren mesafesine göre sürücünün aşırı hızla seyretmemesi durumunda kazayı önleme imkanı bulunduğundan ... plakalı aracın sürücüsü davalı ... %60 kusurlu olduğu, davacı ... %40 kusurlu olduğu belirtilmiştir.Dosya kapsamında, kaza tespit tutanağında, sürücü ... aracın hızını yol, yük, görük, hava ve trafik şartlarına göre ayarlamadığından KTK 52/1-b maddesi gereğince kusurlu; yaya ... ışıklı işret ve yetkili kişilerin bulunmadığı geçitlerde ve kavşaklarda yaklaşan aracın uzaklığını göz önüne almadan geçiş yaptığından KTK 68/1-b.3 maddesi gereğince kusurlu olduğu belirtilmiş; ceza dosyasında alınan ATK Trafik İhtisas Dairesince düzenlenen 03/11/2017 tarihli raporda,sürücü ... meskun mahalde, gece vakti araç hızını ayarlamayıp alkollü olarak yayaya 36 m. frenli vaziyette orta şeritte çarpmasıyla tali kusurlu olduğu; yaya ... ise karşıya geçmek için yola girmeden önce geçiş hakkına haiz aracın geçişini beklemeden kontrolsüzce yola girdiğinden asli kusurlu olduğu belirtilmiştir.Bu nedenlerle; ceza dosyasında alındığı anlaşılan ATK raporu ile eldeki dosyada alınan 15/03/2019 tarihli rapor arasında kusur
@@ -74,6 +82,8 @@ Yargıtay Daireleri arasında tazminat hesabında birliğin sağlanması açıs�
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekili ve davalı sigorta şirketi vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 9. Asliye Ticaret Mahkemesi'nin 25/12/2019 tarih ve 2017/56 Esa, 2019/1630 Karar sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685148700)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -93,6 +103,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı ... vekilinin 
 
 ## İstanbul BAM 8. HD 2021/1110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669984300)
+
 İstinaf nedenleri; destekten yoksun kalma tazminatına ilişkin taleplerinin, bilirkişi raporu ile bağlı kalınarak, yazılı biçim ve şekilde reddedilmesinin usul ve yasaya aykırı olduğu, hükme esas alınman bilirkişi raporundaki destek zararına ilişkin belirleme ve değerlendirmelere karşı yapmış oldukları itirazlar değerlendirilmemiş olmasının hatalı bulunduğu, ve kabule göre de hüküm altına alınan manevi tazminat miktarlarının yetersiz olduğuna yöneliktir. Dava, trafik kazası sonucunda meydana gelen ölüm olayına dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir. 1-Destekten yoksun kalma tazminatı, 6098 sayılı TBK'nun 53.maddesinde düzenlenmiş olup, bu madde gereğince destekten yoksun kalma tazminatının kapsamı ve amacı, destekten yoksun kalanlarının desteğin ölümünden önceki yaşamlarındaki sosyal ve ekonomik durumların korunmasıdır. Yani olaydan sonraki dönemde de destek olmasa bile onun zamanındaki gibi aynı şekilde yaşayabilmesi için muhtaç olunan paranın ödettirilmesidir. Destek kavramı, hukuksal bir ilişkiyi değil, eylemli bir durumu hedef tuttuğundan, ne hısımlığa ne de yasanın nafaka hakkındaki hükümlerine dayanır.
 Sadece eylemli ve düzenli olarak geçimini kısmen veya tamamen sağlayacak şekilde yardım eden ve olayların akışına göre eğer ölüm vuku bulmasaydı, az çok yakın bir gelecekte de bu yardımı sağlayacak olan kimse destek sayılır ise de; destekten yoksun kaldığını ileri süren kimse, devamlı ve gerçek bir ihtiyaç içerisinde bulunmalı, ayrıca destekten yoksun kalma tazminatına hükmedilebilmesi için öncelikle ölen ile destekten yoksun kalan arasında maddi yönden düzenli ve eylemli bir yardımın varlığı gerekli olduğundan, açıklanan tüm bu hususların davacı tarafça kanıtlanması gerekir. Özetle ve öz olarak vefat edenin, destekten yoksun kaldığını iddia edenlere destek olduğu hususunun davacı tarafça ispat edilmelidir.
 
@@ -101,6 +113,8 @@ Sadece eylemli ve düzenli olarak geçimini kısmen veya tamamen sağlayacak şe
 HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacılar vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661384500)
 
 Birleştirme isteğine konu İstanbul Anadolu 8.Asliye Hukuk Mahkemesinde görülen 2010/478 esas sayılı dosyasının UYAP sorgusuna göre 01/11/2016 tarihinde karara bağlandığı, fakat henüz kesinleşmediği anlaşılmaktadır. Bu durumda, ilk davada karar verilerek dosyadan el çekildiğine göre, mahkemece ilk davanın kesinleşmesinin sağlanması için ilgilisine süre verilmesi, oluşacak duruma göre ilk davada belirlenen hususlarında gözetilmesi sonucunda zarar kapsamının belirlenmesi gerekirken, bu husus üzerinde hiç durulmadan; ilk davadaki belirlemeler ve değerlendirmeler hiç tartışılmadan yazılı biçim ve gerekçeyle davanın kabulüne karar verilmesi HMK.m.353/1-a/6 hükmü kapsamında isabetsiz olduğu " gerekçesiyle ilk derece mahkemesince verilen karar kaldırılmıştır.Dairemizce verilen kaldırma-gönderme kararı sonrasında mahkemece yapılan yeniden değerlendirme sonucunda;"Dava, trafik kazası sonucu oluşan ölüm nedeniyle, ölenin yakınlarının, 6098 sayılı TBK'nun 53. maddesi gereği, destekten yoksun kalma tazminatı istemine ilişkindir. Dosyamız davacıları tarafından aynı kazaya ilişkin olarak İstanbul Anadolu 8.
 Asliye Hukuk Mahkemesinin 2010/478 Esas, 2016/343 Karar sayılı dosyasında sürücü ve işleten aleyhine destekten yoksun kalma tazminatı istemli dava açtığı, söz konusu dava dosyasında davacı ... için 21.004,98 TL destekten yoksun kalma tazminatına, ... için 19.679,29 TL destekten yoksun kalma tazminatına hükmedildiği, kararın taraflarca istinaf edilmeksizin kesinleştiği görülmüştür. İstanbul Anadolu 8. Asliye Hukuk Mahkemesinin 2010/478 Esas, 2016/343 Karar sayılı dosyasındaki belirlemelerin davacılar yönünden kesinleştiği, davacıların söz konusu dava dosyasında hesaplanan destekten yoksun kalma tazminatından fazlasını talep edemeyeceği, davacıların 30/12/2008 tebliğ tarihli başvuru yazısı ile davalı ... şirketine başvurdukları, KTK 99.
@@ -111,6 +125,8 @@ HÜKÜM: Gerekçe uyarınca;1-Usul ve yasaya uygun olan ve yukarıdaki başlıkt
 
 ## İstanbul BAM 40. HD 2021/948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675381300)
+
 Asliye Ceza Mahkemesinin 2014/521 sayılı dosyasına ibraz edilen Adli Tıp Kurumu Ankara Trafik İhtisas Dairesi Başkanlığının 18/02/2016 tarihli raporunda, dava konusu trafik kazasının oluş şekli bakımından iki ihtimalli mütalaada bulunulduğu; birinci ihtimalde: Kaza, sürücü ...'ın, yolun sağına yanaşmak için yavaşladığı sırada sağa doğrultu değiştirip, sağında seyreden motosiklete sürtmesi sonucunda meydana gelmiş ise; müteveffa sürücü ...'ın tali kusurlu olduğu, sürücü ...'ın ise asli kusurlu olduğu; ikinci ihtimalde: Kaza, müteveffa sürücünün kullandığı motosikletin hakimiyetini kaybedip solunda seyretmekte ...'ın kullandığı kamyonetin yan ayna kesimine sürtmesi ve dengesini kaybederek yere düşmesi sonucu meydana gelmiş ise, müteveffa sürücü ...'ın asli ve tam kusurlu olduğu, sürücü ...'ın kusursuz olduğu mütalaa edilmiştir. Antalya Bölge Adliye Mahkemesinin 06/04/2018 tarihli ve 2018/837 Esas-2018/1016 Karar sayılı kararıyla kesinleşen Antalya 3. Asliye Ceza Mahkemesinin 19/12/2017 tarihli ve 2014/521 Esas-2017/550 Karar sayılı kararında, trafik kazasının oluş şekli;
 "... mahkememizce yapılan keşif ve alınan tanık ifadelerinden her iki raporun olayı oluşuna daha çok uygun düştüğünün ve sanığın karayolları trafik kanunu 47 ve 52. maddeleri maktulün karayolları trafik kanunu 52/a-b maddelerine uymamak sureti ile olay tarihinde ağır vasıta sayılan kamyonetin sağa yanaşması için önceden hızını ve gerekli işaretleri vermemek sureti ile sanığın tali kusurlu olarak, karayolları trafik kanunu 54. maddesinde araç sollamalarının mutlaka sol şeritten yapılması gerekmesine ve önündeki aracın yavaşladığını görmesine rağmen sağ şeritten seyir etmeye devam etmesi sureti ile ve hızını aynı yasanın 52. maddesindeki şartlara göre ayarlamamak sureti ile olayda asli kusurlu olduğunun kabulü gerektiği sonuç ve kanısına varılmış, sanık ve müdafinin sanığın olayda kusursuz olduğuna ilişkin savunmalarına, ve bu yöndeki görevliler tarafından düzenlenen kaza tespit tutanağındaki kusur durumu ve Ankara Adli Tıp kurumunun 2.
 
@@ -119,6 +135,8 @@ Hal kabul edildiği takdirde sanığın kusursuz sayılacağı şeklindeki tespi
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekili ile davalı vekilinin istinaf başvurularının kabulü ile, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## Sakarya BAM 3. HD 2021/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704300600)
 
 Davalı Anadolu Anonim Türk Sigorta şirketi vekili cevap dilekçesinde; davacıların müvekkili şirkete başvurusu üzerine dosya borçlusu ... için hesaplanan 4.234,79 TL tazminatın 02.01.2011 tarihinde ödendiğini, ödenen bedelin hesaplanacak olan tazminattan tenzilinin yapılması gerektiğini, davayı kabul anlamına gelmemek ile birlikte müvekkili şirketin sorumluluğunun trafik poliçesindeki limitler ile üçüncü kişilere karşı işletenin kusuru ile sorumlu olduğu zararlar ile sınırlı olduğunu, sigortalı araç sürücüsüne atfı kabil bir kusur bulunmadığını, ödeme nedeniyle müvekkili şirketin sorumluluğunun sona erdiğini belirterek davanın reddini istemiştir.
 
@@ -131,6 +149,8 @@ Dava, trafik kazasından kaynaklanan manevi tazminat ve destekten yoksun kalma t
 6098 sayılı TBK'nın 74. maddesi uyarınca hukuk mahkemesi, ceza mahkemesinin kusur tespiti ile bağlı değildir. Ancak, uygulama ve öğretide kabul edildiği üzere ceza mahkemesince saptanan maddi olgular hukuk hakimi bakımından da bağlayıcıdır. 2918 s. KTK' da asli kusur halleri belirtilmiş olup kusur derecesini belirleme konusunda hukuk hakimi ceza dosyası ya da bilirkişi raporu ile de bağllı değildir. ( Yargıtay 17. HD. 09.07.2020 tarih, 2018/6414esas, 2020/4591 karar)
 
 ## Trabzon BAM 4. HD 2021/841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704827200)
 
 Davacı vekili dava dilekçesinde özetle;
 Müvekkilinin murisi ve desteğinin 22/04/2012 tarihinde sevk ve idaresindeki ... plakalı araç ile yapmış olduğu tek taraflı trafik kazası neticesinde vefat ettiğini, müteveffanın vefatına sebebiyet veren ... plakalı aracın kaza tarihinde ZMMS poliçesi ile davalı sigorta şirketine sigortalı olduğunu, müteveffa desteğin vefatından sonra geride destekten yoksun kalan olarak müvekkillerinin kaldığını, bu kazada desteğini kaybeden müvekkilinin yaşadığı ve yaşayacağı acıyı tarif etmenin mümkün olmadığını, vefat eden desteğinden hem bedeni hem de maddi ve manevi olarak yardım alan ve alacak olan bu desteğe muhtaç olan ve olacak olan müvekkilinin maddi ve manevi olarak zarara maruz kaldığını, bu nedenlerle, haklı ve yasal davanın kabulü ile, esas itibari ile destekten yoksun kalan 3. kişi olan müvekkili için 5.000,00’er TL (belirsiz alacak) destekten yoksun kalma zararının kaza tarihinden itibaren işleyecek ticari temerrüt (avans) faizi ile birlikte davalı sigorta şirketinden tazmin ve tahsili ile müvekkiline ödenmesine karar verilmesini, mahkeme masrafları ile mahkeme vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini dava ve talep ettikleri görülmüştür.

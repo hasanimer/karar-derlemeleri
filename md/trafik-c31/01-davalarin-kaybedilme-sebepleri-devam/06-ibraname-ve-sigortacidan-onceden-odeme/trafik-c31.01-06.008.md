@@ -180,6 +180,8 @@ Davalı vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numar
 
 ## Ankara BAM 26. HD 2026/778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208830900)
+
 Davacı vekili, 21.02.2019 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı aracın yapmış olduğu kazada araçta yolcu olarak bulunan davacının ağır şekilde yaralandığını, geçici iş göremezlik ve sürekli iş göremezlik zararlarının tazmini talebiyle belirsiz alacak davası olarak olarak açıldığını, davalı tarafça yapılan ödemeden sonra davacının maluliyetinin arttığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 500,00 TL geçici iş göremezlik tazminatı, 500,00 TL sürekli iş göremezlik tazminatının olay tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, 22.02.2021 tarihli dilekçe ile davalı tarafından davacıya ödeme yapıldığını ancak bu ödemenin ardından davacının maluliyetinin arttığını, davanın artan maluliyete ilişkin olduğunu, arabuluculuk anlaşmasının tarafı olmadıklarını belirtmiş, yargılama sırasında sürekli iş göremezlik tazminatı talebini 280.200,00 TL olarak ıslah etmiştir.
 
 Davalı vekili, davalı sigorta şirketi ile davacı taraf arasında 23.11.2019 tarihinde 2019/136602 arabuluculuk numaralı dosya ile arabulucu nezdinde anlaşma sağlandığını ve 06.12.2019 tarihinde 87.800,00 TL ödeme yapıldığını, kusur raporu alınarak sigortalı araç sürücüsünün kusurunun tespit edilmesi gerektiğini, avans faizi talebinin yerinde olmadığını belirterek davanın reddini savunmuştur.
@@ -233,6 +235,8 @@ Davacı asilin imzasının içeren ibranamede "... için 210.937-TL tazminatı S
 önüne alınarak, dava tarihinden sonra yapılan ödeme ile maddi tazminat davası yönünden konusu kalmayan davanın esası hakkında karar verilmesini yer olmadığına, dava tarihi itibariyle 210.937,00-TL alacak bakımında davacı haklı olmakla, bu miktar yönünden yargılama gideri ve vekalet ücreti yönünden davacı taraf yararına vekalet ücreti ve yargılama giderlerine hükmedilmesine, fazlaya ilişkin talebin reddine karar verilmesi gerekirken söz konusu ibranamenin KTK'nın 111. maddesi gereğince makbuz hükmünde kabul edilip hesaplanan tazminattan mahsup edilmesi doğru görülmemiştir. Bu itibarla davalı ... ve dahili davalılar vekilinin maddi tazminata yönelik istinaf itirazının kabulüne karar vermek gerekmiştir. (Bknz. Yargıtay (Kapatılan) 17. Hukuk Dairesinin 17.01.2019 tarihli 2016/12507 E., 2019/314 K. sayılı kararı)
 
 ## İstanbul BAM 9. HD 2026/712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202995800)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

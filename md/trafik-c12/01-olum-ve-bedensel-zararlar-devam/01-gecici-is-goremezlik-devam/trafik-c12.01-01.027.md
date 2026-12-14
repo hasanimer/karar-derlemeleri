@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2023/1422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940013100)
+
 Davalı ... vekili cevap dilekçesinde özetle; davanın tarafları açısından ve davanın niteliği itibariyle mutlak bir ticari dava olmadığından Asliye Ticaret Mahkemesinin görev alanına girmediğini, davaya Asliye Hukuk Mahkemelerinin bakabileceğini bu nedenle iş bölümü yönünden itiraz ettiklerini, müvekkilinin ve diğer davalı olarak gösterilenlerin adreslerinin İzmir olmadığı halde iş bu davanın yetkisiz İzmir Mahkemelerinde açıldığını, genel yetki kuralları gereğince müvekkilinin adresinin bulunduğu yer olan Karşıyaka Asliye Hukuk Mahkemelerinde açılması gerektiğini, bu nedenle yetki itirazında bulunduklarını, davacı yanın maddi tazminata ilişkin davasını belirsiz alacak davası olduğunu bildirerek açtığını, maddi tazminat olarak belirlediği hususların belirlenebilir nitelikte olduğunu, davacının 1946 doğumlu (72 yaşında) olduğunu ve iş akdi ile veya başka bir gelir getirici işte çalışmadığını bu gerçek karşısında kazadan kaynaklı maddi giderin belirlenebilir olduğunu bu nedenle davacı yanın davasını belirsiz alacak davası olarak açamayacağını, müvekkilinin kazanın meydana gelmesinden ve davacının yaralanmasından dolayı üzgün olduğunu, kaza anında ve kaza sonrasında da davacı yanın
 ambulansa bindirilmesi ve hastaneye sevk sürecinde de yanında olduğunu, eşini de arayıp sorarak ilgilendiğini, müvekkili hakkında halen derdest taksirle yaralamaya sebebiyetten kaynaklı ceza yargılamasının Seferihisar Asliye Ceza Mahkemesinin 2017/99 E sayılı dosyasında devam ettiğini, kaza sonrası tutulan kaza raporunda müteferrik kusur kaydının mevcut olduğunu, davacı tarafından istenen 50.000-TL istemli manevi tazminat talebinin fahiş olduğunu, kabulünün mümkün olmadığını, takdir edilecek miktarın, mevcut halde elde edilmek istenen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olması gerektiğini, kazanın meydana gelmesinde tarafların kusur durumunun tam olarak belirgin olmaması nedeniyle maddi tazminat istemi açıklanırken salt müvekkilinin kusurundan hareket edilmesinin kabul edilemez olduğunu, yine dava dilekçesinde davacının konumunun, olayın dramatize edilerek aktarılış biçiminin gerçeği yansıtmadığını, abartılı şekilde kaleme alındığını, davacının ceza yargılamasında adliyeye giderek duruşmaya katılmış olması, hakim huzurunda ifade vermiş olması “yatalak” gibi gerçek olmayan abartılı ifadelerin, yine dilekçenin başka bir yerinde “yürürken zorlanması” gibi tezat
 ifadelerin birbirini çürütür nitelikte olduğunu, davacının 72 yaşında oluşunun dikkate alınmaksızın dava dilekçesinde iş gücü kaybının abartılı ve hukuksal dayanaktan yoksun şekilde açıklandığını, kabulünün bu anlamda da mümkün olmadığını tüm bu nedenlerle davanın reddine karar verilmesini talep ettiği görülmüştür.
@@ -44,6 +46,8 @@ Davacı vekili ile davalılardan sigorta şirketi ve ... vekilinin istinaf itira
 
 ## İstanbul BAM 40. HD 2023/1417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043678500)
+
 …
 
 davacı müvekkilin kaza sebebiyle çalışamadığı döneme ilişkin kazanç kaybı için 3.300 TL’ye ödenmesi gereken tarihten itibaren işleyecek en yüksek faizle beraber hükmedilmesini, 40.000 TL manevi tazminata ödenmesi gerektiği tarihten itibaren işleyecek en yüksek faizle beraber davalılardan Sağlık Bakanlığı Tekirdağ İl Sağlık Müdürlüğü ve ...’dan müştereken ve müteselsilen tahsilini talep etmiştir. Birleşen İstanbul 9. Asliye Ticaret Mahkemesinin 2022/461 Esas sayılı dava dilekçesinde özetle; ek davanın İstanbul 3.
@@ -61,6 +65,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalılar ... vekilinin,
 
 ## İstanbul BAM 40. HD 2023/1388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964784300)
+
 ATK 2'nci İhtisas Kurulunun 26/9/2018 gün ve 8465 sayılı raporunda, davacı ...'in 11/4/2016 günü meydana gelen trafik kazasından kaynaklanan yaralanması, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri kapsamında maluliyetine neden olacak düzeyde araz bırakmadığından, maluliyet tayinine mahal olmadığı, iyileşme süresinin olay tarihinden itibaren 4 aya kadar uzayabileceği belirtilmiş, anılan Dairenin, davacının tedavi gördüğü hastanelerde düzenlenen raporlar, grafiler ve kurulda 15/11/2019 günü yapılan muayenesi sonucu düzenlenen 25/12/2019 gün ve 25765 sayılı raporunda ise, davacı ...'in 11/4/2016 günü geçirdiği trafik kazasına bağılı arızası sebebiyle Özürlülük Ölçücü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliğe göre tüm vücut engellilik oranının %7 olduğunu, iyileşme üresinin olay tarihinden itibaren 4 aya kadar uzayabileceği belirtilmiş; davacıda oluşan yaralanmanın farklı yönetmelik hükümlerine göre değerlendirilmesi suretiyle düzenlenen anılan raporlar arasında çelişki bulunmadığı sonucuna varılmıştır.
 Aktüerya uzmanı bilirkişi raporunda ise, davacının tıbbi iyileşme süresinin 4 ay, tüm vücut engellilik oranının %7 olduğu kabul edilerek, beklenen olası yaşam süresi TRH 210 Yaşam Tablosuna göre belirlenerek geçici iş göremezlik maddi zararının 4.709,84 TL, sürekli iş göremezlik maddi zararının 24.141,29 TL, davalı ... Sigorta AŞ'nin Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası kapsamındaki sorumluluğunun 3.850 TL olduğu, kök raporda ise, davacının ...
 
@@ -72,6 +78,8 @@ Hastanesinde yapılan humerus, radius, ve klavikula krıklarının redüksiyon v
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı ... vekili ile davalılar ... mirasçıların ..., ... ve ... vekili ve davalı ... Limited Şirketi vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/1384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951677600)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -90,6 +98,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar ..., ... ve ..
 
 ## İstanbul BAM 8. HD 2023/1378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939212700)
+
 Davadan önce müvekkiline usulüne uygun bir başvuru bulunmaması nedeniyle dava şartı yokluğundan davanın reddine karar verilmesi gerekirken, davanın kabulüne karar verilmesinin hatalı olduğu, hükme esas alınan İstanbul ATK 2.İhtisas Kurulu'nun 17/06/2019 tarihli raporunun düzenleme tarihi itibariyle Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik Kapsamında düzenlenmesi gerekirken bu husus dikkate almadan, Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmeliğe göre belirlenen raporun dikkate alınmasının hatalı olduğu, müvekkili kurumun geçici iş göremezlik tazminatından sorumluluğu bulunmamasına rağmen geçici iş göremezlik tazminatı ile ilgili müvekkili kuruma bu tazminatın yüklenmesinin hukuka aykırılık teşkil ettiği hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı ile geçici bakıcı gideri istemine ilişkindir. Davacı, geçici bakıcı gideri talep etmiş, mahkemece bu talep, somut delil ibraz edilmediği gerekçesiyle reddedilmiştir.
 Kaza tarihinde yürürlükte bulunan 6098 sayılı TBK'nın 54. maddesinde; zarara uğrayanın işlerini görememesi nedeniyle tutmak zorunda kaldığı yardımcı veya hasta bakıcı için ödemek zorunda kaldığı giderleri de zarardan sorumlu olan kişilerden isteyebileceği açıktır. Ne var ki; somut olayda hükme esas alınan Adli Tıp Kurumu 2. Adli Tıp İhtisas Kurulu tarafından düzenlenen 24/04/2019 günlü raporda; davacının meydana gelen kaza sonunda tüm vücut engellilik oranının %0 olduğu ve iyileşme süresinin 9 aya kadar uzayabileceği bildirilmiş ise de; davacının geçici iş göremez olduğu dönemde bakıcı yardımına ihtiyaç duyup duymadığı ve duyuluyor ise bunun sürenin ne olacağı belirtilmemiştir. Açıklanan hususta rapor alınması gereklidir. Mahkemece Adli Tıp Kurumu 2.
 
@@ -98,6 +108,8 @@ Adli Tıp İhtisas Kurulundan ek rapor temin edilerek davacının geçici iş g�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 10. Asliye Ticaret Mahkemesi'nin 17/02/2020 tarih ve 2017/462 Esas 2020/153 Karar sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/1350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981116200)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -113,6 +125,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2023/1306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948632200)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda:Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.Trafik kazasından kaynaklanan bedensel zararın hesaplanmasında zarar gören davacının gelirinin belirlenmesi, tazminatın doğru tespitinde önemli bir yer tutmaktadır. Özü itibarıyla varsayımlara dayanan gerçek zararın hesaplanmasında, en doğru sonuca ulaşılması için gerçeğe en yakın verilerin kullanılması esastır. Eldeki davada, dava dilekçesinde davacının büyük miktarlarda hurdaların alım-satımına aracılık ederek komisyon aldığını ve ailesinde başka çalışan bulunmadığını belirterek, davacının aylık gelir ve giderlerine ilişkin açıklamalara yer veren davacı vekili, hesap bilirkişisi raporuna karşı itirazları sunduğu dilekçede, davacının olası gelirinin İstanbul Ticaret Odası, Türk Metal Sendikası ve Birleşik Metal Sendikasından sorulmasını talep etmiş;
 Türk Metal Sendikası tarafından bahse konu mesleğin toplu iş sözleşmelerin geçerli olduğu işyerlerinde bulunmadığı, İstanbul Ticaret Odası tarafından alabileceği aylık ücretin işçi ile işveren arasındaki anlaşmaya bağlı olarak değişebileceği, Birleşik Metal İşçileri Sendikası tarafından ise işyerinin sendikanın örgütlü bulunduğu metal sektöründe olmadığı belirtilerek hesaplama yapılmadığı bildirilmiş; Sosyal Güvenlik Kurumundan getirtilen belgelerin incelenmesinde ise 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 4'üncü maddesinin "b" bendine tabi tescil kaydı bulunan ve isteğe bağlı sigorta statüsünde 2011/01 döneminden 2011/08 dönemine kadar prim ödediği anlaşılan davacının emekli aylığı almadığı, kurum kayıtlarında aylık kazancına rastlanmadığı bildirilmiş; hükme esas alınan aktüerya hesap uzmanı bilirkişi tarafından ise davacının gelirinin asgari ücret düzeyinde olduğu kabul edilerek, sürekli ve geçici iş göremezlik tazminatının hesaplandığı anlaşılmıştır.
 
@@ -126,6 +140,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:I-Davacı vekilinin yukar�
 
 ## İstanbul BAM 40. HD 2023/1303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948591900)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede:Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.Eldeki davada, Adli Tıp Kurumu (ATK) 2'nci Adli Tıp İhtisas Kurulunun 22/6/2020 gün ve 8075 sayılı raporunda, davacı ...'nin 20/11/2015 günü geçirdiği trafik kazasına bağlı gelişen yaralanması nedeniyle, Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporu Hakkında Yönetmelik hükümleri uyarınca tüm vücut engellilik oranının %0 olduğu, iyileşme süresinin kaza olay tarihinden itibaren 3 aya kadar uzayabileceği, iyileşme süresi içerisinde 1 ay başka birinin yardımına ihtiyaç duyabileceği belirtilmiş;
 ATK 2'nci Adli Tıp İhtisas Kurulunun 22/1/2021 gün ve 632 sayılı raporunda ise, davacı ...'nin 20/11/2015 günü geçirdiği trafik kazasına bağlı gelişen yaralanmasının, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerinden yararlanılarak ve mesleği bildirilmemekle "Grup 1" kabul olunarak %5, E Cetveline göre ise %3,3 meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme süresinin olay tarihinden itibaren 3 aya kadar uzayabileceği bildirilmiştir.Aktüerya hesap uzmanı bilirkişi raporunda ise, davacının maluliyeti nedeniyle zararının 59.999,23 TL, bakıcı gideri tazminatının ise 1.273,50 TL olduğu belirtilmiştir.6098 sayılı Türk Borçlar Kanunu'nun (TBK) 54'üncü maddesi kapsamında açılan davalarda, maddede öngörülen meslekte kayıp oranının belirlenmesinde yargısal uygulamalarda, kaza tarihi itibarıyla ayırım yapılarak, kaza tarihi;
 
@@ -137,6 +153,8 @@ Davacının meslekte kazanma gücü kaybı oranının belirlenmesi bakımından 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:I-Davacı ... vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İzmir BAM 11. HD 2023/1301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937005100)
 
 Dairemizin kaldırma kararı uyarınca ilk derce mahkemesince ATK 2. İhtisas Kurulu'ndan alınan 10.02.2021 tarihli raporda, davacının dava konusu trafik kazası nedeniyle %37,2 oranında sürekli iş göremezliğinin oluştuğu, iyileşme süresinin kaza tarihinden itibaren 6 ay olduğu tespit edilmiştir. İlk derece mahkemesince, kaza tarihinden sonraki süreç içerisinde gelişen bir durum bulunup bulunmadığı ve maluliyet oranının hangi tarihte gerçekleştiği hususlarında ek rapor alınmasına karar verildiği, ATK 2. İhtisas Kurulu'nun 25.10.2021 tarihli ek raporunda, davacı hakkında düzenlenmiş yeni herhangi bir tıbbi belge bulunmadığı, maluliyete etki edecek yeni bir durumun oluşmadığı, davacının maluliyet başlangıcının iyileşme süresinin bitiminden itibaren 6 ay olarak belirlendiği, buna göre maluliyet başlangıcının kaza tarihinden itibaren 6 ay sonrası olan 29.03.2007 tarihi olarak kabul edilmesi gerektiği bildirilmiştir.
 Davacı vekili ATK raporuna karşı itirazlarını içerir 09.12.2021 tarihli dilekçesinde müvekkilinin ATK raporunun düzenlenmesi aşamasında Dokuz Eylül Üniversitesi Tıp Fakültesi Hastanesi Ortopedi Servisinde ameliyat olduğunu, böylece ATK raporunda belirtilen yeni bir tıbbi belge koşulunun gerçekleştiğini belirterek yeniden rapor alınmasını talep etmiştir.

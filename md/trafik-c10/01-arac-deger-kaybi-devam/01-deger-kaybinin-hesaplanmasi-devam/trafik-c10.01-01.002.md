@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 3. HD 2024/2672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083961900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile; 13.153,00-TL değer kaybı tazminatının sigorta şirketi yönünden 07/01/2021 tarihinden itibaren, diğer davalılar ... ve ... yönünden ise kaza tarihinden itibaren işleyecek yasal faizi ile birlikte müşterek ve müteselsilen tahsili ile davacıya verilmesine, 1.400,00 TL araç mahrumiyeti tazminatının 100,00-TL’sine kaza tarihinden itibaren, bakiye kısmına ise ıslah tarihi olan 04/04/2022 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ...’dan müşterek ve müteselsilen tahsili ile davacıya verilmesine karar verildiği görüldü.
 
 …
@@ -42,6 +44,8 @@ Hükme esas alınan bilirkişi raporunda bilirkişinin, başvuruna ait aracın d
 
 ## İstanbul BAM 40. HD 2024/1893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140192000)
+
 Dava, trafik kazası nedeniyle değer kaybı tazminatı istemine ilişkindir.
 
 Mahkemece kusur ve değer kaybı tazminatı yönünden bilirkişiden 06/05/2019 tarihli rapor alınmış, davalı sürücü ...'ın meydana gelen kazada %100 oranında kusurlu olduğu belirtilmiş, davalının arkadan çarpması ile olan zincirleme kazada, ikinci kaza nedeniyle değer kaybının 10.000 TL olduğu, davalının sürücüsü olduğu aracın zorunlu trafik sigortacısına karşı değer kaybı yönünden davacının başvurusu sonucu 15.000 TL değer kaybı tazminatına hükmedildiğinden, bu davada davacının davalı sürücüden talep edebileceği ilave tazminat olmadığı belirtilmiş, Mahkemece Sigorta Hakem Heyeti dosyasında alınan rapor ile bu rapor arasında çelişki olduğundan dosyanın İTÜ öğretim üyelerinden oluşan üçlü bilirkişi heyetine gönderilmesine karar verilmiş ve İTÜ trafik kürsüsü bilirkişi heyetinin 16/10/2020 tarihli raporunda meydana gelen zincirleme trafik kazasında; davaya konu edilen değer kaybı ile ilgili olarak ikinci çarpışmada ... plakalı araç sürücüsü davalı ...'ın %100 oranında kusuru olduğu, ... plakalı araç sürücüsü dava dışı sürücünün kusurunun olmadığı, ... plakalı araçta kaza nedeniyle 21.950,78 TL değer kaybı olduğu belirtilmiş, ancak raporun içeriğinde; trafik kazasında hasar gören...
@@ -55,6 +59,8 @@ Bu durumda Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen kar
 B-Davalı ... vekilinin istinaf başvurusunun kabulü ile,Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İzmir BAM 20. HD 2024/1798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106639300)
 
 Davacı vekili dava dilekçesinde özetle; 20.07.2020 tarihinde ...’e ait ve kendi sevk ve idaresindeki ... plakalı minibüs aracın müvekkili ...’e ait ve park halindeki ... yabancı plakalı araç çarpması neticesinde, maddi hasarlı trafik kazası meydana geldiğini, kazanın Tekirdağ’da minibüscülük yapan sigortalı aracın yolcu almak amacıyla sağa manevra yaptığı sırada dikkatsizliği ve kontrolsüzlüğü nedeniyle kendi aracının sağ kısmı ile park haline bulunan müvekkilinin aracın sağ kısmını baştan sona sürtmesi şeklinde gerçekleştiğini, kazada ... plakalı aracın tam ve asli kusurlu olduğunu, kazanın, kaza tarihinde davalı sigortalı şirketine ZMMS sigortalı aracın sürücüsünün kusuru ile gerçekleştiğinden davalı ... şirketinin sorumlu olduğunu, KTK’nun 84/1-Lve 84/1-L maddelerinin asli kusurlu hallerden olduğunu, dava şartlarının yerine getirildiğini, müvekkiline ait ve Almanya trafiğine kayıtlı aracın kaza sonrası tamir masrafının Almanya’daki ...
 
@@ -133,6 +139,8 @@ Karayolları Trafik Kanunu’nun 90’ıncı maddesinde yer alan trafik sigortas
 
 ## Ankara BAM 26. HD 2024/1450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096785300)
+
 Davacı vekili, 16.01.2021 tarihinde davalıların sürücüsü işleteni ve zorunlu mali mesuliyet sigortacı olduğu ... plakalı aracın geri manevra yaptığı sırada arkası ile davacıya ait ... plakalı araca çarpması ile davacının aracında 13.088,90 TL’lik hasar meydana geldiğini, davalı sigorta şirketine 23.03.2021 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla kısmi dava olarak şimdilik 500 TL değer kaybının 31.03.2021 temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... Sigorta AŞ vekili, dava konusu kazaya karışan ... plakalı aracın davalı şirket nezdinde 26.09.2020-26.09.2021 vadeli Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet (Trafik) Poliçesi ile sigortalı olduğunu, davacının araç hasarına yönelik davacıya ait ... plakalı aracın kasko sigortacısı olan ...
@@ -162,6 +170,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile; ilk derece mahkemesi karar�
 
 ## İstanbul BAM 8. HD 2024/1415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065310500)
+
 Dava, trafik kazasından kaynaklanan araç değer kaybı istemine ilişkindir.
 
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle; somut olaya konu kaza maddi hasarlı olmakla 2 yıllık dava zaman aşımı süresi içinde açılmış olmasına; dava dilekçesi içeriği, bedel artırım dilekçesi ve tüm dosya kapsamından eldeki davanın belirsiz alacak davası olarak açıldığı anlaşılmakla artırılan dava bölümünün ıslah zaman aşımına uğramayacak olmasına; dosya kapsamında alınan ve hükme dayanak yapılan 28.08.2020 tarihli bilirkişi raporunda Karayolları Motorlu Araçlar ZMM Sigortası Genel Şartları Tebliği ekindeki tablo kullanılmak ve bundan ayrı Yargıtay'ın yerleşik içtihatlarına göre olmak üzere iki alternatifli değer kaybı hesaplaması yapılmış olup, yerel mahkemece iş bu rapordaki; aracın markası, modeli, kilometresi, daha önce hasar görmemiş olması, somut olaya konu kaza nedeniyle hasar gören parçaları nazara alınarak ve Yargıtay içtihatlarına göre aracın kazadan önceki 2. el değeri ile kazadan sonraki rayiç değeri arasındaki farka göre belirlenen seçeneğe göre ve kusur durumu nazar alınarak karar verilmesinde bir isabetsizlik bulunmamasına; iş bu raporun taraf ve yargı denetimine açık, anlaşılır ve hükme esas alınmaya
@@ -170,6 +180,8 @@ elverişli olmasına; dosya kapsamında alınan 18.09.2019 tarihli diğer bilirk
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalılar ... ve ... vekili ile davalı sigorta şirketi vekili tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü gereğince AYRI AYRI ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/1412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094552600)
 
 Davacı vekili, 21.03.2021 tarihinde ...'ın idaresindeki ... plakalı aracın davacıya ait park halindeki ... plakalı araca çarpması nedeniyle davacı aracının hasar gördüğünü, kazanın meydana gelmesinde davalı araç sürücüsünün tam kusurlu olduğunu, kaza nedeniyle ... plakalı araçta değer kaybı oluştuğunu, aracın onarımının 14 gün sürdüğünü belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla, 150,00 TL değer kaybının olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile 350,00 TL araçtan mahrum kalma zararının olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ... 'dan tahsiline karar verilmesini talep etmiş, yargılama sırasında değer kaybı talebini 525,00 TL, mahrumiyet zarar talebini 2.100,00 TL olarak ıslah etmiştir.
 
@@ -211,6 +223,8 @@ Dava, trafik kazasından kaynaklanan değer kaybı ve araç mahrumiyet bedeli is
 Dosyaya ibraz edilen denetime elverişli ve hükme esas almaya yeterli bilirkişi heyetince hazırlanan raporda davacıya ait .... plakalı aracın tramer hasar kayıtlarında yapılan incelemeye göre daha önceye dayalı herhangi bir hasar kaydının bulunmadığı ve meydana gelen kazadan dolayı gerçek piyasa koşulları değerlendirilmek suretiyle değer kaybının 12.000,00 TL olduğu, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları ekinde yer alan değer kaybı hesaplama kriterlerine göre 11.913,18 TL olacağı, davalı şirkete ait aracın sigortalısı tarafından davacıya 6.758,28 TL değer kaybı ödemesi yapıldığı, davacının araç mahrumiyet bedelinin 1.250,00 TL olduğu anlaşılmaktadır.
 
 ## Adana BAM 6. HD 2024/1266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072986200)
 
 DAVACI VEKİLİ DAVA DİLEKÇESİNDE ÖZETLE: Müvekkili şirkete ait ... plakalı ... marka 2014 model aracın 21/01/2019 tarihinde arıza lambasının yanması nedeniyle davalı şirkete bırakıldığını, davalı şirket çalışanları tarafından araç test edilirken kaza yapıldığını, tek taraflı kazada kusurun davalı şirkete ait olduğunu, 24/01/2019 tarihli ihtarname ile araç değişiminin yapılması veya araç bedelinin ödenmesinin talep edildiğini, ancak taleplerinin kabul görmediğini, .... Asliye Ticaret Mahkemesi'nin ...
 

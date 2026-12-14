@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195284400)
+
 Davacılar vekili dava dilekçesinde özetle; 13.02.2022 tarihinde davacı ... idaresindeki ... plakalı araç ile davalı sigorta şirketine genişletilmiş kasko sigorta poliçesi ile sigortalı dava dışı sürücü ... idaresindeki ... plakalı aracın karıştığını kaza neticesinde davacı ... ve araçta bulunan ... ve ...'ün yaralandığını, olay nedeniyle ...'ün iş görmezlik zararına uğradığını, kusurun karşı tarafta olduğunu, davalı aracının zorunlu trafik sigortası kapsamında dava dışı
 
 ...
@@ -61,6 +63,8 @@ Sigorta A.Ş. tarafından davacıya ödenen 65.000,00 TL'nin ise değer kaybı z
 1-.... Asliye Ticaret Mahkemesi'nin 18/06/2025 tarih,... Esas ...Karar sayılı kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195845300)
 
 Davacı vekili dava dilekçesinde özetle; 13.06.2018 tarihinde, davacı ...’in yolcu olarak bulunduğu dava dışı sürücü ...'in sevk ve idaresindeki, zorunlu mali sorumluluk sigorta poliçesi bulunmayan ... plaka sayılı motosiklet ile dava dışı sürücü ... sevk ve idaresindeki, davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ... plaka sayılı kamyonetin çarpışması neticesinde davacının ağır şekilde yaralanarak geçici ve kalıcı işgöremezliğe maruz kaldığını belirterek HMK'nın 107/2.
 
@@ -104,6 +108,8 @@ Dava konusu kazaya karışan .. plakalı araç için davalı sigorta şirketi ta
 
 ## İstanbul BAM 8. HD 2026/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189794000)
+
 …
 
 ...06/06/2023 tarihli bilirkişi raporunda; Sürücü ..., 2918 Sayılı KTK'nunMadde:57/a ve c- 2 bendlerinde belirtilen kuralları ihlal ettiği ve kazanın oluşumunda e 100 (yüzde yüz) oranında kusurlu olduğu, davalı ... Sigorta A.Ş.'nin Kazadan dolayı ... plakalı araçta meydana gelen zarardan KTK md. 85 gereğince, ... kapsamında sigortacısı olması sebebiyle sürücünün kusuru oranında (poliçe teminat limitleriyle) müştereken ve müteselsilen sorumlu olduğu, sürücüsü ...'in ... yönetimindeki ... plakalı aracın darbesine maruz kaldığı olayda herhangi bir kusurunun olmadığı, KUSURSUZ olduğu; Dava konusu kaza nedeniyle ... plakalı araçta kaza tarihi itibarıyla 118.789,60 TL'lik değer kaybı meydana geldiği, rapor edilmiştir. Hazırlanan rapora karşı hiçbir itirazın yapılmadığı ve raporun usul ve yasaya uygun olduğu, Mahkememiz denetimine elverişli rapor kapsamında davanın kabulüne karar vermek gerekmiştir.Davacı yan açılan davada avans faizi talep etmiştir.
@@ -115,6 +121,8 @@ Mahkememizce Yargıtay 6.Hukuk Dairesinin yerleşik uygulamaları kapsamında h�
 1/Davalı sigorta şirketi vekili ve davalı ... vekili tarafından yapılan istinaf başvurularının yukarıda açıklanan nedenlerle ayrı ayrı KABULÜ ile, İstanbul 4. Asliye Ticaret Mahkemesi'nin 07/07/2023 tarih ve 2022/498 Esas - 2023/566 Karar sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195231700)
 
 Davacılar vekili dava dilekçesinde özetle; 01.09.2015 tarihinde, davalı ... adına kayıtlı, davalı ... idaresindeki, davalı ...
 
@@ -152,6 +160,8 @@ davacıya değer kaybına yönelik ödeme yapmayarak aleyhine dava açılmasına
 
 ## Adana BAM 3. HD 2026/80 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187031700)
+
 Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; ... plakalı aracın, sigortalı şirket tarafından tanzim edilen, 17.01.2014-02.04.2014 vadeli ... poliçe no’lu zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olduğunu, ancak dava konusu somut olayda sigortalı araç sürücüsünün kusurunun kanıtlanması gerektiğini, bu nedenle Adli Tıp Kurumundan rapor alınması gerektiğini, kazanın yolcu taşıması sırasında meydana geldiğinden cihetle, davacının zararının öncelikle Zorunlu Karayolu Taşımacılık Sigortasından karşılanması gerektiğini savunarak davanın reddini talep etmiştir.
 
 …
@@ -163,6 +173,8 @@ Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; ... plakalı ar
 Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları 14 Mayıs 2015 gün 29355 sayılı Resmi Gazete'de yayınlanarak 01 Haziran 2015 tarihinde yürürlüğe girmiştir. Genel şartlar ile yapılan değişiklerin uygulanma zamanı; Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının "A.1. Amaç" başlıklı maddesinin; 2.fıkrasının son cümlesinde; "Bu Genel Şartlar ekleriyle bir bütündür. Bu Genel Şartlar ve sigorta teminat limitleri kaza tarihi itibariyle uygulamaya esas alınır,"düzenlemesi 2.2.2016 tarihindeki değişiklik ile "Bu Genel Şartlar" kaza tarihi itibariyle uygulanır ibaresi çıkarılıp sadece "sigorta teminat limitleri kaza tarihi itibariyle uygulamaya esas alınır" olarak değiştirilmiştir.
 
 ## Sakarya BAM 3. HD 2026/58 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190312200)
 
 Davalı Sompo Sigorta vekili cevap dilekçesinde; davacı tarafından dava konusu kazaya ilişkin müvekkili şirkete başvurulmuş olmakla birlikte dilekçede belirtilen belgelerden maluliyet raporu sunulmadığını, müvekkili şirkete yapılan başvurunun geçerli olmadığını, eksik evraklar tamamlanmaksızın, başvurunun sonucu beklenmeksizin dava açıldığını, bu durum dava şartı eksikliği olup, sonradan giderilmesinin mümkün olmadığını, bu nedenle davanın reddine, destekten yoksun kalma ve sürekli sakatlık hallerinde tazminat hesaplamasında TRH2010 tablosu kullanılması, %1,8 teknik faiz uygulanması ve hesaplamanın aktüeryal yöntemlerle yapılması gerektiğini, kaza ile sakatlık arasındaki illiyet bağının ve davacıların maluliyet oranının erişkinler için engellilik değerlendirmesi hakkında yönetmelik uyarınca tespiti bakımından dosyanın ATK'ya gönderilmesini, huzurdaki davanın kaza tarihi itibariyle 01.06.2015 tarihinde yürürlüğe giren zorunlu mali sorumluluk genel şartlarına tabi olduğunu, yapılması gereken mütefarik kusur indirimi var ise yapılmasını talep ettiğini, tazminat hesaplaması yapılacaksa da bu hesaplamanın genel şartlarda belirlenen usul ve esaslara uygun olarak yapılmasını, gelirin
 asgari ücret üzerinden hesap edilmesini, ilgili mevzuat kapsamında SGK tarafından karşılanması gereken giderlerden müvekkilinin her hangi bir sorumluluğu bulunmadığını, ceza dosyasında uzlaşma varsa, davanın hiçbir araştırmaya gerek kalmadan reddinin gerektiğini, davacı tarafın aracında meydana gelen değer kaybı miktarının hesabında trafik sigortası genel şartlarında yer alan hesaplama yönteminin esas alınması gerektiğini, müvekkili şirketin usulüne uygun bir başvuru olmadığından temerrüte düşmediğini, faiz başlangıç tarihinin ancak dava tarihi olabileceğini beyanla, davanın esastan ve usulden reddine karar verilmesini talep etmiştir.

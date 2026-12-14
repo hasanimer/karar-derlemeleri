@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2025/193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129776700)
+
 2015/1071 (E)] sayılı asıl davasında, davacı ... lehine hükmolunan maddi tazminat hükmünün incelenmesinde: Eldeki İstanbul Anadolu 2'nci Asliye Ticaret Mahkemesinin 2021/641 (E) \[eski esas no. 2015/1071 (E)] sayılı asıl davanın, 17/1/2006 günü meydana gelen ve 5237 sayılı TCK'nin 85inci maddesinin 1'inci fıkrasına uyan taksirle bir kişinin ölümüne neden olma suçunu oluşturan olay için öngörülen cezanın üst sınırına göre, olay tarihinde yürürlükte bulunan aynı Kanunun 66/1-d maddesinde öngörülen ve 2918 sayılı Karayolları Trafik Kanunu'nun 109'uncu maddesinin 2'nci fıkrası aracılığıyla uygulanması gereken 15 yıllık zamanaşımı içinde 23/11/2015 günü açıldığının anlaşılması karşısında davalı vekilinin dilekçesinde ileri sürdüğü zamanaşımına ilişkin istinaf nedenleri yerinde görülmemiş; İstanbul Anadolu 2'nci Asliye Ticaret Mahkemesinin 2021/641 (E) \[eski esas no.
 
 2015/1071 (E)] sayılı davasında, davacı ...'ın destekten yoksun kalmaktan kaynaklanan zararının, ölen desteğin gelirinin asgari ücret düzeyinde olduğu kabul edilerek, adı geçen davacı ile ölen desteğin olası yaşam süresi bakımından TRH 2010 Yaşam Tablosu esas alınarak, işleyecek (bilinmeyen) devre bakımından her yıl için gelirin %10 artırılıp %10 iskonto edilmesi esasına dayanan progressive rant yöntemi kullanılarak ve desteğin gelirinden kendisi için 2 pay, eşi davacı ... için 2 pay, annesi ... için 1, kızı ... için 22 yaşını dolduruncaya kadar 1 pay, her bir oğlu için 18 yaşını tamamlayıncaya kadar ayrı ayrı 1 pay ayıracağı kabul edilerek, Kanuna ve Yargıtay'ın süreklilik gösterilen kararlarına uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan aktüerya uzmanı bilirkişinin raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı; nüfus kaydı içeriğine göre 1/8/1969 doğumlu olup hükme esas alınan bilirkişi raporunu düzenlendiği tarih itibarıyla 52 yaşını bitiren ve 7 çocuğu olduğu anlaşılan davacı ... lehine hükmolunan tazminattan evlenme
@@ -32,6 +34,8 @@ olasılığı indirimi yapılmamasının doğru olduğu sonucuna varılmıştır
 KARAR:Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... Sigorta Şirketi vekilinin,İstanbul Anadolu 2'nci Asliye Ticaret Mahkemesinin 2021/641 (E) \[eski esas no. 2015/1071 (E)] sayılı asıl davasında davacılar ... ve ... lehine hükmolunan maddi tazminat hükümleri ile birleşen İstanbul 9'uncu Asliye Ticaret Mahkemesinin 2022/34 (E) sayılı davasında, davacı ... lehine hükmolunan maddi tazminat hükmüne yönelik istinaf dilekçesinin HMK'nin 352/1-b maddesi uyarınca reddine, 2-Davalı ... Sigorta Şirketi vekilinin, İstanbul Anadolu 2'nci Asliye Ticaret Mahkemesinin 2021/641 (E) \[eski esas no. 2015/1071 (E)] sayılı asıl davasında, davacı ... lehine hükmolunan maddi tazminat hükmün yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 40. HD 2025/186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129625800)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -112,6 +116,8 @@ Davalılar ıslah edilen tutarın zaman aşına uğradığını ileri sürmüşl
 
 ## İstanbul BAM 8. HD 2024/1993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096783200)
+
 …
 
 -Davacı ... için 7.477,10.-TL, -Davacı ... için 4.089,20.-TL ve Davacı ... için 2.337,40.-TL olmak üzere toplam 45.109,00.-TL sinden sorumlu olmak kaydı ile; davalılar ... ve ... Sanayi ve Ticaret Ltd. Şti. Den kaza tarihi olan 26/05/2016 tarihinden, davalı ... Hesabından temerrüt tarihi olan 26/01/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile adı geçen davacılara verilmesine karar verilmiştir. Karara karşı davacılar vekili ve davalı ... Sanayi ve Ticaret Limited Şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur. Davalı ...
@@ -128,6 +134,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yuka
 
 ## İstanbul BAM 40. HD 2024/1975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120093000)
+
 Sigorta AŞ'den, çekici bedeli 177,00 TL ile araç kiralama bedeli 430,00 TL toplamı 607,00 TL'ye tekabül eden 183,75 Euro tazminatın ise davalı ...'den tahsiline hükmeden ilk derece mahkemesinin, hükmünü verdiği 2023 yılı için HMK'nin 341'inci maddesinin, 2'nci fıkrasında öngörülen istinaf başvuru sınırının, aynı Kanunun ek 1/1-2'nci maddesi uyarınca her takvim yılı başından geçerli olmak üzere yeniden değerleme oranında artırılması suretiyle hesaplandığında 17.830 TL olması, böylece davacı ... lehine hükmolunan her bir maddi tazminat hükmünün kesin nitelikte olduğunun anlaşılması karşısında, davalı ... Sigorta AŞ vekili ile davalı ... vekilinin, incelenmesine yasal olanak bulunmayan ilk derece mahkemesinin davacı ... lehine hükmolunan maddi tazminat hükümlerine yönelik istinaf dilekçelerinin HMK'nin 341'inci maddesinin 2'nci fıkrası aracılığıyla aynı Kanun'un 352/1-b maddesi uyarınca reddine karar verilmesi gerekmiştir. Davacı ... vekilinin istinaf başvurusu üzerine adı geçen davacı tarafından açılan maddi tazminat davasında verilen hükümler ile davacı ... vekili ile davalılar ...
 Sigorta AŞ ve ... vekillerinin istinaf başvurusu üzerine de davacı ... tarafından açılan maddi tazminat davasında verilen hükmün incelenmesine gelince: Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir. Davalı işleten ...'e ait ... plakalı otomobilin ZMSS poliçesini düzenleyen davalı sigorta şirketine karşı açılan ve sigorta hukukuna dayanan davanın asliye ticaret mahkemesinde görülerek sonuçlandırılmasında isabetsizlik görülmemiş; 9/8/2014 günü meydana gelen trafik kazasından kaynaklanan maddi tazminat davasının 2918 sayılı KTK'nin 109'uncu maddesinin 1'inci fıkrasında öngörülen 2 yıllık zamanaşımı içinde 9/8/2016 günü açıldığı anlaşılmış; davalı ... Sigorta AŞ aleyhine ikame araç bedelinden kaynaklanan tazminat hükmolunmadığından, adı geçen davalı sigorta şirketi vekilinin bu konuya yönelen istinaf nedeni yerinde görülmemiştir.
 
@@ -136,6 +144,8 @@ Sigorta AŞ ve ... vekillerinin istinaf başvurusu üzerine de davacı ... taraf
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... Sigorta AŞ vekili ile davalı ... vekilinin, yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin, davacı ... lehine hükmolunan maddi tazminat hükümlerine yönelik istinaf dilekçesinin HMK'nin 341'inci maddesinin 2'nci fıkrası aracılığıyla aynı Kanun'un 352/1-b maddesi uyarınca reddine, II-Davacı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## Sakarya BAM 3. HD 2024/1971 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087960200)
 
 Davalı Quick Sigorta Anonim Şirketi vekili cevap dilekçesinde; kazaya karışan ... plakalı aracın davalı sigorta şirketi tarafından 19.11.2020/2021 tarihlerini kapsayan ... numaralı Karayolları Mali Sorumluluk Sigortası ile sigortalanmış olduğunu, davalı sigorta şirketinin sorumluluğunun iş bu sigortalı araç sürücüsünün kusuru oranında poliçe limitleri ile sınırlı olduğunu, başvurana ait aracın kaskosu bulunup bulunmadığı, kaskosu var ise zararın kasko şirketi tarafından karşılanıp karşılanmadığının araştırılması gerektiğini, yedek parça ve işçilik bedellerine iskonto uygulanması gerektiğini, davalı şirketin sorumluluğunun kaza tarihi itibari ile benzer hasarlardaki onarım uygulamasına göre, eş değer veya ömrünü tamamlamış araçlar mevzuatı kapsamında ki parça bedelleri ile sınırlı olduğunu, davalı şirketin KDV'den sorumlu olmadığını, trafik sigortası genel şartları (yeni) ekinde yer alan kriterlere göre hesaplama yapılması gerektiğini, avans faizinin reddine karar verilmesi gerektiğini, iddia ve talep edilen hasar onarım bedelinin incelenmesi için konusunda uzman bir bilirkişiden rapor alınmasına, 01.04.2020 tarihinde yürürlüğe giren genel şartlarda yapılan değişikliğe göre eksist
 sisteminden eksper ataması yapılmadan, yapılan başvurunun eksik evrak sayılması sebebi ile davanın usulden reddine karar verilmesini talep etmiştir.
@@ -147,6 +157,8 @@ Dış dünyada ve hukuk meydana gelen bir fiil bazen, hem tazminat sorumluluğun
 Bu konuda şu önemli hususun üzerinde ayrıca durulması gerekmektedir.2918 sayılı KTK'nın 109. maddesinin 2. fıkrasında belirtilen, ceza kanununda öngörülen daha uzun zamanaşımı süresinin, tazminat talebi ile açılacak davalar için de geçerli olabilmesinin, sadece fiilin Ceza Kanununa göre cezayı gerektiren bir fiil olmasının yeterli olması koşuluna bağlanmış bulunmasıdır. Buna göre, ceza zamanaşımının uygulanabilmesi için sadece fiilin cezayı gerektiren bir eylem olmasını yeterli görmekte; bunun dışında, ayrıca eylemi gerçekleştiren fail hakkında soruşturma yapılmasını, ceza davası açılmasını ya da mahkumiyet kararıyla sonuçlanmış bir kovuşturma dosyasının varlığı aranmamaktadır.
 
 ## İstanbul BAM 40. HD 2024/1791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120078300)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
@@ -161,6 +173,8 @@ Manevi tazminat takdir edilirken, tarafların sosyal ve ekonomik durumları ile 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalılar ... ve ... Sanayi ve Ticaret Limited Şirketi vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 12. HD 2024/1466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073759300)
 
 Bunun dışında müteakip taşıyan hanesi boş bırakılmış, dava dışı sigortalı üst taşıyıcı ... firması hamule senedinde yer almamıştır. Diğer taraftan davacı ... şirketinin sigortalısının üst taşıyan sıfatına sahip olduğu, davalı ...A.Ş.'nin alt, diğer davalı ...Ltd. Şti'nin ise fiili taşıyan olduğu dikkate alındığında davacı ... şirketinin dava dışı sigortalısı ... firmasının kendi akidi konumunda olan davalı ...A.Ş.'ye açtığı bu davada davalı ...A.Ş.'nin pasif husumet ehliyetine sahiptir. Bu nedenle mahkemece davanın davalı ...A.Ş. yönünden pasif husumet yokluğu nedeniyle reddine karar verilmesi doğru olmamıştır. Dava konusu emtiaların trafik kazası sonucu zarara uğrayarak alıcılarına teslim edilememiş olması nedeni ile maddede yer alan "Bilerek kötü hareket" veya bu yönde kusurlu sayılabilecek bir durum mevcut olmadığından davanın CMR'nin 32.maddesi gereğince 1 yıllık zamanaşımı süresi içinde açılmış olması gerekmektedir.
 Yine maddede, yazılı talepte bulunulması durumunda taşımacının bunu yazılı bildiri ile geri çevirip ona ilişkin belgeleri de iade edinceye kadar zaman aşımını erteleyeceği, talebin alındığını, cevap verildiğini ve belgelerin gönderildiğini ispat yükünün ileri süren tarafa ait olacağı öngörülmüştür. Diğer taraftan CMRnin 39/4 maddesi uyarınca taşımacılar arasındaki davalarda zamanaşımının ya bu anlaşma gereğince ödenmesi gereken tazminatın miktarını tayin eden son mahkeme kararı tarihinden yahut da böyle bir karar yoksa, ödeme tarihinden itibaren başlayacağı düzenlenmiştir. Davacı ... şirketi tarafından dava konusu icra takibi, sigortalısı üst taşıyan ... firmasına halefiyeten başlatılmıştır. Somut olayda, davalılarca kendilerine davacı ... şirketi veya sigortalı tarafından yapılan başvuru bulunmadığını, bu nedenle davanın zamanaşımı süresi içerisinde açılmadığını ileri sürmüşlerdir.Buna karşılık davacı ... şirketi tarafından davalı ...Ltd. Şti'ne 22/08/2012 tarihinde rücu belgesi e-posta yoluyla gönderilmiş, bahse konu e-postanın karşı tarafça okunduğuna dair rapor ibraz edilmiştir.

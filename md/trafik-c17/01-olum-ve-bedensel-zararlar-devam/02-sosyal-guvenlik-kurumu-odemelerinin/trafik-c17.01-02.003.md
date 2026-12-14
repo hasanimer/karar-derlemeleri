@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2021/1612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704711100)
+
 Dava, trafik kazası sonucu yaralanma nedeniyle tedavi giderlerinin tahsili istemine ilişkindir.
 
 …
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 21. HD 2020/2267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/584921200)
+
 Davacı vekili; davacıya bağlanan sürekli iş göremezlik gelirinden ancak iş kazasındaki kendi kusurunun (%50'nin) yarısına tekabül eden %25'i oranında indirim yapabileceğini beyanla, Kurum işleminin iptali ile davacıya bağlanan sürekli iş göremezlik gelirinin bağlanma tarihinden itibaren yeniden hesaplanarak eksik bağlanan kısmının bağlanma tarihinden itibaren işleyecek faizi ile davacıya ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -55,6 +59,8 @@ G)Sonuç :Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı 
 
 ## Yargıtay 17. HD 2020/1375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605372200)
+
 Mahkemece, iddia, savunma ve toplanan delillere göre, ana dosyada davalı ...Ş aleyhine açılan davanın konusunun kalmaması nedeni ile esas hakkında hüküm verilmesine yer olmadığına, birleşen dosyadaki davanın kabulü ile davacı ... için 74.882,51 TL, davacı ... ... için 18.422,06 TL, davacı ... için 22.642,45 TL ve davacı ... için 16.217,92 TL’nin birleşen dava tarihi olan 19/6/2014 tarihinden itibaren uygulanacak yasal faizi ile birlikte birleşen dosya davalısından alınarak davacılara verilmesine karar verilmiş; hüküm, birleştirilen dosyada davalı ...vekili tarafından temyiz edilmiştir.
 
 …
@@ -64,6 +70,8 @@ Dava dışı SGK tarafından karşı araç sürücü ... ..., trafik sigortacıs
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle birleştirilen dosyada davalı ...Ş vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle birleştirilen dosyada davalı ...Ş vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/12308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578812200)
 
 Davalılar vekilleri, davanın reddini savunmuştur.
 
@@ -82,5 +90,7 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayan
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar vekilinin temyiz dilekçesinin feragat nedeniyle REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalı ... Sigorta A.Ş. vekili, davalı ...Ş. vekili ve davalı ... vekilinin sair temyiz itirazlarının reddine; hükmün, (3) nolu bentte açıklanan nedenlerle, tüm davalılar yararına ve (4) nolu bentte açıklanan nedenlerle, davalı ...Ş. ve davalı ... yararına BOZULMASINA ve 2.037 …
 
 ## Yargıtay 17. HD 2019/2981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484886500)
 
 Denetime olanak sağlamak bakımından; 31.10.2011 tarihinde meydana gelen trafik kazası neticesinde ...’in mirasçıları olan davacı ... ve ...’e, SGK tarafından yapılan ödemenin niteliği ve ödemenin zarar sorumlularına rücu imkanı bulunup bulunmadığı, rücu imkanı varsa rücu davası açılıp açılmadığı sorularak hasıl olacak cevabi yazının dosya içerisine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 14/03/2019 tarihinde oybirliğiyle karar verildi.

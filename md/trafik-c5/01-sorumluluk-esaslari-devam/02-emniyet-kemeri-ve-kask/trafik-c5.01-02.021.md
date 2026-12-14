@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/2123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099215500)
+
 TTK'nın 1472. maddesi uyarınca sigortacı, sigorta bedelini ödedikten sonra hukuken sigorta ettiren yerine geçer ve dava, tazmin ettiği bedel nisbetinde sigortacıya intikal eder. Bu şekilde sigortalısının haklarına halef olan sigorta şirketinin, ödediği tazminat miktarınca hukuken sigortalı yerine geçerek açtığı rücû davası, aslında bir tazminat davası olup, bu niteliği itibariyle aynı zamanda şahsî nitelikte bir eda davasıdır. Burada sigortacı, sigorta ettiren yerine geçtiği için sigortalı hangi mahkemede dava açabilecek ise sigortacının da aynı mahkemede dava açması gerekir. Sigorta rücu davalarında zamanaşımı, halefiyet ilkesi gereğince sigorta ettirenin zarar veren aleyhine açacağı davanın zamanaşımı süresine tabi olup, aynı tarihte başlar.
 Bu açıklamalardan sonra somut olaya dönüldüğünde, davacı sigorta şirketi nezdinde kasko sigortalı bulunan ... plaka sayılı aracın, ... plaka sayılı karşı aracın sebebiyet verdiği ileri sürülen çift taraflı trafik kazasında hasarlandığı, kazanın 08/07/2021 tarihinde meydana geldiği, davacı sigortacı tarafından sigortalı araçta meydana gelen hasar bedelinin kasko sigorta poliçesi kapsamında, aracın onarımının gerçekleştirildiği ileri sürülen ... Otomobilcilik San. Tic.A.Ş'ye ödendiği, kazaya karıştığı belirtilen ... plaka sayılı aracın ... Kiralama Şirketi adına kayıtlı olması nedeniyle, davacı sigortacı tarafından yapılan ödemenin rücuan tahsili amacıyla ... Kiralama Şirketi aleyhine İstanbul ... İcra Dairesi'nin ... Esas sayılı dosyası ile 28/01/2022 tarihinde icra takibi başlatıldığı; icra takibine ... Kiralama Şirketi tarafından 02/02/2022 tarihinde yapılan itiraz üzerine takibin durduğu ve davacı tarafça 08/08/2023 tarihinde itirazın iptali talebiyle görülmekte olan davanın açıldığı, yargılama sırasında az yukarıda açıklandığı üzere davanın ıslah yolu ile rücuan tazminat istemine dönüştürüldüğü ve iradi taraf değişikliği ile de davanın ...
 Şirketi'ne yöneltildiği, iradi taraf değişikliği yoluyla davanın yöneltildiği ... şirketi tarafından süresinde sunulan cevap dilekçesiyle zamanaşımı definde bulunulduğu anlaşılmaktadır.
@@ -31,6 +33,8 @@ Bu açıklamalardan sonra somut olaya dönüldüğünde, davacı sigorta şirket
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 5. Asliye Ticaret Mahkemesi'nin 19/03/2024 tarih ve 2023/530 Esas 2024/225 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2024/2000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099232300)
 
 Dava; trafik kazası neticesinde meydana gelen bedensel zarara dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkin olup; istinaf eden taraf vekillerinin istinaf yasa yoluna başvuru dilekçelerinde açıkça ileri sürülen sebeplerle sınırlı olarak yapılan inceleme sonucunda; 1-Bilindiği üzere, haksız bir fiil sonucu zarar oluştuğu iddiasıyla bir talepte bulunulması halinde, kazanın oluşumunda taraf kusurlarının ne olduğunun belirlenmesi esaslı unsur olup, sorumluluk belirlenecek duruma göre tespit edilmelidir.
 
@@ -46,6 +50,8 @@ Nitekim, 2918 sayılı Karayolları Trafik Kanunu'nun 88/1 maddesinde trafik ola
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul 11. Asliye Ticaret Mahkemesi'nin 29/04/2021 tarih ve 2016/935 Esas - 2021/327 Karar sayılı kararına karşı davalılar ... ve ... vekili tarafından yapılan istinaf başvurusunun yukarıda (1) ve (2) nolu bentlerde gösterilen nedenlerle HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/1967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097604000)
 
 Bu durumda HMK'nın 281. maddesi çerçevesinde davacı lehine usuli kazanılmış hak oluştuğu gibi HMK'nın 357/1. maddesi gereğince Bölge Adliye Mahkemesince re'sen göz önünde tutulacaklar dışında İlk Derece Mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemeyeceğinden davalı vekilinin bilirkişi raporundaki tazminat hesabına ilişkin istinaf itirazı yerinde görülmemiştir.Taraflar arasında imzalanan Kasko Poliçesinde Özel Şartları 4.9 maddesi ve Kasko Sigortası Genel Şartları 3.3.1.1. maddesi gereği poliçeye konu araç, hasar tarihi itibariyle piyasa rayiç değerine kadar teminat altına alındığından davacı vekilinin hasar tutarını ve ikame araç bedelini 2021 yılı rayiç bedellerine göre ödemesi gerektiğine; başından beri dava konusu edilmeyen bir şeyin ıslah yoluyla davaya ithaline ve dava konusu edilmesine yasal açıdan olanak bulunmadığından ıslah dilekçesinde talep edilen otopark ücretinin tahsili gerektiğine ilişkin davacı vekili istinaf başvuru nedenleri yerinde görülmemiştir. Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre;
 Kasko Sigorta Poliçesinde kaza tarihindeki aracın güncel piyasa değerinin ödeneceğinin kararlaştırıldığı, hükme esas bilirkişi raporunun, davaya konu araçtaki hasar kayıtlarının incelenmesi ve poliçe hükümlerine göre aracın rayiç değerinin belirlendiği anlaşıldığından İlk Derece Mahkemesince bu rapor hükme esas alınarak karar verilmesinde isabetsizlik görülmemiştir.Bu nedenlerle; davacı vekili ile davalı vekilinin istinaf başvurularının HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilmiştir.
@@ -70,6 +76,8 @@ Mahkemece meydana gelen trafik kazasında davacının yolcu olarak içinde bulun
 
 ## İstanbul BAM 9. HD 2024/1889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091630200)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -85,6 +93,8 @@ Hukuk Dairesinin 2022/14923 E.- 2022/17158 K. sayılı kararı)
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/1883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079091400)
 
 Dava, trafik kazası nedeniyle geçici ve sürekli iş göremezlik tazminatı istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
@@ -102,6 +112,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İzmir BAM 11. HD 2024/1858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082163900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, poliçe, araç ruhsat kaydı ve tüm dosya kapsamına göre, dosyadaki araç ruhsat kaydına göre sigortalı aracın kullanım alanının hususi olduğu ve buna göre ticari amacın bulunmadığı kanaatine varılarak davanın tüketici mahkemesinde görülmesi gerektiğinden usulden reddine karar verilmiştir.
 
 …
@@ -118,6 +130,8 @@ Somut olayda, taraflar arasında akdedilen Kasko Poliçesiyle sigortalanan arac�
 
 ## İstanbul BAM 9. HD 2024/1821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089527100)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -131,6 +145,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin isti
 
 ## İstanbul BAM 8. HD 2024/1796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092299000)
+
 Sigorta A.Ş.'nin sigortalısı davacıya yapmış olduğu hasar ödemesine istinaden vekil eden sigorta şirketine başvuruda bulunduğu, ... nolu hasar dosyası kapsamında poliçe limiti olan 31.000,00-TL'nin tamamının hasar bedeli karşılığı olarak davacının sigortacısına ödendiği, bu ödemeye ilişkin toplu ödeme dekontu ve detaylı listesinin dosyaya ibraz edildiği, Hazine Müsteşarlığı'nca yayımlanan yönetmelik uyarınca 2016 yılı içinde meydana gelen kazalarda araç başı maddi zararların 31.000,00-TL limitle sınırlandırıldığı, yapılan ödeme ile .. nolu poliçe teminatı kapsamında araç başı maddi zarar limiti olan 31.000,00-TL limitin tamamının tükendiği bu yöndeki savunma dikkate alınmadan verilen kararın usul ve yasaya aykırı olduğu, bu nedenle yerel mahkeme kararının kaldırılarak, davanın reddine karar verilmesi gerektiği hususlarına ilişkindir. Dava, trafik kazası nedeniyle araçta meydana gelen değer kaybı, kazasızlık hasar indirim bedeli, ikame araç bedeli ve ekspertiz ücreti istemlerine ilişkindir. Dosya kapsamına alınan bilgi ve belgelere göre, davalıların dava konusu kazaya karışan aracın sürücüsü, işleteni ve ZMM sigortacısı oldukları, davacı ... ile (... plakalı araç için) ...
 Sigorta AŞ arasında 26/06/2016- 26/06/2017 tarihleri için ... poliçe nolu bireysel genişletilmiş kasko sigorta poliçesi imzalandığı, iş bu kasko poliçesi kapsamında davacıya yapılan ödeme akabinde davalı işleten ...'ın ZMM sigortacısı davalı ... Sigorta A.Ş. tarafından poliçe limiti miktarında ... Sigorta AŞ'ye ödeme yapıldığı, davalı sigorta şirketinin, iş bu ödemenin kazaya karışan ... plakalı araç için aracın i eteni ile sigortacı davalının arasında imzalanan ... nolu ZMM sigorta poliçesi kapsamında yapıldığı, ödemenin davalı ...
 
@@ -139,6 +155,8 @@ Sigorta AŞ arasında 26/06/2016- 26/06/2017 tarihleri için ... poliçe nolu bi
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 16. Asliye Ticaret Mahkemesi'nin 04/11/2020 tarih ve 2017/1012 Esas 2020/559 Karar sayılı kararına karşı davalı sigorta şirketi vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜNE, a/İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine, bİncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul 16. Asliye Ticaret Mahkemesi'nin 04/11/2020 tarih ve 2017/1012 Esas- 2020/559 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/1733 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099455500)
 
 Davalı ... Sigorta A.Ş vekili cevap dilekçesinde özetle; Karayolları Trafik Kanunu gereğince başvuru şartı yerine getirilmeden dava açıldığını, kabul anlamına gelmemek kaydıyla kazadan kaynaklanan sürekli maluliyetin illiyet bağının Adli Tıp Kurumunca tespitinin gerektiğini, müvekkilinin sorumluluğunun kusur ve gerçek zararla sınırlı olduğunu bildirerek, davanın reddini savunmuştur.
 
@@ -164,6 +182,8 @@ yönelik istinaf itirazlarının ayrı ayrı reddi gerekmiştir.
 Müterafik kusura yönelik taraflar vekillerinin istinaf itirazlarının değerlendirilmesinde, davacı sürücü ...'ın çarpışma sırasında kafasını ön cama çarparak yüz bölgesinden yaralandığı, ilk müdahalenin Menemen Devlet Hastanesinde yapıldığı, bu hastane tarafından düzenlenen 29.12.2017 tarihli Genel Adli Muayene raporunda muayeneye getirilen kişinin beyanına göre doldurulan kısımda; "...112 ile gelen -araç içi trafik kazası, emniyet kemeri yok, ön cama çarpmış, bilinci açık..." ifadelerinin yazılı olduğu görülmekle mahkemece davacının yaralanma bölgesi ve derecesi dikkate alınarak emniyet kemeri takmadığı kanaati ile hesaplanan maddi tazminat miktarı üzerinden %20 müterafik kusur indirimi yapılmasında bir isabetsizlik bulunmadığı gibi Yargıtay'ın ve Dairemizin yerleşen uygulamasına göre davacının müterafik kusuru halinde indirim oranının %20 olarak belirlenmesinde de bir usulsüzlük olmadığı anlaşılmakla taraflar vekillerinin müterafik kusura ve oranına yönelik istinaf itirazları yerinde görülmemiştir.
 
 ## İstanbul BAM 3. HD 2024/1716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039592500)
 
 Sigorta A.Ş.'nin davacıya ait aracın kasko sigortacısı aynı zamanda, davalı ... İnş. sigortacısı olduğunu iddia etmektedir.Dosyaya ibraz olunan hasar dosyasına göre, davacının aracının 08.07.2020- 08.07.2021 tarihlerini kapsayan dönem için ... nolu kasko sigortası poliçesi ile teminat altına alındığı, söz konusu kasko poliçesinin değer kaybı ve kazanç kaybı zararını kapsamadığı anlaşılmaktadır. Ancak ... Sigorta A.Ş'nin aynı zamanda davalı ... İnş. sigortacısı olup olma- dığı hususu araştırılmamıştır. Buna göre, mahkemece İzmir 7. Asliye Ticaret Mahkemesi'nin 2021/104 E. sayılı dosyasının celp ve tetkiki, ilgili dosyaya ilişkin gerekçeli karar ,kesinleşme şerhi ve hükme esas bilirkişi raporunun iş bu dosyaya kazandırılması, ayrıca ... Sigorta A.Ş'nin aynı zamanda davalı ...
 İnş. sigortacısı olup olmadığı hususunun araştırılması, gerekirse içinde yangın uzmanının da bulunduğu üçlü bilirkişi heyetinden çelişki ve itirazları giderici , hükme ve denetime elverişli yeni rapor alınarak hasıl olacak sonuç dairesinde davacının her bir talebi yönünden karar tesisi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi isabetsiz olmuştur.Açıklanan nedenlerle, davacı ve davalının istinaf başvurusunun HMK'nın 353/1-a-6 maddesi uyarınca ayrı ayrı kabulü ile kararın kaldırılmasına, davanın yeniden görülmesi için dava dosyasının mahkemesine gönderilmesi gerektiği anlaşılmakla aşağıdaki şekilde hüküm kurulmuştur.

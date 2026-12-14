@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2019/728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493069300)
+
 …
 
 : Dava, trafik kazası nedeniyle araçta meydana gelen zararın kasko poliçesine dayalı olarak tahsili talebine ilişkindir. Olayla ilgili düzenlenen kaza tutanağında kazanın 16/06/2013 günü saat 10:30'da meydana geldiği belirtilmiştir. Kaza tutanağının incelenmesinde; sürücünün ... olduğu ve yine polisler tarafından kaza mahalline gidildiğinde aracın kaza mahallinde olduğu ve sürücü ile yaralının hastaneye intikal ettirildiğinin tespit edilmiş olduğu belirtilmiş olup kaza raporunun sürücünün polis merkezindeki ifadesinden ve yapmış oldukları görüşme sonucu tanzim edildiğinin belirtildiği görülmüştür. Davalı ... şirketi araç sürücüsünün .... olmadığını, olayda yaralanan .... aracı kullandığını ileri sürmüştür. Olayla ilgili olarak kollukta ifade veren ...; kazanın 10:15 sıralarında olduğunu, yine araçta yolcu olduğu belirtilen ... isimli şahsın da kazanın 10:15 sıralarında meydana geldiğini ifade ettiği görülmüştür.
@@ -30,6 +32,8 @@ Bu durumda mahkemece, dava konusu kazanın meydana geldiği saatin tam olarak be
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul 9.Asliye Ticaret Mahkemesinin 28/12/2016 gün, 2014/1111 Esas, 2016/885 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2019/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497792100)
 
 1.83 promil alkollü olduğunun, kazanın araç sürücüsünün alkollü olmasından kaynaklandığının tespit edildiğini, KTK 48. maddesi ve Kasko Sigorta Genel Şartlarının 5.5 maddesi gereğince talebin teminat harici olması nedeniyle reddine karar verildiğini belirterek münhasıran alkolün etkisiyle meydana gelen kaza nedeniyle tazminat talebinin teminat dışı olduğunu, talebin reddine karar verilmesini istemiştir.Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; aralarında nörolog bilirkişinin de bulunduğu 2 kişilik bilirkişi heyetinden temin edilen rapor doğrultusunda kazanın meydana gelmesinde davacıya ait sürücüsü .... %75 oranında kusurlu olduğu, diğer araç sürücüsü .... %25 oranında kusurlu olduğu, alınan alkolün olayda münhasıran etkili olmadığı, kusur oranına göre belirlenen 48.750,00-TL hasar bedelinin davalı sigorta şirketinden tahsiline karar verilmesi gerektiği görüşünden harekle, davacının talebinin kısmen kabûlüne, 48.750,00-TL hasar bedelinin 21/07/2016 tarihinden itibaren işleyecek avans faiziyle birlikte davalı ....
 A.Ş'den alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiş, karara karşı davalı sigorta şirketi vekilince yapılan itiraz üzerine, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince itirazın reddine karar verilmiş; karara karşı davalı sigorta şirketi vekilince süresi içerisinde istinaf yoluna başvurulmuştur.Davalı sigorta şirketi vekilinin istinaf sebepleri; davacıya ait araç sürücüsünün kaza sırasında 1.83 promil alkollü olduğu, kazanın alkolün etkisiyle meydana gelmiş olması nedeniyle KTK 48. maddesi ve Kasko Sigortası Genel Şartları 5/5 maddesi gereğince talebin teminat harici olduğundan, talebin reddine karar verilmesi gerekirken kabûlüne karar verilmesinin hatalı olduğu hususlarına ilişkindir.İstinaf incelemesi dairemiz tarafından 26/06/2018 tarihinde yapılmış olup yapılan değerlendirmede;Dava; trafik kazası nedeniyle araç hasar bedelinin davalı kasko sigorta şirketinden tahsili talebine ilişkin bulunmaktadır.
@@ -45,6 +49,8 @@ Taşıtın uyuşturucu maddeler veya Karayolları Trafik Kanunu uyarınca yasakl
 HÜKÜM: Gerekçe uyarınca;1-Davalı.... A.Ş. vekilince Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 06/02/2017 tarih ve 2016/İ.3679-2017/İHK-414 sayılı kararına karşı yaptığı istinaf talebinin HMK.m.353/1-b/1 hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2019/267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488064200)
 
 Davacı vekili dava dilekçesinde özetle; 28/03/2015 tarihinde, müvekkili şirkete ait ... plakalı araç ile davalı ....'ın maliki, davalı ...'ın sürücüsü, davalı ...'nin birleşik kasko sigorta poliçesi ile sigortacısı olduğu ... plakalı aracın kaza yapması sonucu, müvekkiline ait aracın pert hale geldiğini iddia ederek, aracın bedeli olan 52.730,66 TL tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir. Davalı .... vekili cevap dilekçesinde özetle; ... plakalı aracın müvekkili nezdinde birleşik kasko sigorta poliçesi ile sigortalı bulunduğunu, ZMSS sigorta poliçesinin dava tarihi itibariyle ...tarafından düzenlendiğinde husumetin ...ye yöneltilmesi gerektiğini iddia ederek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -63,10 +69,14 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile İlk Derece Mahkemesi karar�
 
 ## İstanbul BAM 17. HD 2018/2296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478642200)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava, davacıya kasko sigorta poliçesiyle sigortalı ... plakalı aracın davalı şirketin sigorta teminatı altında olan ..... plakalı araçla 30/05/2014 tarihinde çarpışması sonucunda meydana gelen 16.882,00-TL bedelinin ödendiği, davalı şirketin sigorta teminatı altında olan .... plakalı aracın trafik kazanın gerçekleşmesinde %100 kusurunun bulunduğu iddiasıyla ödenen tazminat bedelinin rücuen tahsili talebine ilişkindir. Uyuşmazlığa konu davanın kasko sigorta poliçesi kaynaklı tazminat davası olduğu anlaşılmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesinin 13/02/2018 tarih ve 208 sayılı kararı gereğince; 6102 sayılı Türk Ticaret Kanunu’nun 1472. maddesinden (6762 sayılı Türk Ticaret Kanununun 1301. maddesi) kaynaklanan ve kasko sigortası ile ilgili rücuan tazminat davaları sonucu verilen hüküm ve kararlara ilişkin istinaf kanun yolu başvurusunu inceleme görevinin İstanbul Bölge Adliye Mahkemesi 8-9. Hukuk Dairelerine ait olduğu anlaşılmaktadır.Açıklanan nedenlerle, dairemizin İş bölümü yönünden görevsizliğine, dosyanın görevli ve iş bölümü bakımından yetkili olan İstanbul Bölge Adliye Mahkemesi 8-9.
 Hukuk Dairelerine gönderilmesine ön inceleme sonucunda karar vermek gerekmiş olup, aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 9. HD 2018/1533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457074500)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkilinin sahibi bulunduğu ... plakalı araçla davalı tarafa sigortalı ... plakalı araca çarptığı iddiası ile hiçbir belgeye dayanmadan trafik kaza zaptı olmadan, davalı vekilinin yazdığı yazılarda belirtildiği gibi ifade tutanağına dayanarak ödediği hasar bedelinin tahsili için İstanbul ... İcra Müdürlüğü'nün ... E.
 
@@ -85,6 +95,8 @@ Somut uyuşmazlıkta davalı ... ile sigortacısı ... arasında ... plakalı ot
 HMK'nın 353/1-a-3 maddesi gereğince, davalı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 11.Asliye Ticaret Mahkemesinin 20/06/2018 tarih, 2016/384 Esas 2018/669 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/1426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452225000)
 
 Davalı vekili yasal süresi içerisinde dosyaya sunmuş olduğu cevap dilekçesinde; dava konusu alacağın zamanaşımına uğradığını, davaya konu ... plaka sayılı aracın 17/12/2010-2011 tarihleri arasında ... sayılı kasko poliçesi ile müvekkili şirkete sigortalandığını, davaya konu olaydan sonra davacının müvekkili şirkete başvurduğunu ve ... sayılı hasar dosyasının açıldığını, ilgili hadisenin emniyeti suistimal sureti ile meydana geldiğinin ve davacıya ait aracın çalınmadığının anlaşıldığından talebin reddedildiğini, bu sebeple davanın da reddinin gerektiğinden bahisle öncelikle davanın zamanaşımı nedeni ile reddine, esasa geçilmesi halinde teminat dışında kalan talebi havi davanın reddine karar verilmesini talep etmiştir.
 
@@ -106,6 +118,8 @@ HMK'nın 353/1-b/1.maddesi gereğince, davacı vekilinin istinaf başvurusunun E
 
 ## İstanbul BAM 8. HD 2018/1307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450220200)
+
 Davacı vekili Sigorta Tahkim Komisyonuna verdiği dilekçede özetle; vekil edeni şirkete ait olan ve davalı sigorta şirketi nezdinde sigortalı bulunan, ... plaka sayılı aracın 17/09/2016 tarihinde meydana gelen bir halk hareketi sonucunda hasarlanarak değer kaybına uğradığını ve belli bir süre araçtan mahrum kalındığını, ayrıca bu eylemler nedeniyle ticari itibarı zedelenen şirketin manevi zarara uğradığını, bu amaçla sigorta şirketine yapılan başvurunun ise sonuçsuz bırakıldığını belirterek, fazlaya ilişen haklar saklı kalmak kaydıyla 20.000,00-TL si değer kaybı zararı, 5.000,00-TL si araç mahrumiyeti zararına karşılık olmak kaydıyla toplam 25.000,00-TL maddi ve 15.000,00-TL manevi tazminatın davalı sigorta şirketinden tahsiline karar verilmesini istemiştir.
 
 …
@@ -122,6 +136,8 @@ Usul ve esas yönünden hukuka uygun bulunan 31/03/2017 gün ve 20167İ.503-2017
 
 ## İstanbul BAM 8. HD 2018/781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/415946500)
+
 Davalılar davanın reddine karar verilmesini savunmuşlardır.
 
 …
@@ -136,6 +152,8 @@ A.Ş. tarafından şirketlerine rücu edildiği ve kendilerine bu rücu karşıl
 Davacılar vekilinin istinaf başvurusunun yukarıda açıklanan nedenle KABULÜ ile; istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.m.353/1-a/3 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400520100)
 
 Davalı ... Anonim Türk Sigorta Şirketi vekili cevap dilekçesinde; kazaya karışan aracın, müvekkili şirket nezdinde ihtiyari mali mesuliyet sigorta poliçesi ile sigortalı olduğunu, maddi tazminat taleplerinin öncelikle ZMM poliçesinden karşılanması gerektiğini, kaza tarihindeki ZMM poliçesi teminatı 150.000 TL olup, 150.000 TL üzerindeki miktarlarda müvekkili sigorta şirketinin sorumluluğunun doğacağını, davacının maluliyetinin kaza ile illiyetinin olup olmadığının ve var ise ne oranda olduğu hususlarında Adli Tıp Kurumundan rapor alınması gerektiğini, müvekikilinin temerrüdünün oluşmadığını belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -162,6 +180,8 @@ Sigorta sözleşmeleri, davacı ile davalı ... şirketleri arasında düzenlenm
 İstanbul 5. Asliye Ticaret Mahkemesi'nin 18/04/2017 Tarih 2014/1304 Esas 2017/292 Karar sayılı kararının, HMK'nın 353/1(a)5. ve 6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2018/394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402801200)
 
 6102 sayılı TTK'nın 1472. Maddesine kaynaklanan ve kasko sigortası ile ilgili rücuen tazminat davaları sonucu verilen hüküm ve kararlar ile "Sigortalısının kendi kasko sigortasının, trafik sigortasının da kendi sigortasına karşı açtığı tazminat davaları ile yolcu taşıma ilişkisi dahil sigortanın taraf olduğu, her türlü cismani ve maddi zararlı trafik kazasından doğan davalar nedeniyle verilen hüküm ve kararları istinaf inceleme görevi dairemize ait olduğu açıktır. Ancak buradaki istek sigortalının kendi kasko sigortasından yada sigortalının halefiyet gereği olayda kusuru bulunanan karşı taraftan rücuen tazminat ve de trafik kazasından kaynaklı tazminat istemine ilişkin değildir. Davacı banka krediyi tahsil edememesi nedeniyle sigorta ile sözleşme yapmamasına rağmen sigorta kuruluşuna başvurmuş, bunu da rehin alacağına dayandırmıştır. Davacının istemi araç rehni nedeniyle rehin alacağının istemine ilişkindir. 01/03/2018 tarihli iş bölümü cetvelinin 12, 13, 14. Hukuk Dairelerinin görevini belirleyen kısmın 2. maddesinde ticari dava sayılan rehin karşılığı ikraz davalarında görevli dairenin 12.-13.-14. Hukuk Dairelerinin olduğu belirlenmiştir.
 "denilerek dairemize gönderme kararı verilmiştir.

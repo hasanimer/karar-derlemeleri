@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2023/2205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972924000)
+
 Hatır taşıması hakim tarafından re’sen gözetilemez. Bu nedenle hatır taşımacılığını işletenin, sürücünün ve işletenin sorumluluğunu üstlenen sigorta şirketinin ileri sürmesi gerekir. Hatır taşıması olduğunu ispat yükü iddia edene ait olup, bu taşımanın bir hatır için yapıldığını veya aracın hatır amaçlı olarak verildiğini ispat etmekle yükümlüdür.Dosya içerisindeki bilgi ve belgelerden dava dışı ... plaka sayılı otomobil sürücüsü ... 'ın sanık olarak, dava dışı ... plaka sayılı otobüs sürücüsü ... 'in ise katılan/sanık olarak yargılandığı Kayseri 1. Asliye Ceza Mahkemesi'nin 2018/613 Esas 2018/956 Karar sayılı dosyadaki beyanlarından, davacının davalı ... AŞ'nin işçisi olduğu, kaza günü ise işyerinde rahatsızlanması neticesinde davalı şirkete ait ... plaka sayılı otomobil ile hastaneye götürülürken trafik kazasının meydana gelmiş olduğu ve bu kapsamda taşımanın karşılıksız olmadığı ve hatır taşıması bulunmadığı anlaşılmakla; davalı ... AŞ'nin ve davalı ... AŞ vekilinin hatır indirimi yapılmadığı yönündeki istinaflarının bu gerekçeyle; davalı ...
 
 AŞ'nin hatır indirimi yapılmadığı hususundaki istinafının davacının ... plaka sayılı araç içerisindeki yolcu olması ve davalı sigortanın ... plaka sayılı aracın değil, ... plaka sayılı aracın ZMMS'i olması nedeniyle hatır indirimi defi hakkının olmadığı gerekçesiyle hatır indirimi yapılması yönündeki istinafının yerinde olmadığı görülmüştür.6098 sayılı TBK'nın 54. maddesinde çalışma gücünün azalmasından veya yitirilmesinden doğan kayıplar ile kazanç kaybı, bedensel zararlar kapsamında sayılmış olup, geçici iş görmezlik zararlarının da bu kapsamda olmasına, sürücü ve işletenin, zarar görenin geçici iş görmezlik zararlarından sorumlu olması nedeniyle, aracın sigortalı olması halinde 2918 Sayılı Yasanın 90. maddesi gereğince, sigortanın sorumluluğu da TBK hükümlerine göre belirleneceğinden ve geçici iş göremezlik zararları da 2918 Sayılı Kanunun 92. maddesinde sigorta teminatı dışında tutulmadığından, davacının geçici iş göremezlik tazminatını, davalı sigorta şirketinden talep edebilmesine, her ne kadar davalı tarafından ZMSS yeni genel şartları ve 6111 Sayılı Yasa ile değişiklik yapılan 2918 Sayılı Yasanın 98. maddesi gereğince geçici iş görmezlik zararlarının ve SGK tarafından
@@ -32,6 +34,8 @@ karşılanmayan dolayılı tedavi giderlerinin tedavi giderleri kapsamında oldu
 1-) Davalılar ... AŞ, ... AŞ ve ... AŞ'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/2198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984810300)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -49,6 +53,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacılar vekili, dav
 
 ## İstanbul BAM 9. HD 2023/2066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972820600)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -64,6 +70,8 @@ Hukuk Dairesinin 2021/12443 E. - 2022/6192 K.,02021/11174 E. - 2022/4055 K. say�
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalılar ... vekili, ... A.Ş. vekili ve ... A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/1949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973731400)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -84,6 +92,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davacılar vekili, dav
 
 ## İstanbul BAM 9. HD 2023/1942 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966815500)
+
 Davacı taraf, Mahkemede iş bu davayı ikâme etmeden evvel müvekkil kuruma yazılı başvuruda bulunmadığını, dava şartı gerçekleşmediğini, dava şartı yokluğu sebebiyle davanın reddi gerektiğini, kazaya karışan aracın iş makinası olduğu ve Karayolları Trafik Yönetmeliği'nin 128. maddesi uyarınca Ticaret Odasından alınan tescil belgesinde trafiğe çıkış izni olması gerektiğini, trafiğe çıkış izninin bulunmayan iş makinelerinin trafik sigortası yaptırma zorunluluğu olmadığından ...'nın sorumluluğuna gidilemeyeceğini, kazaya karışan aracın tescilsiz ve plakasız olması sebebi ile zorunlu mali mesuliyet sigortası yaptırma zorunluluğu bulunmadığını, dava konusu olay trafik kazası olmadığını, söz konusu iş kazası şantiye sahası içinde kamunun yararlanmasına açık olmayan arazi içinde meydana geldiğini, bu nedenle davanın reddi gerektiğini, SGKnın ödemiş olduğu tazminat hatalı olarak hesap tarihine göre güncellenmeden tenzil edildiğini, davacılar murisi müteveffanın %50 kusurlu bulunduğunu, müvekkil kurumun mevzuat gereği rücu hakkı bulunduğundan alacaklı ve borçlu sıfatının birleştiğinden davanın reddi gerektiğini belirterek istinaf yasa yoluna başvurmuştur.
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Mahkemece ilk verilen hükmün davalı vekili tarafından istinaf edilmesi üzerine Dairemizin 23/11/2021 tarih, 2019/2626 Esas ve 2021/2024 Karar sayılı kararı ile " ...Somut olayda kaza şantiye sahası içeresinde meydana gelmiştir. Meydana gelen kaza nedeniyle, Mahkemece talimatla yapılan keşif sonucu alınan kusur raporunda, olayın ... San.ve Tic. Ltd. Şti. ait taş işletmesinin içerisinde meydana geldiği, ancak taş işletme ocağına bağlantısı bulunan stabilize yolun mevcut alanda taş işletmeciliği faaliyetinde bulunan gerçek ve tüzel kişiler tarafından kendi imkanları doğrultusunda açtıkları ve Mecidiye Beldesi İbrice Limanına giden 22/53 İl yolu olduğu, ve bu yol ile bağlantısı bulunduğu tespit edilmiştir.
 
@@ -95,6 +105,8 @@ O halde İlk Derece Mahkemesince yapılması gereken ilk rapor tarihi itibariyle
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2023/1937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955979600)
 
 Davalı ...
 
@@ -110,6 +122,8 @@ Bu haliyle; ilk derece mahkemesince yapılan yargılama sonucu vakıa ve hukuki 
 
 ## İstanbul BAM 8. HD 2023/1928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972524100)
+
 Asliye Ceza Mahkemesi'nin 2016/28 esas sayılı dosyasının sonucunun beklenilmesinin gerektiğini, davacının maluliyetine ilişkin kesin tespitin resmi makamlarca yapılmasını, daha sonra hazine müsteşarlığının 2010/4 sayılı genelgesi uyarınca aktüer siciline kayıtlı aktüer sıfatına sahip bilirkişinin görevlendirilmesini talep ettiklerini, 01/06/2015 tarihinde yürürlüğe giren ZMMS Genel Şartları'nın A.5 kapsamına giren teminat türleri başlıklı maddesinin (b) bendinde açıkça Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları ile sağlık giderleri teminatının SGK'nın sorumluluğuna dahil edildiğini ve müvekkili kurumun herhangi bir sorumluluğunun kalmadığını, müterafik kusur ve hatır taşıması indirimi yapılması gerektiğini belirterek, davanın reddine karar verilmesini talep etmiştir.İlk derece mahkemesince yapılan yargılama sonunda;
 "trafik kazasının oluşumunda sigortası bulunmayan aracın sürücüsü ... %10, davacı ... %90 oranında kusurlu olduğu, dava dilekçesinde geçici iş göremezlik maddi zararı ve geçici bakıcı gideri maddi zararı talepleri mevcut ise de; davacının iş göremezlik durumu ile bakıcı ihtiyaç durumunun sürekli olması nedeniyle, geçici iş göremezlik ve geçici bakıcı gideri yönünden ayrıca hesap yapılmasına yer olmadığı, davacının %10 kusura isabet eden bakıcı gideri maddi zararının 73.740,43 TL, %10 kusura isabet eden sürekli iş göremezlik maddi zararının 57.223,60 TL olduğu, hem bakıcı gideri hemde sürekli iş göremezlik maddi zararının 310.000,00 TL tutarındaki sakatlık teminat limitinin altında kaldığı bu itibarla davalı ...nın 130.964,03-TL maddi tazminat tutarından sorumlu olduğu, dava öncesinde davalı ...'na gerekli belgelerle birlikte 11.08.2016 tarihinde ihtarnamenin tebliğ edildiği anlaşılmakla temerrüt başlangıç tarihinin 11.08.2016 tarihinin (8) iş günü sonrası olan 23.08.2016 tarihi olduğu, işleyecek faiz nev'inin yasal faiz olduğu, tüm bu bilgiler ışığında davanın 57.223,60-TL sürekli iş görmezlik tazminatı, 73.740,43-TL bakıcı gideri olmak üzere toplam 130.964,03-TL üzerinden
 23/08/2016 temerrüt tarihinden itibaren işleyen yasal faizi ile kabulüne karar verilmesi gerektiği" gerekçesi ile;Davanın kabulü ile 57.223,60-TL sürekli iş görmezlik tazminatı, 73.740,43-TL bakıcı gideri tazminatı olmak üzere toplam 130.964,03-TL'nin 23/08/2016 temerrüt tarihinden itibaren işleyen yasal faizi ile davalıdan alınarak davacıya verilmesine karar verilmiş, verilen karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.Davalı vekilinin istinaf başvuru sebepleri;
@@ -122,11 +136,15 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-İstanbul 15. Asliye Ticaret Mahke
 
 ## İzmir BAM 11. HD 2023/1922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977125900)
+
 Yerel Mahkemece taraf delillerinin toplanılmasından sonra tarafların kusur oranlarının tespiti için mahallinde trafik bilirkişisi refakatinde keşif yapıldığı, bilahare dosyanın trafik bilirkişisi, aktüerya bilirkişisi ve sigorta uzmanı bilirkişiden oluşan üçlü bilirkişi heyetine tevdii edilmek suretiyle rapor alındığı, alınan kusur raporlarına nazaran somut olayda; davalı sürücü ...'in gündüz vakti görüş mesafesinin açık olduğu meskun mahal sınırlarında bulunan bu kavşak içerisini ve yolun ilerisini kontrolü altında tutup, kendisine hitap eden kavşak girişindeki “Dur" irafik işaret levhasının bulunduğu noktada durup, sağından anayoldan gelen ve direk seyretmekte oları motosikletin hız ve mesafesi dikkate alarak geçişini beklemesi ve bu motosiklete ilk geçiş hakkını tanıdıktan sonra emniyetli ve müsait ortam oluştuktan sonra güvenle kavşağa giriş yapması gerekirken, bu hususlara riayet etmeyerek kendisine hitap eden "Dur" trafik işaret levhasını dikkate almayarak, yol kontrolü yapmadan dikkatsiz ve kontrolsüz bir şekilde kavşağa giriş yaptığı, sağından gelen ve ilk geçiş hakkına sahip olan motosikletin seyir yönünü kapatarak karıştığı olayda, dikkat ve özen yükümlülüğüne aykırı
 davranışlarından dolayı 2918 sayılı Karayolları Trafik Kanunu'nun 47/1-c ve 57/1-a maddelerini ihlal ettiğinden kazanın oluşumunda %75 oranında asli derecede kusurlu bulunduğu, davacı sürücü ...'un ise yönetimindeki motosikleti ile görüş mesafesinin açık olduğu gidiş ve geliş olan iki yönlü yol üzerinde seyir halinde iken yola ve yol üzerinde bulunan araç trafiğine gereken dikkat ve özeni göstermesi, olay mahalline yaklaşırken ilerisindeki kavşaktan her an seyir yönüne çıkabilecek bir aracın olabileceği bilinci ile seyrini sürdürüp, kavşakta yaşayabileceği bir olumsuzluğu yaşamamak için hızını etkin fren ile durabileceği asgari hadde düşürüp kavşağa teyakkuzla yaklaşması ve bu yaklaşımı esnasında, solundaki yoldan seyir yönüne çıkıp belirli bir mesafe kat eden aracı gördüğünde mevcudiyetini belirtecek tarzda korna çalarak ikazda bulunup, düşürmüş olduğu hızı ile etkin fren tedbirine başvurup kazayı önlemeye çalışması gerekirken bu hususlara riayet etmeyerek, sürücü belgesiz bir şekilde motosikletini sevk ve idare ederken yola gereken dikkat ve özeni göstermeyerek, motosikletinin hızını yol, görüş, hava, trafik ve vasıtanın teknik özelliğini kale alarak, müteyakkız şekil ve tedbir
 alabilecek düzeyde tutmadığı, görüş mesafesini kontrol altında bulundurmadığı, ön tedbirsiz bir şekilde kavşağa girmesiyle olayda, dikkat ve özen hükümlülüğüne aykırı davranışından dolayı 2918 sayılı Karayolları Trafik Kanununun 52/1-a (Aracın huzını, Kavşaklara yaklaşırken, dönemeçlere girerken, tepe üstlerine yaklaşırken, dönemeçli yollarda ilerlerken, yaya geçitlerine, hemzemin geçitlere, tünellere, dar köprü ve menfezlere yaklaşırken, yapım ve onarım alanlarına girerken, hızlarını azaltmamak) maddesini ihlal ettiğinden kazanın oluşumunda %25 oranında tali derecede kusurlu bulunduğu yönündeki kusur raporunun olayın oluş şekline ve dosya kapsamına uygun bulunduğu değerlendirilmekle, davalılar vekilinin kusura ilişkin istinaf nedenleri yerinde değildir.
 
 ## İstanbul BAM 8. HD 2023/1878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959696400)
 
 20.000.TL.Tazminatın 16/11/2015 Tarihinden itibaren işleyecek yasal faizi ile davalılar ... ve ... San. Ve Tic. Ltd. şirketinden müştereken ve müteselsilen tahsili ile davacı tarafa verilmesine'', karar verilmiş, verilen karara karşı davalı ...San. Ve Tic. Ltd. Şti. vekili ve davalı ... AŞ vekili tarafından, istinaf kanun yoluna başvurulmuştur. İstinaf nedenleri; Davalı ... San. Ve Tic. Ltd. Şti. vekili; kaza tarihinde müvekkili şirketin araç üzerinde fiili egemenliği bulunmadığı, işleten sıfatı olmadığı hususlarına ilişkindir. Davalı ... AŞ vekili; kusuru kabul etmediklerini, ölenin maaş bodrosuna göre gelirinin yüksek belirlendiği ve hesabın fazla yapıldığı, poliçe limiti yönünden tek bir 290.000-TL olmasına rağmen sanki her davacı için ayrı ayrı bu limit varmış gibi karar oluşturulduğu, limitin garameten paylaştırılması gerektiği, aktüerya siciline kayıtlı bir aktüer tarafından yeni bir hesaplama yapılması gerektiği ve faize hükmedilmesinin hatalı olduğu hususlarına ilişkindir. Dava; trafik kazasından kaynaklanan ölüm nedeniyle maddi ve manevi tazminat istemine ilişkindir. Dava dosyası istinaf aşamasında iken;
 Davacı vekili Av. ... yerel mahkemeye hitaben yazdığı ve Uyap aracılığıyla gönderdiği 04/09/2020 günlü dilekçe ile; davanın dayanağını oluşturan icra takibine konu alacağın ödendiğini, icra dosyasının infaz edildiğini, davalı ... 'dan yargılama gideri ve vekalet ücreti taleplerinin olmadığını belirterek, bu doğrultuda karar verilerek gereğinin yapılmasını talep etmiştir. Davalı ... vekili Av. ... tarafından yerel mahkemeye hitaben yazılan ve Uyap aracılığı ile gönderilen 31/08/2020 günlü dilekçe ile;davacı taraf ile sulh olduklarını, vekalet ücreti ve yargılama gideri taleplerinin olmadığını beyanla, bu doğrultuda bir karar oluşturulmasını istemiştir.

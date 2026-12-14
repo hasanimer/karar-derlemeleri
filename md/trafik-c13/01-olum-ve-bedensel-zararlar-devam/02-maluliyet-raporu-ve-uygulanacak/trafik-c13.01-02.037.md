@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015629500)
+
 Dosyada yapılan incelemede;10/11/2011 tarihinde, davalının ZMM sigortacısı olduğu, dava dışı sürücü ... idaresindeki ... plaka sayılı araç ile yaya olan davacı ... çarpması neticesinde meydana gelen trafik kazasında davacının yaralandığı, olaya ilişkin Midyat Cumhuriyet Başsavcılığı tarafından düzenlenen 12/07/2012 tarihli iddianamede, davacının basit tıbbi müdahale ile giderilebilecek nitelikte yaralandığının belirtildiği, Midyat Sulh Ceza Mahkemesi'nin 2012/229 esas sayılı kararı ile dava dışı sürücünün, 5237 sayılı TCK'nın 89/1.maddesi kapsamında cezalandırılmasına karar verildiği, kararın temyizi neticesinde düzeltilerek onanmak suretiyle 04/06/2014 tarihinde kesinleştiği, davacı tarafın dayanağı Kahramanmaraş Sütçü İmam Üniversitesi Sağlık Uygulama ve Araştırma Hastanesi Adli Tıp Ana Bilim Dalı tarafından düzenlendiği anlaşılan 18/11/2021 tarihli adli kurul raporunda, kaza tarihinde yürürlükte bulunan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İstemleri Yönetmeliği hükümlerine göre davacının % 11 oranında trafik kazası nedeniyle maluliyete uğradığının ve iyileşme süresinin 10/11/2011 tarihinden itibaren 6 aya kadar uzayabileceğinin, bu süre zarfında % 100 malul
 sayılması gerektiğinin, 30 gün süre ile bir başkasının bakımına ihtiyaç duyabileceğinin tespit edildiği, anlaşılmıştır.2918 sayılı KTK'nın 109. maddesinde haksız fiil niteliğindeki trafik kazalarından doğan maddi tazminat taleplerinin, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağı, davanın, cezayı gerektiren bir fiilden doğması ve ceza kanununun bu fiil için daha uzun bir zamanaşımı süresi öngörmüş olması halinde, bu sürenin maddi ve manevi tazminat talepleri içinde geçerli olacağı hüküm altına alınmıştır.Yine maddi ve manevi tazminat istemlerinin bağlı olduğu zamanaşımı süreleri, kaza tarihinde yürürlükte olan 818 sayılı Borçlar Kanunu'nun 60.maddesinde düzenlenmiştir. (Benzer düzenleme 6098 sayılı Türk Borçlar Kanunu'nun 72.maddesinde de bulunmaktadır.)818 sayılı Borçlar Kanunu'nun 60.madesinde "Zarar ve ziyan yahut manevi zarar namıyla nakdi bir meblağ tediyesine müteallik dava, mutazarrur olan tarafın zarara ve failine ittila tarihinden itibaren bir sene ve her halde zararı müstelzim fiilin vukuundan itibaren on sene mürurundan sonra istima olunmaz.
 
@@ -30,6 +32,8 @@ sayılması gerektiğinin, 30 gün süre ile bir başkasının bakımına ihtiya
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü uyarınca esastan reddine …
 
 ## Ankara BAM 35. HD 2024/553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026818300)
 
 Davacı vekili, 22/07/2015 günü davacının yolcu olarak bulunduğu ve davalı ... Sigorta Şirketi’ne Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası ile sigortalı otobüs ile davalı ...
 
@@ -52,11 +56,15 @@ Yine yüzde (çehrede) meydana gelen küçük çapta skar izi %5 engel oluştura
 
 ## İstanbul BAM 8. HD 2024/527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016567300)
+
 Hukuk Dairesi'nin 2020/2119E.-2023/2227K.sayılı ilamı) ve dahi 6704 sayılı yasanın 5.maddesiyle değişik 2918 sayılı KTK'nın 97.madde hükmü uyarınca dava şartı haline getirilen hususun sadece dava açılmadan önce sigorta şirketine yazılı başvuruda bulunulması gereği olup, somut olayda davacının eldeki davayı açmadan önce davalı kuruma yazılı biçimde yeterli bilgi ve belgeyle birlikte başvuruda bulunulduğu ve bu başvurunun 03/09/2018 tarihinde kuruma ulaştığı, ancak kurum tarafından 06/09/2018 günlü cevap yazısıyla talebin değerlendirilebilmesi için kazadan kaynaklanan kesin ve kalıcı vücut fonksiyon kayıplarının ne olduğunu belirten "Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" hükümleri doğrultusunda alınmış bir sağlık kurulu raporu ibrazı gerektiği belirtilerek ödeme yapılmaktan kaçınıldığı anlaşıldığına göre, mahkemece dava şartının yerine getirildiği ve bu suretle de temerrüt halinin oluştuğu kabul edilerek buna göre hüküm tesis olmasında herhangi bir isabetsizlik bulunmadığından, davalı vekilinin yerinde olmadığı sonucuna varılan istinaf başvurusunun esastan reddine karar verilmesi gerekmiştir.
 
 GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı Güvence Hesabı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019930700)
 
 Davalı ... vekili cevap dilekçesi ile özetle; davacı tarafından müvekkiline karşı açılmış davayı kabul etmediklerini, öncelikle mahkememizin yetkisine itirazlarının bulunduğunu, müvekkiline karşı açılmış olan iş bu davada yetkili mahkemenin müvekkilinin ikametgahı veya kazanın meydana geldiği yer mahkemeleri olduğunu, müvekkilinin ikametgahının ... ili ... ilçesi ... kasabası olduğunu, kazanın meydana geldiği yerin ise ... ili ... ilçesi olduğunu, bu sebeple yetkili mahkemenin Tokat Asliye Ticaret mahkemeleri veya Almus Adliyesi asliye Ticaret mahkemeleri olduğunu, davacının dilekçesinde belirtilen zarar miktarının kabul edilmesinin mümkün olmadığını, zira kaza sonrası davacıya ait araçtaki hasar'a bakıldığında bu nevi miktarda zararın olmasının düşünülemez olduğunu, ayrıca kazanın 04.09.2018 tarihinde olduğunu, davacının zarar tespitinin ise 24.03.2020 tarihinde yapıldığını, davacı tarafından yapılan zarar tespitinin Yurt dışında yapılmış olup Türkiye Cumhuriyeti sınırları içerisinde yapılmadığını, bu sebeple bu araç ile ilgili yapılmış olan zarar tespitinin kabul edilmesi mümkün olmadığını, fotoğraflarda görüldüğü gibi davacıya ait aracın arka kısmındaki hafif hasar için
 belirtilen miktarda bir zararın tespitinin hayatın olağan akışına ters olduğunu, belirterek; davanın reddine, yargılama giderleri ile vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep ve beyan etmiştir.
@@ -80,6 +88,8 @@ Davalılar vekillerinin İzmir 2. Asliye Ticaret Mahkemesi'nin 24/06/2021 tarihl
 
 ## Ankara BAM 26. HD 2024/498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018840200)
+
 Davacı vekili, 03.09.2020 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın davacıya ait ... plakalı araca çarpması sonucunda araçta hasar meydana geldiğini, kazanın meydana gelmesinde sigortalı araç sürücüsünün kural ihlali bulunduğunu, davacıya ait araç sürücüsünün kural ihlali bulunmadığını, davalı tarafından araç hasar bedeli olarak 17.000,00 TL ödeneceğinin belirtildiğini ve anlaşma sağlanamadığını, davacıya ait aracın özel üretim olup teklif edilen hasar bedelinin çok düşük olduğunu, 6. Sulh Hukuk Mahkemesinin 2020/213 D.İş sayılı dosyasında tespit yapıldığını, aracın özel üretim olması nedeniyle değerinin 130.000,00 TL olduğunu, davalı aleyhine Ankara 23.
 
 …
@@ -101,6 +111,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 mad
 
 ## İstanbul BAM 8. HD 2024/494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015834100)
+
 Adli Tıp Kurumu Başkanlığı Trafik İhtisas Dairesi’nin 20.12.2019 tarihli raporuna göre davalı sürücü ... %15 (yüzdeonbeş) oranında, müteveffa yaya ...’ın %85 (yüzdeseksenbeş) oranında kusurlu olduğu; Adli Tıp Kurumu kusur raporu, aktüerya bilirkişi raporu, tarafların sosyal ekonomik durum araştırmasına ilişkin raporlar dikkate alındığında;
 07/11/2015 tarihinde meydana gelen trafik kazası neticesinde davacıların ve birleşen dava davacısının anneleri olan ... vefat ettiği, Yerleşik Yargıtay kararları gereğince erkek çocukları için 18 yaş, kız çocukları için 22 yaşını ikmalen destek süresinin son bulacağı, yüksek öğrenim gören ya da görme ihtimali bulunan çocukların ise 25 yaşını ikmalen son bulacağı esas olduğundan, dava konusu kaza tarihinde davacıların ve birleşen dava davacısının sırasıyla 49-40 ve 45 yaşında oldukları, destek alma yaşlarının fazlasıyla geçtiği, bu nedenle yerleşik Yargıtay kararları gereğince destekten yoksun kalma tazminatı talep edemeyeceklerinden dava ve birleşen dava yönünden destekten yoksun kalma tazminatı taleplerinin reddine karar vermek gerektiği; kazanın oluş şekli, kaza tarihi, tarafların kusur oranı, ülkenin ekonomik koşulları, paranın alım gücü birlikte değerlendirilerek kaza ve uğranılan kaybın davacılarda yarattığı elem ve ızdırabın ağırlığı ve manevi tazminatın belirlenmesine ilişkin tüm ilke ve kurallar nazara alındığında davacılar ve birleşen dosya davacısının manevi tazminat taleplerinin ayrı ayrı kısmen kabulü gerektiği'' gerekçesiyle, 1-)Davacıların destekten yoksun kalma
 tazminatı davasının reddine, 2-)Davacıların manevi tazminat davasının kısmen kabulü ile; her bir davacı için 5000TL manevi tazminat olmak üzere toplam 10.000 TL manevi tazminatın kaza tarihi olan 07/11/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... Tic. Ltd.Şti. ve ...dan alınarak davacılara verilmesine, fazlaya ilişkin talebin reddine,3-)Birleşen davada davacının destekten yoksun kalma davasının reddine,4-)Birleşen davada davacının manevi tazminat davasının kısmen kabulü ile; 5000TL manevi tazminatın kaza tarihi olan 07/11/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ...Tic. Ltd.Şti.
@@ -111,6 +123,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Usul ve yasaya uygun olan ve yuka
 
 ## İstanbul BAM 8. HD 2024/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016729300)
+
 50 (elli ) gün süre ile geciçi iş göremezlik süresi içinde olacağı'' şeklinde rapor tanzim edildiği; dosya kapsamı incelendiğinde davacının talebinin sadece maluliyete ilişkin olduğu yukarıda özetlenen ATK raporunda da anlaşıldığı üzere davacının sürekli iş gücü kaybına ilişkin maluliyetinin bulunmadığı sabit olduğundan davanın reddine karar vermek gerektiği'' gerekçesiyle,Davanın Reddine, karar verilmiştir. Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. İstinaf nedenleri: Davacı vekili; kararın usul ve yasaya aykırı olduğunu, sağlık kurulu raporunun doğur yönetmelik hükümlerine göre alınmadığını, tüm deliller toplanmadan eksik inceleme ile karar verildiğini, aleyhlerine hükmedilen vekalet ücretinin maktu olarak değil nısbi olarak hükmedilmesi gerektiğini belirterek kararın kaldırılmasını istemiştir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.Dava dilekçesi incelendiğinde, davacının geçici ve kalıcı iş göremezlik tazminatı istemiyle eldeki davayı açtığı anlaşılmaktadır.
 Dosya kapsamında alınan ve Atatürk Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen 04.03.2020 tarihli raporda, davacının tedavi belgeleri incelenerek yapılan değerlendirmede, davacının sağ ayak dışa dönük ve yürüyüş bozukluğunun kaza ile illiyet bağı bulunmadığı, davacının kaza nedeniyle oluşan kot fraktürleri ve gelişen karaciğer etrafında sıvama tarzında mayi (sıvı) ve pnömobilia (hava) nedeniyle 50 gün geçici iş göremez halinde olacağının açıklandığı ve söz konusu bu raporun tarafların itirazına uğramadığı görülmüştür. Bu halde, yerel mahkemece, davacının yolcu olduğu ve kazanın meydana gelmesinde kusuru bulunmadığı göz önüne alınarak, alanında uzman aktüer bilirkişiden davacının 50 iş günü geçici iş göremezliği nedeniyle geçici iş göremezlik tazminatı hesabı yapılması için rapor alınması, toplanmış ve toplanacak delilller bir arada değerlendirilerek varılacak sonuca göre bir karar verilmesi gerekirken, yazılı şekilde davanın reddine karar verilmesi doğru görülmemiştir.
 
@@ -119,6 +133,8 @@ Dosya kapsamında alınan ve Atatürk Üniversitesi Tıp Fakültesi Adli Tıp An
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 12. Asliye Ticaret Mahkemesi'nin 29/09/2020 tarih ve 2019/499 Esas 2020/457 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2024/365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014591400)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 

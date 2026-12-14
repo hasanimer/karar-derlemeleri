@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2024/168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998475400)
+
 2918 sayılı Karayolları Trafik Kanunu'nun (KTK) 90'ıncı maddesinde yer alan "bu Kanun çerçevesinde hazırlanan genel şartlarda öngörülen usul ve esaslara tabidir" bölümündeki "bu Kanun çerçevesinde hazırlanan genel şartlarda" ibaresinin, Anayasa Mahkemesinin 7/7/2020 gün ve 2019/40 (E) - 2020/40 (K) sayılı kararıyla;
 19/6/2021 gün ve 31516 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7327 sayılı Kanun'un 18'inci maddesi ile KTK'nin 90'ıncı maddesinin 1'inci fıkrasına eklenen tümce ve fıkranın ise Anayasa Mahkemesi’nin 29/12/2022 gün ve 2021/82 (E) - 2022/167 (K) sayılı kararıyla Anayasa'ya aykırı olduğu gerekçesiyle iptaline karar verilmesi nedeniyle iş gücü kaybı tazminat hesaplamasının %1,8 teknik faiz uygulanarak yapılmasına ilişkin Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları ekindeki cetvellerin kullanılması ve iş gücü kaybı tazminatının %2’yi geçmemek üzere belirlenen iskonto oranıyla hesaplanması olanağı bulunmadığının anlaşılması karşısında, davacının sürekli sakatlıktan kaynaklanan zararının, işleyecek (bilinmeyen) devre bakımından her yıl için gelirin %10 artırılıp %10 iskonto edilmesi esasına dayanan progressive rant yöntemi kullanılarak hesaplanmasında isabetsizlik görülmemiş; destekten yoksun kalma tazminatının PMF 1931 yaşam tablosunda öngörülen yaşam süresinden uzun olan TRH 2010 yaşam tablosuna göre hesaplanmasının istinaf başvurusunda bulunan davalı ...
 Sigorta AŞ aleyhine sonuç doğuracağı anlaşıldığından, adı geçen davalı ... şirketi vekilinin bu nedene dayalı olarak istinaf kanun yoluna başvurmakta hukuki yararı bulunmadığı sonucuna ulaşılmıştır.
@@ -37,6 +39,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacılar, davalılar ..
 
 ## İstanbul BAM 40. HD 2024/165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998501100)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -49,6 +53,8 @@ Somut olay yukarıda açıklanan yasal düzenlemeler ve ilkeler ışığında de
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:I-Davalılar ... ve ... vekillerinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 8. HD 2024/147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996772800)
 
 İstinaf nedenleri; davacının sigortalı bir işte çalıştığı ve ne kadar maaş aldığı ispatlanamadığı halde geçici ve sürekli iş göremezlik tazminatı ile fahiş miktarda manevi tazminata hükmedilmesinin haksız zenginleşmeye sebebiyet vereceğinden, usul ve yasaya aykırı olduğu, ayrıca faiz başlangıcının da kaza tarihinden değil, dava tarihinden başlatılması gerektiğinin karar yerinde gözetilmemiş olmasının da isabetsiz olduğu, bu nedenlerle de ilk derece mahkemesince verilen hatalı kararın kaldırılması gerektiğine yöneliktir. Dava; trafik kazası neticesinde meydana gelen cismani zarara dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.
 1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesiyle çıkarılan sonuç ve oluşturulan hükümde usul ve yasaya aykırı bir yön bulunmamasına ve özellikle her ne kadar davacının dava dilekçesinde kaza tarihinde 3.000,00-TL ücret karşılığında TV programcısı olarak çalıştığı ileri sürülmüş ise de, davacının kaza tarihi itibariyle elde ettiği kazançlara ilişkin bordro, SGK hizmet dökümü gibi herhangi bir belge ibraz edilemediğinden, SED araştırmasına göre muhabir olarak çalıştığı anlaşılan davacı gelirinin asgari ücret olduğu varsayımıyla yapıldığı anlaşılan maddi tazminat hesaplamasının da istinaf eden davalı taraf bakımından aleyhe bir durum oluşturmaması ve kişinin beden gücü kaybından kaynaklı maddi zararının meydana gelmesi için mutlaka sigortalı olarak çalışmasının da gerekmemesine göre, mahkemece 16/07/2019 günlü aktüer bilirkişi raporunun hükme esas alınmasında istinaf edenlerin sıfatına ve istinaf nedenlerine göre herhangi bir isabetsizlik tespit edilemediğine göre; davalılar vekilinin açıklanan hususları amaçlayan istinaf itirazlarının reddi gerekmiştir.
@@ -63,6 +69,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yuka
 
 ## Ankara BAM 35. HD 2024/125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996203700)
+
 Davacı vekili dava dilekçesinde; 01.03.2018 tarihinde, davalı ... Sigorta A.Ş. tarafından ZMMS ile sigortalı, davalı .... San.
 
 …
@@ -74,6 +82,8 @@ Davalı ... Sigorta Anonim Şirketi vekili cevap dilekçesinde; Müvekkil sigort
 Davalıların kusur raporuna yönelik istinaf sebeplerinin incelenmesinde; haksız fiilden kaynaklanan maddi ve manevi tazminat davasında kusur oranının doğru şekilde tespit edilmiş olması önemlidir. Kusur, haksız fiilden kaynaklanan tazminat davalarında, tazminat miktarının belirlenmesi açısından önemli olduğu kadar birden fazla kişinin eyleme katılması durumda, tazminattan sorumlu olanların ne oranda sorumlu olacağını da belirlediğinden, kusur oranın doğru şekilde tespit edilmesi gerekir. Kusurun tespitinde taraflar arasında olayın oluş şeklinin uyuşmazlık konusu olması durumunda, dosyaya sunulan deliller çerçevesinde kazanın oluş şekli tespit edilerek kusur belirlenmelidir. Trafik kazalarında Kaza Tespit Tutanağı, kazanın oluş şekline yönelik aksi sabit oluncaya kadar geçeli bir delil ise de, aksi her zaman ileri sürülebileceğinden, görülmekte olan davada kazanın Kaza Tespit Tutanağında kabul edilen şekilde olmadığının ileri sürümesi halinde, bu kapsamda deliller değerlendirilmeden kusur tespiti yapılamaz.
 
 ## İstanbul BAM 40. HD 2024/98 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987112200)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -89,6 +99,8 @@ Asliye Ceza Mahkemesinin 2023/249 E. sayılı dosya içeriği, Adli Tıp Kurumu 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; A-Davacı vekilinin, yukarıda esas numarası yazılı ilk derece mahkemesinin, maddi tazminat talebi yönünden ihtiyati haciz talebinin reddine ilişkin 07/08/2023 tarihli ara kararına yönelik istinaf başvurusunun HMK'nin 353/1-b/1. maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 8. HD 2024/81 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994564000)
 
 Sigorta A.Ş arasında yapılan sulh protokolü gereği maddi tazminat talebi yönünden davanın tüm davacılar yönünden konusunun kalmadığı belirlenmekle yargılama aşamasında konusuz kalan maddi tazminat davası yönünden karar verilmesine yer olmadığına; manevi tazminat davası yönünden tarafların kusur durumu, kazanın oluş şekli , tarafların ekonomik-sosyal durumları, davacıların çektikleri elem ve ızdırap vs. tüm hususlar birlikte değerlendirildiğinde manevi tazminat isteminin kısmen kabulü gerektiği'' gerekçesiyle,1- Yargılama aşamasında konusuz kalan maddi tazminat davası yönünden karar verilmesine yer olmadığına, 2-Manevi tazminat davasının kısmen kabulü ile, davacı ... için 25.000 TL ve çocukları, davacı ... için 20.000 TL, davacı ... için 12.000 TL, davacı ... için 12.000- TL, davacı ... için 12.000 TL olmak üzere toplam 81.000-TL manevi tazminatın davalı ... ve ...'dan 14.01.2016 kaza tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsiline, aşan manevi tazminat talebinin reddine, karar verilmiştir. Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. İstinaf nedenleri:
 Davacı vekili; mahkemece hükmedilen manevi tazminatın az olduğunu belirterek kararın kaldırılmasını istemiştir. Dava, trafik kazasından kaynaklanan ölüm nedeniyle maddi ve manevi tazminat istemine ilişkindir.
@@ -142,6 +154,8 @@ Dava; trafik kazası nedeniyle araçta meydana gelen hasar ve değer kaybı ile 
 Somut olayda trafik kazasının maddi hasarlı olduğu ve davacının yaralanmadığı anlaşılmakla bu durumda davacının kaza nedeniyle manevi tazminat isteme şartları oluşmadığından manevi istemin reddine karar verilmesi gerektiğinden ilk derece mahkemesinin bu husustaki takdirinde isabetsizlik bulunmadığından davacı vekilinin istinaf isteminin reddi gerekmiştir. (Yargıtay 4.HD 08/12/2020 tarih 2020/1003 E 2020/4213 K)
 
 ## İstanbul BAM 9. HD 2023/2321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984656500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

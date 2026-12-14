@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/1494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972285400)
+
 Davacı vekili dava dilekçesinde; 11/09/2017 tarihinde davalı ...'e ait olan, diğer davalı ...'in sevk ve idaresindeki, davalı sigorta şirketi tarafından ZMMS ve İMMS ile sigortalı aracın, davacı sevk ve idaresindeki araca çarpması sonucu meydana gelen trafik kazasında davacının ağır yaralandığını, kazanın meydana gelmesinde davalı araç sürücüsünün tam kusurlu olup, davacının kusuru olmadığını, davalıların müvekkillerinin zararlarından sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00-TL maddi tazminat ile 100.000,00-TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
 …
@@ -41,11 +43,15 @@ Davalı Sigorta vekilinin ve davalı ... ile ...vekilinin yerel mahkeme kararın
 
 ## İstanbul BAM 40. HD 2023/1478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967314300)
+
 Somut olay yukarıda yapılan açıklamalar ışığında değerlendirildiğinde; makine mühendisi bilirkişilerin raporları ile "Maddi Hasarlı Trafik Kazası Tespit Tutanağı" içeriği, hasar dosyasına eklenen kazaya ilişkin fotoğraflar dikkate alındığında, davaya konu kaza ile oluşan hasar arasında uyumsuzluk bulunduğunun kanıtlanamadığının anlaşılması karşısında, TTK'nin 1409'uncu maddesinin 2'nci fıkrası uyarınca rizikonun teminat dışında kaldığına ilişkin ispat yükünün davalı sigorta şirketine ait olduğu kabul edilmiş; rizikonun gerçekleşmesi nedeniyle zarar gören motosikletin onarım maliyetinin, dosyaya eklenen ZMSS ekspertiz raporu ile fotoğrafların içeriğinden anlaşılan somut olgu ve ölçütlere dayalı biçimde belirlendiğinin; davaya konu motosiklette oluşan değer kaybının, hasarsız emsallerinin değeri ile kazadan sonra onarılmış değeri arasındaki fark esas alınarak, usul ve kanuna uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve yeterli gerekçeyi de taşıyan makine mühendisi bilirkişinin raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/1472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967828500)
 
 Dava, trafik kazasından kaynaklanan sürekli bedensel zarar tazminatı istemine ilişkindir.
 
@@ -62,6 +68,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ... Sigorta A�
 
 ## İstanbul BAM 8. HD 2023/1379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939186400)
+
 Yani mevcut durumda ispat külfeti davalı ... şirketinin ileri sürdüğü gibi HMK.nın 190/1 maddesi uyarınca davacı tarafta değil aksine rizikonun davacı sigortalının iddia ettiği gibi gerçekleşmediğini savunan davalı ... üzerindedir. Davalı taraf dosya kapsamındaki deliller itibarı ile ispat külfetini yerine getirmemiştir.Hasar ve ikame araç bedeline ilişkin ise gerek alınan ekspertiz raporu ile uygunluk göstermesi gerek ise de piyasa koşullarını gözetmesi nedeniyle ... tarafından tanzim edilen 15/01/2019 tarihli bilirkişi raporu hükme esas alınmış olup davanın kabulüne dair aşağıdaki şekilde hüküm kurmak gerekmiştir." gerekçesi ile;1-Davanın KABULÜNE,35.300,51 TL hasar bedeli ve 1.200,00 TL aracın kullanılmamasından dolayı meydana gelen zarar olmak üzere toplam 36.500,51 TL'nin 14/06/2017 tarihinden itibaren işleyecek avans faizi ile davalıdan alınarak davacıya verilmesine karar verilmiş, verilen karar davalı vekili tarafından istinaf edilmiştir.Davalı vekilinin istinaf sebepleri;
 12.09.2019 tarihli ATK raporunda; olayla ilgili olarak kaza tespit tutanağı düzenlenmediği veya ibraz edilmediği, tanık olarak gösterilen davacı şirket muhasebe çalışanının zararın nasıl meydana geldiğini görmediği, bu itibarla mevcut bilgi ve belgelerden kazanın ne şekilde meydana geldiğinin kesin olarak saptanmasının mümkün olmayacağının açıkça tespit edildiği, davacı tarafın davasını ispat edemediği sabit olmakla, ispat edilememiş dava hakkında red kararı yerine kabul kararı verilmesinin hatalı olduğu, ayrıca ATK raporunda mevcut hasar bedelinin 30.240,80-TL olduğu, ikame araç bedelinin ise 630,00-TL olduğu tespit edilmesine rağmen mahkemece, tek bilirkişi tarafından hazırlanan ve davacı lehine olan 15.01.2019 tarihli bilirkişi raporunun hükme esas alınmasının da hakkaniyete aykırı olduğu, müvekkili şirketin yalnızca dava tarihinden itibaren faizden sorumlu olmasına ve dava konusu olaya uygulanması gereken faiz yasal faiz olmasına rağmen kaza tarihinden itibaren reeskont faizine hükmedilmesinin mevzuata aykırı olduğu hususlarına ilişkindir. Dava, kasko sigorta poliçesinden kaynaklanan tazminat istemine ilişkindir.Dosya kapsamından; davacı ... şirketine ...
 
@@ -70,6 +78,8 @@ Yani mevcut durumda ispat külfeti davalı ... şirketinin ileri sürdüğü gib
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 17/12/2019 tarih ve 2017/830 Esas 2019/1192 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/2 maddesi gereğince KISMEN KABULÜNE, a/İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran taraflar tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2-)İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 17/12/2019 tarih ve 2017/830 Esas - 2019/1192 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/1255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949851700)
 
 Davalı ... vekili cevap dilekçesinde; dava konusu olayın meydana geldiği yer itibariyle Ankara mahkemeleri yetkisiz olup davanın kaza yeri mahkemelerinde açılması gerekliliği nedeniyle yetki yönünden reddine karar verilmesini ayrıca müvekkili Bakanlık yönünden davanın hizmet kusurundan doğan zararların giderimine ilişkin davaların idari yargı görev alanı içerisinde değerlendirilmesi gerektiğinden yargı yolu nedeniyle red kararı verilmesi gerektiğini, görev yönünden de Asliye Ticaret Mahkemesi görev alanında bulunmadığını, davanın görev yönünden, zamanaşımı ve hak düşürücü süre yönünden reddi gerektiği, olayın meydana gelişinden idarenin bir kusuru bulunmadığını, anne ve babanın maddi destek taleplerinin yerinde olmadığını, tarafların sosyal ve ekonomik durumları dikkate alınarak tazminata hükmedilmesi gerektiğini, idarelerden ve SGK'dan ödeme yapılması durumunda bunun tazminattan düşülmesi gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -93,6 +103,8 @@ Davacılar vekili ve davalı ... vekilinin istinaf başvurusunun 6100 sayılı H
 
 ## İstanbul BAM 40. HD 2023/1213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943830100)
+
 Dava, kasko sigorta sözleşmesinden kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -103,6 +115,8 @@ Kural olarak zararın teminat dışı olduğunu ispat yükü, davalı sigortacı
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2023/1023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903121800)
 
 İstinaf nedenleri;
 Müvekkilinin sorumluluğunun (plakasının tespit edilemediği iddia edilen) araç sürücüsünün kusuru oranında ve poliçe limiti ile sınırlı olduğu, trafik kazasına; plakası tespit edilemeyen bir araç sürücüsünün sebebiyet verdiği hususunun davacı tarafça ispat edilemediği, buna rağmen zarara plakası tespit edilemeyen araç sürücüsünün sebep olduğunun kabulü ile müvekkili davalının sorumluluğu yoluna gidilmesinin usul ve yasaya aykırı olduğu, devlet memuru olan davacının geçici iş göremezlik zararından müvekkilinin bir sorumluluğunun bulunmadığı, hükme esas alınan aktüer raporunun; teknik faiz uygulanmaksızın TRH 2010 yaşam tablosu ve progresif rant yöntemine göre hazırlanmış olması nedeniyle hükme esas alınmasının hatalı olduğu, maluliyete ilişkin raporun Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre düzenlenmesi gerekirken, Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik hükümlerine göre düzenlenen raporun hükme esas alınmasının doğru olmadığı, hükme esas alınan maluliyet raporunun davacının muayenesi yapılmadan tıbbi evraklar üzerinde düzenlendiği, davacının emniyet kemeri takmamasının müterafik kusur oluşturacağının gözetilmediği,
@@ -132,6 +146,8 @@ Somut olayda, 16/04/2017 tarihinde davacıya ait sigortalı araçta teknik neden
 verilmesinin doğru olmadığı, ilk derece mahkemesince hasar bedeli bakımından alınan bilirkişi raporunun hüküm kurmaya elverişli olduğu, kasko sigorta poliçesinin kural olarak sigortalı araçta meydena gelen maddi kayıpları teminat altına aldığı, dava konusu poliçede, değer kaybının teminat altına alındığına dair özel bir kloz olmadığı gibi, ikame araç teminatının, bedel olarak değil, hizmet olarak verildiği, bu nedenle, davacının bu yöndeki taleplerinin reddine karar verilmesi gerektiği anlaşılmıştır.
 
 ## İstanbul BAM 43. HD 2023/846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948479800)
 
 İLK DERECE MAHKEMESİ KARARI:
 İlk derece mahkemesince yapılan yargılama ve alınan bilirkişi raporu doğrultusunda, 20/06/2016 tarihinde dava konusu makinenin taşındığı aracın önüne hayvan çıkması sonucu, ani fren yapılması sebebiyle dorse üzerindeki CNC makinesinin araçtan düştüğü ve hasarlandığı, meydana gelen hasarı oluşturan etkenin gabariyi aşan yükleme olduğu, makinenin dorseye yeterli sağlamlıkla tespit edilmediği, makinenin 7.300 kg olduğu, TMM sorumluluğunun 8,33 SDR X 7.300 kg = 60.809 SDR ile sınırlı olduğu, kaza tarihi itibariyle 1 SDR = 1.2492.-EURO olup, taşıyıcının sorumluluğunun 75.965,04.-EURO olduğu, kazanın oluşum şekli dikkate alındığında, davacının oluşan zarardan tam sorumlu olduğu, davalının düzenlenen mali sorumluluk sigortası kapsamında, davacının kusurlu eylemlerinden kaynaklanan zararları poliçedeki limitler dahilinde ödemekle yükümlü olduğu gerekçesiyle davanın kısmen kabulüyle 75.855,38 EURO alacağın 16/06/2017 tarihinden itibaren 1 yıl vadeli aynı cins mevduata Devlet Bankalarının uyguladığı en yüksek faiziyle birlikte davalıdan alınıp davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.Bu karara karşı taraflar vekilleri tarafından istinaf başvurusunda

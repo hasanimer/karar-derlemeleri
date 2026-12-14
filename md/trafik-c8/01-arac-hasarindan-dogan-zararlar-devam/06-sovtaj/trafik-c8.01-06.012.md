@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2022/1437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813553500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, sigortalı araç sürücüsü dava dışı ...'nın seyir halinde iken, davacıya ait ve dava dışı ... sevk ve idaresindeki ... plakalı aracın önünde yavaşlaması esnasında bu araca arkadan çarptığı, ... plakalı davacı aracının çarpmanın etkisiyle savrularak önünde dönüş için yavaşlayan dava dışı ... plakalı araca arkadan çarptığı, sigortalı araç sürücüsünün kazanın meydana gelmesinde %100 oranında kusurlu olduğu, kaza nedeniyle davacının aracında yedek parça, işçilik ve KDV dahil 17.084,68 TL hasar meydana geldiği, aracın kaza tarihindeki piyasa rayiç değerinin 34.000,00 TL ve hurda değerinin 18.500,00 TL olduğu, davacı aracının onarımının ekonomik olmadığı, pert total kabul edilmesi gerektiği, buna göre davacının gerçek zararının 34.000,00 TL - 18.500,00 TL = 15.500,00 TL olduğu, araç pert totale tabi tutulduğundan değer kaybı oluşmayacağı gerekçesiyle davacının hasar bedeli talebinin kabulü ile 15.500,00 TL hasar bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, davacının değer kaybı talebinin reddine, delil tespiti talebi hasımsız olarak yapıldığından delil tespiti
 giderlerinin davacı üzerine bırakılmasına karar verilmiştir.
@@ -44,6 +46,8 @@ Kusur ve araç hasarı konusunda uzman bilirkişi tarafından kazaya karışan a
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811469300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacının Almanya'da yaşadığından gerçek zararın Almanya'daki şartları göre hesaplanması gerekmekle alınan bilirkişi raporunda ekspertiz raporunda belirlenen değişmesi gereken parçaların kazaya bağlı değişmesi gereken parçalar olduğu ve parça bedelleri ile işçilik ücretlerinin piyasa rayicine uygun olduğu belirtilmekle, ekspertiz raporunun aracın görülerek hazırlanması, bilirkişinin de raporun kaza ile uyumlu olduğu belirlemesi nedeniyle davanın kabulü poliçe limiti ile sorumlu olmak kaydı ile 2.123,00-Euro maddi tazminatın 09/10/2018 tarihinden itibaren kamu bankalarının bu para cinsinden açtığı 1 yıl vadeli mevduat hesaplarına uyguladığı en yüksek faizi ile birlikte alınarak fiili ödeme tarihindeki TL karşılığının davalıdan alınarak davacıya verilmesine, ekspertiz ücretinin yargılama gideri kapsamında değerlendirilmesine karar verilmiştir.
 
@@ -79,6 +83,8 @@ Davacı ... Tic. Ltd. Şti. vekili ile davalılar ... ve ... .......vekilinin is
 
 ## İstanbul BAM 12. HD 2022/1209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804309600)
+
 İLK DERECE MAHKEMESİ KARARI VE SÜREÇ: Mahkemece 08/09/2017 tarihinde; davacının davaya dayanak olarak gösterdiği, ... nolu nakliyat emtia abonman sigorta poliçesi ile sigortalanan ... A.Ş'ye ait beyaz eşya emtiasının Tekirdağ'dan Trabzon'a nakliyesinin davalı tarafından gerçekleştirildiği, poliçe vade tarihinin 31/12/2012-01/01/2014 tarihleri olduğu, 18/08/2014 tarihinde oluşan hasar nedeniyle poliçenin kaza tarihini kapsamadığı, bu nedenle davacı şirketin sigortalısının haklarına halefiyet şartını sağlamadığı, halefiyet şartı bulunmayan davacının aktif husumet ehliyeti bulunmadığı gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -95,6 +101,8 @@ Bu durumda mahkemece emtiadaki hasar ve sovtaj bedelinin denetime elverişli bir
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne, İstanbul 2. Asliye Ticaret Mahkemesi 'nin 2019/5 Esas - 2019/318 Karar sayılı 09/04/2019 tarihli kararının, HMK.'nun 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine …
 
 ## İzmir BAM 20. HD 2022/916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786933900)
 
 Davacı vekili dava dilekçesinde özetle; 15/11/2017 tarihinde ...
 
@@ -116,6 +124,8 @@ Davacıya ait yabancı plakalı aracın trafik kazasında uğradığı zararın�
 
 ## İzmir BAM 11. HD 2022/847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765325600)
+
 Davalı ..., kazanın Düzce ili ile Hendek ilçesi arasında meydana geldiğini, yetkili mahkemenin Düzce veya Hendek Mahkemeleri olduğunu, yabancı plakalı davacı aracının yeşilkart olmadan ülkeye giremeyeceğini, Türkiye Motorlu Taşıt Bürosuna müracaatı gerektiğini, yabancı plakalı araç için gerçek kişilerin muhatap alınmasına gerek olmadığını, meydana gelen trafik kazasında talep edilen zararın oluşmayacağını, sigortaya yasal süre içinde başvuru yapılması halinde limit dahilinde sigortadan zararın karşılanacağını, kazada şahsi kusurunun olmadığını, davacı aracının çok süratli olduğunu savunarak davanın reddini istemiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kazanın oluşumunda davalı sürücünün %100 kusurlu olduğu, kullanımında bulunan aracın kaza tarihinde ...
@@ -130,6 +140,8 @@ Mahkemece hükme esas alınan ATK raporunda Almanya'daki bilirkişilik bürosu t
 Davalı ...'ın istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758971500)
 
 Dava ve birleşen dava, trafik kazasından kaynaklanan araç hasar, gelir kaybı ve tespit masrafı tazminatı istemine ilişkindir.
 
@@ -147,6 +159,8 @@ Aleyhe bozma yasağı gereğince de davalı lehine olan faiz başlangıç tarihi
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2022/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752245700)
 
 Davacı vekili, davalı sigorta şirketine kaskolu bulunan ...plaka sayılı aracın sigorta süresi içerisinde 28/02/2014 tarihinde karıştığı trafik kazasında pert mertebesinde hasarlandığını, kasko poliçesinde aracın kasasına da olacak şekilde teminat verildiğini, ancak davalı sigorta şirketinin kasko bedelini ödemediğini, bu nedenle hakkında yapılan icra takibinde ise icra takip tutarının, aracın kasasız bedeli olan 60.000,00 TL'lik kısmının ödendiğini, ancak klima dahil araç kasasından kaynaklanan hasar tutarına ise itiraz edildiğini belirterek icra takibine vaki itirazın iptaline ve icra inkar tazminatına karar verilmesi talebinde bulunmuştur.
 

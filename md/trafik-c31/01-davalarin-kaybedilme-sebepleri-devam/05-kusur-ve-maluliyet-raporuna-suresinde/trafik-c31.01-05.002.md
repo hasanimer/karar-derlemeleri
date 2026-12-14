@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191844400)
+
 Sigortası Genel Şartları A.3.2 maddesi kapsamında karşılığı olmamakla beraber, benzetilerek; bel kemiğinin belirgin bir eğilme nedeniyle hareketsizliği: %30 olduğu, kişideki kaybının benzetilerek oranlayarak (x1/2) %15 olduğu, her ne kadar 19/03/2018 tarihli bilirkişi heyeti raporunda, tam kaynamamış çene kırığı üzerinden ...Sigortası Genel Şartlarının 8/B maddesi kapsamında %12.5 oranında maluliyete karşılık geleceği belirtilmişse de, dosyada mevcut olay tarihli ve sonrasında düzenlenen tüm tıbbi evrakta kişinin çene kemiğinde kırık meydana geldiğine dair bir tıbbi kayıt bulunmadığı gibi, olay tarihli grafiler üzerinde Kurulumuzda yapılan incelemede de çene kemiğinde kırık tespit edilmediği, kişiye olay tarihinde ve akabinde yapılan muayene ve tetkiklerde saptanan, sol skapula, servikal-torakal-lomber vertebra, kot kırıkları ile dava konusu trafik kazası arasında tıbben illiyet bağı bulunduğu hususlarının tespit edildiği anlaşılmıştır.İlk Derece Mahkemesince verilen ilk kararda hükme esas alınan 17/10/2018 tarihli kök ve ek raporların davacı vekiline HMK 281. maddesi gereğince ihtarat içeren tebligat ile tebliğ edildiği halde davacı vekilinin süresi içerisinde rapora miktar ve
 hesaplama bakımından itiraz etmediği, bu rapordaki miktarlara göre bedel artırım dilekçesi sunduğu; bu durumda HMK'nın 281. maddesi çerçevesinde bilirkişi raporundaki hesaplama bakımından karşı taraf lehine usuli kazanılmış hak oluştuğu anlaşılmış olup, davalı vekilince güncel asgari ücret üzerinden tazminatın belirlendiği yönünden istinaf itirazı sunulmuş ise de, Mahkemenin kaldırma ilamından sonraki hükmünde, kaldırma kararından önceki ilk bilirkişi raporundaki hesaplamaya itibar edildiği ve davacının bu doğrultuda sunduğu 21/11/2019 tarihli ıslah dilekçesine göre karar verildiği görülmekle bu yöndeki istinaf itirazı yerinde görülmemiştir.
 
@@ -52,6 +54,8 @@ ATK dan alınan rapor ile delil tespiti dosyasında trafik bilirkişisinden alı
 
 ## İzmir BAM 4. HD 2025/2257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180778600)
+
 Davacı vekili 10/02/2022 tarihli dilekçe ile; davada maddi tazminat bakımından davalılardan ... Sigorta ile haricen anlaşma sağlandığını ve ... Sigorta tarafından maddi tazminat ödemesi yapıldığını, harici Sulh Anlaşması gereğince davacının maddi tazminat davasından feragat edeceğini, davalı ...
 
 …
@@ -77,6 +81,8 @@ Davalı ...'in istinaf başvurusu yerinde görülmediğinden 6100 Sayılı HMK'n
 
 ## İstanbul BAM 9. HD 2025/2123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185569400)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -94,6 +100,8 @@ A-Davalı ... ... İlaç Ticaret Limited Şirketi vekilinin istinaf başvurusunu
 
 ## Adana BAM 3. HD 2025/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170424100)
+
 Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; ... plakalı aracın müvekkili şirket tarafından 24/03/2015-2016 tarihleri arasında geçerli olacak şekilde ZMMS poliçesi ile sigortalı olduğunu, müvekkili şirketin sorumluluğunun poliçe limiti ve sigortalısının kusuru ile sınırlı olduğunu, tarafların kusur oranlarının ve davacının maluliyetinin tespiti için Adli Tıp Kurumundan rapor alınması gerektiğini, davacının gerekli emniyet tedbirlerini almadan motosiklete binmesinin tespiti ile müterafik kusur indirimi yapılması gerektiğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulüne; maddi tazminat yönünden; 120.594,19 TL kalıcı iş göremezlik 1.365,65 TL geçici iş göremezlik olmak üzere toplam 121.959,84 TL maddi tazminatın davalı sigorta şirketi yönünden dava tarihinden (09/11/2015) diğer davalılar ... Büyükşehir belediyesi ile davalı ...'dan kaza tarihinden (08/10/2015) itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, manevi tazminat yönünden; 30.000,00 TL manevi tazminatın kaza tarihinden (08/10/2021) itibaren işleyecek yasal faiziyle birlikte davalılar ...
@@ -103,6 +111,8 @@ Davalı ... Sigorta Şirketi vekili cevap dilekçesinde özetle; ... plakalı ar
 Dairemizin 19.12.2023 günlü kaldırma kararından sonra davacının maluliyeti hususunda ATK İhtisas Kurulundan rapor alınmış olup, söz konusu rapor davacının kaza tarihinde yürürlükte olan yönetmelik hükümlerine göre düzenlenmiştir. Buna göre, davacının iş bu davaya konu trafik kazası nedeni ile %10 oranında maluliyetinin olduğu anlaşıldığına göre bu oran esas alınmak sureti ile davacının maddi zararının belirlenmesi gerekmektedir. Ne var ki, davacı tarafından 2021 yılında alınan hesap bilirkişi raporuna süresi içerisinde itiraz edilmemiş olduğundan davalı yönünden artık 2021 yılı asgari ücret verilerinin kesinleştiği, dolayısı ile davacının zararının 2021 yılı asgari ücret verileri kullanılmak sureti ile belirlenmesi gerekmektedir. Buna rağmen mahkemesince davacının zararının 2025 yılı asgari ücret verilerine göre hesaplanması doğru olmamıştır. Bu açıdan, davalının usulü kazanılmış hakkının korunması amacı ile hesap bilirkişi raporunda belirlenmiş olan 2021 yılı itibarı ile maluliyetinden kaynaklı olarak 70.892,98 TL zararının bulunduğu, geçici iş göremezliğine ilişkin olarak ise 1.365,65 TL zararının bulunduğu tespit edilmiştir.
 
 ## İstanbul BAM 9. HD 2025/2023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183453600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket nezdinde ZMMS poliçesi ile ... plakalı aracın teminat altına alındığı, aracın 14/10/2015 tarihinde karışmış olduğu kaza sonucu ...'nın yaralandığını, Kaza Tespit Tutanağına göre ... plakalı aracın %75, ... plakalı aracın ise %25 kusurlu olduğu tespit edildiğini, ... adına Ankara 4. Asliye Ticaret Mahkemesi’nin 2015/858 Esas sayılı dosyası üzerinden verilen 2017/321 Karar ve 13.04.2017 tarihli kesin karar gereği işbu borcun konu edildiği Anakara 13. İcra Müdürlüğünün ...
 
@@ -120,6 +130,8 @@ Davalı ... Mağazacılık A.Ş. vekilinin yukarıda esas ve karar numarası yaz
 
 ## İstanbul BAM 8. HD 2025/1697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177375200)
+
 Davacılar vekili asliye hukuk mahkemesine hitaben sunduğu dava dilekçesinde özetle; davalı ... ... şirketinin işleteni, davalı ...'un maliki, davalı ...'ın sürücüsü olduğu ve davalı sigorta şirketi nezdinde de ZMM sigortalı bulunan... plaka sayılı kamyona, sevk ve idaresindeki ... plaka sayılı araçla arkadan çarpması neticesinde meydana gelen 24/04/2013 günlü trafik kazasında ...'ın hayatını kaybettiğini, kazanın oluşumuna, seyir sırasında arızalanan... plaka sayılı aracı, gerekli güvenlik önlemleri almadan park eden davalı araç sürücünün sebebiyet verdiğini, kaza tarihinde net 1.500.00-TL aylık gelire sahip ...'ın ölümü ile eşi ve çocukları olan davacıların, desteğinden yoksun kaldıklarını, uğranılan zararın giderilmesi için davalı sigorta şirketine yapılan başvuru sonucunda 13/05/2013 tarihinde davacı eş Nursen için 21.244,00-TL, davacı çocuk ... için 2.049,00-TL olmak üzere toplam 23.293,00-TL tazminat ödemesi yapılmış ise de, yapılan bu ödemenin gerçek zararı karşılamadığını belirterek, fazlaya ilişkin haklar saklı kalmak kaydıyla davacı ... için 500,00-TL maddi ve 50.000,00-TL manevi, davacı ... için 500,00-TL maddi ve 15.000,00-TL manevi ve davacı ... için de 25.000,00-TL
 manevi tazminat toplamı olan 91.000,00-TL'nin olay tarihinden işletilecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiş;
 04/05/2017 günlü ıslah dilekçesi ile de davacı eş için talep ettikleri destek tazminatı miktarının 544.126,31-TL'ye, davacı ... için olan destek tazminatı miktarını da 73.456,59-TL'ye çıkarttıklarını açıklamıştır.Davalılar davanın reddine karar verilmesini savunmuşlardır.Mahkemece yapılan yargılama sonucunda;-Davacı yanın davacılar ... ve ... için maddi tazminat istemi ıslah dilekçesi ile birlikte değerlendirilerek;-Davalılardan Sigorta Şirketi açısından poliçe limiti de gözetilerek 170.529,52-TL ... için, 17.265,73-TL ... için 13/05/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte bu davalıdan alınarak, davacılara ÖDENMESİNE, fazlaya ilişkin istemin REDDİNE,-Diğer davalılar açısından davacılardan ... için 19.319,58-TL, ... için 1.956,06-TL maddi tazminat açısından davanın KISMEN KABULÜNE, kaza tarihinden itibaren işleyecek yasal faiziyle birlikte diğer davalılardan dayanışmalı olarak TAHSİLİ ile, davacılara ÖDENMESİNE, fazlaya ilişkin istemin REDDİNE,-Davacıların ayrı ayrı manevi tazminat istemleri davalılardan ...
@@ -135,6 +147,8 @@ manevi tazminat toplamı olan 91.000,00-TL'nin olay tarihinden işletilecek yasa
 
 ## İstanbul BAM 9. HD 2025/1594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174710700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -147,6 +161,8 @@ Davalı vekilinin maluliyet raporu, KTK'nın 111/2. maddesinde düzenlene hak d�
 A- Davalı vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/1556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177928300)
 
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -164,6 +180,8 @@ Sigorta A.Ş' den sadace manevi tazminat talep edildiği halde kurulan hükümde
 A- Davalılar ... Sigorta A.Ş. vekili ve... vekilinin istinaf başvurusunun reddine; Davacılar vekili ve davalılardan ... ... Sigorta A.Ş. vekilinin vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/1495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181999600)
 
 Davacı vekili Birleşen Ankara 4. Asliye Ticaret Mahkemesi’nin 2018/192 Esas sayılı dosyasına ilişkin dava dilekçesinde; davalı sigorta şirketine ZMMS poliçesi ile sigortalı araç ile müvekkilinin sevk ve idaresindeki aracın çift taraflı olarak karıştığı 12.07.2016 tarihinde meydana gelen trafik kazasında müvekkilinin yaralandığını, müvekkili tarafından sürekli, geçici iş göremezlik zararı ve tedavi giderlerinin tazmini talebi ile Ankara 9. Asliye Ticaret Mahkemesi'nin 2017/883 E.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/1733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099455500)
+
 Davalı ... Sigorta A.Ş vekili cevap dilekçesinde özetle; Karayolları Trafik Kanunu gereğince başvuru şartı yerine getirilmeden dava açıldığını, kabul anlamına gelmemek kaydıyla kazadan kaynaklanan sürekli maluliyetin illiyet bağının Adli Tıp Kurumunca tespitinin gerektiğini, müvekkilinin sorumluluğunun kusur ve gerçek zararla sınırlı olduğunu bildirerek, davanın reddini savunmuştur.
 
 …
@@ -47,6 +49,8 @@ Müterafik kusura yönelik taraflar vekillerinin istinaf itirazlarının değerl
 
 ## İstanbul BAM 40. HD 2024/1697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112965100)
+
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -58,6 +62,8 @@ Yarar ekonomik olabileceği gibi, ortak toplumsal değerleri de ilgilendirebilir
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 26. HD 2024/1680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109483000)
 
 Davacılar vekili, 18.02.2018 tarihinde, davalı ...’e ait olup davalı ...’ın idaresindeki ve davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı aracın, park halinde bulunan davacı...’a ait aracın sürücü kapısı yanında ve davacının elinden tutar vaziyette bulunan müteveffa küçük ...’e çarparak ölümüne neden olduğunu, davalı sürücünün kazadan sonra olay yerinden ayrıldığını, davalı sigorta şirketine yapılan müracaattan sonuç alınamadığını ileri sürerek, HMK’nın 107. maddesi uyarınca davacı anne ve baba ... ve ... için 100,00’er TL destekten yoksun kalma tazminatı ile 100,00 TL cenaze giderinin davalılar ... ve ... yönünden haksız fiil tarihinden, davalı sigorta şirketi yönünden başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, davacı anne ve baba ... ve ... için 50.000,00’er TL, davacı kardeşler ... ve ... için 20.000,00’er TL manevi tazminatın haksız fiil tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ...’ten müştereken ve müteselsilen tahsiline karar verilmesini istemiş, yargılama sırasında davacı... için destekten yoksun kalma tazminatı talebini 26.872,79 TL, davacı ...
 için 76.361,20 TL olarak ıslah etmiştir.
@@ -75,6 +81,8 @@ Kazada vefan eden ... ...'un anne ve babası içen talep edilen destekten yoksun
 
 ## İstanbul BAM 9. HD 2024/1574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075307300)
+
 Yaşam Tablosu ve %1.8 teknik kullanılması gerektiğini, BAM kaldırma kararından önce taraflar için oluşan usuli müktesep hakların gözetilmeden verilen kararın hatalı olduğunu belirterek istinaf yasa yoluna başvurmuştur.Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından;
 29/08/2016 tarihinde ... sevk ve idaresindeki ... plakalı araç ile ... sevk ve idaresindeki ... plakalı aracın çarpışması sonucu, ... plakalı traktörde yolcu olan davacının yaralanması nedeniyle geçici ve daimi iş göremezlik tazminatı talep edildiği anlaşılmaktadır.Mahkemece ilk verilen hükmün istinaf edilmesi üzerine Dairemizin 09/12/2021 tarih, 2019/3212 Esas ve 2021/2122 Karar sayılı kararı ile "...davacı vekilince 12/07/2017 tarihli dilekçesi ile başvuru dilekçesi ve ekleri sunulmuş da olmakla, davacı tarafından yapılan başvuru yapıldığı eksik evrak nedeni ile ödeme yapılmadığı anlaşıldığına göre, dava şartının yerine getirildiği ...2918 sayılı KTK 98. maddesinde ...'nun sorumlu olduğu tedavi giderleri açıkça sayılmış olup bu giderler kapsamında geçici iş göremezlik tazminatının bulunmadığı açıktır.
 Yeni Genel Şartların A.5.b maddesinde açıklanan sağlık giderleri teminatının Sosyal Güvenlik Kurumunun sorumluluğunda olduğu düzenlenmesi ile aynı yönde değişiklik 2918 sayılı KTK'da yapılmadığından Anayasa Mahkemesinin 17/07/2020 tarih, 2019/40 Esas ve 2020/40 Karar sayılı iptal kararı gereğince yeni Genel Şartların A.5.b maddesi sigorta şirketinin sorumluluğunu daraltan nitelikte olduğundan uygulanamayacaktır.
@@ -90,6 +98,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekili ile davalı
 
 ## Adana BAM 3. HD 2024/1558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039901900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın reddine karar verilmiştir.
 
 …
@@ -102,6 +112,8 @@ Müterafik kusurun varlığının tespiti halinde bu durumun Mahkemece resen dik
 
 ## İstanbul BAM 40. HD 2024/1513 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099130500)
+
 Şekli ölçüye göre trafik sicilinde malik görülen kişi işletendir. Maddi ölçüye göre ise trafik sicilinde adı geçen kişinin önemi bulunmamakta olup önemli olan araç üzerindeki fiili hakimiyet, araçtan ekonomik yarar sağlama, masraf ve rizikolara katlanma gibi ölçütlerdir. İşletenin belirlenmesinde doktrin ve Yargıtay'ın kabul ettiği görüş maddi ölçüdür (Yargıtay 17. Hukuk Dairesinin 28/02/2019 tarih, 2016/6712 E. ve 2019/2237 K. sayılı kararı).Davalı ... Şirketi işleten olarak, kazada sürücünün kusurundan dolayı doğan zarardan, kanundan kaynaklanan (tehlike sorumluluğu) sebeple, davacıya karşı müteselsilen sorumludur.Mahkemece alınan 28/12/2020 tarihli, davalı araç sürücünün %70, davacı yayanın ise %30 oranında kusurlu olduğuna ilişkin bilirkişi raporu ile aynı olaya ilişkin Küçükçekmece 20. Asliye Ceza Mahkemesinin 2017/796 (E) sayılı dosyasında alınan 15/05/2018 tarihli raporların örtüştüğü, raporların olayın oluşuna uygun düştüğü nazara alındığında kusura yönelik istinaf itirazı yerinde görülmemiştir. Bununla beraber davacının yaya olması sebebiyle müterafik kusur itirazı değerlendirlmemiştir.Somut olayda, ATK 2.
 İhtisas Dairesi tarafından düzenlenen 07/08/2020 tarihli raporda "Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları hakkında Yönetmelik" hükümlerine göre maluliyetin belirlendiği, tazminat hesabının bu rapor esas alınarak yapıldığı, Yargıtay uygulamasına göre poliçe tarihi itibarıyla uygun yönetmelik hükümlerine göre alınan maluliyet raporuna karşı istinaf başvurusunun isabetli olmadığı kabul edilmiştir. Yargıtay 17. Hukuk Dairesi, genel şartlar değişikliğinden önce ve halen yürürlükte bulunan KTK'nin 98. maddesinin kapsamının belirlenmesi bakımından vermiş olduğu 27/03/2014 tarih, 2013/ 4616 E. ve 2014/4465 K. sayılı kararında; "2918 sayılı Yasa'nın 98. maddesi kapsamında kalan tedavi giderlerinden Sosyal Güvenlik Kurumu, yasa kapsamı dışında kalan bakıcı veya tedaviye bağlı sair giderlerden varsa trafik şirketi yoksa Güvence Hesabı ve her iki halde de diğer haksız fiil sorumlularının (işleten ve sürücü gibi) sorumlulukları devam edecektir" yönünde karar vermiştir.
 
@@ -110,6 +122,8 @@ Müterafik kusurun varlığının tespiti halinde bu durumun Mahkemece resen dik
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:A-Davalı ... Şirketi vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2024/1452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066775500)
 
 KTK'nın 97. maddesi gereği, dava açmadan önce müvekkili kuruma başvuru yapılmadığından, başvuru yokluğu nedeniyle davanın reddine karar verilmesi gerekirken, esasa girilerek davanın kabulüne karar verilmiş olmasının hatalı olduğu, kaza tespit tutanağında olayın tek taraflı olarak meydana geldiğinin açıkça tespit edildiği, sigorta poliçesi düzenlenmesi zorunlu bir başka aracın kazaya sebebiyet verdiğinin ispat edilmediği, uğranıldığı iddia olunan zararın çift taraflı trafik kazası sonucu meydana geldiği yönündeki soyut beyana istinaden müvekkili kurum aleyhine hüküm kurulmasının da hatalı olduğu, müterafik kusurun tartışılmamasının hatalı olduğu hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle sürekli iş göremezlik tazminatı istemine ilişkindir.
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesine dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle Yumurtalık Cumhuriyet Başsavcılığı'nca yürütülen soruşturma dosyası ve 06/05/2016 günlü daimi arama kararı gözetildiğinde, davacının 26/04/2015 tarihinde geçirmiş olduğu trafik kazasına plakası belirlenemeyen bir aracın sebebiyet verdiğinin anlaşılmış olmasına, ayrıca davalı tarafın itirazı üzerine kazanın meydana geldiği tarihte yürürlükte bulunan "Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" hükümleri uyarınca davacının kazadan sonra geçirmiş olduğu tüm tedavi evraklarının değerlendirilmesi neticesinde, aralarında radyoloji uzmanı bulunan bilirkişilerce düzenlendiği anlaşılan ATK 2.
@@ -120,6 +134,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukar
 
 ## İstanbul BAM 40. HD 2024/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073647500)
+
 Yukarıda açıklanan ilkeler ışığında, manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkında hüküm kurulurken; olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı, bu nedenle tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş biçimi ve tarafların kusur durumları gözönünde tutularak, 4721 sayılı Türk Medeni Kanununun 4'üncü maddesinde belirtildiği gibi, hukuka ve hakkaniyete uygun sonuca varılmalıdır. Eldeki davaya konu trafik kazasında yukarıda açıklandığı gibi, kazada ölen ve otomobille seyri sırasında emniyet kemeri takmayan ve alkollü olan ...'in, alkollü olduğunu bildiği davalı sürücü ...'un yönetimindeki otomobile binmesinin müterafik kusur olarak kabul edilmesi gerekmiştir.
 Somut olay yukarıda açıklanan yasal düzenlemeler ve ilkeler ışığında değerlendirildiğinde; davacılar ile davalı ...'un dosya kapsamından anlaşılan sosyal ve ekonomik durumlarına, olayın meydana geliş biçimine, ölen ...'in müterafik kusurunun bulunmasına ve olayın meydana geldiği tarihe göre davacılar lehine hükmolunan manevi tazminat miktarında isabetsizlik bulunmadığı; kabul edilen manevi tazminatların toplamına göre hesaplanarak davalılar ... ve ... Sanayi ve Ticaret Limited Şirketi aleyhine hükmolunan karar ve ilam harcının doğru belirlendiği; davalılar aleyhine hükmolunan yargılama giderinin doğru hesaplandığı sonucuna varılmıştır.
 Diğer yandan, manevi tazminat talepleri ayrı ayrı kısmen kabul edilen her bir davacı lehine, kabulüne karar verilen manevi tazminatların miktarına göre, ilk derece mahkemesinin hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesinin 10'uncu maddesine uygun olarak, davacı sayısınca ayrı ayrı vekâlet ücretine hükmolunması gerekirken, davalılar lehine sonuç ortaya çıkaracak biçimde tek vekâlet ücretine hükmolunması, usulü kazanılmış hak dikkate alınarak kararın kaldırılması nedeni yapılmamış, davalı ... vekilinin dilekçesinde ileri sürdüğü vekâlet ücretine ilişkin istinaf nedeni de yerinde görülmemiştir.
@@ -127,6 +143,8 @@ Diğer yandan, manevi tazminat talepleri ayrı ayrı kısmen kabul edilen her bi
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 8. HD 2024/1235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050773400)
 
 Davaya konu araçta yolcu olarak bulunan davacının, araç sürücüsünün oğlu olması sebebiyle taşıma ahlaki ödev niteliğinde olduğundan hatır taşıması indirimi yapılmamış; yine davacının, koruyucu ekipman kullanmaması sebebiyle zararın artmasına sebebiyet verdiğine dair bir araştırma yahut davalı tarafça sunulan somut bir delil veya belge bulunmadığından müterafik kusur indirimi de yapılmamıştır." şeklindeki gerekçeyle; - DAVANIN KISMEN KABUL KISMEN REDDİ İLE, -360.000,00-TL sürekli iş göremezlik tazminatının 25/03/2020 olan dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, -100,00-TL geçici iş göremezlik tazminatı talebinin reddine, karar verilmiştir.Karara karşı davalı sigorta şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri, hükme esas alınan maluliyete ilişkin raporun hatalı olduğu, ayrıca vekil edeni şirket tarafından alınan ve dosyaya ibraz edilen doktor raporunda belirtilen hususların değerlendirilmesi gerektiğine yönelik itirazlarının da dikkate alınmadığı, ayrıca dava konusu trafik kazasına ilişkin olarak CMK kapsamında uzlaşmaya gidildiğinden, eldeki davanın esasen CMK'nın 253/19 fıkra hükmü
 gereğince reddedilmesi gerektiği ve sigortalı araç sürücüsüne atfedilebilecek bir kusur olmadığı, yani kazanın oluşumunda kusursuz olması nedeniyle vekil edeni sigortacının sorumluluğu yoluna gidilemeyeceğinin de gözetilmediği, kabule göre de somut olayda hatır taşıması olduğu ve kazazede küçük müterafik kusurlu bulunduğu halde hatır ve müterafik kusur indirimi yapılmaksızın hüküm tesis edilmiş bulunmasının da usul ve yasaya aykırı bulunduğuna yöneliktir.Dava; trafik kazası neticesinde meydana gelen bedensel zarara dayanılarak açılmış maddi tazminat isteğine ilişkindir.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle konusunda uzman ATK Trafik İhtisas Dairesinden temin edilen 04/02/2022 günlü kusur raporundaki, kazanın oluş şekliyle kazaya karışan araç sürücülerinin kusur durum ve oranlarının ne olduğuna ilişkin belirleme ve değerlendirmelerin dosyaya oluşa uygun denetlenebilir gerekçeler içermesi ve bu değerlendirmelerin olaydan sonra kolluk kuvvetlerince düzenlendiği anlaşılan kaza tespit tutanağındaki tespitlerle de örtüşmesi karşısında mahkemece hükme esas alınarak sigortalı araç sürücüsünün
@@ -137,6 +155,8 @@ kazanın oluşumunda %20 oranında kusurlu olduğu kabul edilmek suretiyle bu or
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı sigorta şirketi vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/1056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040596800)
 
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat, tedavi gideri ve bakım gideri istemine ilişkindir.
 

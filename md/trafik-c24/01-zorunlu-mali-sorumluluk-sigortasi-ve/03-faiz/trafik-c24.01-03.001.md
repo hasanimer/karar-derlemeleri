@@ -26,6 +26,8 @@ Bu ilkeler ışığında somut olay değerlendirildiğinde, evvela belirtmek ger
 
 ## Yargıtay HGK 2020/78 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602192800)
+
 Davacılar vekili 04.01.2010 harç tarihli dava dilekçesinde; davalı şirketin zorunlu trafik sigorta şirketi olan araçta yolcu olarak bulunan davacıların desteğinin meydana gelen tek taraflı trafik kazasında yaşamını yitirdiğini, desteğin kazada kusuru bulunmadığını ve davalı sigorta şirketi tarafından yapılan ödemenin yetersiz olduğunu ileri sürerek ıslah dilekçesi ile toplam 59.589,32TL destekten yoksun kalma tazminatının yasal faiziyle davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -46,6 +48,8 @@ Yerel mahkemece hükme esas alınan bilirkişi raporunda davalı sigorta şirket
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 10. HD 2026/908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204709600)
 
 Geçici Ödeme talebi konusu; Türk Borçlar Kanunu'nun 'Geçici Ödemeler başlıklı 76. maddesinde; 'Zarar gören, iddiasının haklılığını gösteren inandırıcı kanıtlar sunduğu ve ekonomik durumu da gerektirdiği takdirde hakim, istem üzerine davalının zarar görene geçici ödeme yapmasına karar verebilir. Davaların yaptığı geçici ödemeler, hükmedilen tazminata mahsup edilir; tazminata hükmedilmezse hakim, davacının aldığı geçici ödemeleri, yasal faizi ile birlikte geri vermesine karar verir.' denilmektedir. Buna göre zarar görenlere geçici ödeme yapılabilmesi için 3 şartın varlığı gereklidir. Bunlar; zararın varlığını kanıtlayan inandırıcı deliller, ekonomik durumun gerektirmesi ve geçici ödemenin talep edilmiş olmasıdır. Yukarıda ayrıntıları ile açıkladığımız trafik kazası neticesinde, müvekkilim ...'nin genç yaşta eşini, ..., ..., ... ve ...'nın da çocuk yaşta babalarını kaybetmeleriyle maddi ve manevi zararlarının doğduğu açıktır. Davalıların tam kusurlu oluşu ve müştereken ve müteselsilen sorumlu oldukları hususu da birlikte değerlendirildiğinde işbu dava sonucunda müvekkillerin tazminat hakkı doğacağı da açıktır.
 Müvekkil eş, dört çocuğun maddi ve manevi tüm sorumluluklarını üstlenmek zorunda kalmıştır. Geçim zorluğu ve çocukların bakım giderlerinin yüksek oluşu dikkate alındığında işbu dava neticesinde karar verilip tazminat ödemeleri yapılıncaya kadar ciddi mağduriyetlerinin doğacağı açıktı.
@@ -77,6 +81,8 @@ Yukarıda (2), (3), (4), (5) ve (6) numaralı bentlerde açıklanan nedenlerle d
 
 ## Yargıtay 4. HD 2025/16417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203052400)
+
 Davacı vekili dava dilekçesinde; 30.04.2019 tarihinde davacının yolcu olduğu araç ile davalıların maliki ve sürücüsü olduğu diğer iki aracın karıştığı kaza sonucu müvekkilinin ağır yaralandığını, geçici ve kalıcı iş göremezliğe maruz kaldığını, yolcu olarak bulunan davacının hiçbir kusurunun bulunmadığını, 150.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -95,6 +101,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı vekilinin, (3) num
 
 ## Yargıtay 4. HD 2025/9979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172306000)
+
 Davacılar vekili dava dilekçesinde; davacı ... 'nın eşi, diğer davacıların babası olan ...'nın şehirler arası nakliyat işi yapmakta iken kullandığı araca, davalı kuruma ait olan ve diğer davalının kullandığı aracın 30.11.2019 tarihinde çarpması neticesinde vefat ettiğini, davacıların destekten yoksun kaldığını, manen acı çektiklerini, sigorta şirketinin poliçe limiti olan 360.000,00 TL ödeme yaptığını ancak davacıların daha fazla destek alacaklarının olduğunu, zira davacı ...'ın hepsi 18 yaşından küçük olan davacı çocuklarının bakımını tek başı yüklenmek zorunda kaldığını, psikolojisinin bozulduğunu, davalıların kazada tam kusurlu olduğunu beyanla belirsiz alacak davası olarak ikame edilen davada her bir davacı için 100,00 TL olmak üzere toplam 1.200,00 TL destek tazminatı ve davacı ... için 100.000,00 TL, diğer davacıların her biri için 50.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş, 13.06.2021 tarihli dilekçe ile davacı vekili, davacı ... için maddi tazminat talebini 241.475,14 TL, davacı ... ve ... için ayrı ayrı 11.964,39 TL, davacı ... için 4.528,73 TL, davacı ... için
 12.615,95 TL, davacı ... için 100.267,32 TL, davacı ... için 21.630,31 TL, davacı ... için 33.755,85 TL, davacı ... için 24.018,56 TL, davacı ... için 21.198,50 TL, davacı ... için 26.349,37 TL, davacı ... için 55.014,25 TL olarak ıslah etmiştir.
 
@@ -112,6 +120,8 @@ Gerekçe bölümünün (3) numaralı bendinde açıklanan sebeplerle davalılar�
 
 ## Yargıtay 4. HD 2024/7675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112636400)
+
 Davacı vekili dava dilekçesinde; 03.11.2012 tarihinde davalı ...'a ait sürücü ...sevk ve idaresindeki traktörün karıştığı çift taraflı trafik kazasında karşı aracın traktöre bağlı ikinci römorkunun sağ arka tekerine çarpması sonucunda ölüm ve yaralanma meydana geldiğini, davacının traktörün davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alındığından davacı ... şirketinin tazminat ödediğini, kazanın oluşumunda yetersiz ehliyetle araç kullanan traktör sürücüsünün kusurlu olduğunu, bu nedenle de genel şartlar gereği davacının rücu hakkı doğduğunu ileri sürerek, kazada vefat eden ...'ın ölümünden dolayı hak sahibi olan ...'a ödenen 24.651,00 TL ile sürekli iş gücü kaybı için ...'a ödenen 54.054,00 TL tazminatın ödeme tarihlerinden itibaren işlemek üzere yürürlükteki en yüksek reeskont faiziyle ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -127,6 +137,8 @@ Dava, davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumlu
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle; davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 4. HD 2024/2532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114397600)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -148,6 +160,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2024/1566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117839500)
+
 Davacı vekili dava dilekçesinde; davalı ...Ş. tarafından tanzim olunan trafik poliçesi kapsamında sigortalı bulunan aracın 07.06.2016 tarihinde trafik kazası yapması sonucu davacının yaralandığını belirterek bakiye sürekli iş göremezlik tazminat talebinde bulunmuş, ıslah dilekçesi ile talebini 114.523,00 TL'ye yükseltmiştir.
 
 …
@@ -163,6 +177,8 @@ C- İtiraz Hakem Heyetinin 2021/İHK-7879 sayılı ek kararı ile dava dosyasın
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeple davacı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/1098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107871000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -186,6 +202,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 4. HD 2023/2430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983809700)
+
 Davacı ... vekili dava dilekçesinde; davalıya trafik sigortalı aracın karıştığı 30.11.2013 tarihli trafik kazası sonucu davacının desteği olan yaya ...'ın vefat ettiğini, davacının desteğin eşi olduğunu, destekten yoksun kaldığını, davalıya yapılan başvuruya karşın ödeme yapılmadığını, kusur raporu alınmasını talep ettiklerini, desteğin emekli olmasına karşın piyasada hizmetli olarak çalıştığını, eldeki davada tam kusura dayandıklarını belirterek açılan belirsiz alacak davasında 10.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte tahsilini talep etmiş; davacı ...'ın yargılama sırasında 09.04.2014 tarihinde vefatı üzerine mirasçıları tarafından davaya devam edilmiştir.
 
 …
@@ -201,6 +219,8 @@ UYAP ortamında yapılan sorgulamada Dairenin 2022/2704 esasında temyiz incelem
 Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebeplerle temyiz olunan İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 4. HD 2023/263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059997700)
 
 Davacı vekili 05.07.2009 tarihinde meydana gelen çift taraflı kazada davalının zorunlu mali sorumluluk sigortası (ZMSS) olduğu araçta yolcu konumunda olan müvekkilinin desteğinin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.001,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faizi ile davalıdan tahsilini talep etmiş, ıslah ile talebini 138.416,97 TL'ye yükseltmiştir.
 
@@ -218,6 +238,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 4. HD 2022/3975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742345100)
+
 Davacı vekili, başvuru sahibinin yolcu konumunda olduğu dolmuşa plakası belirlenemeyen bir aracın 24/10/2017 günü çarpması neticesinde başvuru sahibinin %8 oranında malul kalacak ve 45 günlük geçici iş göremez hale gelecek şekilde yaralanması nedeniyle oluşan zararın sigorta şirketince tamamen karşılanmadığı belirtilerek 5.000,00TL tutarındaki sürekli ve geçici iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, bilirkişi raporu sonrasında talebini ıslah ile 61.437,26TL'ye yükseltmiştir.
 
 Davalı vekili, başvurunun reddini savunmuştur.
@@ -233,6 +255,8 @@ Dosyanın incelenmesinde; davacının yolcusu olduğu minübüsle plakası belir
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) ve (3) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/1822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770278200)
 
 Davacı vekili, 23/12/2014 tarihinde davalıya ... poliçesi ile sigortalı otobüsün seyir halinde iken uyuklaması sebebiyle direksiyon hakimiyetini kayberedek yolun sağında banket bitiminde su kanalı içinde demir ızgarada çalışan davacıların desteği ...'a çarpması sonucu davacının desteğinin vefat ettiği kaza sebebiyle şimdilik 150,00 TL'nin faizi ile davalıdan tahsiline karar verilmesini, talep etmiştir. Bedel arttırım dilekçesi ile talebini ... için 72.488,29 TL ... için 7.431,01 TL'ye yükseltmiştir.
 
@@ -250,6 +274,8 @@ SONUÇ: Yukarıda(1) numaralı bentte açıklanan nedenlerle davalının davacı
 
 ## Yargıtay 4. HD 2021/9052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799956900)
+
 Davacı vekili, davacı ...’in karşıya geçmek isterken davalıya trafik sigortalı aracın çarpması sonucu yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 3.000,00 TL maddi tazminatın dava tarihinden itibaren avans faizi ile birlikte davalıdan tahsilini istemiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -265,6 +291,8 @@ Yerel mahkemece, davanın reddine dair verilen ilk karar, davacı vekili tarafı
 SONUÇ:Yukarıda (1) numaralı bentte gösterilen nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE, (2) numaralı bentte gösterilen nedenlerle davalı vekilinin temyiz itirazının kabulü ile hüküm fıkrasının 1. bendinde yer alan “avans” kelimesinin çıkartılarak yerine ‘‘yasal’’ kelimesinin yazılması suretiyle kararın bu biçimi ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2021/8762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799510800)
 
 Davacılar vekili; 16/10/2013 tarihinde meydana gelen trafik kazasında davalı ... şirketi nezdinde ... poliçesi ile sigortalı bulunan aracın, yaya olarak karşıya geçmek isteyen davacıların desteği ...’a çarpması neticesinde desteğin vefat ettiğini, müvekkillerinin destekten yoksun kaldığını, sigorta şirketine tazminat ödenmesi için yapmış oldukları başvuruda desteğin %50 kusuruna karşılık gelen 95.489,00 TL destek tazminatının ödeneceğinin bildirildiğini, bu miktarın yeterli olmaması sebebiyle kabul edilmediğini belirterek fazlaya ilişkin haklarını saklı tutarak şimdilik 5.000,00 TL destekten yoksun kalma tazminatının davalıdan tahsiline karar verilmesini talep etmiştir. Alınan bilirkişi raporu doğrultusunda talebini 174.619,27 TL olarak artırmıştır.
 

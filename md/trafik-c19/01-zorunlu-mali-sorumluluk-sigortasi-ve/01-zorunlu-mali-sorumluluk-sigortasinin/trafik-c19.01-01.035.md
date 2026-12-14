@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2023/541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944218100)
+
 Davacı vekili; 25/07/2014 tarihinde davacının yolcu olarak bulunduğu ... plakalı özel halk otobüsünün ... plakalı araca çarpmamak için ani fren yaptığı sırada arkasından seyreden ... plakalı otobüsün çarpması sonucunda meydana gelen olay sonucu yaralandığını, sol kolunda kırıklar meydana geldiğini, davalı ... şirketinin kazaya karışan ... plakalı otobüs ve ... plakalı araçların zorunlu mali sorumluluk sigortacısı olduğunu, davacının 25.07.2014-27.03.2015 tarihleri arasındaki güç kaybına bağlı olarak kazançtan yoksun kalması sebebiyle uğradığı zarar, tedavi masrafları ve muhtemel işgücü kaybından davalı ... şirketinin sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00.-TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, yargılama sırasında talebini 7.378,12 TL olarak ıslah etmiştir.
 
 Davalı vekili; davacı tarafça ibraz edilen delillerin taraflarına tebliğ edilmediğini, dava kapsamında araç işleteni ve sürücüsüne yöneltilen taleplerle ilgili bilgi bulunmadığını belirterek, trafik kazalarındaki acil sağlık ve tedavi hizmet bedellerinden sorumlu olmadıklarını, bu giderlerin SGK tarafından karşılandığını, davalı ... şirketinin sorumluluğu bulunmadığını belirterek davanın reddini savunmuştur.
@@ -54,6 +56,8 @@ Davalılar vekilleri, davanın reddini istemiştir.
 
 ## Samsun BAM 2. HD 2023/515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897942000)
+
 Davalı ...'in 01/12/2022 tarihli duruşmadaki beyanında özetle; " cevap dilekçesini tekrar ettiğini, kendisi bu arabayı ...a sattığını, cevap dilekçesi ekinde sunduğu vekaletname de de satış için ....'ı vekil tayin ettiğini, aracı üzerine almamış, daha sonra da kaza yaptı, kendisi aracı satmadan önce köyde kendi ev işlerini de kullandığını, .....da bu arabayı hurdacılık yaptığı için hurda ve kağıt toplama için kullandığını, davanın reddini istediği şeklinde beyanda bulunmuştur.
 
 …
@@ -61,6 +65,8 @@ Davalı ...'in 01/12/2022 tarihli duruşmadaki beyanında özetle; " cevap dilek
 Samsun Asliye Ticaret Mahkemesince ''somut olayda uyuşmazlık sigortacı konumundaki davacı ile sigortalı konumundaki davalı arasında ortaya çıkmış olup, sigortalı aracın üçüncü kişi tarafından ne şekilde kullanıldığının taraflar arasındaki ilişkinin nitelendirilmesi bakımından bir önemi olmadığı, Yargıtay (Kapatılan) 17.HD.nin 17.04.2017 tarih ve 22471/4067 sk.nda da belirtildiği üzere, sigortacının trafik sigortasına dayalı olarak tazminatın kaldırılmasını veya azaltılmasını sağlayabileceği oranda başvurabileceği kimse, sigorta sözleşmesinin tarafı (akidi) olan sigorta ettiren olduğu, bu sebeplerle, uyuşmazlığın 6502 sayılı Kanun'un 73. maddesi uyarınca tüketici mahkemelerinin görev alanına girdiği " gerekçesiyle karşı yönde görevsizlik kararı verilmiştir.
 
 ## Ankara BAM 26. HD 2023/511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941467800)
 
 Davacı vekili dava dilekçesinde özetle; 25/10/2011 tarihinde davacının sevk ve idaresindeki ... plakalı araç ile ... plakalı aracın karıştığı trafik kazasında yaralanan ... tarafından davacı ve davalı sigorta şirketi aleyhinde açılan ve kesinleşen 2016/181 Esas, 2016/708 Karar sayılı ilamı sonucu davalı aleyhinde Eskişehir 3. İcra Müdürlüğü'nün 2016/14511 Esas sayılı takip dosyası ile icra takibi başlatıldığını, davacının icra dosyası üzerinden ödeme yaptığını, hem davacının sevk ve idaresindeki aracın, hem de karşı aracın davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı bulunduğunu, davacı tarafından cebr-i icra zorunluluğu ile ödenmek zorunda kalınan ve davalı sigorta şirketinin yasal sorumluluğunda olan maddi tazminat kalemlerinin tahsili amacıyla Eskişehir 4.
 
@@ -85,6 +91,8 @@ Davalı sigorta şirketinin, davacıya ait aracın zorunlu mali sorumluluk sigor
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğin-ce ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880744200)
 
 A.Ş'den tahsilat yapılırken kaza tarihi olan 28/12/2005 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan alınarak davacıya verilmesine, 3-Fazlaya ilişkin maddi tazminat taleplerinin reddine, 4-Manevi tazminatın KISMEN KABULÜNE, 5-1.000,00 TL. Manevi tazminatın davalı ... A.Ş.'den kaza tarihi olan 28/12/2005 tarihinden itibaren işleyecek yasal faizi ile birlikte bu davalıdan alınarak davacıya verilmesine, 6-Fazlaya dair manevi tazminat taleplerinin reddine karar verilmiş, verilen karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. Davacı vekilinin istinaf başvuru sebepleri; Adli Tıp Kurumu'nun yaptığı değerlendirmenin bilimsellikten uzak, hatalı ve eksik incelemeye dayalı olduğu, müvekkilinin gerektiği şekilde muaeye edilmediği gibi müvekkilini tedavi eden ve başarılı bir şekilde ameliyatlarını yaparak hayata döndüren doktorun görüşlerinin dikkate alınmadığı, bu şekilde denetimden uzak ve hükme esas alınamayacak rapor üzerinden karar verilmesinin hatalı olduğu, mahkemece hükmedilen manevi tazminat miktarının az olduğu, hususlarına ilişkindir.
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle sürekli işgöremezlik ve bakıcı gideri ile manevi tazminat istemine ilişkindir. Davacının 28/12/2005 tarihinde davalı ...
@@ -115,6 +123,8 @@ Davalı ... Turizm Sanayi Ve Ticaret A.
 
 ## İstanbul BAM 40. HD 2023/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880909800)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
 …
@@ -127,6 +137,8 @@ Bu nedenle bedensel zarar tazminatı hesabında, yeni Karayolları Motorlu Araç
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekili ile davalı ... AŞ vekilinin istinaf başvurularının ayrı ayrı kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6 ncı maddesi uyarınca kaldırılmasına …
 
 ## Ankara BAM 26. HD 2023/240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886625900)
 
 Davacı vekili, davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... sevk ve idaresindeki ... plakalı aracın...'ın idaresinde bulunan ... plaka araç ile çarpıştığını, meydana gelen kaza sonucu davacının resmi nikahlı olmayan eşi...'ın vefat ettiğini, imam nikahlı olarak 15 yıldır birlikte yaşadığı eşinin kaybı nedeniyle maddi ve ruhsal yönden mağduriyet yaşadığını, belirterek fazlaya ilişkin hakları saklı kalmak üzere 1.000,00-TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işletilecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -147,6 +159,8 @@ Bu hale göre davalı sigorta şirketi sigortalısının kusuru bulunması halin
 Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Gaziantep BAM 3. HD 2023/211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960782700)
 
 Davacı vekili dava dilekçesinde özetle; 11/10/2017 tarihinde müvekkil ... yolcu olduğu elektrikli motosiklete davalı tarafından ....... ile sigortalanmış ...... plakalı aracın çarpması sonucu davacının yaralandığını, kazanın oluşumunda tali ....... sayılı araç sürücüsü ...'nin asli ve tam kusurlu olduğunu, edenle şimdilik ........ TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı sigorta şirketinden tahsilini talep etmiş, yargılama aşamasında talebini HMK'nın 107/2. maddesi gereğince .......
 
@@ -191,6 +205,8 @@ Poliçenin incelenmesinde ihtiyari mali mesuliyet sigortacısının manevi tazmi
 
 ## İstanbul BAM 40. HD 2023/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865502900)
+
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -201,6 +217,8 @@ Her ne kadar ilk derece mahkemesince KTK'nın 111. maddesinden yola çıkılarak
 KARAR: Yukarıda açıklanan gerekçe ile; 1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi uyarınca davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 26. HD 2023/170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882248700)
 
 Davacılar vekili, 01.10.2015 tarihinde davalı ... idaresinde bulunan davalı ... Genel Müdürlüğüne ait ve davalı ... şirketine sigortalı otobüsün kaldırımda bekleyen yayalardan ...'e çarparak otobüsün altında sürüklenmesi neticesinde vefatına sebebiyet verdiğini, davacıların müteveffanın eşi ve çocuğu olduğunu, ölümü ile desteğinden yoksun kaldıklarını belirterek HMK.nın 107.maddesi gereğince davacı ... için 20.000,00 TL. maddi, 400.000,00 TL. manevi, davacı eş... için 20.000,00 TL. maddi, 400.000,00 TL. manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketi yönünden poliçe limiti ile sınırlı olmak üzere davalılardan müşterekken ve müteselsilen tahsiline karar verilmesini talep etmiş, yargılama aşamasında talebini davacı ... için 853.339,75 TL. davacı ... için 241.731,53 TL. olarak belirlemiştir.
 
@@ -226,6 +244,8 @@ Maddesinde ise “maddi ve manevi zararların zorunlu mali sorumluluk sigortası
 Davalı ... Genel Müdürlüğü vekili, davalı ...Ş. vekili ve davalı ... ... Sigorta şirketi vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 13. HD 2023/100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867217700)
 
 Dava, trafik kazasından kaynaklanan rücuen tazminat alacağı istemine ilişkindir.
 

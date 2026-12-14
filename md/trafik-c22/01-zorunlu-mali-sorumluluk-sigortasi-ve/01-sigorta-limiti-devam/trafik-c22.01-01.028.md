@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2025/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125789200)
+
 Davacı vekili dava dilekçesinde, 29.06.2021 tarihinde,davalı sigorta şirketine ZMSS poliçesi ile sigortalı olan araç sürücüsünün tamamen kusurlu olarak davacının maliki ve sürücüsü olduğu araca çarpmasıyla meydana gelen kazada davacının aracında hasar meydana geldiğini,hasar bedelinin davacının aracının kasko şirketi olan ...
 
 …
@@ -39,6 +41,8 @@ Hukuk Dairesi'nin zararın tespitine yönelik benimsediği ilkelere uygun olarak
 
 ## İzmir BAM 11. HD 2025/197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126622900)
+
 Dava, ZMMS kapsamında trafik kazası nedeni ile maddi tazminat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -52,6 +56,8 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İstanbul BAM 9. HD 2025/192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116153100)
+
 İlk Derece Mahkemesince kusurun belirlenmesi için alınan bilirkişi raporunda olay yeri, kaza tespit tutanağı olay anlatımına göre değerlendime yapıldığı, bu durumda bilirkişi raporunun, ayrıntılı, gerekçeli, denetime elverişli, kazanın oluş şekli ve dosya kapsamına uygun olduğu, ihlal edilen KTK maddelerinin doğru belirlendiği anlaşıldığına göre Mahkemece bu bilirkişi raporunun hükme esas alınmasında usul ve yasaya aykırılık bulunmadığından kusur raporuna ilişkin istinaf itirazları yerinde değildir.Kaza yeri Türkiye olsa bile yurtdışında kayıtlı aracın meydana gelen kaza nedeniyle tamir ettirilmeden yurtdışına götürülmesi halinde, tamir bedelinin yurtdışındaki malzeme ve işçilik fiyatları ile değerlendirilmesinde yasaya aykırı bir yön bulunmamaktadır.Davacı taraf bu açıdan aracını Türkiye' de tamir ettirmeye ya da Türkiye koşullarındaki hasar bedeli ile tazmine zorlanamayacağından aksi yöndeki istinaf talepleri yerinde görülmemiştir. (Benzer yönde Yargıtay 17. Hukuk Dairesinin 18.6.2013 tarih, 2013/8078 Esas ve 2013/9341 Karar sayılı kararı).
 
 6098 sayılı TBK'nın 99. maddesine göre, yabancı para borcunun vadesinde ödenmemesi halinde alacaklı, bu borcun vade veya fiili ödeme günündeki rayice göre Türk parası olarak ödenmesini isteyebilir. Yabancı para cinsinden yapılan harcamalar, yabancı para alacağı olarak dava edilebilir ve ödeme günündeki kura göre işlem görür. Davacı alacağı, yabancı para cinsinden meydana gelmiş olup fiili ödeme tarihindeki döviz kuru üzerinden TL karşılığının tahsiline karar verilmesi gerekir.Davacı yabancı plakalı aracını, kayıtlı olduğu Almanya'da tamir ettirmiş ve orada araç mühendisi bilirkişi tarafından düzenlenen rapora göre belirlenen ve ödenen araç hasarının tahsil tarihindeki kur üzerinden tahsilinin hüküm altına alınmasını talep etmiştir. Yukarıda ifade olunan yasal düzenlemeler de göz önünde bulundurulduğunda, yabancı para borcunun alacaklısı olan davacı tarafın, fiili ödeme günündeki kur üzerinden talepte bulunma hakkına sahip olduğu gözetilerek ve davacının talebiyle de bağlı kalınarak karar verilmesinde isabetsizlik bulunmamaktadır. (Yargıtay 17. Hukuk Dairesinin 2016/1715 E. ve 2016/6513 K.sayılı kararı).
@@ -60,6 +66,8 @@ Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:A- Davalı.... Şti. vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğice esastan reddine …
 
 ## Ankara BAM 35. HD 2025/187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116793600)
 
 Davacı vekili dava dilekçesinde; 04/11/2021 tarihinde Romanya menşeili ... plakalı çekiciye bağlı ... plakalı dorsenin davacıya ait ... plakalı araç ile çarpışması sonucunda davacının park halindeki aracında 22.645,26 TL hasar oluştuğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 22.645,26 TL hasar bedeli, 5.000,00 TL değer kaybı tazminatı ve 413,00 TL ekspertiz ücreti olmak üzere toplam 28.058,26 TL'nin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiştir.
 
@@ -100,6 +108,8 @@ bilirkişi raporunda davacıların sigorta ödemesi ve kusur tenzili olmaksızı
 Karar sayılı ilamı ile dava dilekçesi ile faiz talebinde bulunulmuş ise bunun ıslah ile arttırılan miktara da yansıyacağı kabul edilmiş olup buna göre davacı tarafça belirsiz alacak istemiyle açılan davada da dava dilekçesinde faiz talebinin mevcut olduğu görülmekle bedel artırım talebiyle arttırılan miktar bakımından da mahkemece faize hükmedilmesinde usul ve yasaya aykırı bir husus oluşturmadığı anlaşılmakla bu yöne ilişkin davalı vekilinin istinaf istemlerinin yerinde olmadığı kanaatine varılmıştır.
 
 ## Ankara BAM 35. HD 2025/124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118539300)
 
 Davacılar vekili dava dilekçesinde; 30/01/2011 tarihinde meydana gelen trafik kazasında hayatını kaybeden müteveffa ...’in davacı hak sahiplerinin vekili tarafından davalı sigorta şirketine başvurulduğunu, davalı sigorta şirketi tarafından herhangi bir yanıt verilmediğini, Sigorta şirketi tarafından tazminat taleplerine cevap verilmemesi neticesinde arabuluculuğa başvurulduğunu, ancak davalı şirketin talebe olumsuz cevap verilmesi nedeniyle 11.10.2022 tarihli anlaşmamama tutanağı düzenlendiğini, davalı sigorta tarafından daha sonra 19.10.2022 tarihinde 7.185,00 TL ödeme yapıldığını, ancak yapılan ödemenin zararı karşılamadığını belirterek, belirsiz alacak olarak şimdilik her bir davacı için 100,00 TL olmak kaydıyla toplam 200,00 TL destekten yoksunluk tazminatının temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte sigorta poliçe limiti dahilinde davalı sigorta şirketinden alınarak davacılara ödenmesine karar verilmesini talep etmiştir.
 
@@ -164,6 +174,8 @@ TL olduğu ve davalının ancak poliçe limitiyle sınırlı olarak sorumlu oldu
 
 ## Ankara BAM 35. HD 2025/35 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114891900)
+
 Davacı vekili dava dilekçesinde; 21.05.2020 tarihinde, davalı tarafından ZMMS ile sigortalı araç sürücüsü ...'un el frenini çekmemesi nedeniyle meydana gelen trafik kazası sonucunda, araçta yolcu olan ...'in baraja düşerek hayatını kaybettiği, aracı uygun park etmeyen sürücünün asli kusurlu olduğu, kazaya sebebiyet veren aracın ZMMS poliçesi ile davalı ... şirketine sigortalı olduğu, müteveffanın davacının kızı olduğu, kızının desteğinden mahrum kaldığını belirtilerek, davacı ... için 1.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden tahsilini istemiştir.
 
 …
@@ -184,6 +196,8 @@ Somut olayda, vefat eden ...'in, anne ve oğlu için sigorta şirketi tarafında
 Sigorta şirketi tarafından daha önce ödeme yapılan anne ve çocuğun bakiye tazminat talep etme hakkı bulunmadığı durumlarda, ödeme tarihi itibariyle bu kişilere karşı sigorta şirketinin sorumluluğu sona ermiş ise sonrasında asgari ücret artışı ve sair nedenlerle bakiye zararı oluşsa dahi sigorta şirketinden bu zararlar talep edilemeyeceğinden, bu kapsamda yapılan hesaplama garame hesabına dahil edilemeyeceğinden, öncelikle Sigorta şirketinden hasar dosyasının tamamı getirtilmek suretiyle, ayrıca anne ve çocuk için ayrı ayrı ne miktarda ödeme yapıldığı, neye istinaden (mahkeme kararı, hakem kararı yahut başvuru üzerine) ödeme yapıldığı hususları ile söz konusu ödemeden sonra yetersiz ödemeye dayalı başvuruları yahut açtıkları dava olup olmadığı açıklatılarak, bu şekilde kendilerine yapılan ödeme ile bu kişiler yönünden sorumluluğu sona erip ermediği değerlendirilerek, yapılan ödeme ile bu kişilere (anne ve oğluna) sigortanın sorumluluğu sona ermiş ise bakiye teminattan bu kişilere pay ayrılmaksızın, aksi durumda ise bakiye limitten pay ayrılabileceği gözetilerek karar verilmesi gerekirken eksik inceleme ile karar verilmiş olması doğru olmamıştır.
 
 ## Ankara BAM 26. HD 2025/34 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115991000)
 
 Davacı vekili, 30.12.2018 tarihinde, davacının karşıdan karşıya geçerken plakası ve sürücüsü tespit edilemeyen aracın karşı yönden gelen araçların yol bölümüne girerek geçişini tamamlamak üzere olan davacıya çarparak yaralanmasına neden olduğunu belirterek, belirsiz alacak olarak, şimdilik 9.800,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL bakıcı gideri olmak üzere toplam 10.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 06.10.2022 tarihli dilekçe ile bakıcı gideri talebini 15.334,53 TL, geçici iş göremezlik talebini 38.177,53 TL, sürekli iş göremezlik talebini 255.441,00 TL’ye arttırmıştır.
 

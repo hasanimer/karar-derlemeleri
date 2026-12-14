@@ -30,6 +30,8 @@ Asıl ve birleşen dosya davalı ... Sigorta A.Ş.'nin istinaf başvurusunun HMK
 
 ## Ankara BAM 26. HD 2023/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962980800)
+
 Davacı vekili, 14.04.2012 tarihinde davalılardan ... Sigorta AŞ’ne zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ...’ya ait sevk ve idaresindeki davacının yolcu olarak bulunduğu ... plakalı araçla ... Sigorta AŞ’ne zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ...’ye ait ...’ın sevk ve idaresindeki ... plakalı aracın karıştığı kazada davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 1.500 TL sürekli, 1.500 TL geçici iş görmezlik tazminatı olmak üzere toplam 3.000 TL maddi tazminatın kaza tarihinden itibaren işleyecek reeskont faiziyle birlikte davalılardan müştereken ve müteselsilen; 20.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek reeskont faiziyle birlikte sigorta şirketleri dışındaki davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş; 15.05.2018 tarihli dilekçesi davalı ...
 
 …
@@ -51,6 +53,8 @@ Davalılar ... vekili, ... Sigorta AŞ vekili ve ... vekilinin istinaf başvurus
 
 ## İstanbul BAM 8. HD 2023/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892781900)
+
 Dava, trafik kazazsından kaynaklanan cismani zarar nedeniyle maddi (geçici ve sürekli iş göremezlik) tazminatı istemine ilişkindir.
 
 …
@@ -63,6 +67,8 @@ temerrüt tarihinden itibaren yasal faiz işletilmesinin doğru olmasına, poli�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## Adana BAM 3. HD 2023/722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890983000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın kabulü ile; 36.139,83 TL kalıcı, 10.209,78 TL geçici iş göremezlik ve 2.710,69 TL bakıcı gideri tazminatı olmak üzere toplam 49.060,30 TL tazminatın bakıcı gideri ve geçici iş göremezlik tazminatı yönünden dava tarihinden, maluliyete ilişkin tazminatın ödeme tarihi olan 01/03/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
@@ -93,6 +99,8 @@ Hesap bilirkişi davalı sigorta şirketi tarafından davadan önce ödeme yapt�
 Davalının istinaf başvurusunun, maluliyet raporu, kusur nispeti, ödemenin güncellenme yöntemi ile müterafik kusur yönlerinden reddine, hesaplama açısından ise ESASTAN KABULÜNE, 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888165600)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

@@ -42,6 +42,8 @@ Davacı vekili ile davalı ... A.Ş. vekilinin yukarıda esas ve karar numarası
 
 ## Adana BAM 3. HD 2026/1412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205139600)
+
 Davacı vekili mahkemenin birleşen ... Esas sayılı dosyasına sunmuş olduğu dava dilekçesinde özetle: ... tarihinde davacının sevk ve idaresindeki traktöre, ... plakalı minibüsün arkadan çarpması sonucu meydana gelen trafik kazasında davacının yaralandığını, kaza tespit tutanağı ve ... ATK Trafik İhtisas Kurulu raporuna göre karşı aracın tam kusurlu olduğunu, davacının bel ve bacaklarında hasar oluştuğunu, ...
 
 …

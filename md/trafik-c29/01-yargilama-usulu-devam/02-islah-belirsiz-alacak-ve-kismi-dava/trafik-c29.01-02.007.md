@@ -40,6 +40,8 @@ Somut olayda, maddi tazminat için KTK 109 maddesi uyarınca uygulanacak zaman a
 
 ## İstanbul BAM 9. HD 2025/2221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185559700)
+
 Belirsiz alacak davası açılmasında hukuki yarar olmadığını, 30/06/2022 tarihli bilirkişi raporunda ve 06/03/2023 tarihli Adli Tıp Kurumu raporunda objektif tespitler yapılmadan tüm tıbbi uygulamaların yerinde olduğu yönünde mütalaa verildiğini fakat işbu tespitler mevcut deliller kapsamında değerlendirildiğinde ciddi şüphe uyandırdığını, İlk Derece Mahkemesince objektif değerlendirmeye yer olmayan, hukuka aykırı rapor hükme esas alınmış ve tahkikat sonlandırıldığını, müvekkilin kaza sonucu müteveffanın ölümüne sebebiyet vermediği mevcut deliller ile anlaşıldığını, müvekkilin otopsi raporu ve Ceza Mahkemesi ilamındaki tespiti ve değerlendirmeleri sonucu herhangi bir sorumluluğu bulunmadığını, dava konusu kaza sonucu ...'ın vefatı, müvekkilin kusurundan kaynaklanmadığını, üçüncü kişi sağlık çalışanlarının ihmali/kusuru tespit edilmiş olması durumunda ...plakalı araç sürücüsü müvekkil ...'ün eylemi ile ölüm neticesi arasındaki illiyet bağının kesilmiş olduğuna delalet ettiği anlaşıldığını, hatta kazadan uzun süre sonra vefat olayı gerçekleştiğinde, vefat edenin eşi instagram hesabından "benim eşimin katili ... .... ..." diyerek yanlış teşhis ve tedavi yapan hastane personelini
 suçladığını, ihmal nedeniyle ölüm gerçekleştiğini, yanlış alçı yapıldığını, yanlış damarın bağlandığını, atar damarının kesildiğini söylediğini, bu konuda sosyal medya ve internet haber sitelerinde de bu şekilde dava ile ilgili haberler çıktığını, davacıların murisi bu şekilde üst üste yapılan yanlış teşhis ve tedavilerle durumunun kötüleşmesi neticesi hayatını kaybettiğini belirterek istinaf yasa yoluna başvurmuştur. Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Kapatılan Yargıtay 17. Hukuk Dairesinin 2015/15474 E. ve 2016/4472 K. sayılı kararında da açıklandığı üzere "Belirsiz alacak davasında davacı alacağını dava açtığı sırada belirleyememektedir.
 
@@ -55,6 +57,8 @@ Adli Tıp İhtisas Kurulu'nun 22/02/2023 tarihli raporuna göre "kişinin ölüm
 Davacılar vekili, davalı ... Sigorta A.Ş. ve davalı ... vekili vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/2190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190088600)
 
 Her üç bilirkişi raporu da boya ve kapı değişimi işleminin üretim aşamasında gerçekleştiği tespitlerini içermektedir.Dolayısıyla aracın kapı değişimi ve buna bağlı boya kalınlığı farkının üretim aşamasında fabrikada gerçekleştiği sonucuna varılmakta olup, söz konusu işlemin davalı ithalatçı veya satıcı tarafından yapıldığına dair aksi yönde bir iddia ve delil bulunmamaktadır. Üretim aşamasında takılan kapının değiştirilmesi ,mikron kalınlığının da kabul edilebilir ölçülerde bulunduğu ayıp olarak kabul edilemeyeceği ,ancak serbest piyasa koşullarında bir miktar değer kaybına yol açacağı tesbit edildiğinden davalıların ağır kusurlu oldukları ve ayıbın davalılar tarafından davacıdan hile ile gizlendiğinin kabul edilemez. Ağır kusur kasta ve kasta yakın bir kusuru ifade etmektedir.
 Üretim aşamasında kabul edilebilir ölçülerde boya kalınlığı farkının bulunması ağır kusur teşkil etmeyeceği halde , ağır kusur olarak kabul edilerek zamanaşımı defiinin reddine karar verilmesi doğru olmamıştır.Davalı ... ... bakımından davanın zamanaşımı nedeniyle reddine karar verilmesi gerekirken, yazılı gerekçeyle kısmen kabulüne karar verilmesi yerinde bulunmamıştır.Tam olarak somut olayı karşılamasa da benzer bir davada emsal sayılabilecek şekilde "davacı, davalıdan 27.07.2010 tarihinde 49.045,40 Euro bedelle 2011 model ... marka aracı satın almıştır. Aracın, üretici ve satıcı firmaların kabulünde olduğu üzere 500 adetle sınırlı olarak üretildiği ve özel üretim olduğuna yönelik ... numaralı sertifika düzenlendiği anlaşılmaktadır. Alıcının bu şekilde üretilen ve ileride koleksiyon değeri olacak bir aracı tam eksiksiz olarak alma hakkı mevcuttur. Cihaz ile yapılan ölçümler neticesinde bilirkişi raporunda da belirtildiği üzere satım konusu aracın boyasının çeşitli bölgelerde farklılıklar göstermesi, boyanın orijinal de olsa titizlikte üretilmediğini göstermektedir. Bu nedenle aracın gizli ayıplı olduğunun kabulü gerekir.
@@ -84,6 +88,8 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 
 ## İstanbul BAM 8. HD 2025/2016 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185031700)
+
 Davacı vekili Asliye Hukuk Mahkemesi'ne hitaben sunduğu dava dilekçesinde özetle; davalı şirketin maliki, diğer davalının da sürücüsü bulunduğu ... plaka sayılı kamyonet ile vekil edeni şirkete ait ... plaka sayılı ambulansın çarpışması neticesinde meydana gelen ve maddi hasarla sonuçlanan 14/06/2016 günlü trafik kazasının oluşumunda, davalı araç sürücüsü ... ...'nin tam kusurlu olduğunu, müvekkilinin söz konusu kazada hasarlanan aracı nedeniyle oluşan maddi zararlarının karşılanması amacıyla davalı tarafa ait aracın ZMM sigortacısı bulunan ...
 
 …
@@ -96,6 +102,8 @@ müteselsilen tahsili ile davacı tarafa ödenmesine karar verilmiştir.Karara k
 1/... Anadolu 8. Asliye Ticaret Mahkemesi'nin 09/11/2021, 2020/200 Esas 2021/832 Karar sayılı kararına yönelik olarak davalılar vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/1947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183451700)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -112,6 +120,8 @@ Asliye Ceza Mahkemesinin 2014/672 Esas sayılı dosyasında ise ... plakalı ara
 Tasfiye Halinde davalı ... Sigorta A.Ş. vekili, davalı ...vekili, davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/1772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178652700)
 
 Davacı vekili dava dilekçesinde özetle; 19/07/2020 tarihinde müvekkiline ait ... plakalı motosiklete, davalı ... Sigorta nezdinde trafik sigortası yapılmış olan ... plakalı aracın %100 kusurlu olarak çarpması sonucunda sigortalı araçta hasar meydana geldiğini, davalı sigorta şirketine başvuru yapıldığını ancak başvurunun reddedilmesi üzerine Tahkim Komisyonu'na başvurulduğunu, başvurunun görev yönünden reddedildiğini belirtilerek, fazlaya ilişkin haklar saklı kalmak kaydıyla belirsiz olan hasar bedelinin şimdilik 5.000,-TL'lik kısmının muaccel olduğu 30/10/2020 tarihinden bu yana işleyecek faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.Davalı ...
 
@@ -132,6 +142,8 @@ Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalını
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/1672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185740800)
 
 Davacı vekili dava dilekçesinde; davalılardan ...Ltd. şirketinin kayıt maliki, ... şirketinin işleten, ...'in sürücüsü olduğu ve davalı ...
 

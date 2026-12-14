@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2021/1379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711786600)
+
 Davacı vekili dava dilekçesinde özetle; 21/05/2015 tarihinde davalının ZMMS sigortacısı olduğu .... plakalı aracın, davacının sürücüsü olduğu ... plakalı araca çarpması neticesinde, davacıya ait araçta hasar meydana geldiğini, araçtaki hasar miktarının İzmir 3. SHM' nin 2017/91 D.İş dosyasında belirlenerek, davalıya hasar ihbarında bulunulmasına rağmen, davalı yanca hasar ödemesi yapılmadığını bildirerek, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 250,00 TL hasar tazminatınının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 
 …
@@ -67,6 +69,8 @@ HMK'nın 353/1-b-1 maddesi gereğince (HMK.nın 355 maddesine göre istinaf sebe
 Davacı ... vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/1083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665183600)
 
 Dava, trafik kazasından kaynaklanan değer kaybı zararının ve araç mahrumiyeti zararının giderilmesi isteğine ilişkindir.
 
@@ -143,6 +147,8 @@ Davacılar vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kar
 
 ## İstanbul BAM 8. HD 2021/732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651066500)
+
 Davacı vekili 29/04/2014 tarihli dava dilekçesinde özetle; müvekkilinin, yolcu olarak bulunduğu sürücü ... sevk ve idaresindeki ... plaka sayılı aracın 22/11/2010 tarihinde tek taraflı trafik kazası yapması neticesinde daimi sakat kalacak şekilde yaralandığını, kazanın oluşumunda kusurlu olan ... plakalı aracın geçerli bir sigorta poliçesi olmadığından ...nın meydana gelen zarardan sorumlu olduğunu, davadan önce davalıya başvurduklarını ve 120573 sayılı hasar dosyasının oluşturulduğunu, fakat herhangi bir ödeme yapılmadığını beyanla, fazlaya ilişkin hakları mahfuz kalmak üzere sürekli iş göremezlik nedeniyle şimdilik 200,00 TL maddi tazminatın dava tarihinden itibaren işleyecek ticari veya yasal faizi ile davalıdan tahsiline karar verilmesini, talep ve dava etmiştir.Davalı vekili cevap dilekçesinde özetle; davanın zamanaşımına uğradığını, açılmış bir ceza davası ve şikayet olmadığından uzamış ceza zamanaşımının da uygulanmasının söz konusu olmadığını, davaya konu kazanın tek taraflı olarak meydana geldiğini, aracın sürücüsü davacının babası olup aynı adreste oturduklarını, davacının yaşı itibariyle de babasının desteğine muhtaç olduğunu, böyle bir halde müvekkilinin tazminat ödese
 dahi kusurlu araç sürücüsü olan davacının babasına rücu edeceğini, borçlu ve alacaklı sıfatlarının birleşmesi nedeniyle müvekkilinin herhangi bir sorumluluğunun olmadığını, dava dilekçesinde talep edilen faizi de kabul etmediklerini beyanla, davanın reddine karar verilmesini talep etmiştir.Açılmış olan dava üzerine ilk derece mahkemesi tarafından yapılan yargılama sonunda; Davacının yolcu olarak bulunduğu ... plakalı aracın kaza tarihini de kapsayacak şekilde (23/07/2010-2011 tarihleri arasında) ...
 
@@ -158,6 +164,8 @@ limiti dahilinde sorumludur. Açıklamalardan sonra somut olaya gelince, her ne 
 
 ## İstanbul BAM 8. HD 2021/662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648146400)
+
 Dava, trafik kazası sonucunda meydana gelen ölüm olayına dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.
 
 …
@@ -170,6 +178,8 @@ Dosya kapsamından kazaya neden olduğu ileri sürülen ... plaka sayılı arac�
 HÜKÜM: Gerekçe uyarınca; 1-Davacı vekili ile davalılar ... Ticaret ve Sanayi Ltd. Şti. ... ve ... vekili ve davalı ... A.Ş vekili tarafından yapılan istinaf başvurularının yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 8. Asliye Ticaret Mahkemesi'nin 05/07/2018 tarih ve 2015/995 E. - 2018/701 K. sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650250800)
 
 Davacı vekili dava dilekçesi ile; 07.05.2016 tarihinde sürücü ... sevk ve idaresindeki davalı şirket tarafından tanzim edilen ZMMS poliçesi kapsamında sigortalı bulunan...plakalı aracın, müvekkillerinin destekleri oğulları ...r sevk ve idaresindeki ... plakalı araca kusurlu olarak çarpması sonucu, müvekkillerinin desteği oğullarının vefat ettiğini, davalı sigorta şirketinin poliçe kapsamında sorumluluğu olması nedeniyle zararın tamamından sorumlu bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla, müvekkillerine desteklerinin ölümü nedeniyle oluşan zarar sebebiyle 500,00 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

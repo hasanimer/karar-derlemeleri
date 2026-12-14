@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140240600)
+
 İstinaf nedenleri; davacı tarafından iş bu dava açılmadan önce müvekkil kuruma başvuruda bulunulmadığı, bu nedenle davanın öncelikle dava şartı yokluğundan reddine karar verilmesi gerektiği, davacının dava konusu kaza nedeniyle Adana Cumhuriyet Başsavcılığı nezdinde yapılan kovuşturmada şikayetçi olmadığı, bu nedenle kuruma başvuruda bulunmasının mümkün olmadığı; müvekkili kurumun sorumluluğunun olabilmesi için öncelikle davacının yolcu olarak bulunduğu aracın plakasının tespit edilmesi gerektiği, tescilsiz bir aracın ZMMS yaptırma zorunluluğu olmadığından güvence hesabının da sorumluluğunun bulunmadığı; davacının yolcu konumunda bulunduğu tescilsiz aracın motosiklet mi yoksa motorlu bisiklet mi olduğunun araştırılması gerektiği, motorlu bisiklet olması halinde de güvence hesabının sorumluluğunun bulunmadığı; dosyada alınan bilirkişi raporunda tespit edilen maluliyet oranının ve tazminat hesabının hatalı belirlendiği; araçta yolcu olarak bulunan davacının lehine hükmedilecek tazminat miktarından hatır taşıması indirimi yapılması gerektiği, aktüerya raporunda PMF 1931 yaşam tablosuna göre tazminat hesaplaması yapılmasının hatalı olduğu, TRH 2010 yaşam tablosuna göre hesaplama
 yapılması ve 1.8 teknik faiz uygulanması gerektiği, bu nedenlerle mahkemece verilen kararın kaldırılması gerektiğine yöneliktir. Dava, trafik kazası sonucu oluşan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir. (1)Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; tazminat hesabının teknik faiz uygulanmaksızın TRH 2010 yaşama tablosu kullanılarak prograsif rant yöntemine göre yapılması güncel içtihatlar gereğince zorunlu ise de, görülmekte olan dava yönünden TRH 2010 yaşam tablosunun PMF 1931 yaşam tablosuna nazaran daha uzun yaşam süresi ön görmesi nedeniyle kalıcı iş göremezlik dönem zararının PMF 1931 yaşam tablosu doğrultusunda düzenlenmiş olmasının istinaf eden davalı aleyhine bir durum teşkil etmemesine; (-Bkn; Yargıtay 4.
 
@@ -30,6 +32,8 @@ yapılması ve 1.8 teknik faiz uygulanması gerektiği, bu nedenlerle mahkemece 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 16. Asliye Ticaret Mahkemesi'nin 25/03/2021 tarih ve 2016/628 Esas - 2021/165 Karar sayılı kararına karşı davalı vekilinin; yukarıda (1) nolu maddede açıklanan hususlardaki istinaf başvurularının HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine …
 
 ## Adana BAM 3. HD 2025/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121309600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın reddine karar verildiği görüldü.
 
@@ -69,6 +73,8 @@ Açıklamalar ışığında somut olayda, kaza yapan aracın Zorunlu Karayolu Ta
 
 ## Ankara BAM 35. HD 2025/339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131100700)
+
 Davacı vekili dava dilekçesinde; 09/10/2020 tarihinde yolcu olarak binmiş olduğu minibüsten inmek istediği sırada minibüs şoförünün araç kapısını hareket halindeyken açması nedeniyle düştüğünü ve yaralandığını, aracın durmayarak olay yerinden uzaklaştığını, minibüse ilişkin plaka bilgisinin olmadığını, Ankara Cumhuriyet Başsavcılığına şikayette bulunduğunu, bu sebeple şimdilik geçici, sürekli iş göremezlik zararı ile bakıcı gideri olarak toplam 250,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini istemiştir.
 
 …
@@ -81,6 +87,8 @@ Davalı ... vekili cevap dilekçesinde; meydana gelen kaza ile ilgili davacını
 
 ## İstanbul BAM 8. HD 2025/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122841200)
+
 Sigortanın tek başına sorumlu olacağının; aksi kanaate varılarak kazaya karışan aracın Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası yaptırma zorunluluğunun bulunduğunun kabulü halinde ise; bu durumda sorumluluk öncelikle ...nda olacağından ve tüm hak sahiplerinin maddi zararı da olay tarihinde yürürlükte Zorunlu Karayolu Taşımacılık Mali Sorumluluk sigorta poliçesi limitini aştığından, Güvence Hesabının Zorunlu Karayolu Taşımacılık Mali Sorumluluk sigorta poliçesine istinaden 302.181,31 TL. ile sınırlı olarak sorumlu olacağı, bu davada davacı olan davacılar bakımından poliçe limitini aşan bakiye (441.593,87 - 302.181,31)= 139.412,56 TL.lık tutardan ise ...
 
 …
@@ -88,6 +96,8 @@ Sigortanın tek başına sorumlu olacağının; aksi kanaate varılarak kazaya k
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, karar başlığında bilgileri yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/4 madde hükmü uyarınca kaldırılmasına …
 
 ## Adana BAM 3. HD 2024/2357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072304600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın reddine karar verilmiştir.
 
@@ -109,6 +119,8 @@ Karayolları motorlu araçlar zorunlu mali sorumluluk sigortası teminatının k
 
 ## İstanbul BAM 8. HD 2024/1505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076915300)
+
 6704 sayılı kanunun 5.maddesiyle 2918 sayılı kanunun 97.maddesinde yapılan değişiklik gereği dava açılmadan önce müvekkili kuruma başvuru şartının arandığını ve huzurdaki davanın gerekli şartın yerine getirilmemesi nedeniyle usulden reddinin gerektiğini, davacı tarafın tahsilini talep ettiği miktarın açıklattırılması ve eksik harcın tamamlattırılması gerektiğini, yapılacak bir ödeme halinde dahi BK'nın 135. maddesi gereği alacaklı ve borçlu sıfatı birleştiğinin söz konusu olacağını belirterek, davanın reddini talep etmiştir.Mahkemece yapılan yargılama sonucunda;
 "Davacıların desteğinin sürücüsü olduğu araç ile tam kusurlu olarak neden olduğu kaza sonucu, zarar gören üçüncü kişi sıfatıyla dava açan desteğin eşi ve çocuklarının olay tarihi itibariyle 01.06.2015 tarihinde yürürlüğe girmiş olan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları (A.6./d bendi uyarınca) ile işleten ve sürücünün kusuru ile neden olduğu kazalar sonucu meydana gelen destekten yoksun kalma zararlarının teminat kapsamında olmamasına ilişkin düzenleme kapsamında davalıdan bu yönde tazminat isteme haklarının bulunmayacağı, söz konusu 01/06/2015 tarihli Genel Şartların somut olayda dikkate alınması gerektiğinin 2918 sayılı KTK'nın 90. maddesince; "Zorunlu mali sorumluluk sigortası kapsamındaki tazminatlar bu kanun ve bu kanun çerçevesinde hazırlanan genel şartlarda (Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları) öngörülen usul ve esaslara tabidir" şeklinde açıkça ifade edildiğinden davanın reddinin gerektiği" gerekçesi ile; davanın reddine karar verilmiş, karara karşı davacılar vekili tarafından istinaf yoluna başvurulması üzerine Dairemizce yapılan istinaf incelemesi sonucunda;
 29/03/2016 kaza tarihinde davacıların desteğinin .... plakalı otomobille yaptığı tek taraflı trafik kazası sonucu hayatını kaybettiği ve davacıların destekten yoksun kaldıkları anlaşılmıştır.
@@ -117,6 +129,8 @@ Eldeki dava, trafik kazası sonucunda desteğini yitiren davacıların destekten
 O halde öncelikle Anayasa Mahkemesi'nin bu iptal kararının eldeki davada uygulanabilirliğinin tespiti gerekir. Anayasasının 153. maddesinin 6.fıkrasında; "Anayasa Mahkemesi kararları Resmi Gazetede yayınlanır ve yasama, yürütme ve yargı organlarını, idare makamlarını, gerçek ve tüzel kişileri bağlar" düzenlemesi mevcut olup, bu düzenlemenin doğal sonucu olarak Anayasa Mahkemesi'nce bir kanun veya kanun hükmünde kararnamenin tümünün ya da bunların belirli hükümlerinin Anayasa'ya aykırı bulunarak iptal edildiğinin bilindiği halde görülmekte olan davaların Anayasa'ya aykırılığı saptanan kurallara göre görüşülüp çözümlenmesi, Anayasa'nın üstünlüğü prensibine ve hukuk devleti ilkesine aykırı düşeceği için uygun görülemeyeceği kabul edilmektedir. (Danıştay 4. Dairesinin 09/05/2011 tarih ve 2011/2546 E., 2011/3384 K. sayılı kararı)Bu konuda Anayasa Mahkemesi'nin 12/12/1989 tarih ve 1989/11-48 sayılı kararında; "Anayasa'nın 152. maddesine göre itiraz yoluna başvuran mahkemeler, Anayasa Mahkemesi'nce verilecek kararlara uymak zorundadır.
 
 ## Ankara BAM 35. HD 2024/1119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068776300)
 
 Davacı vekili dava dilekçesinde; 14/01/2018 tarihinde karşıdan karşıya geçmek isteyen müvekkili davacıya plakası tespit edilemeyen aracın çarparak olay yerinden kaçtığını, meydana gelen trafik kazasında müvekkilinin ağır yaralandığını, Ankara Cumhuriyet Başsavcılığı 2018/70543 nolu soruşturma dosyasında tüm aramalara rağmen şüphelilerin tespit edilemediğini ve şüpheliler hakkında taksirle bir kişinin yaralanmasına neden olma ve trafik güvenliğini tehlikeye sokma şuçları nedeniyle 04/03/2019 tarihinde 8 yıl süre ile geçerli olmak üzere daimi arama kararı verildiğini, müvekkili adına 05/07/2019 tarihinde kaza tarihindeki gerçek ücretini gösteren belge asılları ve gerekli tüm evrakla davalı ... başvurularak geçici ve daimi iş göremezlik tazminatı talep edildiğini, 11/12/2019 tarihinde 68.964,00 TL ödeme yapıldığını, müvekkilinin 1978 doğumlu ve makine mühendisi olduğunu, kaza tarihinde ...
 
@@ -138,6 +152,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1.
 
 ## İstanbul BAM 40. HD 2024/1046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052237300)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ile cenaze ve defin gideri tazminatı istemine ilişkindir.
 
 …
@@ -147,6 +163,8 @@ Karayolları Trafik Kanunu'nun 88. maddesiyle, trafik kazaları neticesi doğaca
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :I-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2024/861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058506900)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -164,6 +182,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... vekilinin y
 
 ## İstanbul BAM 40. HD 2024/781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039609500)
+
 Mahkemece alınan kusur bilirkişi raporuna göre sürücünün %100 kusurlu, davacının ise kusursuz olduğu, aynı olay nedeniyle ceza yargılamasının yapıldığı ve dosyasına sunulan trafik bilirkişi raporuna göre sürücünün asli derecede tam kusurlu, davacının ise kusursuz olduğu, 05/08/2014 tarihli Adli Tıp Kurumu İstanbul Trafik İhtisas Dairesi raporuna göre kazanın meydan gelmesinde sürücünün asli tam kusurlu, davacının ise kusursuz olduğunun tespit edildiği görülmektedir. Bu durumda Mahkemece alınan kusur raporu ile ceza yargılaması sırasında alınan kusur raporlarının örtüştüğü ve olayın oluşuna uygun düştüğü nazara alındığında kusura yönelik istinaf itirazı yerinde görülmemiş, dava dışı sürücünün yaşı küçük olduğundan müterafik kusur iddiası davacı yönünden değerlendirilmemiştir.Türk Ticaret Kanunu’nun 1425. maddesine göre, sigorta poliçesi genel ve varsa özel şartları içerir.
 Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Yeni Genel Şartları 01/06/2015 tarihinde yürürlüğe girmiş olup yeni Genel Şartların C.10. maddesi ile 12/8/2003 tarihli ve 25197 sayılı Resmî Gazete’de yayımlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları yürürlükten kaldırılmıştır. Yeni Genel Şartların C.11. maddesine göre yeni genel şartlar, genel şartların yürürlük tarihi olan 01/06/2015 tarihinden sonra akdedilmiş sözleşmelere uygulanacaktır. Her ne kadar yeni Genel Şartların A.5.b maddesinde açıklanan sağlık giderleri teminatının Sosyal Güvenlik Kurumunun sorumluluğunda olduğu düzenlenmiş ise de KTK'nin 98. maddesinde SGK'nin sorumlu olduğu tedavi giderleri açıkça sayılmıştır. Bu giderler kapsamında geçici iş göremezlik tazminatının bulunmadığı açıktır. Bu doğrultuda poliçenin ve genel şartların tarafı olmayan SGK'yi yasal düzenleme olmaksızın tüm sağlık gideri teminatı kapsamındaki tazminat kalemlerinden sorumlu tutmak mümkün olmayacaktır.
 
@@ -176,6 +196,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A- Davalı vekilinin istin
 
 ## İstanbul BAM 37. HD 2024/667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002545200)
+
 K A R A R Dava, itirazın iptaline ilişkindir. İstanbul Anadolu 13. Asliye Hukuk Mahkemesince, "... Dava davalıya ait zorunlu mali mesuliyet sigortası bulunmayan aracın neden olduğu kaza sonucu yaralanan şahsa Güvence Hesabı tarafından ödenen tazminatın davalıdan tahsiline ilişkindir. ...nın zorunlu mali mesuliyet sigortasının yerine geçmiş olmasına, zorunlu sigortanın 6102 sayılı TTK'nun 1483/1 maddesinde düzenlenmesine ve aynı yasanın 4. maddesi uyarınca bu kanunda düzenlenen işlerden kaynaklanan hukuk davalarının ticari dava niteliğinde olduğunun kabul edilmesine göre, ticari dava niteliğindeki uyuşmazlığın Asliye Ticaret Mahkemesinde görülmesi gerektiği, mahkememizin görevsiz olduğu kanaatine varılmakla, mahkememizin görevsizliğine ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 7. Asliye Ticaret Mahkemesi ise, "...Davacı ... zorunlu mali sorumluluk sigortası bulunmayan davalının sürücü olduğu aracın neden olduğu kazada yaralanan dava dışı kişiye ödediği tazminatı, haksız fiilden sorumlu olan davalıdan rücuan talep etmektedir.
 Davacının güvence hesabı olduğu, ödeme yaptığı üçüncü kişinin halefi olduğu ve üçüncü kişinin tacir olmadığı gibi uyuşmazlığın da haksız fiilden kaynaklandığından (İstanbul Bölge Adliye Mahkemesi 37. Hukuk dairesinin 2022/2501 esas, 2023/1054 karar sayılı ilamı) davanın genel görevli asliye hukuk mahkemesi tarafından bakması gerektiğinden karşı görevsizlik kararı vermek gerekerek ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. Yargıtay 4. Hukuk Dairesi 2021/17896 esas- 2021/4942 karar sayılı kararında ''... Dava tarihi itibariyle yürürlükte bulunan 6102 sayılı Türk Ticaret Kanunu'nun 4/1-a maddesi gereği her iki tarafın ticari işletmesi ile ilgili olup olmadığına bakılmaksızın Türk Ticaret Kanunu'nda düzenlenen hususlar ticari davalardır. TTK 5/1 maddesi gereği ticari davalara bakmakla görevli mahkeme Asliye ticaret mahkemeleridir. 6102 sayılı Türk Ticaret Kanunu'nun yürürlüğe girdiği 01.07.2012 tarihinden itibaren yasanın 5/3 maddesi gereği asliye hukuk mahkemeleri ile asliye ticaret mahkemeleri arasındaki ilişki işbölümü olmaktan çıkmış görev ilişkisi haline gelmiştir.
 
@@ -184,6 +206,8 @@ Hukuk Dairesi, Ankara Bölge Adliye Mahkemesi 26. Hukuk Dairesi'nin kesin kararl
 
 ## Adana BAM 4. HD 2024/523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008338100)
+
 Dava, trafik kazası sebebiyle zararın Güvence Hesabı tarafından karşılanması sebebiyle davacının kusuru bulunmadığı ve borcunun olmadığına dair açmış olduğu menfi tespit davasıdır.
 
 …
@@ -191,6 +215,8 @@ Dava, trafik kazası sebebiyle zararın Güvence Hesabı tarafından karşılanm
 Buna göre eldeki dosyaya baktığımızda davalı güvence hesabı, ZMMS yaptırmakla yükümlü olduğu halde bu poliçeyi yaptırmayan kişinin ödemekle yükümlü olduğu zararı 3. Kişiye ödemiş ve bu 3. kişiye ödemek zorunda kaldığı bedeli de davacı gerçek kişilere rücu etmiştir. Bu durumda görevli mahkemenin tayininde sigortasız araç sürücüsü ile davalı arasındaki ilişkinin hukuki mahiyeti nazara alınır. Yukarıda anılan Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 22.03.1944 tarihli 37 Esas ve 9 Karar sayılı kararında da belirtildiği gibi eldeki davada davacı gerçek kişi olup uyuşmazlık haksız fiilden kaynaklanmaktadır. Bu tür davalarda görevli mahkeme Asliye Hukuk Mahkemesi'dir.
 
 ## Adana BAM 3. HD 2024/408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994092300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın kısmen kabulüne, 54.403,84 TL kalıcı iş göremezlik tazminatının 31/01/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, fazlaya ilişkin taleplerin reddine karar verilmiştir.
 

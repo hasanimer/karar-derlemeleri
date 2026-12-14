@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208265000)
+
 Davacılar vekili, 10.10.2014 tarihinde, zorunlu mali sorumluluk sigortası bulunmayan, davacılardan ...'ın eşi, ...'ın babası ... sevk ve idaresindeki ... plakalı aracın, otoyol üzerinde sol şeritte sulama yapan dava dışı ... sevk ve idaresindeki ... plakalı sulama kamyonunun sağ arka kısmına çarpması sonucu meydana gelen trafik kazası neticesinde, davacıların murisi ...'ın vefat ettiğini, kazanın meydana gelmesinde müteveffanın tam kusurlu olduğunu, kaza tarihinde ... isimli iş yerinde kebap ustası olarak çalıştığını, aylık kazancının 3.786,14TL brüt ücret olduğunu, davacıların müteveffanın desteğinden yoksun kaldıklarını belirterek HMK'nın 107.maddesi gereğince belirsiz alacak davası olarak davacı eş ... için 1.000,00 TL, kızı ... için 1.000,00 TL olmak üzere toplam 2.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte sigorta poliçesi ile sınırlı olmak üzere davalıdan tahsilini istemiş, yargılama sırasında ... için talebini 28.391,64 TL olarak artırmış, kaldırma kararından sonra da 04.06.2024 tarihinde talebini 34.952,00TL olarak ıslah etmiştir.
 
 Davalı vekili, davacı ...'ın ... plakalı aracın işleteni olması nedeniyle destekten yoksun kalma tazminatı talep etme hakkının bulunmadığını, diğer davacı ... yönünden tazminata hükmedilmesi hâlinde araç işleteni olması nedeniyle ...'a, müteveffanın mirasçısı olması nedeniyle de ...'a rücu etme ihtimali bulunduğundan alacaklı ve borçlu sıfatlarının birleşmesi söz konusu olacağını, dava konu tazminat talebinin hukuki dayanağı sözleşmeden değil, Kanundan kaynaklanması nedeniyle, davacıların 3.kişi olmaları mümkün olmadığından ... tazminat sorumluluğunun bulunmadığını, kabul anlamına gelmemek kaydıyla davacıların avans faiz taleplerinin de haksız olduğunu belirterek davanın reddini savunmuştur.
@@ -45,6 +47,8 @@ Davacılar vekili ile davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'
 
 ## Ankara BAM 26. HD 2026/291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198681800)
+
 Davacı vekili dava dilekçesinde; 22.04.2023 tarihinde davacının eşi ...'ın yolcu olarak bulunduğu araca, kavşak içerisinde ... plakalı aracın çarpması sonucu meydana gelen trafik kazasında davacının eşinin ağır yaralandığını, 10.05.2023 tarihinde de vefat ettiğini, davacının eşinin desteğinden mahrum kaldığını, kazanın meydana gelmesinde ... plakalı aracın kusurlu olduğunu, zararın zorunlu mali sorumluluk sigortası kapsamında karşılanması için davalı ... Sigorta AŞ'ye müracaat edilmiş ise de, aracın sigortası olmadığından bahisle taleplerinin reddedildiğini, davalı ... tarafında da zararın karşılanmadığını belirterek, fazlaya ilişkin haklarını saklı tutarak, her bir davalıdan ayrı ayrı 1.000,00 TL destekten yoksun kalma tazminatının tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... vekili cevap dilekçesinde; dava konusu trafik kazası ile ilgili olarak davalı şirkete yapılan başvurunun kazaya neden olan ... plakalı aracın kaza esnasında ...
@@ -63,6 +67,8 @@ Maddeden de açıkça anlaşıldığı üzere sigortalı aracın devri durumunda
 Bunun yanında ZMMS Genel Şartlarında "Sigortalının Değişmesi" düzenleyen "C.4" maddesinde "Sigorta sözleşmesi, sözleşmeye taraf olan sigortalıyı takip eder. Sigortalının değiştiği her durumda mevcut sözleşme değişim tarihi itibarıyla kendiliğinden sona erer ve ilgiliye gün esasına göre prim iadesi yapılır. Ancak, mevcut sözleşme sigortalının değiştiği tarihten itibaren onbeş gün süresince herhangi bir işleme gerek kalmaksızın ve prim ödenmeksizin yeni işleten için sözleşme yapılana kadar geçerlidir." düzenlemesine yer verilmiş ise de, Kaza tarihi itibariyle KTK'nın 94. maddesinde, bu hususu açıkça düzenlendiğinden, sigorta şirketi, Genel Şartlardaki düzenlemeye istinaden poliçenin kendiliğinden sona erdiğini, sözleşmenin tarafı olmayan 3. kişiye karşı ileri süremeyecektir.
 
 ## Adana BAM 3. HD 2026/262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189489100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, 1-Davanın kısmen kabulü ile; 5.049,52 TL geçici iş göremezlik, 33.668,37 TL kalıcı iş göremezlik olmak üzere toplam 38.717,90 TL maddi tazminatın 26/02/2021 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 
@@ -98,6 +104,8 @@ HMK'nin 353/1-a-6 maddesi uyarınca davacı vekilinin istinaf başvurusunun kabu
 
 ## Adana BAM 3. HD 2025/2719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181992600)
+
 Davalı ... ve ... vekili cevap dilekçesinde özetle; davacıların …
 
 …
@@ -125,6 +133,8 @@ Her ne kadar mahkemece, kazanın trafik iş kazası olması nedeniyle SGK taraf�
 6098 Sayılı TBK'nun 54. maddesinde çalışma gücünün azalmasından veya yitirilmesinden doğan kayıplar ile kazanç kaybı, bedensel zararlar kapsamında sayılmış olup, geçici iş görmezlik zararları da bu kapsamdadır. Sürücü ve işletenin, zarar görenin geçici iş görmezlik zararlarından sorumlu olması nedeniyle, aracın sigortalı olması halinde sigorta şirketi, sigortalı olmaması halinde ... 2918 Sayılı Yasanın 90. maddesi gereğince geçici iş göremezlik tazminatından sorumludur. Geçici iş göremezlik zararı tedavi gideri olmayıp, 2918 Sayılı Yasanın 98. maddesinde geçici iş göremezlik zararlarının SGK'nun sorumluluğunda olduğuna ilişkin düzenleme de yer almamaktadır. 6111 sayılı Yasa ile getirilen düzenlemede; trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedellerinin karşılanacağı belirtilmiş olup, geçici iş göremezlik ödemeleri yasa kapsamı içerisinde bulunmadığından davalı vekilinin ... geçici iş görmezlik tazminatından sorumlu olmadığına ilişkin istinaf isteminin reddi gerekmiştir.
 
 ## Kayseri BAM 3. HD 2025/1901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180072200)
 
 Davalı ...cevap dilekçesinde özetle; görev itirazları olduğunu, dava şartı yokluğu nedeniyle davanın reddi gerektiğini, kazaya sebebiyet veren aracın kaza tarihini kapsar şekilde geçerli trafik sigorta poliçesinin olup olmadığının tespitinin gerektiğini, davaya konu kazanın oluşumundaki kusur oranlarının tespiti adli tıp vasıtasıyla yapılması gerektiğini belirterek davanın reddine karar verilmesini yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
@@ -156,6 +166,8 @@ Buna karşın belgesiz tedavi giderlerinden sorumlulukları devam etmektedir.
 
 ## Adana BAM 3. HD 2025/1559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152216100)
+
 Davalı ... vekili cevap dilekçesinde; müvekkilinin kaza günü bir yayaya çarpmış olduğunu sonradan fark ettiğini, müvekkilinin gençliğinin vermiş olduğu heyecan, korku ve panikle olay yerinde durmayarak yoluna devam ettiğini, olay yerinde durmamasında herhangi bir kötü niyetinin olmadığını, davacının talep ettiği manevi tazminat talebinin kabul edilemeyeceğini belirterek davanın reddine, yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -172,6 +184,8 @@ Güvence Hesabı zararın; kaza tarihindeki poliçe limiti sakatlık nedeniyle 3
 
 ## İstanbul BAM 8. HD 2025/1427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170236000)
+
 13.02.2011 tarihli Resmi Gazete'de yayınlanarak 25.2.2011 tarihinde yürürlüğe giren 6111 sayılı Kanun'un 59.maddesi ile 2918 sayılı KTK'nın 98.maddesinde yapılan değişiklikle 1.fıkrasında "Trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmi ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedellerinin, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın SGK tarafından karşılanacağı..." hükmüne yer verilmiş; Aynı maddenin 2. fıkrasında "Trafik kazalarına sağlık teminatı sağlayan zorunlu sigortalarda; sigorta şirketlerince yazılan primlerin ve Güvence Hesabınca tahsil edilen katkı paylarının % 15’ini aşmamak üzere, münhasıran bu teminatın karşılığı olarak Hazine Müsteşarlığınca sigortacılık ilkeleri çerçevesinde maktu veya nispi olarak belirlenen tutarın tamamı sigorta şirketleri ve 3/6/2007 tarihli ve 5684 sayılı Sigortacılık Kanununun 14.maddesinde düzenlenen durumlar için Güvence Hesabı tarafından Sosyal Güvenlik Kurumuna aktarılır. Söz konusu tutar, ilgili sigorta şirketleri için sigortacılık ilkelerine göre ayrı ayrı belirlenebilir.
 " Aynı maddenin 3. fıkrasında ise "Bu madde çerçevesinde sigorta şirketleri ve Güvence Hesabı tarafından ödenecek meblağın süresinde ödenmemesi halinde 31.5.2006 tarihli ve 5510 sayılı Kanun'un 89.maddesinin ikinci fıkrası uygulanır." hükmüne yer verilmiştir. Ne var ki bu hüküm, kurum alacağında gecikme cezasının nasıl ve hangi oranda alacağına ilişkin olup, alacağın amme alacağı olduğuna ve 6183 sayılı Kanun'un uygulanacağına yasal dayanak oluşturmamaktadır.6111 sayılı Kanun'un 59.maddesi ile 2918 sayılı KTK'nın 98.maddesinde yapılan düzenleme ile kanunun yürürlük tarihinden sonra ve önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin, Sosyal Güvenlik Kurumu (SGK) tarafından karşılanması amaçlanmıştır. SGK için oluşacak maddi yük ise sigorta şirketlerince yazılan primlerin ve Güvence Hesabınca tahsil edilen katkı paylarının Kuruma aktarılması ile sağlanacaktır. Buradaki prim borcu, sigorta şirketi ile sigortalı kişi arasında imzalanan sözleşme niteliğindeki sigorta poliçelerinde yazılı olan ve sigortalı tarafından ödenen bedeldir.
 
@@ -185,6 +199,8 @@ Sosyal Güvenlik Kurumu'na prim aktarımı yapılmaması halinde SGK’nın sigo
 GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı SGK vekili ve davacı vekili tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/1426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178148000)
 
 Davacı vekili dava dilekçesinde; 31.10.2021 tarihinde, ...'nun sevk ve idaresindeki ... plakalı araç ile, müvekkili ...'ın sevk ve idaresindeki motosiklete çarpması sonucu meydana gelen trafik kazasında davacının ağır şekilde yaralandığı, kazanın meydana gelmesinde araç sürücüsünün kusurlu olduğu, davacının kusurunun olmadığı, kaza sonucu davacının sakat kaldığı, kazaya karışan aracın ZMMS poliçesinin bulunmadığı, davalıya başvuru yapıldığı ancak ödeme yapılmadığını belirtilerek, şimdilik, 300,00-TL geçici iş göremezlik tazminatı, 19.500,00-TL sürekli iş göremezlik tazminatı ve 200,00-TL geçici bakıcı gideri tazminatı olmak üzere toplam 20.000,00-TL maddi tazminatın temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
@@ -205,6 +221,8 @@ Sigortacılık Kanunu’nun 14. Maddesinde sayılan şartlardan birinin oluşmas
 Davalı ... vekilinin istinaf başvurusunun KABULÜ İLE; Ankara 11. Asliye Ticaret Mahkemesi tarafından verilen 12/07/2024 tarihli, 2022/608 Esas - 2024/501 Karar sayılı kararının, HMK’nın 353/1-a-4. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/1408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170220600)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

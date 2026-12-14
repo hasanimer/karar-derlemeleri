@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2021/12321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699206800)
+
 Dava, trafik kazasından kaynaklanan tazminat istemine ilişkindir.
 
 Ankara 1. Asliye Ticaret Mahkemesi'nce, temelinin haksız fiile dayandığı, haksız fiil davalarında yetkili mahkemelerin 6100 sayılı HMK'nın 16.maddesinde, haksız fiilin meydana geldiği yer, zararın meydana geldiği yer ve zarar görenin yerleşim mahkemesi olarak belirlendiği, yine 6100 sayılı HMK'nın 6. maddesi gereğince genel yetkili olarak davalının ikametgahının da mevcut olayımızda yetkili olduğu, ayrıca poliçeyi düzenleyen şubenin bulunduğu yerin de 6100 sayılı HMK'nın 14.maddesi gereğince yetkili olduğu, 2918 sayılı kanunun 110/2. maddesin de yetkiye ilişkin HMK'nın kapsamındaki düzenleme ile benzer bir düzenlemenin bulunduğu, söz konusu düzenlemeler mevcut olayımıza uygunlandığında, mevcut kazanın Kastamonu İli'nde meydana geldiği, zarar gören şahsın yani davacının "...Merkez/Kastamonu" adresinde oturduğu, poliçeyi düzenleyen şubenin Kastamonu İli'nde bulunduğu, davalı şirketin adresinin İstanbul olduğu, bu çerçevede HMK'nın belirlemiş olduğu yetki kuralları çerçevesinde mevcut davayı bakmada Ankara mahkemesinin yetkili olmadığı, bu çerçevede davalının İstanbul Mahkemelerinin yetkili olduğuna dair itirazının yerinde olduğu gerekçeleri ile yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 5. HD 2020/10859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633909600)
 
 Dava, trafik kazası sonucu oluşan yaralanmadan kaynaklanan tazminat istemine ilişkindir.
 
@@ -35,6 +39,8 @@ Dava, trafik kazası sonucu oluşan yaralanmadan kaynaklanan tazminat istemine i
 Ticaret Mahkemelerinin yetkili olduğu, Bölge Müdürlüğü ve HMK'nun 14/1. maddesine göre şube esasına dayalı olarak ...'da dava açmasının usul ve yasaya aykırı olduğu gerekçeleri ile yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 5. HD 2020/9631 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659783400)
 
 …
 
@@ -46,11 +52,15 @@ Dava tarihi itibarı ile yürürlükte bulunan 6102 sayılı Türk Ticaret Kanun
 
 ## Yargıtay 5. HD 2020/8986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606388100)
+
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 Adana 3. Asliye Ticaret Mahkemesince, HMK.nun 6.maddesinde, genel yetkili mahkemenin, "davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi" olduğu, 14/1.maddesinde, "bir şubenin işlemlerinden doğan davalarda, o şubenin bulunduğu yer mahkemesinin de yetkili olduğu", 16.maddesinde ise, haksız fiilden doğan davalarda, "haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer yada zarar görenin yerleşim yeri mahkemesinin yetkili olduğu” belirtildiği, yine, 2918 Sayılı Karayolları Trafik Kanununun 110/2. Maddesinde de, "Motorlu araç kazalarından dolayı hukuki sorumluluğa ilişkin davaların, sigortacının merkez veya şubesinin veya sigorta sözleşmesini yapan acentenin bulunduğu yer mahkemelerinden birinde açılabileceği gibi kazanın vuku bulduğu yer mahkemesinde de açılabileceği" belirtildiği, davalı ... şirketinin yerleşim yeri adresinin ".../..." olduğu, haksız fiile konu kazanın ... ilçesi bölgesinde meydana geldiği, dava dilekçesinde ve dosya arasında bulunan ve davacılar …
 
 ## Yargıtay 4. HD 2020/4259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652581500)
 
 Dava, trafik kazası sonucu ölüm nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -73,6 +83,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle davalı yararına B
 
 ## Yargıtay 17. HD 2019/11106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622303900)
+
 Davacı vekili; çift taraflı trafik kazasında davacının ticari amaçla kullanılan aracının hasar gördüğünü, kazada yol yapım ve bakımını gerçekleştiren yüklenici firma olan davalının kusurunun bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 30.000,00-TL değer kaybı ile 10.000,00-TL mahrum kalınan kar bedelinin kaza tarihinden itibaren yasal faizi ile davalıdan tahsilini talep etmiş, birleşen dava ile aynı kazada davalıların sürücüsü ve trafik sigortacısı olduğu aracın asıl davaya konu kazada kusurlu olduğunu beyanla fazlaya ilişkin hakları saklı kalmak kaydı ile 3.634,00 TL hasar bedeli ile 350,00 TL mahrum kalınan kar bedelinin davalı sürücü yönünden olay tarihinden sigorta şirketi yönünden temerrüt tarihinden itibaren yasal faizi ile davalılardan müşterek ve müteselsilen tahsilini talep etmiş, ıslah dilekçesi ile birleşen dava yönünden talebini hasar bedeli için 11.809,85 TL mahrun kalınan kar bedeli için 1.137,50 TL olarak yükseltmiştir.
 
 …
@@ -88,6 +100,8 @@ Bu durumda mahkemece, ... 8. Asliye Ticaret Mahkemesi'nin 2016/160 E. 2017/598 K
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin ve davalı ...’nun sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı ...’nun ve davalı ... İnş. Tic. ve San. Ltd. Şti. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/8320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/552530800)
 
 Davacı vekili, 28.10.2012 tarihinde davalıların malik ve sürücüsü oldukları müvekkili şirkete trafik (ZMSS) sigortalı aracın, ehliyetsiz davalı sürücü ... idaresinde iken sebebiyet verdiği tek taraflı kaza nedeniyle, 3. kişi mirasçılarına 93.662,25 TL destekten yoksun kalma tazminatı ödendiğini belirterek, bu miktarın ödeme tarihinden itibaren yasal faizi ile müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -108,6 +122,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 20. HD 2019/6356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543793500)
+
 Dava, trafik kazasından kaynaklanan tedavi giderlerinin tazmini istemine ilişkindir.
 
 .... 7. Asliye Ticaret Mahkemesince, 5510 sayılı Kanunun "Sağlık hizmetlerinden yararlanma şartları" başlıklı 67. maddesinin 1. fıkrasına 13/02/2011 tarihli ve 6111 sayılı Kanunun 36. maddesi ile "trafik kazası halleri" ibaresi eklenmiş olup; 5510 sayılı Kanunun 101. maddesinin "bu kanunda aksine hüküm bulunmayan hallerde, bu kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıklar iş mahkemelerinde görülür" hükmü gereğince bu davaya bakmakla görevli mahkemenin iş mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
@@ -115,6 +131,8 @@ Dava, trafik kazasından kaynaklanan tedavi giderlerinin tazmini istemine ilişk
 ... 19. İş Mahkemesince, her ne kadar davacı tarafından davalılar aleyhine alacak davası açılmış ise de, davaya konu uyuşmazlığın 2918 sayılı Kanunun 98. maddesi uyarınca haksız fiile dayalı tazminat davası olduğu, 5521 sayılı Kanunun 1. maddesi uyarınca iş mahkemelerinin görevine giren bir hukukî uyuşmazlık olmadığı ve bu durumda uyuşmazlığın asliye hukuk mahkemesinin görev alanına girdiği gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 20. HD 2019/5632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539666800)
 
 Dava, trafik kazası sonucu oluşan yaralanmadan kaynaklanan tazminat istemine ilişkindir.
 
@@ -124,6 +142,8 @@ Dava, trafik kazası sonucu oluşan yaralanmadan kaynaklanan tazminat istemine i
 Aksi takdirde yetki itirazı dikkate alınmaz." düzenlemesine ve 4. fıkrasında da "Yetkinin kesin olmadığı davalarda, davalı, süresi içinde ve usûlüne uygun olarak yetki itirazında bulunmazsa, davanın açıldığı mahkeme yetkili hâle gelir." düzenlemesine yer verilmiştir. Eldeki dava bakımından HMK'nın 16. maddesi uyarınca birden fazla yetkili mahkeme belirlenmekle birlikte söz konusu mahkemelerin yetkisi kesin yetki niteliğinde olmadığından HMK'nın 19/2. maddesi dikkate alındığında davalı tarafça usulüne uygun yetki itirazında bulunmamasına rağmen, yetkisizlik kararı veren ......Ticaret Mahkemesinin yetkili olduğu gerekçesi ile yetkisizlik yönünde hüküm kurmuştur.
 
 ## Yargıtay 13. HD 2019/4708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504042400)
 
 Davacı, davalılardan ...'in 17/10/2013 tarihinde geçirmiş olduğu trafik kazasında sakat kalması nedeniyle açılan tazminat davalarında vekilliğini üstlendiğini, tarafından...... Esas sayılı dosyası ile ....... aleyhine,..... 2014/231 Esas sayılı dosyası ile de .......’ye karşı sürekli sakatlık tazminatı davaları açtığını, her iki dosyanın yargılaması sırasında davalı ...'in 17/09/2014 tarihli .......aracılığıyla gönderdiği azilnamesi ile ve irtibata geçmeme, bilgi vermeme gerekçesiyle azledildiğini, 1136 sayılı Avukatlık Kanununun 174. maddesinde, azil halinde ücretin tamamının ödeneceğinin düzenlendiğini, takip ettiği davalarda, herhangi bir kusurunun bulunmadığını ileri sürerek davalı ... 'ten 15.000,00 TL, davalı ...Ş.'den 4.606,00 TL, davalı ....... de 1.500,00 TL vekalet ücretinin dava tarihinden itibaren işletilecek yasal faiziyle birlikte tahsiline karar verilmesini istemiştir.
 
@@ -143,6 +163,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz olunan hükmün BOZULM
 
 ## Yargıtay 13. HD 2019/4245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498416100)
+
 Davacılar, müşterek çocuklarının geçirdiği trafik kazası nedeniyle vefat etmesi sonucu yasal haklarının korunması için davalı avukata vekalet verdiklerini, davalı avukat tarafından açılan tazminat davasında hüküm altına alınan alacağın tahsili için başlatılan icra takibi sonucu dosyada tahsilat yapılmasına rağmen kendilerine ödeme yapılmadığını, alacağın tahsili için başlatılan icra takibinin itiraz üzerine durduğunu ileri sürerek, itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -160,6 +182,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenle davalının karar düzeltme
 
 ## Yargıtay 17. HD 2019/3049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532642800)
+
 Davacılar vekili; 07/11/2013 günü sürücü ...'nın sevk ve idaresindeki araç ile seyir halinde iken direksiyon hakimiyetini kaybetmesi neticesinde meydana gelen kazada müvekkillerinin yaralanmasına sebebiyet verdiğini, kaza sonrasında davacıların il ve il dışındaki hastanelerde tedavi gördüğünü, maluliyet oranlarının Adli Tıp Kurumu tarafından belirlenebileceğini, dava konusu aracın davalı ... şirketi tarafından sigortalandığını, bu nedenle sigorta şirketinin sorumluluğu bulunduğunu belirterek davacılar için HMK'nın 107.maddesine göre belirlenecek maddi tazminatın davalı ... şirketinden sigorta limitleri dahilinde, dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... A.Ş vekili;davanın reddini savunmuştur.
@@ -175,6 +199,8 @@ SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 20. HD 2019/2880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506186700)
+
 Dava, trafik kazası sonucu oluşan yaralanmadan kaynaklanan maddi tazminat istemine ilişkindir.
 
 ... 1. Asliye Ticaret Mahkemesi; somut uyuşmazlıkta; trafik kazasının ...'da gerçekleştiği, davalının merkezinin ...'da bulunduğu, davacının yerleşim yeri adresinin ... olduğu ve davaya konu poliçenin ...'da düzenlendiğine dair bir bilgiye rastlanmadığı konusunda bir uyuşmazlık yoktur. Davanın açıldığı tarihte ... Asliye Ticaret Mahkemesi, 2918 sayılı Kanunun 110/2 maddesinde belirtilen, şirket merkezi-şube-acente veya kazanın vuku bulduğu yer mahkemelerinden biri değildir. HMK'nın 138. maddesi; ''Mahkeme, öncelikle dava şartları ve ilk itirazlar hakkında dosya üzerinden karar verir; gerektiği takdirde kararını vermeden önce, bu konuda tarafları ön inceleme duruşmasında dinleyebilir.'' hükmü uyarınca, eldeki davada mahkememizin davaya bakmakta yetkili olmadığı gerekçeleri ile yetkisizlik yönünde hüküm kurmuştur.
@@ -183,6 +209,8 @@ Dava, trafik kazası sonucu oluşan yaralanmadan kaynaklanan maddi tazminat iste
 B Blok K:7 .../..." adresinde bulunduğu, bu hali ile yetkisizlik kararı veren …
 
 ## Yargıtay 17. HD 2019/70 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518437200)
 
 Davalı ... Şirketi vekili, kazaya karışan müteveffaya ait aracın sigorta şirketi nezdinde sigortalı bulunduğunu, müvekkili şirketin sigortalısının kusur oranında ve poliçe limiti ile sorumluluğunun bulunduğunu belirterek davanın reddini savunmuştur.
 
@@ -196,6 +224,8 @@ Dava, trafik kazası sonucunda ölüm nedeniyle maddi tazminat istemine ilişkin
 O halde yukarıda açıklanan karşı araç sürücü, işleten ve trafik sigortacısına karşı açılan tazminat davasının akıbeti araştırılıp davaya etkisi üzerinde durularak ve mahkemece, Adli Tıp Kurumu Trafik İhtisas Dairesi’nden ya da Karayolları Genel Müdürlüğü trafik-fen alanında uzman kişilerden oluşacak bilirkişi heyetinden, ayrıntılı, gerekçeli ve denetime açık rapor alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması isabetli görülmemiştir.SONUÇ:
 
 ## Yargıtay 10. HD 2019/47 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477500300)
 
 Dava, rücuan tazminat istemine ilişkindir.
 
@@ -212,6 +242,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/11998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466259100)
+
 Davalılar ... ve ... Sigorta Şirketi vekilleri, davanın reddini savunmuştur.
 
 Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
@@ -225,6 +257,8 @@ Somut olayda davalılardan ... Sigorta Şirketi zorunlu mali sorumluluk sigortac
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/8105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449892500)
 
 Davacılar vekili, davalıların işleteni ve sürücüsü olduğu aracın yaptığı tek taraflı kazada, araçta yolcu olarak bulunan davacıların eşi/babası ...'ın öldüğünü, davacıların ölenin desteğinden yoksun kaldığını ve manevi zarara uğradıklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL maddi ve 80.000,00 TL manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiş; 28.05.2014 tarihli ıslah dilekçesiyle, toplam maddi tazminat taleplerini 65.870,69 TL'ye yükseltmiştir.
 

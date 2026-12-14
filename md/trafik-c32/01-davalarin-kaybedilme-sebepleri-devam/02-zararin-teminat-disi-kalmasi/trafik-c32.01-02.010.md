@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Gaziantep BAM 17. HD 2023/345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889333200)
+
 Davalı vekili cevap dilekçesinde özetle; ......... tarihinden sonra düzenlenen poliçelerde geçici iş göremezlik taleplerinin teminat dışında tutulduğunu, müvekkilinin sigortalı araç sürücüsünün kusuru oranında sorumlu olduğunu, davacının meydana gelen kaza nedeniyle Sosyal Güvenlik Kurumundan herhangi bir ödeme alıp almadığının tespitini ve hesaplanacak bu tutardan mahsubu ve davanın reddi gerektiğini savunmuştur.
 
 …
@@ -40,6 +42,8 @@ Somut olayda, davalı sigortacı tarafından ZMMS ile sigortalı ... plaka sayı
 
 ## İstanbul BAM 9. HD 2023/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863816200)
+
 Anayasa Mahkemesinin iptal kararı gereğince Yeni Genel Şartların poliçe tarihinde yürürlükte bulunan KTK'nın 92.maddesine göre sigortacının sorumluluğunu daraltan "Teminat Dışında Kalan Haller" başlıklı A.6. maddesi uygulanmayacağından İlk Derece Mahkemesince davacıların destekten yoksun kalma tazminat taleplerinin teminat dışı olduğu gerekçesiyle davanın reddine karar vermesi doğru olmamıştır. ..." gerekçesiyle kararın kaldırılmasına karar verilmiştir. İlk Derece Mahkemesince; Dairemiz kararı doğrultusunda bilirkişi incelemesi yapılarak karar verilmiştir. Dosya kapsamından, 24/03/2016 tarihinde davalı sigorta şirketine 24.12.2015 / 2016 tarihleri arasında ZMSS poliçesi ile sigortalı, müteveffanın işleteni olduğu ... plakalı aracın yine müteveffanın sevk ve idaresindeyken tek taraflı kaza yapması sonucu, destek ..'in vefat ettiği, davacıların bu vefat nedeniyle destekten yoksun kalma tazminatı talebinde bulundukları anlaşılmaktadır.
 Karayolları Trafik Kanunu’nun 91. maddesi uyarınca, aynı Kanunun 85. maddesinde belirtilen, bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olması durumunda, poliçe limiti dahilinde işletenin sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırılması zorunludur. Türk Ticaret Kanunu’nun 1425. maddesine göre sigorta poliçesi, tarafların haklarını, temerrüde ilişkin hükümler ile genel ve varsa özel şartları içerir. Yeni Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları 01.06.2015 tarihinde yürürlüğe girmiştir. Genel şartların A.3. maddesine ve A.5. maddesinin (ç) bendine göre ancak ''üçüncü kişinin ölümü'' dolayısıyla oluşan destek zararları, destekten yoksun kalma (ölüm) teminatı kapsamındadır. Bunun sonucu olarak, sigortacının destek zararlarından sorumlu olması için motorlu aracın işletilmesi sırasında ölen kişinin mutlaka üçüncü bir kişi olması gerekir.
 Yine Genel Şartların A.6. maddesinin (d) bendinde destekten yoksun kalan hak sahibinin, sigortalının sorumluluk riski kapsamında olmakla beraber destek şahsının kusuruna denk gelen destek tazminatı talepleri teminat dışı olduğu düzenlenmiştir.
@@ -49,6 +53,8 @@ Yine Genel Şartların A.6. maddesinin (d) bendinde destekten yoksun kalan hak s
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/2103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852204400)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin sorumluluğunun sona erdiğini, davacının zararı karşılandığını, davayı kabul anlamına gelmemekle birlikte, müvekkili şirketin sorumluluğunun trafik poliçesindeki limitler ve sigortalı araca atfedilebilecek kusur ile sınırlı olduğunu bildirerek, davanın, zamanaşımı ve esastan reddine karar verilmesini talep ettiği görülmüştür.
 
@@ -68,6 +74,8 @@ Geçici iş göremezlik zararlarının, TBK'nun 54. maddesi kapsamındaki zararl
 
 ## Adana BAM 3. HD 2022/2051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819318800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın kabulü ile; 47.504,67-TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faiz ile davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
 
 …
@@ -84,6 +92,8 @@ Eldeki dosyada, kazaya sebep olan aracın İşleteni tarafından oto yıkamacı 
 Her ne kadar mahkemesince dava dışı araç sürücüsünün, aracın bırakıldığı oto yıkmacıda sigortasının bulunmadığı dolayısı ile bu iş yerinde çalışmadığı gerekçesi ile davalı sigorta şirketi sorumlu tutulmuş ise de; dava dışı sürücünün araç malikinin aracının bıraktığı oto yıkamacıda çalışıp çalışmamasının bir önemi bulunmamaktadır. Önemli olan aracın araç maliki tarafından aracın mesleki faaliyette bulunan bir iş yerine gözetim, onarım, bakım, alım – satım, araçta değişiklik yapılması amacı ile veya benzeri bir amaçla verilmiş olmasıdır. Kazanın bu süre içinde meydana gelmesi durumunda KTK 104/2 maddesi gereğince sigorta şirketinin sorumluluğu ortadan kalkacaktır. Bu itibarla kazaya sebep olan aracın, araç maliki tarafından bu alanda mesleki faaliyette bulunan sigorta şirketine teslim edildiği ve araç burada bu işyeri sahibinin gözetimi altında iken kaza meydana geldiğine göre KTK 104/2 maddesi gereğince davanın davalı sigorta şirketi yönünde reddi gerekmektedir. Bu yönü ile davalı ... Sigorta A.Ş vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının yeniden hüküm kurulmak üzere kaldırılmasına karar vermek gerekmiştir.
 
 ## Ankara BAM 26. HD 2022/2003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818381200)
 
 Davacı vekili dava dilekçesinde; 13.07.2018 tarihinde davacı ... yönetimindeki motosiklet ile ile davalı ... Sigorta A.Ş’ye Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı aracın karıştığı trafik kazası sonucu davacının ayak bileğinin kırıldığını, Dr.
 
@@ -108,6 +118,8 @@ Genel şartlara atıf yapan kanuni düzenleme Anayasa Mahkemesince iptal edildi�
 
 ## Gaziantep BAM 17. HD 2022/1913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832296300)
+
 Davalı ... vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, kendisinin kusur ve ihmali olmadığını, ambulans sürüsünün gerçekleşen kazada kusurlu olduğunu, talep edilen değer kaybı zararının fahiş olduğunu, haksız ve mesnetsiz açılan davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -124,6 +136,8 @@ Davaya konu kaza nedeniyle davacının aracında oluşan hasarın onarımı içi
 
 ## İstanbul BAM 8. HD 2022/1829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844935600)
+
 Tüm dosya kapsamı, toplanan deliller, soruşturma dosyası ve alınan bilirkişi raporları birlikte değerlendirildiğinde: Davacı desteğinin 20/09/2016 tarihli tek taraflı trafik kazası neticesinde vefat ettiği, kazanın ve poliçe başlangıç tarihinin 01/06/2015 tarihinden sonra olduğu, müteveffanın %100 kusuru ile kazaya sebebiyet verdiği, yeni Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları göre destekten yoksun kalanların desteğin kusuruna denk gelen tazminat taleplerinin teminat dışı olduğu bu nedenle davacının destekten yoksun kalma tazminatı taleplerinin yerinde olmadığı anlaşılmış açılan davanın reddine hükmedilmiştir." gerekçesi ile; Davanın REDDİNE karar verilmiş, verilen karar davacı vekili tarafından istinaf edilmiştir.
 Davacı vekilinin istinaf başvuru sebepleri; müvekkili ...'in uyuşmazlıkta, ölenin değil 3.kişi olarak kendi üzerinde doğan, dolaylı ve yansıma yolu ile oluşan zararının giderimini talep ettiği, destekten yoksun kalma tazminatının bu niteliği, yüksek mahkemenin kararlarında vurgulandığı ve doktrin tarafından da kabul gördüğü, müteveffanın kendi kusuru ile hayatını kaybetmesinin söz konusu olmadığı, zira, kazaya karışan aracı kendisinin değil ...'in kullandığı, ...'in ise taleplerini poliçe kapsamı dışında bırakacak bir kusuru (alkol kullanımı vs.) bulunmadığı, bu bağlamda, müteveffanın sürücünün kusurunu bilerek araçta yolculuk etmesinden ve dolayısıyla müterafik kusurlu olduğundan bahsedilemeyeceği, karşı tarafın iddialarını kabul anlamına gelmemekle birlikte, müteveffanın asli kusurlu olması yani kendi kusuruyla ölümüne sebep olması halinde dahi, müvekkilin tazminat hakkının ortadan kalkmadığını, zira destekten yoksun kalma tazminatı isteme hakkı, ölenden intikal etmeyen doğrudan doğruya destek görenlerin kişiliklerinde doğan, asli ve bağımsız bir hak olduğunu, davanın kabulü gerekirken reddine karar verilmesinin hukuka aykırı olduğu hususlarına ilişkindir.
 İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;
@@ -133,6 +147,8 @@ Davacı vekilinin istinaf başvuru sebepleri; müvekkili ...'in uyuşmazlıkta, 
 K A R AR/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/1760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842563500)
 
 Dava, trafik kazası nedeni ile cismani zarara dayalı maddi tazminat istemine ilişkindir.
 
@@ -148,6 +164,8 @@ K A R AR/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan 
 
 ## İstanbul BAM 9. HD 2022/1601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801538300)
+
 A.Ş. adına kayıtlı ... plaka sayılı aracın müvekkil şirket nezdinde kaza tarihinde geçerli olmak üzere Karayolları Trafik Zorunlu Mali Mesuliyet Sigorta Poliçesi ile teminat altına alındığını ilgili poliçe vadesinde 27.10.2018 tarihinde dava dışı ... tarafından 1,20 promil alkollü olarak sevk ve idare edilen sigortalı aracın tam kusurlu olarak sebebiyet verdiği trafik kazası sonucu ... plakalı araç maddi hasara uğradığını söz konusu hasarların karşılanması amacıyla müvekkil şirketçe 12.950,00 TL hasar tazminatı ödendiğini, akabinde 27.10.2018 tarihinde dava dışı ... tarafından 1,20 promil alkollü olarak sevk ve idare edilen sigortalı aracın kusurlu olarak sebebiyet verdiği trafik kazası neticesinde meydana gelen zararların karşılanması amacıyla müvekkili olan şirketçe yapılan ödeme için müvekkil şirketin sigortalısına rücu hakkı doğduğunu, davanın akti ihlalden kaynaklanmakta olduğunu bu durumda davalı sıfatının sigorta poliçesinin tarafı olan sigortalıya ait olduğunu, sigortalı aracın sürücüsünün kaza anında alkollü ve tam kusurlu olduğunu bu nedenle sigortacı şirketin rücu etme hakkının haiz olduğunu yargılama sırasında temin edilen münhasır etkinin bulunmadığı yönündeki raporun
 kaza zaptı ile çeliştiğini ve raporu kabul etmediklerini, çelişkilerin giderilmesi için Adli Tıp Trafik İhtisas Dairesinden yahut Karayolları Genel Müdürlüğü Fen Heyetinden yeni bir rapor alınması gerektiğini çelişkiler giderilmeksizin verilen hükmün eksik incelemeye dayalı olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, zorunlu mali mesuliyet kapsamında davacı sigorta şirketi tarafından kaza sonucunda sigortalısının karşı taraf aracına verdiği zararı ödemesi nedeniyle yapılan ödemenin teminat dışı olduğu iddiasıyla davalı sigortalısından rücuen tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 
@@ -162,6 +180,8 @@ Yine davaya konu kazanın meydana geldiği tarih itibariyle yürürlükte olan Z
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/1526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825066600)
 
 Hukuk Dairesi kararında da; araç sürücüsünün, ister kendi kusuru ister bir başkasının kusuru ile olsun salt ölmüş olması, destekten yoksun kalanlar üzerinde doğrudan zarar doğurup, bu zarar gerek kanun gerek poliçe kapsamıyla teminat dışı bırakılmamış olduğundan desteklerinin kusurunun destekten yoksun kalanların hakkına etkili olmadığı açıkça belirtildiğinden, yerel mahkemece müteveffanın kusurlu olduğu gerekçesiyle davanın reddine karar verilmesinin açıkça hukuka aykırı olduğu, Anayasa Mahkemesi'nin iptal kararı ile tazminat hukuku ilkelerine aykırı olan sigorta genel şartlarının sigorta tazminat hukukunda uygulanma ihtimali ortadan kalkmasına rağmen, yerel mahkemece davanın reddine gerekçe olarak sigorta genel şartlarının gösterilmesinin açıkça hukuka aykırı olduğu, ilk derece mahkemesince belirlenecek destekten yoksun kalma tazminatına hükmedilmesi gerekirken, davanın reddine karar verilmesinin usul ve yasaya aykırı olduğu, hususlarına ilişkindir. İstinaf edenin sıfatı istinaf nedenleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme neticesinde;
 Eldeki dava; trafik kazası nedeniyle meydana gelen ölüm olayına dayanılarak açılmış destekten yoksun kalma tazminatı isteğine ilişkindir. Dosyada yapılan incelemede; vefat eden ...'a ait aracın davalı ... nezdinde başlangıç tarihi 16/10/2019, bitiş tarihi ise; 16/10/2020 olan ZMM sigorta poliçesi ile sigortalı olduğu, kazanın 11/11/2019 tarihinde meydana geldiği, Cumhuriyet Başsavcılığı'nın soruşturma dosyasında desteğin kazanın meydana gelmesinde % 100 kusurlu olduğunun tespit edilmiş olması, dava açan dilekçede bu hususa vurgu yapılmış olması, mahkemece alının bilirkişi raporunda kazanın meydana gelmesinde destek sürücünün % 100 kusurlu olduğunun tespit edilmiş olması ve bu tespite davacı tarafça açıkça itiraz edilmemiş olması nedeniyle raporun davalı taraf yararına usuli kazanılmış hak oluşturması birlikte değerlendirildiğinde, 11/11/2019 tarihinde meydana gelen trafik kazasının gerçekleşmesinde desteğin tam kusurlu olduğu, esasen bu hususta; dosyaya yansıyan tarafların iddia ve beyanlarına göre bir uyuşmazlıkta bulunmadığı anlaşılmıştır.

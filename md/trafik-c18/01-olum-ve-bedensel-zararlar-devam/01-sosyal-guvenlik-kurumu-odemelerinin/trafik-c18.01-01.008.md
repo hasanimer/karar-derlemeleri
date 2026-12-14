@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024635400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -42,10 +44,14 @@ A- Davacı vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve
 
 ## İstanbul BAM 40. HD 2024/581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058260900)
+
 Sigorta AŞ yönünden birleşen davanın açıldığı 31/10/2014 tarihinden, davalılar ..., ..., ... Mal. Gıda San. Tic. AŞ'den ise kazanın meydana geldiği 05/01/2012 tarihinden itibaren değişen oranlarda işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsil edilerek davacıya verilmesine; fazlaya ilişkin talebin reddine karar verilmiştir. Bu karara karşı davacı vekili ile davalılar ... ve ... Malları Gıda San. Tic. Paz. Ltd. Şti. vekilinin temyiz başvurusunda bulunmaları üzerine, Yargıtay 4. Hukuk Dairesinin 2021/9971 (E) - 2023/1295 (K) sayılı kararıyla; "... tedavi giderlerinden olan protez giderlerinin protez takılarak bedeli ödenmiş ve fatura verilmiş olması halinde Sosyal Güvenlik Kurumunun sorumlu olacağı gözetilerek bu hususun ilgili kurumdan sorulması, cevaba göre protez gideri talepleri yönünden Sosyal Güvenlik Kurumu tarafından ödeme yapılmamışsa sigorta şirketleri ile işleten ve sürücünün sorumluluğunun devam edeceğinin gözetilmesi gerekirken eksik araştırma ile hüküm verilmesi doğru görülmemiştir.
 (...) Somut olayın özellikleri, gerçekleşen kazada davacının kusurunun bulunmaması, davacının bacağının dizden aşağı kısmının ampute edilmesi ve kaza tarihi dikkate alındığında, takdir olunan manevi tazminatların bir miktar az olduğu" gerekçeleriyle Dairemiz kararının bozulmasına karar verilmiş, bozmaya uyularak yargılamaya devam olunmuştur. Dava, trafik kazasından kaynaklı maluliyet nedeniyle maddi ve manevi tazminat istemlerine ilişkindir. 15/01/2012 tarihinde meydana gelen trafik kazasında davacı kaldırım kenarındaki kafede otururken, davalı sürücülerin karıştığı çift taraflı trafik kazası sonucu yaralanmış ve bir bacağını kaybetmiştir. Davalılarca istinaf ve temyiz itirazlarına konu olup Yargıtay denetiminden de geçmiş olması itibarıyla davalıların müteselsil sorumluluğa, maluliyet durumuna ve bakıcı ücretine ilişkin Dairemizce yeniden değerlendirme yapılmamıştır.
 
 ## İstanbul BAM 9. HD 2024/424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017047200)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -63,6 +69,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin isti
 
 ## Kayseri BAM 3. HD 2024/292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994280400)
+
 Yargıtay yerleşik uygulamalarına göre, dava açılmadan önce tarafların sulh olması ve sigorta adına ibraname düzenlenmesi halinde, ibraname tarihi itibariyle hak sahibinin tazminat alacağı hesaplanacak, hesaplanan bedel hak sahibine sigorta tarafından ödenmiş olan bedelden fazla ise fahiş fark olmadığından, hak sahibinin tazminat alacağı olmadığı, hesaplanan bedel hak sahibine ödenen bedelden az ise ve bu fark da fahiş ise o takdirde bu kez aktüerya rapor tarihi itibariyle hak sahibinin hesaplanan tazminat alacağından, sigorta tarafından hak sahibine dava açılmadan önce ödenmiş olan tazminat rapor tarihi itibariyle güncellenecek ve güncellenen bu bedel, rapor tarihi itibariyle aktüerya bilirkişisi tarafından hesap edilen bedelden düşülerek, hak sahibinin fark alacağı tespit edilecektir. Dava açıldıktan sonra 2918 sayılı Yasanın 111. maddesi gereğince ödenen tazminat ile aktüerya raporu ile belirlenen miktar arasında açık nispetsizliğin bulunmasına göre ibraname makbuz niteliğinde olup, belirlenen tazminattan, yapılan ödemenin güncellenmeksizin mahsup edilerek sonucuna göre karar verilmesi gerekir. (Yargıtay 17.HD'nin 05/06/2012 tarihi 2011/8559 E.
 2012/7287 K. sayılı ilamı, Yargıtay 17.HD'nin 20/10/2020 tarih ve 2019/5511 E. 2020/5853 K. sayılı ilamı), Yine, SGK.tarafından davacı tarafa ödenmiş olan rücuya tabi peşin sermaye değerli ödemelerin aktüerya bilirkişisi tarafından hesaplanan tazminattan rapor tarihi itibariyle güncellenmeksizin mahsup edilmesi gerekir.
 
@@ -71,6 +79,8 @@ Yargıtay yerleşik uygulamalarına göre, dava açılmadan önce tarafların su
 1-) Taraf vekillerinin istinaf başvurularının KISMEN KABULÜ İLE; 6100 sayılı HMK'nın 353/1-a/6. maddesi gereğince Kayseri 2. Asliye Ticaret Mahkemesi'nin 2020/592 Esas 2022/908 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002205700)
 
 Dava şartı yokluğu nedeniyle davanın reddi gerektiğini, tescilsiz araçların trafik sigortası yaptırma imkanı bulunmadığını, sigortasız aracın kusuru kadar müvekkil kurumun sorumluluğuna karar verilmesi gerektiğini, karşı araç tescilsiz motosiklet olup tescilsiz araçtan davalı kurumun sorumluluğu bulunmadığını, kazaya sebebiyet verdiği iddia edilen taşıtın cinsinin tespit edilmediğini, kazaya karışan aracın türü ve tescil belgesi araştırılması gerektiğini, ödeme tarihindeki verilere göre, müterafik ve hatır indirimleri dikkate alınarak ödemenin yeterli olup olmadığının değerlendirilmesi gerektiğini, kurum tarafından eşe ödenen 43.916,00 TL tazminat güncellenerek tazminat hesabından düşüldüğünde bakiye borç kalmadığını, esasa ilişkin itirazlarında ise; destekten yoksun kalma tazminatı hesaplanmasında, TRH-2010 tablosunun kullanıldığı tazminat hesaplamalarında teknik faiz oranının 1,8 olarak alınması gerektiğini, davacılardan müteveffanın davacı eşi evlenmiş olup evlilik tarihi itibariyle tazminat talep etme hakkı kalmadığını, tazminat hesaplaması hatalı yapıldığını, müteveffanın müterafik kusuru nedeniyle bu husus da ayrıca indirim sebebi olduğunu, hatır taşıması nedeniyle
 hesaplanacak tazminatta en az %40 oranında indirime gidilmesi gerektiğini, Sosyal Güvenlik Kurumu tarafından davacıya ödendiğini veya ödenen rücuya tabi tazminat miktarı tespit edilerek müvekkil kurum tarafından ödenecek tazminattan mahsup edilmesi gerektiğini, davalı kurum aleyhine karar verilmesi halinde ancak dava tarihinden itibaren ve ancak yasal faiz oranlarına hükmedilmesi gerektiğini, temerrüt tarihi hatalı olduğunu, belirterek istinaf yasa yoluna başvurmuştur. Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
@@ -84,6 +94,8 @@ Oysa destek yolcu olduğundan kusurundan söz edilemeyecektir. Bu nedenle mahkem
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin istinaf başvurusunun REDDİNE, davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000627800)
 
 Davacı vekili dava dilekçesinde; 10/03/2016 tarihinde davalının trafik sigortacısı olduğu aracın geri manevra sırasında davacıya çarparak yaralanmasına neden olduğunu, davacının geçici ve kalıcı işgöremezliğe maruz kaldığını belirterek, belirsiz alacak olarak şimdilik 3.000TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, bedel artırım dilekçesi ile maddi tazminat tutarını geçici iş gücü tazminatı için 3.902,97 TL, sürekli iş gücü kaybı tazminatı için 217.122,30 TL olarak artırmıştır.
 
@@ -109,6 +121,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. ma
 
 ## İstanbul BAM 8. HD 2024/64 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991983900)
+
 Bu durumda mahkemece, davacı tarafın yargılama sırasında ileri sürdüğü hususlar ve itirazlar doğrultusunda ATK İhtisas Genel Kurulundan; kaza tarihinde yürürlükte bulunan "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği" hükümleri doğrultusunda, davacıda var olduğu ileri sürülen bedensel zararların, görmüş olduğu tüm tedavilere ilişkin belgeler ile davacı hakkında verilmiş ve dosyada mevcut tüm raporlar değerlendirilerek, 23/06/2012 tarihinde meydana gelen trafik kazasından kaynaklanıp kaynaklanmadığı, kaynaklanıyor ise, trafik kazasına bağlı tedavinin ne zaman sonuçlandığı, kalıcı bir sakatlığın olup olmadığı, ATK 3.
 Adli Tıp İhtisas Kurulunca verilen rapordan sonra gelişen ve değişen bir durumun bulunup bulunmadığı, varsa kalıcı beden gücü kaybı oranı ile iyileşme süresinin ne olduğu konularında açık, denetime imkan verecek nitelikte rapor alınmadan, davacının kaza sonucunda maluliyetinin oluşmadığı görüşünden hareketle karar verilmiş olması isabetsizdir.3-Bundan ayrı mahkemece; davacıya, geçici iş göremez olduğu dönemde SGK'ca ödeme yapıldığı, bu nedenle de yapılan bu ödemenin belirlenen maddi tazminat miktarından düşülmesi gerektiği düşüncesinden hareket edilmiş ise de; SGK'ya ait 20/03/2014 günlü cevabi yazıda, davacıya yapılan bu ödemenin rücua tabi bir ödeme niteliğinde bulunup bulunmadığı veya kazanın trafik iş kazası olup olmadığı konusunda bir açıklama yapılmamış, aksine yapılan ödeme miktarı yanına (hastalık kodu) yazılmıştır. Bu durumda mahkemece;
 SGK'ca davacıya yapılan ödemenin belirlenen geçici iş göremezlik dönem zararından düşülebilmesi için gerekli araştırma ve inceleme yapılmadan, diğer bir ifadeyle yapılan bu ödemenin iş kazası kolunda yapılmış rücua tabi bir ödeme niteliğinde olup olmadığı, kazanın bir iş kazası niteliğinde bulunup bulunmadığı, açıkça SGK'dan sorulup belirlenmeden, rücua tabi bir ödeme imiş gibi belirlenen tazminattan düşülmesi de doğru olmamıştır.
@@ -120,6 +134,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul Anadolu 3. Asliye Ticar
 …
 
 ## İstanbul BAM 8. HD 2023/1993 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977973200)
 
 Davacı vekili dava dilekçesinde özetle; davalı sigorta şirketi nezdinde ZMM sigortalı bulunan... plaka sayılı araç sürücüsü ...'in tam kusurlu bir biçimde... plaka sayılı araca arkadan çarpması neticesinde meydana gelen 20/09/2016 günlü trafik kazasında...plaka sayılı araçta yolcukluk etmekte bulunan vekil edeninin yaralanarak maluliyete uğradığını, eldeki dava açılmadan önce davalı sigorta şirketine yapılan başvuru neticesinde kendisine 15/01/2018 tarihinde 132.282,00-TL tazminat ödemesi yapılmış ise de bu ödemenin gerçek zararı karşılamadığını ileri sürerek fazlaya ilişkin saklı kalmak kaydıyla (-belirsiz alacak) 100,00-TL'si geçici iş göremezlik, 100,00-TL'si kalıcı iş göremezlik zararına ilişkin olmak üzere toplam 200,00-TL maddi tazminatın kaza tarihinden işletilecek ticari faiziyle birlikte davalı sigorta şirketinden tahsiline karar verilmesini istemiş; 24/02/2020 günlü ıslah dilekçesi ile de sürekli iş göremezlik zararına ilişkin talep miktarını 42.965,01-TL'ye, geçici iş göremezlik zararı miktarına ilişkin talep miktarını 25.954,18-TL'ye çıkarttıklarını açıklamıştır.
 
@@ -135,6 +151,8 @@ Ancak bazı istisnai durumlarda dava açan veya takip hakkını kullananın önc
 Davalı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, Bakırköy 2. Asliye Ticaret Mahkemesi'nin 09/07/2020 tarih ve 2018/220 Esas - 2020/410 Karar sayılı kararının HMK'nın 353/1-a/4 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2023/1972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970771200)
 
 İcra Müdürlüğünün ... esas sayılı takip dosyasında davalı borçlu tarafından yapılan itirazın KISMEN İPTALİ ile, takibin ilk peşin sermaye değerine ilişkin 11.000,00-TL asıl alacak, 7.141,75-TL işlemiş faizi olmak üzere toplam 18.146,99-TL üzerinden DEVAMINA, anapara tutarına takip tarihinden tahsil tarihine kadar TCMB tarafından belirlenen % 9, ve değişen oranlarda yasal faizii uygulanmasına, fazlaya ilişkin talebin REDDİNE,-İİK.67/2 maddesi uyarınca asıl alacak miktarının %20.si oranında hesaplanan 3.629,39-TL icra inkar tazminatının davalıdan alınarak davacıya ödenmesine, karar verilmiştir.Karara karşı davalı ... vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; davaya karşı koyma nedenlerine paralel olup, ayrıca kurum tarafından hak sahiplerine yapılan 4.721,41-TL'lik ödemenin poliçe limitinin belirlenmesinde gözetilmemiş olmasının hatalı olduğu ve faiz miktarına ilişkin belirlemede de isabet bulunmadığına yöneliktir.Dava, trafik kazası neticesinde meydana gelen ölüm nedeniyle ilama dayalı olarak yapılan ödemenin diğer müteselsil zarar sorumlusundan (-içe rücu) rücuan tahsili amacıyla başlatılan, icra takibine vaki itirazın iptali isteğine ilişkindir.2918
 sayılı Karayolları Trafik Kanunun 85. md. hükümleri ve aynı yasanın 88/1. Maddesinde "Bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulur." hükmüne yer verilmiştir. 6098 sayılı TBK'nun "iç ilişki" başlıklı 62. Maddesinde (818 sayılı kanun 50,51) ise "Tazminatın aynı zarardan sorumlu müteselsil borçlular arasında paylaştırılmasında, bütün durum ve koşullar, özellikle onlardan her birine yüklenebilecek kusurun ağırlığı ve yarattıkları tehlikenin yoğunluğu göz önünde tutulur. Tazminatın kendi payına düşeninden fazlasını ödeyen kişi, bu fazla ödemesi için, diğer müteselsil sorumlulara karşı rücu hakkına sahip ve zarar görenin haklarına halef olur.", yine aynı kanunun 167. Maddesinin 2. fıkrasında (818 sayılı kanun 146) "Kendisine düşen paydan fazla ifada bulunan borçlunun, ödediği fazla miktarı diğer borçlulardan isteme hakkı vardır.

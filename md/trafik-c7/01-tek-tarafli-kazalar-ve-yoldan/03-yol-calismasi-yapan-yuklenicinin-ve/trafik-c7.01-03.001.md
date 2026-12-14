@@ -21,10 +21,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707356700)
+
 Borçlar hukukuna hâkim olan “nispilik ilkesi” gereğince borç ve alacak ilişkisi kural olarak sözleşmenin tarafları arasında hüküm ifade eder. Bu ilişkinin dışında kalan üçüncü kişilere karşı alacak ve borç ilişkisi ileri sürülemez. 13. Uyuşmazlığın meydana geldiği ve davanın açıldığı tarihte yürürlükte bulunan mülga 818 sayılı Borçlar Kanunu’nun (BK) 51.maddesi; “Müteaddit kimseler muhtelif sebeplere (haksız muamele, akit, kanun) binaen mesul oldukları takdirde haklarında, birlikte bir zarar vukuuna sebebiyet veren kimseler hakkındaki hükümlere göre muamele olunur. Kaideten haksız bir fiili ile zarara sebebiyet vermiş olan kimse en evvel, tarafından hata vaki olmamış ve üzerine borç alınmamış olduğu halde kanunen mesul olan kimse en sonra, zaman ile mükellef olur”. hükmünü içermektedir. Maddede öngörülen “Kanun” deyimi, sadece Borçlar Kanunu’nda öngörülen sorumluluk hâllerini değil, kamu hukuku ve diğer tüm kanunlarda yer alan yasal sorumlulukları da kapsamaktadır. 14.
 Böylece, birden çok kimse birlikte sebep olmadıkları zarardan haksız fiil, sözleşme, kanun gibi çeşitli nedenlerden dolayı zarardan sorumlu ise; zarar gören (davacı) dilerse zararının tümünü sorumlu olanlardan birinden talep edebileceği gibi, eksik teselsül kuralı gereğince sorumluların hepsinden zararının karşılanmasını da isteyebilecektir.
 
 ## Yargıtay 4. HD 2025/10804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183996300)
 
 Davalı vekili cevap dilekçesinde; müvekkili şirketin dağıtım lisansı gereğince bir bölgede çalışma yapmadan önce kazı ruhsatı için başvuru yaptığını ve ruhsat aldıktan sonra kazı çalışmalarını gerçekleştirdiğini, davacı tarafın iddialarının aksine 369. Sokak’ta 02.06.2006 tarihinde müvekkili şirket tarafından yapılmış bir kazı çalışmasının bulunmadığını, müvekkili şirketin ...’nin kazı ruhsatı çerçevesinde 02.08.2006 tarihinden sonra kazanın meydana geldiği yerde çalışmaya başladığını, nitekim, bazı kazı çalışmalarına 02.08.2006 tarihinden sonra başlandığı hususunun 03.07.2007 tarihli yazısıyla ...
 
@@ -37,6 +41,8 @@ Temyizen incelenen karar, tarafların karşılıklı iddia ve savunmalarına, da
 Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 17. HD 2016/3752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228992300)
 
 Davacılar vekili, yol çalışması sırasında davalı ...ye ait kepçenin sürücüsünün tedbirsiz davranması sonucu müvekkillerinin murisi ...'ın kepçenin altında kalarak hayatını kaybettiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 2.000,00 TL maddi ve 180.000,00 TL manevi tazminatın faiziyle birlikte davalıdan tahsiline verilmesini talep etmiştir.
 
@@ -52,6 +58,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2014/10799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106322400)
+
 Davacı vekili, müvekkiline ait aracın davalının bakım ve sorumluluğunda bulunan yolda yer seviyesinden yüksekte bulunan rögar kapağına çarparak hasarlandığını ileri sürerek, ıslahla birlikte 2.347,50 TL. nın faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, davanın husumet ve esas yönünden reddi gerektiğini savunmuştur.
@@ -65,6 +73,8 @@ Buna göre; kaza tespit tutanağında her ne kadar yolun bakım ve onarımından
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2012/5486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554872000)
 
 Dava hukuksal nitelikte, haksız fiillden kaynaklanan alacağın tahsili için girişilen takibe yapılan itirazın iptaline ilişkindir. Davacının, 29.07.2010 tarihinde meydana gelen kaza neticesinde aracında meydana gelen hasar bedelini davalı taraftan tahsilini talep etmiş olmasına, mahkemece mahallinde yapılan keşif sonucu alınan bilirkişi raporunda, davacının K.T.K.'nun 52/1-b maddesine aykırılıktan tali, davalı ...A.Ş.'nin de taşıt trafiğine açık yol üzerinde çalışma yaparken gerekli ve yeterli işaretlemeleri yapmamak vs. Nedeniyle 2918 sayılı K.T.K.'nun 13.maddesine aykırılıktan asli kusurlu olduğu belirtilmiş olmasına rağmen mahkemece, davalı ... A.Ş. ile aralarında yapım hizmetleri sözleşmesi olduğu bildirilen yüklenici firma ... İnşaat A.Ş.'nin dava konusu yoldaki kazı çalışmalarını yapan firma olup verilen zarardan bizzat sorumlu olduğu gerekçesiyle davanın reddine karar verilmesi yerinde değildir. Zira, davalı ... A.Ş. ile dava dışı yüklenici firma ...İnşaat A.Ş. arasında imzalanmış olan yapım hizmetleri sözleşmesi, iç ilişkide sözleşmenin tarafı olan davalı ... A.Ş. ile dava dışı yüklenici firma ...
 İnşaat A.Ş için bağlayıcı nitelikte olup 3.kişilere karşı sözleşme hükümleri ileri sürülerek sorumluluktan kurtulma yoluna gidilemez. O halde mahkemece, davalı ... A.Ş.'nin, meydana gelen kazadan sorumlu olduğu gözetilerek tarafların kusur oranları ve araçta meydana gelen hasar bedellerinin tespiti için aldırılan bilirkişi raporları doğrultusunda işin esasına girilerek hüküm kurulması gerekirken yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
@@ -96,6 +106,8 @@ Asıl işveren ve taşeronluk ilişkisinin bulunması halinde, kendisine ait iş
 Davacılar vekilleri ile davalılar vekillerinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207495400)
 
 Davalı Karayolları Genel Müdürlüğü cevap dilekçesinde; dava konusu trafik kazasının 10.11.2022 tarihinde saat 10.30 sıralarında 750/06 Kontrol Kesim No’lu Devlet Yolunun 44+600 km’sinde ...’in sevk ve idaresindeki ... tescil plakalı aracın Ankara ili istikametinden Kahramankazan ilçesi istikametine seyrederken yol yapım çalışma alanına dikkatsiz ve tedbirsiz bir şekilde girmesi sonucu tek taraflı maddi hasarlı trafik kazası meydana geldiğini, Karayolları Genel Müdürlüğünün sorumlu olduğu Otoyol, Devlet ve İl yollarında yapacağı her türlü yapım, bakım ve onarım çalışmalarında trafik güvenliğinin sağlanması yönünden alınacak her türlü tedbirler ile çalışmaya esas ve usuller tekniğine uygun olarak yapıldığını, yol yapım, bakım ve onarımlarında trafik işaretleme standartlarına uygun olarak ilgili kesime ait önce Trafik Projesi hazırlanıp onaylatıldığını ve yerinde daha sonra tutanak ile tatbik edildiğini, bahse konu kesimde Trafik Yönlendirme Projesinin 03.10.2022 tarihinde onaylandığını, trafiğin projesine uygun olarak yerinde 16.10.2022 tarihinde yönlendirmesinin yapıldığını, yolun her iki istikametinde seyreden araçlara hitap eden ve yolun sağında ve solunda yer alan yapım, bakım ve
 onarım çalışma işaretlemelerinin projesine uygun olarak yerinde bulunduğunu, Karayolları Genel Müdürlüğünün sorumlu olduğu Otoyol, Devlet ve İl yollarında yapacağı her türlü yapım, bakım ve onarım çalışmalarında trafik güvenliğinin sağlanması yönünden alınacak her türlü tedbirler ile çalışmaya esas ve tekniğine uygun işaretlemeleri yaparak ilgili trafik zabıtası ile birlikte 16.10.2022 tarihinde tutanak altına alındığını, ilgili kesime ait Radyo anonsunun yapıldığı ve 26.10.2022 tarihli, E.54874232- 175.01/975586 sayılı yazıyla da (kaza tarihinden 14 gün önce) Ankara Valiliğine gönderilerek bilgi verildiğini, yol yapım çalışmasının olduğu kesimdeki trafiğin yönlendirilmesinin Yol Yapım, Bakım ve Onarımların Trafik İşaretleme Standartlarına uygun olarak yapılan ilgili kesimde trafik işaretlerinin yerinde olması, bakımı, onarımı, temizliği ve yıpranan malzemelerin değişimi vb. gerekli iş ve işlemleri 7/24 saat esasına göre yol yapımından sorumlu yüklenici firma olan ...
@@ -132,6 +144,8 @@ Davacılar vekili ve davalı ... Sigorta A.Ş. vekilinin istinaf kanun yolu baş
 
 ## İstanbul BAM 8. HD 2025/1178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157603300)
+
 1931 işaretli PMF 2010 yaşam tablosu ile progressif rant tekniğe göre 71.985,61 TL olduğu; davalı ... şirketi ile davacı arasında 21.02.2019 tarihli "İbraname ve Sulh Anlaşması" yapıldığı, bu haliyle davalı ..., ... ve ... bakımından davanın konusuz kaldığı, diğer davalı ...nin toplam destekten yoksun kalma zararının 71.985,61 TL'lik kısmından kazaya sebebiyet veren aracın hususi amaçla kullanılıyor olması nedeniyle kaza tarihinden itibaren işleyecek yasal faizi ile birlikte sorumlu olduğu, desteğin ölümü, tarafların kusur oranı, ekonomik ve sosyal durumları, müteveffanın yaşı , duyulan acı ve TBK 56 hükmü dikkate alınarak davacı baba lehine 20.000 TL manevi tazminat takdir edildiği gerekçesiyle;-Maddi tazminat talebi bakımından; -Davanın davalı ...bakımından KISMEN KABULÜ ile 71.985,61 TL destekten yoksun kalma tazminatının kaza tarihi olan 02.09.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı şirkettten tahsili ile davacı tarafa ÖDENMESİNE, cenaze ve defin gideri taleplerinin REDDİNE, -Dava davalı ..., ... ve ... bakımından konusuz kaldığından KARAR VERİLMESİNE YER OLMADIĞINA, karar verilmiştir.Karara karşı davalı ... ..şirketi vekili tarafından istinaf yasa
 yoluna başvurulmuştur.İstinaf nedenleri; eldeki davaya bakmakta görevli mahkemenin Asliye Hukuk Mahkemesi olduğu, dosya kapsamında alınan ATK raporu ile tespit edildiği üzere müvekkiline atfedilebilecek bir kusurun olmadığı,Söz konusu kazanın meydana geldiği caddedeki düzenleme işinin müvekkili tarafından ihbar olunan ...Şti.’ye ihale yoluyla verildiği, taraflar arasında yapılan sözleşme hükümleri gereğince üçüncü kişilere karşı gelebilecek her türlü maddi ve manevi zararların ve bu zararların sebep olacağı idari, hukuki ve cezai sorumluluğun yüklenici firma ...’ya ait olduğu ve davanın da bu firmaya yöneltilmesi gerektiği, kazanın meydana geldiği yolda herhangi bir çalışma yapılmadığı, çalışmaların kazadan 20 gün önce tamamlandığı, dolayısıyla kaza ile kazadan 20 gün önce tamamlanan çalışmaların bir bağlantısının bulunmadığı, kabule göre de davacının TRH 2010 yaşam tablosu baz alınarak yapılan destek tazminatı hesaplamasının Yargıtay tarafından belirlenen ilkelere aykırı olduğu, bu nedenle mahkemece verilen kararın kaldırılarak davanın reddine karar verilmesi gerektiği hususlarına yöneliktir.Dava; trafik kazasından kazasından kaynaklanan destekten yoksun kalma tazminatı ile manevi
 tazminat istemine ilişkindir.Dosya içerisindeki bilgi ve belgelere,mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, davalı ... şirketinin trafik sigortacısı olması nedeniyle mutlak ticari dava niteliğinde olan dava yönünden asliye ticaret mahkemelerinin görevli olmasına, 26/11/2019 tarihli Adli Tıp Kurumu Trafik İhtisas Dairesi tarafından dosyada mevcut kaza tespit tutanağı, CD ve olay yeri fotoğrafları incelenerek düzenlenen bilirkişi raporunda, kaza yerinde yol çalışması bulunduğu ve davalı tarafından yol çalışması bulunduğuna dair yeterli uyarı işaretlerinin hazır edilmediği ve önlemlerin alınmadığı (yolun çift yönlü olduğuna ilişkin şerit ve duba kullanılmaması) tespitinin yapılmış olmasına, kaza yerindeki yol yapım çalışmasına dair İstanbul Büyükşehir Belediyesi ile ...
@@ -162,6 +176,8 @@ Merkezi Amirliğinin ... sayılı tahkikat evrağından, şikayetçi ifade tutan
 Davalı ... Sigorta A.Ş. vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkra (b-1) bendi gereğince istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Samsun BAM 2. HD 2025/193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130713800)
 
 Davacı vekili dava dilekçesinde özetle; 16/02/2016 tarihinde müteveffa ... Samsun İli, ..... İlçesi, ....
 
@@ -199,6 +215,8 @@ aracının sağ ön köşe kısmının olduğu yerden fren tedbirsiz çarpmasın
 Davacı vekili ile davalılar ... ... AŞ, ... ve ... vekilinin istinaf başvurusunun ayrı ayrı KABULÜ ile; HMK.nın 353/1.a.6 maddesi gereğince ilk derece mahkemesi kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/1710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978220800)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin dahil olduğu adi ortaklığın ilgili kurumlardan aldığı izinler akabinde şantiye ve çevresinde tüm güvenlik tedbirlerini aldığını, işaret ve levhaları yerleştirdiğini, müvekkilinin kaza tarihinden önce Şırnak İl Emniyet Trafik Şube Müdürlüğüne inşaat çalışma süresi boyunca herhangi bir kazaya sebebiyet vermemek için gerekli trafik önlemlerinin alınması hususunda talepte bulunduğunu, müvekkilinin gerekli önlemleri kabul edilse dahi kazanın yol çalışması için kapatılan alana oldukça uzak bir noktada gerçekleştiğini, müvekkiline kusur atfedilemeyeceğini bildirerek davanın reddini istemiştir.
 

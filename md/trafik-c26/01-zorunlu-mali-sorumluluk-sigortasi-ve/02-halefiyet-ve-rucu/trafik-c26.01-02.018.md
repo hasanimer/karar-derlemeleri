@@ -40,6 +40,8 @@ Davacı desteğinin ölümüne neden olan kazanın 02/05/2007 tarihinde (01/06/2
 
 ## İstanbul BAM 43. HD 2023/975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956994100)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Davacı ... tazminat ödemesini kendi sigortalısına yaptıktan sonra davalı şirketlere halefiyet yoluyla başvurmadan doğrudan icra takibi yapma yoluna gitmiştir. 6102 sayılı TTK m.
 
 …
@@ -60,17 +62,23 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı ... A.Ş. ve
 
 ## İstanbul BAM 40. HD 2023/794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907385000)
+
 Dava konusu trafik kazasında yola çıkan köpeğe de kusur verilmiş ise de davalı ... şirketinin yola çıkan hayvanın vermiş olduğu zarara dair herhangi bir sorumluluğu bulunmamaktadır. Her ne kadar ilk derece mahkemesinin rücuya ilişkin gerekçesi yerinde değil ise de davacının kendi kusuruna dayalı olarak sigorta şirketinden hak talep edemeyeceği ve sair gerekçelerle vermiş olduğu ret kararında usul ve yasaya aykırılık bulunmamaktadır.O halde, davacı vekilinin yerinde olmayan istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
 KARAR: Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi uyarınca davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 23. HD 2023/739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887560200)
+
 İzmir 8. Tüketici Mahkemesince, taraflar arasındaki düzenlenen ... numaralı Zorunlu Mali Sorumluluk Sigortası poliçesine konu ... plakalı aracın kamyonet vasfında olduğu, kamyonet vasfındaki aracın ticari amaçla kullanıldığı, ticari vasıftaki araç sahibinin 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun'un 3/k. maddesinde düzenlenen tüketici sıfatını haiz olmadığı, belirtilen gerekçeler dahilinde dava konusu uyuşmazlığın 6502 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında kalmadığı ve bu suretle mahkememizin bu uyuşmazlığın çözümünde görevli olmadığı, kamyonet vasfındaki araca ait olarak tanzim olunan Zorunlu Mali Sorumluluk Sigortası poliçesi kapsamında sigortalı tarafından sigortacıya yöneltilen taleplere ilişkin olarak ikame edilen iş bu davada görevli mahkemenin, Sigorta Sözleşmesinin 6102 sayılı Türk Ticaret Kanununda düzenlendiği, sigortalı aracın da ticari mahiyette bulunduğu dikkate alındığında görevli mahkemenin İzmir Nöbetçi Asliye Ticaret Mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 İzmir 5. Asliye Ticaret Mahkemesince, ... plakalı aracın davacı ... adına kayıtlı olduğu, aracın kullanım amacının hususi olduğu, bu araca ait ZMMS poliçesinin 25/07/2013-25/07/2014 tarihleri arasında davalı ... Sigorta A.Ş. tarafından düzenlendiği, Mahkememizce yapılan araştırmaya göre davacı ...'nın tacir olmadığı, davacı tarafça 08.02.2014 tarihinde meydana gelen trafik kazası nedeniyle vefat eden ... mirasçılarına ödenen bedelin kendi ZMMS sigortacısında rücuen tahsili istemiyle iş bu davanın açıldığı, davacı sigortalı ...'ın tüketici konumunda olduğu ve davalı sigorta şirketi ile aralarında akdedilen sigorta sözleşmesinin bir tüketici işlemi olduğu, bu tür davaların Tüketici Mahkemelerinde görülecek olması nedeniyle eldeki davanın ticari dava olarak kabulünün mümkün olmadığı, tüketici işleminden kaynaklanan bu uyuşmazlığın görevsizlik kararı veren İzmir 8.Tüketici Mahkemesi tarafından görülmesi gerektiği gerekçesiyle karşı görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 8. HD 2023/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890679300)
 
 Dava; trafik kazası sonucunda meydana gelen bedensel zararın giderilmesi için özel sağlık sigorta poliçesi kapsamında yapılan tedavi gideri ödemelerinin rücuen tahsili isteğine ilişkindir.
 
@@ -91,6 +99,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-İstanbul Anadolu 1. Asliye Ticare
 
 ## İstanbul BAM 9. HD 2023/669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888165600)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -107,6 +117,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta Şirk
 
 ## İstanbul BAM 40. HD 2023/650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905255400)
+
 Adli Tıp Kurumu (ATK) Trafik İhtisas Dairesi tarafından düzenlenen raporda; yönetimindeki otomobil ile olay yeri kavşağa gelmeden önce kendi yönüne "sarı fasılalı" yanmakta olan ışığı dikkate alması, hızını azaltmakla birlikte kavşak kollarını gerektiği biçimde kontrol ettikten sonra kavşağa girerek seyrini sürdürmesi gerekirken, mevcut hızıyla kavşağa giren, sol taraftan kırmızı fasılalı ışıkta kavşağa girerek seyir şeridini kapatan sürücü ...'in yönetimindeki kamyoneti zamanında fark edemeyip önlemsizce çarpan davacı sürücü ...'in %25, yönetimindeki kamyonet ile seyir yönünde kırmızı fasılalı yanan ışığı dikkate alarak durması, kavşak kollarını gerektiği biçimde kontrol ettikten sonra kavşağa girerek seyrini sürdürmesi gereken sürücü ...'in ise %75 oranında kusurlu olduğu bildirilmiş; böylece davacının yönetimindeki otomobil ile davalı sürücü ...'in yönetimindeki kamyonetin kaza sırasındaki konumları ve sürücülerinin davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranlarının; yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde; dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun
 olarak saptandığının anlaşılması karşısında, dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan ATK Tarfik İhtisas Dairesi raporunun hükme esas alınmasında; davalı sürücü ...'in kusurundan, 2918 sayılı Karayolları Trafik Kanununun (KTK) 85 inci maddesinin son fıkrası uyarınca kendi kusuru gibi sorumlu olan davalı işleten ... İnşaat Pazarlama ve Dış Ticaret Limited Şirketi'nin, aynı maddenin 1 inci fıkrası gereğince trafik kazasından kaynaklanan maddi ve manevi zarardan ötürü müştereken ve müteselsilen sorumlu tutulmasında; davacı ... tarafından davalılar ... ile davalı işleten ...Gıda İnşaat Pazarlama ve Dış Ticaret Limited Şirketi ve davalı sürücü ...'e karşı açılan maddi ve manevi tazminat davası ile birleşen İstanbul 2 nci Asliye Ticaret Mahkemesinin 2018/365 (E) sayılı davasının davacısı ... tarafından, davalı işleten ...
 
@@ -118,6 +130,8 @@ Gıda İnşaat Pazarlama ve Dış Ticaret Limited Şirketi ve davalı sürücü 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1 inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 45. HD 2023/626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885505400)
 
 Dairesince "2918 sayılı Kanun'un 25.02.2011 tarihinde yürürlüğe giren değişik 98. maddesinde, trafik kazaları sebebiyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağının belirtilmesine rağmen, dava konusu Yönetmelik hükmüyle, tedavi giderlerinin, Kurumun sosyal güvenlik politikaları uyarınca belirlemiş olduğu Sağlık Uygulama Tebliğinde yer alan hükümler doğrultusunda karşılanacağı yönünde kısıtlama getirilmesinde hukuka uyarlık bulunmamaktadır." gerekçesiyle;
 Trafik Kazaları Nedeniyle İlgililere Sunulan Sağlık Hizmet Bedellerinin Tahsiline İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 4. maddesinin 1. bendinde yer alan "Kurum tarafından Sağlık Uygulama Tebliğinde (SUT) yer alan hükümler doğrultusunda" ibaresinin 14/11/2013 tarihinde yürütmesinin durdurulmasına, 16/03/2016 tarihinde de "Trafik Kazaları Nedeniyle İlgililere Sunulan Sağlık Hizmet Bedellerinin Tahsiline İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 4. maddesinin 1. bendinde yer alan "...Sağlık Uygulama Tebliğinde (SUT) yer alan hükümler doğrultusunda" ibaresinin iptaline karar verilmiş olmakla trafik kazalarına bağlı acil hal teşkil eden tedavi giderlerinden özel veya devlet hastanesi ayrımına gidilmeksizin ve SUT konusunda bir değerlendirme yapılmaksızın “tüm” tedavi giderleri Sosyal Güvenlik Kurumunca karşılanacağı anlaşılmış olup Danıştay 15.
@@ -131,6 +145,8 @@ Sigortalının, gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı v
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun HMK 353/1.b.2 maddesi uyarınca KABULÜNE, 2-İstanbul 13. Asliye Ticaret Mahkemesinin 2015/870 Esas, 2019/713 Karar sayılı ve 17/09/2019 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## Ankara BAM 26. HD 2023/623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950765700)
 
 Davacı vekili, 10.04.2016 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı dava dışı ...'in idaresindeki aracın seyir halindeyken direksiyon hakimiyetini kaybetmesi sonucu meydana gelen tek taraflı kazada araçta yolcu olarak bulunan davacının yaralandığını, araç sürücüsünün kusurlu olduğunu belirterek HMK'nın 107. maddesi gereğince şimdilik 30.000,00 TL geçici ve sürekli işgöremezlik tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesi talep etmiş, yargılama aşamasında geçici işgöremezlik tazminatı talebini 30.737,90 TL'ye, sürekli işgöremezlik tazminatı talebini 253.028,77 TL'ye yükseltmiştir.
 
@@ -152,6 +168,8 @@ Maddesinde “Hâkim, tazminatın kapsamını ve ödenme biçimini, durumun gere
 Olay tarihinde yürürlükte olan 2918 sayılı KTK.nın 90.maddesi gereğince haksız fiilden kaynaklanan tazminatın belirlenmesinde somut kanuni düzenlemeler olmadığından Yargıtay haksız fiil ve iş kazası ile ilgili dairelerinin içtihatları ile tazminatın belirlenmesine ilişkin ilkeler belirlenmiştir. KTK.nın 90. Maddesinini atfıyla Türk Borçlar Kanununun Bedensel zarar başlıklı 54.maddesinde Bedensel zararlar özellikle şunlardır:
 
 ## İzmir BAM 20. HD 2023/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881444600)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin otobüs durağında beklerken ... plakalı aracın kendisine çarpması sonucu ağır yaralandığını, bu nedenle İzmir 1.
 

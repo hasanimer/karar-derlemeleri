@@ -44,6 +44,8 @@ Raporlar arası çelişkilerin giderilmesi için Mahkemece Ankara Asliye Ticaret
 
 ## İzmir BAM 20. HD 2023/1750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960110500)
+
 Mahkemece; "...Görülmekte olan asıl dava dosyamız yönünden davanın kısmen kabulü ile; davalıların İzmir 10.
 
 …
@@ -61,6 +63,8 @@ Davacı ... zorunlu trafik sigortası bulunmayan araçların neden olduğu trafi
 
 ## İstanbul BAM 8. HD 2023/1657 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952717800)
+
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı ile bakıcı gideri tazminatı istemine ilişkindir.
 
 …
@@ -77,6 +81,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Bilgileri karar başlığında ya
 
 ## İstanbul BAM 9. HD 2023/1523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935348700)
+
 Buna göre; sigortacının halefiyete dayalı olarak açtığı davada, davanın nitelendirmesi yapılırken, davacının sigortalısı ile zarara neden olduğu iddia edilen arasındaki hukuki ilişkiye bakılması gerekir. Somut uyuşmazlıkta sigortalısına hasar bedelini ödeyen davacı sigorta şirketi kusuru bulunduğunu iddia ettiği davalı aleyhine ödediği hasar bedelinin tahsilini dava etmektedir. Davacı ve davalı arasında doğrudan bir ilişki bulunmadığından halefiyet kuralı gereğince sigortalı ile davalı arasındaki hukuki ilişkiye göre görevli mahkemenin belirlenmesi gerekir. Bu halde davacı şirketin haklarına halef olduğu sigortalısı ile davalı arasındaki uyuşmazlık, haksız fiil niteliğindeki trafik kazasından kaynaklandığı gibi davalı ile dava dışı sigortalı gerçek kişi olduğundan açılan dava ticari dava niteliğinde değildir. Netice olarak TTK'nın 4/1. maddesinde açıklandığı şekilde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan bir dava bulunmadığından ihtilafın çözümünde Asliye Hukuk Mahkemesi görevli olduğundan İlk Derece Mahkemesince davanın "Asliye Hukuk Mahkemesinde" görülmesi gerekti gerekçesi ile görevsizlik kararı verilmesinde isabetsizlik bulunmamaktadır.
 Davacı vekili, HMK'nın 20/1.maddesinde düzenlenen 2 haftalık süre başlamadan dahi önce vermiş olduğu 14/06/2023 tarihli dilekçesi ile dosyanın, kararın kesinleşmesine müteakip görevli mahkemeye gönderilmesini talep ettiğinden, bu talebin yasada öngörülen süre içerisinde kabul edilmesi gerekir. Bu durumda HMK'nın 20/1. maddesi son cümlesi uyarınca davanın açılmamış sayılmasına karar verilmesi koşulları oluşmadığından, HMK'nın 331/2. maddesi gereğince vekalet ücretine hükmedilemeyecektir. Başka bir ifade ile HMK'nın 20/1 ve 331/2. maddesindeki koşullar oluşmadığından İlk Derece Mahkemesince vekalet ücretine hükmedilmemiş olmasında usul ve yasaya bir aykırılık bulunmamaktadır.
 
@@ -85,6 +91,8 @@ Davacı vekili, HMK'nın 20/1.maddesinde düzenlenen 2 haftalık süre başlamad
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2023/1362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961324900)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -98,6 +106,8 @@ bildirilmiştir. Ceza yargılamasının yapıldığı Foça Asliye Ceza Mahkemes
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacılar vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/1305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964222700)
 
 Dava, davacı sigorta şirketinin, sigortalısına ödediği tedavi gideri, iş göremezlik ödeneği ve diğer giderlerin, zarardan sorumlu olduğunu ileri sürdüğü davalılardan, rücuen tazmini istemine ilişkindir.
 
@@ -114,6 +124,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sanayi ve Tica
 
 ## İstanbul BAM 8. HD 2023/1292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916591300)
+
 13.02.2011 tarihli Resmi Gazete'de yayınlanarak 25.2.2011 tarihinde yürürlüğe giren 6111 sayılı Kanun'un 59.maddesi ile 2918 sayılı KTK'nın 98.maddesinde yapılan değişiklikle 1.fıkrasında "Trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmi ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedellerinin, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın SGK tarafından karşılanacağı..." hükmüne yer verilmiş; Aynı maddenin 2. fıkrasında "Trafik kazalarına sağlık teminatı sağlayan zorunlu sigortalarda; sigorta şirketlerince yazılan primlerin ve Güvence Hesabınca tahsil edilen katkı paylarının % 15’ini aşmamak üzere, münhasıran bu teminatın karşılığı olarak Hazine Müsteşarlığınca sigortacılık ilkeleri çerçevesinde maktu veya nispi olarak belirlenen tutarın tamamı sigorta şirketleri ve 3/6/2007 tarihli ve 5684 sayılı Sigortacılık Kanununun 14 üncü maddesinde düzenlenen durumlar için Güvence Hesabı tarafından ...na aktarılır. Söz konusu tutar, ilgili sigorta şirketleri için sigortacılık ilkelerine göre ayrı ayrı belirlenebilir. ";
 Aynı maddenin 3. fıkrasında ise "Bu madde çerçevesinde sigorta şirketleri ve Güvence Hesabı tarafından ödenecek meblağın süresinde ödenmemesi halinde 31/5/2006 tarihli ve 5510 sayılı Kanunun 89 uncu maddesinin ikinci fıkrası uygulanır." hükmüne yer verilmiştir. 6111 sayılı Kanun'un 59.maddesi ile 2918 sayılı KTK'nın 98.maddesinde yapılan düzenleme ile kanunun yürürlük tarihinden sonra ve önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerinin, ... (SGK) tarafından karşılanması amaçlanmıştır. SGK için oluşacak maddi yük ise sigorta şirketlerince yazılan primlerin ve Güvence Hesabınca tahsil edilen katkı paylarının Kuruma aktarılması ile sağlanacaktır. Buradaki prim borcu, sigorta şirketi ile sigortalı kişi arasında imzalanan sözleşme niteliğindeki sigorta poliçelerinde yazılı olan ve sigortalı tarafından ödenen bedeldir. Sigorta şirketleri ve Güvence Hesabı tarafından ödenecek meblağın süresinde ödenmemesi halinde 31.05.2006 tarihli ve 5510 sayılı Kanunun 89. maddesinin ikinci fıkrası uyarınca Kuruma zorla tahsil yetkisi verilmiştir.
 
@@ -126,6 +138,8 @@ Bu itibarla; tespit edilen yanılgılar yeniden yargılamayı gerektirmediğinde
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, I/Davalı vekilinin istinaf başvurusunun yukarıda (1) nolu bentte açıklanan nedenlerle REDDİNE, yukarıda (2) nolu bentte açıklanan nedenlerle KISMEN KABULÜNE, a/İstinaf yasa yoluna başvuran davalı harçtan muaf olup, istinaf başvurusu sırasında harç yatırmadığından bu hususta karar verilmesine yer olmadığına, b/İstinaf eden tarafından, istinaf aşamasında yapılan diğer giderlerin ise takdiren üzerinde bırakılmasına, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine YER OLMADIĞINA, II/İstinaf istemine konu olan ve başlıkta yazılı bulunan İstanbul 7. Asliye Ticaret Mahkemesi'nin 18/11/2021 gün ve 2019/342Esas, 2021/921 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 13. HD 2023/1051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933942800)
 
 Dava, gizli ayıplı hizmetten dolayı masrafların iadesi istemine ilişkindir.
 
@@ -157,6 +171,8 @@ Her ne kadar davaya konu trafik kazası ile ilgili davacı tarafından müteveff
 Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903163900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...öncelikle görev ve zamanaşımı itirazları değerlendirilmiş, 23/05/2017 tarihli ön inceleme duruşmasında dava konusu kazanın 04/03/2013 tarihinde meydana gelmesi, icra takibinin 04/03/2015 tarihinde yapılması, kaza nedeni ile davacı ... şirketinin sigortalısına 30/03/2013 tarihinde ödeme yapmış olması nazara alındığında zamanaşımı definin reddine, hak düşürücü süre itirazının Yargıtay Hukuk Genel Kurulu'nun 27/11/2013 gün ve 11-360/1605 karar sayılı içtihadı ile reddine ve mahkememizin ihtisas mahkemesi olması nedeni ile görev itirazının da reddine karar verilmiştir.
 

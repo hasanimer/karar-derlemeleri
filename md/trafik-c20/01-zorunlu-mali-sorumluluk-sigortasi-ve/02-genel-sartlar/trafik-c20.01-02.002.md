@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2014/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84068100)
+
 Davalı davanın reddini savunmuştur.
 
 Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre, kazanın münhasıran alkolün etkisi ile meydana geldiği gerekçesi ile davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
@@ -54,6 +56,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay HGK 2013/862 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77433300)
+
 Mahkemece, yukarıda açıklanan maddi ve hukuki olgular gözetilerek 6111 sayılı Yasanın 59 ve Geçici 1.maddelerinde belirtilen tutarların sigorta şirketleri tarafından aktanlıp aktarılmadığı araştırılmaksızın, eksik inceleme ve yanılgılı değerlendirme sonucu, yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
 
 …
@@ -72,6 +76,8 @@ Buna göre; motorlu bir aracın karayolunda işletilmesi sırasında, bir kimsen
 
 ## Yargıtay HGK 2005/118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76625300)
+
 Davalı vekili, davacıya ait aracın müvekkil şirkete kasko poliçesi ile sigortalı olduğunu, müvekkil şirketin sürücüsünün alkolün etkisi altında olması nedeniyle kaza yaptığını dolayısıyla hasara sebebiyet verdiği gerekçesiyle tazminat ödemeyi uygun bulmadığını, bu durumun açıklığa kavuşturulması için nöroloji uzmanı bir doktor ile trafik uzmanı bilirkişilerden oluşacak bilirkişi heyetince inceleme yaptırılmasını, ayrıca davacı vekilinin reeskont oranında temerrüt faizi talebinin de yerinde olmadığını, faiz talebinin ancak yasal faiz olabileceğini ileri sürerek, davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma, toplanan deliller ve benimsenen 5.7.2001 tarihli bilirkişi raporu ve tüm dosya kapsamına göre, sürücünün %45 promil oranında alkollü olmasının 2918 sayılı Karayolları Trafik Kanunu 48 ve Karayolları Trafik Yönetmeliği’nin 97/b ve 111/d ile poliçe genel şartlarının 5/5 madde hükmüne göre %50 promil alkol seviyesinin altında bulunan ve teminat dışı kalan zararlardan sayılmaması gerekçesiyle, 1.798.524.479 TL.nın 31.12.2000 tarihinden itibaren reeskont faiziyle birlikte davalıdan tahsiline, fazlaya dair talebin reddine karar verilmiştir.
@@ -88,6 +94,8 @@ Bu itibarla, yasa hükmü uyarınca kandaki promil oranı dikkate alınmaksızı
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2000/1714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16118500)
 
 Davalı sigorta vekili cevabında; dava delillerinin taraflarına tebliğine müteakip; varsa sorumlulukları, poliçe, limitleri dahilinde tediye edileceğini ve H.U.M.K.nun 94.maddesi gereğince masraf, faiz ve vekalet ücretinden sorumlu tutulmamalarına karar verilmesini beyan etmiştir.
 
@@ -261,6 +269,8 @@ Bu sebeplerle; olay ve poliçe tarihi itibariyle, desteğin davaya konu trafik k
 Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2026/1783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201322500)
 
 Davacı vekili dava dilekçesinde; 12.05.2021 tarihinde davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı trafik kazası sonucu yolcu olan davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 4.000,00 TL sürekli iş göremezlik, 1.000,00 TL tedavi gideri tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile ödenmesini, 600,00 TL adli tıp rapor ücretinin tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle taleplerini 162.563,00 TL sürekli iş göremezlik ve 1.000,00 TL tedavi gideri olarak 163.563,00 TL'ye yükseltmiştir.
 

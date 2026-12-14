@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136489100)
+
 Davalı tarafın, süresinde hatır taşıması olduğuna dair iddiası ve savunması olmadığına göre, usulden değil esastan yapılan değerlendirme ile hatır taşımasının uygulanmamış olmasında, sonuç olarak usul ve yasaya aykırılık bulunmamaktadır. Bu hususa değinen istinaf talebi yerinde değildir. Davacının kaza yapan dava dışı sürücü ... ile arkadaş olmakla birlikte, soruşturma aşamasında davacının ve sürücü ...'ün alınan ifadelerinde davacının, arkadaşının kullandığı araca sürücü belgesi olmadığını bilerek bindiği yönünde beyanda bulunmadıkları gibi dosya kapsamına göre de davacının sürücünün ehliyetsiz olduğunu bilerek araca bindiği ispat edilemediğine göre mahkemece müterafik kusur indirimi yapılmamış olmasında usul ve yasaya aykırılık bulunmamaktadır. Somut uyuşmazlıkta; Kocaeli Adli Tıp Şube Müdürlüğünden tek adli tıp uzmanı imzalı ve olay tarihinde geçerli olmayan yönetmelik hükümlerine göre alınmış maluliyet raporuna dayalı aktüerya hesabı yaptırılarak karar verilmesi doğru olmamıştır. O halde Mahkemece yapılması gereken, Adli Tıp Kurumu 3.
 İhtisas Dairesinden kaza tarihi itibari ile yürürlükte bulunan "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği" hükümlerine uygun olarak davaya konu trafik kazası nedeniyle davacıda var olduğu ileri sürülen yaralanmaya bağlı iyileşme süresi, kalıcı maluliyet oluşup oluşmadığı, kalıcı maluliyet oluşmuş ise maluliyet oranı, maluliyetin kaza ile illiyeti bulunup bulunmadığı yine davacıdaki görme kusurunun kaza ile illiyetli olup olmadığı konularında, dosya içerisinde bulunan tedavi evrakları ile dosyada mevcut olan taraflarca sunulan delilleri de irdeler biçimde denetime elverir nitelikte maluliyet raporu alınmalı, bu raporun sonucuna göre aktüerya bilirkişisinden yeniden rapor alınarak sonucuna göre değerlendirme yapılmak suretiyle hüküm oluşturulmalıdır..." gerekçesiyle kararın kaldırılmasına karar verilmiştir. Daire kararımız ile hatır ve müterafik kusura ilişkin esastan değerlendirme yapılarak karar verildiği görülmekle aynı yöne değinen istinaf talebi değerlendirilmemiştir.
 
@@ -30,6 +32,8 @@ Davalı tarafın, süresinde hatır taşıması olduğuna dair iddiası ve savun
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Tekirdağ BAM 4. HD 2025/555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152062900)
 
 Davacı vekilinin 09.04.2025 tarihli süresinde bulunan istinaf başvuru dilekçesinde özetle; taraflarına usulüne uygun herhangi bir süre verilmeden davanın ara buluculuk dava şartı yokluğundan usulden reddediliğini ve hukuka aykırı biçimde vekalet ücretine karar verildiğini beyanla İlk Derece Mahkemesinin vermiş olduğu söz konusu kararın istinaf incelemesi neticesinde kaldırılmasını talep etmiştir.
 
@@ -67,6 +71,8 @@ Antalya 3. Asliye Ticaret Mahkemesi'nin 24/10/2023 tarih, ... Esas ... sayılı 
 
 ## İstanbul BAM 9. HD 2025/446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130659300)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -79,6 +85,8 @@ maluliyete ilişkin istinaf başvurusu yerinde görülmemiştir. Mahkemece alın
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131539700)
 
 …
 
@@ -118,6 +126,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. ma
 
 ## Adana BAM 3. HD 2025/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117012900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın kısmen kabul ve kısmen reddi ile, sürekli iş göremezlikten kaynaklanan 157.293,48 TL maddi tazminatın davalıdan alınarak davacıya verilmesine, davacının geçici iş göremezlik sebebine dayanan fazlaya ilişkin maddi tazminat talebinin reddine karar verilmiştir.
 
 …
@@ -134,6 +144,8 @@ Somut olayda davacının 06/09/2018 günü sevk ve idaresindeki elektrikli bisik
 
 ## Adana BAM 3. HD 2025/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116551500)
+
 Davalı sigorta şirketi vekili cevap dilekçesinde özetle; öncelikle yetkili mahkemenin İstanbul Anadolu mahkemeleri olduğunu, davacının talep ettiği iş göremezlik tazminatının trafik sigortası genel şartları gereği teminatı dışında olduğunu davacının zararını ispat etmesi gerektiğini, davanın kabulü anlamına gelmemekle birlikte, müvekkili şirketin sorumluluğunun poliçede yazılı limitle sınırlı olduğunu, kaza tarihinde geçerli poliçe teminatının 290.000,00 TL ile sınırlı olduğunu, müvekkili şirkete davadan önce başvuru yapılmadığını, söz konusu olayın haksız fiilden kaynaklandığını, taraflar arasında ticari bir ilişkinin de mevcut olmadığını, bu nedenle davacının ancak dava tarihinden itibaren yasal faiz talep edebileceğini, müvekkili şirketin davanın açılmasına sebebiyet vermediğinden vekalet ücreti ile mahkeme masraflarından da sorumlu olmayacağını belirterek davanın reddini istemiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davacının sürekli iş göremezlik tazminat talebinin reddine, davacının geçici iş göremezlikten kaynaklı tazminat talebinin kabulüne, 3.999,65 TL maddi tazminatın davalılar ... ve ...'dan olay tarihi olan 26/10/2015 tarihinden itibaren, davalı Sigorta şirketinden dava tarihi olan 02/03/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen alınarak davacının terekesine verilmesine, davacının manevi tazminat talebinin, davalı sigorta şirketi yönünden reddine, davacının manevi tazminat talebinin, davalılar ... ve ... yönünden kısmen kabul kısmen reddine, 3.000,00 TL manevi tazminatın davalılar ... ve ... dan olay tarihi olan 26/10/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen alınarak davacının terekesine verilmesine, davacının fazlaya ilişkin manevi tazminat talebinin reddine karar verilmiştir.
@@ -147,6 +159,8 @@ Dava, trafik kazasına dayalı maluliyetten kaynaklanan iş gücü azalması vey
 Diğer yandan dosya kapsamına alınan Adli Tıp Kurumu 3.İhtisas Dairesi Başkanlığı'nın 23/08/2017 tarih ve 12911 sayılı raporunda, davacı/ müteveffa ...'in dava konusu trafik kazası nedeniyle kalıcı maluliyetinin oluşmadığı belirtilmiş olmakla, mahkemece kalıcı iş göremezlik tazminatı talebinin reddine dair hüküm kurulmuş olduğu görülmüştür. Buna göre reddine karar verilen 1.000,00 TL'lik tazminat talebi nedeniyle davalılar lehine vekalet ücretine hükmedilmesi gerekmekte olup, davalılar vekilinin bu yönlü istinaf başvurusu da yerinde görülmüştür.
 
 ## Adana BAM 3. HD 2025/307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115136100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın reddine karar verilmiştir.
 
@@ -202,6 +216,8 @@ Dava, trafik kazası sonucu maruz kalınan bedensel zarar nedeniyle maddi tazmin
 
 ## Ankara BAM 35. HD 2025/249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119628300)
+
 Davalı vekili cevap dilekçesinde; müvekkili şirketin ticari merkezi itibariyle söz konusu dava yetkisiz mahkemede açıldığını, davacı tarafın müvekkili şirketin sigortalısı aleyhine ikame ettiği huzurdaki haksız davanın reddi gerektiğini, davacı yanın müvekkili sigorta şirketine başvurusu üzerine şirket nezdinde hasar dosyası açıldığını, dosya kapsamında alanında uzman aktüerlerden TRH-2010 yaşam tablosuna göre alınan rapor sonucunda davacı yana 24.09.2019 tarihinde 51.025,70-TL tazminat ödemesi yapıldığını, yapılan bu ödeme ile Karayolları Trafik Kanunu gereği, müvekkili şirketin üzerine düşen tüm hukuki sorumluluğu yerine getirdiğini, müvekkili şirketin davacıya karşı başkaca bir sorumluluğunun da bulunmadığını, dava konusu Sigortalı Araç Poliçesi Genel Şartlarında ve Karayolları Trafik Kanununda meydana gelen değişiklik sonrasında 02.10.2018 tarihinde tanzim edilmiş olduğundan yeni genel şartların uygulanmasının gerektiğini, davanın reddini talep ettiklerini, tazminat hesabı yapılması halinde Yargıtay yerleşik içtihatları gereğince ödemenin yapıldığı tarih olan 24.09.2019 tarihindeki verilere göre hesaplama yapılması gerektiğini, mahkemece ödeme tarihindeki verilere göre TRH 2010
 yaşam tablosu ve %1,8 teknik faiz oranı esas alınarak hazırlanacak bilirkişi raporunda da davacının bakiye tazminat alacağı bulunmadığının görüleceğini, mahkemece davacının iddia ettiği kalıcı sakatlığının tespiti için rapor alınması halinde, hazırlanacak raporda trafik sigortası genel şartları gereği meslekte kazanma gücü kaybı oranının değil, özürlülük oranının dikkate alınması gerektiğini, Poliçe Genel Şartları A.5. maddesi gereğince geçici iş göremezlik, geçici bakıcı tazminatı ile tedavi ve tedaviye bağlı sair giderlerinden tamamen Sosyal Güvenlik Kurumu'nun sorumlu olduğunu bildirerek, davanın reddini istemiştir.
 
@@ -215,6 +231,8 @@ dikkate alınarak %7 maluliyet oranı üzerinden hesaplama yapılarak zararın g
 Yargıtay kararlarında da , davacının maluliyet oranının doğru biçimde tespitiyle bu maluliyet oranı üzerinden ve davalının davadan önceki ödeme tarihi verilerine göre hesap yapılıp KTK'nın 111. maddesindeki açık yetersizlik denetiminin yapılması gerektiği belirtilmektedir. (Yargıtay 4. Hukuk Dairesinin 13/12/2021 tarih ve 2021/15157 Esas, 2021/10182 Karar sayılı ilamı)
 
 ## Adana BAM 3. HD 2024/2348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072659800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın reddine karar verildiği görüldü.
 
@@ -234,6 +252,8 @@ Adli Tıp İhtisas Kurulunun 01/04/2022 günlü ve ... sayılı raporundan davac
 
 ## Adana BAM 3. HD 2024/2117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068784700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın reddine karar verilmiştir.
 
 …
@@ -248,6 +268,8 @@ Açıklanan maddi ve hukuki vakıalar karşısında; Anayasa Mahkemesinin KTK 90
 
 ## İstanbul BAM 9. HD 2024/2095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100975100)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -260,6 +282,8 @@ Davacının yaralanma bölgesine göre bilirkişi heyetinde ortopedi uzmanında 
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/2090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100185500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

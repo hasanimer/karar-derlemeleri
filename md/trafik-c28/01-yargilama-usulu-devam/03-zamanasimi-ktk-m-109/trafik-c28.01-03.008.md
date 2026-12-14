@@ -88,6 +88,8 @@ Davalı .... A.Ş. vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun
 
 ## Adana BAM 3. HD 2026/1352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204799200)
+
 Davalı ... beyan dilekçesinde özetle; dava konusu kazanın meydana gelmesinde müvekkili ...'ın kusurunun bulunmadığını, kazanın davacının kusuru sonucu meydana geldiğini, davacının uğradığı maddi zararı kanıtlaması gerektiğini, bir maluliyet olmadığını, talep edilen manevi tazminat miktarlarının fahiş olup kabul etmediklerini beyanla davanın reddini talep etmiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kısmen kabulü ile; ıslaha karşı zaman aşımı itirazları da gözetilerek 6.454,00TL geçici iş göremezlik ve 28.881,00TL sürekli iş göremezlik tazminatı toplamı 35.335,00TL tazminatın sigorta şirketi yönünden poliçe limiti ile sınırlı olmak kaydıyla ve dava tarihinden itibaren, davalı ... yönünden kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin istemin reddine, 30.000,00TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsili ile davacıya verilmesine karar verildiği görüldü.
@@ -136,6 +138,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun es
 …
 
 ## Adana BAM 3. HD 2026/1243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203666600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kısmen kabulü ile; 73.381,70-TL sürekli iş göremezlik tazminatının 24/07/2021 tarihinden işleyecek yasal faizi bilirlikte davalıdan tahsili ile davacıya verilmesine, bakıcı giderine yönelik talebin reddine karar verilmiştir.
 
@@ -208,6 +212,8 @@ Sigorta Bilgi Gözetim Merkezi'ne ilk derece mahkemesince yazılan müzekkere ka
 
 ## Adana BAM 3. HD 2026/925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200257400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kabulü ile, 146.079,00 TL geçici ve bakiye sürekli iş göremezlik tazminatının dava tarihi itibariyle işleyecek yasal faiziyle poliçe limiti ile sınırlı olmak üzere davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 
 …
@@ -223,6 +229,8 @@ Yukarıda açıklandığı gibi 2918 sayılı yasanın 109/2. maddesi gereğince
 Bu açıklamalara göre, kazanın 01.11.2009 tarihinde meydana geldiği, 2918 sayılı yasanın 109/2. maddesi ve 5237 sayılı sayanın 89 ve 66. maddeleri birlikte değerlendirildiğinde 8 yıllık zamanaşımı süresinin 01.11.2017 tarihinde dolacağı, davanın ise 20.06.2018 tarihinde açılmış olduğu anlaşılmıştır.
 
 ## İzmir BAM 4. HD 2026/771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202923700)
 
 Davalı ...
 
@@ -265,6 +273,8 @@ Davalı ... vekili davaya cevap dilekçesinde özetle; ceza yargılamasının de
 Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin taleplerin , zarar görenin, zararı ve tazminat yükümlüsünü öğrenmesinden itibaren iki yılın her durumda kaza tarihten itibaren 10 yılın geçmesiyle zaman aşımına uğrayacağı, davanın cezayı gerektiren bir fiilden doğması ve ceza kanunun bu fiil için daha uzun bir zaman aşımı süresi öngörmüş ise bu sürenin maddi tazminat talepleri içinde uygulanacağı, 111. maddesinde; bu Kanunla öngörülen hukuki sorumluluğu kaldıran veya daraltan anlaşmaların geçersiz olduğu, tazminat miktarlarına ilişkin olup da, yetersiz veya fahiş olduğu açıkça belli olan anlaşmaların veya uzlaşmaların yapıldıkları tarihten başlayarak iki yıl içinde iptal edilebileceği düzenlenmiştir.
 
 ## Ankara BAM 26. HD 2026/696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207891200)
 
 Davacılar vekili dava dilekçesinde; 23.06.2022 tarihinde saat 06.40 sıralarında piyade er olan davacı ...'ın askerlik vazifesini yerine getirmekte iken; davalı idareye ait ve davalı sigorta şirketi tarafından zorunlu mali sorumluluk sigortası ile sigortalanan aracın neden olduğu tek taraflı trafik kazasında yaralandığını, maluliyetinin meydana geldiğini, davacının askerlik vazifesini yerine getirmeden önce ... Pazarlama Danışmanlık ve Çağrı Servisi Hizmetleri A.Ş'de müşteri temsilcisi sıfatı ile çalışmakta olup, son bordrosunun sunulduğunu, aynı zamanda ...
 

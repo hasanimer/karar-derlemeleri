@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202199900)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ TBK'nın "manevi tazminat" başlıklı 56/1.maddesinde, "Hâkim, bir kimsenin be
 
 ## İstanbul BAM 9. HD 2026/554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201876900)
+
 A.Ş. tarafından ... poliçe numaralı, tanzim ve başlangıç tarihi ve saati 17/11/2020 - saat 12:00, bitiş tarihi ve saati 17/11/2021 - saat 12:00 olan ..... trafik sigorta poliçesi düzenlenmiştir. Poliçede ilk taksit ödeme tarihi 17/11/2021 olarak belirlenmiş, davalı sigorta şirketi ile yazışmalara göre ilk taksitin ödendiği görülmüştür. TTK'nın 1421. madde hükmüne göre, sigortacının sorumluluğu prim ya da ilk taksidin ödenmesi ile başlar. Yine TTK'nın 1430 ve devamı maddelerinde de sigorta ettirenin prim ödeme yükümlülüğü düzenlenmiştir. Genel şartlara göre; Sigorta priminin tamamının, primin taksitle ödenmesi kararlaştırılmışsa peşinatın (ilk taksit) akit yapılır yapılmaz ve en geç poliçenin teslimi karşılığında ödenmesi gerekir.
 Aksi kararlaştırılmadıkça, prim veya peşinat ödenmediği takdirde poliçe teslim edilmiş olsa dahi sigortacının sorumluluğu başlamaz.Kaza nedeniyle düzenlenen kaza tespit tutanağına göre, kaza 17/11/2020 tarih saat 17.10 sıralarında meydana geldiği, kazanın oluşumunda ... plakalı araç sürücüsü davalı...'in %100 kusurlu olduğunun tespit edildiği, mahkemece alınan bilirkişi raporunda da davalının ışıklı kavşaklarda geçiş üstünlüğü olan ambulansa öncelik hakkı vermediği ve meydana gelen kazada %100 oranında kusurlu olduğu yönünde görüş bildirilmiştir. Davalı sigorta şirketi ... plakalı araç için ZMMS poliçesinin kazadan sonra düzenlendiğini belirterek kaza esnasında poliçesinin mevcut olmadığını ve bu nedenle tazminat sorumluluğu bulunmadığını belirtmiş ise de dosyada davalı sigorta şirketi adına düzenlenen poliçenin 17/11/2020 saat 12.00 da düzenlendiği, primin ilk taksitinin ödendiği, kazanın ise poliçe düzenlendikten yaklaşık 5 saat sonra 17.10 da meydana geldiği, bu itibarla kazanın ZMMS poliçesinin yürürlük tarih ve saati içerisinde gerçekleştiği anlaşılmakla davalı sigorta şirketinin poliçe kapsamında tazminat sorumluluğuna karar verilmesinde isabetsizlik bulunmamaktadır.
 
@@ -45,6 +49,8 @@ Aksi kararlaştırılmadıkça, prim veya peşinat ödenmediği takdirde poliçe
 Davalı ...A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205840600)
 
 Davacı vekili dava dilekçesinde özetle; 15.08.2016 tarihinde ......Emniyet Amiri ... Bölge Trafik Denetleme İstasyon Amirliği'ne bombalı araçla PKK teröristlerince terör saldırısı düzenlendiğini, müvekkillerinin bu esnada .....'dan ...'a ...plakalı araçla seyir halinde olduklarını ve patlamanın etkisi ile trafik kazası meydana geldiğini, araçta hasar oluştuğunu, müvekkillerinin yaralandığını, aracın ... AŞ nezdinde Zorunlu Mali Mesuliyet Sigortası ile ... ...
 
@@ -82,6 +88,8 @@ Davalı ... AŞ vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gere�
 
 ## İstanbul BAM 8. HD 2026/511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203929500)
+
 Davacı vekili 25/11/2020 tarihli birleşen davaya ilişkin dilekçesinde özetle, müvekkilinin; yolcu olarak bulunduğu ... plakalı aracın 24/03/2018 tarihinde karıştığı trafik kazasında yaralandığını, kazaya karışan aracın genişletilmiş kasko sigorta poliçesi kapsamın da, ferdi kaza sigorta teminatının sakatlık halinde limitinin 5.000,00 Euro olduğunu, davalı ... Anonim Şirketi'ne yapılan başvurunun sonuçsuz kaldığını beyan ederek; 100,00 TL maddi tazminatın (HMK 107) 25/03/2019 tarihinden itibaren avans faiziyle birlikte tahsil ine karar verilmesini talep ve dava etmiş, davacı vekili 24/08/2021 tarihli ıslah dilekçesi ile; fazlaya ilişkin haklarını saklı tutarak, asıl dava yönünden 100,00-TL tazminat talebini 13.900,00-TL artırarak, 14.000,00-TL, birleşen dava yönünden 100,00-TL tazminat talebini 3.325,87-TL artırarak, 3.425,87-TL'nin tahsilini talep etmiştir. Asıl davada davalı ...
 
 …
@@ -111,6 +119,8 @@ Davalı ...
 
 ## Ankara BAM 26. HD 2026/458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201863000)
+
 Davacı vekili, 06.05.2019 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ... adına kayıtlı, ... sevk ve idaresindeki ... plakalı aracın davacı yaya ...'a yol kenarında kasten çarpması sonucu meydana gelen trafik kazası neticesinde sağ ayağının kırıldığını ve platin takıldığını, sol ayak topuğunun kırıldığını ve vida takıldığını, kazadan sonra düzenlenen kaza tespit tutanağında, kazanın meydana gelmesinde sigortalı araç sürücüsü ...'ın, 2918 sayılı Karayolları Trafik Kanununu 52/1-b maddesi gereğince, aracın hızını, aracın yük ve teknik özelliklerine göre görüş, yol, hava ve trafik durumunun gerektirdiği şartlara uymadığından ve 81/1-d maddesi gereğince, kazayı yetkili ve görevli memurlara bildirmek, bunlar gelinceye kadar veya bunların iznini almadan kaza yerinde ayrılmamak kuralını ihlâl ettiğinden kusurlu olduğunun tespit edildiğini, kasten yaralama suçu ile ilgili olarak Akyurt Cumhuriyet Başsavcılığının 2019/1244 soruşturma sayılı dosyasının derdest olduğunu, davalı sigorta şirketine yaptıkları yazılı başvurudan sonuç alınamadığını, arabuluculuk aşamasında anlaşamama tutanağı düzenlendiğini belirterek, fazlaya ilişkin
 hakları saklı kalmak kaydıyla, 400,00 TL geçici iş göremezlik, 500,00 TL kalıcı iş göremezlik ile 100,00 TL tedavi ve bakım gideri olmak üzere 1.000,00 TL maddi tazminatın kaza tarihinden itibaren en yüksek mevduat faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesini istemiş, yargılama sırasında geçici iş göremezlik tazminatı talebini 8.083,60 TL, sürekli iş göremezlik tazminatı talebini 128.671,00 TL, tedavi ve bakıcı gideri talebini 2.558,40 TL olarak ıslah etmiş, Bam kaldırma kararından sonra da sürekli iş göremezlik tazminatı talebini 283.557,00TL olarak ıslah etmiştir.
 
@@ -131,6 +141,8 @@ ilişkin istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 ## Ankara BAM 35. HD 2026/368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199151100)
+
 Yapılan inceleme sonunda, dava, Zorunlu Mali Sorumluluk Sigorta poliçesi kapsamında zarar gören üçüncü kişiye ödenen tazminatın Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4. maddesi gereğince sigorta akidinden rücuen tahsili için girişilen icra takibine vaki itirazın iptali istemine ilişkindir.
 
 ## Adana BAM 22. HD 2026/356 K.
@@ -150,11 +162,15 @@ Dosyadaki belgelere, kararın dayandığı delillere, duruşma sürecini yansıt
 
 ## İstanbul BAM 9. HD 2026/353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195754900)
+
 ATK'nın 08/06/2020 tarihli raporuna göre, davacının 22/04/2016 tarihinde geçirdiği trafik kazasına bağlı gelişen yaralanmasının, Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümleri kapsamında, tüm vücut engellilik oranının %0 olduğu, iyileşme süresinin kaza tarihinden itibaren 9 aya kadar uzayabileceği, iyileşme süresi içerisinde 1 ay süreyle başka birisinin yardımına ihtiyaç duyabileceği kanaatinin belirtildiği, olayla ilgili ceza yargılamasının yapıldığı İstanbul Anadolu 60. Asliye Ceza Mahkemesi'nin 2016/616 Esas sayılı dosyasında alınan 03.04.2017 tarihli trafik bilirkişisi raporuna göre; işleteni (uzun süreli kiralama sözleşmesine bağlı olarak) davalı ... ....
 A.Ş olan ve davalı sigorta şirketinin... poliçesi ile sigortalı ... plakalı araç sürücüsü davalı ...'in dava konusu trafik kazasının meydana gelmesinde asli kusurlu olduğu, davacının ise kusursuz olduğu hususunun belirtildiği, İlk Derece Mahkemesince bu raporun hükme esas alındığı anlaşılmıştır.Her ne kadar yeni Genel Şartların A.5.b maddesinde açıklanan sağlık giderleri teminatının ... sorumluluğunda olduğu düzenlenmiş ise de KTK 98. maddesinde ...'nun sorumlu olduğu tedavi giderleri açıkça sayılmıştır. Bu giderler kapsamında geçici iş göremezlik tazminatının bulunmadığı açıktır. Bu doğrultuda poliçenin ve genel şartların tarafı olmayan ...'yı yasal düzenleme olmaksızın tüm sağlık gideri teminatı kapsamındaki tazminat kalemlerinden sorumlu tutmak mümkün olmayacaktır. Ayrıca sigorta şirketleri tarafından poliçe bazında KTK 98. maddesindeki sayılanlar kapsamında ...'ya katkı payı aktarımı yapıldığı nazara alındığında, KTK 98.madde kapsamı dışında sağlık giderleri teminatı içinde kalan tazminat kalemlerine ilişkin sigortalıdan alınan prim ücretleri sigorta şirketlerinin uhdesinde kalmaktadır.
 Bu doğrultuda sigorta şirketlerinin KTK 98. madde dışında kalan sağlık gideri teminatı kapsamındaki geçici iş göremezlik tazminatından poliçe limiti ile sorumluluğu devam edecektir.Davacının dilekçesindeki anlatıma göre; kaza nedeniyle özel ders veremediğine dair iddiası geçici iş göremezlik kapsamında kalıp, davacı ile davalı ...
 
 ## İstanbul BAM 40. HD 2026/306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204418500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkillerinin oğlu ...'nin 08/08/2014 tarihinde kendi kullandığı ... plakalı motosikletle geçirdiği trafik kazası sonucunda vefat ettiğini belirterek şimdilik 1.000 TL destekten yoksun kalma tazminatının olay tarihinden itibaren davalıdan tahsilini talep etmiştir.
 
@@ -179,6 +195,8 @@ Dava, trafik kazasından kaynaklanan ölüm nedeniyle destekten yoksun kalma taz
 Davalılar vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2026/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191844400)
 
 Sigortası Genel Şartları A.3.2 maddesi kapsamında karşılığı olmamakla beraber, benzetilerek; bel kemiğinin belirgin bir eğilme nedeniyle hareketsizliği: %30 olduğu, kişideki kaybının benzetilerek oranlayarak (x1/2) %15 olduğu, her ne kadar 19/03/2018 tarihli bilirkişi heyeti raporunda, tam kaynamamış çene kırığı üzerinden ...Sigortası Genel Şartlarının 8/B maddesi kapsamında %12.5 oranında maluliyete karşılık geleceği belirtilmişse de, dosyada mevcut olay tarihli ve sonrasında düzenlenen tüm tıbbi evrakta kişinin çene kemiğinde kırık meydana geldiğine dair bir tıbbi kayıt bulunmadığı gibi, olay tarihli grafiler üzerinde Kurulumuzda yapılan incelemede de çene kemiğinde kırık tespit edilmediği, kişiye olay tarihinde ve akabinde yapılan muayene ve tetkiklerde saptanan, sol skapula, servikal-torakal-lomber vertebra, kot kırıkları ile dava konusu trafik kazası arasında tıbben illiyet bağı bulunduğu hususlarının tespit edildiği anlaşılmıştır.İlk Derece Mahkemesince verilen ilk kararda hükme esas alınan 17/10/2018 tarihli kök ve ek raporların davacı vekiline HMK 281. maddesi gereğince ihtarat içeren tebligat ile tebliğ edildiği halde davacı vekilinin süresi içerisinde rapora miktar ve
 hesaplama bakımından itiraz etmediği, bu rapordaki miktarlara göre bedel artırım dilekçesi sunduğu; bu durumda HMK'nın 281. maddesi çerçevesinde bilirkişi raporundaki hesaplama bakımından karşı taraf lehine usuli kazanılmış hak oluştuğu anlaşılmış olup, davalı vekilince güncel asgari ücret üzerinden tazminatın belirlendiği yönünden istinaf itirazı sunulmuş ise de, Mahkemenin kaldırma ilamından sonraki hükmünde, kaldırma kararından önceki ilk bilirkişi raporundaki hesaplamaya itibar edildiği ve davacının bu doğrultuda sunduğu 21/11/2019 tarihli ıslah dilekçesine göre karar verildiği görülmekle bu yöndeki istinaf itirazı yerinde görülmemiştir.

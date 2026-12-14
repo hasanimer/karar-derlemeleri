@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/1592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171252600)
+
 Kaza tespit tutanağında ; araç sürücüsü davalı ... yönetimindeki ... plaka sayılı kamyonet ile yerleşim yerinde gündüz vakti Öztürk Caddesini takiben seyir halinde iken olay mahalline geldiğinde orta refüj ile bölünmüş Süreyyapaşa Caddesine çıkarak sağa dönüş yapmak istediği sırada kamyonetin ön sağ köşe kısımları ile, istikametine göre sol taraftan Süreyyapaşa Caddesini takiben gelen ve düz seyir halinde olan dava dışı sürücü ... yönetimindeki ... plaka sayılı otomobilin sağ yan arka muhtelif kısımlarının çarpışmasını takiben, çarpmanın etkisi ile sağa yönelen ... plaka sayılı otomobilin yaya kaldırımı üzerinde bulunan davacı yaya ...' a çarpması sonucu, davacı yayanın yaralanması ile neticelenen dava konusu olayın meydana geldiği, sürücü ...'ın KTK 57/1A maddesini ihlal ettiği, diğer sürücünün kusurunun olmadığı belirtilmiştir.Mahkemece aldırılan kusur raporunda; ... plakalı araç sürücüsü davalı ...'ın 2918 Sayılı Karayolları Trafik Kanunu'nun 84/h (Kavşaklarda geçiş önceliği), 57/b (Kavşaklarda Geçiş Hakkı-Bölünmüş yola çıkan sürücüler bu yoldan geçen araçlara, Tali Yoldan Ana Yola çıkan sürücüler anayoldan gelen araçlara geçiş hakkını vermek zorundadır) 53/a (Sağa Dönüş
 Kuralları) 67/a (Araç manevralarını düzenleyen kurallar) maddelerini ihlal ettiği nedenle %75 (Yüzde yetmiş beş) oranında, ... plakalı araç sürücü ...'ın 2918 Sayılı Karayolları Trafik Kanunu'nun 52/a-b (Hızın gerekli şartlara uygunluğunu sağlamak) maddesini ihlal ettiği nedenle %25 (Yüzde yirmi beş) oranında kusurlu olduğu, davacı yaya ...'ın yaya kaldırımı üzerinde bulunduğu sırada çarpışmanın etkisi ile savrulan ... plaka sayılı otomobilin çarpması sonucu yaralandığı anlaşılmakla, olayın oluşumunda kusursuz olduğu belirtilmiştir. Aynı olaya ilişkin İstanbul Anadolu 38.
 
@@ -30,6 +32,8 @@ Kuralları) 67/a (Araç manevralarını düzenleyen kurallar) maddelerini ihlal 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davalı ... Sigorta vekili ile davalı ... vekilinin istinaf başvurularının kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2025/1574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152013100)
 
 Davalı ...
 
@@ -48,6 +52,8 @@ Olay tarihli kaza tespit tutanağı incelendiğinde, kazanın oluşumunda ... pl
 Farklı Makine Mühendisi bilirkişilerden ayrı ayrı alınan 08/11/2021 tarihli ve 14/03/2022 tarihli raporlarda, ... plakalı aracın jantı kamyondan ayrılarak kazanın oluşumuna sebep olduğundan aracın sürücüsünün 2918 sayılı KTK'nun 34. maddesini ve KTKY'nin 67.maddesini ihlal ettiğinden kazanın oluşumunda asli ve tam kusurlu olduğu, ... plakalı araç sürücüsü davacı ...'ın kural ihlallinin bulunmadığı belirtilmiş olup, alınan kusur raporlarının birbiri ile ve dosya kapsamı ile uyumlu olduğu gibi kaza tespit tutanağı ile de uyumlu olduğu, hüküm kurmaya elverişli olduğu anlaşılmakla davalı vekilinin bu yönlü istinaf başvurusu yerinde görülmemiştir.
 
 ## Adana BAM 3. HD 2025/1567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152082400)
 
 Davalı ... vekili cevap dilekçesinde özetle: meydana gelen trafik kazasında müvekkilinin herhangi bir kusuru bulunmamakta olup, kaza davacının ağır kusurlu eylemi sonucu meydana geldiğini, kabul anlamına gelmemekle birlikte müvekkil kusurlu olsa bile davaya konu zararı gidermekle yükümlü olan tarafın sigorta şirketi olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -72,6 +78,8 @@ Mahkemesince alınan 16/11/2020 tarihli kusur raporunda ise, meydana gelen bu ka
 
 ## Ankara BAM 26. HD 2025/1547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185632800)
+
 Davacı vekili dava dilekçesinde özetle;
 22.12.2022 tarihinde, davacının sürücüsü ve sahibi olduğu ... plakalı aracı ile seyir halinde iken arkasındaki aracın sağa dönmek üzere yol istemesi üzerine önündeki araca yaptığı kısa bir uyarı neticesi öndeki aracın sürücüsü davalı ... tarafından yol verildikten sonra arkasından takibe maruz kaldığını, arkadan ve yandan çarpmak sureti ile maddi hasara neden olduğunu, olayın şoku ve yarattığı korku ile olay yerinden hızla uzaklaşmaya çalışan davacıyı ısrarla takip eden ... yönetimindeki ... adına tescilli aracın davacının aracına tekrar yandan çarparak yine maddi hasara neden olduğunu, davacının fren yapmasına rağmen davalı sürücünün frenine basmaması nedeni ile yandan çarptığı aracın kendisine yaptığı baskı ile sola doğru kaydığını ve orta refüje çıkarak elektrik direğine çarptığını belirterek şimdilik hasar için 1.000 TL, değer kaybı için 1.000 TL’nin davalı sigorta şirketinden sigorta teminatı kapsamında, davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, araç mahrumiyet zararı 1.000 TL’nin sigorta dışındaki davalılardan kaza tarihinden itibaren işleyecek avans faizi ile müştereken ve müteselsilen tahsili ile davacıya verilmesine karar verilmesini talep
 etmiş; ıslah dilekçesi ile, talebini hasar değeri için 100.595,00 TL’ye, değer kaybı için 82.500,00 TL’ye ve araç mahrumiyet bedeli için 15.000,00 TL'ye yükseltmiştir.
@@ -93,6 +101,8 @@ Davalı ... Sigorta AŞ, davalı ... adına kayıtlı aracın zorunlu mali sorum
 
 ## İstanbul BAM 40. HD 2025/1545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178765100)
+
 Davacılar vekili dava dilekçesinde özetle; davalı ... Sigorta AŞ'ye (eski unvanı ...
 
 …
@@ -110,6 +120,8 @@ Davacılar ..., ... ve ... vekilinin yukarıda esas ve karar numarası yazılı 
 
 ## İstanbul BAM 40. HD 2025/1526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178543400)
+
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 İlk derece mahkemesince, kazanın oluşumunda davacı sürücünün %100 oranında kusurlu olduğu gerekçesiyle davanın reddine karar verilmiştir.Bu karara karşı istinaf kanun yoluna başvuran davacı vekili dilekçesinde özetle; kazanın, hükme esas alınan kusur raporunda belirtildiği biçimde gerçekleşmediğini, Adli Tıp Kurumu (ATK) Trafik İhtisas Dairesi raporunda kusur tespiti yapılırken yalnızca kaza tespit tutanağı ile karşı tarafın beyanlarının dikkate alındığını, kaza esnasında bayılarak hastaneye kaldırılan müvekkilinin sağlık durumu ağır olmasaydı düzgün biçimde kolluğa ifade verebileceğini ve kaza tespit tutanağının da farklı biçimde düzenleneceğini, müvekkili yoğun bakımda iken yokluğunda yapılan soruşturmada kovuşturmaya yer olmadığına karar verildiğini, keşif talebinin reddedilmesi nedeniyle, tanığın dinlenmediğini, kazada ağır sakatlanan müvekkilinin %23 oranında malul kaldığını, kazanın gerçekleşme biçiminin açıklığa kavuşturulması için keşif yapılmasının zorunlu olduğunu belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir.İlk derece mahkemesinin 10/2/2022 gün ve 2022/45 sayılı kararıyla, kararın kesin olduğu gerekçesiyle istinaf başvurusunun 6100 sayılı
@@ -125,6 +137,8 @@ anlaşılması karşısında, dosya kapsamına uygun somut olgu ve ölçütlere 
 Davacı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## Sakarya BAM 7. HD 2025/1526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169192700)
 
 Davalı vekili istinaf dilekçesinde özetle; davacı yanın, davalı şirketin dava konusu plakasız Saviem marka aracın işleteninin davalı şirket olduğuna ilişkin hiçbir delili dosyaya sunmamış olduğu, tamamen soyut ve mesnetsiz iddialarda bulunduğu, davalı şirket mezkur aracın işleteni olmadığından husumet yokluğundan davanın reddinin gerektiğini, 6297010 dosya numaralı ekspertiz raporunda meydana gelen hasar bedelinin doğru yapılmamış olduğu, fahiş bir miktar olduğunu, mevcut hasar bedelinde davalı şirketin sorumluluğunu kabul anlamına gelmemekle beraber; mezkur aracın onarımda olduğu süre boyunca davacının kendi aracına yapacağı yakıt gibi zorunlu giderlerden kurtulduğunun aşikar olduğunu, zorunlu giderlerin hakkaniyete uygun olarak dava konusu tazminat bedelinden indirilmesi gerektiğini, tehiri icra talebinin kabul edilerek istinaf incelemesi sonuçlanıncaya kadar Mahkeme ilamının icrasının geri bırakılmasını belirterek; istinaf taleplerinin kabulüne, yerel mahkeme kararının kaldırılmasına karar verilmesi talebiyle istinaf yoluna başvurmuştur.
 
@@ -143,6 +157,8 @@ Dosya kapsamı, dosya içerisine sunulan kaza tespit tutanağı ve davalının y
 Dosyaya sunulan kaza tespit tutanağı ve dosya kapsamında alınan bilirkişi raporundaki tespitlere göre; davalının maliki olduğu plakasız iş makinesinin sürücüsü ...’ın iş makinesi ile Darıca Sanayi Sitesi No:38 numaralı iş yerinden yola çıkmak isterken davacının sigortalısı olan 41...... plakalı araca 2918 sayılı yasanın 47/d maddesindeki dikkat ve özen yükümlülüğüne aykırı hareket ederek araca sol taraftan çarptığı, sigortalı araç sürücüsünün kusurlu bir eyleminin bulunmadığı anlaşıldığından dava dışı iş makinesi sürücüsünün olayda %100 oranında kusurlu olduğu, malik olan davalının 2918 sayılı KTK'nun 85. maddesi gereği sorumlu olduğu anlaşılmış, anılan raporun ve kaza tespit tutanağının uyumlu olduğu görüldüğünden hükme esas alınması yerindedir.
 
 ## Sakarya BAM 7. HD 2025/1522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169128600)
 
 Davalı ...
 
@@ -178,6 +194,8 @@ Trafik Bilirkişisi ........ve Hasar bilirkişisi ........'ün mahkememize sunmu
 İlk Derece Mahkemesinin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığından Davalı ........ vekili ile davalı ........'ın istinaf başvurusunun HMK'nun 353/1-b-1 maddesi gereği ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/1460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172293100)
 
 Davalı vekili, davanın reddinin gerektiğini savunmuştur.
 

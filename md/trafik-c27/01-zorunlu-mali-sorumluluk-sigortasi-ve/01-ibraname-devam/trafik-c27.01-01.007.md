@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645732000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -38,6 +40,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı ... vekili, daval
 
 ## İstanbul BAM 14. HD 2021/564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653330200)
+
 Somut olayda, davacının dava dışı şirkete ait emtiaları karayolu nakliyat poliçesi ile sigortaladığı, sigortalı şirketin yurtdışındaki yabancı firmadan satın aldığı emtiaların, bir nolu davalı şirket aracılığı ile nakli hususunda anlaştıkları, bir nolu davalı şirketin, taşıma işinin karma taşıma işi olması nedeniyle taşıma işleri organizatörü sıfatına sahip ... niteliğinde olduğu, iki ve üç nolu davalıların ise konişmento düzenleyen akdi taşıyıcı sıfatları bulunduğu anlaşılmaktadır. Dosya içerisindeki ''Karayolu Emtia Nakliyat Sigorta Poliçesi'' isimli belgenin incelenmesinde; tanzim tarihinin 16.06.2015, yükleme tarihinin 16.06.2015, sigortacının ... A.Ş. olduğu, 3 adet jumbo ve listesi bulunan yedek parçaların karayolu nakliyat sigorta poliçesine konu edildiği, toplam bedelin 4.790.000 Euro olduğu, ... A.Ş.'nin borçlu sıfatıyla alacaklının ... İnşaat'a 291.500 Euro ödeme yaptığı, ...'a ait hesap hareketlerinden anlaşılmaktadır. Dosya içerisinde ''İbraname '' başlıklı belgenin incelenmesinde; ...
 A.Ş.tarafından tanzim edilen Karayolu Nakliyat Emtia Sigorta Poliçesi ile sigortalı olan rizikoda 27.07.2015 tarihinde meydana gelen hasara yönelik belirlenin tazminat alacağının 291.500 Euro olduğu hususunda tarafların mutabık olduklarını, iş bu tazminat bedelinin ...'dan nakden ve tamamen aldıklarını ve ...'ı ibra ettiklerini bildirir nitelikte ... yetkililerinin 27.11.2015 tarihli ibranamesi mevcuttur. ''Karayolu Emtia Nakliyat Sigorta Poliçesi''nin incelenmesinde; yükleri Cezayir Oran Limanından fiilen teslim alınmasında ve limandan çıkartılmasından sonra akabinde Cezayir Ülkesi sınırları içerisinde iç kara nakliyesi kapsamında taşımaya konu edildiği tespit edilmiştir. 20.11.2015 tarihli Karayolu Emtia Nakliyat Sigorta Poliçesi kati ekspertiz raporunun incelenmesinde; sigortalının ... İnşaat, yükleme tarihinin 16.05.2015, kalkış yerinin Cezayir Oran Liman varış yerinin Cezayir İntramar Gümrüklü sahası, nakil vasıtasının çekici ve dorse olduğu, trafik kaza tarihinin 27.07.2015 tarihi olarak gözüktüğü, satıcı firmanın Fillandiya'da mukim ..., alıcı firmanın ... olduğu görülmekle trafik kazası neticesi zarar ziyan bedeli olarak 297.308,67 Euro hesaplanmıştır.
 
@@ -52,12 +56,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 40. HD 2021/529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/671744900)
+
 Somut uyuşmazlıkta, Mahkemece her ne kadar 2918 sayılı Karayolları Trafik Kanunu'nun 111/2.maddesinde öngörülen iki yıllık hak düşürücü süre nedeniyle davanın reddine karar verilmiş ise de; taraflar arasında düzenlenen 08/08/2012 tarihli "Makbuz ve İbraname" başlıklı belgede, davacı tarafın fazlaya ilişkin haklarının saklı tutulduğu yazıldığından, öncelikle bu belgenin anılan maddede belirtilen ibraname olarak nitelendirilmesi doğru olmamıştır. Bu belge ancak bir ödeme makbuzu olarak değerlendirilebilir. Ayrıca davalı vekilinin cevap dilekçesinde ve ibranamede, davalı tarafça 08/08/2012 tarihinde yapılan ödemenin açık bir şekilde maluliyet tazminatı olduğu belirtilmiştir. Yargıtay 17. Hukuk Dairesinin 08/02/2021 tarih ve 2020/2566 Esas-2021/902 Karar sayılı ilamı ile Dairemizin yerleşik kararlarında vurgulandığı üzere, sürekli bakıcı gideri zararı ZMSS poliçesindeki tedavi gideri teminatı kapsamında olduğundan, poliçedeki sakatlık teminatı kapsamında ödenen maluliyet tazminatına ilişkin ödeme makbuzunun, işbu davada talep edilen bakıcı gideri tazminatı yönünden dikkate alınması da doğru değildir.
 Bu nedenle, davacı vekilinin istinaf başvurusundaki iddia ve itirazlar yerinde görülmüştür. O halde, Mahkemece, yukarıda belirtilen yasal düzenleme ve ilkeler doğrultusunda tarafların delillerinin toplanarak davacı tarafın bakıcı gideri tazminatı talebi yönünden nihai bir kararın verilmesi gerekmektedir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-)Davacı vekilinin istinaf başvurusunun kabulü ile, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2021/497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649508900)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar ve manevi tazminat istemine ilişkindir.
 
@@ -87,6 +95,8 @@ Eldeki dava ise 29.04.2014 tarihinde açılmış olup, bu durumda davalı taraf�
 
 ## Ankara BAM 26. HD 2021/410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643472100)
+
 Davacı vekili dava dilekçesinde özetle; 27.06.2008 tarihinde davacının yolcu konumunda olduğu araç ile .plakalı trafik sigortası bulunmayan dava dışı ...yönetimindeki araç arasında meydana gelen kaza sonucu davacının yaralandığını, sigortasız araç sürücüsünün olayda tam kusurlu olduğunu ileri sürerek şimdilik 500,00 TL bakıcı gideri ve 500,00 TL iş gücü kaybı zararının davalıdan tahsilini talep etmiş; 16.02.2018 tarihli bedel artırım dilekçesi ile 57.746.00TL bakıcı gideri,100.000,00TL sürekli iş göremezlik tazminatı olmak üzere toplam 157.746,00 TL tazminatın tazminini istemiştir.
 
 Davalı vekili, davacıya ödeme yapılarak davalının ibra edildiğini belirterek davanın reddini savunmuştur.
@@ -101,6 +111,8 @@ istinaf kanun yoluna başvurulmuştur.
 2918 sayılı Karayolları Trafik Kanunu'nun 111. maddesinde, bu kanunla öngörülen hukuki sorumluluğu kaldıran veya daraltan anlaşmaların geçersiz olduğu, tazminat miktarlarına ilişkin olup da yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmaların yapıldıkları tarihten başlayarak iki yıl içinde iptal edilebileceği düzenlenmiş olup, maddede yer alan iki yıllık süre hak düşürücü niteliktedir.Bu durumda davacıya ödemenin yapıldığı 09.12.2009 tarihinden, işbu davanın açıldığı 30.04.2015 tarihi itibariyle iki yıllık hak düşürücü sürenin geçtiği, davacıya kaza nedeniyle uğradığı maluliyeti nedeniyle ibraname karşılığı yapılan ödemenin yetersiz olduğundan bahisle davacı tarafça ibraname tarihinden itibaren iki yıllık süre içinde itiraz edilerek iptalinin istenmediği, davacının 42.255,00TL'lik ödemeye süresinde itiraz etmediği, dava tarihi itibariyle iki yıllık hak düşürücü sürenin geçirildiği anlaşılmakla davacı vekilinin yerinde görülmeyen istinaf taleplerinin HMK'nın 353/1-b-1 maddesi gereğince (HMK.nın 355 maddesine göre istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucu) esastan reddine karar verilmesi gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 9. HD 2021/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641731900)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma, maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -118,12 +130,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı ... A.Ş. vekili,
 
 ## İstanbul BAM 40. HD 2021/101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627498000)
+
 Somut olayda, Anamur Cumhuriyet Başsavcılığı'nın 2016/3698 soruşturma sayılı dosyası üzerinden davacı ile haksız fiil faili olan dava dışı araç sürücüsü ... anılan yasa hükmü uyarınca uzlaştıkları, uzlaşma formunda suça konu olaydan mütevellit tazminat davası açılamayacağının belirtilmekte olduğu, zarardan en başta sorumlu olan haksız fiil failine karşı tazminat davası açma hakkı sona ermiş ise onun sorumluluğunu yasa ve sözleşme gereği üstlenen işleten ve trafik sigortacısının da dava konusu kazadan mütevellit sorumluluğunun evveliyetle sona erdiğinin kabulü gerektiği, uzlaşma işleminin savcılık marifetiyle yapılmış olması nedeniyle aydınlatma yükümlülüğünün ihlal edildiğinden bahsedilemeyeceği, davanın halline esas tutulan sözü geçen yasa hükmünün, 2918 sayılı Yasa'nın 111. maddesine göre daha özel nitelikte bir norm oluşu nedeniyle genel norm özel norm çatışmasında özel normun uygulama alanı bulacağı, ilk derece mahkemesi kararında belirtilen Yargıtay 17.
 Hukuk Dairesi kararlarına ilaveten aynı dairenin 2018/3955 Esas, 2020/321 Karar sayılı kararı ile 2019/6262 Esas, 2020/7041 Karar sayılı kararlarının da aynı yönde olduğu karşısında yazılı gerekçelerle davanın reddine karar verilmiş olmasında usul ve yasaya aykırı bir yön bulunmamaktadır.Bu durumda yapılan yargılamaya, toplanan delillere, dosya içeriğine, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve yazılı şekilde karar verilmiş olması doğru olduğuna göre; yerinde olmayan istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
 KARAR: Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi hükmü uyarınca davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2020/4443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621037900)
 
 Cismani zarara dayalı tazminat davalarında, aktüerya alanında uzman bilirkişiden alınacak raporda, eğer davacı davadan önce bir ödeme almış iseler, sigorta şirketi yapılan ödemeyi iş göremezlik tazminatı hesabı yapılmadan önce alan davacı, hesap tarihine kadar geçen süre nedeni ile aldığı paranın yasal faizi kadar kazanım elde etmiş olacağından, zarar ve yararın denkleştirilmesi ilkesi gereğince, davacıya yapılan sigorta ödemesinin, ödeme günü ile iş göremezlik tazminatının hesaplandığı güne kadar geçen süredeki işlemiş yasal faizi de hesaplanarak, ödeme tutarı ile birlikte hesaplanan iş göremezlik zararından indirilmesi ve 2918 sayılı KTK'nın 111.maddesindeki şartların bu çercevede değerlendirilmesi gereklidir.
 
@@ -132,6 +148,8 @@ Cismani zarara dayalı tazminat davalarında, aktüerya alanında uzman bilirki�
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı ... AŞ (eski ünvan ...AŞ) vekilinin istinaf başvurusunun KABULÜ ile, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2020/3983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618471100)
 
 Dava, trafik kazası sonucunda meydana gelen yaralanmaya bağlı olarak açılmış maddi ve manevi tazminat isteğine ilişkindir.
 
@@ -147,6 +165,8 @@ Hal böyle olunca yukarıda iki ayrı bent halinde yazılı bulunan hususlardaki
 HÜKÜM: Gerekçe uyarınca; 1-Davacılar vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 2. Asliye Ticaret Mahkemesi'nin 03/04/2018 tarih ve 2015/1147 E. - 2018/386 K. sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2020/3371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593199000)
 
 13/09/2010 tarihli trafik kazasında araçta yolcu olarak bulunan davacının yaralanmasına neden olan ... plakalı aracın kaza tarihini kapsayan ZMSS poliçesinin bulunmadığı, oluşan kazada araç sürücüsünün %100 kusurlu olduğu, davadan önce davalı kurum tarafından davacıya 23/11/2011 tarihli makbuz ve ibraname ile 7.900 TL ödeme yapıldığı ve bu tarihte davalının temerrüde düşürüldüğü, davalı tarafça yapılan ödeme sonrası bilirkişi raporunda davacının talep edebileceği tazminat bedelinin 10.687,04 TL hesaplandığı, bu durumda davacının oluşan kaza nedeniyle uğradığı maddi tazminat tutarı 10.687,04 TL'nin davalı kurumdan temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilinin gerektiği; bilirkişi raporunda belirlenen-tespit edilen maddi tazminat bedelini aşan davacı isteminin yerinde olmadığı, diğer yandan davanın zamanaşımı süresi içinde açıldığı anlaşıldığından davanın kısmen kabulüne ilişkin aşağıdaki kararı vermek gerekmiştir.
 “ gerekçesiyle “davanın kısmen kabulü ile 10.687,04 TL maddi tazminatın temerrüt tarihi olan 23/11/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınıp davacıya ödenmesine, davacının fazlaya ilişkin isteminin reddine” karar verilmiştir. İlk derece mahkemesince verilen karar aleyhine davalı ... vekili tarafından “ dava dilekçesinde açıkça sakatlık tazminatı talep edilmesine rağmen mahkemece geçici iş göremezlik tazminatı verilmesinin taleple bağlılık ilkesine aykırılık oluşturduğu, davacının ev hanımı olduğunun ve bilirkişi raporuna yönelik itirazlarının değerlendirilmediği,davacının yolcu olduğu aracın kamyonet olup yolcu taşımaya elverişli bulunmadığı,sürücünün ehliyetsiz olması nedeniyle davacının mütefarik kusurlu olduğunun tartışılmaz olduğu halde gerekli indirimin yapılmadığı, olayda hasar taşımasının varlğının da gözetilmediği” nedenleri ile süresi çinde istinaf kanun yoluna başvurulmuştur. Dava; araçta yolcu olarak bulunan davacının trafik kazası nedeniyle uğradığı zararın davalı ... Hesabından tazmini istemine ilişkindir.

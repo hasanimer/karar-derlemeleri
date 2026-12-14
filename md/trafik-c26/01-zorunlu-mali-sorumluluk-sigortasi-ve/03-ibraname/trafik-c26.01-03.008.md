@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2009/4270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869502100)
+
 Davacılar vekili, dava dilekçesinde, müvekkillerinin murisi olan oğulları ....'ın sevk ve idaresindeki araca, davalıların sörücüsü ve trafik sigortacısı olduğu aracın çarparak ölümüne neden olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.500-YTL maddi, herbir davacı için 4.000'er YTL olmak üzere 8.000-YTL manevi tazminatın, olay tarihinden işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiştir.
 
 Davalı ... Sigorta A.Ş. vekili, davacılar mürisinin olayda %65 oranında kusurlu olduğunu, davacılara ödeme yapıldığını ve müvekkili şirketin ibra edildiğini, davanın reddini savunmuştur.
@@ -37,6 +39,8 @@ Davacılar 18.08.2004 tarihinde sigorta şirketinden toplam 4.318-TL almakla, da
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/1052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869774200)
 
 Davacı ... ile davalılar ... AŞ. arasında görülen davada Ankara 3.Asliye Hukuk Mahkemesi’nce verilen 22.11.2007 gün ve 2006/500, 2007/300 sayılı kararı bozan Daire’nin 22.09.2008 gün ve 2008/2169-2008/4203 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
 
@@ -58,6 +62,8 @@ bendinin kaldırılarak, Yerel Mahkeme hükmünün yukarıda açıklanan nedenle
 
 ## Yargıtay 17. HD 2009/1039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869689500)
+
 Davacı vekili, müvekkilinin işleteni olduğu aracın neden olduğu kaza sonucunda hayatını kaybedenlerin yakınlarına müvekkilince ödeme yapıldığını, davalı aracın trafik sigortacısı olması nedeni ile sigorta limiti ile sorumlu olmak üzere ödenen tazminatı müvekkiline ödemekle yükümlü olduğunu ileri sürerek, 6.000,00 YTL’nin davalıdan tahsiline karar verilmesini talep ve dava etmiş, 20.05.2008 tarihli ıslah dilekçesi ile, talebini asıl alacak, yargılama giderleri ve vekalet ücreti toplamı olarak 23.291,43 YTL olarak artırmıştır.
 
 Davalı vekili, rücu isteminin iki yıllık zamanaşımına tabi olup, süresinden sonra dava açıldığını, müvekkili tarafından hak sahiplerine talepleri doğrultusunda ödeme yapıldığını, bu nedenle sorumluluğu kalmadığını savunarak, davanın reddini istemiştir.
@@ -71,6 +77,8 @@ KTK’nun 109/son maddesi ile tazminat yükümlülerinin birbirlerine karşı r�
 SONUÇ:Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868675800)
 
 Davacı vekili dava dilekçesiyle, davalının zorunlu mali sorumluluk sigortacısı olduğu kurtarıcı kamyon, kaza yapan dava dışı aracı gerekli tedbirleri almadan yol kenarından çıkarmak istediği sırada, müvekkilinin desteği ... ’nun, içinde bulunduğu aracın, çekilen araç ile kurtarıcı arasındaki demir halata çarpması sonucu meydana gelen kazada öldüğünü, olayda davalı sürücüsünün tam kusurlu olduğunu belirterek, eş ... için 6.500.00 YTL destekten yoksun kalma tazminatının, olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -88,9 +96,13 @@ Hal böyle olunca; Dosyadaki yazılara, kararın dayandığı delillerle, gerekt
 
 ## Yargıtay 17. HD 2008/1271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870971500)
+
 Osmaneli Asliye Ceza Mahkemesi'nin 2005/216 esas ve 2006/53 esas sayılı dava dosyalarının aslı veya tasdikli suretleri; davalı ... 'ün nüfus kaydı ile davalı ... Sigorta AŞ'nin trafik sigorta poliçesi kapsamında yaptığı ödemenin tarihi gerektiğinde bu sigorta şirketinden sorulup belirlenerek, ödemeye ilişkin varsa ibraname ve ödeme belgesi getirtilmeli, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE 17.3.2008 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2005/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16439100)
 
 Dava, trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 

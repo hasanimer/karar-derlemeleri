@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2023/175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882239100)
+
 Davacı vekili dava dilekçesinde özetle; 07.09.2018 tarihinde, davacının sevk ve idaresindeki ... plakalı motorsiklete, davalıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı aracın çarpması sonucu meydana gelen trafik kazasında davacının ağır şekilde yaralandığını ve malul kaldığını, davalıya 11.01.2019 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek, HMK’nun 107 maddesi gereğince fazlaya ilişkin hakları saklı kalmak üzere 100,00 TL bakıcı gideri, 100,00 TL geçici iş göremezlik, 3.800,00 TL sürekli iş göremezlik tazminatı olmak üzere toplam 4.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 04.09.2020 tarihli dilekçesi ile geçici işgöremezlik tazminatını 23.812,78 TL’ye, bakıcı giderini 947,10 TL’ye yükseltmiştir.
 
 Davalı ... Sigorta A.Ş. savunma yapmamış; bilirkişi raporunun tebliği üzerine bakıcı gideri ile geçici işgöremezlik tazminatından sorumlu olmadıklarını belirterek davanın reddini istemiştir.
@@ -39,6 +41,8 @@ Gerek 07.09.2018 tarihli kaza tespit tutanağı gerekse hükme esas 14.08.2020 t
 Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 4. HD 2023/165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852173100)
 
 İlk Derece Mahkemesince verilen kararda özetle; Somut olayda, davacıların murisinin trafik kazasında vefat etmesinden dolayı maddi manevi tazminat talep edildiğini , tazminatın şartlarının oluşup oluşmadığı ancak yargılama ile açıklığa kavuşacağından, ortada vadesi gelmiş muaccel bir para alacağından bahsedilemeyeceğini , buna göre İİK'nun 257. maddesinde düzenlenen ihtiyati haciz şartları oluşmadığından davacılar vekilinin bu yöndeki talebinin reddine karar verildiği gerekçesi ile 6100 sayılı HMK'nın 389/1 ve 390/3 maddesi ve İİK'nun 257. maddesi gereğince davacılar vekilinin ihtiyati haciz talebinin reddine karar verilmiştir.
 
@@ -76,6 +80,8 @@ Dosya kapsamına göre, davalıya trafik sigortalı olduğu iddia edilen araç 0
 
 ## İstanbul BAM 9. HD 2023/135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866294100)
+
 Dosya kapsamından 16/03/2013 tarihinde davalı ... Sigorta Şirketi'ne ZMSS poliçesi ile sigortalı, davalı ...'in işleteni olduğu, davalı sürücü ...'nın sevk ve yönetimindeki ... plakalı otomobil ile davacının kullandığı ... plakalı motosikletin çarpışması ile meydana gelen trafik kazasında davacının yaralandığı ve bu yaralanması nedeni maddi ile manevi tazminat talep ettiği anlaşılmıştır. Aynı olay nedeniyle ceza yargılaması aşamasında alınan kusur raporu, mahkemece alınan kusur raporu ve İş Mahkemesi'nden alınan kusur raporu arasında kusur oranları bakımından çelişki ortaya çıktığından İlk Derece Mahkemesince İTÜ Trafik Kürsüsü'nden seçilen üç kişilik bilirkişi heyetinden çelişkiyi gidermek amacı ile kusur raporu aldırılması ile alınan İTÜ kusur raporunun olayın oluşuna uygun düşmesi ve çelişkiyi gidermesi nedeniyle hükme esas alınmasında isabetsizlik bulunmamaktadır. Zarar gören davacı, KTK'nın 85 ve 91. maddelerindeki düzenlemeler ile TBK'nın 61, 162 ve 163 maddeleri gereğince müteselsil sorumluların hepsine karşı dava açabileceği gibi bunlardan sadece birine karşı da tazminat davası açabilir.
 Davalı ... zarara sebebiyet veren ... plakalı aracın işleteni olduğuna göre işleten olarak kaza anında bu aracı kullanan sürücünün kusurundan dolayı doğan zarardan davacıya karşı müteselsilen sorumludur. Aracın bir başkası tarafından işletilmesi ya da trafik sigortası bulunması da bu sorumluluğu kaldırmayacaktır. Bu nedenle Mahkemece davalı ... yönünden davanın kabulüne karar verilmesinde bir isabetsizlik yoktur. Yargıtay'ın yerleşmiş içtihatlarına göre, desteğin ölüm tarihindeki gelir durumunun ve malul olan davacının kaza tarihi itibariyle gelir durumunun davacı tarafça kanıtlanması gerekir. Bunun kanıtlanmaması halinde ise maddi destek tazminatının hesabında asgari ücretin esas alınacağı kabul edilmektedir. Somut uyuşmazlıkta; davacı tarafça ücret bordroları sunulmuş ise de kaza tarihine ait değildir. Davacının kaza tarihinden sonra 2019 yılında yaptığı yurt dışı çalışmaları ile elde ettiği gelir tazminat hesabında esas alınamaz.
 
@@ -87,6 +93,8 @@ Somut olayda; davacı vekilinin delil listesi ekinde bulunan ihtarname üzerinde
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekili ile davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878139700)
 
 Davalı ...
 
@@ -115,6 +123,8 @@ Davacı vekili ve davalılar vekillerinin İzmir 4. Asliye Ticaret Mahkemesi'nin
 
 ## Ankara BAM 35. HD 2023/130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869701800)
+
 Davacı vekili dava dilekçesinde; 30.09.2016 tarihinde davacının sevk ve idaresindeki motorsiklet ile davalı ... tarafından ZMMS ile sigortalı olan aracın karıştığı kazada, davacının yaralandığını, geçici ve kalıcı iş göremez hale geldiğini belirterek geçici ve kalıcı iş göremezlik tazminatı olarak şimdilik 2.000,00 TL'nin kaza tarihinden itibaren değişen oranlarda avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -138,6 +148,8 @@ Dosya kapsamındaki bilgi ve belgeler ile usulüne uygun ve denetime elverişli 
 
 ## İstanbul BAM 8. HD 2023/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861731300)
+
 Dava, trafik kazasından kaynaklanan geçici ve kalıcı iş göremezlik tazminatı ile bakıcı gideri istemine ilişkindir.
 
 Somut olayda, kaza tespit tutanağında, pat pat sürücü ...'in 'şerit tecavüzü' nedeniyle asli ve tam kusurlu olduğu belirtilmiş, dosya kapsamında alınan 30.07.2018 tarihli ATK raporunda ise, sürücü ...'in minibüs ile seyri sırasında karşı yönden gelip şeridine giren pat pat aracını görünce sağa manevra yapması gerekirken karşı yön bölümüne manevra yapması nedeniyle %25 oranında, sürücü ...'in şerit tecavüzü yapıp ardından panikleyerek kendi yön bölümü olan sağ şeride geçmek istemesi nedeniyle %75 kusurlu olduğu açıklanmıştır.Davalı vekilince, ATK raporuna itiraz edilmiş olup, kaza tespit tutanağı ile ATK raporu arasındaki çelişki giderilmeden karar verilmesi doğru görülmemiştir.Bu itibarla yerel mahkemece yapılacak iş, İTÜ'de veya Karayolları Genel Müdürlüğü'nde görevli trafik (kusur) konusunda uzman 3 kişilik bilirkişi heyetinden, kaza tespit tutanağı, krokisi ve ATK raporu ve diğer belgeler irdelenmek suretiyle tarafların kusur durumlarının belirlenmesi ve kaza tespit tutanağı ile ATK arasındaki kusur konusunda çelişkinin giderilmesi için açıklayıcı, ayrıntılı, taraf ve yargı denetimine açık rapor aldırılması, tarafların iddia ve savunmaları, itirazları göz önüne alınarak, işin
@@ -148,6 +160,8 @@ esası ile ilgili deliller toplanıp sonucuna göre bir karar verilmesinden ibar
 K A R AR/ Gerekçe uyarınca,1/Davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Bursa BAM 13. HD 2023/86 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878320500)
 
 Davacı vekili dilekçesinde, 15/03/2016 tarihinde... Çelik Kon. Mak, İnş.
 
@@ -177,6 +191,8 @@ Diğer yetki kuralı ise: haksız fiile ilişkin 6100 Sayılı HMK'nun 16.maddes
 
 ## Bursa BAM 13. HD 2023/83 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878306000)
+
 Davacı vekili dilekçesinde, 20/07/2017 günü meydana gelen trafik kazasında ... plakalı aracın maliki ve sürücüsü ...'ın Beşyol kavşağından Demirtaş istikametine giderken Yeni Yalova Yolu caddesi Okul sokaktaki lambalı kavşakta araçlara kırmızı ışık, yayalara yeşil ışık yanarken kurallara uygun şekilde karşıya geçmeye çalışan müvekkiline çarparak yaralanmasına neden olduğu, davalının kazada asli kusurlu olduğu, müvekkilin geçirdiği kaza sonrasında tedavi masraflarını kendisinin karşıladığını, davalıların hiçbir şekilde yardımcı olmadıklarını, özel güvenlik görevlisi olarak çalışan müvekkilin geçirdiği bu kaza nedeniyle tedavi sürecinde işe gidemediği, hem maaşından hem de fazla mesai ücreti gelirinden mahrum kaldığını, psikolojik olarak da sorunlar yaşadığı, kazaya sebebiyet veren ... plakalı aracın Sompo Japan Sigorta A.Ş tarafından sigortalandığını, 6100 sayılı yasanın 107.
 
 …
@@ -196,6 +212,8 @@ Bursa Cumhuriyet Başsavcılığı 2016/76184 Sor. Numaralı dosyada alınan 20/
 Davalılar vekillerinin istinaf talebinin KABULÜ ile Bursa 1. Asliye Ticaret Mahkemesi'nin 11/03/2021 tarih, 2019/497-2021/233 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2023/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860821300)
 
 Diğer taraftan; ...'na başvurulabilecek halleri düzenleyen 5684 sayılı Sigortacılık Kanunu'nun 14/2-b maddesi ve ... Yönetmeliği'nin 9/1-b maddesi gereği, ...'nın sorumluluğu için, zorunlu mali sorumluluk sigortası yaptırma zorunluluğu bulunduğu halde bu sigortası yapılmamış olan bir aracın 3. kişinin zararına sebep olması gerekmektedir. Zorunlu olan trafik sigortasının yaptırılması bakımından da her şeyden önce, sigortası yapılacak aracın kanun kapsamında kalan tescilli bir araç olması gereklidir. Bu açıklamalardan sonra somut olaya dönüldüğünde, talep konusu olayla ilgili olarak düzenlenen kaza tespit tutanağında, kazaya ... isimli şahsın sevk ve idaresinde bulunan ... trafikten çekme plakalı hurda yüklü kamyonun sebebiyet verdiği şeklinde tespit yapıldığı, dava dilekçesinde ise kazaya neden olan aracın plakasının ... olabileceğinin bildirildiği, mahkemece zarara neden olan aracın ... plaka sayılı araç olduğu savı ile bu aracın tescil bilgilerinin temini için yazılan yazı üzerine Konya İl Emniyet Müdürlüğünce bahse konu plaka grubunda bugüne kadar herhangi bir araç kaydının bulunmadığının açıklandığı görülmüştür.
 UYAP aracılığıyla dairemizce yapılan sorgulama neticesinde temin edilen araç takyidat bilgisinde, kaza tespit tutanağında plaka nosu bildirilen ... plaka sayılı 1992 Model ... tipi kamyonun ... isimli şahsın adına kayıtlı olduğu ve aracın 08/02/2013 tarihinde (kazadan önce) trafikten çekilmiş bulunduğunun bildirildiği görülmüştür. Bu durumda mahkemece kaza tespit tutanağındaki bilgilerden hareketle, kazaya neden olan aracın ... plakalı araç olabileceği gözetilerek bu aracın kaza tarihinde kim veya kimler adına kayıtlı olduğu kaza tarihini kapsar şekilde ZMM Sigorta Poliçesi bulunup bulunmadığı, araçla ilgili olarak trafikten çekme belgesi varsa temin edilmeden ve daha da önemlisi trafikten çekilme nedeninin ne olduğu araştırılıp belirlenmeden, ve aracın kullanılamaz (hurda) hale gelmesinden kaynaklanan durum nedeniyle trafikten çekilmesi söz konusu ise hurda belgeli bir aracın yeniden trafiğe tescil edilemeyeceği hususu gözetilmeden davalı ...nın sorumluluğu yoluna gidilmesi isabetsiz olmuştur. (Bkn. Yargıtay 4.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2025/635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140559300)
+
 Davacılar vekili dava dilekçesinde; 26.06.2007 tarihinde meydana gelen trafik kazası neticesinde müvekkillerden ...'ın eşi, ... ve ...'ın babası olan 1960 doğumlu ...'ın sürücü konumunda bulunduğu sigortası bulunmayan ... plakalı aracın yapmış olduğu kazada vefat ettiğini, arabuluculuk görüşmelerinden de sonuç alınamadığını, davalı ... Yönetmeliğinin 9. maddesi gereğince 60.000,00 TL teminat sağladığını belirterek, fazlaya ait hakları ve manevi tazminat alacakları saklı kalmak kaydıyla müvekkilleri için 12.000,00-TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -51,6 +53,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. ma
 
 ## İstanbul BAM 9. HD 2025/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135805600)
+
 KTK m.85/(3)’te aranan “araçtaki bozukluğun (arızanın) kazaya sebep olması” durumunun gerçekleşmesi ve “dava konusu olayın aracın işletilmesi sırasında meydana gelmesi” nedenlerinden dolayı, sigortacılık mevzuatı ve tekniği yönünden destekten yoksun kalma tazminatı talebinin dava konusu trafik sigortası poliçesi kapsamında kaldığı,'' tespit edilmiş olduğundan davanın kabulüne karar verilmiş ise de varılan sonuç dosya kapsamına uygun değildir.Kaza tarihinde yürürlükte bulunan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (Trafik Sigortası) Genel Şartları"Teminat Dışında Kalan Haller" başlıklı A.3.a maddesinde; İşletilme halinde olmayan araçların sebep olacağı zararlar teminat dışı hal olarak belirtilmiştir.Somut uyuşmazlıkta; Davacıların murisi ...'nin sahibi ve sürücüsü olduğu ... plakalı aracı ile uzun yol yaptığı 20.01.2011 tarihinde ... Lokantasının bahçesine kamyonunu gece saatlerinde park edip ısıtıcıyı açıp uyuduğu ve uyku sırasında ısıtıcının sebep olduğu karbonmonoksit zehirlenmesi sonucu vefat etmiştir. Mahkemece alınan 19/04/2023 tarihli heyet bilirkişi raporunda da;
 "... tarafından standart olarak araca teçhiz edilen Isıtma Sistemi (Webasto) ısıtıcının aracın motorundan bağımsız olarak mazotla çalışan kendine ait bir sistemi olduğu, kamyonun ana motorunun değil anılan ... ısıtma sisteminin içindeki motorun çalıştığı anlaşılmıştır. ..., motoru çalıştırmaya gerek kalmadan yakıtı ısıtmak üzerine düzenlenmiştir. ... yakıt hattı ve elektrik şebekesine bağlı olarak, motorun yanına monte edilir.
 
@@ -62,6 +66,8 @@ Temel çalışma sistemindeki farkı; aracın motorundan bağımsız olarak çal
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:A- Davalı ... Sigorta A.Ş. vekilinin davacılar ..., ..., ... yönünden istinaf başvurusunun HMK'nın 352/1-b maddesi gereğince reddine,Davalı ... Sigorta A.Ş. vekilinin davacılar ... ve ... yönünden istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125378500)
 
 Davacı vekili, 13.09.2021 tarihli dilekçesi ile dava değerini 45.000,00 TL'ye artırarak, bu tutarın 9.000,00 TL'lik kısmının davalı ... Sigorta A.Ş.'den, 36.000,00 TL'lik kısmının ise ... Sigorta A.Ş.'den tahsiline karar verilmesini talep etmiştir.
 
@@ -83,6 +89,8 @@ Davacı vekili ve davalı ... Sigorta A.Ş. vekilinin istinaf başvurularının 
 
 ## İstanbul BAM 9. HD 2025/344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127118900)
+
 Sigortası Genel Şartlarında 01.06.2015'de yapılan değişiklik ile B bölümünün 4. maddesine eklenen f bendi ile olay yerini terk etmenin tek başına müstakil bir rücu sebebi olarak düzenlendiğini, kaza sonrası sigortalı araç sürücüsünün makul bir gerekçe yokken kaza mahallinden kaçtığını, sürücünün kimliği, ehliyet durumu, alkol ve uyuşturucu etkisinde olup almadığı hususunda denetime imkan verecek şartların ortadan kalktığını, ZMMS akdinin şartlarını, taraflar arasındaki akdin esaslı unsurlarını ihlal ettiğini, can güvenliği sebebiyle olay yerinden ayrılmak zorunda kalmış olsa dahi en kısa sürede ilgili kolluk birimine başvurması gerekirken bunu yapmadığını, kazadan 4 gün sonra kolluk birimlerine başvurduğunu, kazanın oluş biçimi ve meydana geldiği saat gözetildiğinde haklı sebeple olay yerini terkin ötesine geçen bir durum bulunduğunu ve sürücünün kaza anında alkollü olmadığını ispat yükünün, davacı sigortalıya geçtiğini, kabulün zorunlu olduğunu belirterek istinaf yasa yoluna başvurmuştur.Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin rücuen tazmini istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre
 kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Taraflar arasında 12/06/2016-2017 başlangıç ve bitiş tarihli ZMMS poliçesi düzenlenmiştir. Poliçe içeriğinde ZMMS genel şartlarının uygulanacağı belirtilmiştir. Bu halde dava konusu uyuşmazlıkta poliçe tarihinde yürürlükte bulunan ve 01/06/2015 tarihinde yürürlüğe giren ZMMS Genel Şartlarına göre değerlendirme yapılması gerekmektedir.01/06/2015 tarihinde yürürlüğe giren Zorunlu Mali Sorumluluk Sigortası Genel Şartlarında zarar görenlerin haklarının saklı tutulması ve sigortacının sigortalıya rücu hakkının düzenlendiği B.4. maddesi f bendinde bedeni hasara neden olan trafik kazalarında sigortalının veya eylemlerinden sorumlu olduğu kişilerin, tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma gibi zorunlu haller hariç olmak üzere, olay yerini terk etmesinin rücu sebebi olduğu düzenlenmiştir.
 
@@ -92,6 +100,8 @@ Yukarıda değinilen Yargıtay içtihatları ışığında somut olay değerlend
 KARAR:Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126635800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, her ne kadar davacı tarafça davalı şirket sürücüsünün alkollü olması sebebi ile kazaya sebebiyet verdiği belirtilerek dava dışı şahıslara ödenen hasar bedeli ve tazminatın ödenmesi talebinde bulunulmuş ise de, davalı şirkete ait aracın karıştığı kazanın münhasıran sürücünün alkollü araç kullanması sebebi ile meydana geldiğinin davacı tarafça ispatlanamadığı ve sadece sürücünün alkollü olması üçüncü şahıslara ödenen hasar bedeli ve tazminatların sigortalıya rücu için yeterli olmaması gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -109,6 +119,8 @@ Eldeki dosyada mahkemece dosyanın trafik bilirkişisine tevdi edilerek 09.03.20
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2025/209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128276400)
 
 Dava, kasko sigorta poliçesinden kaynaklanan hasar tazminatının tahsili istemine ilişkindir.
 
@@ -159,6 +171,8 @@ Somut olayda davacıların desteğinin tek taraflı yaptığı trafik kazasını
 İncelenen kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b,1.maddesi gereğince ESASTAN REDDİNE.
 
 ## İstanbul BAM 40. HD 2025/138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129756400)
 
 Dolayısıyla, davalı sigortalı, sigorta poliçesinin ve sigorta genel şartlarının kendisine yüklediği sorumlulukları yerine getirmekle yükümlüdür.Şöyle ki, ZMSS'de sigortacının rücu hakkı, 2918 sayılı Karayolları Trafik Kanunu'nun (KTK) 95. maddesinin 2. fıkrası ile KMAZMSSGŞ'de düzenlemeye tabi tutulmuştur.
 Bu tür davalarda sigortacı KTK'nin 95. maddesinin 2. fıkrası gereğince tazminat yükümlülüğünün azaltılması veya kaldırılmasına ilişkin halleri üçüncü kişilere karşı ileri süremeyeceğinden zarar görene ödeme yaptıktan sonra sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre kendi sigorta ettirenine rücu edebilir.Poliçenin akdedildiği tarihte yürürlükte bulunan KMAZMSSGŞ'nin, "Zarar Görenlerin Haklarının Saklı Tutulması ve Sigortacının İşletene Rücu Hakkı" başlıklı B.4. maddesinin 3. fıkrasının "f" bendi uyarınca; ödemede bulunan sigortacı bedeni hasara neden olan trafik kazalarında sigortalının veya eylemlerinden sorumlu olduğu kişilerin, tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma gibi zorunlu haller hariç olmak üzere, olay yerini terk etmesi veya kaza tutanağı, alkol raporu vb. kazanın oluş koşullarına ilişkin gereken belgelerin düzenlenmesi yükümlülüğüne aykırı davranması halinde,kazaya sebebiyet veren sigortalıya rücu edebilir.

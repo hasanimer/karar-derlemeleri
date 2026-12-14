@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/1261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066422600)
+
 Mahkemece, "...Bilirkişi tarafından hazırlanan raporda, davacı aracında meydana gelen hasar miktarının orjinal parçalara göre hesaplandığı ve yine davacı aracında meydana gelen değer kaybının piyasa şartlarına göre değerlendirilerek gerçek değer kaybı miktarının belirlendiği, hasar dosyası içerisinde yer alan eksper raporu ile bilirkişi raporundaki tespit ve değerlendirmelerin birbiri ile uyumlu olduğu, bilirkişi tarafından orjinal parçalara göre belirlenen hasar bedeli ile piyasa şartlarına göre belirlenen değer kaybının usul ve yasaya uygun olduğu sonuç ve kanaatine varıldığı, davacı vekilinin eksper raporu ücretine ilişkin olarak 24/11/2020 tarih ve 236,00-TL bedelli fatura ile 27/11/2020 tarihli 350,00-TL bedelli faturaları sunduğu, aracın değer kaybı ile hasar miktarının aynı eksper raporunda değerlendirilebilecek olması nedeniyle, sunulan faturalardan ilk tarihli olan 24/11/2020 tarihli 236,00-TL bedelli faturanın yargılama gideri olarak kabul edilip, ikinci faturanın yargılama giderlerine dahil edilmediği, dosya içerisinde yer alan hasar dosyası, tramer kaydı ve hasara ilişkin diğer bilgi ve belgelere göre hesaplanan değer kaybı ve kazanç kaybı miktarı tarafların kusur
 oranına göre hesaplanmış olup denetime elverişli ve dosya kapsamı ile uyumlu bilirkişi raporu mahkemece de benimsenmekle, sonuç olarak; DAVANIN KABULÜ İLE, 7.718,75- TL hasar bedeli, 10.000,00 TL değer kaybı olmak üzere TOPLAM 17.718,75-TL' nin davalıdan alınarak davacıya verilmesine....." şeklinde karar verilmiştir.
 
@@ -66,6 +68,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca ESA
 
 ## Ankara BAM 21. HD 2024/948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075202600)
+
 Davalı vekili cevap dilekçesinde özetle; Hasar gören ... plakalı aracın müvekkili şirket nezdinde örneği ekte sunulan poliçe ile sigortalı olduğunu, davacının davayı Ankara Asliye Ticaret Mahkemesinde açtığını, davaya bakmaya müvekkil şirketin yargı çevresinde bulunduğu İstanbul Anadolu Ticaret Mahkemelerinin yetkili olduğunu, bu sebeple davanın yetkisizlikten reddi gerektiğini, Davacı tarafın dava ile ilgili delillerini müvekkil şirkete tebliğ etmesi gerektiğini, müvekkil şirket nezdinde sigortalı aracın rent a car olarak kullanıldığının tespit edildiğini, davacının müvekkil şirkete başvurusu üzerine şirket nezdinde 611777-0 numaralı hasar dosyası açıldığını, ekspertiz çalışması ile araştırma yapıldığını, hasar dosyasına sunulan belgelerin incelendiğini, araç sahibi firma yetkililerinin araçları almış oldukları ihale gereği yapılacak işlerin ifası için araçları kendi personellerinin kullandığını belirttikleri, ancak ...
 
 …
@@ -79,6 +83,8 @@ Bankası AŞ'nin hizmetine tahsis edildiği, aracın tüm vergi, sigortaları il
 
 ## İstanbul BAM 40. HD 2024/934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041072600)
+
 HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, kasko sigortacısı davacının, dava dışı sigortalısına yaptığı araç hasar tazminatı ödemesinin, zarar sorumlusunun trafik sigortacısından rücuen tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir. Davaya dayanak İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasının incelenmesinde; davacı tarafından davalı sigorta şirketine aleyhine 32.398,06 TL asıl alacak, 103,85 TL işlemiş faiz olmak üzere toplam 32.501,91 TL alacak üzerinden 20/11/2018 tarihinde ilamsız icra takibi başlatıldığı, davalı vekilinin itirazı üzerine takibin durdurulmasına karar verildiğini, eldeki davanın yasal süresi içerisinde açıldığı anlaşılmıştır. İlk derece mahkemesince alınan 22/11/2019 tarihli bilirkişi raporunda; ... plakalı aracın sürücüsü ...'nın %50 oranında, ... plakalı araç sürücüsü ...'nun %50 oranında kusurlu oldukları, ... plakalı kamyonetin sürücüsü ...'ın kusursuz olduğu, ... plakalı ... marka aracın hasarının %18 KDV dahil 64.796,14 TL olduğu belirlinmiştir.
 
 …
@@ -86,6 +92,8 @@ HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin 
 KARAR:Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İzmir BAM 11. HD 2024/809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017399600)
 
 Olay nedeniyle davacı yana ait fabrikanın alüminyum kablo hattına zarar veren ... plakalı aracın ... numaralı poliçe ile 15/05/2018-2019 dönemine ilişkin olarak ... Sigorta şirketine zorunlu mali mesuliyet sigortası ile sigortalı olduğu ve 19/05/2018 tarihinde meydana gelen kazanın teminat süresi içinde olduğu, KTK m.85/1, m.91 ve KZMSS Genel Şartları gereği davalı sigorta şirketinin sorumluluğunun, teminat limiti, kusur miktarı ve gerçek zarar ile sınırlı olmak üzere işleten/ sigortalı ile eşdeğer olduğu, dolayısıyla davacı yanın alüminyum kablolarında oluşan zararların teminat içinde kaldığı, zarar tarihi 2018 tarihi itibariyle verilen sigorta teminat limitinin 36.000,00 TL'sı olduğu, dosyada mevcut ... Ltd.
 Şti.tarafından düzenlenen 15.03.2020 tarihli ekspertiz raporunda, toplam hasar bedelinin 13.188,00 TL olarak hesaplandığı, dosyada alınan elektrik mühendisi ve aktüerya bilirkişisinden oluşan bilirkişi heyeti tarafından tanzim edilen 02.04.2021 tarihli bilirkişi raporunda, davacının mülkiyetindeki elektrik hattında KDV dahil ve sovtaj bedelinin düşümü ile meydana gelen hasar miktarının 14.509,84 TL olarak belirtildiği, eksper tarafından düzenlenen hasar hesaplamasında yer alan bedellerin olay tarihindeki piyasa rayiçlerine uygun olmakla birlikte raporlar arasındaki farkın ekspertiz raporunda malzeme ve işçilik bedellerine KDV eklenmemesinden kaynaklandığının anlaşıldığı, bu nedenle hükme esas alınan bilirkişi raporunda hasarlı tüm kalemlerin tek tek gösterilmek sureti ile KDV dahil, sovtaj düşülmüş olarak hesaplanan tutarın yerinde bulunduğu, öte yandan Yargıtay'ın yerleşmiş kararlarında belirtildiği üzere davalı sigorta şirketi ile anlaşmalı ya da yetkili servisleri arasında yapılan anlaşmalara göre iskonto uygulanması davacıyı bağlamayacak olup, davalı taraf iskonto indirimi yapılmadan davacının gerçek zararından sorumludur.
@@ -96,6 +104,8 @@ Bu nedenle davalı vekilinin aksi yöndeki istinaf nedenleri yerinde görülmemi
 Davalı vekilinin istinaf başvurusunun kısmen KABULÜ ile, Karşıyaka Asliye Ticaret Mahkemesinin 28.05.2021 tarih 2020/318 E. - 2021/296 K. sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2024/682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025747000)
 
 Dava; trafik kazası neticesinde yabancı plakalı araçta meydana gelen hasara dayanarak açılmış maddi tazminat isteğine ilişkindir.
 
@@ -109,6 +119,8 @@ Kaldı ki davacı tarafça aracın Almanya' da tamir ettirildiğini gösterir bi
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-Davalı sigorta şirketi vekili ile diğer davalılar vekili Av. ... tarafından yapılan istinaf başvurularının yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 17/11/2020 tarih ve 2017/1318 Esas 2020/736 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034291400)
 
 Davacı vekili dava dilekçesinde; 15/08/2020 tarihinde davacı şirkete ait damperli kamyon ile dava dışı ... A.Ş.'ye ait trans mikser arasında maddi hasarlı kaza meydana geldiğini, kaza nedeniyle ... A.Ş.'ye ait araçta oluşan hasar bedelinin davacı şirket tarafından ...
 
@@ -132,6 +144,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1.
 
 ## Ankara BAM 35. HD 2024/632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030795100)
+
 Davacı vekili dava dilekçesinde; 20.08.2017 tarihinde davalı ...'ın maliki olduğu davalı ... Sigorta A.Ş. nezdinde trafik sigorta poliçesiyle sigortalı, davalı ...'in sevk ve idaresindeki aracın, davacı idaresindeki yabancı plakalı araca çarparak davacı aracının savrulup sol şeritte bulunan dava dışı ... Sigorta A.Ş. nezdinde trafik sigorta poliçesiyle sigortalı ... plakalı araca çarpmasına neden olduğu kazada davacıya ait aracın ağır hasara uğrayarak pert-total duruma geldiğini, araçta değer kaybı meydana geldiğini belirterek, fazlaya dair hakları saklı kalmak kaydıyla (davalı sigorta şirketi yönünden 33.000,00 TL sigorta limitini aşmamak üzere temerrüt tarihinden yargılama giderleri vs. ile birlikte) 150.000,00 TL tazminatın davalılardan tahsilini talep etmiştir.
 
 Davalılar ... ve ... vekili cevap dilekçesinde; davanın reddine karar verilmesini istemiştir.
@@ -148,6 +162,8 @@ Sigorta A.Ş.’ye trafik sigorta poliçesiyle sigortalı davalı ... adına kay
 davalıların müştereken ve müteselsilen sorumlu olacakları, araç için düzenlenmiş olan hasar giderim eksper raporu için 817,11 Euro ödemenin yapılmış olduğu belirtilmiş olmakla beraber eksper raporundaki ücretin çok abartılı olduğu, Almanya şartlarında dava konusu araç hasarı için ekspertiz ücreti bedelinin KDV dahil 500,00 Euro olarak makul olacağı, araç için düzenlenmiş olan hasar giderim belgesinin Türkçe'ye çevirisi için 1.400,00 TL çeviri ücretlendirmesinin yapılmış olunduğunun belirtildiği, mahkemece anılan delillerin değerlendirilmesiyle yazılı şekilde karar verildiği anlaşılmıştır.
 
 ## Sakarya BAM 7. HD 2024/605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019569500)
 
 Davalı vekili cevap dilekçesinde özetle; Yetkili mahkemenin İstanbul Anadolu Mahkemeleri olduğunu, iş bu sebeple yetkisizlik kararı verilerek davanın usulden reddini talep ettiklerini, davacı tarafından HMK hükümlerine aykırı olarak sunulan dava dilekçesindeki açıklamaları kabul etmediklerini, davacı tarafından sunulacak olan yeni delil listesine ilişkin beyan ve itirazda bulunma hakkını saklı tutarak delil olarak sunulan belgeleri kabul etmediklerini, davacı tarafça dava dilekçesi ekinde gösterilen delillerin taraflarına tebliğ edilmemiş olmakla anılan delillerin taraflarına tebliğini talep ettiklerini, ...
 
@@ -167,6 +183,8 @@ belgesi kayıt ve belgeleri ile davalı ...'in sürücü belgesi fotokopisinin i
 dolayısıyla kaza nedeniyle davacıya ait ... plakalı çekicide 150.072,00 TL hasarın, ... plakalı dorsede 20.000,00 TL+%18 KDV dahil 23.600,00 TL hasarın oluştuğu anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2024/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033378600)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacı tarafın dava dilekçesindeki iddialarını kabul etmediklerini, davacı tarafın dava dilekçesindeki beyanlarının tamamı gerçek dışı olup haksız ve hukuki dayanaktan yoksun olduğunu, öncelikle kaza yapan müvekkilinin olmadığını, kazayı yapan kişinin müvekkilimin aracı kiralayan üçüncü şahıs ... olduğunu, müvekkilim rent a car işi ile uğraştığını, bu kapsamda müvekkili tarafından kazaya karışan araç ekte sunmuş kira sözleşmesinden de anlaşılacağı üzere üçüncü şahıs ...'a kiraya verildiğini ve bu kapsamda söz konusu aracın kiralandığı Emniyet Genel müdürlüğüne bildirildiğini, Emniyet Genel Müdürlüğü tarafından bu kayıtlar istenildiğinde müvekkilimin kaza anında aracı kullanmadığı görüleceğini, bu nedenlerle davanın reddini istemiştir.
 

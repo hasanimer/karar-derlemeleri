@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2024/2270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103358900)
+
 DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
 
 …
@@ -34,6 +36,8 @@ Somut olayda, taraflar arasında imzalanan 11/10/2018 tarihli taşıma sözleşm
 ödedikten sonra taşıma ücretini de geri vereceği, somut olayda, taşıyıcının sorumluluktan kurtulma hallerinin de bulunmadığı, tüm bu nedenlerle, davalının taşıma ücretinden sorumlu olmayacağı, mahkemece davanın reddine karar verilmiş olmasının usul ve yasaya uygun olduğu, davacı vekilinin aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 9. HD 2024/2030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098838400)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -51,6 +55,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekilinin A.Ş.
 
 ## Sakarya BAM 3. HD 2024/1851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084421400)
+
 Davalı Türkiye Sigorta A.Ş. vekili cevap dilekçesinde; dava zamanaşımı süreleri geçtikten çok sonra açılmış olduğundan davanın zamanaşımı nedeniyle reddi gerektiğini, ... plakalı aracın 28.05.2019 - 28.05.2020 tarihleri arasında müvekkili şirkete zorunlu mali sorumluluk(trafik) sigorta poliçesi ile sigortalı olduğunu, davacı tarafın, sigortalının kast ya da kusuru nedeniyle zarara uğradıklarını ve zarar miktarını ispat etmesi gerektiğini, müteveffanın gelirinin resmi belgelerle kanıtlanması aksi takdirde asgari ücret olarak alınması gerektiğini, davacının kaza sebebiyle elde ettiği veya elde etmeyi ihmal ettiği gelir ve tazminatlar var ise, müvekkili şirket aleyhine hükmedilecek olası bir tazminattan mahsup edilmesi gerektiğini, müvekkili şirketin sorumluluğunun Zorunlu Mali Sorumluluk Sigortası Poliçesi ve Trafik Zorunlu Mali Sorumluluk Sigortası genel şartlarında belirlenen sorumluluklar ile sınırlı olacağını, davacının manevi tazminat taleplerinin teminat kapsamında olmadığından davalı yönünden reddi gerektiğini, diğer taraftan davalı şirkete sigortalı bulunan ... plakalı araç sürücünün davaya konu kazanın oluşumunda kusuru bulunmadığından maddi tazminat taleplerinin de reddi
 gerektiğini belirterek davanın usul ve esas yönünden reddine karar verilmesini talep etmiştir.
 
@@ -66,6 +72,8 @@ Dava, trafik kazasından kaynaklı maddi ve manevi tazminat istemine ilişkindir
 Bu çerçevede eldeki davada, kazaya neden olan aracın maliki, sürücüsü ve sigortacısı olan davalıların meydan gelen trafik kazasından kaynaklı maddi, bedeni ve manevi zararlardan müteselsilen sorumlu olduğu kuşkusuzdur. Ne var ki, gerek soruşturma aşamasında ve gerekse yargılama sırasında alınan ve birbirini teyit eden kusur raporlarına göre davacıların desteğinin kazanın oluşumunda tam kusurlu olduğu anlaşılmaktadır. Bu durumda, KTK 86. Maddesinde adı geçenlerin kusursuz sorumluluğunu kaldıran hallerden biri olan sürücü veya işletenin kusursuzluk halinin somut olayda gerçekleştiğinin kabulü gerekir. Bu nedenle, KTK 86 maddesi hükmü çerçevesinde davalıların sorumluluğuna gidilemeyeceğinden davanın reddine ilişkin verilen kararda isabetsizlik bulunmamaktadır. (Yargıtay 17.HD 2020/286 Esas-2021/1570 Karar).
 
 ## İstanbul BAM 43. HD 2024/1802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104407200)
 
 Dava satın alınan otomobilin ayıplı olduğu iddiasıyla TBK 227 maddesi gereği aracın ayıpsız misliyle değiştirilmesi olmadığı takdirde araç bedelinin (kasko bedeli) ödetilmesi veyahut araçtaki değer kaybının tazmini istemine ilişkindir.
 
@@ -84,6 +92,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## Adana BAM 9. HD 2024/1390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050033400)
+
 Dava hukuki niteliği itibarıyla "İtirazın İptali (ZMMS'den Kaynaklanan Rücuen Tazminat)" davasıdır.
 
 …
@@ -99,6 +109,8 @@ K. sayılı dosyasındaki beyanında, birlikte piknik yaparken tuvalet ihtiyacı
 
 ## İstanbul BAM 8. HD 2024/1232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050773700)
+
 Asliye Ticaret Mahkemesi'ne gönderilerek 2019/900 esasına kayıtlandığı ve 23/02/2023 tarihinde icra olunan duruşma oturumunda birleşen davanın tefrikine karar verilerek, mahkemenin 2023/182 esasına kayıtlandığı ve tefrik edilen davanın açılmamış sayılmayla sonuçlandığı anlaşılmakta olup, davacılar vekili tarafından dosyaya sunulan 15/06/2023 işlem tarihli bedel arttırım dilekçesi ile de kazanın trafik kazası olduğunun kabul edilmesi halinde davacı eş ... için olan destek tazminatı miktarını 1.509.900,05-TL'ye; davacı çocuk için olan destek tazminatı miktarının da 151.395,51-TL'ye; kazanın trafik iş kazası olduğunun kabul edilmesi halinde de davacı eş için olan maddi tazminata ilişkin istek miktarını 754.450,07-TL, ... için olan maddi tazminata ilişkin istek miktarını da 75.197,75-TL arttırarak, her iki müvekkil için toplamda 830.647,77-TL'ye çıkarttıklarını açıklamıştır.Davalılar ise vekilleri aracılığıyla ayrı ayrı sundukları cevap dilekçelerinde özetle; davanın reddine karar verilmesini savunmuşlardır.İlk derece mahkemesince; iddia, savunma, toplanan deliller, bilirkişi raporları, olayla ilgili olarak İstanbul 2.
 Ağır Ceza Mahkemesi'nde görülen 2016/358 esas sayılı ceza yargılamasına ilişkin dava dosyası, Cumhuriyet Savcılığı'nca yapılan soruşturma sırasında temin edilen bilirkişi raporu ve tüm dosya kapsamı değerlendirilerek; " ... kazaya karışan ... plakalı aracın 01/06/2016-01/06/2017 başlangıç ve bitiş tarihli kaza tarihinde 310.000,00 TL limitli ... poliçe numaralı Zorunlu Mali Mesuliyet Sigortası ile ... Sigorta A.Ş tarafından sigortalı olduğu görülmüştür.Trafik kazalarında, 2918 Karayolları Trafik Kanunu Tazminat ve giderlerin ödenmesi başlıklı md. 99/1'de "Sigortacılar, hak sahibinin zorunlu mali sorumluluk sigortası genel şartlarıyla belirlenen belgeleri, sigortacının merkez veya kuruluşlarından birine ilettiği tarihten itibaren sekiz iş günü içinde zorunlu mali sorumluluk sigortası içinde kalan miktarları hak sahibine ödemek zorundadırlar." hükmü yer almaktadır. 2918 Sayılı Kanunun 85.
 
@@ -111,6 +123,8 @@ Maddesi gereğince işletenin kusursuz sorumluluğu kabul edilmiş ise de, 2918 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Bakırköy 7. Asliye Ticaret Mahkemesi'nin 21/09/2023 tarih ve 2019/900 Esas 2023/892 Karar sayılı kararına karşı davalı ... Sigorta A.Ş vekili tarafından yapılan istinaf başvurusunun yukarıda (1) sayılı bentte açıklanan nedenlerle KABULÜNE, davacılar vekili tarafından yapılan istinaf başvurusunun ise (2) nolu bentte gösterilen sebeplerle HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047478700)
 
 Dava; davacının faturaya dayanan alacağını icra takibine koyması üzerine davalı borçlunun borca ve ferilerine itirazı üzerine açılan itirazın iptali davasıdır.
 
@@ -125,6 +139,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 12. HD 2024/929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044227400)
+
 Somut olayda; davacıya ait emtianın Mersin'den İstanbul'a taşınması işinin davalı ... tarafından üstlenildiği, taşımanın diğer davalı ... adına kayıtlı araç ile gerçekleştirildiği, taraflar arasında yazılı bir sözleşme bulunmasa da bu davalının fiili taşıyıcı konumunda bulunduğu, yurtiçi taşıyıcılık sigorta poliçesi kapsamında davalı ... tarafından, taşıma sırasında oluşacak zararın teminat altına alınmış olduğu, hükme esas alınan bilirkişi raporu ve kaza tespit tutanağına göre, davalı tarafından taşınan emtianın trafik kazası sonucu tamamen yanarak zayi olduğu, kazanın oluşumunda davalı ... sürücüsünün tamamen kusurlu olup, davalı taşıyıcı sürücüsünün kusurunun bulunmadığı anlaşılmaktadır. TTK'nın 876. maddesi uyarınca ziya, hasar ve gecikme, taşıyıcının en yüksek özeni göstermesine rağmen kaçınamayacağı ve sonuçlarını önleyemeyeceği sebeplerden meydana gelmişse, taşıyıcı sorumluluktan kurtulur. Somut olayda kazanın oluşumunda davalı fiili taşıyıcı araç sürücüsünün kusursuz, diğer davalı ... sürücüsünün asli ve tam kusurlu olduğu tespit edilmiştir.
 Yargıtay bozma ilamı doğrultusunda alınan bilirkişi raporlarında da tespit edildiği üzere; taşıma konusu emtia, yüksek yanıcı özellikli bir madde olup, kaza sebebiyle oluşan yangında tamamen yanarak zayi olmuştur. Aracın yola elverişli olduğu tespit edilmiş olmakla, yangının araçtaki herhangi bir bakım veya donanım eksikliğinden kaynaklanmadığı, muayenede tespit edilen yağ sızdırması ile yangın arasında bir illiyet bağı bulunmadığı, sürücünün yaralı olarak hastaneye kaldırıldığı dikkate alındığında, sürücünün müdahale imkanı olmadığı gibi yangının büyüklüğü karşısında bunun etkili de olmayacağı tespit edilmiştir. Bu durumda taşıma konusu emtianın tamamen yanarak zayi olmasında ve dolayısıyla zararın artmasında taşıyıcının bir kusurunun bulunmadığı sonucuna varılmıştır.O halde uyuşmazlık bakımından TTK'nın 876. maddesinde öngörülen koşullar gerçekleşmiş olup, taşıma konusu emtia, taşıyıcının gerekli özeni göstermesine rağmen kaçınamayacağı bir sebeple zayi olmuştur.
 
@@ -133,6 +149,8 @@ Yargıtay bozma ilamı doğrultusunda alınan bilirkişi raporlarında da tespit
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı ... .. Şti, davalı ... AŞ ve davalı .... Şti. vekillerinin istinaf başvurularının kabulüne, İstanbul 8. Asliye Ticaret Mahkemesi'nin 2015/1080 Esas - 2018/411 Karar sayılı ve 08/05/2018 tarihli hükmünün, HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; 1-Davalı ... Ltd Şti hakkındaki davanın kabulüne …
 
 ## Ankara BAM 35. HD 2024/366 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012758300)
 
 Davacı vekili dava dilekçesinde; 30.07.2015 tarihinde müvekkili ...'un, mülkiyeti kendisine ait olan 2000 Model ... araç ile seyir halinde iken; davalı tarafından ZMMS ile sigortalı aracın sağ arka kısmından çarpmasına maruz kaldığını, aracının zarar gördüğünü, araç sürücü hakkında Asliye Hukuk Mahkemesinde açılan davada, davanın davalıya ihbar edildiğini, söz konusu dava reddedilmiş ise de kararın kesinleşmediğini, müvekkili hakkında sigorta şirketi tarafından Ankara Batı 3.
 
@@ -155,6 +173,8 @@ ZMMS kapsamında Sigorta Şirketi KTK'nın 91. maddesi gereğince, işletenin so
 
 ## Kayseri BAM 3. HD 2024/292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994280400)
+
 Ancak bu konuda getirilecek delillerin üçüncü kişileri bağlayabilecek nitelikte ve güçte olması, özellikle zarara uğrayanların haklarını halele uğratacak bir sonuç yaratmaması şarttır.Somut olayda, kazaya neden olan aracın dosya da mevcut trafik kayıt bilgilerinde ... plaka sayılı kamyon ile ... plaka sayılı römorkun 08/12/2019 kaza tarihinde maliki davalı ... Aş. olup, 01/12/2012 tarihinden itibaren araç kiralama sözleşmesi gereğince... Kargo şirketine uzun süreli olarak kiralandığı ve kaza esnasında araç ve römork üzerinde ... Kargo şirketinin logosunun olduğu, ... plaka sayılı kamyon ve onun arkasına takılı bulunan ... plaka sayılı römork üzerindeki fiili hakimiyetin uzun süreli kira vs. yollarla ... Aş. şirketinden ... Kargo şirketine devredildiği anlaşılmakla, trafik kazası neticesinde meydana gelen zarardan, üçüncü kişi konumundaki davacılara karşı ... Aş'nin işleten sorumluluğu, dolayısıyla kusursuz sorumluluğu olmadığı kanaatine varılmakla, davacılar vekilinin aksi yöndeki istinafının yerinde olmadığı ancak davacı tarafça trafik kazasına sebebiyet vermiş olan kamyon ile römorkun davalı ... . Aş. tarafından ...
 Kargo şirketine devredilmiş olduğu bilinmediğinden ve bilinemeyeceğinden kendisini dava ve duruşmalarda vekille temsil ettirmiş olan davalı ... Aş. lehine vekalet ücretine hükmedilmemesi gerekirken, mahkemece vekalet ücretine hükmedilmiş olması hatalı olup, davacılar vekilinin bu yöndeki istinafının ise yerinde olduğu görülmüştür.2918 sayılı Karayolları Trafik Kanunu’nun 3.maddesi uyarınca, işleten: araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehni gibi hallerde kiracı, ariyet veya rehin alan kişidir. Uzun süreli kiralamalarda aracın maliki kendisini işleten sıfatından kurtaramamakta, yalnızca 2918 sayılı kanunun 85. ve devamı maddeleri gereğince, işletenin hukuki sorumluğundan kendisini kurtarmaktadır.
 
@@ -165,6 +185,8 @@ Böyle olunca da aracı sigortalayan sigorta şirketi araç malikinin işleten s
 1-) Taraf vekillerinin istinaf başvurularının KISMEN KABULÜ İLE; 6100 sayılı HMK'nın 353/1-a/6. maddesi gereğince Kayseri 2. Asliye Ticaret Mahkemesi'nin 2020/592 Esas 2022/908 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2024/23 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996282100)
 
 Davadan feragatin diğer borçlulara sirayetinin düzenlendiği TBK'nin 168'inci maddesinin 2'nci fıkrası hükmüne göre alacaklı diğerlerinin zararına olarak borçlulardan birinin durumunu iyileştirirse, bunun sonuçlarına katlanır. Aynı Kanun'un 166'ncı maddesinin 1'inci fıkrası uyarınca, borçlulardan biri, ifa veya takasla borcun tamamını veya bir kısmını sona erdirmişse, bu oranda diğer borçluları da borçtan kurtarmış olur. Aynı Kanunun 168'inci maddesinin 2'nci fıkrası uyarınca da, alacaklı diğerlerinin zararına olarak borçlulardan birinin durumunu iyileştirirse, bunun sonuçlarına katlanır. Davadan feragat, öncelikle bir usul işlemidir.
 Dava konusu olayda, davalılar arasında ihtiyari dava arkadaşlığı bulunduğundan davacı tarafın davalılardan birisi hakkındaki feragati usul hukuku bakımından diğer davalı aleyhine bir sonuç doğurmaz ise de, davadan feragat aynı zamanda bir maddi hukuk işlemi olduğundan, davalı sürücü ... hakkındaki feragatin, rücu hakkı bulunan diğer davalıları etkileyip etkilemediğinin üzerinde durulması gerekir.Yukarıda açıklandığı üzere, davalılar sürücü, işleten ve ZMSS poliçesinin düzenleyen sigorta şirketi davacıya karşı doğrudan maddi zararlardan, davalı sürücü ve işleten ise davacıya karşı manevi zarardan müteselsilen sorumludurlar. TBK'nin, müteselsil sorumlulukta borçluların iç ilişkilerini düzenleyen hükümleri gereğince, müteselsil borçlulardan biri alacaklıya borcu ödediği takdirde, diğer müteselsil borçlulara rücu hakkı bulunmaktadır. TBK'nin 167'nci maddesinin 2'nci fıkrası ve 168'inci maddesinin 7'nci fıkrası gereğince diğerlerine rücu hakkına sahip olan borçlulardan her biri, ifa ettiği miktar oranında alacaklının haklarına halef olur.

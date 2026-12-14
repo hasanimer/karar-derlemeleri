@@ -42,6 +42,8 @@ Somut olayda davalı şirketin aracın işleteni olduğunda ihtilaf bulunmamakta
 
 ## İstanbul BAM 9. HD 2023/1633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946083000)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -59,6 +61,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ... ile ... No
 
 ## İstanbul BAM 40. HD 2023/1389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964844700)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -72,6 +76,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 43. HD 2023/1169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969279100)
+
 Şti tarafından üstlenildiği, diğer davalının, davalı şirket personeli olup, aynı zamanda taşımayı yapan aracın sürücüsü olduğu, tutkal emtiasının alt taşıyıcı-davalı ... Ltd. Şti'nin aracına yüklenerek taşınması sırasında kısmen zayi olduğu sabittir. Silivri Jandarma Komutanlığı tarafından 19.07.2017 tarihli kaza tespit tutanağında "19.07.2017 tarihinde saat 23:15 sıralarında Silivri- Çerkezköy Karayolunda sürücü ... yönetimindeki kamyonun Çerkezköy ilçesi istikametinden İstanbul-Silivri İlçesi istikametine doğru seyir halinde iken ... mevkiine geldiğinde direksiyon hakimiyetini kaybederek gidiş istikametine göre yolun solunda bulunan çift taraflı çelik bariyerlere çarpması sonucu yaralanmalı ve maddi hasarlı trafik kazası meydana geldiği" belirtilmiştir. Dosya kapsamındaki delillere göre davalı ... Ltd. Şti.ne ait aracın sürücüsü olan davalı ...'in seyir halinde iken tek taraflı yaptığı kaza sonucu araçta bulunan tutkal emtiasının bir kısmı zayi olmuştur. Davalılar tarafından aracın tekerleğinin patlaması sonucunda kazanın meydana geldiği ileri sürülmüş ise de olayın hemen akabinde düzenlenen polis tutanağında aracın tekerleğinin patladığından hiç bahsedilmemiştir.
 Taşıyıcı aracını yol şartlarına hazır halde bulundurmak zorunda olup, lastik patlamasının mücbir sebep olarak kabulü mümkün değildir . TTK'nın 876.maddesinde yer alan "ziya, hasar ve gecikme taşıyanın en yüksek özeni göstermesine rağmen kaçınamayacağı ve sonuçlarını önleyemeyeceği sebeplerden gelmişse, taşıyıcı sorumluluktan kurtulur." hükmü uyarınca davalı taşıyıcı şirketin ve taşıyıcının personeli olan diğer davalı araç sürücüsünün taşınan emtianın hasara uğraması nedeniyle meydana gelen zarardan sorumlu oldukları gözetildiğinde mahkemece davanın kabulüne karar verilmesinde isabetsizlik görülmemiştir. Bu nedenle davalıların bu yöne ilişkin istinaf sebepleri yerinde değildir.
 
@@ -82,6 +88,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı ... ve davalı ... Limited �
 
 ## İstanbul BAM 40. HD 2023/1055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918351000)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355. maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda: Trafik kazasından kaynaklanan maddi ve tazminat istemiyle açılan davada, istinaf başvurusuna konu uyuşmazlık kusur ve sorumluluğa ilişkindir. 2918 sayılı Karayolları Trafik Kanununun (KTK) 85/1. maddesinde, “bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yararlanmasına yahut bir şeyin zarara uğramasına sebep olursa, araç işletenin bu zarardan sorumlu olacağı”, aynı Kanunun 85/son maddesinde ise, “işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumlu olacağı” hükümlerine yer verilmiştir. Aynı Kanunun 86. maddesinde ise bu Kanunun 85. maddesinde düzenlenen sorumluluktan kurtulma ve sorumluluğu azaltma koşullarına yer verilmiştir.
 Araç işleteni, kendisinin veya eylemlerinden sorumlu tutulduğu kişilerin kusuru bulunmaksızın ve araçtaki bozukluk kazayı etkilemiş olmaksızın kazanın bir mücbir sebepten veya zarar görenin veya üçüncü kişinin ağır kusurundan ileri geldiğini ispat ederse sorumluluktan kurtulabilecektir. Yine aynı Kanunun 91. maddesinde, işletenlerin, bu Kanunun 85. maddesinin 1. fıkrasından kaynaklanan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunlu oldukları düzenlenmiştir. Bunlara göre davalı araç sürücüsü ve buna bağlı olarak işleten ve trafik sigortacısının sorumluluğunun doğabilmesi için araç sürücüsünün kazanın gerçekleşmesinde az da olsa kusurunun bulunması şarttır. Davaya konu trafik kazasına ilişkin Yargıtay 12. Ceza Dairesi 2016/1242 (E) - 2017/4814 (K) sayılı kararıyla onanarak kesinleşen İstanbul Anadolu 74.
 
@@ -90,6 +98,8 @@ Araç işleteni, kendisinin veya eylemlerinden sorumlu tutulduğu kişilerin kus
 KARAR: Yukarıda açıklanan gerekçe ile; 1-Davalılar ... Şirketi ve ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin maddi ve manevi tazminata ilişkin hükümlere yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 26. HD 2023/967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973804500)
 
 Davacı vekili, 16.06.2007 tarihinde davalıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı dava dışı ...’ın sevk ve idaresindeki ... plakalı araçla davacının eşi ...’un sevk ve idaresindeki ... plakalı aracın çarpışması sonucu meydana gelen trafik kazasında davacının eşi ...’ın vefat ettiğini, davalıya 09.06.2016 tarihinde başvurmalarına rağmen desteğin kusurlu olduğu gerekçesiyle talebin 16.06.2016 tarihinde reddedildiğini belirterek fazlaya ilişkin haklar saklı kalmak üzere şimdilik davacı eş için 200 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalı sigorta şirketlerinden tahsiline karar verilmesini talep etmiştir.
 
@@ -115,6 +125,8 @@ Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi
 
 ## Gaziantep BAM 17. HD 2023/764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905852000)
+
 Davacı vekili dava dilekçesinde; .............. tarihinde davalı ............. sevk ve idaresindeki, davalı ................ adına kayıtlı ............... plakalı aracın karıştığı kazada araç içerisinde yolcu konumunda bulunan müvekkilinin yaralandığını, uzun bir tedavi süreci neticesinde tam iyileşemeyerek kalıcı maluliyete uğradığını, kazaya sebebiyet veren ................. plakalı araç davalı şirket nezdinde sigortalı olduğu için davalının poliçe kapsamında zarardan sorumlu olduğunu, diğer davalıların ise işleten ve sürücü sıfatıyla zarardan sorumlu olduklarını, dava öncesi sigorta şirketine başvurduklarını ancak netice alınamadığını, arabuluculuk görüşmeleri neticesinde davalı taraf ile anlaşamadıklarını iddia ederek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik .......... TL tedavi gideri, ........... TL bakıcı gideri, ............
 
 …
@@ -135,6 +147,8 @@ Bilindiği gibi teknik arızalar çoğu kez aracın periyodik bakımının zaman
 
 ## İstanbul BAM 8. HD 2022/1980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846629500)
+
 Bankası Aydın Şubesi’nde bulunan hesabına, uzlaşma raporu ile anlaşılan 9.000-TL. tutarın, dava dışı sürücü ... tarafından yatırılmış olması nedeniyle, soruşturma konusu suç nedeniyle tazminat davası açılamayacağından, davacının davasının reddine karar vermek gerektiği'' gerekçesiyle,Davacının davasının reddine, karar verilmiş; davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri: davacı vekili; uzlaşma formlarının matbu olduğunu, uzlamanın mahiyeti ve sonuçlarının anlatıldığı anlamına gelmeyeceğini, kusurlu sürücü ile uzlaşılırken işleten ve sigorta şirketinin de sorumluluktan kurtulacağının açıkça belirtilmesi gerektiğini, kararın hakkaniyete aykırı olduğunu, uzlaşmanın davalı ... şirketinin sorumluluğunu ağırlaştırmadığı için geçerliliği olmadığını belirterek kararın kaldırılmasını istemiştir.6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince, İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.Somut olayda, 28.03.2014 tarihinde çift taraflı trafik kazası gerçekleştiği, kazaya
 karışan araçlardan birinin sürücüsü olan davacının yaralandığı dosya kapsamıyla sabittir. Olaya ilişkin olarak açılan Aydın Cumhuriyet Başsavcılığı'nın 2014/ 5133 sayılı soruşturma dosyasında, savcılık tarafından, Ceza Muhakemeleri Kanunu'nun 253 üncü maddesi ve Uzlaştırmanın Uygulanmasına ilişkin yönetmeliğin 8. maddesi kapsamında, uzlaştırma faaliyetlerinde bulunulmuş, kazadaki yaralanma nedeniyle tarafların maddi ve manevi tazminat olarak 9.000,00-TL karşılığında uzlaştıklarına dair 12.05.2014 tarihli uzlaştırma teklif formu düzenlenmiştir.
 
@@ -143,6 +157,8 @@ karışan araçlardan birinin sürücüsü olan davacının yaralandığı dosya
 Karar sayılı ilamı) Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle, davacının şüpheli konumunda bulunan araç sürücüsü ... ile uzlaşması aynı eylemden sigorta poliçesi sebebi ile hukuki sorumluluğu üzerine alan sigorta şirketini de kapsamakta olup, buna göre davacının 9.000,00-TL karşılığında dava dışı sürücü ile uzlaşmış olması, uzlaştırma formunda uzlaşmanın başarılı olması yada olmaması halinde hukuki sorumluluklarının taraflara anlatıldığının ve tarafların da anladığını beyan ettiklerinin belirtilmesi karşısında tarafların tutanağı imzalamış olmaları nedeniyle, davacı tarafça davalı ... şirketi hakkında tazminat davası açılamayacağından yerel mahkemece yazılı gerekçe ile davanın reddine karar verilmesinde bir isabetsizlik bulunmamasına göre; davacı vekilinin istinaf başvurusunun esastan reddi gerektiği sonuç ve kanaatine varılmıştır.HÜKÜM: Yukarıda açıklanan gerekçelerle;1-Usûl ve yasaya uygun olan ve başlıkta yazılı bulunan İstanbul 9.Asliye Ticaret Mahkemesi'nin kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1.maddesi gereğince ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2022/1714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822122500)
 
 Davalılar ... ve Tic. Ltd.
 
@@ -161,6 +177,8 @@ Bu durum karşısında mahkemece, davalı sigorta şirketinin iyi niyetle yaptı
 Davalılar ... ve ... Turizm Tic. Ltd. Şti. vekili ile davalı ...Sigorta Şirketi vekilinin istinaf kanun yolu başvurularının ayrı ayrı KABULÜ ile, mahkemece verilen hükmün HMK’nın 355, 353/(1)-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/1334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785667500)
 
 Araçta yatak altında bulunan ve aracın diesel yakıtı ile çalışan kuru tip ısıtıcının opsiyonel olarak bulunduğu, ısıtıcı gövdesinin hasar görmemesi için de alınması gereken tedbirlerin kılavuzda belirtildiği, kullanıcının neden olduğu ısıtıcı hasarı konusunda yapılmış tespit, delil ve iddia bulunmadığı gibi araçtaki opsiyonel bulunabilen kuru ısıtıcının araca daha sonra yetkili olmayan kişiler tarafından monte edildiği yönünde delil bulunmadığı hususu nazara alındığında , ısıtıcının çalışması sırasında kabin içine karbonmonoksit gazının sızmasında davacı murisinin, dolayısıyla kullanıcının her hangi bir etkisi, hatalı davranışı ve kusurunun bulunmadığı kanaatine varıldığı buradan hareketle aracın ısıtıcısının çalışması sırasında ortaya çıkan söz konusu olayın aracın kullanılması ile ortaya çıktığı Bu nedenle Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları kapsamında verilen teminatlar kapsamında, motorlu aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına sebebiyet vermiş olmasından dolayı sigortacının gerçek zararı gidermek sureti ile sorumluluktan kurtulacağı.." şeklinde olup hüküm kurmaya elverişli değildir.O halde İlk Derece
 Mahkemesince yapılması gereken kaza ile ilgili savcılık soruşturma dosyasının getirtilmesi, kazaya konu aracın markası, modeli, yaşı, teknik ve sonradan yapılan ilavelerinin üretici firmadan sorulması ve tescil kaydına göre malikinden elinde bulunan aracın satın alınmasına ilişkin sözleşme ve fatura temin edilerek aracın kaza alnındaki donanımına ve teknik özelliklerine göre desteğin ölümüne neden olan yangının çıkış nedeni, araçtaki ısıtıcının aracın çalışmasına bağlı olup olmadığı gibi tüm detayları kapsar ve illiyet bağını da açıklar şekilde ayrıntılı, gerekçeli yeni bir bilirkişi raporu alınarak sonucuna göre karar vermek olmalıdır. Kabule göre de, davaya konu aracın cinsi kamyon olduğundan avans faizi uygulanmasında usul ve yasaya aykırılık görülmemiştir.
@@ -195,6 +213,8 @@ Bursa 1. Asliye Ticaret Mahkemesi'nin 25/03/2021 tarih ve 2018/1595- 2021/323 sa
 
 ## İzmir BAM 11. HD 2022/751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761518500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, kazaya ilişkin soruşturma dosyasında bulunan 24.06.2016 tarihli uzlaştırma raporunda "Müşteki ... ile Şüpheli ...'nın meydana gelen kaza ile ilgili olarak aralarında konuşup anlaştıkları, karşılıklı olarak birbirlerinden maddi ve manevi bir taleplerinin olmadığı" hususlarını beyan ettikleri, taraflarca uzlaşmanın sağlandığı ve ıslak imzaları ile uzlaşma raporunu imzaladıkları, Cumhuriyet Başsavcılığı tarafından uzlaşma nedeniyle kovuşturmaya yer olmadığına dair karar verildiği, davacının uzlaştırma tutanağında sigorta şirketine karşı başvuru hakkını saklı tutmadığı, bu durumda davacının zararının tamamının giderildiğinin kabulü gerektiği, zira CMK 253/19.maddesi hükmü uyarınca tarafların uzlaşması halinde zarar görenin tazminat davası açma hakkından feragat ettiğinin kabulü gerektiği, davacının davalıya başvuru hakkını saklı tutmayarak uzlaşması nedeniyle dava açma hakkının ortadan kalktığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -207,6 +227,8 @@ Bu gereklilik CMK'nın 253/5 maddesi ile Türkiye Cumhuriyeti Anayasası'nın 2 
 İzmir 5.Asliye Ticaret Mahkemesinin 21.01.2019 tarih 2018/949 Esas 2019/49 Karar kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753973600)
 
 Bu kapsamda zararın tekliği, gerçekliği ve zenginleşme yasağı ilkesi gereği davacının vaki kazadan kaynaklanan toplam zararından davacının kendi kusuru %25 oranında indirim yapıldıktan sonra ... plaka sayılı araç sürücüsü ...'in %75 kusur oranına denk gelen miktarının Sigorta Hakem Heyeti'nin 11/05/2017 tarih ve K-2017/19340 Karar sayılı kararı ile hüküm altına alındığı ve tahsil edildiği anlaşıldığından davacının işbu davaya konu talebinin mükerrer nitelikte ve zenginleşme amacına yönelik olduğu anlaşılmaktadır. Kaldı ki 2918 sayılı yasanın 86. maddesi kapsamında gerek ceza dosyası üzerinden alınan ATK raporu ile gerekse de dosyamız üzerinden alınan kusur bilirkişi raporu ile vaki kazada ... plakalı araç sürücüsü ...'ün %25 ve ... plaka sayılı araç sürücüsü ...'in %25 ve ... plaka sayılı araç sürücüsü ...'un ise kusursuz olduğu anlaşıldığından 2918 sayılı yasanın m.86 gereği ... plaka sayılı aracın işletilmesinden kaynaklanan sorumluluğu sigorta güvencesine alan davalı ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126635800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, her ne kadar davacı tarafça davalı şirket sürücüsünün alkollü olması sebebi ile kazaya sebebiyet verdiği belirtilerek dava dışı şahıslara ödenen hasar bedeli ve tazminatın ödenmesi talebinde bulunulmuş ise de, davalı şirkete ait aracın karıştığı kazanın münhasıran sürücünün alkollü araç kullanması sebebi ile meydana geldiğinin davacı tarafça ispatlanamadığı ve sadece sürücünün alkollü olması üçüncü şahıslara ödenen hasar bedeli ve tazminatların sigortalıya rücu için yeterli olmaması gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ Eldeki dosyada mahkemece dosyanın trafik bilirkişisine tevdi edilerek 09.03.20
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2025/209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128276400)
 
 Dava, kasko sigorta poliçesinden kaynaklanan hasar tazminatının tahsili istemine ilişkindir.
 
@@ -64,6 +68,8 @@ Davalı kasko sigortacısı ... ile ZMMS sigortacısı .... sigorta şirketlerin
 Davalı ....'nin koltuk sigortacısı olduğu, Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası; zorunlu karayolu taşımacılık sigortacısı, trafik sigortacısı (ve varsa ihtiyari mali sorumluluk sigortacısı) bakımından Karayolları Trafik Kanununun 19/son maddesinde düzenlenen sıralı sorumluluk sistemine dahil bulunmayıp can sigortası türlerinden olduğundan, bir meblağ sigortası olması itibariyle yaralanma halinde yapılan tedavi giderleri bakımından buna ilişkin limiti geçmemek üzere ve yapılan harcama kadar nispi, sürekli sakatlık halinde ise sakat kalma oranı ve sakatlığın derecesine göre limitin belli oranı olmak üzere, sigorta bedelini ödemekle yükümlüdür. Bu itibarla bu sigorta şirketinin ödemiş olduğu ve davacının feragat ettiği miktar davalı işleteninin sorumlu olduğu geçici ve sürekli maluliyet tazminatından mahsup edilemeyeceğinden, feragatin davalı işletene sirayet etmemesi nedeniyle bu yöndeki istinaf itirazlarının yerinde görülmemesine göre davacı vekili ve davalı...i. vekilinin aşağıdaki bentlerin kapsamı dışındaki, davalı.... vekilinin tüm istinaf itirazlarının reddi gerekmiştir.
 
 ## İzmir BAM 20. HD 2025/154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127405700)
 
 Davalı ...
 
@@ -113,6 +119,8 @@ Somut olayda; motosiklette sürücü olan müteveffanın davaya konu trafik kaza
 
 ## İstanbul BAM 9. HD 2025/65 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116994600)
+
 Dava, maddi hasarlı trafik kazası nedeniyle kasko poliçesine dayalı olarak maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -129,6 +137,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile daval�
 
 ## Adana BAM 3. HD 2024/2924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092628400)
+
 Davalı ...
 
 …
@@ -141,6 +151,8 @@ Somut olayda, 30.07.2015 günü saat 05.00 civarında sürücü ... sevk ve idar
 
 ## İstanbul BAM 9. HD 2024/2286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108794400)
+
 Kuruma başvuru şartı yerine getirilmediğinden, açılmış olan davanın öncelikli olarak başvuru şartları yerine getirilmemiş olması sebebi reddi gerektiğini, kusur raporu denetime elverişli olmadığını, hükme esas alınan kusur raporu tek taraflı beyan ile hazırlandığını, kaza yerinde keşif yapılarak heyet bilirkişisi tarafından belirlenmesi gerektiğini, genel şartların destekten yoksun kalma tazminatı hesaplaması ve sürekli sakatlık tazminatının hesaplamasını düzenleyen maddelerin 4. bendi gereğince TRH 2010 tablosu ve iskonto oranı (teknik faiz), %1,8 olarak dikkate alınması gerektiğini, müterafik kusur hususu tartışılmadan karara hükmedilmiş olması hatalı olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından, 02.05.2019 tarihinde sürücü ...'ın sevk ve idaresindeki ... plakalı aracı ile ... Mahallesi istikametinde seyir halinde iken karşı yönden gelerek ...
 Mahallesi istikametinde seyreden davacı ... sevk ve idaresindeki ... plakalı motosiklet ile çarpışmaları neticesinde davacının yaralanması nedeniyle tazminat talep edildiği anlaşılmıştır. 2918 sayılı Karayolları Trafik Kanunu'nun 97. maddesinde yapılan yasal değişiklikle birlikte, artık mahkemeye dava açılmadan önce ilgili sigorta kuruluşuna yazılı olarak başvuru yapılması zorunlu hale getirilmiştir. KTK'nın 97. maddesi ile getirilen bu başvuru koşulu HMK’nın “dava şartlarını” düzenleyen 114/2. maddesinde yer alan "Diğer kanunlarda yer alan dava şartlarına ilişkin hükümler saklıdır." hükmü kapsamında özel bir dava şartıdır.
 
@@ -152,6 +164,8 @@ Kazaya ilişkin tutulan trafik kazası tespit tutanağında davacının kask ve 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/2227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105993100)
 
 Poliçesi ile sigortalı olup kaza tarihi itibariyle teminat limiti araç başına 41.000 TL olduğunu, davalı şirketin sorumluluğu sigortalısının sorumluluğu ve nihayetinde poliçe teminatı ile sınırlı olduğunu, teminat tutarının aşan miktarda kabul kararının verildiğini, işletenin 3. kişilere kusuruyla zarar verdiği dahi kanıtlamadan ödeme yapılması mümkün olmadığını, kusur durumu belirlenmediğini, eksik evrakla başvuru yapıldığından davanın usulden reddi gerektiğini, kusur durumu belirlenmeden davalı şirketçe ödeme yapılması mümkün olmadığından bu dosya için ödeme yapılmamasında davalı şirketin sorumluluğu bulunmadığını, bu nedenle müvekkilinin yargılama gideri ve vekâlet ücretinden sorumlu tutulmaması gerektiğini, yargılama gideri ve vekâlet ücretinin başvuran üzerinde bırakılması gerektiğini, kusur oranlarının tespiti için dosyanın ATK'ya sevk edilmesi gerektiğini, resmi evraklarla sigortalının kusursuz olduğu tespit edildiğini, kaldı ki işbu hususla ilgili olarak Sigorta Tahkim Komisyonunca 2016.E.33453 ve 9464 K. sayılı tahkim başvurusunda da sigortalının kusursuz olmasına yönelik itirazı dikkate alınmış ve 14.03.2017 tarihinde Hakem tarafından başvuranın talebi reddedilerek dosya
 lehine sonuçlandırıldığını belirterek istinaf yasa yoluna başvurmuştur.Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından,13.08.2020 tarihinde meydana gelen trafik kazasında davacıya ait park halinde bulunan ... plakalı aracına, davalı ... idaresindeki ... plakalı aracın arkadan çarpması ile meydana gelen kazada aracın hasarlanması nedeniyle onarım ve değer kaybı talep edildiği anlaşılmıştır.Kazaya karışan araç davalı sigorta şirketine ZMSS ve kasko poliçesi ile sigortalı olup davacı vekili sigorta şirketine başvuru yaptıktan sonra verilen olumsuz yanıt üzerine dava açıldığına göre KTK'nın 97.madddesindeki başvuru koşulu yerine getirildiğinin kabul edilmesinde usul ve yasaya aykırılık yoktur.

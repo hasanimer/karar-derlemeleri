@@ -25,6 +25,8 @@ Yapılan soruşturma sonucunda toplanan deliller ve tüm dosya kapsamı birlikte
 
 ## Yargıtay HGK 2024/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038567600)
+
 Davacı vekili; 20.07.2003 tarihinde sevk ve idaresindeki araç ile yol kenarında bulunan müvekkiline çarparak yaralanmasına neden olduğunu, müvekkilinin bu kaza nedeniyle günlerce iş ve gücünden kaldığını, bakıma muhtaç hâle geldiğini ve tedavi gördüğünü, maddi ve manevi olarak zarara uğradığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi ve 5.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 14.11.2016 tarihli dilekçe ile 6.062,22 TL geçici iş göremezlik, 75.022,58 TL sürekli iş göremezlik tazminatı toplamı olmak üzere maddi tazminat taleplerini 81.084,80 TL olarak ıslah ettiklerini bildirmiş, 05.01.2017 tarihinde ıslah harcını ikmal etmiştir.
 
 …
@@ -37,6 +39,8 @@ Yukarıda konuyla ilgili yapılan açıklamalar ve somut olayın gerçekleşme �
 Mahkemece Adli Tıp Kurumu raporuna göre davacının maluliyetinde gelişen/değişen durumun var olduğu kabul edilerek zamanaşımı def’i yerinde görülmemişse de rapor içeriğinde davacıda son operasyonlardan sonra zaman içerisinde gelişen/değişen durumun varlığına ve ne şekilde tezahür ettiğine dair hiçbir tespit ve açıklama yer almaması karşısında yalnızca sonuç kısmında geçen ifadenin zamanaşımının başlangıcını değiştirir şekilde gelişen ve değişen bir arızanın varlığını kabul etmek için yeterli olmadığı açıktır. Davacının yaralanmasıyla ilgili gelişen ve değişen bir durum bulunmadığına, başka bir anlatımla zarar tamamlandığına göre kaza nedeniyle oluşan bedensel zararın sebep olacağı maluliyet oranının belirlendiği tarihin, zararın öğrenilmesi kavramına bir etkisi olmadığı, bedensel zararın (yaralanmanın) gerçekleşmesi ve bu yaralanmayla ilgili tedavinin tamamlanması ile zararın kapsamının belli olduğu kabul edilmelidir. Dolayısıyla Özel Daire kararında işaret edildiği üzere ıslah ile talep edilen tazminat istemi yönünden zamanaşımının gerçekleştiği gözetilerek bu yönden davanın reddine karar verilmesi gerekir.
 
 ## Yargıtay HGK 2022/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784789700)
 
 4\.
 
@@ -59,6 +63,8 @@ Eksik inceleme ve araştırma ile karar verilemeyeceğinden mahkemece; davacın�
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda açıklanan ilave gerekçe ve nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2009/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76733800)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -171,6 +177,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2026/2214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204282700)
+
 Davacı vekili dava dilekçesinde; davacının sevk ve idaresindeki araçla davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile teminat altına alınan aracın karıştığı 27.06.2021 tarihli trafik kazasında davacının yaralandığını ve maluliyet oluştuğunu belirterek fazlaya dair hakları saklı kalarak 15.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsilini talep etmiş, yargılama sırasında talebini 194.227,36 TL'ye yükseltmiştir.
 
 …
@@ -186,6 +194,8 @@ Trafik kazası neticesinde davacıda meydana gelen maluliyetin belirlenmesi uzma
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/16765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203227400)
 
 Davacı vekili dava dilekçesinde; 10.05.2022 tarihinde davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı araç ile müvekkilinin sevk ve idaresindeki motosikletin karıştığı çift taraflı trafik kazası neticesinde müvekkilinin yaralandığını ve malul kaldığını, sigorta şirketine yapılan başvuruya rağmen herhangi bir ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 15.000,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL geçici bakıcı gideri, 3000,00 TL tedavi gideri olmak üzere toplam 18.200,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini, 1.250,00 TL adli tıp rapor ücreti, 40,30 TL baro pulu ve diğer tahkim giderleri ile tam vekalet ücretinin davalı üzerinde bırakılmasını talep etmiş, 01.05.2024 tarihli talep arttırım dilekçesiyle talebini 500.000,00 TL sürekli iş göremezlik tazminatı, 8.909,00 TL geçici iş göremezlik tazminatı, 100,00 TL geçici bakıcı gideri, 3.000,00 TL tedavi gideri olmak üzere toplam 512.009,00 TL'ye yükseltmiştir.
 
@@ -206,6 +216,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/16070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204113000)
+
 Davacı vekili dava dilekçesinde; davacının yolcu olduğu davalı ...Ş. tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı araç ile davalı ...Ş. tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 19.07.2022 tarihinde karıştığı çift taraflı trafik kazası sonucu davacının yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydı ile 240.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, ıslahla talebini 770.886,37 TL'ye yükseltmiştir.
 
 …
@@ -221,5 +233,7 @@ Davalı ...Ş. vekili cevap dilekçesinde; usule uygun olmayan başvuru nedeniyl
 Yukarıda (2-a) ve (2-b) numaralı bentlerde açıklanan nedenlerle davalı ...Ş. vekilinin temyiz itirazının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/12927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181575300)
 
 Kusur tespiti açısından önem arz eden kaza tespit tutanağının dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda bulunmadığı anlaşılmakla, soruşturma aşamasına ilişkin tüm evrakların ve davaya konu trafik kazası nedeniyle Adli Tıp Kurumu'ndan davacı adına alınan maluliyet raporu varsa bu evrakların da eklendikten sonra temyiz incelemesi için Daireye dosyanın gönderilmesi gerekmektedir.

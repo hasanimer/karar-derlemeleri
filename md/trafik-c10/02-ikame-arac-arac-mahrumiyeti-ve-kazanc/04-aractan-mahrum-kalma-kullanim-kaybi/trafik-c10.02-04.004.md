@@ -66,6 +66,8 @@ Davalı vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-
 
 ## İstanbul BAM 3. HD 2026/920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203004000)
+
 Davalı vekili cevap dilekçesinde özetle; aracın 15.07.2008 tarihinde satın alındığını, garantisinin 15.07.2010 tarihinde sona erdiğini, taleplerin zaman aşımına uğradığını, araçta servis kusurundan kaynaklanan ayıp olmadığı, aracın 07.10.2020 olay günü 12 yaşında olduğu, iddiaya göre 03.03.2020 tarihinde 224.190 km'de yapılan işlemler sonrası araçta farklı arızaların meydana geldiği ve 07.10.2020 tarihinde 244.767 km'de dava konusu durumun olduğu, iddialar kapsamına konu dönemdeki servis girişlerinin aşağıda olduğu; 03.03.2020 (111286) tarihinde, “fren pedalında şişme oluyor kontrol onarım” şikayeti ile servise geldiği; yapılan kontrollerde vakum pompasının kırılarak eksantrik ve iticilerine zarar verdiğinin tespit edildiği ve üretici talimatları gereği onarım yapıldığı,21.04.2020 (1£16053) tarihinde, “araç ile tam gaz yapıldığında kesiklik ve titreme yapıyor, 140 km'den sonra km ibresi yükselmiyor, mazot kokusu geliyor” şikayetleri ile servise geldiği; yapılan kontrollerde ve arıza sorgusunda “PO101:
 Hava kütle ölçer 1 tutarsız sinyal” tespitine istinaden hava akış metrenin değiştirildiği, 20.05.2020 (...) tarihinde, “aracın V kayışı kopmuş, yakıt kaçakları var” şikayetleri ile servise geldiği; yağ geri dönüş borusunun değiştirildiğini, 24.08.2020 (...) tarihinde, “fren balata ikazı yanıyor” şikayetle balataları ve ön fren diskinin değiştirildiğini, 25.09.2020 (1£40942) tarihinde, “fren balata ikazı yanıyor” şikayetleri ile servise geldiği; arka fren balataları ve arka fren diskinin değiştirildiğini, 07.10.2020 (1£43125) tarihinde, “araç çalışmıyor” şikayeti ile servise geldiğini; yapılan kontrollerde tahrik zincirinin kırıldığının tespit edildiğini, aracın birbirinden farklı ve bağımsız nedenlerden ötürü servis girişlerinin olduğunu, ön fren bilirkişi raporundaki aracın maruz kalacağı deformasyonların yetkili servis tarafından hesaplanmadığını, bakım işlemlerinde gereğinin yapılmamış olduğu tespitlerinin bilimsel olmadığını, üretici tarafından tanımlanan periyodik bakım işlemlerinde ilgili zincirin kontrol edilmesi ya da periyodik olarak değiştirilmesi gerektiği ile ilgili olmadığını, 24.02.2020 — 06.08.2020 tarihleri arasındaki servis işlemlerinin onarımlar davacının da onay
 verdiği maliyetler olduğu için talep edilemeyeceğini, gereken servis işlemleri servis girişlerinde krank miline ilişkin bir tespit olmadığını, servis faaliyetlerinde de krank mili kırıklığının söz konusu olmadığını, bu arızada servisin bir kusurunun olmadığı için illiyet bağı olmadığını, kusurlu olmadıkları için kazanç kaybı talebinin reddedilmesi gerektiğini, 13 yaşındaki araçtaki motor değişikliği ile tüm motor yıpranma ve eskimelerden arınmış ve sıfırlanacağı için konunun teknik açıdan değerlendirilmesi ve 2.
@@ -101,6 +103,8 @@ davanın reddine karar verilmesi gerekirken yazılı şekilde davacının ...Sig
 
 ## Adana BAM 3. HD 2026/677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195634700)
+
 Davalı vekili cevap dilekçesinde özetle; Davacıya ait ...
 
 …
@@ -118,6 +122,8 @@ Bu açıklamaya göre, kazanın ... tarihinde meydana geldiği, 2918 sayılı ya
 ... Asliye Ticaret Mahkemesi'nin ... tarih ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2026/553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204295600)
 
 Davacı vekili dava dilekçesinde; davalıların sürücüsü ve maliki olduğu, davalı şirkete trafik ve kasko sigortası ile sigortalı 06 plakalı aracın, 17.11.2023 tarihinde, müvekkiline ait park halinde olan 06 plakalı araca çarpması sonucu müvekkili aracında 150.000,00 TL civarında hasar meydana geldiğini, kaza nedeniyle müvekkili aracında değer kaybı meydana geldiğini, davalı şirkete yapılan başvuru sonucu gerçek zararın çok altında bir değer kaybı ödemesi yapıldığını, müvekkili aracının değerinin 3.000.000,00TL olduğunu ve 4 aydır trafikte olduğunu, kaza nedeniyle aracın 28 gün serviste kaldığını, emsal araçların kiralama bedelinin KDV hariç 5.500,00 TL olduğunu, onarım sürecinde aracın kullanılamaması nedeniyle maddi zarara uğradıklarını, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 100,00TL değer kaybı zararının kaza tarihinden işleyecek avans faizi ile tüm davalılardan müştereken, şimdilik 100,00 TL araç mahrumiyetinin araç sürücüsü ve malikinden 17.11.2023 tarihinden işleyecek avans faizi ile tahsilini talep ve dava etmiş, ıslah dilekçesi ile 130.000,00 TL değer kaybı ve 35.000,00 TL araç mahrumiyeti tazminatı istemiştir.
 
@@ -141,6 +147,8 @@ Davalılar ... ... ve ... ... ... vekilinin istinaf başvurusunun Hukuk Muhakeme
 
 ## Ankara BAM 35. HD 2026/552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204294700)
+
 Davacı vekili dava dilekçesinde; sürücü ... ... sevk ve idaresindeki 61amyon ile Akçabaat İlçesi Şinik Mahallesi, trafiğe kapalı yol çalışması yaparken geri manevra yaparak seyri sırasında arkasında park halinde iken yeni hareket eden müvekkilin idaresindeki maliki olduğu 61 plakalı aracın kaput ve sağ ön çamurluk kısmına çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, soruşturma aşamasında alınan bilirkişi raporunda kamyon sürücüsünün asli ve tam kusurlu bulunduğunu, müvekkiline kusur atfedilmediğini, kazayı davalı sigorta şirketine ihbar ettiklerini, hasar dosyası açıldığını, eksperin tüm zararı hesapladığını ve dosyayı kapatarak sigorta şirketine gönderdiğini, müvekkili zararın karşılanmasını beklerken sigorta şirketince kusur ihtilafı nedeniyle müvekkilin zararının karşılanmadığını, bunun üzerine müvekkil kazaya sebebiyet veren aracın işleteni olan diğer davalıdan zararının karşılanmasını talep ettiğini, zararı karşılamadığı gibi oyalayarak durumu sürüncemede bıraktığını, bu nedenle yargı yoluna başvurmak zorunda kaldıklarını, müvekkili aracının kaza tarihinde 125 bin kilometrede çiziği dahi olmayan bir araç olduğunu, kaza nedeniyle ağır hasarlı hale düştüğünü,
 davalı sigorta şirketi eksperinin 350.000 liranın üzerinde hasar olabileceğini ifade ettiğini, meydana gelen zarardan 2918 Sayılı K.T.K.'ya göre araç sürücüsü, işleteni ve aracın trafik sigortacısının müşterek ve müteselsil sorumlu olduğunu, araç mahrumiyetine ilişkin de taleplerinin bulunduğunu, arabuluculuk görüşmelerinden sonuç alınamadığını belirterek, müvekkili aracının almış olduğu hasar, değer kaybı ve araç mahrumiyet bedelinin hesaplanarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik hasar bedeli için 1.000 lira tazminatın, değer kaybı için şimdilik 1.000 lira tazminatın kaza tarihinden işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, oluşan hak mahrumiyeti zararı için 1.000 lira tazminatın kaza tarihinden işleyecek avans faizi ile birlikte davalı araç işleteninden tazmin ve tahsiline karar verilmesini talep etmiş, talep artırım dilekçesi ile talebini 255.000TL hasar bedeli ve 8.250TL araç mahrumiyet bedeli olarak yükseltmiştir.
 
@@ -155,6 +163,8 @@ Mahkemece hükme esas alınan kusur ve hesap raporlarının dosya kapsamına, ol
 Davacı vekili ile davalı ...... Şirketi vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200717400)
 
 Davacı vekili dava dilekçesinde; 04.05.2023 tarihinde davalı sigorta şirketine zorunlu mali mesuliyet sigortası ile sigortalı olan aracın, davacıya ait araca çarparak maddi hasar verdiğini, ekspertiz raporuna göre davacının aracında 186.901,69 TL hasar ve 100.000,00 TL değer kaybı meydana geldiğini, ayrıca ekspertiz ücreti de ödediğini, zararlarından davalının sorumlu olduğunu, belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL değer kaybı tazminatı, 100,00 TL hasar tazminatı olmak üzere toplam 200,00 TL tazminat bedelinin kaza tarihinden itibaren işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili, 900,00 TL ekspertiz ücreti de dahil olmak üzere yargılama giderleri ve yasal vekalet ücretinin davalılar üzerinde bırakılmasına karar verilmesini istemiş, 11.01.2024 tarihli ıslah dilekçesi ile de hasar bedeline ilişkin talebini toplamda 120.000,00 TL olarak artırmıştır …
 
@@ -217,6 +227,8 @@ Trafik kazalarında araç mahrumiyeti nedeniyle zarar belirlenirken aracın hasa
 Davalı vekilinin tüm istinaf nedenleri yerinde görülmediğinden istinaf isteminin 6100 Sayılı HMK'nun 353/1. fıkra (b-1) bendi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 4. HD 2025/1821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172117400)
 
 İlk Derece Mahkemesince verilen 26/02/2025 tarihli ara kararda özetle; davacı vekilinin, davalı gerçek kişiler ...ve ... yönünden değer kaybı, ikame araç bedeli, ticari kazanç kaybı ve mal hasarına ilişkin maddi tazminat istemi yönünden, ihtiyati haciz talebinin kısmen kabulü ile, 70.000,00 TL ile sınırlı olarak; anılan davalılardan ...adına kayıtlı olması halinde ... plakalı araç ile .... ili, ....ilçesi, ... Mahallesi,...
 

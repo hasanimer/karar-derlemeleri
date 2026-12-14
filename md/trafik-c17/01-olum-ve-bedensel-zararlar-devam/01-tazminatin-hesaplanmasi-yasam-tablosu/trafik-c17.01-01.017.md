@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/1452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936853100)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -39,6 +41,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş.
 
 ## İstanbul BAM 40. HD 2023/1396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952973500)
+
 2918 sayılı Karayolları Trafik Kanunu'nun (KTK) 111'inci maddesi uyarınca, bu kanunda öngörülen hukuki sorumluluğu kaldıran veya daraltan anlaşmaların geçersiz olduğu, tazminat miktarlarına ilişkin olan yetersiz veya fahiş olduğu açıkça belli olan anlaşma ya da uzlaşmaların yapıldıkları tarihten başlayarak iki yıl içinde iptal edilebileceklerin öngörüldüğü, bununla birlikte söz konusu kazadan sonra davalı sigorta şirketi tarafından ödemenin ibraname olmadan yapıldığını dolayısıyla ödemenin yetersiz olmadığının denetiminin yapılmasının kanunen mümkün olmadığını, dolayısıyla hükme esas alınan bilirkişi raporunda davacıya yapılan ödeme ile ödeme tarihindeki verilere göre maddi zarar arasında açık oransızlık bulunmadığının tespitinin hukuken kabul edilemeyeceğini belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir. HMK'nin 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: 6098 sayılı Türk Borçlar Kanununun (TBK) 131 vd. maddelerinde düzenlenen ve borcun sona ermesi hallerinden biri olan ibra; borçluyu borcu ifa etmeden borçtan kurtarmak hususunda alacaklı ile borçlunun anlaşmasıdır.
 Diğer bir anlatımla ibra, alacaklının borçlu ile yaptığı bir akit ile alacağından vazgeçerek borçluyu borçtan kurtarmasıdır. Nitekim TBK'nin 132'nci maddesinde ibra ve sözleşmenin düzenlenme biçimi; "Borcu doğuran işlem kanunen veya taraflarca belli bir şekle bağlı tutulmuş olsa bile borç, tarafların şekle bağlı olmaksızın yapacakları ibra sözleşmesiyle tamamen veya kısmen ortadan kaldırılabilir." biçiminde düzenlenmiştir. KTK'nin 111'inci maddesinde uyarınca, tazminat miktarlarına ilişkin olup da yetersiz veya fahiş (pek aşırı) olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten itibaren 2 yıl içinde iptal edilebilirler. Kanunun bu hükmünün uygulanabilmesi için ibra belgesinin iptalinin açıkça ve ayrıca istenmesine gerek bulunmamaktadır. Bu husus dava sırasında ileri sürülebileceği gibi, yapıldığı tarihten itibaren 2 yıl içinde hükümlerinin kabul edilmediğine ilişkin bir irade açıklaması da yeterlidir.
 
@@ -51,6 +55,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 40. HD 2023/1394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964863300)
+
 Davaya konu trafik kazası nedeniyle Çanakkale 1'inci Ağır Ceza Mahkemesinde görülen davada, dava dışı sürücü ...'ın yorgun ve uykusuz durumunda kendi sürüş becerisine güven duyarak hareket etmek suretiyle bilinçli taksirle birden çok kişinin ölümüne ve yaralanmasına neden olduğu sabit görülerek, anılan mahkemenin 31/10/2017 gün ve 2017/38 (E) - 2017/207 (K) sayılı kararıyla mahkûmiyetine hükmolunmuş, Bursa Bölge Adliye Mahkemesi 3'üncü Ceza Dairesinin 16/4/2018 gün ve 2018/664 (E) - 2018/795 (K) sayılı kararıyla istinaf başvurularının ayrı ayrı esastan reddine karar verilmiş; davacı vekili tarafından sunulan ve aynı olay nedeniyle İstanbul Anadolu 2'nci Asliye Ticaret Mahkemesinde görülen 2019/653 (E) sayılı dava için düzenlenen 12/3/2021 gün ve 3822 sayılı raporda ise, dava dışı sürücü ...'ın yönetimindeki otobüs ile seyir halinde iken yola gereken dikkatini vermeyen, aracını istikameti içinde tutma becerisini göstermeyen, sevk ve idare hatası sebebiyle aracın yol dışına çıkarak devrilmesine neden olan dava dışı sürücü ...'ın %100 oranında kusurlu olduğu bildirilmiştir.
 İlk derece mahkemesinin 15/3/2022 tarihli duruşmasında, dava dosyasının trafik ve aktüerya hesap konusunda uzman bilirkişilere verilerek kusur ve zarara ilişkin rapor düzenlenmesine ve her bir bilirkişi için ayrı ayrı 1.200 TL ücret takdirine, davacı vekiline bilirkişi ücreti yatırılması için iki hafta kesin süre verilmesine karar verilmiş, davacı vekili tarafından Ulusal Yargı Ağı Bilişim Sistemi (UYAP) vasıtasıyla 24/2/2022 günü gönderilen dilekçeyle ATK Trafik İhtisas Dairesinin raporu sunularak usul ekonomisi gereğince önceki ara kararından dönülerek dosyanın yalnızca aktüerya hesap bilirkişisine verilmesini talep etmiş, 22/11/2022 günü tarihli duruşmada ise davacı vekilinin UYAP'tan 21/11/2022 günü gönderdiği dilekçeyle yinelediği talebinin reddine karar verilerek, davanın reddine hükmolunduğu anlaşılmıştır.HMK'nin "Sürelerin belirlenmesi" başlıklı 90'ıncı maddesinde, "Süreler, kanunda belirtilir veya hâkim tarafından tespit edilir. Kanunda belirtilen istisnai durumlar dışında, hâkim kanundaki süreleri artıramaz veya eksiltemez.
 
@@ -59,6 +65,8 @@ Davaya konu trafik kazası nedeniyle Çanakkale 1'inci Ağır Ceza Mahkemesinde 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2023/1363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967771100)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkindir.
 
@@ -73,6 +81,8 @@ Hukuk Dairesinin 2020/786 E. - 2021/2254 K. sayılı ilamı). Ayrıca geçici i�
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2023/1308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916108600)
 
 Müvekkili şirketin sorumluluğunun, poliçe üzerinde yazılı teminat limitleri ile sınırlı olup poliçe üzerinde Ölüm/Sakatlık halleri için kişi başına teminat limitinin azami 310.000,00-TL ile sınırlandırıldığı, şirket tarafından 15.11.2017 tarihinde 60.924,00 TL ödendiğinden müvekkili sigorta şirketinin bakiye sorumluluğu kalmadığı, davanın reddi gerekirken kabulünün hatalı olduğu, kişinin bakiye ömrünün TRH 2010 Ölüm Tablosu esas alınarak hesaplanıp yaşam olasılıkları hesaplamaya dahil edilerek, %1,8 teknik faiz kullanılması gerekirken hükme esas alınan bilirkişi raporunda kişinin bakiye ömrünün TRH 2010 Ölüm Tablosu esas alınarak hesaplanmış olmasına rağmen, yaşam olasılıklarının hesaplamaya dahil edilmediği ve %10 iskonto faizi kullanılmasının hatalı olduğu, her ne kadar davacı tarafça müteveffanın ücret karşılığı taşındığı beyan edilmiş ve mahkeme bilirkişisi de bu beyan hususunda karar vermiş olsa da dava dosyasına müteveffanın ücret karşılığı taşındığına dair bir evrak sunulmamasına rağmen %20 oranında hatır taşıması indirimi yapılması gerekirken yapılmamasının isabetsiz olduğu, emniyet kemerinin takılı olmaması kazanın gerçekleşmesinde pay sahibi olmuş olmasa da, müteveffanın
 ölümünde şüphesiz ki önemli bir pay sahibi olduğu, dosya kapsamında %50’den aşağı olmamak üzere müterafik kusur indiriminin yapılması gerektiği, manevi tazminat talepleri ZMSS poliçe teminatı kapsamı dışında olduğundan müvekkili şirketin manevi tazminata ilişkin herhangi bir sorumluluğu bulunmadığı, her ne kadar ilk derece mahkemesince müvekkili şirket yönünden talebin reddine karar verilmişse de manevi tazminat bakımından hükmedilen harç giderinden müvekkili şirketin diğer davalılarla birlikte sorumlu tutulmasının hukuka aykırı olduğu hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan ölüm nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
@@ -102,6 +112,8 @@ ASCM’nin 2018/536 Esas sayılı dosyasında yapılan yargılamada sanık ... h
 
 ## İstanbul BAM 9. HD 2023/1276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916912500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -114,6 +126,8 @@ Manisa Adli Tıp Şube Müdürlüğünden tek adli tıp uzmanı imzalı ve olay 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/1255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949851700)
 
 Davalı ... vekili cevap dilekçesinde; dava konusu olayın meydana geldiği yer itibariyle Ankara mahkemeleri yetkisiz olup davanın kaza yeri mahkemelerinde açılması gerekliliği nedeniyle yetki yönünden reddine karar verilmesini ayrıca müvekkili Bakanlık yönünden davanın hizmet kusurundan doğan zararların giderimine ilişkin davaların idari yargı görev alanı içerisinde değerlendirilmesi gerektiğinden yargı yolu nedeniyle red kararı verilmesi gerektiğini, görev yönünden de Asliye Ticaret Mahkemesi görev alanında bulunmadığını, davanın görev yönünden, zamanaşımı ve hak düşürücü süre yönünden reddi gerektiği, olayın meydana gelişinden idarenin bir kusuru bulunmadığını, anne ve babanın maddi destek taleplerinin yerinde olmadığını, tarafların sosyal ve ekonomik durumları dikkate alınarak tazminata hükmedilmesi gerektiğini, idarelerden ve SGK'dan ödeme yapılması durumunda bunun tazminattan düşülmesi gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -137,6 +151,8 @@ Davacılar vekili ve davalı ... vekilinin istinaf başvurusunun 6100 sayılı H
 
 ## İstanbul BAM 40. HD 2023/1240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945282300)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
 …
@@ -149,6 +165,8 @@ Başbakanlık Hazine Müsteşarlığı, Hacettepe Üniversitesi Fen Fakültesi A
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekili ile davalı ... Sigorta vekilinin istinaf başvurularının kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2023/1211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945837500)
 
 İlk Derece Mahkemesince Adli Tıp Kurumu Trafik İhtisas Dairesi'nden alınan 20/09/2019 tarihli raporda; aday sürücü ...'ın sevk ve idaresindeki sürücü kursuna ait araçla yanında eğitmen olarak bulunan ...'ın gözetiminde sürücülük mesleğini öğrenmek amacıyla kazaya karışan aracı kullandığı, kaza sırasında eğitimini eğitmeninin nezaretinde yaptığı olayda kusursuz olduğu, eğitmen ...'ın sürücü adayı ...'ın yanında sağ koltukta seyir halinde iken yola gereken dikkatini vermesi, eğitmen olarak bulunduğu araçta olay mahallinde gözetiminde bulunan sürücü adayı ...'ın acemi olduğunu dikkate alarak sol tarafından gelen araçların hız ve mesafelerini kontrol etmesi, yaklaşan araçlara ilk geçiş hakkını vermesi, müsaitlik durumuna göre kontrollü bir şekilde kavşağa doğru hareket etmesi ve dönüş manevrası aldırması gerekirken bu hususlara riayet etmediği, gözetimindeki aday sürücü idaresindeki aracın yaklaşan araçların varlığına rağmen kontrolsüzce kavşağa girmesi ve dönüş manevrası yaparak düz gelen motosikletin istikametini kapatması sonucu meydana gelen kazanın oluşumunda % 70 oranında kusurlu olduğu, davacı sürücü ...'in sevk ve idaresindeki motosikletle seyir halinde iken yola gereken
 dikkatini vermesi, olay mahalli kavşağa yaklaşırken hızını azaltması, kavşak mahallinde her an tedbir alacak vaziyette müteyakkız seyretmesi, ilerisinde kavşağa doğru yönelen sürücü adayı aracına karşı zamanında etkin tedbir alması gerekirken bu hususlara riayet etmediği olayda % 30 oranında kusurlu olduğu tespit edilmiştir.Zorunlu Mali Sorumluluk Sigortası; motorlu bir aracın karayolunda işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına neden olması halinde o aracı işletenin, zarara uğrayan 3. kişilere karşı olan sorumluluğunu belli limitler dâhilinde karşılamayı amaçlayan ve yasaca yapılması zorunlu kılınan bir sorumluluk sigortası türüdür.2918 sayılı KTK'nın 85/1 maddesi uyarınca, bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar.

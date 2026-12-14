@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2019/48 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479910800)
+
 Dava, trafik iş kazası sonucu yaralanan sigortalıya bağlanan gelir nedeniyle uğranılan Kurum zararının tahsili istemine ilişkindir.
 
 Mahkemece, ilamda belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
@@ -37,6 +39,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/10275 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466053700)
+
 Mahkemece, iddia, savunma, yapılan yargılama, toplanan delillere göre; davanın kabulü ile 3.000,00 TL'nin yasal faizi ile birlikte davalılardan alınarak davacıya verilmesine, dair karar verilmiş, hüküm, davalılar vekili tarafından temyiz edilmiştir.
 
 Dava, sebepsiz zenginleşmeye dayalı istirdat davasıdır.
@@ -48,6 +52,8 @@ Dava, sebepsiz zenginleşmeye dayalı istirdat davasıdır.
 Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, kesinleşen ... 1. Asliye Hukuk Mahkemesinin 2008/241 Esas sayılı dosyasından 10.000,00 TL ödenmesine dair karar verilmiş olmasına ve ... tarafından dava tarihinden önce 3.000,00 TL ödenmiş olmasına göre davalılar vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 17. HD 2018/9473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/451730700)
 
 Davacılar vekili, davalı ...'ye ait, davalı ...'ın sevk ve idaresindeki ... plakalı aracın, davacı ...'nın eşi, diğer davacıların babası olan bisikleti ile seyir halindeki ... çarpması sonucu, ... vefat ettiğini belirterek, belirsiz alacak davası olarak açtıkları davada, fazlaya ilişkin hakları saklı kalmak kaydı ile davacı ... için 10.000,00 TL destekten yoksun kalma tazminatı, 50.000,00 TL manevi tazminatın; diğer davacılar için ayrı ayrı 40.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -62,6 +68,8 @@ Bu durumda mahkemece, müteveffanın elde ettiği gelirin net şekilde saptanmas
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, (2), (3) ve (4) nolu bentlerde açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün HUMK'nun 428.maddesi gereğince davacılar yararına BOZULMASINA …
 
 ## Yargıtay 10. HD 2018/4545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/442309500)
 
 Dava, trafik kazası sonucu yaralanan sigortalıya ödenen geçici iş göremezlik ödeneği ve yapılan tedavi masrafların tahsili için başlatılan icra takibine itirazın iptali ile icra inkar tazminatı istemine ilişkindir.
 
@@ -79,6 +87,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2017/7410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390866300)
+
 Dava rucüan tazminat istemine ilişkindir.
 
 Mahkemece, gelirin davalılardan tahsiline, tedavi giderinin davalı ... Müdürlüğünden tahsiline, diğer davalılar yönünden karar verilmesine yer olmadığına karar verilmiştir.
@@ -94,6 +104,8 @@ Mahkemece, gelirin davalılardan tahsiline, tedavi giderinin davalı ... Müdür
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2016/9792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224132700)
 
 Dava, rucüan tazminat istemine ilişkindir.
 
@@ -111,6 +123,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2016/3622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217892700)
+
 Dava, trafik kazası sonucu ölen sigortalının hak sahiplerine yapılan sosyal sigorta yardımları nedeniyle uğranılan Kurum zararlarının tahsili istemine ilişkindir.
 
 Mahkemece, ilâmında belirtildiği şekilde davanın reddine karar verilmiştir.
@@ -125,9 +139,13 @@ SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/1532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227623400)
+
 Dairemizin önceki kararlarında davacıların desteği olan ....'in trafik kazası (iş kazası) sonucu ölümü neticesinde .... tarafından müteveffanın hak sahiplerine rücuya tabi gelir bağlanıp bağlanmadığı, bağlanmış ise rücu amacıyla herhangi bir işlem yahut dava açılıp açılmadığı, açılmış ise akıbetinin ne olduğu ve herhangi bir rücu tahsilatı yapılıp yapılmadığı hususunun ....'na sorulması amacıyla dosyanın geri çevrilmesine karar verilmiş olup mahkemece geri çevirmenin gerekleri tam olarak yerine getirilmemiştir. Zira ..... 25.11.2015 tarihli yazısında bağlanan gelirin rücuya tabi olduğu, rücu davası açılıp açılmadığının ise .....'nden sorulması gerektiği bildirilmiştir. Mahkemece.....'ne müzekkere yazılmış olup il müdürlüğünce bu kez ....'ne yazı yazılmış olup bir örneği de bilgi amaçlı olarak mahkemeye gönderilmiştir. Ne var ki, mahkemece ....'nden müzekkere cevabı gelmeden dosya eksik olarak Dairemize gönderilmiştir. Dosya daha önce iki defa geri çevrilmesine rağmen mahkemece eksiklikler tamamlanmayarak dosyanın uzun süre beklenilmesine sebebiyet verilmiştir.
 
 ## Yargıtay 17. HD 2014/11739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/365508700)
 
 Davacı vekili, asıl davada davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu iki aracın 16.09.2006 tarihinde karıştıkları kazada yaya müvekkilinin yaralandığını ileri sürerek şimdilik 100,00 TL tedavi gideri, 100,00 TL gelir kaybı, 100,00 TL beden gücü kaybı tazminatı ile 40.000,00 TL manevi tazminatın davalılardan tahsilini talep etmiş, birleştirilen davada şimdilik 100,00 TL tedavi giderinin davalı SGK’dan olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini istemiş, ıslah dilekçesiyle talebini yükselterek 5.077,09 TL geçici işgöremezlik, 6.056,94 TL sürekli işgöremezlik tazminatının SGK dışındaki davalılardan, 18.823,31 TL tedavi giderinin davalı SGK’dan tahsilini istemiştir.Davalılar, davanın reddini istemiştir.
 
@@ -140,6 +158,8 @@ Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak, davacının k
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı SGK vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle, davalı SGK vekilinin temyiz itirazlarının kabulü ile, Birleştirilen 2012/366 esas sayılı dosyaya ilişkin B başlıklı hüküm fıkrasının 1 nolu bendinde yer alan “Davacının tedavi gideri alacağının ıslah dilekçesi dikkate alınarak kabulü ile, 18.823,31 TL tedavi gideri alacağının kaza tarihi olan 16.09.2006 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı SGK'dan alınarak davacıya verilmesine” cümlesindeki “kaza tarihi olan 16.09.2006 tarihinden itibaren” ibaresi hükümden çıkartılarak yerine “13.096,61 TL kısmına 05/10/2006 fatura tarihinden, 2.479,04 TL kısmına 14/10/2006 fatura tarihinden, 3.027,24 TL kısmına 14/10/2006 fatura tarihinden, 130,00 TL kısmına 09/11/2006 fatura tarihinden, 90,42 TL kısmına 06/03/2007 fatura tarihinden itibaren” ibaresinin yazılmasına ve birleştirilen davaya ilişkin hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 17. HD 2014/487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106048700)
 
 Davacı vekili, müvekkillerinin trafik sigortası bulunmayan araçta yolcu olarak bulundukları sırada meydana gelen tek taraflı kazada yaralandıklarını belirterek çalışma gücü kaybı nedeni ile fazlaya dair haklarını saklı tutarak ... için 4.000,00.-TL, ... için 3.500,00.- TL olmak üzere toplam 7.500,00.-TL maddi tazminatın temerrüt tarihinden itibaren işleyecek ticari faizi ile tahsilini talep etmiş, talebini ıslah dilekçesi ile arttırmıştır.
 
@@ -154,6 +174,8 @@ O halde mahkemece, davacıların yolcusu olduğu aracın trafik sigortasız olma
 SONUÇ:Yukarıda açıklanan nedenlerle davalı G.. H.. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/16571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785956200)
 
 Davacılar vekili asıl ve birleştirilen dava ile, davalı taraflara ait araç sürücülerinin kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı ... için 8.000 TL destek, 6.000 TL manevi, ... için 5.000 TL destek, 7.000 TL manevi, ... için 6.000 TL destek, 7.000 TL manevi tazminatın ticari reekont faizi ile müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir. Davacılar vekili ıslah ile maddi tazminat talebi miktarı toplamını ... yönünden 25.374,07 TL'ye yükseltmiştir.
 
@@ -170,6 +192,8 @@ Sözü geçen davanın kesinleşmesi durumunda davacı ... Hesabının eldeki da
 4 nolu bentte açıklanan nedenlerle de davalı ... Hesabının temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve 990.00 TL vekalet ücretinin davalı ...'den alınarak duruşmada vekille temsil olunan davacılara verilmesine …
 
 ## Yargıtay 17. HD 2013/12383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785559500)
 
 Davacılar vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı ... için 10.000 TL destek,80.000 TL manevi, diğer davacılar için de 10.000'er TL destek, 60.000'er TL manevi tazminatın kaza tarihinden itibaren işleyecek faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -189,6 +213,8 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... vekili i
 
 ## Yargıtay 10. HD 2013/9035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440602900)
+
 Davacı kurum, 506 sayılı kanunun 39. maddesi gereği, trafik kazası neticesi yaralanan sigortalı için sarf olunan giderlerin tahsiline karar verilmesini talep etmiştir.
 
 Mahkemece, davanın kabulüne karar verilmiştir.
@@ -204,6 +230,8 @@ Yasa Koyucu tarafından, trafik kazası nedeniyle sağlık hizmet sunucularınca
 SONUÇ: Hüküm fıkrasının 1.fıkrasında yer alan “701,40 TL" sözcüklerinin silinmesine, yerine “245,39 TL” sözcüklerinin yazılmasına, aynı fıkranın sonuna “söz konusu alacağın daha önce kesinleşen...1. İş Mahkemesinin 2002/225 Esas, 2007/499 Karar sayılı dosyasında müteselsilen sorumluluk çerçevesinde başkaca kişilerden de tahsiline hükmedilmiş olduğu hususunun kurumca kararın infazı esnasında gözetilmesine” cümlesinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 17. HD 2013/8985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614926400)
 
 Davacılar vekili, davalıların sürücüsü ve işleteni oldukları ambulansın, 12.08.2005 tarihinde müvekkillerinin desteği olan ... ’nın kullandığı araca çarpması sonucunda adı geçen kişinin yaşamını yitirdiğini belirterek ölenin anne ve babası olan davacılar için 2.500,00 er TL maddi ve 50.000,00 er TL manevi tazminatın, ölenin kardeşleri; ...,... için 25.000,00 er TL manevi, diğer kardeş ... için de 35.000,00 TL olmak üzere toplam 190.000,00 TL tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir. Dava dilekçesinde fazlaya ilişkin haklar saklı tutulmuştur. Davacılar vekili tarafından 11.09.2009 tarihli ıslah dilekçesi verilerek maddi tazminat istemi, yargılama sırasında düzenlenen bilirkişi raporu doğrultusunda artırılmıştır.
 
@@ -235,9 +263,13 @@ Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş
 
 ## Yargıtay 10. HD 2013/2738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460234200)
+
 İnceleme konusu karar, Asliye Hukuk Mahkemesince karara bağlanan 5434 sayılı Yasanın 129. maddesi uyarınca trafik kazası sonucu ölen Emekli Sandığı iştirakçisinin haksahiplerine ödenen dul ve yetim aylıkları ile bağlanan peşin sermaye değerinin rücuan tahsili isteğine ilişkin olup, dosyanın Yargıtay 4. Hukuk Dairesine GÖNDERİLMESİNE, 19.02.2013 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2011/11402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794140800)
 
 Davacılar vekili, davalıların maliki sürücüsü ve Zorunlu Mali Sorumluluk Sigortacısı oldukları iki aracın çarpıştığını, davalı ... idaresinde bulunan araçta yolcu olarak bulunan ...’ın bu kazada vefaat ettiğini, davacıların ölenin anne baba, eş ve çocukları olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere 2.000 TL. cenaze ve defin gideri her bir davacı için ayrı ayrı 5.000 TL. olmak üzere 25.000 TL. maddi tazmiatın davalılardan tahsiline, her bir davacı için ayrı ayrı 12.000 TL. olmak üzere 60.000 TL. manevi tazminatın sigorta şirketleri dışındaki davalılardan tahsilini talep etmiş, ıslah dilekçesi ile her bir davacı için ayrı ayrı ıslah ederek toplam 169.541,16 TL. maddi tazminatın tahsilini istemiştir.
 
@@ -257,6 +289,8 @@ SONUÇ; Yukarıda 1 numaralı bentte açıklanan nedenlerle taraf vekillerinin d
 
 ## Yargıtay 10. HD 2010/13933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17061600)
+
 Trafik kazası sonucu ölen sigortalının hak sahiplerine bağlanan peşin sermaye değerli gelirin, 1479 sayılı Yasanın 63. maddesi uyarınca tazmini davasının yapılan yargılaması sonunda; ilâmda yazılı nedenlerle davanın kabulüne ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatı tarafından istenilmesi üzerine tetkik hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
 
 …
@@ -264,6 +298,8 @@ Trafik kazası sonucu ölen sigortalının hak sahiplerine bağlanan peşin serm
 Sonuç: Temyiz edilen hükmün yukarıda açıklanan nedenlerle (BOZULMASINA)
 
 ## Yargıtay 21. HD 2008/10204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82075300)
 
 Mahkemece; davalı B. Et ve Gıda Mad.
 

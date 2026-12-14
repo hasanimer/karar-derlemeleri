@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2021/1684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701269400)
+
 İstinaf nedenleri: Vefat edenin emniyet kemeri takmaması nedeniyle davacı için hesap edilen tazminattan müterafik kusur indirimi yapılması gerektiği, faiz başlangıç tarihinin yanlış belirlendiği, kısmi ödemenin göz ardı edildiği, hususlarına ilişkindir. 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince istinaf edenin sıfatına, istinafın kapsam ve nedenleriyle kamu düzenine ilişkin olup resen gözetilmesi gereken hususlarla sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava, trafik kazasından kaynaklanan destekten yoksun kalam maddi tazminatı istemine ilişkindir.
 1-Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle; dosya kapsamına göre davacı tarafça davalı sigorta şirketine 08.08.2017 tarihinde başvurulduğu, davalı sigorta şirketinin başvuru tarihinden itibaren 8 iş günü sonunda temerrüde düştüğü anlaşılmakla, yerel mahkemece faiz başlangıç tarihinin temerrüt tarihi olarak 21/08/2017 tarihinin kabulü ile bu tarihten itibaren tazminata faiz işletilmesine karar verilmesinde bir isabetsizlik bulunamamasına göre davalı sigorta şirketi vekilinin aşağıdaki paragraf dışındaki sair istinaf itirazları yerinde görülmeyerek reddi gerekmiştir. 2-Davalı taraf, cevap dilekçesinde yolcu olan desteğin emniyet kemeri takmadığını, bu nedenle müterafik kusurlu olduğunu savunmuştur. Desteğin, ölüm nedeni künt travmaya bağlı beyin kanaması olup, kaza tespit tutanağında destek ...'in emniyet kemeri takmadığı işaretli olmakla; bu husus BK.nun 44. maddesi uyarınca desteğin müterafik kusuru kabul edilmeli ve bu nedenle de belirlenecek kusur oranında bir indirim yapılması zorunludur.
 Bu itibarla; davalı sigorta şirketince 22/11/2017 havale tarihli cevap dilekçesi ile müterafik kusur savunmasında bulunulduğu halde, Yargıtay 17. HD'nin yerleşmiş içtihatları uyarınca, somut olayda BK. 44. maddesi (TBK 52. md) uyarınca davacı taraf için hükmedilen tazminattan %20 oranında müterafik kusur indirimi yapılması gerekirken, bu hususun karar yerinde değerlendirilmemiş olması doğru görülmemiştir. (Bknz. Yargıtay 17. HD'nin, 2016/14310 E., 2017/12146 K.
@@ -30,6 +32,8 @@ Sayılı ilamı) Ancak yukarıda (2) nolu bentte açıklanan yanılgının gider
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-)İstanbul 16. Asliye Ticaret Mahkemesi'nin 29/01/2019 tarih ve 2017/879 Esas, 2019/60 Karar sayılı kararına karşı davalı sigorta şirketi vekilinin istinaf başvurusunun (1) nolu bentte açıklanan nedenlerle REDDİNE; yukarıda (2) nolu bentte açıklanan nedenlerle KABULÜNE, (a)Davalı sigorta şirketinden alınan istinaf karar peşin harcının iadesine, (b)İstinaftaki yargılama giderlerinin takdiren istinaf eden üzerinde bırakılmasına, (c)Duruşma yapılmadığından vekalet ücreti takdirine yer olmadığına, 2-)İstanbul 16. Asliye Ticaret Mahkemesi'nin 29/01/2019 tarih ve 2017/879 Esas, 2019/60 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696481800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -44,6 +48,8 @@ Müterafik kusur indirimi nedeniyle tazminattan indirilen miktar, yasal düzenle
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davalı vekilinin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694043800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi( sürekli ve geçici maluliyet) tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -100,6 +106,8 @@ Somut trafik kazasında davacı yana ( iş verene kimi eksiklikleri varsa bu da 
 
 ## İstanbul BAM 40. HD 2021/1343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694065100)
+
 Dava, trafik kazasından kaynaklanan bakıcı gideri, geçici iş göremezlik ve sürekli iş göremezlik tazminatı isteminde ilişkindir.
 
 …
@@ -112,6 +120,8 @@ Kaza tespit tutanağından motosiklet sürücüsünün ehliyetnamesinin bulunmad
 
 ## İstanbul BAM 9. HD 2021/1318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669166500)
+
 Dosya kapsamından, 28/09/2012 tarihinde davalı sürücü ... sevk ve idaresindeki ... plakalı aracın karşıdan karşıya geçiş yapmak isteyen yaya olan davacı ...' ye çarpması ile gerçekleşen trafik kazası neticesinde, davacının yaralandığı ve bu yaralanmasına bağlı olarak, davalı sürücü, işleten ve sigortacıdan maddi ve manevi tazminat talep edildiği anlaşılmaktadır. Davalıların kusura ilişkin istinaf talebi bakımından değerlendirme yapıldığında; aynı olay nedeniyle ceza yargılamasının yapıldığı İstanbul 86. Asliye Ceza Mahkemesi' nin 2014/99-153 EK sayılı dosyasından alınan 15/07/2014 tarihli bilirkişi raporunda, davalı sürücünün alt düzeyde tali, yayanın asli derecede kusurlu olduğu belirlenmiş, bu rapora dayanılarak verilen karar temyiz edilmeden kesinleşmiştir.Mahkemece alınan kusura ilişkin raporda, yaya davacının birinci derece %80, davalı sürücünün ikince derecede %20 oranında kusurlu olduğu belirlenmiştir.
 Bu durumda Mahkemece alınan kusur raporu ile ceza yargılaması sırasında alınan kusur raporlarının, kaza tespit tutanağı anlatımının birbiriyle örtüştüğü ve olayın oluşuna uygun düştüğü nazara alındığında kusura ve davacıya atfedilecek bir müterafik kusur bulunmadığından şartları oluşmayan TBK 52. maddesinin uygulanmasına yönelik istinaf itirazları yerinde değildir. Karayolları Trafik Kanunu'nda manevi tazminat konusunda özel bir düzenleme yapılmadığından trafik kazası nedeniyle oluşan cismani zarar nedeniyle manevi tazminat talep edilmesi halinde TBK'da manevi tazminata ilişkin hükümler uygulanacaktır.
 
@@ -120,6 +130,8 @@ Bu durumda Mahkemece alınan kusur raporu ile ceza yargılaması sırasında al�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile davalılar ... ve ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690391600)
 
 Alınan ilk bilirkişi raporunda BK.52 çerçevesinde davacının müterafik kusuruna değinilmiş; taraf itirazları sonrasında 2.11.2015 tarihli 2.rapor alınmış ve yine bir kısım itiraz üzerine 8.12.2016 tarihli ek rapor alınmış gerekçeli ve yeterli incelemeye dayalı 2.rapor ve ek rapor hükme esas alınmıştır. Alınan ilk raporda davacının ortak kusurundan söz edilse de; yanlar arasındaki e-posta yazışmaları davalının farklı renkteki ön göğüs parçasının orjinali ile ne zaman değişeceği bilgisini vermek yerine doğrudan servis hizmetini iptal etmesi nedeniyle davacının müterafik kususundan bahsedilemeyeceği anlaşılmıştır. Davacı yan kazadan hemen sonra araç kiraladığını gösterir fatura sunmuş ancak bu faturanın içeriği bilirkişilerce doğrulanamadığı gibi; sigorta şirketince ikame araç sağlanıp sağlanmadığı hususu da da dosyaya yansımamıştır. Böyle olmakla beraber; kazalı aracın yasal onarım periyodu dışında davalı yanın sorumlu olacağı dönemler arasında hayatın olağan akışı başka aracın kullanılmasını zorunlu kılacağından bilirkişi raporundaki hesaplamaya itibar edilerek davacının 7.030.TL zararı olacağı sonucuna varılmıştır.
 Davacı yan hesaplamada baz alınan günlük tutarı itiraz etmiş ise de; bilirkişi raporunda ibraz edilen kiralamada sözleşmenin değerlendirilebilir bir belge olmadığını, araç bilgisine ulaşılamadığını açıkça belirttiğinden ancak ortalama değer dikkate alınarak yapılacak hesaplamanın doğru olacağı sonucuna varılarak günlük 150.TL den yapılan hesap hükme esas alınmıştır. Davalının aracın arıza değil hasar ile gelmesi nedeniyle yönetmeliğin uygulanamayacağı iddiası; garantiye tabi satış söz konusu olduğundan dikkate alınmamıştır. Davacının kazadan sonra derhal araç kiralaması tüm döneme ilişkin kira bedelinin davalıdan tahsilini zorunlu kılmadığından 15 günlük onarım süresi dışında 37 gün için hesap yapılmış, sürenin başlangıcı davalıya aracın onarım için teslim tarihi gözetilerek (15.8.2013) değerlendiilmiştir. Tüm bu gerekçelerle davacının davasının kısmen kabulüne" karar verilmiştir. Davacı vekili istinaf dilekçesinde;
@@ -133,6 +145,8 @@ Davacı vekilinin istinaf sebepleri incelendiğinde;
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun Bakırköy 7. Asliye Ticaret Mahkemesi'nin 30/05/2017 tarih ve 2013/489 E. 2017/474 K. sayılı kararına karşı taraf vekillerince yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/1053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664681700)
 
 Dava, trafik kazasından kaynaklanan yaralanma nedeniyle trafik sigortacısından maddi tazminat istemine ilişkindir.
 

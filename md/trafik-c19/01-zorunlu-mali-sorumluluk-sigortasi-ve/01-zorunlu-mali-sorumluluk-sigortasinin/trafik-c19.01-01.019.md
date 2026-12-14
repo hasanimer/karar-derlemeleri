@@ -147,6 +147,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numa
 
 ## Adana BAM 3. HD 2026/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201433500)
+
 Davalı vekilinin cevap dilekçesinde özetle; Öncelikle yetki itirazında bulunduklarını, meydana gelen kazada müvekkili şirketin herhangi bir sorumluluğunun bulunmadığını, müvekkili şirketin sorumluluğunun poliçe limiti ile sınırlı olabileceğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -213,6 +215,8 @@ Davacının yolcu olarak bulunduğu otobüs/minibüsün trafik kazası yapması 
 Davalı . . Turizm İnşaat Nakliye Sanayi ve Ticaret Limited Şirketi vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2026/991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200336600)
 
 Davalı ... vekili cevap dilekçesinde; davacının tüm talepleri zamanaşımına uğradığı, bu sebeple zamanaşımı itirazında bulunulduğu, somut olay ... İli sınırlarından gerçekleştiğinden yetkili mahkeme ...
 

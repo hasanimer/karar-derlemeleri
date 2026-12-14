@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172668500)
+
 Davacı vekili dava dilekçesinde; 05.05.2021 tarihinde davacının aracı ile davalıya Motorlu Kara Taşıtları İhtiyari Mali Sorumluluk Sigortası (..............) Poliçesi ile sigortalı aracın karıştığı çift taraflı trafik kazası sonucunda davacının aracının hasar gördüğünü ve değer kaybına uğradığını, davalıya sigortalı aracın ZMSS poliçesini düzenleyen dava dışı sigorta şirketinin davacıya 21.06.2021 tarihinde 43.000,00 TL tazminat ödediğini, yapılan ödeme ile ZMSS poliçe teminatının tükendiğini, bu nedenle davacının aracında meydana gelen değer kaybına ilişkin zararın davalı nezdinde düzenlenen İMSS poliçesi kapsamında tazmin edilmesi gerektiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL değer kaybı tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah dilekçesiyle talebini 81.000,00 TL’ye yükseltmiştir.
 
 …
@@ -37,6 +39,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının "6.SONUÇ" başlıklı hüküm kısmına (4) nolu bentten sonra gelmek üzere, "5. Reddedilen kısım üzerinden, yürürlükteki karar tarihinde geçerli Avukatlık Asgari Ücret Tarifesi ve 5684 sayılı Sigortacılık Kanununun 30/17. maddesi uyarınca 592,00 TL vekâlet ücretinin başvurandan tahsil edilerek davalı ... şirketine ödenmesine," bendinin eklenmesine ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2024/13205 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115176100)
 
 Davacı vekili dava dilekçesinde; davalıya Kasko (İMM) poliçesi ile sigortalı aracın sürücüsü ile davacı arasındaki 15.01.2021 tarihinde meydana gelen kaza neticesinde müvekkiline ait aracın değer kaybına uğradığını, davalıya sigortalı araç sürücüsünün kazada tam kusurlu olduğunu, kaza nedeni ile Zorunlu Mali Mesuliyet Sigortası tarafından 43.000,00 TL hasar bedelinin ödendiğini, ZMM poliçesi limitinin dolmuş olması nedeni ile bilirkişi raporu ile belirlenen 100.000,00 TL değer kaybının davalı sigortanın İhtiyari Mali Mesuliyet teminatı dahilinde olduğunu beyanla fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 10,00 TL değer kaybının 16.07.2021 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini, 13,40 TL baro pulu, 8,50 TL vekalet harcı ve yargılama giderlerinin davalıdan tahsilini talep etmiş, talebini 57.000,00 TL olarak ıslah etmiştir.
 
@@ -56,6 +60,8 @@ Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 3. HD 2024/3953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098485100)
+
 Davacı vekili; davacının 34 JZ ... plakalı Jeep Marka 2012 Model otomobili ... Tic. T.A.Ş'den 219.853,25 TL 'ye satın aldığını, aracın seyir halinde iken 24.02.2016 tarihinde mekanik motor arızası vererek sürüş esnasında davacı ve harici yolcular açısından tehlike yaratacak şekilde stop ederek durduğunu, oto kurtarıcı çağrıldığını, davalı ...
 
 …
@@ -71,6 +77,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107414300)
 
 Davacı, 2013 yılı şubat ayında Opel marka araç satın aldığını, aracıyla 07.08.2013 tarihinde Kırklareli'den İstanbul istikametine giderken aracın hararet ikazı vermesi üzerine aracını güvenlik şeridine çektiğini ve aracın çekici ile servise getirildiğini, aracında yapılan kontrolde devir daim pompasının arızalandığının söylendiğini, ancak arızanın neden kaynaklandığı konusunda bilgi verilmediğini ve aracın 15.08.2013 ya da 16.08.2013 tarihinde teslim edileceğinin bildirildiğini, 15.08.2013 tarihinde servise gittiğinde aracının işlemlerinin tamamlanmadığını, sonradan aracın motorunun tamamen söküldüğünü öğrendiğini, ancak bu konuda servisin kendisine herhangi bir bilgi vermediğini, Opel Türkiye ile yaptığı görüşmelerde aracının değiştirilmesini veya ücretinin tarafına misli ile iade edilmesini talep ettiğini, ancak bu taleplerinin kabul edilmediğini, aracının garanti kapsamında olduğunu ve 23 gün yetkili serviste kaldığını ve birçok parçasının değişmesi dolayısıyla aracın orijinalliğinin bozulduğunu ve değer kaybına uğradığını ileri sürerek, ayıplı malın değiştirilmesine karar verilmesini istemiştir.
 
@@ -88,6 +96,8 @@ Bozmaya uyan Mahkemece verilen 06/01/2018 tarihli ve 2016/370 E., 2017/355 K. sa
 
 ## Yargıtay 3. HD 2024/589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016558300)
+
 İlk Derece Mahkemesince bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -103,6 +113,8 @@ Dairece verilen, 09.06.2022 tarihli ve 2022/3625 E., 2022/5658 K. sayılı ilaml
 İlk Derece Mahkemesi kararının 6100 sayılı 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044156300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davalı satıcı firma yönünden davanın kısmen kabulüne, diğer davalılar yönünden husumet yokluğu nedeniyle reddine karar verilmiştir.
 
@@ -126,6 +138,8 @@ Davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve 
 
 ## Yargıtay 4. HD 2024/366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105327900)
+
 Mahkemece, Dairemiz bozma ilamına karşı direnilmesine ve davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -146,6 +160,8 @@ Murat VURAL'ın 06.02.2006 tarihli raporuna ve tüm dosya kapsamına göre araç
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeple davalı vekilinin temyiz itirazının kabulü ile temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/12039 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118349700)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -169,6 +185,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenle davalı 
 
 ## Yargıtay 4. HD 2023/11684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117638300)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -191,6 +209,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 4. HD 2023/9990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049374200)
+
 Davacı vekili dava dilekçesinde; 02.03.2020 tarihinde davalının trafik sigortacısı olduğu aracın davacıya ait araca çarpması neticesinde davacının aracında hasar ve değer kaybı oluştuğunu belirterek 45.445,89 TL bakiye değer kaybının davalıdan tahsilini talep etmiştir.
 
 …
@@ -206,6 +226,8 @@ Dairemiz uygulamasına göre değer kaybının tespitinde, aracının modeli, ma
 Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/5962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981803700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıdan 23.11.2016 tarihinde satın aldığı sıfır aracın birkaç kez servise gittiğini ve uzun süre serviste kalması nedeniyle kullanılamadığını, araç değişimi talebinin kabul edilmediğini, müvekkilinin aracı işçi servisi olarak kullandığını, motor arızası sebebiyle 2,5 ayı bulan ve hala devam etmekte olan tamir süresi zarfında müvekkilinin işçilerinin ulaşımını taksi ile sağlamak zorunda kaldığını, halihazırda garanti kapsamında olduğunu ileri sürerek söz konusu aracın birebir yenisi ile değiştirilmesine, müvekkilinin söz konusu aracın tamiri sırasında işçilerin ulaşımına harcadığı ulaşım bedelinin tespit edilerek faizi ile birlikte davalıdan tahsiline, dava konusu aracın, gördüğü tamir ve bakım sonucu değişen parçaları nedeniyle değer kaybı bulunduğundan değişim talebinin reddi halinde değer kaybının faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -224,6 +246,8 @@ niteliğindeki arızanın serviste garanti kapsamında giderildiği, yapılan pa
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası ve 373 üncü maddesinin beşinci fıkraları uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/5794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967450200)
 
 Davacı vekili dava dilekçesinde; davalı Mez Motorlu Araçlar Paz. Tic. ve San. Ltd.
 
@@ -244,6 +268,8 @@ Dava, taraflar arasında satışı gerçekleştirilen ticari aracın ayıplı ol
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032818000)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -266,6 +292,8 @@ Davalılar vekillerinin yerinde görülmeyen temyiz itirazlarının reddi ile us
 
 ## Yargıtay 3. HD 2023/3893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032754300)
+
 1\.
 
 …
@@ -281,6 +309,8 @@ Bu itibarla, temyizen incelenen karar, tarafların karşılıklı iddia ve savun
 Yukarıda (2) No’lu paragrafta açıklanan nedenlerle davacının yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1185 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964540300)
 
 Davacı; davalı şirketten 05.08.2020 tarihinde 0 km olarak satın aldığı aracın muhtelif yerlerinde bir süre sonra renk değişimlerinin ve boya dökülmelerinin meydana geldiğini, bu durumu fark ettikten hemen sonra ayıbın tespiti için ekspertiz incelemesi yaptırdığını, 11.06.2021 tarihli ekspertiz raporu ile aracın gizli ayıplı olduğunun tespit edildiğini, her ne kadar davalı tarafça aracın tavanının boyanması teklif edilmiş ise de, araçta boya sonrası meydana gelecek değer kaybı nedeniyle teklifi kabul etmediğini, aracın ayıpsız misli ile değiştirilmesi yönünde seçimlik hakkını kullanıp bu yönde davalıya ihtarname çekmesine rağmen olumlu bir cevap alamadığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, davaya konu aracın ayıpsız misli ile değiştirilmesini, yapmış olduğu toplam 876,45 TL ekspertiz ve ihtarname masrafının yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -299,6 +329,8 @@ Hal böyle olunca İlk Derece Mahkemesince; yukarıda açıklanan maddi ve hukuk
 6100 sayılı Kanun'un 373 üncü maddesinin birinci fıkrası uyarınca temyiz olunan Bölge Adliye Mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2023/1150 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911957300)
 
 Davacı, 19.06.2012 tarihinde Toyan A.Ş’den Toyota Corolla marka 2012 model otomobil satın aldığını, otomobilin 3 yıllık garanti kapsamında bulunduğunu, ayrıca ekstra garanti ile garanti süresini uzattığını, aracın her türlü bakımını Toyota servisinde yaptırdığını, aracın serviste yağının değişim aşamasında ne kadar yağ çıkarıldığının kayıtlara alınmadığını veya alınmışsa da kendisine bildirilmediğini, bu nedenle hasarın geç tespitinin servis yani davalı personeli kusurundan kaynaklandığını, otomobilinin iki yıllık ve km olarak garanti süresi dolmadan yağ lambasının yanması üzerine aracı davalı şirkete götürerek aracın yağ yakması nedeniyle yenisi ile değişimini talep ettiğini, davalı şirketin yaptığı incelemeler neticesinde yağını tamamladıklarını ve 60.000 km bakımının yapılması ardından aracın 68.000 km’de yapılacak kontrolde tam hasarın tespit edilebileceğinin belirtildiğini, belirtilen sürelere uyduğunu ve davalılar tarafından tüm kontroller yapıldıktan sonra motorun komple blok halinde değiştirilmesi gerektiğinin bildirilerek aracın yenisi ile değiştirilme talebinin kabul edilmediğini, üretici hatasından oluşan bu durumun otomobilin niteliğinde bir eksiklik oluşturup, bu
 araçtan beklediği faydaları azalttığı gibi aracın maddi değer veya ekonomik değer kaybına sebebiyet verdiğini beyan ederek; dava konusu otomobilin öncelikle misli ile değişimine, bunun mümkün olmaması halinde dava konusu otomobilin iadesine ve ödemiş olduğu bedelin ve aksesuar bedelleri dahil temerrüt/dava tarihinden itibaren işleyecek avans faizi ile iadesine, bunun mümkün olmaması halinde, dava konusu otomobilin ücretsiz onarımı ve ayıp oranında indirim yapılarak temerrüt/dava tarihinden itibaren işleyecek avans faizi ile ödenmesine karar verilmesini istemiştir.

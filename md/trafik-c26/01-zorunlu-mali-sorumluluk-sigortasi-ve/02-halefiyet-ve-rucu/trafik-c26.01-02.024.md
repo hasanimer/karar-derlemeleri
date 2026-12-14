@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2020/688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579661000)
+
 Esas sayılı dosyasıyla davalılar aleyhine takip başlatıldığı, davalı borçluların itirazı üzerine takibin durmasına karar verildiğinden eldeki itirazın iptali davası açılmıştır.Bir davada, birden fazla genel ve özel yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda bir seçimlik hakka sahiptir. Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede açarsa, o zaman şeçme hakkı davalılara geçer. Somut olayda, davalı sigorta şirketinin merkezinin Maslak/İstanbul olduğu anlaşılmaktadır. Dolayısı ile davacının birden çok mahkemenin yetkili olduğu ve kesin yetki kuralının bulunmadığı bu davada, davayı davalı sigorta şirketinin merkezinin bulunduğu İstanbul Adliyesinde açarak yetkili mahkemeyi seçmiş olduğu anlaşıldığına göre, davalı ... vekilinin mahkemenin yetkisine yönelik istinaf iddia ve itirazı yerinde değildir.
 2918 sayılı Karayolları Trafik Kanunu'nun 88. maddesi gereğince motorlu aracın sebep olduğu bir kazada, üçüncü kişinin uğradığı zarardan dolayı birden fazla kişi tazminatla yükümlü bulunuyorsa, bu kişiler zarardan müteselsil olarak sorumlu tutulurlar.Dava konusu ilamın dayandığı trafik kazasının meydana gelmesinde her iki araç sürücüsünün de kusurlu olması halinde işletenlerin 2918 sayılı kanun kapsamındaki sorumluluklarını yüklenen sigorta şirketlerinin sorumluluğu da limit dahilinde olmak kaydıyla müteselsil sorumluluktur. BK'nın 146. maddesi gereğince, kendisine düşen paydan fazla ifada bulunan borçlunun, ödediği fazla miktarı diğer borçlulardan isteme hakkı vardır. Bu durumda borçlu, her bir borçluya ancak payı oranında rücu edebilir. Aynı Kanun'un 147. maddesine göre de diğerlerine rücu hakkına sahip olan borçlulardan her biri, ifa ettiği miktar oranında alacaklının haklarına halef olur. Davacı, davalılar ile müteselsilen sorumlu tutulduğu mahkeme ilamına dayanılarak başlatılan icra dosyasına ödeme yapmış, ödemenin dayandığı ilam, temyizden feragat nedeniyle kesinleşmiştir.
 
@@ -30,9 +32,13 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... yukarıda esa
 
 ## İstanbul BAM 46. HD 2020/660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616548400)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava, trafik kazası nedeniyle araç sahibine ödenen bedelin rücuen tahsili isteminden doğan icra takibine karşı açılan menfi tespit istemidir.Dairemizin görev alanı HSK'nın 02/09/2020 tarihli kararında belirtilen işlerle sınırlıdır.Hakimler ve Savcılar Kurulu'nun 02/09/2020 tarihli İstanbul Bölge Adliye Mahkemesi iş bölümü kararı gereğince Trafik Kazası nedeniyle rücuen tazminat istemlerine ilişkin ilamların istinaf incelemeleri 17 ve 45 Hukuk Dairelerine ait olup istinaf incelemesi yönünden bu daireler görevlidir.Hal böyle olunca HMK 352.madde gereğince; dava dosyasının görevli İstanbul Bölge Adliye Mahkemesi 17 ve 45. Hukuk dairesine gönderilmesine karar vermek gerektiği kanaatine varışmış ve aşağıdaki şekilde hüküm tesis edilmiştir.
 
 ## İstanbul BAM 12. HD 2020/474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578037400)
 
 İLK DERECE MAHKEMESİ KARARI :Mahkemece; taşıma sözleşmesine ilişkin davada CMR konvansiyon hükümleri gereğince taşıma esnasında şoför olan davalı ...' ın pasif husumet ehliyetinin yokluğu nedeniyle reddine ,diğer davalı taşıyıcının CMR hükümleri uyarınca sorumluluktan kurtulma hallerinin hiçbirisini ispat edemediği, bilirkişi kurulunca yapılan tespit neticesinde 261.436,21- TL olarak hesaplanan bedelden CMR hükümleri gereğince davalı ...'ın sorumlu olacağı, CMR 27/1.
 
@@ -50,6 +56,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 8. HD 2020/428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577211500)
+
 Bununla birlikte, Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4.d maddesinin dayanağını teşkil eden KTK'nun 48. maddesinin yasaklamayı düzenleyen ilk fıkrasında, alkollü içki almış olması nedeniyle güvenli araç sürme yeteneklerini kaybetmiş kişilerin karayolunda araç sürmeleri yasaklanmış olup, aynı maddenin 2. fıkrasındaki yönetmelik düzenlenmesine olanak tanıyan hükümde, yasaklama yetkisi yönetmeliğe bırakılmış olmadığından, Karayolları Trafik Yönetmeliğinin 97. maddesinde, yukarıda anılan yasa hükmü tekrarlandıktan ve mütakip, uyuşturucu veya keyif verici maddeler ile alkollü içkilerin oranlarının ne şekilde saptanacağı belirlendikten sonra, yasada yer alan hükmü dikkate almadan salt 0.50 promilin üstünde alınan alkol miktarına göre araç kullanma yasağı getirilmesinin yasal dayanağı bulunmadığından geçersiz bulunmaktadır. Geçersiz yönetmelik hükümlerinin yasaya aykırı bir şekilde genel şart olarak kabülü de mümkün değildir. O halde, hasarın teminat dışı kalabilmesi için kazanın meydana geliş şekli itibariyle sürücünün salt (münhasıran) alkolün etkisi altında kaza yapmış olması gerekmektedir.
 Diğer bir anlatımla, sürücünün alkollü olması tek başına hasarın teminat dışı kalmasını gerektirmez. Üstelik, böyle bir durumda hasarın teminat dışı kaldığının ispat yükü TTK'nun 1281. maddesi hükmü gereğince sigortacıya düşmektedir. Yargıtay'ın yerleşik uygulamalarında; sürücünün aldığı alkolün oranının doğrudan doğruya sonuca etkisi bulunmadığından, mahkemece nöroloji uzmanı, hukukçu ve trafik konusunda uzman bilirkişilerden oluşan bilirkişi kurulu aracılığıyla olayın salt alkolün etkisiyle gerçekleşip gerçekleşmediğinin, alkol dışında başka unsurlarında olayın meydana gelmesinde rol oynayıp oynamadığının saptanması, sonuçta olayın tek başına alkolün etkisiyle meydana geldiğinin belirlenmesi durumunda, oluşan hasarın poliçe teminatı dışında kalacağından davanın kabulüne aksi halinde reddine karar verilmesi gerekeceği ilkesi benimsenmektedir(YHGK 23.10.2002 gün ve 2002/11-768-840; YHGK 7.4.2004 gün ve 2004/11-257-212; YHGK 2.3.2005 gün ve 2005/11-81-18; YHGK 14.12.2005 gün 2005/11-624-713 sayılı ilamları).
 
@@ -60,11 +68,15 @@ HÜKÜM: Gerekçe uyarınca; 1-Davalı ... Sigorta A.Ş. vekilinin istinaf taleb
 
 ## İstanbul BAM 40. HD 2020/364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577364700)
+
 Davacının uğradığı ileri sürülen bedensel zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının, Tıp Fakültesi Adlî Tıp Anabilim Dalı öğretim üyeleri ile davacının trafik kazasına bağlı sağlık şikâyetlerine göre doktorın katılımıyla oluşturulacak kurul tarafından, haksız fiilin meydana geldiği tarihte yürürlükte bulunan Maluliyet Tespiti İşlemleri Yönetmeliği esas alınmak suretiyle belirlenmesi gerekirken, olay tarihi itibarıyla uygulama olanağı bulunmayan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğine göre düzenlenen rapor esas alınmak suretiyle uygulama yapılması, bedensel zarar nedeniyle davacı ...'a rücuya tâbi ödeme yapılıp yapılmadığının SGK'den sorulmadan karar verilmesi doğru kabul edilmemiştir. Bu bağlamda, davacı vekilinin istinaf başvurusunun kabulüne, HMK'nin 353/1-a/6'ncı maddesi gereğince İtiraz Hakem Heyeti kararının kaldırılmasına, dosyanın yukarıda belirtilen biçimde işlem yapılmak üzere mahkemesine gönderilmesine karar verilmesi gerektiği sonucuna ulaşılmıştır.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davalı ... vekilinin istinaf başvurusunun KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2020/335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580465500)
 
 Dava, trafik kazasından kaynaklı destekten yoksun kalma tazminatı istemlerine ilişkindir.
 
@@ -80,6 +92,8 @@ SGK'dan trafik kazası sebebi ile davacılara peşin sermaye değerli ödeme yap
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2019/4070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564558300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirkete ait ... plakalı Land Rover marka 2013 model aracı ... Adına kayıtlı ve davalı ... şirketi tarafından işleten sıfatıyla uzun süreli kiralama sözleşmesiyle kullanımında olan ... plakalı araç ile 23/11/2013 tarihinde saat 02:45 de ... caddesi ... numaralı binanın önünde park halinde iken hasara uğratıldığını, müvekkilinin kazanın oluşumunda bir kusurunun bulunmadığını, sürücünün tespit edilemediğini, müvekkiline ait aracın sol yanında ve muhtelif kısımlarında maddi hasar ile araçta değer kaybı meydana geldiğini, zararın karşılanmaması üzerine alacağın tahsili amacıyla İstanbul ...
 
@@ -98,6 +112,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2019/3920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543164900)
+
 Borçlar Kanununun 74. maddesinde "Hakim, zarar verenin kusurunun olup olmadığı, ayırt etme gücünün bulunup bulunmadığı hakkında karar verirken, ceza hukukunun sorumlulukla ilgili hükümleriyle bağlı olmadığı gibi, ceza hâkimi tarafından verilen beraat kararıyla da bağlı değildir.Aynı şekilde, ceza hâkiminin kusurun değerlendirilmesine ve zararın belirlenmesine ilişkin kararı da, hukuk hâkimini bağlamaz" hükmü öngörülmüştür.Kazanın çift taraflı trafik kazası oluşu, ceza mahkemesi tarafından verilen kararda, kazanın oluşumunda tüm kusurun ... plaka sayılı karşı araç sürücüsü ... bulunduğu kabul edilerek, ... mahkumiyeti cihetine gidilmiş ise de, sanığın temyizi üzerine dosyanın Yargıtay'a gönderildiği ve kararın da henüz kesinleşmediği gözetildiğinde, ceza yargılamasında belirlenen kusur durumuna bağlı olmayan hukuk hakiminin dosyaya ve oluşa uygun denetlenebilir gerekçeler içeren ve kaza tespit tutanağındaki belirlemelerle de örtüşen kusur bilirkişisi raporunu, hükme esas almasında herhangi bir usulsüzlük bulunmadığından, bu yöne ilişen istinaf isteğinin reddi gerekmiştir.2-Bundan ayrı, 07/11/2012 olan kaza tarihi itibariyle uygulanması gereken yasal mevzuat ve Yargıtay'ın yerleşmiş
 uygulamaları dikkate alındığında, sürücü destek ister kendi kusuru, ister bir başkasının kusuru ile ölmüş olsun, ölüm, destekten yoksun kalanlar üzerinde doğrudan zarar doğuran bir sonuç olduğundan; desteğin kusurunun destekten yoksun kalanlara yansıtılamayacağı, araç sürücüsünün veya işleteninin tam kusurlu olması halinde dahi 3.kişi konumunda olan destekten yoksun kalan kişilerin desteğin kullandığı aracın zorunlu trafik sigortacısı olan sigorta şirketinden destek tazminatı isteme hakkına sahip olduğu konusunda duraksama bulunmamaktadır.Somut olayda davacı, görülmekte olan davayı desteğin sürücüsü olduğu ... plaka sayılı aracın trafik sigortacısına yönelterek açmış, ancak dava dilekçesinde açıkça görülmekte olan dava bakımından üçüncü kişi konumunda olduğunu ve bu nedenle de kusursuz bulunduğunu ileri sürerek, davalı tarafın oluşan zararın tazmininden sorumlu olduğunu açıklamıştır.
 
@@ -107,6 +123,8 @@ Davacı, kendisinin kusursuz üçüncü kişi olduğunu ileri sürerek, görülm
 HÜKÜM: Gerekçe uyarınca;1-İstanbul 5.Asliye Ticaret Mahkemesinin 02/112017 gün ve 2015/406 esas ve 2017/841 sayılı kararına karşı davalı ...A.Ş vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle HMK 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2019/846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562428200)
 
 Dava, zorunlu mali sorumluluk sigorta sözleşmesine dayalı rücuen tazminat istemine ilişkin yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -119,6 +137,8 @@ H Ü K Ü M :Yukarıda açıklanan gerekçe ile;A) 1-Davalı tarafın istinaf ba
 
 ## İstanbul BAM 18. HD 2018/1605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438536800)
+
 Davacı vekili; dava dışı Dr. ... tarafından davacı şirkete ait hastanede dava dışı hastanın ameliyatının gerçekleştirildiğini, bu ameliyatta doktorun hastanın karnında cisim unutması nedeniyle davacı şirket aleyhine maddi ve manevi tazminat davası açıldığını, Bursa 3. Asliye Hukuk Mahkemesinde görülen dava sonucunda 200,00TL maddi, 30.000TL manevi tazminata hükmedildiğini, Bursa ... İcra Müdürlüğü'nün ...
 
 …
@@ -126,6 +146,8 @@ Davacı vekili; dava dışı Dr. ... tarafından davacı şirkete ait hastanede 
 Dosya kapsamı incelendiğinde; davacı şirket tarafından davalı sigorta şirketine yönelik " tıbbi kötü uygulamaya ilişkin zorunlu mali sorumluluk sigorta poliçesi" kapsamında ödenen tazminat bedelinin rücuen tahsiline ilişkin açılan takibe vaki itirazın iptali davası olduğu, dava iş yeri sigortası kapsamında rücuen tazminat talebine ilişkin olduğundan, İstanbul Bölge Adliye Mahkemesi İş Bölümü Kararı gereğince istinaf incelemesi görevi 17 nci Hukuk Dairesine aittir.
 
 ## İstanbul BAM 9. HD 2018/1355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449861700)
 
 Davacı vekili, dava dilekçesinde özetle; müvekkili nezdinde kasko sigorta poliçesi ile sigortalı bulunan ... plakalı araç ile davalı tarafa ait ... plakalı aracın 11/06/2016 tarihinde maddi hasarlı trafik kazasına sebebiyet verdiklerini, müvekkili tarafından sigortalısına 8.671,21 TL sigorta tazminatının 01/09/2016 tarihinde ödendiğini, TTK'nın 1472/1.maddesindeki halefiyet gereğince, müvekkilinin, sigortalısının yerine geçerek alacaklı/davacı sıfatını aldığını, alacağın tahsili amacıyla davalı (borçlu) aleyhinde 31/05/2017 tarihinde, İstanbul Anadolu ...İcra Müdürlüğünün ....
 
@@ -146,6 +168,8 @@ Somut olayda, uyuşmazlık sigorta şirketi tarafından sigortalısına ödenen 
 Davacı vekilinin istinaf başvurusunun kabulü ile; İstanbul Anadolu 7. Asliye Ticaret Mahkemesi 10/04/2018 tarih, 2017/805 Esas ve 2018/368 Karar sayılı kararının HMK'nın 353/1-a-3. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410089800)
 
 Davacılar vekili başvuru dilekçesinde özetle; 18/03/2010 tarihinde meydana gelen kazada davacıların oğulları ve desteği ...'ın vefat ettiğini, kazanın oluşumunda, davalı nezdinde ZMSS poliçesi ile sigortalı bulunan ... plakalı araç sürücüsünün kusurlu olduğunu, müteveffanın araçta yolcu konumunda olduğunu, kaza nedeniyle, davacıların desteklerini kaybettiklerini iddia ederek, her bir davacı için 2.550,00 'şer TL'den olmak üzere toplamda 5.100,00 TL destekten yoksun kalma tazminatının, sigorta şirketince tazminat talebinin reddedildiği tarih olan 29/04/2016 tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -176,6 +200,8 @@ Somut olayda, 28/05/2011 tarihinde meydana gelen ve davacının yaralanmasıyla 
 Usul ve esas yönünden hukuka uygun bulunan 21/09/2016 gün ve 2016/İ.2364-2016/İHK-2425 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik olarak davalı ...vekili tarafından yapılan istinaf başvurusunun HMK. 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2018/49 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394235600)
 
 Davalı vekili, davanın TTK'nun 1472.maddesi uyarınca halefiyete dayalı olarak açıldığını, olayda KTK'nun 109/4 maddesinin tatbik imkanının bulunmadığını, alacağın zamanaşımına uğradığını, zira kazanın 12/08/2011'de meydana gelip, dava tarihi olan 12/08/2013'de zamanaşımının dolduğunu, davanın ise 23/10/2014 'de açıldığını bildirerek davanın reddini istemiştir.
 

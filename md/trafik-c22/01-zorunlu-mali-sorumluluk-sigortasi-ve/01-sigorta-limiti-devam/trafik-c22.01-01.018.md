@@ -48,6 +48,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE İstanbul 13. Asliye Ticare
 
 ## İstanbul BAM 40. HD 2026/563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203320100)
+
 Davacı vekili dava dilekçesinde özetle; davacı ...'in yönetimindeki dava dışı ...'e ait, davalı ... AŞ'ye (eski unvanı ... AŞ) Genişletilmiş Kasko Sigortası poliçesiyle sigortalı ... plakalı traktör ile ot biçtiği sırada frenlerin tutmaması nedeniyle meydana gelen tek taraflı trafik kazasında yaralandığını belirterek, belirsiz alacak davası niteliğinde 1.000 TL maddi tazminatın davalıdan tahsiline karar verilmesini talep etmiş; 20/4/2020 günü sunduğu dilekçeyle talep edilen maddi tazminat tutarını 156.579,74 TL'ye yükseltmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; ... plakalı traktörün müvekkili şirkete kasko poliçesiyle sigortalı olduğunu, sürücünün yaralanması ve sürekli sakatlığın bulunması durumunda ödenecek tazminatın Ferdi Kaza Sigortası Genel Şartları kapsamında ödenebileceğini belirterek, davanın reddini savunmuştur.
@@ -88,6 +90,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince es
 
 ## Ankara BAM 26. HD 2026/536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204366400)
+
 Davacı vekili birleşen davada, 16.09.2010 tarihine meydana gelen kaza nedeni ile davacının geçici ve sürekli iş göremezliğe uğradığını, sürekli iş göremezlik tazminatına ilişkin davanın Ankara 4. Ticaret Mahkemesinin 2012/666 Esas sayılı dosyasında devam ettiğini, davacının geçici maluliyet tazminatı ile bakım ve tedavi gidenin belirlenerek fazlaya ilişkin hakları saklı kalmak üzere 10,00 TL tazminatın kaza tarihinden itibaren işleyen avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, 21.10.2019 tarihinde verdiği ıslah dilekçesi ile 1.347,55-TL geçici iş göremezlik tazminatı, 1,021,50-TL bakıcı gideri ve 6.056,75-TL tedavi gideri isteminde bulunmuş, 23.09.2023 tarihli dilekçesi ile tedavi gideri talebini 8.826,88 TL olarak artırmıştır.
 
 Davalı vekili, kazaya karışan 26 ... ... plakalı aracın zorunlu mali sorumluluk sigortasının davalı sigorta şirketi tarafından yapıldığını, kaza nedeni ile doğan zarardan davalı şirketin poliçe limiti ile sınırlı olarak ve sigortalısının kusuru oranında sorumlu olduğunu, davacı tarafça yapılan başvuru üzerine 26.11.2012 tarihinde 62.403,72-TL ödeme yapılarak davacının tüm zararının karşılandığını ve davalı sigorta şirketinin herhangi bir sorumluluğunun kalmadığından davanın reddine karar verilmesi gerektiğini, kabul anlamına gelmemek üzere, kazanın oluşuna ilişkin kusur durumu ile davacı tarafın yaralanmasına ilişkin maluliyet durumunun yürürlükteki mevzuata uygun olarak belirlenmesi gerektiğini, kaza sırasında davacının emniyet kemeri takıp takmadığının ve hatır taşıması bulunup bulunmadığının araştırılması gerektiğini, davalı şirketin yalnızca dava tarihinden itibaren faizden sorumlu olabileceğini, uygulanması gereken faizin ise yasal faiz olduğunu, davalı sigorta şirketinin geçici iş göremezlik zararı, bakıcı gideri ve tedavi masraflarından sorumluluğunun bulunmadığını belirterek asıl ve birleşen davanın reddini savunmuştur.
@@ -107,6 +111,8 @@ Davacı vekili ve davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın
 
 ## Sakarya BAM 3. HD 2026/530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197942700)
+
 Davacı vekili dava dilekçesinde; davacıya ait araç ile davalıların sürücüsü, maliki ve sigortacısı olduğu araç arasında16.04.2022 tarihinde maddi hasarlı trafik kazası meydana geldiğini, davacının aracında meydana gelen zararın tazmini için başvuru yapıldığını ancak olumsuz cevap alındığını, kazada davalı sürücü ...'ın %100 kusurlu olduğunu, davacının aracının hasarlarından dolayı kullanılamaz hale geldiğini, aracından mahrum kaldığını ve araç kiralamak zorunda kaldığını, arabuluculuk görüşmesinden sonuç alınamadığını beyan ederek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.000 TL maddi tazminat, 100 TL ikame araç bedeli tazminatı ve 100 TL munzam zararın ticari avans faizi ile birlikte davalılardan tahsilini talep etmiş; yargılama sırasında bakiye pert bedeli talebini 52.116,58 TL'ye, araç mahrumiyet bedeli talebini 1.000,00 TL'ye artırmıştır.
 
 Davalı Allianz Sigorta vekili cevap dilekçesinde; davacı tarafın kısmi belirsiz alacak davası açmasının hukuki bir yararının olmadığını, davanın zaman aşımına uğradığını beyan ederek davanın reddini talep etmiştir.
@@ -122,6 +128,8 @@ Dava, trafik kazası nedeniyle bakiye pert bedeli, araç mahrumiyet bedeli ve de
 Mahkemece makine mühendisi ve sigortacı bilirkişilerden oluşan heyetten alınan raporda, bakiye pert bedelinin ve araç mahrumiyet bedelinin Yargıtay güncel içtihatlarına göre belirlendiği ve makul olduğu anlaşıldığından davacı vekilinin bu husustaki istinaf isteminin reddi gerekmiştir. Ancak; mahkemece davalı ZMMS ve davalı İMMS tarafından yapılan ödemeler güncellenerek belirlenen bakiye pert bedelinden düşülmek suretiyle davanın kısmen kabulüne karar verilmiş ise de; bakiye pert bedeli kaza tarihi esas alınarak belirlendiğinden davalı sigorta şirketleri tarafından yapılan ödemelerin güncelleme yapılmadan düşülmesi gerekmekte olup mahkemece resen güncelleme yapılarak bakiye pert bedeline yönelik talebin kısmen kabulü hatalı olmuştur. Yine davalı ZMMS diğer davalılarla birlikte bakiye pert bedelinden müştereken ve müteselsilen poliçe limitiyle sorumlu olup poliçe limitinin tükenmesi nedeniyle davalı ZMMS lehine vekalet ücreti takdiri de hatalıdır. Davacı vekilinin bu husustaki istinaf istemlerinin kabulü gerekmiştir.
 
 ## Ankara BAM 26. HD 2026/405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199819700)
 
 Davacı vekili dava dilekçesinde özetle; 07.09.2021 tarihinde davalı ...
 
@@ -148,6 +156,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddes
 
 ## İstanbul BAM 8. HD 2026/393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198174800)
+
 Davacı vekili dava dilekçesinde özetle; davalı ... ile davalı .....Genel Müdürlüğü'nün işleteni bulunduğu diğer davalı ...'e ait ...plaka sayılı ... davalı ...'ın sevk ve idaresindeyken meydana gelen 27/07/2014 günlü tek taraflı trafik kazasında söz konusu araçta yolculuk etmekte olan vekil edeninin ağır bir biçimde yaralandığını, eşi olan ...'nun da hayatını kaybettiğini, kazaya sebebiyet veren ...plaka sayılı aracın davalı ...A.Ş nezdinde ... sigortalı, diğer davalı sigorta şirketi nezdinde de Kasko + ...
 
 …
@@ -165,6 +175,8 @@ Asliye Ticaret Mahkemesi'nde açılan ve daha sonra aynı mahkemenin 2022/221 es
 
 ## İstanbul BAM 14. HD 2026/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205370100)
+
 Dava, davacılara ait aracın dava dışı taşıyıcı şirket tarafından taşınması sırasında meydana gelen hasar bedelinin taşıyıcının sigortacısı davalıdan tahsili istemine ilişkindir.
 
 …
@@ -176,6 +188,8 @@ Taşıyıcının sorumluluktan kurtulmasında genel sebepler ve özel sebepler a
 Ayrıca, davalı vekili, poliçe özel şartları gereğince sefere başlamadan önce yük taşıma detaylarının bildirilmemesi nedeniyle hasarın teminat dışında olduğunu savunmuş ise de, mahkeme gerekçesinde de belirtildiği üzere davaya konu taşıma işi, karayollarında yasal izinle ve belgesi alınmış ağır tonajlı, geniş çaplı ve gabari dışı taşımalara ilişkin ağırlık veya boyutları bakımından bölünmeyen özel yük kapsamında değerlendirilemeyeceğinden hasarın teminat dışı olduğu yönündeki istinaf sebebi yerinde görülmemiştir. Bu açıklamalara göre davalı vekilinin istinaf başvuru sebepleri yerinde görülmediğinden, istinaf başvurusunun reddine karar vermek gerekmiştir.Davacılar vekilinin istinaf başvurusu yönünden yapılan incelemede; Dava konusu alacak, bilirkişi incelemesi ile tespit edilebileceğinden likit nitelikte değildir. Bu sebeple mahkemece icra inkâr tazminatı talebinin reddine karar verilmesinde usul ve yasaya aykırılık görülmemiştir.Davacılar, konteyner hasar bedeli için ödeme tarihinden itibaren faiz işletilmesi gerektiğini araç hasar bedeline ise kaza tarihinden itibaren faiz işletilmesi gerektiğini, bu kabul edilmez ise Bakırköy 2.
 
 ## Ankara BAM 26. HD 2026/347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199746700)
 
 Davacı vekili, dava dilekçesinde;
 04.10.2022 tarihinde, davacıya ait araca olay yerindeki kavşakta kırmızı ışıkta kavşağa giren, davalı ...’in sürücüsü olduğu ... adına kayıtlı, davalı sigorta şirketi tarafından zorunlu mali sorumluluk sigortası ile sigortalanan aracın çarpması neticesinde, davacının aracında hasar ve değer kaybı meydana geldiğini, ayrıca davacının aracını kullanmaması nedeniyle de, araç mahrumiyeti zararı oluştuğunu, ışık ihlali yapan aracın davalı yana ait araç olduğunun MOBESE görüntüleri ile de tespit edildiğini, zararlarından davalıların sorumlu olduğunu, kaza sonrası aracı sigorta şirketi tarafından yaptırılmış ise de orijinal parçalar ile yaptırılmadığını, bu nedenle de zararının meydana geldiğini ileri sürerek; fazlaya ilişkin haklarını saklı tutarak, 100,00 TL hasar bedeli, 100,00 TL değer kaybı, 100,00 TL orijinal parça bedeli, 100,00 TL araç mahrumiyet bedeli olmak üzere 400,00 TL maddi tazminatın, araç mahrumiyeti zararı sigorta şirketi haricinde davalılardan olmak üzere davalılardan müştereken ve müteselsilen tahsilini istemiş, ıslah dilekçesi ile değer kaybı bedelini 10.000,00 TL, orijinal parça fark bedeli dahil hasar bedelini 159.955,88 TL, araç mahrumiyet bedelini 9.750,00 TL

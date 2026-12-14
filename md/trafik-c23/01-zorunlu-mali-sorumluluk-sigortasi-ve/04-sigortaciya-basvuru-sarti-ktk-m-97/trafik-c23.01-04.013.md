@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031674100)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ ATK raporunda tüm tedavi belgelerine göre maluliyet belirlendiğinden, maluliy
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalılar ... ile davalı ... vekili ve davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2024/535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003235000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın zamanaşımı nedeni ile reddine karar verilmiştir.
 
@@ -56,6 +60,8 @@ Ne var ki yukarıda açıklandığı gibi davacının iş bu davayı açmadan ö
 
 ## İstanbul BAM 13. HD 2024/432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009886100)
+
 Madde ile korunmaya çalışılan menfaat yukarıda da belirtildiği gibi tarafların arabulucu görüşmelerinde uyuşmazlık konusunda yapılacak müzakerelerde kendilerini rahat hissetmeleri ve en önemlisi de arabuluculuk görüşmeleri öncesinde ön yargı taşımaksızın görüşmelere katılımının sağlanmasıdır.Aksi takdirde zorunlu arabuluculuk kurmunun dava öncesi anlaşma sağlama işlevinde ziyade dava öncesi yerine getirilmesi gereken usuli bir külfet olarak görülmesine yol açacaktır.Kanun lafzının geniş bir bakış açısıyla yorumlandığında görülecektir ki mahkeme tarafından dahi arabuluculuk görüşmesinde ileri sürülen beyanlar ve belgeler açıklanamazken ,borçlunun temerrüdü gibi ağır sonuçları olan bir olgunun oluştuğu ; arabuluculuk görüşmeleri sırasında artık alacaklının borcun ifasını talep iradesinin gerçekleştiği ,görüşmeler sırasında ifa mehlinin yerine getirildiği ve borçlunun da ödememe iradesinin vücud bulduğunu kabul etmek arabuluculuk kurumunu işlevsiz hale getirecektir.Yine değinilmesi gereken diğer husus da arabuluculuk kurumunun yargısal faaliyeti yerine getiren mahkemelerin yerine konulmaması gereğidir.Nitekim dava öncesi uyuşmazlık çözüm yolları değerlendirilirken bu çözüm yollarının
 işlevi hakkında mevcut evrensel şartların yanında yargı faaliyetinin modern devletin kurucu unsuru olduğu da göz önüne alınmalıdır.Zorunlu arabuluculuğun kapsamının ve işlevinin olması gerekenden geniş bir bakış açısıyla yorumlanması da adeta arabuluculuğu, kuvvetler ayrılığının 3 temel sac ayağından biri olan yargı unsurunun yürütmüş olduğu yargısal faaliyet yerine geçirmiş olacaktır.Kanunun arabuluculuk görüşmelerinde taraflara sağlamak istediği rahatlık,arabuluculuk görüşmelerinin işlevsel olmasının temel şartının taraflarca ön yargı taşımadan ve herhangi bir aleyhlerine esas veya usul açısından külfetler doğmaması,mahkemeler tarafından dahi görüşme içeriklerinin talep edilememesi göz önüne alındığında temerrüd gibi ağır şartları bulunan bir olgunun gerçekleşmesinin kabulü halinde arabuluculuk görüşmelerinin işlevsiz kalacak olmasının yanında arabuluculuk faaliyetinin dava öncesi çözüm yolu olmaktan çıkıp adeta yargısl faaliyetin esas unsuru olan mahkemeler yerine geçecek olması göz önüne alınarak zorunlu arabuluculuk faaliyetinin temerrüde yol açmayacağı kanaatine varılmıştır.Ayrıca her iki tarafı tacir olan ticari davalarda (nispi ticari dava) 6102 sayılı TTK'nın
 18/3.maddesinde belirtilen temerrüde ilişkin şartlar da unutulmamalıdır.Bir an için zorunlu arabuluculuğun dava şartı olması nedeniyle temerrüde yol açacağı(uzak ihtimal de olsa) düşünülebilirse de temerrüd olgusu ile dava şartı olgusunun birbirlerinden tamamen farklı olgular olduğu,Ktk 97.maddesi ile trafik kazaları nedeniyle sigortalara karşı açılacak davalarda getirilen dava şartı ile birlikte temerrüdün ne zaman oluşacağına dair yasal düzenlemenin de bulunduğu ve sigortaya başvuru ile arabuluculuk kurumunun birbirinden çok farklı kurumlar olduğu da göz önüne alınmalı ve bu durumun temerrüde yol açmayacağı unutulmamalıdır.
@@ -65,6 +71,8 @@ işlevi hakkında mevcut evrensel şartların yanında yargı faaliyetinin moder
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013945800)
 
 Yerel mahkemece tazminat alacağının davalı ...Sigorta yönünden poliçe limitleri ile sınırlı olmak kaydıyla tahsiline karar verildiğini, mahkemece bu rakamın netleştirilmesi gerektiğini, dava tarihi itibariyle davacının talebi olan 5.962 EURO, sigorta limiti ( 5.962,00 x 4.8482=28.904,96 TL ) kapsamında kaldığını ancak davalı şirketin temerrüde düşürülmesine rağmen, bu tarih itibariyle zararı karşılamadığı için müvekkilinin zarara uğradığını, bu sebeple yerel mahkeme kararının düzeltilerek 5.962 EURO tazminatın tamamında davalı sigorta şirketinin sorumluluğuna karar verilmesi gerektiğini, davacının dava yoluna gitmeden önce sigorta kuruluşuna başvuru yapmadığını, kusur oranını kabul etmediklerini, davacının eksper raporu uyarınca yaptığı tercih ve dava konusu kazaya karışan ... plakalı aracın Türkiye’de tamir edilmesi halinde yapılacak masrafla davacının tercihi olan aracın gümrüğe terk edilmesi ve piyasa rayiç değerine göre ödeme yapılmasının zararın miktarını ne şekilde etkileyeceği hususunda bilirkişi incelemesi yapılması gerektiğini, eksik inceleme doğrultusunda karar verildiğini belirterek istinaf yasa yoluna başvurmuştur.
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.İlk Derece Mahkemesince kusurun belirlenmesi için alınan bilirkişi raporunda olay yeri, kaza tespit tutanağı, aracın hasarlı parçaları dikkate alınarak değerlendime yapıldığı, bu durumda bilirkişi raporunun, ayrıntılı, gerekçeli, denetime elverişli, kazanın oluş şekli ve dosya kapsamına uygun olduğu anlaşıldığına göre Mahkemece bu bilirkişi raporunun hükme esas alınmasında usul ve yasaya aykırılık bulunmadığından davalı vekilinin kusur raporuna ilişkin istinaf itirazı yerinde değildir KTK'nın 85 ve 91. maddelerindeki düzenlemeler gereğince trafik kazası sonucu oluşan maddi zararlardan işleten, sürücü ve trafik sigortacısı zarar görene karşı müteselsilen sorumludur.
@@ -77,6 +85,8 @@ Hukuk Dairesinin 18.6.2013 tarih, 2013/8078 Esas ve 2013/9341 Karar sayılı kar
 A- Davalı ... Tic. ve San. A.Ş. vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008561600)
 
 Davacı vekili 04/11/2020 tarihli bedel arttırım dilekçesinde özetle; dava dilekçesinde talep edilen 10.000 TL hasar bedelinin isteminin poliçe limiti olan 39.000,00 TL'ye yükseltilerek 39.000 TL tazminatın 22/01/2020 başvuru tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ettiği görülmüştür.
 
@@ -101,6 +111,8 @@ Davalı vekilinin İzmir 5. Asliye Ticaret Mahkemesi'nin 24/06/2021 tarihli 2020
 
 ## Sakarya BAM 3. HD 2024/380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997477800)
+
 Davalı vekili cevap dilekçesinde; ... plaka sayılı aracın davalı şirket nezdinde ... no.lu, 14.03.2019-14.03.2020 vadeli Kasko Sigorta Poliçesi ile sigortalı olduğunu, kaza tarihi itibariyle ihtiyari mali mesuliyet teminatı tefriksiz (bedeni ve maddi ) kaza başı 200.000,00 TL olduğunu, İMM teminatına manevi tazminat talepleri dahil edilmiş olup, manevi tazminat teminatı poliçede belirtilen İMM teminatı ile sınırlı olduğunu, davacı taraf, dava konusu trafik kazası sebebiyle 5271 sayılı cmk’nın 253/19.maddesi uyarınca sigortalı araç sürücüsü ... ile uzlaştığından dava hakkı bulunmadığını ve işbu davanın reddi gerektiğini, CMK 253/19.maddesine göre ;
 "Uzlaşmanın sağlanması halinde, soruşturma konusu suç nedeniyle tazminat davası açılamaz; açılmış olan davadan feragat edilmiş sayılır." izah edilen sebeplerle; dava hakkına sahip olmayan davacının davasının reddine karar verilmesini talep ettiklerini, manevi tazminat hesaplanırken sigortalı araç sürücüsünün kusuru, davacının sosyal ve ekonomik durumları dikkate alınması gerektiği, bu nedenle öncelikle dosyada kusur durumun netleşmesi gerektiği, zira davacının kazanın oluşumunda ve kendi yaralanmasında kusuru bulunduğunu, aynı zamanda ; manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkındaki hüküm kurulurken olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı ve bu sebeple tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli de göz önünde tutularak, TBK’nun 56. maddesindeki özel haller dikkate alınarak, hak ve nesafet kuralları çerçevesinde bir sonuca varılması gerektiğini, dava konusu olay ticari bir ilişkiden kaynaklanmayıp, haksız fiil neticesinde meydana geldiğini, bu nedenle ticari temerrüt faizi istemi yerinde olmadığını, tüm bu nedenlerle davanın reddini talep etmiştir.
 
@@ -115,6 +127,8 @@ Dava, trafik kazası sonucu oluşan cismani zarar nedeniyle, İhtiyari Mali Mesu
 Davacı tarafından 2918 sayılı KTK 97. maddesine sigortacıya posta yolu ile yapılan yazılı başvurunun, davalı sigorta şirketine tebliğ tarihi 03.05.2021 tarihi olmakla; ilk derece mahkemesince davalı sigorta şirketinin 12.05.2021 tarihinde temerrüde düştüğünün kabulü gerekirken; yanılgılı değerlendirme ile haksız eylem tarihinde itibaren faiz işletilmesi ve dava dilekçesinde davacı tarafça açıkça yasal faiz talep edilmiş olması karşısında (davacı vekilinin 18.07.2022 tarihli davaya ilişkin genel açıklamalar başlıklı beyan dilekçesi niteliği itibari ile ıslah olarak değerlendirilemeyeceğinden; HMK 26. maddesine aykırı bir şekilde avans faizi işletilerek talepten fazlasına hükmedilmesi dairemizce usûl ve yasaya aykırı bulunduğundan; davalı vekilinin bu husustaki istinaf talebi yerinde görülmüştür.
 
 ## Ankara BAM 35. HD 2024/328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010623500)
 
 Davacı vekili dava dilekçesinde; 06/01/2014 tarihinde davalı sigorta şirketine trafik sigorta poliçesiyle sigortalı ... plakalı aracın yapmış olduğu tek taraflı trafik kazasında araçta yolcu olarak bulunan davacının yaralandığını, sigorta şirketi tarafından %13 maluliyete göre 31/10/2019 tarihinde yapılan 47.249,28 TL ödemenin yetersiz olduğunu, ibranamede fazlaya ilişkin haklarını saklı tuttuklarını, maluliyetinin daha fazla olduğunu belirtilerek, belirsiz alacak olarak şimdilik 1.500 TL maddi tazminatın (açıklama dilekçesi ile sürekli işgöremezlik nedeniyle iş gücü-efor kaybı için 700 TL, kazanç kaybı için 700 TL ve ekonomik geleceğin sarsılmasından kaynaklanan zarar için 100 TL) kaza tarihinden itibaren avans faiziyle davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile bilirkişi raporu gereğince talebini 29.511,81 TL’ye yükseltmiştir.
 
@@ -172,6 +186,8 @@ Dosyanın incelenmesinde; 02/07/2022 tarihinde davalı ...'un sevk ve idaresinde
 
 ## İzmir BAM 20. HD 2024/180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003048100)
+
 Davalı vekili cevap dilekçesinde özetle; eksik evrak iletilmesi sebebiyle davacı tarafça başvuru şartının yerine getirilmediğini, dava şartı yokluğu sebebiyle, davanın usulden reddinin gerektiğini,... plakalı aracın, müvekkili şirkete, 02/07/2015 - 02/07/2016 tarihleri arasında zorunlu mali sorumluluk (trafik) sigorta poliçesi ile teminat altına alındığını, sakatlık halinde azami limitin 310.000,00-TL ile sınırlı olduğunu, davacı tarafın hasar başvurusu neticesinde müvekkili şirketçe davacıya 26/02/2018 tarihinde 44.264,24-TL ödeme yapıldığını, yapılan ödeme ile birlikte bakiye teminat limiti 265.735,76-TL olduğunu ve ayrıca müvekkili sigorta şirketinin sorumluluğunun sona erdiğini, davacının kaza anında hatır için taşındığını, bu nedenle davacı lehine hesaplanacak tazminattan indirim yapılması gerektiğini, davacının, olay tarihinden itibaren işleyecek faiz istemesinin yerinde olmadığını, kabul anlamına gelmemek kaydıyla, bir an için davacı lehine faize hükmedilmesi durumunda davacı yan ancak dava tarihinden itibaren yasal faiz talep edebileceğini bildirerek, davanın reddine karar verilmesini talep ettiği görülmüştür.
 
 …
@@ -191,6 +207,8 @@ Dosyadaki sigorta poliçesi 02.07.2015 tarihli olup, Genel Şartların değişme
 Davalı vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 28/06/2021 tarihli 2019/473 Esas ve 2021/389 Karar sayılı kararının kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998317600)
 
 Dava ve birleşen dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

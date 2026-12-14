@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149913600)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -34,6 +36,8 @@ Mahkemece dava tarihinden itibaren yasal faize hükmedilmiş olması nedeni ile 
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sigorta A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156902400)
 
 Davacı vekili dava dilekçesinde özetle; 08.11.2016 tarihinde, davalıya ait ... plakalı aracın davacı şirkete ait ... plaka sayılı araçla çarpıştığını, meydana gelen kaza sonucu davacıya ait aracın hasar gördüğünü, araç üzerinde yapılan ekspertiz incelemesi sonucunda toplam 62.767,71-TL hasar bedeli tespit edildiğini, aracın ikinci el değerinin 90.000,00 - 100.000,00-TL arasında olduğunu, sovtaj değerinin 22.200,00-TL olarak belirlendiğini, ekspertiz ücreti için 590,00-TL, çekici için 250,00-TL ücret ödediğini, aracın 15 günde tamir edilmesi nedeniyle 3.000,00-TL araç mahrumiyeti olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere 40.000,00-TL hasar bedeli, 3.000,00-TL araç mahrumiyeti bedeli, 250,00-TL çekici ücreti, 590,00-TL ekspertiz ücreti olmak üzere toplam 43.840,00-TL'nin olay tarihinden işleyecek avans faizi davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -54,6 +58,8 @@ Bu nedenle mahkemece, davacının hasardan kaynaklanan gerçek zararının 42.00
 
 ## İstanbul BAM 9. HD 2025/872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148866600)
+
 Uyuşmazlık pert bedeli konusundadır. Mahkemece alınan bilirkişi raporunda, "... Davacı tarafa ait kasko sigortalı ... plakalı, 2012 model, ... marka Römork hasarı, 11.05.2021 tarihli eksper raporu İle tespit edilmiş ve KDV hariç 100.946,43-TL olarak değerlendirilmiştir. Ayrıca hasarın durumunu gösteren fotoğraflar mevcuttur. Yapılan incelemeye göre gerçek zarar aşağıya çıkarılmıştır. İnternette ve diğer yayınlarda yapılan araştırmada aynı marka ve model römork ilanı görülmediği ancak çok aza muadil römork ilanı ve piyasa sorgulamasında, römorkun olay tarihinde 115.000,00 TL - 125.000,00 TL arasında olabileceği, piyasa durumu, döviz durumu ve pazarlık payı dikkate alındığında ... plaka nolu, 2012 model römorkun olay tarihindeki değerinin 120.000,00-TL olduğu sonucuna varılmıştır. Sovtaj bedelinin ortalama 75.500,00 TL olabileceği sonucuna varılmıştır Malzeme ve işçilik: Eksper tespiti, tutanaklar ve fotoğraflar ile incelendiğinde, römorkun kaza neticesinde ağır bir şekilde hasarlandığı, römorkun bu durumu ile tamir edilmesinin ekonomik olmayacağı, tamir edilse dahi randıman vermeyeceği, bu nedenle römorkun ... edilmesinin uygun olacağı kanaatine varılmıştır.
 Bu duruma göre toplam tazminat miktarı: Römorkun olay tarihindeki hasarsız durumdaki piyasa rayiç bedeli: 120.000,00-TL Römorkun olay tarihindeki hasarlı durumdaki piyasa rayiç bedeli: 75.500,00-TL toplam 44.500,00-TL olduğu" belirlemesi yapılmıştır. Hasar hesaplaması yapılırken dosyada mevcut araç fotoğrafları, ekspertiz raporu, aracın yaşı, aracın darbe aldığı yerler gibi unsurlar gözetilerek aracın onarımının ekonomik olmayacağının tespiti ile gerçek hasar bedelinin tespit edilmiş olup bilirkişi raporunun ayrıntılı, gerekçeli ve denetime elverişli olarak düzenlemiş olduğu anlaşıldığından rapordaki hesaplamanın hükme esas alınmasında bir isabetsizlik bulunmamaktadır. Davacı vekili 26/04/2022 tarihli ıslah dilekçesinde açıkça sovtajın davacıda kalması ve sovtaj bedeli düşülmesi ile kalan bakiye 44.500,00 TL'nin ticari faizi ile birlikte tahsilini talep etmiştir.
 
@@ -63,6 +69,8 @@ Bu nedenle; davalı vekilinin istinaf başvurusunun kabulüne, HMK'nın 353/1-b/
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149012300)
 
 Davacı vekili, 21.04.2016 tarihinde, davacıya ait ... plakalı otobüsün, taşıt yolunda seyri sırasında yol üzerindeki davalıya ait rögar kapağına çarpması sonucu meydana gelen tek taraflı trafik kazasında araçta hasar oluştuğunu, davacının hasar bedeli, işçilik ve gelir yoksunluğu olarak 19.990,40 TL zarara uğradığını, kaza tespit tutanağında kazanın meydana gelmesinde otobüs sürücüsünün kusurunun bulunmadığı, rögar kapağının bakım ve onarımından sorumlu davalının kusurlu olduğunun tespit edildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 19.990,40 TL’nin olay tarihinden itibaren işleyecek olan ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -85,6 +93,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddes
 
 ## İstanbul BAM 14. HD 2025/670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142935300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacı tarafından davalı üretici firma ... Oto'nun bayisi olan diğer davalı ...
 
 …
@@ -101,12 +111,16 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyar�
 
 ## İstanbul BAM 40. HD 2025/585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129287000)
+
 Sulh Hukuk Mahkemesi'nin 2018/52 D.İş sayılı ve 26/06/2018 tarihli bilirkişi raporundaki parça-malzeme-işçilik kalemlerinin şekli-niteliği dikkate alındığında kaza sonrası araçta değişmesi gereken toplam hasarlı parça, malzeme tutarının 65.746,42 TL olabileceği, onarılması durumunda bu tutara işçilik bedeli de (16.278,20TL) ekleneceği dikkate alındığında toplam hasar tutarının 82.024,62 TL +KDV olabileceği, aracın tamirinin ekonomik olmayacağı, aracın pert-total kabul edilebileceği, pert haldeki aracın kazalı fiyatının serbest piyasa koşullarında kaza tarihi itibarıyla 30.000 TL olabileceği, araçta meydana gelen gerçek hasar-zarar tutarının (85.000-30.000) 55.000 TL, davalı sürücünün kusur oranına isabet eden tutarın 55.000 TL olabileceği, aracın onarımının ekonomik olmaması/onarılmaması nedeniyle kazalı piyasa rayiç değerinin hesaplanamadığı, bu nedenle de araç değer kaybı hesaplaması yapılmasının teknik olarak mümkün olamayacağı araçta meydana gelen hasar nedeniyle aracın pert olmasından dolayı bu aracın yerine yeni bir araç temin edebilmesi için 30 günlük makul süreye ihtiyaç duyulacağı, bu süre içerisinde davacının aracından faydalanamamış olması nedeni ile araçtan yoksun
 kalabileceği, dava konusu aracın serbest piyasa koşullarında muadillerinin günlük kiralama bedelinin ortalama 350 TL civarında olduğu, kaza tarihinde günlük kiralama bedelinin ortalama 260 TL civarında olabileceği, dava konusu araç için talep edilen günlük 200 TL'nin uygun olabileceği, davacının aracı kullanamamaktan doğan zararının kaza tarihi itibarıyla 6.000 TL olabileceği tespit edilmiştir.Davalı taraf, davaya konu trafik kazası sonucu, davacı aracında meydana gelen gerçek zarardan sorumludur.Gerçek zarar; aracın hasar bedelinin tespit edilerek, bu bedelden sovtaj bedelinin düşülmesi sonucu bulunur.Mahkemece alınan 27/08/2020 tarihli bilirkişi raporunda davacının gerçek zararının Kanuna ve Yargıtay'ın süreklilik gösterilen kararlarına uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279. maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, hüküm kurmaya ve denetime elverişli bilirkişi raporunun hükme esas alınmasında isabetsizlik bulunmamaktadır.
 
 KARAR:Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin ve davalılar ... ve ... vekilinin istinaf başvurularının HMK'nin 353/1-b/1. maddesi gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 8. HD 2025/543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138647600)
 
 Dava, tramer kaydının düzeltilmesi istemine ilişkindir.
 
@@ -118,6 +132,8 @@ Ancak, Tramer kaydına sadece hasar tutarının işlenmesi gerektiği, değer ka
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/İstanbul 6. Asliye Ticaret Mahkemesi'nin 14/03/2024 tarih ve 2023/430 Esas 2024/198 Karar sayılı kararına karşı davacı vekilinin istinaf başvurusunun KABULÜNE, a/İstinaf yasa yoluna başvuran davacı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davacıya iadesine, b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c/İstinaf yasa yoluna başvuran davacı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul 6. Asliye Ticaret Mahkemesi'nin 14/03/2024 tarih ve 2023/430 Esas- 2024/198 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146718300)
 
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Somut olayda aracın ilk tescil tarihinin 28.09.2016 olduğu, davacıya satışının 29.09.2016 gerçekleştirildiği görülmektedir.Dava konusu olan arıza 24.10.2018 tarihinde meydana gelmiştir.Davacı dava konusu arıza üzerine aracı 27.10.2018 tarihinde davalı ... Servise getirterek kontrolünü yaptırmış ve araçtaki ayıbı öğrenmiş durumdadır.
 
@@ -135,6 +151,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun
 
 ## İstanbul BAM 40. HD 2025/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129031100)
+
 Makine mühendisi bilirkişi tarafından, maddi hasarlı trafik kazası tespit tutanağı ile 5684 sayılı Sigortacılık Kanunu'nun 22'nci maddesinin 17'nci fıkrası uyarınca maddi hasarla sonuçlanan trafik kazaları için kanıt niteliğini taşıyan sigorta ekspertiz raporu da incelenerek düzenlenen 28/9/2020 tarihli raporda, ... plakalı aracın sürücüsü ve maliki ...'in kazaya etken kural ihlalinin bulunmadığı, kazanın meydana geldiği 7/8/2018 tarihi itibarıyla hasar bedelinin KDV dahil 17.552,44 TL; 26/1/2021 tarihli raporda ise kök raporla ulaşılan sonuç aynen korunarak aracın onarımının Belçika Krallığı'nda giderilmesi durumunda anılan ülkede düzenlenen onarım formunda yer alan fiyatların yerinde olacağı buna göre Belçika Krallığı piyasa koşullarına uygun toplam hasar tutarının 3.397,69 Euro, kaza tarihi itibarıyla ...
 Cumhuriyet Merkez Bankası (TCMB) efektif satış kuruna göre 1 Euro karşılığının 6,1109 TL olduğu gözetildiğinde TL cinsinden hasar onarım bedelinin 20.762,94 TL olacağı, davalı sigorta şirketi tarafından 14/10/2019 günü ödenen 13.293,36 TL'nin mahsup edildiğinde, ödenmesi gereken bakiye tazminatın 7.469,58 TL olduğu bildirilmiş; böylece, davaya konu otomobilin uğradığı hasardan kaynaklanan zararın Kanuna ve Yargıtay'ın süreklilik gösterilen kararlarına uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişi raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı kabul edilmiştir. Diğer yandan, dosyaya sunulan belgelerin içeriğine göre Belçika Krallığı'nda oturan ve geçici olarak ...'de bulunduğu sırada meydana gelen kazada otomobili hasar gören davacının, aracın onarımını ülkemizde yaptırma zorunluluğu altında bulunmadığı gözetildiğinde, davalı vekilinin dilekçesinde ileri sürdüğü bu konuya yönelen istinaf nedeni yerinde görülmemiştir.
 
@@ -143,6 +161,8 @@ Ancak, kazanın meydana geldiği tarih itibarıyla, davacıya ait otomobilde olu
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2025/355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143660700)
 
 HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:Dava, maddi hasarlı trafik kazasından kaynaklanan hasar tazminatı ve eksper ücretinin karşı araç sürücüsü, işleteni ve ZMS sigortacısından tahsili istemine ilişkindir. Mahkemece alınan 05/03/2019 tarihli bilirkişi kurulu raporunda; davacıya ait aracın sürücüsü ...'ın kusursuz, ... plakalı aracın sürücüsü davalı ...'ın %100 oranında kusurlu olduğu, ... plakalı aracın davalı sigorta şirketi nezdinde 08/06/2015/2016 vadeli birleşik kasko sigorta poliçesi bulunduğu, 11/09/2015 tarih ve ... Fatura nolu KDV dahil 1.119,31 ... ekspertiz bedelinin (Kaza tarihi itibarıyla TCMB döviz kuruna göre 3.724,84 TL) makul olduğu, davacı tarafa ait ... plakalı araçta meydana gelen toplam hasar tutarının kaza tarihi itibarıyla (KDV dahil) (14.933.25 Euro karşılığı) 49.694.87 TL olabileceği, hesaplanan bu tutarın dosya kapsamına uygun olacağı, davacının aracında meydana gelen zarar karşılığı 29.000 TL'nin ... plakalı aracın kaza tarihinde geçerli ZMSS poliçesini tanzim eden dava dışı ...
 

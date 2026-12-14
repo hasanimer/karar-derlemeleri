@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2024/1643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106712700)
+
 Davacı vekili dava dilekçesinde; 19/06/2019 tarihinde davacının içinde yolcu olarak bulunduğu ve sürücü(davacının dedesi) ... idaresindeki, davalıya ZMMS ile sigortalı aracın seyir halinde iken sürücünün direksiyon hakimiyetini kaybetmesi neticesinde tek taraflı-yaralamalı trafik kazası meydana geldiğini, sürücü ...’ın asli ve tam kusurlu bulunduğunu, 2011 doğumlu müvekkilinin daha çocuk yaşta iken bakıma ve yardıma muhtaç hale geldiğini, sigorta şirketine başvuruda bulunulduğunu, başvurunun sürüncemede bırakıldığını, zorunlu arabuluculuk sürecinde sigorta şirketince bir teklif sunulduğunu, teklif edilen miktar müvekkilin zararının altında olduğundan reddedildiğini belirterek, belirsiz alacak olarak fazlaya ilişkin talep ve dava hakkı saklı kalmak kaydıyla 1.000,00-TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -43,6 +45,8 @@ Dava, meydana gelen trafik kazası nedeni ile davacının uğradığı cismani z
 
 ## İstanbul BAM 8. HD 2024/1596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076329200)
+
 Davanın esası hakkında inceleme yapılabilmesi için varlığı gerekli hallere, olumlu dava şartları (mesela, görev, hukuki yarar gibi); yokluğu gerekli hallere ise olumsuz dava şartları denilmektedir (mesela, kesin hüküm gibi). Olumsuz dava şartlarından birisi mevcutsa veya olumlu dava şartlarından biri mevcut değilse, davanın esası incelenemez. Bunun amacı, bir davanın esası hakkında incelemeye geçilebilmesi için gerekli bütün şartları ve bunların incelenmesi usulünü tespit etmek, böylece davaların daha çabuk, basit ve ekonomik bir şekilde sonuçlanmasına yardımcı olmaktır. Dava şartlarından biri olmadan açılan dava da, nasıl bir usul işlemi yapılacağı, 6100 sayılı HMK’nın 115. maddesinde belirlenmiştir. Anılan maddenin ikinci fıkrasına göre “Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir.
 (-bkz..Yargıtay 8.Hukuk Dairesi'nin 2019/3280 esas, 2021/5603 karar sayılı 29/06/2021 tarihli kararı-) Öncelikle belirtilmelidir ki; arabuluculuk dava koşulunun gerçekleşmiş olduğu ve tutanağın sunulduğu incelenen dosya kapsamından tespit edilmiş olmakla, ilk derece mahkemesinin; davanın arabuluculuk dava koşulu sağlanmadığından reddi yönündeki kararında isabet bulunmamaktadır. Bu nedenle davacı vekilinin bu hususa temas eden istinaf başvurusu yerindedir. Ne var ki; itirazın iptali davası bakımından özel dava koşullarının somut olay bakımından değerlendirilmesi için trafik kazasından kaynaklanan tazminat istemli davalarda yetkili mahkemenin (icra dairesinin) hangi mahkeme olduğu ve trafik kazasına bağlı tazminat istemli davalarda, itirazın iptali davasına özgü koşulların gerçekleşip gerçekleşmediğinin belirlenmesi gerekir. İstanbul ...
 
@@ -54,6 +58,8 @@ Davanın esası hakkında inceleme yapılabilmesi için varlığı gerekli halle
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 19. Asliye Ticaret Mahkemesi'nin 29/04/2024 tarih ve 2024/15 Esas-2024/315 Karar sayılı kararına karşı davacı vekilinin istinaf başvurusunun gerekçe bölümünde açıklanan hususta kabulüne,a/İstinaf yasa yoluna başvuran davacı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davacıya iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran davacı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul 19. Asliye Ticaret Mahkemesi'nin 29/04/2024 tarih ve 2024/15 Esas- 2024/315 Karar sayılı kararının HMK'nın 353/1-b/2 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/1587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097300800)
 
 Davacılar vekili dava dilekçesinde; davalıların işleten, sürücü ve sigortacısı olduğu ... plaka sayılı araç ile davacıların ölen yakınları ...'ın yolcu olarak bulunduğu ... plaka sayılı aracın 22/01/2021 tarihinde neden oldukları kaza sonucu ...'ın öldüğünü, ölüm olayı nedeni ile davacılardan ...'in ölenin desteğinden yoksun kaldıklarını belirterek, her bir davacı için 100,00 TL destekten yoksun kalma alacağının tüm davalılardan, yine ölüm olayı nedeni ile acı ve üzüntü duyan tüm davacılardan kardeş olanlar ... için ayrı ayrı 10.000,00 TL, eş ve çocuklardan oluşan diğer davalı gurubunun her biri için 50.000,00 TL, davacı anne-baba için ayrı ayrı 20.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan kaza tarihinden işleyecek avans faizi ile tahsiline karar verilmesini istemiştir.
 
@@ -68,6 +74,8 @@ Dava, trafik kazasından kaynaklanan ölüm nedeniyle maddi ve manevi tazminat i
 İlk derece mahkemesi tarafından davacının eksik evrak ile sigorta şirketine müracaatı nedeniyle KTK'nın 99. maddesi gereğince başvuru ile temerrüdün oluşmadığı kabul edilmiştir. Mahkemenin bu yöndeki değerlendirmesi isabetli ise de, eldeki dava zorunlu (dava şartı) arabuluculuk hükümleri çerçevesinde arabuluculuğa müracaat ile açılmış olup, davacı tarafın davaya konu edilen tazminatların ödenmesini sağlamak amacıyla, 30/03/2021 tarihinde arabuluculuk yoluna başvurduğu görülmektedir. Alternatif başvuru yolu olan arabulucuya başvurulması ile davalının davaya konu edilen tazminat talepleri bakımından, dava şartı arabuluculuğa başvuru tarihi itibariyle davalının temerrüde düştüğünün kabulü gerektiğinden, yazılı şekilde dava tarihinden itibaren temerrüdün gerçekleştiğinin kabul edilmesi doğru görülmemiştir. (Yargıtay 4. H.D. 2021/18933 E- 2021/4438 K.) Belirtilen nedenlerle davacılar vekilinin faiz başlangıcına ilişkin istinaf sebepleri yerinde görülmüştür.
 
 ## İstanbul BAM 8. HD 2024/1571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078904000)
 
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi tazminat ve bakım-tedavi gideri istemine ilişkindir.
 
@@ -121,6 +129,8 @@ Davalı vekili cevap dilekçesinde özetle; davacı tarafla arabuluculuk anlaşm
 
 ## İstanbul BAM 8. HD 2024/1486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066511900)
+
 Dava, kasko poliçesi kapsamında sigortalıya ödenen hasar bedelinin rücuen tahsili için başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -136,6 +146,8 @@ Bundan ayrı, 7155 sayılı Kanun ile 6102 sayılı Türk Ticaret Kanunu'na ekle
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KISMEN KABULÜNE,a/İstinaf yasa yoluna başvuran davacı tarafından peşin olarak yatırıldığı anlaşılan 427,60-TL istinaf karar ve ilam harcının talep halinde kendisine iadesine,b/İstinaf yasa yoluna başvuran davacı tarafından, istinaf aşamasında yapılan diğer giderlerin ise takdiren üzerinde bırakılmasına,c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,2/Başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-b/2 madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2024/1472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096208300)
 
 Dava, trafik kazasından kaynaklanan bedensel tazminat istemine ilişkindir.
 
@@ -183,6 +195,8 @@ Mahkemece yazılı gerekçeyle davanın zaman aşımı nedeniyle reddine karar v
 Davacı zararı en son 22/12/2016 tarihinde yaptığı ödeme ile karşılamıştır. Arabuluculuğa başvuru tarihi ise 15/02/2019'dur. Bu iki tarih arasında TBK'nın 154. maddesinde düzenlenen zamanaşımı süresini kesen sebeplerin somut olayda bulunmadığı anlaşılmaktadır. Bu durumda davacı tarafından açılan davada zamanaşımı süresinin geçtiği anlaşılmış olup; mahkemece TTK.'nın 1420. maddesine göre zamanaşımı süresinin geçmesi sebebiyle davanın esastan reddine karar vermesi gerekirken KTK'nın 109/1 maddesi gereğince reddine karar verildiği; ancak kararın sonucu itibari ile doğru olması nedeniyle davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-2. maddesi uyarınca gerekçe yönünden re'sen sebeplerle kabulüne, diğer istinaf sebeplerinin reddi ile mahkemenin bu hatasının yeniden yargılama yapılmasını gerektirmemesi nedeniyle duruşma açılmaksızın İlk Derece Mahkemesinin kararının kaldırılması ile kararın gerekçesi değiştirilmek suretiyle yeniden hüküm kurulmasına ve davanın zamanaşımı nedeniyle reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 9. HD 2024/1148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048314600)
 
 Bu nedenle, feragat sebebiyle reddedilen maddi tazminat yönünden davalı lehine vekalet ücretine hükmedilmemesi, İstanbul Arabuluculuk Bürosu tarafından suçüstü ödeneğinden karşılanan 1.320,00TL arabuluculuk tarife bedelinin davalıdan alınarak hazineye irad kaydına karar verilmesi gerekirken davacıdan tahsiline karar verilmesi doğru olmadığından davacı vekilinin istinaf başvurusunun kabulüne..." karar verilmiştir. Bu kararın temyiz edilmesi üzerine Yargıtay 4. Hukuk Dairesi'nin 16/03/2023 tarih, 2022/15340 Esas ve 2023/3927 Karar sayılı ilamıyla "... Yapılan açıklamalar doğrultusunda arabuluculuk giderinin yargılama gideri olup davadan feragate ilişkin hükümler doğrultusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun “Feragat ve kabul halinde yargılama giderleri” kenar başlıklı 312 nci maddesi ile Avukatlık Asgari Ücret Tarifesinin “Davanın konusuz kalması, feragat, kabul ve sulhte ücret” kenar başlıklı 6'ncı maddesi hükümleri gözetilerek karar verilmesi gerekirken arabuluculuk giderinin tamamının davalıdan tahsiline karar verilmesi hatalı olup bozmayı gerektirir." gerekçesiyle Dairemiz kararının bozulmasına karar verilmiştir.
 Dairemiz tarafından bozma ilamına uyularak yargılamaya devam olunmuştur. Dava trafik kazasından kaynaklanan maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamı ve uyulmasına karar verilen Yargıtay 4. Hukuk Dairesi Başkanlığının bozma ilamında da açıklandığı üzere; arabuluculuk giderinin yargılama gideri olup davadan feragate ilişkin hükümler doğrultusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun “Feragat ve kabul halinde yargılama giderleri” kenar başlıklı 312 nci maddesi ile Avukatlık Asgari Ücret Tarifesinin “Davanın konusuz kalması, feragat, kabul ve sulhte ücret” kenar başlıklı 6'ncı maddesi hükümleri gözetilerek İstanbul Arabuluculuk Bürosu tarafından suçüstü ödeneğinden karşılanan 1.320,00 TL arabuluculuk tarife bedelinin davacıdan alınarak hazineye irad kaydına karar verilmiştir.

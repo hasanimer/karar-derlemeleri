@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2018/1520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457054200)
+
 Davalılar cevaplarında özetle; davanın reddine karar verilmesini savunmuşlardır.
 
 Mahkemece, iddia, savunma, toplanan deliller, bilirkişi raporları ve tüm dosya kapsamı gözetilerek;
@@ -36,6 +38,8 @@ Somut olayda, dosya kapsamından destek sürücünün sevk ve idaresindeki motos
 Başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacılar vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2018/1426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452225000)
 
 Davalı vekili yasal süresi içerisinde dosyaya sunmuş olduğu cevap dilekçesinde; dava konusu alacağın zamanaşımına uğradığını, davaya konu ... plaka sayılı aracın 17/12/2010-2011 tarihleri arasında ... sayılı kasko poliçesi ile müvekkili şirkete sigortalandığını, davaya konu olaydan sonra davacının müvekkili şirkete başvurduğunu ve ... sayılı hasar dosyasının açıldığını, ilgili hadisenin emniyeti suistimal sureti ile meydana geldiğinin ve davacıya ait aracın çalınmadığının anlaşıldığından talebin reddedildiğini, bu sebeple davanın da reddinin gerektiğinden bahisle öncelikle davanın zamanaşımı nedeni ile reddine, esasa geçilmesi halinde teminat dışında kalan talebi havi davanın reddine karar verilmesini talep etmiştir.
 
@@ -56,6 +60,8 @@ davanın reddi yönündeki yerel mahkeme kararında isabetsizlik bulunmadığı 
 HMK'nın 353/1-b/1.maddesi gereğince, davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/1380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454879600)
 
 Davalı ... şirketi vekili cevabında özetle; kazaya karışan ... plaka sayılı aracın vekil edeni şirket nezdinde Zorunlu Mali Mesuliyet Sigorta Poliçesiyle sigortalı bulunduğunu, Trafik Sigortası Genel Şartlarının 3/h hükmüne göre"motorlu araç ile ilgili mesleki faaliyette bulunan teşebbüslere,gözetim,onarım,bakım,alım-satım,araçta değişiklik yapılması amacıyla veya benzeri bir amaçla aracın sebep olacağı zararlara ilişkin her türlü talepler" teminat dışı sayıldığından sorumlulukları yoluna gidilemiyeceğini, gidilecek olur ise de, vekil edeni şirketin sorumluluğunun poliçe limiti ve araç sürücüsünün kusuru ile sınırlı olduğunu, bu nedenle kusurun ve zarar miktarının belirlenmesi gerektiğini, ayrıca davacının gerekli koruyucu önlemleri almaması nedeniyle olayın oluşumunda müterafik kusurlu bulunduğunu, SGK'ca rücuya tabi ödeme yapılıp yapılmadığının da araştırılması gerektiğini ileri sürerek, davanın reddine karar verilmesini savunmuştur.
 
@@ -78,6 +84,8 @@ Usul ve esas yönünden hukuka uygun olan ve başlıkta yazılı bulunan mahkeme
 
 ## İstanbul BAM 8. HD 2018/1307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450220200)
+
 Davacı vekili Sigorta Tahkim Komisyonuna verdiği dilekçede özetle; vekil edeni şirkete ait olan ve davalı sigorta şirketi nezdinde sigortalı bulunan, ... plaka sayılı aracın 17/09/2016 tarihinde meydana gelen bir halk hareketi sonucunda hasarlanarak değer kaybına uğradığını ve belli bir süre araçtan mahrum kalındığını, ayrıca bu eylemler nedeniyle ticari itibarı zedelenen şirketin manevi zarara uğradığını, bu amaçla sigorta şirketine yapılan başvurunun ise sonuçsuz bırakıldığını belirterek, fazlaya ilişen haklar saklı kalmak kaydıyla 20.000,00-TL si değer kaybı zararı, 5.000,00-TL si araç mahrumiyeti zararına karşılık olmak kaydıyla toplam 25.000,00-TL maddi ve 15.000,00-TL manevi tazminatın davalı sigorta şirketinden tahsiline karar verilmesini istemiştir.
 
 …
@@ -94,6 +102,8 @@ Usul ve esas yönünden hukuka uygun bulunan 31/03/2017 gün ve 20167İ.503-2017
 
 ## İstanbul BAM 8. HD 2018/781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/415946500)
+
 Davalılar davanın reddine karar verilmesini savunmuşlardır.
 
 …
@@ -108,6 +118,8 @@ A.Ş. tarafından şirketlerine rücu edildiği ve kendilerine bu rücu karşıl
 Davacılar vekilinin istinaf başvurusunun yukarıda açıklanan nedenle KABULÜ ile; istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.m.353/1-a/3 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400520100)
 
 Davalı ... Anonim Türk Sigorta Şirketi vekili cevap dilekçesinde; kazaya karışan aracın, müvekkili şirket nezdinde ihtiyari mali mesuliyet sigorta poliçesi ile sigortalı olduğunu, maddi tazminat taleplerinin öncelikle ZMM poliçesinden karşılanması gerektiğini, kaza tarihindeki ZMM poliçesi teminatı 150.000 TL olup, 150.000 TL üzerindeki miktarlarda müvekkili sigorta şirketinin sorumluluğunun doğacağını, davacının maluliyetinin kaza ile illiyetinin olup olmadığının ve var ise ne oranda olduğu hususlarında Adli Tıp Kurumundan rapor alınması gerektiğini, müvekikilinin temerrüdünün oluşmadığını belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -134,6 +146,8 @@ Sigorta sözleşmeleri, davacı ile davalı ... şirketleri arasında düzenlenm
 İstanbul 5. Asliye Ticaret Mahkemesi'nin 18/04/2017 Tarih 2014/1304 Esas 2017/292 Karar sayılı kararının, HMK'nın 353/1(a)5. ve 6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2018/394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402801200)
 
 6102 sayılı TTK'nın 1472. Maddesine kaynaklanan ve kasko sigortası ile ilgili rücuen tazminat davaları sonucu verilen hüküm ve kararlar ile "Sigortalısının kendi kasko sigortasının, trafik sigortasının da kendi sigortasına karşı açtığı tazminat davaları ile yolcu taşıma ilişkisi dahil sigortanın taraf olduğu, her türlü cismani ve maddi zararlı trafik kazasından doğan davalar nedeniyle verilen hüküm ve kararları istinaf inceleme görevi dairemize ait olduğu açıktır. Ancak buradaki istek sigortalının kendi kasko sigortasından yada sigortalının halefiyet gereği olayda kusuru bulunanan karşı taraftan rücuen tazminat ve de trafik kazasından kaynaklı tazminat istemine ilişkin değildir. Davacı banka krediyi tahsil edememesi nedeniyle sigorta ile sözleşme yapmamasına rağmen sigorta kuruluşuna başvurmuş, bunu da rehin alacağına dayandırmıştır. Davacının istemi araç rehni nedeniyle rehin alacağının istemine ilişkindir. 01/03/2018 tarihli iş bölümü cetvelinin 12, 13, 14. Hukuk Dairelerinin görevini belirleyen kısmın 2. maddesinde ticari dava sayılan rehin karşılığı ikraz davalarında görevli dairenin 12.-13.-14. Hukuk Dairelerinin olduğu belirlenmiştir.
 "denilerek dairemize gönderme kararı verilmiştir.

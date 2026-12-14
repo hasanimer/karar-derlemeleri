@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/1802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104407200)
+
 Dava satın alınan otomobilin ayıplı olduğu iddiasıyla TBK 227 maddesi gereği aracın ayıpsız misliyle değiştirilmesi olmadığı takdirde araç bedelinin (kasko bedeli) ödetilmesi veyahut araçtaki değer kaybının tazmini istemine ilişkindir.
 
 …
@@ -74,6 +76,8 @@ Davacı zararı en son 22/12/2016 tarihinde yaptığı ödeme ile karşılamış
 
 ## İstanbul BAM 9. HD 2024/1141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052789100)
+
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle sigorta şirketi tarafından ödenen tazminat bedelinin rücu istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -86,6 +90,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar vekilinin yuka
 
 ## İstanbul BAM 8. HD 2024/1101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044794100)
+
 İcra Dairesi ... esas sayılı dosyaya 19.12.2019 tarihinde ödendiği, gerekçeli karar yazılmadan önce teminat limiti müvekkili şirketten sorulmadığından; hatalı şekilde 100.000 TL artan mali sorumluluk teminatı ve bununla birlikte 20.000 TL manevi tazminat olmak üzere fazladan hüküm kurulduğu, müvekkili şirketin sorumluluğunun yalnızca 100.000 TL'lik teminat limiti ile sınırlı olup manevi tazminat için ayrı bir teminat kalemi bulunmadığı, davacıya yapılan ödeme ve imzalanan ibraname tarihi 26.06.2014 olup, huzurdaki davanın 12.10.2016'da yani 2 yıllık ibraname zamanaşımı süresinden sonra açıldığı, bu nedenle davada esasa girilmeksizin ilgili ibranamenin aşağıda bilgilerini vereceğimiz banka şubesinden celbi ile hak düşürücü sürenin aşılması nedeniyle reddine karar verilmesi gerekirken davanın kabulüne karar verilmesinin hatalı olduğu, ödemeyi takiben davacı tarafın Sigorta Tahkim Komisyonu'na eksik ödeme iddiası ile 09.01.2015 tarih 2015/ E.
 353.5 sayı ile başvuruda bulunduğu ve 19.06.2015 tarih ve 2015/5565 sayılı karar ile müvekkili şirket aleyhine hüküm kurulduğu, hakem kararları aynı mahkeme kararları gibi kesin hüküm niteliğinde olup kesin hüküm itirazları gereği davanın reddi talep edilmesine rağmen bu taleplerinin dikkate alınmamasının, kabulü ya da reddi yönünde herhangi bir ibareye yer verilmemesinin de hatalı olduğu hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir. (1)Bilindiği gibi kesin hüküm, ilişkin olduğu konuda uyuşmazlığı ortadan kaldırır. Bu yüzdendir ki açılan bir dava hakkında kesin hüküm bulunmaması bir yargılama koşulu olup, mahkemece re'sen gözetilmesini gerektirir.(HMK.m.303)Tarafları, dava konusu ve dava sebebi aynı olan kesinleşmiş karar, sonradan açılan dava için kesin hüküm teşkil eder.
 
@@ -94,6 +100,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar vekilinin yuka
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davalı sigorta şirketi vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca kaldırılmasına …
 
 ## Ankara BAM 26. HD 2024/1100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073462400)
 
 Davacı vekili dava dilekçesinde özetle; 02.02.2009 tarihinde, Ankara Kızılay kavşağında ... plakalı aracın neden olduğu kazada yaya konumunda olan davacının yaralanarak malul kaldığını, aracın zorunlu mali sorumluluk sigortasının bulunmadığını, davacının, araç işleteni ... ve sürücü ... hakkında Ankara 1.
 
@@ -110,6 +118,8 @@ Mahkemece yapılan yargılama sonunda; davacının yaralanmasına sebep olan kaz
 Yapılan açıklamalar ışığında somut olaya gelince, davalı ...'nın sorumluluğu, 5684 sayılı Sigortacılık Kanunu ve ... Yönetmeliği'nden, aracın adına kayıtlı olduğu ...'ın sorumluluğu KTK'nın 85 vd. maddelerinde düzenlenen işleten sorumluluğundan, araç sürücüsü ...’in sorumluluğu ise, BK'nın 41. Maddesinde düzenlenen haksız fiil sorumluluğuna dayalıdır. Dolayısıyla, davalı ... ile araç işleteni ve sürücüsünün sorumluluğu farklı hukuki sebebe dayanmakta olup aralarındaki ilişki de BK'nın 51. maddesindeki eksik teselsüle dayanmaktadır. 818 sayılı BK'nın 134. maddesi hükmünün, eksik teselsülde yani BK'nın 51. maddesine dayanan müteselsil sorumlulukta uygulanma olanağı bulunmaması nedeniyle, araç işleteni ve sürücüsüne açılan davanın veya bunlara yönelik başlatılan icra takibinin, davalı ... yönünden zamanaşımını kesmesinin mümkün olmadığı, davalı ... yönünden dava tarihi itibariyle uzamış ceza zamanaşımı süresinin dolduğu gözetilerek zamanaşımı yönünden davanın reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
 
 ## Ankara BAM 35. HD 2024/1045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072100900)
 
 Davacı vekili dava dilekçesinde; 20/09/2008 tarihinde sürücü ... tarafından sevk ve idare edilen araçla sürücü ...’ın sevk ve idaresindeki aracın çarpışmasıyla meydana gelen kazada sürücü ...’in aracında yolcu olan davacının yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile 500,00TL geçici ve 9.000,00 TL sürekli iş gücü kaybı ile 500,00 TL iyileşme süresince bakıcı gideri olmak üzere toplam 10.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini 125.000,00TL olarak artırmıştır.
 
@@ -128,6 +138,8 @@ Dava, trafik kazasından kaynaklanan yaralanmaya bağlı maddi tazminat istemine
 HD tarafından mahkememizin kararı kaldırılmış ise de yapılan araştırma tahkim komisyon hakem kararı kesinleşmediğinden kesin hükmün bulunmadığı anlaşıldığından davalı tarafın kesin hüküm itirazının reddine, ayrıca Yargıtay 17. HD'nin 2016/10174 esas 2016/9696 karar sayılı ilamı birlikte değerlendirildiğinde kaza tarihinin 20/09/2008 yılı olup, TBK 72, KTK 109 ve TCK 66. Maddesine göre uzamış ceza zamanaşımı süresi de dikkate alınarak davanın 20/09/2017 tarihinde açıldığı davacı tarafın kesin maluliyeti öğrenmesinin ise İstanbul ATK İkinci İhtisas Dairesinin 14/12/2020 olup, kaza tarihinden itibaren 10 yıllık süre 20/09/2018 tarihinde dolmakta olup, açılan dava ise 20/09/2017 tarihinde kaza tarihinden itibaren 9 yıl süre içerisinde açıldığı’ gerekçesiyle; davalı tarafın zaman aşımı definin reddine dair ara karar kurulmasıyla neticeten kaldırma kararı öncesi verilen hükmün aynı şekilde korunmasıyla karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 40. HD 2024/909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041046000)
 
 2 yıllık süre içinde açılmayan davanın zamanaşımı nedeniyle reddine karar verilmesi gerekirken, kabul edilmesinin usul ve yasaya aykırı olduğunu; davanın dayanağı olan hakem heyeti kararlarından sonra müvekkili şirket tarafından ödenen paraların geri verilmemesi nedeniyle davacı tarafın iyi niyetli olduğundan söz edilemeyeceğini, dava konusu olayın çok basit ve genel bir tanımlama ile "ekspertiz ücretinin" talebi gibi görünse de gerçekte sigorta şirketlerine karşı haksız kazanç sağlamaya yönelik yöntemlerden biri olduğunu, zira trafik kazasından sonra müvekkili şirket tarafından derhal eksper atanmakta ise de, bazı araç servis firmaları ile eksperlerin işbirliğiyle hareket etmeleri sonucu araç malikinin bilgisi olmadan ve onlar adına hareket edilerek hiçbir uyuşmazlık bulunmamasına karşın yeniden eksper atandığını ve sigorta şirketlerinin ikinci kez eksper ücreti ödemek durumunda kaldığını, bunun yanı sıra ekspertiz ücreti alacağı bulunduğu iddiasıyla Bahçelievler Tüketici Hakem Heyetine davanın konusu olan 55 adet dosyanın da yer aldığı ortalama 70 başvuru yapıldığını, anılan Tüketici Hakem Heyetinin başvuruları usul ve yasaya aykırı olarak kabul etmesi üzerine icra tehdidi
 altında kalan müvekkili şirket tarafından karara konu paraların ödendiğini, daha sonra Bakırköy Tüketici Mahkemesinin Tüketici Hakem Heyeti kararlarını iptal etmesine karşın davacının tahsil ettiği parayı geri vermediğini; denetime elverişli olmayan bilirkişi raporuna karşı itirazların mahkemece değerlendirilmediğini; talep edilen ücretlerin makul gider olmadığını, Sigorta Eksperleri Atama Yönetmeliğinin 5, 6, 7 ve 11'inci maddeleri kapsamında eksper ücretinden atayan kişinin sorumlu olduğunu, ekspertiz raporlarının yasada belirtilen ölçülere uygun olmadığını, tarafsızlık niteliğinden uzak davacının eksper olarak hizmet veremeyeceğini, temlik belgelerinin geçerliliğinin denetlenmediğini belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir.
@@ -158,6 +170,8 @@ Somut olayda, yaralamalı trafik kazası 14/07/2014 tarihinde meydana gelmiş ol
 
 ## İstanbul BAM 8. HD 2024/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033355400)
+
 Asliye Ceza Mahkemesi'nde görülerek sonuçlandırılan ceza yargılamasına ilişkin 2012/1270 esas sayılı dava dosyası ve tüm dosya kapsamı değerlendirilerek; davacının yaralanmasıyla sonuçlanan trafik kazasının oluşumunda davalı araç sürücüsü ...'ün %90 oranında, davacının içinde yolculuk etmekte bulunduğu ... plaka sayılı araç sürücüsü dava dışı ...'un ise %10 oranında kusurlu olduğu, davacının geçirmiş olduğu kaza neticesinde %12 oranında meslekte kazanma gücünü kaybettiği, iyileşme süresinin de 6 ay olduğu ve davacının uğramış olduğu kalıcı iş göremezlik zararının da %90 kusura göre toplam 71.666,02-TL bulunduğunun dosya kapsamında temin edilen bilirkişi raporlarıyla belirlendiği, her ne kadar davalı sigorta şirketi vekili ve davalı araç sürücüsü tarafından eldeki dava bakımından uygulanması gereken uzamış ceza zaman aşımı süresi 8 yıl olduğu ve buna göre dava tarihi itibariyle zaman aşımı süresinin geçirilmiş bulunduğuna dayanılarak, zaman aşımı itirazında bulunulmuş ise de; kazanın 07/06/2009 tarihinde meydana geldiği, eldeki davanın da 21/08/2017 tarihinde açıldığı, gözetildiğinde, dava tarihi itibariyle görülmekte olan dava bakımından uygulanması gereken 8 yıllık zaman aşımı
 süresi dolmuş bulunmakla birlikte, 10 yıllık genel zaman aşım süresinin dolmadığı ve davacının uğradığı zararın kapsamını da 27/05/2019 tarihli ATK raporuyla öğrendiği dikkate alındığında, 2 yıllık kısa zaman aşımı süresinin dava ve ıslah tarihi itibariyle dolmadığı anlaşılmakla, davalıların zaman aşımına ilişkin itirazlarının yerinde bulunmadığı, reddi gerektiği şeklindeki özet gerekçeyle ve maddi tazminata ilişkin taleple bağlı kalınmak suretiyle; -Tüm davalılara yöneltilen maddi tazminat davasının kabulü ile, 50.000,00 TL sürekli iş göremezlik tazminatının ; davalılar ...Ltd. Şti. Ve ... yönünden 27.06.2009 tarihinden itibaren , davalı sigorta şirketi yönünden ise dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, -Davalılar ...Ltd. Şti.
 
@@ -169,6 +183,8 @@ Davacı vekilinin istinaf nedenleri ise; kazaya karışan davalı tarafa ait ara
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1-İstanbul 2. Asliye Ticaret Mahkemesi'nin 13/04/2021 tarih ve 2017/741 Esas - 2021/257 Karar sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun yukarıda (1) nolu bentte açıklanan nedenlerle HMK'nın 346/1 ve 352.madde hükmü gereğince USULDEN REDDİNE, 2-İstanbul 2. Asliye Ticaret Mahkemesi'nin 13/04/2021 tarih ve 2017/741 Esas - 2021/257 Karar sayılı kararına karşı davalı ... Sigorta A.Ş vekili tarafından yapılan istinaf başvurusunun ise HMK'nın 353/1-b/1 maddesi hükmü gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024827100)
 
 Davalı vekili cevap dilekçesinde özetle; iddia edilen kaza ile ilgili şirket çalışanlarının imzasını içeren bir tutanağın bulunmadığını, talebin zamanaşımına uğradığını, meydana gelen trafik kazaısnda davalı şirketin sorumluluğunun bulunmadığını, tren yolu yapma işini ihale eden kurumun hazine müsteşarlığı olduğunu, davalı şirketin sadece haftiyat işini yüklendiğini, tüm bu sebeplerle açılan davanın haksız olduğundan bahisle reddine karar verilmesini talep etmiştir.
 
@@ -183,6 +199,8 @@ Dava trafik kazasından kaynaklanan itirazın iptali talebine ilişkindir.
 2918 sayılı yasanın 109/4.maddesine göre; Motorlu araç kazalarında tazminat yükümlülerinin birbirlerine karşı rücu hakları, kendi yükümlülüklerini tam olarak yerine getirdikleri ve rücu edilecek kimseyi öğrendikleri günden başlayarak iki yılda zamanaşımına uğrar. Eldeki olayda davacının en son ödemesini 10.09.2013 tarihinde yaptığı, ödemenin rücusu için öncelikle Kocaeli Büyükşehir Belediyesine başvuru yaptığı, 03.07.2015 tarihli Kocaeli Büyükşehir Belediyesi cevabında hafriyat işini yapan kişinin davalı olduğunun bildirildiği, bu şekilde davacının hasar sorumlusunu öğrendiği, 2 yıllık zamanaşımı süresinin 03.07.2015 tarihinden itibaren başladığı, takip tarihi olan 15.12.2015 tarihine kadar zamanaşımı süresinin dolmadığı anlaşıldığından mahkemece zamanaşımı itirazının reddi yerindedir.
 
 ## Ankara BAM 35. HD 2024/743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037485000)
 
 Davacı vekili dava dilekçesinde, 07/07/2008 tarihinde meydana gelen trafik kazasında ... otobüsünün ... isimli yayanın ağır yaralanmasına neden olduğunu, kaza nedeniyle Ankara 2. Asliye Hukuk Mahkemesinin 2010/491 Esasına kayden davacı idare aleyhine açılan davada 89.000,00 TL maddi, 20.000,00 TL manevi tazminata hükmedildiğini, kararın kesinleştiğini, icra takibine konu edilmesi nedeniyle ödendiğini, kazaya neden olan aracın davalı Sigorta Şirketi nezdinde sigortalı olması nedeniyle ödenen bedelin rücuen tahsili için Ankara 16. İcra Müdürlüğünün 2019/17093 esas sayılı dosyasında icra takibi başlatıldığını, takibe itiraz edildiğini belirterek itirazın iptali ile takibin devamına, %20'den az olmamak üzere icra inkar tazminatına karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867337300)
+
 Davacılar vekili dava dilekçesinde; 16.07.2015 tarihinde ... plakalı aracın sebebiyet verdiği trafik kazasında müvekkillerinden ...'nin ağır yaralandığını, ...'nin hafif yaralandığını, kazanın meydana gelmesinde müvekkillerinin kusurunun olmadığını, kaza nedeni ile müvekkillerinin 162,00 TL taksi ücreti, 1.106,00 TL tedavi masrafı ödediklerini ve bu masraflar dışında da harcamalar yapmak zorunda kaldıklarını belirterek ve fazlaya ilişkin hakları saklı tutarak şimdilik ... için 10.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek ticari faiziyle birlikte davalılardan müştereken ve müteselsilen, ... için 150.000,00 TL, ... ... için 5.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan olay tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmesini istemiş, 21/03/2020 günlü ıslah dilekçesi işe davacılardan ... için talep ettiği maddi tazminat talebini toplam 96.934,04 TL'ye artırmıştır.
 
 Davalı ... vekili, davanın reddini istemiştir.
@@ -63,6 +65,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, Ankara 1. Asliye Ticaret Ma
 
 ## İstanbul BAM 40. HD 2023/73 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869901100)
+
 Bununla birlikte, trafik kazası nedeniyle zarar gören kişinin (kazadan kaynaklı bir başka kişiden talep hakkı olup olmadığına bakılmaksızın) ve yine sosyal güvencesi olsun olmasın tedavi giderleri SGK tarafından karşılanacaktır. Ancak, davacı sigorta şirketinin, özel sağlık sigortasına dayalı olarak karşladığı tedavi giderlerini SGK'dan talep edebilmesi için halefiyet hakkının mevcut olması gerekmektedir. Burada ifade etmek gerekir ki kişilerin bir başka kişiden talep hakkı olmaksızın kendi kusurlarına dayalı olarak karıştıkları trafik kazasından kaynaklanan tedavi giderlerinin, SGK tarafından karşılanacak oluşu, devlet tarafından, kişilere "Sosyal Devlet İlkesi" gereği bahşedilmiş bir sosyal güvenlik hakkı olup, halefiyete konu olamaz. Zira, bu durumda, sigorta şirketinin selefi konumundaki sigortalının, "hiç kimsenin kendi kusuruna dayalı talepte bulunamayacağı ilkesi" gereği dava açabileceği bir zarar sorumlusu bulunmamaktadır. TTK'nın sigorta hukuku başlıklı ikinci kısım birinci bölüm düzenlenen zarar sigortalarına ilişkin 1472. maddesinde "Sigortacı, sigorta tazminatını ödediğinde, hukuken sigortalının yerine geçer.
 Sigortalının, gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa bu hak, tazmin ettiği bedel kadar, sigortacıya intikal eder." denilmek suretiyle halefiyet hakkının koşulları ve mahiyeti düzenlenmiştir. Halefiyete ilişkin işbu yasal düzenlemeye paralel bir hüküm, TTK'nın sigorta hukuku başlıklı ikinci kısım ikinci bölümde düzenlenen can sigortalarında düzenlenmemiştir. Ancak bu bölümde düzenlenen 1510/3. maddesinde, "gerçek zararın sigortacı tarafından karşılanması öngörülmüş ise, zarar sigortalarına ilişkin hükümler, kıyas yoluyla kaza sigortası hakkında da uygulanır." denilmek suretiyle sadece zarar sigortalarında kabul edilen halefiyet müesessinin, hangi koşulda (esasen can sigortalarından olan) kaza sigortasında uygulanacağı açıklanmıştır.
 
@@ -74,6 +78,8 @@ Dosyaya kazandırılan kusur raporuna göre ise dava dışı sigortalı kişinin
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin istinaf başvurularının az yukarıda açıklanan sebeplere hasren ayrı ayrı kabulüne, 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/2. maddesi hükmü uyarınca ilk derece mahkemesi kararının kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2022/2281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849032300)
 
 Dava, yaralamalı trafik kazası nedeniyle sürekli bakıcı gideri tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -87,6 +93,8 @@ Ayrıca davalı tarafından bakıcı giderine ilişkin dava öncesi yapılan öd
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/2194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844938300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -104,6 +112,8 @@ Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alıcı sıfatıy
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile davalı .. Tic. Ltd. Şti.vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2022/2003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818381200)
 
 Davacı vekili dava dilekçesinde; 13.07.2018 tarihinde davacı ... yönetimindeki motosiklet ile ile davalı ... Sigorta A.Ş’ye Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı aracın karıştığı trafik kazası sonucu davacının ayak bileğinin kırıldığını, Dr.
 
@@ -127,6 +137,8 @@ sigorta teminatı dışında tutulmadığından, davacının geçici iş göreme
 Genel şartlara atıf yapan kanuni düzenleme Anayasa Mahkemesince iptal edildiği gibi, geçici iş göremezlik zararı ve bakıcı gideri tedavi giderlerinden olmayıp, 2918 Sayılı Yasanın 98. maddesinde, geçici iş göremezlik zararı ile bakıcı giderinin SGK'nun sorumluluğunda olduğuna ilişkin her hangi bir düzenlemenin de yer almaması, 6111 sayılı Yasa ile getirilen düzenlemede; trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedellerinin karşılanacağı belirtilmiş olup, geçici iş göremezlik ve bakıcı gideri ödemesinin bu yasa kapsamı içerisinde bulunmaması (Yargıtay 10.H.D.'nin 2016/10172 Esas - 2019/10217 Karar 24.12.2019 Tarihli, Yargıtay 17. Hukuk Dairesinin 2012/5743 Esas - 2013/4496 Karar sayılı, 01.04.2013 tarihli ilamı vb) nedeniyle davalı sigorta şirketi vekilinin geçici iş göremezlik tazminatı ve bakıcı giderinin teminat kapsamında olmadığına ilişkin istinaf talebi de doğru görülmemiştir.
 
 ## İzmir BAM 20. HD 2022/1383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815202400)
 
 Davacı vekili dava dilekçesinde özetle; 01/11/2015 tarihinde müvekkilinin karşıdan karşıya geçmek üzere kaldırımdan indiği sırada davalı sürücünün çarpması sonucu meydana gelen trafik kazası sonucu müvekkilinin yaralandığı, müvekkilinin tedavisinin halen devam ettiği sol elde hareket kısıtlılığı meydana geldiği, olayda davalı ...'ın tam ve asli kusurlu olduğu, ... plakalı aracın zorunlu mali mesuliyet sigorta poliçesini düzenleyen davalı sigorta şirketinin davalı araç sürücüsü ...'ın kusurundan poliçe kapsamında sorumlu olduğu ileri sürülerek fazlaya ilişkin hakları saklı kalmak üzere geçici ve sürekli iş göremezlik tazminatı, ulaşım gideri, SGK tarafından karşılanmayan ilaç bedeli 1.000,00-TL maddi tazminatın 01/11/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, 20.000,00-TL manevi tazminatın 01/11/2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline karar verilmesi istenmiştir.
 
@@ -154,6 +166,8 @@ Davacı vekilinin Karşıyaka Asliye Ticaret Mahkemesinin 27/09/2019 tarihli 201
 
 ## İzmir BAM 11. HD 2022/1106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784205200)
+
 Davalı .... vekili, dava konusu aracın 24/10/2014-2015 tarihleri arasında geçerli olan ZMMS poliçesinde poliçe limitinin kaza tarihi itibariyle şahıs başına 290.000,00 TL olduğunu, maluliyet oranının tespiti için ATK'dan rapor alınması gerektiğini, sigortalı aracın hususi araç olduğunu ve haksız fiilden ibaret olduğunu, davanın haksız fiil esasına dayandığını ve davacı ile müvekkili sigorta şirketi arasında herhangi bir ticaret ilişkisi bulunmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -169,6 +183,8 @@ Dava, karşı aracın işleteni/sürücüsü ve zorunlu mali sorumluluk sigortac
 Davalı .... vekili ve davalı .... vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2022/825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750096300)
 
 Davacılar vekili dava dilekçesinde; 18.06.2017 tarihinde müvekkili ...’ın yolcu olarak bulunduğu ve müvekkili ... sevk ve idaresindeki araç ile davalı ... sevk ve idaresindeki, işleteni ... olan ve davalı ... tarafından ZMMS ile sigortalı aracın çarpışması sonucu meydana gelen kazada müvekkilleri ... ile ...'ın yaralandığını ve maluliyetlerinin meydana geldiğini, trafik kaza tespit tutanağında davalı araç sürücüsünün kusurlu olduğunun tespit edildiğini ve davalıların zararlarından sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla her bir davacı için ayrı ayrı 100,00 TL geçici iş göremezlik, 100,00 TL sürekli iş göremezlik ve 100,00 TL bakıcı giderinin sigorta şirketi yönünden temerrüt tarihinden, diğer davalılar için kaza tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline, ayrıca her bir müvekkili için ayrı ayrı 50.000,00 TL manevi tazminatın davalılar ... ve ...'den kaza tarihinden itibaren işleyecek avans faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -187,6 +203,8 @@ Dava trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi tazm
 Yukarıda belirtilen maddelerden de anlaşılacağı üzere geçici iş göremezlik tazminatı, yaralanan kişinin iyileşme süresince çalışamaması nedeniyle ortaya çıkan zararı olup, 2918 sayılı KTK'nın 98. maddesinde belirtilen sağlık hizmet bedeli sayılamayacağından, yine bakıcı gideri de tedavi gideri olmakla birlikte Yasa'nın 98. Maddesi gereğince SGK'nın sorumluluğunda olan tedavi giderleri kapsamında bulunmadığından TBK.nın 54. maddesinde de sayılan bu zararlardan, KTK'nın 85. ve 91. maddesi gereğince araç işleteni ve zorunlu mali sorumluluk sigortası sorumludur. Geçici iş göremezlik zararlarının ve SGK'nın sorumluluğu dışında kalan tedavi giderlerinden, davalının sorumlu olmadığına yönelik KTK'nın 92. maddesinde düzenleme de bulunmamaktadır. Buna göre, KTK'nın 98. maddesinde belirtilen SGK'nın sorumlu olduğu sağlık hizmet bedeli kapsamında bulunmayan, geçici iş göremezlik zararı ve geçici bakıcı gideri yasaya aykırı şekilde ikincil norm olan zorunlu mali sorumluluk sigortası genel şartları ile düzenlenmesi mümkün olmadığı gibi, kanun maddesine aykırı genel şart hükümleri de getirilemeyeceğinden davalı ... şirketinin buna ilişkin istinaf nedenleri yerinde görülmemiştir.
 
 ## İstanbul BAM 40. HD 2022/592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768632400)
 
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dosya kapsamından; 13/10/2015 tarihinde, davacının sürücüsü olduğu ... plakalı araç ile davalı ... Sigorta AŞ.'nin 21/08/2015 tanzim tarihli ZMS sigortacısı ve davalı ...'ün sürücüsü olduğu ... plakalı aracın kaza yapması neticesinde, davacının yaralandığı; maddi zararlar açısından HMK'nın 107. maddesinde düzenlenen belirsiz alacak davası kapsamında, fazlaya ilişkin hakların saklı tutulması kaydıyla açılan işbu davada, davacı tarafça, yol - ulaşım gideri, belgeli tedavi gideri, güç kaybı tazminatı ve 4.000,00 TL manevi tazminat talep edildiği; yargılama aşamasında davacı tarafça maddi tazminatın 146.388,69 TL arttırılarak toplamda 150.388,69 TL maddi tazminat talep edildiği ve Mahkemece yapılan yargılama neticesinde, yukarıda belirtildiği şekilde karar verildiği anlaşılmıştır. A-Davacı vekilinin istinaf başvurusunun değerlendirilmesi:
 Somut uyuşmazlıkta; dava konusu trafik kazası 13/10/2015 tarihinde gerçekleştiğine göre Mahkemece, 01/06/2015 tarihinde yürürlüğe giren ZMSS Genel Şartları gereğince Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümleri dikkate alınarak düzenlenen ATK maluliyet raporuna göre karar verilmesinde herhangi bir hata bulunmamaktadır. Ayrıca, 25/2/2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 13/2/2011 tarihli 6111 sayılı Kanun'un 59. maddesi ile 2918 sayılı KTK'nın 98. maddesi değiştirilmiş, trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinden, sürücü, işleten ve sigorta şirketlerinin sorumluluğu sona ermiştir. Buna göre, davacı tarafça talep edilen tedavi giderleri, özel ve resmi kuruluşlarca gerçekleştirilen belgeli tedavi giderleri olduğundan, davalılardan talep edilmesi mümkün değildir.

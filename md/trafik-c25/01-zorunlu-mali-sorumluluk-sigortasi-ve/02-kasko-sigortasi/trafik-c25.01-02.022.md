@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2024/1133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074217700)
+
 Davalı ...
 
 …
@@ -34,6 +36,8 @@ Söz konusu durum izaha muhtaç olup, araç KM'si delil olarak sunulan fotoğraf
 Bu haliyle alınan rapor gerek değer kaybı yönünden gerekse de hasar tespiti açısından uygun görülmemiştir. Bu durumda, mahkemece öncelikle davacıya ait aracın davaya konu kaza öncesinde varsa hasar kayıtları Sigorta Bilgi ve Gözetim Merkezinden sorularak, hasar kaydı bulunması halinde hasar dosyaları da getirtilerek, Kasko Şirketi tarafından aracın kaza tarihindeki KM'si ve davacı tarafından sunulan ekspertiz raporundaki KM'si arasındaki farkın (her ikisinin de fotoğraflı olmasına göre) neden kaynaklandığı davacıya açıklatılarak, aracın gerçek km'si tespit edildikten sonra, yukarıda açıklandığı üzere kaza tarihindeki aracın rayiç değerinin ve hasar bedelinin tespit edildiği, buna göre aracın tamirinin ekonomik olup olmadığı, tamirinin ekonomik olması durumunda hasar kaybının ve değer kaybı oluşmuş ise değer kaybının belirlendiği rapor alınarak sonucuna göre karar verilmesi gerektiğinden ilk derece mahkemesi kararının kaldırılmasına karar vermek gerekmiştir. Kabule göre; ekspertiz ücreti, yargılama gideri olup, yargılama gideri içerisinde değerlendirilmesi gerekirken, tazminat kalemi içerisinde kabul edilerek, faizi ile birlikte hüküm altına alınmış olması da doğru görülmemiştir.
 
 ## İstanbul BAM 9. HD 2024/1131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051138200)
 
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin rücuen tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -48,6 +52,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İzmir BAM 11. HD 2024/1071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035212100)
+
 Dava, kasko poliçesinden kaynaklanan tazminat istemine ilişkin olup ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -59,6 +65,8 @@ Somut olayda, 07/12/2019 tarihli trafik kazası tespit tutanağı ve tüm dosya 
 Davalı vekilinin istinaf başvurusunun KABULÜ ile İzmir 6.Asliye Ticaret Mahkemesinin 06.10.2021 tarih 2020/141 E. 2021/560 K. sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/1056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051121700)
 
 2918 sayılı KTK’nun 2.maddesine göre "Bu Kanun, karayollarında uygulanır. Ancak aksine bir hüküm yoksa; (a) bendine göre, “Karayolu dışındaki alanlardan kamuya açık olanlar ile park, bahçe, park yeri, garaj, yolcu ve eşya terminali, servis ve akaryakıt istasyonlarında, karayolu taşıt trafiği için faydalanılan yerler” kanun kapsamındadır.Yargıtay emsal içtihatların da kabul edildiği üzere Karayolları Trafik Kanunu’nun uygulanması için kazanın mutlaka karayolunda meydana gelmesi gerekmeyip karayolu ile bağlantısı olan, karayolu sayılan bir alanda meydana gelmesi halinde de karayolunda meydana gelmiş gibi kabul edilmektedir. Kaza tarlanın içerisinde meydana gelmiş olsa dahi karayolu ile bağlantısının olması halinde, 2918 sayılı KTK'nın 2. maddesi gereğince karayolu bağlantısı olduğundan kazanın meydana geldiği yer karayolu sayılan yerlerdendir. (Yargıtay 17. H.D'nin 17/12/2015 tarih 2014/5898 E. 2015/14368 K) Somu uyuşmazlıkta;
 Olay yerinde yapılan bilirkişi incelemesi sonucu, kaza mahallinin karayolu ile bağlantısı tespit edildiğine göre aksi yöndeki istinaf itirazı yerinde değildir.Mahkemece Taşımacılık ve Sigorta uzmanı bilirkişiden alınan 08/05/2020 tarihli raporda; kazanın davalı ... Ltd. Şti.'ne ait aracın sürücüsü tarafından meydana getirildiğinin kabulü durumunda davalı ... Ltd. Şti.'ne ait araç sürücüsünün %25 oranında kusur olduğu bildirilmiştir. Taraf vekillerinin itirazları üzerine ilk raporu hazırlayan bilirkişinin yanına Makine Mühendisi bilirkişi eklenmek suretiyle alınan 06/09/2020 tarihli bilirkişi raporunda; Davalı ... Ltd. Şti.'nin maliki olduğu, davalı ... Sigorta A.Ş.'ye kasko sigortalı, davalı ... Sigorta A. Ş.'ye trafik sigortalı ...-... plakalı araç sürücüsünün %100 oranında kusurlu olduğu, davacı sigorta şirketine Ticari Risk Sigortalı ... Holding A.Ş.'ye ait fabrika yönetiminin kusursuz olduğu, davacı tarafa sigortalı fabrikada bulunan WOX bacasının kaza nedeniyle toplam zararın 43.472,62 USD olduğu belirtilmiştir.
@@ -72,6 +80,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta Şirk
 
 ## İstanbul BAM 40. HD 2024/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051275200)
+
 Davacının rücu talebine dayanak olan trafik kazasının meydana geldiği tarih 25/04/2018; davacının sigortalısına ödeme yaparak onun haklarına halef olduğu ve dolayısıyla rücu hakkının doğduğu tarih de 13/06/2018'dir. Bu durumda yürürlük tarihi 01/04/2013 olan 2013 Kasko Sigortası Genel Şartları'nın B.4.4.3 maddesinin somut olayda uygulanması gerekmektedir. (Yargıtay 17. HD 2015/9080 E. 2016/3878 K. Sayılı kararı) Mahkemece, davacının rücu hakkının doğumuna yol açan kaza tarihi ve sigortalısına ödeme yaparak rücu hakkını kazandığı 2018 yılında geçerli olan KSGŞ'nın B.4.4.3 maddesindeki düzenlemenin "Sigorta şirketi ödediği tazminat tutarınca sigortalıya halef olur. Sigorta şirketi ödediği tutar için rücu talebini, sigorta limitleri dahilinde, öncelikle ilgili risk için teminat sunan sigorta şirketine yöneltir. Sigorta şirketi ilgiliye karşı sahip olduğu rücu hakkını ilgili risk için sigorta teminatının bulunmadığı durumda kullanabilir. ..." şeklinde olduğu, davalı araç işleteni ve sürücüsüne karşı da davacının rücu hakkının öncelikle ilgili risk için teminat sunan sigorta şirketine yöneltmesi gerektiği gözetilmesi gerekmektedir.
 HMK’nin “dava şartlarını” düzenleyen 114/2. maddesinde yer alan "Diğer kanunlarda yer alan dava şartlarına ilişkin hükümler saklıdır." hükmü kapsamında KSGŞ'nın B.4.4.3 özel bir dava şartıdır. Dava şartları, davanın esası hakkındaki yargılamanın devamı için gerekli olan şartlar olup davanın açılabilmesi için değil, mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır. HMK'nin 115/2. maddesi uyarınca mahkeme dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı, dava şartı yokluğu sebebiyle usulden reddeder. KSGŞ'nın B.4.4.3 maddesi ile getirilen ZMSS'ne başvuru koşulu da mahiyeti itibariyle eksik evrakın tamamlanması ya da dava tarihinden sonra başvuru yapılması suretiyle her zaman giderilmesi mümkün olduğundan usul ekonomisi ilkesi gereğince tamamlanabilir bir dava şartı niteliğinde olduğunun kabulü gerekir.
 
@@ -80,6 +90,8 @@ HMK’nin “dava şartlarını” düzenleyen 114/2. maddesinde yer alan "Diğe
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalılar vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2024/856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054257400)
 
 Dava, trafik kazasından kaynaklanan hasar tazminatı talebi istemine ilişkindir.
 
@@ -112,6 +124,8 @@ Mahkemece yapılan yargılama sonunda; davanın kabulü ile ....... TL değer ka
 
 ## İstanbul BAM 13. HD 2024/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042909000)
+
 Diğer taraftan; önemli menfaat elde edilmesi koşuluna yönelik olarak güncel ve emsal Yargıtay uygulamalarını içeren, bilimsel tespitler yönünden gerekçeli ve denetime açık olan ve sigortacılık alanında uzman bilirkişiler tarafından düzenlenen hükme de esas alınan 26/03/2021 tarihli ek raporda vurgulandığı üzere; acentenin ürettiği poliçelerin büyük oranda oto sorumluluk ve kasko poliçelerinden kaynaklandığı, davacı acentenin çoğunluklu olarak sigortacının sözleşme yapmayı ret edemeyeceği ve fiyat odaklı zorunlu trafik sigortası ve kasko poliçelerine aracılık ettiği, daha karlı olarak nitelendirilebilecek hayat, sağlık, mühendislik ya da sorumluluk poliçelerinin ise yok denecek kadar az olduğu, bu bağlamda acentenin portföyünün sigorta şirketi bakımından ekonomik bir değer arz etmediği, sigorta sözleşmesi feshedildikten sonra elde edilen primlere ve komisyon tutarına göre bu poliçelerin 26 farklı acente tarafından gerçekleştirildiği, bu halde mevcut müşterilerin acentenin ekonomik portföyünde bulunan kişiler olmayıp, davalı sigorta şirketlerinin marka ve güven duygusuna dayalı sigorta şirketlerinin müşterileri oldukları, nihayetinde sigorta sözleşmesinden feshinden sonra davalıların
 önemli menfaat elde etmedikleri anlaşıldığından davacının denkleştirme tazminatına yönelik taleplerinin yasal koşullar da oluşmadığından reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur."gerekçesi ile, davanın reddine, davalılar yargılama sırasında kendisini bir vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 3/2 ve 13/1-4. maddesi uyarınca maddi (denkleştirme) tazminat istemli davanın tamamen reddine karar verilmiş olması sebebiyle tarifenin ikinci kısmının ikinci bölümünde belirlenen 4.080,00 TL maktu vekalet ücretinin davacıdan alınarak davalılara verilmesine, karar verilmiş ve karara karşı davacı ve davalılar vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -120,6 +134,8 @@ Diğer taraftan; önemli menfaat elde edilmesi koşuluna yönelik olarak güncel
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041647600)
 
 Davacı vekili, 29.04.2021 tarihinde davalıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı araçla davacıya ait ...plakalı aracın karıştığı kazada davacının aracında değer kaybı oluştuğunu, davalıya 13.07.2021 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek HMK’nın 107 maddesi gereğince fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100 TL değer kaybının kaza tarihinden itibaren işleyecek ticari temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 25.01.2022 tarihli bedel arttırım dilekçesi ile talebini 34.200 TL’ye yükseltmiştir.
 
@@ -146,6 +162,8 @@ Davalı ... AŞ vekilinin istinaf başvurusunun KABULÜ ile; HMK’nın 353/1-a-
 
 ## İstanbul BAM 13. HD 2024/755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031004100)
+
 Dava hukuki niteliği itibariyle; hasar bedelinin sigorta poliçesi kapsamında davalı sigortacıdan tazmini talepli alacak davasıdır.
 
 …
@@ -160,6 +178,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 …
 
 ## İstanbul BAM 9. HD 2024/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027222800)
 
 Dosya kapsamından davalı nezdinde ZMMS poliçesi ile sigortalı ... plakalı aracın, davacı tarafından kasko sigortası ile sigortalanan ... plakalı araca 26.05.2020 tarihinde çarpması ile meydana gelen trafik kazasında ... plakalı aracın hasara uğradığı, davacı sigorta şirketi tarafından poliçe kapsamında sigortalısına yapılan ödeme sonrasında, yapılan ödemenin, 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesine göre rücuen tahsili için başlatılan icra takibe davalı borçlunun itirazı üzerine itirazın iptalinin talep edildiği anlaşılmaktadır. Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür (4721 sayılı Türk Medeni Kanunu m. 6/1). 4721 sayılı Kanun’un bu hükmü 6100 sayılı Kanun’un 190. maddesinin birinci fıkrasında bir başka biçimde yinelenmiş olup; “İspat yükü, kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir” denilmiştir. Kendisine ispat yükü düşmeyen taraf, karşı (kendisine ispat yükü düşen) tarafın iddiasını (olguyu) ispat etmesini bekleyebilir.
 Kendisine ispat yükü düşen taraf iddiasını ispat edemezse, diğer (ispat yükü düşmeyen) tarafın onun iddiasının aksini ispat etmesine gerek yoktur; o olgu ispat edilememiş (yani dava bakımından yok) sayılır. Diğer taraf, ispat yükünü taşıyan tarafın iddiasının doğru olmadığı hakkında delil sunabilir. Karşı ispat faaliyeti için delil sunan taraf, ispat yükünü üzerine almış sayılmaz (HMK m. 191/1). İspat yükü kendisine düşen taraf bir vakıayı ispat ettikten sonra, artık ispat yükü aksini iddia eden karşı tarafa geçer. Bunun üzerine karşı tarafın o olgunun doğru olmadığını veya başka bir olgu nedeniyle hükümsüz kaldığını ispat etmesi gerekir. Somut uyuşmazlıkta; Kazaya karışan araç sürücüleri tarafından düzenlenen 26/05/2020 tarihli kaza tespit tutanağında ... plakalı araç sürücüsünün duramayıp ... plakalı araca arkadan çarptığı, ... plakalı araç sürücüsünün ise ... plakalı aracın kendi aracına arkadan çarptığı belirtilmiştir.

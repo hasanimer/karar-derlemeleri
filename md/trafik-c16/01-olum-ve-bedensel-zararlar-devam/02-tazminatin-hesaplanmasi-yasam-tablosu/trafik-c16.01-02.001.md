@@ -33,6 +33,8 @@ Haksız fiil sonucu çalışma gücünde kayıp olduğu yönünde bir iddia ve t
 
 ## Yargıtay HGK 2025/263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157066100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalılardan ... Market Hiz. Gıda Paz.
 
 …
@@ -49,6 +51,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737142900)
+
 Davacı ... (SGK/Kurum) vekili asıl dava dilekçesinde; dava dışı sigortalı ...’in davalı ...'a ait inşaat işyerinde çalışırken 04.05.2010 tarihinde geçirdiği iş kazası neticesinde vefat ettiğini, kaza sebebi ile hak sahiplerine 176.155,61TL ilk peşin değerli gelir bağlandığını ve 308,00TL cenaze yardımı yapıldığını, kazanın meydana gelmesinde davalı işverenin kusurlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile ilk peşin değerli gelirin şimdilik %10'u olan 17.615,56TL ile cenaze yardımı 308TL’nin faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -64,6 +68,8 @@ Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar ver
 Sigortalının 60 yaşına kadar aktif dönemde günlük net geliri üzerinden, 60 yaşından sonra kalan ömrü kadar pasif dönemde asgari ücret üzerinden, her yıl için ayrı ayrı hesaplama yapılacağı Yargıtayın yerleşmiş görüşlerindendir. Günlük net gelir saptanarak rapor tarihi itibarıyla bilinen dönemdeki kazanç, var olan verilere göre iskontolama ve artırma işlemi yapılmadan hesaplanmaktadır. Bilinmeyen dönemdeki kazanç bakımından ise tazminatların peşin olarak hesaplanmasına karşın gelirlerin taksit taksit elde edilmesi sonucunda tazminata esas gelire artırım ve iskonto uygulanmaktadır. Peşin sermayeden elde edilecek yarar, reel faiz kadar olduğundan şu durumda enflasyon dışlanmak suretiyle değişen ekonomik koşullar ve reel faiz oranları da gözetilerek %10 yerine Kurum ilk peşin sermaye değeri hesaplamalarına paralel olarak %5 oranı uygulanmalıdır. Meslekte kazanma gücü kaybı oranının (sürekli iş göremezlik derecesinin) %60’ın altında kaldığı durumlarda, emsallerine göre sigortalının daha fazla efor harcamak suretiyle de olsa çalışmasını sürdürüp yaşlılık aylığına hak kazanması olası bulunduğundan, 60 yaş sonrası yönünden pasif dönem zarar hesabı yapılmamalıdır.
 
 ## Yargıtay HGK 2021/1563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726494100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait işyerinde çalışırken 21.12.2009 tarihinde geçirdiği iş kazasında sağ gözüne tel batması nedeniyle sakat kaldığını, aylık ücretinin 720TL olduğunu, ayrıca yemek ve servis sosyal haklarından yararlandığını, iş kazasının davalı şirketin gerekli iş sağlığı ve güvenliği önlemlerini almaması nedeniyle meydana geldiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 50.000TL manevi ve 20.000TL maddi olmak üzere toplam 70.000TL tazminatın faizi ile birlikte davalıdan tahsilini talep etmiş; 14.02.2014 tarihli ıslah dilekçesi ile maddi tazminat talebini arttırarak 75.150,10TL’ye yükseltmiştir.
 
@@ -157,6 +163,8 @@ Davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 10. HD 2026/908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204709600)
+
 Davalı ... Araç Kiralama ...
 
 …
@@ -186,6 +194,8 @@ O halde, Dairemizin yerleşik uygulamaları ile belirlenen destek payları esas 
 Yukarıda (2) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/15629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189221100)
 
 Davacı vekili dava dilekçesinde; 14.12.2023 tarihinde davacının desteği(eşi) ..'ün sevk ve idaresindeki motosiklet ile davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı otobüsün karıştığı çift taraflı trafik kazasında davacının desteğinin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 200,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini 620.079,48 TL’ye yükseltmiştir.
 
@@ -223,6 +233,8 @@ Limiti tüketen davalı sigortacının, 2918 sayılı KTK’nın 96. maddesinin 
 Yukarıda açıklanan sebeplerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/13380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188494600)
 
 Davacı vekili dava dilekçesi ile; bisiklet sürücüsü davacı ile davalının kullandığı motosiklet arasındaki 21.02.2008 tarihli kazada müvekkilinin malul kaldığını beyanla fazlaya ilişkin hakları saklı kalmak kaydı ile 5.000,00 TL maddi tazminat, 100.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek reeskont faizi ile birlikte manevi tazminat talebinden sigorta şirketi dışındaki davalılar sorumlu olmak üzere müştereken ve müteselsilen davalılardan tahsilini talep etmiş, 30.10.2023 tarihli dilekçesi ile dava değerini HMK'nın 107. maddesi gereği belirlenmesi talebi ile geçici iş göremezlik tazminatını 677,62 TL, sürekli iş göremezlik tazminatını 10.299,38 TL olarak artırmıştır.
 

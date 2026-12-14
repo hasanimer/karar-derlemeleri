@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2019/6099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514866100)
+
 Davacı, 27.12.2013 tarihinde davalılardan ...'den diğer davalının ithalatçısı olduğu dava konusu otomobili satın almış olduğunu, aracın teslim alındığı tarihten itibaren bir çok defa arka kapılardan hava alması ve yıkama esnasında araç içerisine su sızdırması şikayetiyle servise götürülmek zorunda kalındığını, serviste gerçekleştirilen tamir ameliyelerinden de bir netice alınamadığını, bu hususta alınan tespit raporu ile dava konusu otomobilin ayıplı olduğunun belirlenmiş bulunduğunu ileri sürerek sözleşmenin iptali ile araç bedelinin faizi ile birlikte iadesine karar verilmesini istemiştir.
 
 Davalılar ilk derece yargılama makamına sunmuş oldukları yanıt dilekçeleri ile usuli ve esasa dair sebeplere dayanarak davanın reddi gerektiğini savunmuşlardır.
@@ -37,6 +39,8 @@ O halde, mahkemece, bu konuda rapor düzenlemeye ehil ve donanımlı bir Üniver
 SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/3968 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514229400)
 
 Davacı, 29.05.2012 tarihinde dava konusu otomobili satın almış olduğunu, dava konusu otomobilde kısa süre içerisinde kapı kilitlerinde, autostop özelliğinde, şanzıman sisteminde, araç içi deri aksamlarında, klima sisteminde ve yakıt deposunda ortaya çıkan arızalar nedeniyle servise başvurulmak zorunda kalındığını, dava konusu aracın ayıplı bir ürün olduğunu ileri sürerek sözleşmenin iptali ile araç için ödenmiş olan bedelin iadesine karar verilmesini istemiştir.
 
@@ -54,6 +58,8 @@ ikinci bentte açıklanan nedenlerle gerekçeli kararın hüküm başlıklı bö
 
 ## Yargıtay 13. HD 2019/2089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504276400)
+
 Davacı, 28.10.2013 tarihinde davalıdan 24.000.00 TL bedelle araç satın aldığını, aracın kilometresi ile oynandığını ve pert olmasına rağmen bu durumun kendisinden gizlendiğini, 3. kişiye aracın satımı sırasında aracın durumunu öğrendiğini, aracı davalıdan 24.000,00 TL'ye almış olmasına rağmen, kendisinin aracı 3. kişiye 03.02.2014 tarihinde 14.500,00 TL bedelle satmak zorunda kaldığını belirterek uğramış olduğu zarar ve değer kaybına karşılık şimdilik 10.000,00 TL'nin 29.02.2014 tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmesini istemiştir.
 
 Davalı davanın reddini dilemiştir …
@@ -67,6 +73,8 @@ Ne var ki, araç satış senedinde yer alan satış bedelini, aracın değer kay
 SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA. peşin alınan harcın istek halinde iadesine …
 
 ## Yargıtay 13. HD 2019/456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503721100)
 
 Davacı, 30.10.2013 tarihinde davalıdan dava konusu otomobili satın almış olduğunu, satın alınan otomobilin sol ön kapısında var olan boya farklılığını aracın tesliminden bir ay sonra farkettiğini, davalıya yapmış olduğu başvuruların sonuçsuz kaldığını, aracın ayıplı olduğunu ileri sürerek, ayıp oranında bedelin indirimine veya dava konusu otomobilin ayıpsız misli ile değiştirilmesine karar verilmesini dilemiştir.
 
@@ -83,6 +91,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün temyiz eden davalı yararına BOZ
 
 ## Yargıtay 5. HD 2018/22876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/475121400)
+
 Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare vekilince temyiz edilmiştir.
 
 …
@@ -94,6 +104,8 @@ Bozma öncesi mahkemece verilen ilk kararda dava konusu ... ili, ... ilçesi, ..
 Hükmün, yukarıda açıklanan gerekçelerle davacı idare vekilinin temyiz istemlerinin kabulü ile BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/11983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/494934300)
 
 Davacı, 19.03.2015 tarihinde dava konusu otomobili satın almış olduğunu, daha sonra aracın boya kalınlığını ölçünce motor kaputunun boya kalınlığının olması gerekenin çok üzerinde olduğunu farkettiğini, aracın bu haliyle ayıplı bir ürün olduğunu ileri sürerek; ayıplı aracın ayıpsız misli ile değişimine ya da davalılara iadesi ile bu araç için ödenmiş olan bedelin faizi ile birlikte tahsiline karar verilmesini dilemiştir.
 
@@ -111,6 +123,8 @@ SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/11557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467825300)
+
 Davacı vekili, dava dilekçesinde; müvekkiline ait otomobilin davalıya ait apartmanın önüne park edildiği sırada aracının üzerine sıva düştüğünü ve böylece araçta maddi hasar meydana geldiğini, bu nedenle müvekkiline ait aracın değer kaybına da uğradığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla, 1.000TL tazminatın olay tarihi olan 23/01/2014 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.Davalı vekili, cevap dilekçesinde; davayı kabul etmediklerini, şiddetli fırtına nedeniyle apartmandan sıva parçası koparak davalıya ait aracın hasar görmesine neden olduğunu, müvekkilinin kusurunun bulunmadığını, davacının maddi hasar yönünden zararının sigorta şirketi tarafından karşılandığını ve zararının bulunmadığını savunarak; davanın reddini istemiştir.Mahkemece; açılan davanın kabulü ile 4.000TL tazminatın 1.000 TL'sinin dava, kalan kısmının ıslah tarihinden (21/12/2015) itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
 
 …
@@ -119,6 +133,8 @@ Davacı vekili, dava dilekçesinde; müvekkiline ait otomobilin davalıya ait ap
 3'lü bilirkişi heyetinden; davacının aracında meydana gelen hasardan dolayı oluşan değer kaybının tespiti ile ilgili, dava konusu aracın ilgili sigorta şirketlerinden hasar dosyaları getirtilmek ve tramer kaydı soruşturulmak suretiyle davacıya ait aracın daha önceden başka bir kazaya karışıp karışmadığının da tespiti ile duraksamaya yer bırakmayacak şekilde somut verilere dayalı, açıklayıcı, gerekçeli ve denetime elverişli yeni bir rapor alınmalı; tüm deliller birlikte değerlendirilerek, hasıl olacak sonuca göre bir karar verilmelidir. Yanılgılı değerlendirme ve eksik incelemeye dayalı yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirmiştir.SONUÇ: Yukarıda birinci ve ikinci bentte açıklanan nedenlerle, hükmün HUMK'nun 428.
 
 ## Yargıtay 17. HD 2018/11155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465525300)
 
 Davalı vekili cevap dilekçesinde davanın reddini savunmuştur.
 
@@ -138,6 +154,8 @@ SONUÇ: Yukarıda (2)nolu bentte açıklanan nedenlerle, davacılar vekilinin da
 
 ## Yargıtay 13. HD 2018/11017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/494962700)
+
 Davacı, 24.04.2012 tarihinde davalılardan ... plakalı sıfır kilometre 2012 model aracı 52.000,00 TL karşılığında satın aldığını, bir süre sonra aracın yağ eksiltmeye başladığını ve araçtan sesler geldiğini, bu durumu derhal davalılara bildirdiğini, 18.12.2012 tarihinde de ayıplı aracın alınarak bedelinin iadesini veya ayıpsız misli ile değiştirilmesi için ihtarname çekildiğini, bugüne kadar oyalandığını belirterek ayıplı otomobilin misli ile değiştirilmesini, aksi halde sözleşmenin iptali ile ödediği bedelin tamamının 24.04.2012 tarihinden itibaren işleyecek reeskont faiziyle davalılardan tahsiline veya otomobildeki ayıbın ücretsiz tamiri ile ayıbın ve tamirin neden olduğu kısmi 2.500,00 TL bedel indirimi ve zarar alacağının 24.04.2012 tarihinden itibaren işleyecek reeskont faiziyle birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -154,6 +172,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle hükmün davalılar ... Otomotiv
 
 ## Yargıtay 13. HD 2018/10893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/476653900)
+
 Davalı ilk derece yargılama makamına sunmuş olduğu yanıt dilekçesi ile usuli ve esasa ilişkin gerekçelere dayanarak davanın reddi gerektiğini savunmuştur.
 
 Mahkemece; davanın kabulü ile 2.500-TL'nin davalıdan alınarak davacıya verilmesine, karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
@@ -168,6 +188,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kara
 
 ## Yargıtay 13. HD 2018/9463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469123700)
+
 Davacı, sıfır kilometre olarak satın aldığı dava konusu 2013 model aracında henüz garanti kapsamında iken pek çok noktada boya patlamaları olduğunu, aracın tamamen boyanması gerektiğini bu durumun gizli ayıp niteliğinde olup araçta değer kaybına yol açacağını ileri sürerek satım sözleşmesinin iptali ile aracın misli ile değiştirilmesine karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -181,6 +203,8 @@ Hükme esas alınan bilirkişi incelemesinde, aracın yeniden boyanması gerekti
 SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle Temyiz eden davacının diğer temyiz itirazlarının reddine, ikinci bent gereğince kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/9371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468450100)
 
 Davacı, 01/07/2013 tarihinde davalıdan araç satın aldığını, 27.02.2014 tarihinde ekspertiz yaptırdığını ve aracın sol arka kapısında boya yoğunluğu olduğunun tespit edildiğini bu durumda aracın ayıplı olduğunu ileri sürerek, aracın ayıpsız misli ile değişimine karar verilmesini aksi halde bedel iadesi veya semen tenziline karar verilmesini istemiştir.
 
@@ -199,6 +223,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle temyiz olunan kararın davalı
 
 ## Yargıtay 13. HD 2018/9347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468251400)
+
 Davacı, davalı ... otomotivden........ marka aracı 12.06.2013 tarihinde satın aldığını kısa bir süre sonra aracına xenon far taktırmak istediğinde 0 km araçta olmaması gereken tadilatların araçta bulunduğunu, bu hususun ... 4 Asliye Hukuk Mahkemesi'nin 2013/63 Değişik iş sayılı dosyası ile tespit edildiğini ve aracın ayıplı araç olduğunu ileri sürerek, aracın ayıpsız misli ile değiştirilmesine karar verilmesini istemiştir.
 
 Davalılar davanın reddini dilemiştir.
@@ -212,6 +238,8 @@ Yargılama sırasında alınan 08.12.2014 tarihli bilirkişi raporunda; araçta 
 SONUÇ: Yukarıda açıklanan 1. bent gereğince temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/9099 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468955600)
 
 Davacı, 11.10.2010 tarihinde davalı firmadan 60.515.06.TL karşlığında Lanca delta marka aracı satın aldığını, aracın satın alındıktan kısa bir süre sonra arızalandığını, araçtaki arızanın giderilmesi için sekiz kez yetkili servis götürüldüğü belirterek, satış bedelinin yasal faiziyle birlikte tahsilini, mümkün olmaması halinde dava konusu ayıplı aracın ayıpsız misli ile değiştirilmesini istemiştir.
 
@@ -229,6 +257,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kara
 
 ## Yargıtay 13. HD 2018/8723 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464264200)
+
 Davacı, davalı şirketten 31.05.2011 tarihinde Renault ... marka araç satın aldığını, 25.03.2012 tarihinde oto yıkama servisinde yıkattığı sırada aracının boyalarının döküldüğünü fark ettiğini, 26.03.2012 tarihinde aracı davalı şirkete getirdiğini ve davalı şirketin servis çalışanları tarafından aracın ayıplı olduğunun tespit edildiğini, davalıya ihtarname göndermesine rağmen sonuç alamadığını ileri sürerek, ayıplı aracın ayıpsız misli ile değiştirilmesini istemiştir.
 
 Davalı, davanın davanın reddini dilemiştir.
@@ -243,6 +273,8 @@ Kabule göre de, dosya kapsamında alınan bilirkişi raporlarında, davaya konu
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/6063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425883700)
 
 Davacı, davalı ... Otomotiv-Petrol Ürünleri Proje İnşaat Taahhüt San. ve Tic. Ltd.
 

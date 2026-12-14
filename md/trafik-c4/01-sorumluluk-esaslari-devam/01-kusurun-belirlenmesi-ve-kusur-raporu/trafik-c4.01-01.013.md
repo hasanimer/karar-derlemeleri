@@ -44,6 +44,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile; HMK.nın 353/1.a.6 maddesi 
 
 ## İzmir BAM 20. HD 2021/1112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699985100)
+
 Davacı vekili; 06/02/2016 tarihinde müvekkilinin yolcusu bulunduğu davalı sigorta şirketi nezdinde ZMMM poliçesi ile teminat altında bulunan .... plakalı aracın trafik kazasına karıştığını, kaza sonucunda müvekkilinin yaralandığını, davalı şirkete 17/05/2017 tarihinde başvuru yapılmasına rağmen başvurularının reddedildiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 50 TL geçici iş göremezlik, 50 TL sürekli iş göremezlik tazminatı olmak üzere toplam 100 TL maddi tazminatın başvuru tarihinden itibaren davalıdan avans faizi ile birlikte tahsiline karar verilmesini dava ve talep etmiştir.
 
 …
@@ -93,6 +95,8 @@ Davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi 
 
 ## Ankara BAM 26. HD 2021/1001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662664500)
+
 Davacı vekili dava dilekçesinde özetle; 15/05/2016 tarihinde, müvekkilinin eşi olan ... ...’in adına kayıtlı ve sürücüsü olduğu, davalı tarafından ZMMS ile sigortalı aracı ile ......... plakalı araca çarpması ile meydana gelen kaza neticesinde vefat ettiğini, kazanın ölenin kusuru ile meydana geldiğini ve müvekkilinin ölenin desteğinden mahrum kaldığını, müvekkillerinin destek zararların sigorta teminatı kapsamında kaldığını ve davalının sorumlu olduğunu belirterek fazlaya ilişkin haklarını saklı tutarak 10.000,00 TL destek zararının temerrüt tarihinden itibaren işleyecek olan ticari faizi ile davalından tahsilini istemiştir.
 
 Davalı vekili cevap dilekçesinde; kaza yapan aracın 05/03/2016-05/03/2017 tarihleri arasında müvekkili tarafından ZMMS ile sigortalı olduğu, sigortalı araç sürücüsünün kendi kusuru ile meydana gelen kazada vefat ettiğinden davacının zararlarının ZMMS kapsamında olmadığını belirterek davanın reddine karar verilmesini istemiştir.
@@ -118,6 +122,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 9. HD 2021/951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663436900)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -131,6 +137,8 @@ bildirilmiştir. İlk Derece Mahkemesince hükme esas alınan maluliyet raporunu
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1- Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2021/801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682631700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkiline ait ve ... sevk ve idaresindeki ... plakalı araç ile ...'ın maliki ve ...'ın sürücüsü olduğu ... plakalı araçların 18/11/2016 tarihinde maddi hasarlı trafik kazasına karıştıklarını, kazanın meydana gelmesinde ... plakalı araç sürücüsü ...'ın "kavşaklarda geçiş önceliğine uymamak" kusurunu ifa suretiyle asli kusurlu olduğunu, davalı sigorta şirketinin ... plakalı aracın KZMM sigortasını tanzim eden şirket olduğunu, müvekkiline ait araçta meydana gelen hasardan poliçe limitleri ile sorumlu olduğunu, kaza sonrası müvekkiline ait araçtaki hasar bedelinin tespiti maksadı ile İzmir 1.
 
@@ -182,6 +190,8 @@ Davacılar vekilinin ve davalılar ... ve ... vekilinin istinaf başvurularını
 
 ## İstanbul BAM 9. HD 2021/790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655529800)
+
 Dava, sigorta şirketince ödenen hasar bedeli için başlatılan takibe itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -191,6 +201,8 @@ Trafik Kazası Tespit Tutanağında davalı sürücü ... imzalı beyanına gör
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... A.Ş. vekilinin ve davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651626800)
 
 22/03/2017 tarihli bilirkişi raporunda Muradiye Belediye Başkanlığı'nın %50, sigortasız iş makinesinin operatörünün %30 ve müteveffanın 20 oranında kusurlu olduğu tespit edilmiş olmasına rağmen mahkemece müvekkil kurumun Belediye Başkanlığı ile birlikte tazminatın tamamından sorumlu tutulmuş olduğunu, müvekkil kurumun meydana gelen zarardan sadece sigortasız araç sürücüsünün kusuru oranında sorumlu olduğunu ve kusur oranlarının ATK Trafik İhtisas Dairesi tarafından düzenlenecek rapor ile tespit edilmesi gerektiğini, müvekkilinin sorumluluğu salt sigortasız araç sürücüsünün kusuruyla sınırlıyken bu hususun gözetilmeden belediye başkanlığı ile birlikte müvekkil kurumun sorumlu tutulmuş olmasının hatalı olduğunu, müvekkil kurumun dava açılmadan önce temerrüte düşmediğinden faiz başlangıç tarihinin dava tarihi olması gerektiğini belirterek istinaf yasa yoluna başvurmuştur. Dava ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 Davaya konu aynı olay nedeniyle ceza yargılamasının yapıldığı Muradiye Asliye Ceza Mahkemesinin 2015/180 Esas sayılı dosyasında sürücü ...'in kusurlu olduğu nedenle cezalandırılmasına karar verildiği, mahkemece bilirkişi raporuna göre kazanın meydan gelmesinde müteveffa yayanın %20, davalı sürücü ...'in % 30, dava dışı belediyenin %50 kusurlu olduğunun tespit edilmiştir. Bu durumda Mahkemece aldırılan olayın oluşuna ilişkin kusur raporu ile ceza yargılaması kabul edilen olayın oluşuna uygun düştüğü, bilirkişi raporunun dosyadaki bilgi ve belgelere uygun, gerekçeli ve denetlenebilir olduğu kanaatine varıldığından, davalı vekilinin olayın oluşuna ve kusur oranına yönelik iddia ve itirazı yerinde değildir. 2918 sayılı Karayolları Trafik Kanunu’nun 91/1. maddesine göre işletenlerin, bu Kanun'un 85/1. maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur.
@@ -234,6 +246,8 @@ Dava trafik kazasında yaralanmadan kaynaklanan maddi tazminat istemine ilişkin
 Bilirkişi .... alınan 15.02.2021 tarihli ek raporda zorunlu mali sorumluluk sigortası genel şartlarında belirtilen esaslara göre yapılan hesaplamaya göre davacının zararının %6,3 maluliyet oranı ve davalının %75 kusur oranına göre 32.766,63 TL tazminat belirlenmiş, Yargıtay tarafından kabul edilen hesaplama yöntemine göre ise 43.489,87 TL tazminat belirlenmiş, bilirkişi raporları taraflara tebliğ edilmiş, taraflarca bilirkişi raporuna karşı süresi içerisinde beyanda bulunulmamış, davacı vekili duruşmadaki beyanında bilirkişi raporunun aleyhe olan kısımlarını kabul etmediklerini belirtmiştir.
 
 ## İzmir BAM 11. HD 2021/539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649231500)
 
 Davalı ..., kazanın oluşumunda kusur oranlarının belirlenmesi gerektiğini, davalı sigorta şirketinin maddi zararlardan sorumlu olduğunu, değer kaybının bilirkişi tarafından hesaplanması gerektiğini, davacı tarafından düzenlettirilen değer kaybı raporunu kabul etmediğini savunarak davanın reddini talep etmiştir.
 

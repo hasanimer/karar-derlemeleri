@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/1839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702385900)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -62,6 +64,8 @@ Yukarıda 1, 2 ve 3 nolu bentlerde açıklanan nedenlerle davacılar vekili ile 
 
 ## İstanbul BAM 9. HD 2021/1734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699474700)
+
 Dosya kapsamından, 28/04/2012 tarihinde dava dışı sürücü ...’in sevk ve idaresindeki ... plakalı aracın tek taraflı olarak kaza yapması sonucu araçta yolcu olarak bulunan davacının yaralandığı, bu yaralanma nedeniyle maddi tazminat talep edildiği anlaşılmaktadır. Somut uyuşmazlıkta davacının yolcu olarak bulunduğu araçta seyri esnasında emniyet kemeri takıp takmadığı kaza tespit tutanağından anlaşılamıyor ise de soruşturma evrakı içeriğinden sürücü dışında diğer yolcuların takla atan araçtan düştüklerinin ifade edilmiş olması karşısında İlk Derece Mahkemesince "davacı ...' in kazanın meydana gelmesinde direkt etkisi olmasa da emniyet kemerini takmaması nedeni ile araçtan fırlaması neticesinde zararın artmasına sebebiyet verdiği, TBK'nun 52. maddesi uyarınca, davacının % 20 oranında müterafik kusurlu olduğu," yönündeki gerekçesi ve bu yöndeki kabulünde usul ve yasaya aykırılık bulunmamaktadır.
 Dava 6100 sayılı HMK döneminde açılmış olup davalı sigorta şirketi vekili cevap dilekçesinde hatır taşıması savunmasında bulunmamış, ek hesap raporuna itiraz dilekçesinde hatır taşıması indirimi yapılması gerektiği savunmasında bulunmuş olup, davacı tarafın da davalının savunmasına açık muvafakatı yoktur. Açıklanan vakıalar karşısında; Hatır taşıması savunmasının itiraz değil def'i olduğu ve alacağın talep edilebilirliğini engelleyici işlev gören def'ilerin ancak belirli sürelerde ileri sürülebileceği, alacağı ortadan kaldıran ve her aşamada ileri sürülebilen itirazlardan olmadığı hususları dikkate alınmak suretiyle, davalı tarafça süresinde ileri sürülmeyen ve davacının açık muvafakatı bulunmayan yeni savunmaya göre hatır taşıması indirimi yapılmaması gerekirken, yanılgılı değerlendirmeyle hatır taşıması indirimi yapılması doğru olmamıştır. Davaya konu trafik kazasına sebep olan aracın ruhsat bilgilerine göre kullanım şeklinin yük nakli-hususi olduğu anlaşılmaktadır.
 Bu durumda kazaya sebebiyet veren araç, ticari olmadığından İlk Derece Mahkemesince kabul edilen maddi tazminat bakımından temerrüt faizi olarak yasal faize hükmedilmesinde bir isabetsizlik bulunmadığından davacı vekilinin istinaf itirazı yerinde değildir.
@@ -71,6 +75,8 @@ Bu durumda kazaya sebebiyet veren araç, ticari olmadığından İlk Derece Mahk
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin istinaf başvurusunun KISMEN KABULÜ ile, Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2021/1684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701269400)
 
 İstinaf nedenleri: Vefat edenin emniyet kemeri takmaması nedeniyle davacı için hesap edilen tazminattan müterafik kusur indirimi yapılması gerektiği, faiz başlangıç tarihinin yanlış belirlendiği, kısmi ödemenin göz ardı edildiği, hususlarına ilişkindir. 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince istinaf edenin sıfatına, istinafın kapsam ve nedenleriyle kamu düzenine ilişkin olup resen gözetilmesi gereken hususlarla sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava, trafik kazasından kaynaklanan destekten yoksun kalam maddi tazminatı istemine ilişkindir.
 1-Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle; dosya kapsamına göre davacı tarafça davalı sigorta şirketine 08.08.2017 tarihinde başvurulduğu, davalı sigorta şirketinin başvuru tarihinden itibaren 8 iş günü sonunda temerrüde düştüğü anlaşılmakla, yerel mahkemece faiz başlangıç tarihinin temerrüt tarihi olarak 21/08/2017 tarihinin kabulü ile bu tarihten itibaren tazminata faiz işletilmesine karar verilmesinde bir isabetsizlik bulunamamasına göre davalı sigorta şirketi vekilinin aşağıdaki paragraf dışındaki sair istinaf itirazları yerinde görülmeyerek reddi gerekmiştir. 2-Davalı taraf, cevap dilekçesinde yolcu olan desteğin emniyet kemeri takmadığını, bu nedenle müterafik kusurlu olduğunu savunmuştur. Desteğin, ölüm nedeni künt travmaya bağlı beyin kanaması olup, kaza tespit tutanağında destek ...'in emniyet kemeri takmadığı işaretli olmakla; bu husus BK.nun 44. maddesi uyarınca desteğin müterafik kusuru kabul edilmeli ve bu nedenle de belirlenecek kusur oranında bir indirim yapılması zorunludur.
@@ -100,6 +106,8 @@ tarihli kazasının mevcut olduğu, o kaza nedeniyle tramere 4.007,80 TL hasar k
 
 ## İstanbul BAM 9. HD 2021/1662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696481800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -113,6 +121,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davalı vekilinin isti
 
 ## İstanbul BAM 40. HD 2021/1641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710609600)
+
 27/10/2012 tarihinde, davalı ...'nin ZMS sigortacısı, davalı ...'nın maliki - işleteni ve davalı ...'nın sürücüsü olduğu ve davacının içerisinde yolcu olarak bulunduğu ... plakalı ticari taksi niteliğindeki aracın, arkadan bir tıra çarpması nedeniyle meydana gelen trafik kazası neticesinde, ön koltukta oturan davacının araç içerisinde sıkışarak yaralandığı, çevreden gelen kişiler tarafından araçtan çıkarıldığı, kazanın meydana gelmesinde, davalı sürücünün %100 kusurlu olduğu, davacının yaralanmasının, ATK raporunda %17.2 aranında kalıcı maluliyetine yol açtığı ve iyileşme süresinin kaza tarihinden itibaren 9 ay olarak tespit edildiği; trafik kazası tespit tutanağına göre; davacının emniyet kemeri takıp takmadığının belirsiz olduğu; davacının emniyet kemeri takıp takmadığının, ATK raporuyla tespit edilen yaralanma, dolayısıyla zarar üzerinde herhangi bir etkisinin olamayacağı, bir başka deyişle olayda müterafik kusurun bulunmadığı anlaşılmıştır. Bu nedenle, davacının tazminat hesaplamasına esas alınan gelirine yönelik itiraz dışındaki diğer iddia ve itirazlar yerinde görülmemiştir. Davalıların, davacının tazminat hesaplamasına esasa alınan gelirine yönelik itirazına gelince;
 Dava dilekçesinde davacının Ümraniye Endüstri Meslek Lisesi bilgisayar bölümü mezunu olduğu, "yazılım ve veri tabanı uzmanlığı sertifikası" aldığı, 4 yıldan bu yana bir gıda firmasının bilgisayar işlerine baktığı, aylık gelirin net 1.800,00 TL olduğu, ancak işveren firma tarafından SGK bildiriminin asgari ücret üzerinden yapıldığı belirtilmiştir. Davacının, sosyal ve ekonomik durumunun tespit edildiği 12/02/2014 tarihli "Araştırma Belgesi"nde, davacının lise mezunu, aylık gelirinin 1.000,00 TL ve şirkette muhasebeci olarak çalıştığı belirtilmiştir. Dosyaya gelen SGK kayıtlarına göre; davacının, ... AŞ unvanlı şirkette çalıştığı ve asgari ücret üzerinden maaşının ödendiği belirlenmiştir. İTO'nun yazısına göre ise; teknik eğitim bilgisayar bölümü mezunu, yazılım ve veri tabanı uzmanının alabileceği taban net ücretin 3.000,00 TL olabileceği belirtilmiştir. 28/03/2017 tarihli bilirkişi raporunda; asgari ücret üzerinden yapılan hesaplamada davacının güç kaybı maddi zararının 116.506,39 TL olduğu;
 
@@ -121,6 +131,8 @@ Dava dilekçesinde davacının Ümraniye Endüstri Meslek Lisesi bilgisayar böl
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ... ve ... vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## Kayseri BAM 3. HD 2021/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699690800)
 
 …
 
@@ -133,6 +145,8 @@ Davalı ... Sigorta A.Ş'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-
 
 ## İstanbul BAM 40. HD 2021/1416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708055400)
+
 Dava dosyasına eklenen soruşturma belgelerinin incelenmesinde; davacı ...'in olayın meydana geldiği 12/07/2012 günü Akdere köyünden yaylaya çıkmak amacıyla dava dışı ...'ın yönetimindeki ... plakalı otomobile ... ve ... ile bindikleri, kazanın ise yayla yolunda seyir halinde bulundukları sırada meydana geldiği, böylece somut olayda davacıyı taşıyan sürücünün de maddi ve manevi menfaatinin bulunması nedeniyle hatır taşımasından söz edilemeyeceğinin anlaşılması karşısında, davalı vekilinin dilekçesinde ileri sürdüğü hatır taşıması indirimi yapılması gerektiğine ilişkin istinaf nedeni yerinde görülmemiştir. Bunun yanı sıra, yukarıda anlatıldığı üzere, somut olayda hatır taşıması nedeniyle tazminattan indirim koşullarının oluşmamasına rağmen Mahkemece, hesaplanan tazminattan %10 oranında hatır taşıması indirimi yapılması, karşı istinaf bulunmadığından kaldırma nedeni yapılmamıştır. Olayda uyuşmazlık, haksız eylemden kaynaklanmaktadır. Haksız eylem faili, ihtar ve ihbara gerek olmaksızın, zararın doğduğu anda, başka bir anlatımla haksız eylem tarihinden itibaren zararın tamamı için temerrüde düşmüş sayılır.
 Dolayısıyla zarar gören, haksız eylem tarihinden itibaren temerrüt faizi isteme hakkına sahiptir. O halde, haksız fiil faili veya işleten yönünden, maddi tazminata ilişkin faiz başlangıcının kaza tarihinden itibaren olması gerekir. Kazaya karışan ve davacıların zarara uğramasına neden olan aracın ZMSS poliçesini akdeden taraflardan olan davalı ... Sigorta AŞ yönünden ise; 2918 sayılı Karayolları Trafik Kanununun 99/1'inci maddesi ile ZMSS poliçesinin akdedildiği tarihte yürürlükte bulunan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının, tazminatın ve giderlerin ödenmesine ilişkin B.2'inci maddesi uyarınca, rizikonun ihbar edildiği tarihten itibaren 8 iş günü içinde sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır. Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalının temerrüt tarihinden itibaren faizden sorumlu olduğunun kabulü gerekir. Bununla birlikte sigorta şirketine başvurulmadan dava açılması veya icra takibi başlatılması halinde de bu tarihlerde temerrüt gerçekleşir.
 
@@ -144,6 +158,8 @@ Buna göre zarara uğrayan, zarar doğuran eyleme razı olmuş veya kendisinin s
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesi kararına yönelik istinaf başvurusunun HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 12. HD 2021/1342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682403300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; tanzim edilen kusur raporuna göre, davalının maliki olduğu ... plaka sayılı araç sürücüsünün %100 kusurlu olduğunun tespit edildiği, davacı tarafından sigortalısına 09.01.2015 tarihinde 28.825-TL, dava dışı ...'a 16.12.2014 tarihinde 18.175-TL ödeme yapıldığı, davacı da dava dilekçesinde toplam 40.890-TL ödeme yapıldığını açıklasa da, davacının ödeme tutarının toplam 47.000-TL olduğu, bu tutarın ekspertiz raporundaki tespit edilen piyasa rayiç bedeli ile örtüştüğü, ancak kasko poliçesinde dain mürtehin kaydı olmasa da davacı tarafından ibraz edilen 05/02/2013 tarihli ticari amaçlı taşıt kredisi ve rehin sözleşmesi gereğince ...'ın rehin alacaklısı olduğu, bu halde davacının sigortalısına yaptığı ödeme için 6102 sayılı TTK'nın 1472 maddesince akdi halef olduğu, davalının işleteni olduğu kusurlu ... plakalı araç için kasko poliçesine ihtiyari mali mesuliyet teminatı veren ...
 

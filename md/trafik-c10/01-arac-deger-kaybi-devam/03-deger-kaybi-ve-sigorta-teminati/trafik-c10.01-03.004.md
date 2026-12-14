@@ -114,6 +114,8 @@ Dava; tazminat istemine ilişkindir.
 
 ## İstanbul BAM 13. HD 2026/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207115700)
+
 Davalı ... vekili istinaf dilekçesinde özetle; davacı yan aracın tesliminin akabinde geçen 2 yıl boyunca talep ve dava hakkını kullanmamış olduğundan davacının ayıplı maldan doğan dava hakkının zamanaşımına uğradığını, yerel mahkemece zamanaşımı yönünden hatalı değerlendirme yapıldığını, dolayısıyla müvekkil açısından davanın reddinin gerektiğini, TTK'nın 23 maddesi gereğince teslim sırasında açıkça belli olan ayıplar yönünden ayıbın 2 gün içinde satıcıya bildirilmesi gerektiğini, düzenlemenin devamında malda açık ayıp söz konusu olmasa bile, malı satın ve teslim alan tacirin 8 gün içinde malı inceleme veya incelettirmekle yükümlü olduğunun düzenlendiğini, nitekim yapılan inceleme neticesinde malın ayıplı olduğunun tespit edilmesi halinde bu ayıbın aynı süre içinde yani 8 günlük süre içinde satıcıya bildirilmesi gerektiğini, somut olayda aracın davacı tarafından 24.07.2019 tarihinde satın alındığını, ayıba yönelik ihtarın ise 29.12.2020 tarihinde keşide edildiğini, bu netice ile yapılan ihtarın süresinde yapılan bir ayıp ihbarı olarak kabulünün mümkün olmadığını, ayıba ilişkin ihbar süreleri sona ermesine karşın yerel mahkemece bu hususa ilişkin itirazları dikkate alınmaksızın
 davanın kabulü yönünde hüküm kurulmasının hatalı olduğunu, Yerel mahkeme tarafından dosya kapsamındaki itirazlarını karşılamayan, hükme elverişsiz bilirkişi kök ve ek raporları dikkate alınarak hüküm kurulmasının kabul edilemeyeceğini, bilirkişi raporlarının birbiri ile ve davanın esası ile çelişki içerisinde olduğunu, araç arızasının tam anlamıyla tespiti için aracın motorunun sökülmesi gerektiği belirtilmesine rağmen bir yandan da araçtaki ayıbın imalat kaynaklı gizli ayıp olduğuna dair kanaat bildirdiklerini, davanın esası ile çelişen ve davayı aydınlatmayan bir raporun hükme esas alınarak hüküm tanzim edilmesinin de hatalı olduğunu, …
 
@@ -183,6 +185,8 @@ Kasko sigorta poliçesinin doğrudan zararları teminat kapsamına alması sebeb
 
 ## Kayseri BAM 3. HD 2026/666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203927000)
+
 Davacı vekili dava dilekçesinde özetle; ... günü saat 19.45 sıralarında mülkiyeti dava dışı ...'ye ait olan, yine dava dışı ...'nin sevk ve idaresindeki ... plakalı araç ile müvekkiline ait ... plakalı araç arasında maddi hasarlı trafik kazası meydana geldiğini, meydana gelen kazada ... plakalı araç sürücüsünün %100 kusurlu olduğunu, kazaya sebebiyet veren ... plakalı aracın ... poliçe numarası ile kaza tarihi itibariyle davalı sigorta şirketi nezdinde sigortalı olduğunu, meydana gelen trafik kazası nedeniyle müvekkilinin aracında değer kaybı oluştuğunu, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 10.000,00-TL değer kaybı bedelinin tespit edilerek müvekkiline ödenmesine karar verilmesini dava ve talep etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili şirketin merkezinin .../İstanbul olması nedeniyle davanın yetkisiz mahkemede açıldığını, yetkili mahkemenin İstanbul Anadolu Mahkemeleri olduğunu, eldeki davada öncelikle kusur incelemesi yapılması gerektiğini, ... tarihinde meydana gelen trafik kazasına ilişkin davacı tarafından araçta meydana gelen hasara ilişkin başvuru yapıldığını, başvuru üzerine ...hasar numaralı dosyanın açıldığını ve neticeten 16/01/2023 tarihinde 41.124,61-TL ve 08/02/2023 tarihinde 1.062,00-TL ödeme yapıldığını, müvekkili şirketin ancak gerçek zarardan sorumlu olduğunu, aracın önceden hasar gören bölgelerinden meydana gelen bir kazası olup olmadığının araştırılması gerektiğini, müvekkili şirketin sorumluluğunun teminat limitleri ile sınırlı olduğunu, fazlaya ilişkin her türlü dava ve talep hakları saklı kalmak koşuluyla öncelikle usuli itirazları nazara alınarak davanın usulden reddine, esasa girilmesi halinde davanın esastan reddine karar verilmesini talep etmiştir.
@@ -224,6 +228,8 @@ Davacılar vekili ve davalılar vekillerinin istinaf kanun yolu başvurusunun KA
 …
 
 ## Ankara BAM 35. HD 2026/564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206849500)
 
 Davacı vekili dava dilekçesinde; 23.05.2023 tarihinde davacıya ait aracın trafik kazasında hasara uğradığını belirterek, davacıya ait araçta meydana gelen 1.000,00 TL değer kaybı alacağının tüm davalılardan ve 1.000,00 TL araç mahrumiyeti alacağının davalı gerçek kişilerden müteselsilen tahsili ile davacıya verilmesine karar verilmesini istemiş, ıslah dilekçesi ile değer kaybına yönelik talebini 40.000,00 TL, araç mahrumiyet bedeli talebini 9.000,00 TL olarak artırmıştır.
 

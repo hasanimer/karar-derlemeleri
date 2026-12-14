@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2026/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198172700)
+
 Davacı vekili dava dilekçesinde özetle; vekil edeni sigorta şirketi nezdinde düzenlenen ...nolu....... sigortalı bulunan davalı şirkete ait ... plaka sayılı aracın kaza yerini terk eden ehliyetsiz sürücünün kusuru neticesinde meydana gelen 13/12/2019 günlü çift taraflı trafik kazasında, ..... plaka sayılı karşı araçta yolculuk etmekte bulunan ........ isimli şahsın yaralanması nedeniyle müvekkili şirket tarafından üçüncü kişi hak sahibi bu kişiye 83.430,50-TL tazminat ödemesi yapıldığını ve yapılan ödemenin rücuen tahsili amacıyla davalı şirket aleyhine İstanbul ........
 
 …
@@ -38,6 +40,8 @@ Yargıtay 17.HD'nin 2018/1410 Esas, 2018/4696 Karar sayılı ilamı-)Bu durumda,
 
 ## İstanbul BAM 43. HD 2026/249 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201148200)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda,", ...Davacı tarafça dava dilekçesinde, dava konusu araçta gizli ayıp olduğu iddiasıyla aracın ayıpsız bir benzeriyle değiştirilmesi, bunun mümkün olmaması halinde ise söz konusu aracın fatura bedelinin faizi ile iadesi talep edilmişse de, davacının değer kaybına ilişkin bir talebinin bulunmadığı anlaşılmıştır.
 
 …
@@ -46,6 +50,8 @@ Tekrarlayan arıza nedeniyle araçtan beklenen faydalanamamanın süreklilik arz
 Ancak Ticaret Bakanlığınca çıkarılan garanti belgesi yönetmeliği gereği, garanti süresinde meydana gelen ve garanti kapsamındaki ayıplardan sorumludur.Garanti Belgesi Yönetmeliği'nin 9. Maddesi (1) Tüketicinin, ücretsiz onarım hakkını kullanması halinde malın; a) Garanti süresi içinde tekrar arızalanması, ..durumlarında; tüketici malın bedel iadesini, ayıp oranında bedel indirimini veya imkan varsa malın ayıpsız misli ile değiştirilmesini satıcıdan talep edebilir. Satıcı, tüketicinin talebini reddedemez. Bu talebin yerine getirilmemesi durumunda satıcı, üretici ve ithalatçı müteselsilen sorumludur. (4) Tüketicinin, malın ayıpsız misli ile değiştirilmesi hakkını seçmesi durumunda satıcı, üretici veya ithalatçının, malın ayıpsız misli ile değiştirilmesi talebinin kendilerine bildirilmesinden itibaren azami otuz iş günü içerisinde, bu talebi yerine getirmesi zorunludur." düzenlemesini içermektedir. Bu durumda davacının ayıpsız misli ile değişim talebinden davalı satıcı ... A.Ş ile ithalatçı-garanti veren...
 
 ## Ankara BAM 26. HD 2026/61 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193741600)
 
 Davacı ...'nın, araç işleteni hakkında açtığı davada (Ankara Batı 3. AHM) verilen pasif husumet kararı, eldeki davada ... ... Sigorta yönünden kesin hüküm oluşturmaz ise de, kuvvetli delil mahiyetindir. Davalı sigorta şirketi kaza tarihini kapsar poliçe tanzim ettiğini kabul ettiğine göre, ancak kaza tarihi itibariyle aracın sigortalı tarafından devredilmiş olması sonrasında, sigorta poliçesini KTK'nın 94. maddesine uygun şekilde feshettiğini kanıtlaması halinde sorumluluktan kurtulabilir. Yargıtay kararında ...'nın sorumluluğuna karar verilmiş olması, kaza tarihinde kesin olarak sigorta poliçenin olmadığının kabulü şeklinde yorumlanması mümkün olmadığından (Nitekim 14.11.2015 tarihinde meydana gelen kazada yerleşik içtihatlara rağmen 01.06.2015 tarihindeki Genel Şartlar uygulanmaktan imtina edilerek, ... sorumlu tutularak, 01.06.2015 tarihinden önce düzenlenen sigorta poliçelerine ilişkin hükümler çerçevesinde sorumluluğa gidildiği anlaşılmaktadır) söz konusu karar, kaza tarihini kapsar poliçe olmadığını kanıtlamak için yeterli olmadığı gibi, zarar görenlerin tüm bu sürecin başında, ...
 Sigorta Şirketi hakkında Sigorta Tahkim Komisyonuna başvurusu üzerine, Uyuşmazlık Hakem Heyeti tarafından, poliçenin geçersizliği nedeniyle verdiği pasif husumet nedeniyle ret kararı da, eldeki dosyanın tarafları açısından sigortanın geçersizliğini ispatlamaya yeterli değildir.
@@ -57,6 +63,8 @@ Tüm bu sebeplerle; kaza tarihinde yürürlükte bulunan ve "Sigorta sözleşmes
 Asıl ve birleşen dosyada davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/2267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183454700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket nezdinde sigortalı bulunan... plakalı araç sürücüsünün alkollü/ağır kusurlu olarak karışmış olduğu trafik kazası sebebiyle dava dışı ...'nin malul kaldığını, bu kaza sonucu müvekkili şirketin dava dışı malul kalana sigorta tazminatı ödediğini, tazminatı gerektiren olayın motorlu aracın, 2918 sayılı Karayolları Trafik Kanunu hükümlerince alkollü olarak kullanılması neticesinde araç kullanılması ile meydana geldiği taktirde sigortacının üçüncü şahısların bu olay nedeniyle oluşan zararlarını karşıladıktan sonra kendi akidi olan sigorta ettirenden, ödediği miktarı, rücuen geri alabileceğini, sigortalı araç sürücüsünün alkollü olması nedeniyle rücu şartlarının oluştuğunu, İstanbul 37.
 
@@ -75,6 +83,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numa
 
 ## İstanbul BAM 9. HD 2025/2060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183450600)
+
 Davacılar vekili dava dilekçesinde özetle; 09/04/2017 günü davalılardan reşit olmayan ... ...'ın sevk ve idaresindeki... plakalı aracın karşı şeride geçerek, karşı yönden bisiklet ile gelmekte olan müteveffa ... ...'a çarparak ölümüne neden olduğunu, ... ...'ın kazanın oluşmasına asli kusuru ile sebep olduğunu, kaza ile ilgili ceza davasının Gaziosmanpaşa 1.
 
 …
@@ -92,6 +102,8 @@ Davacılar ve davalılar vekillerinin istinaf başvurusunun KABULÜ ile yukarıd
 
 ## İstanbul BAM 9. HD 2025/1914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183451300)
+
 Davacı vekili dava dilekçesinde özetle;10.05.2024 tarihinde davacının ... E-80 karayolu üzerinde yürürken beyaz renkli kasası çadırlı transit model bir araç davacının yanında durarak, sürücüsü müvekkili gideceği yere bırakabileceğini beyan ederek müvekkili aracına almış akabinde yaşanan tartışma sonrası müvekkili araçtan itmesi ve aracın müvekkilin bacağının üzerinden geçmesi sonucu davaya konu yaralanmalı trafik kazası meydana geldiğini, kazada davacının ağır şekilde yaralanmış olup geçici bakıcı ihtiyacı doğduğu, trafik kazasının meydana gelmesinde müvekkilinin kusuru bulunmadığını, aracın plakası, dolayısı ile sigortası ve sigortalısı tespit edilemediğini, kaza sonrasında Kanuni Sultan Süleyman Eğitim ve Araştırma Hastanesinde tedavi görmüş ve çeşitli cerrahi operasyonlar geçirdiğini, HMK madde 107/2 uyarınca belirsiz alacak davası niteliğinde kalıcı iş göremezlik bedeli olarak şimdilik, 100,-TL, geçici iş göremezlik bedeli olarak şimdilik, 100,-TL, bakıcı gideri tazminatı olarak şimdilik, 100,-TL olmak üzere toplam 300,-TL’nin kaza tarihi olan 10.05.2024 tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalı ...
 
 …
@@ -108,6 +120,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numa
 
 ## İstanbul BAM 8. HD 2025/1843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180732400)
+
 Davacı vekili dava dilekçesi ile; müvekkili şirketin maliki olduğu ... plaka sayılı aracın, diğer davalıların maliki ve sürücüsü olduğu ... plaka sayılı aracın 04/09/2019 tarihinde arkadan çarpması ile hasara uğradığını, araçta 36.652,36-TL hasar ve 44.270,00-TL değer kaybı oluştuğunun belirlendiğini, dava dışı trafik sigortacısı tarafından değer kaybına ilişkin olarak 2.350,00-TL ödemede bulunulduğunu, ruhsat sahibi olarak davalı şirketin müvekkilinin zararından sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile (kısmi dava) 5.400,00-TL değer kaybı zararının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiş, yargılama aşamasında sunduğu 31/05/2021 tarihli dilekçesi ile; tazminat taleplerini 37.650,00-TL'ye artırdıklarını bildirmiştir.Davalı ...
 
 …
@@ -120,6 +134,8 @@ Oto Kiralama...şirketinin işletenlik sıfatının bulunmadığı göz önüne 
 1/İstanbul 2. Asliye Ticaret Mahkemesi'nin 21/12/2021 tarih ve 2020/222 Esas 2021/902 Karar sayılı kararına karşı davalı... vekili ile davalı ... Oto Kiralama Turizm ve Ticaret Anonim Şirketi vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜNE, (HMK.m.353/1-b/2)a/İstinaf yasa yoluna başvuran davalı ... Oto Kiralama....A.Ş. ve... tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran taraflar tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin yeniden kurulacak hükümde dikkate alınmasına,2/İstanbul 2. Asliye Ticaret Mahkemesi'nin 21/12/2021 tarih ve 2020/222 Esas- 2021/902 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/1843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184649600)
 
 Davacı vekili, dava dilekçesinde özetle; davacı sahibi olduğu, ticari veya mesleki amaçla kullanılmadığını ve tüketim amacıyla alındığını iddia ettiği ...plakalı dizel aracına, davalılardan ... Ürünleri A.Ş.'nin işlettiği akaryakıt istasyonunda benzin konulduğunu ve bu sebeple aracın hasar gördüğünü; bayilik sözleşmesi uyarınca her iki davalının da sorumlu olduğunu; TKHK hükümlerinin uygulama alanı bulacağını; davacının markaya duyduğu güvenle bu istasyonu tercih ettiğini; davalılardan ...'in TKHK m. 4 hükmünce sorumlu olduğunu; Yargıtay kararları gereğince ...
 
@@ -139,6 +155,8 @@ HÜKÜM : Yukarıda açıklanan gerekçelerle;HMK'nın 353/1.b.2 maddesi uyarın
 
 ## İstanbul BAM 8. HD 2025/1830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183422300)
+
 Davacı vekili dava dilekçesinde özetle: müvekkili nezdinde Zorunlu Mali Mesuliyet (trafik) Sigorta Poliçesi ile sigortalı ... plakalı aracın, 09/04/2011 tarihinde karıştığı tek taraflı kazada, aracın alkollü sürücüsü ...'ın vefat ettiğini, ölenin mirasçılarına müvekkili şirket tarafından 01/07/2015 tarihinde 122.207,00-TL destekten yoksun kalma tazminatı ödemesi yapıldığını, müvekkili şirketin sigortalısına rücu hakkı bulunduğunu ileri sürerek, 122.207,00-TL'nin ödeme tarihi olan 01/07/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini, talep ve dava etmiştir.Davalı vekili cevap dilekçesinde özetle, müvekkili davalının ...Kiralama ismi altında Denizli' de uzun ve kısa süreli araç kiralama işi ile ilgili faaliyet gösterdiğini, kazaya karışan aracın müvekkili tarafından 01/04/2011 tarihli Uzun Süreli Oto Kiralama Sözleşmesi ile dava dışı ...
 
 …
@@ -152,6 +170,8 @@ Rücuya konu ödemenin dosyada alınan bilirkişi raporu ile 122.207,00-TL olara
 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı tarafların avukatlarının istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 8. HD 2025/1607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174700700)
 
 Davacı vekili dava dilekçesinde özetle; 07/01/2023 tarihinde, müvekkilinin maliki olduğu ... plaka sayılı araç ile davalıların işleteni olduğu, dava dışı araç sürücüsü ...'nun sevk ve idaresindeki, ... plaka sayılı aracın çarpışması sonucu maddi hasarlı trafik kazasının meydana geldiğini, müvekkilinin aracında meydana gelen hasarın karşılanması için karşı aracın trafik sigortacısı, dava dışı ... Sigorta A.Ş. aleyhine, Sigorta Tahkim Komisyonu nezdinde yapılan başvuru sonucu, ... plakalı araç sürücüsü dava dışı ...'nun, asli kusurlu bulunduğunu, tahkim komisyonunca, araç onarım bedeli, araç değer kaybı ve ikame araç bedeline yönelik talebin kısmen kabul edildiğini, müvekkilinin bakiye zararının karşılanmadığını bu nedenle, 96.626,96-TL bakiye araç hasarı bedeli ve 48.024,45-TL bakiye araç değer kaybının tahsili için davalılar aleyhine İstanbul 29. İcra Müdürlüğü'nün ...
 

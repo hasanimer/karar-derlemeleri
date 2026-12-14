@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156978700)
+
 Dava, satın alınan otomobilin ayıplı olduğu iddiasıyla ayıpsız misli ile değişim ve aracın serviste geçen sürelerine ilişkin araç mahrumiyet tazminatı istemine ilişkindir.
 
 …
@@ -32,6 +34,8 @@ Eldeki uyuşmazlık 6502 sayılı TKHK dan kaynaklanan uyuşmazlık olmadığı,
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150060500)
 
 Davacı vekili dava dilekçesinde; davalı şirkete ait ... plaka sayılı araç ile davacıya ait ... plaka sayılı aracın neden olduğu trafik kazası sonucu davacıya ait aracın hasara uğradığını, dava dışı ... Sigorta A.Ş.'nin değer kaybı için ödediği 27.329 TL’nin yeterli olmadığını belirterek, belirsiz alacak olarak şimdilik 1.000TL bakiye araç değer kaybı alacağının kaza tarihinden itibaren hesaplanacak ticari faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, ıslah dilekçesi ile talebini 22.671TL’ye artırmıştır.
 
@@ -54,6 +58,8 @@ Dosya kapsamındaki bilgi ve belgelerden, olay tarihinde davalı şirkete ait ar
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147403400)
 
 Davacı vekili dava dilekçesinde özetle; 18.06.2021 tarihinde, davalı ... Sigorta AŞ’ye zorunlu mali sorumluluk sigortası ile sigortalı, davalı ... idaresindeki ... plakalı araç ile davalı ... Sigorta AŞ’ye zorunlu mali sorumluluk sigortası ile sigortalı, davalı ... idaresindeki ... plakalı araçların kavşakta çarpışmaları sonucu savrulan ... plakalı aracın, kırmızı ışıkta bekleyen davacıya ait araca çarparak hasarlanmasına neden olduğunu belirterek şimdilik 10.000,00 TL değer kaybı ile 100,00 TL kazanç kaybının davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesine karar verilmesini talep etmiş; ıslah dilekçesi ile talebini değer kaybı için 11.486,84 TL'ye, araç mahrumiyet zararı için 6.243,12 TL 'ye yükseltmiştir.
 
@@ -99,6 +105,8 @@ Tazminat davasında davacı olma ehliyeti kural olarak mal varlığından doğru
 
 ## İstanbul BAM 8. HD 2025/587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140233800)
+
 Dava; trafik kazasından kaynaklanan araç değer kaybı ve hasar bedelinin tahsili isteğine ilişkindir.
 
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, temlik sözleşmesi kapsamında temlik alınan dava konusu alacak kalemlerinin, davalı sigorta şirketinden talep edilmesinde hukuka aykırı bir yön olmamasına, 5684 sayılı Sigortacılık Kanunu'nun ek 6.maddesinin davanın açılış tarihinden (iş bu davanın açılış tarihi 30/01/2020) sonra 28/07/2020 gün ve 31199 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiş olması karşısında somut uyuşmazlıkta uygulanmasına yasal olanak bulunmamasına, 05/01/2021 tarihli raporda kaza konusu araçtaki hasara ilişkin tespitlerin fotoğrafların ve kaza tespit tutanağı ile bu hususa ilişkin diğer kayıt ve belgelerin irdelenmesi suretiyle kazanın meydana geliş biçimine göre hazırlanmış olmasına, raporun; taraf ve yargı denetimine açık, yeterli ve hükme esas alınmaya elverişli olmasına, hükme esas alınan raporda eksper raporlarının irdelenmiş olmasına ve bu hususta bir hata bulunmamasına, sigorta şirketinin onarım bedelinin KDV'sinden sorumlu olmasına göre, davalı sigorta şirketinin bu hususlara temas eden istinaf talepleri yerinde görülmemiştir.
@@ -110,6 +118,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 3. Asliye Ticaret Mahke
 
 ## İstanbul BAM 9. HD 2025/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135724200)
+
 Davalı ...'ın kazanın meydana gelmesinde %100 oranında kusurlu olduğu, davacı ...'ın kusursuz olduğu ve davaya konu aracın onarım bedelinin 12.000 TL olduğu tespit edilmiştir.Davacı taraf dava dilekçesinde kaza sonrası aracını davalı... Sigorta ile anlaşmalı adresini de yazarak... Oto'ya tamir ettirdiğini, tamir masrafları henüz belli olmadığından belirsiz alacak davası açtıklarını belirtmiştir.Mahkemece davacının bildirdiği adrese... Oto'ya yazılan müzekkerenin iade olması üzerine davacıya talebi olduğu halde yeni adresi bildirmesi için süre vermesi ve yeniden aracın tamiri ile ilgili belgeleri istemesi gerekirken yazılı olduğu şekilde davacının delillerini toplamadan ve davacıya... Oto'nun adresini bildirmesi için süre verilmeden karar verilmiş olması eksik incelemeye dayalı olmuştur. "gerekçesiyle kararın kaldırılmasına karar verilmiştir.İlk Derece Mahkemesince, Dairemiz kararı doğrultusunda davacıya verilen sürede ödemeye ilişkin ve fatura için adres bildirildiği ancak davaya konu araçta meydana gelen hasara istinaden aracın tamir işlemlerinin yapıldığı belirtilen...
 Oto’ya tebligat yapılamadığı, şirketin ticaret sicilinden terkin edildiği iş bu nedenle, tamir belgelerinin ve faturanın istenemediği, davacı yanca da davaya konu araçtaki hasarı ve değer kaybı zararını giderdiğine ilişkin onarım bedeli faturası ve belgesi de sunulmadığı anlaşılmıştır. Bu nedenlerle mahkemece; davalı sürücü ...’ın %100 oranında kusurlu olduğu, davalı sürücü, davalı araç maliki ve davalı sigortanın (sigortalısının/sürücünün kusuru oranında ve poliçe limitleri dahilinde) zarar/hasar miktarına ilişkin maddi zarardan sorumlu oldukları, ancak davaya konu zarar gören aracın dava dışı ... adına kayıtlı olduğu, her ne kadar, davacı sürücünün, araçta oluşan hasardan araç malikine karşı eksiksiz ve hasarsız teslim ile sorumlu olup, araçtaki hasarı giderdiği taktirde ödediği miktar kadar araç malikinin haklarına halef olacağı gibi aracın zilyedi sıfatıyla, hasar tazmini yönünden dava açmakta hukuki yararı ve aktif husumet ehliyetine sahip olduğu kabul edilmiş ise de, (İstanbul 9.HD.
 
@@ -119,6 +129,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda
 
 ## İstanbul BAM 12. HD 2025/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143766000)
+
 Değer kaybı ve sigorta tarafından karşılanmayan kısım zararı için davalı ... aleyhine verilen hüküm kesinleşmiş, davacı aleyhine değer kaybına hükmedilmemiş, muafiyet bedeli dışında kalan bakiye onarım bedeli talebi bakımından ise davalı ... tarafından bir ödeme yapılmamıştır.Davaya konu İstanbul ... İcra Dairesinin 2.2.2016 tarihinde başlatılan ... esas sayılı dosyasında; davacı tarafından asıl alacağın niteliği açıklanmadan 13.132,52-Euro, işlemiş faizin 151.11-Euro olmak üzere toplam 13.283,63-Euro talep ettiği,(42.945,98-TL) olduğu takip dayanağının "...'in donatanı olduğu ... isimli teknenin 28/08/2011 tarihinde ...
 Sigorta A.Ş.'ye sigortalı ... teknesine verdiği hasar neticesi yapılan ek ödeme nedeniyle TTKnın1472 maddesi gereği doğan rücu alacağı" olduğu, takip talebinin ekinde Kocaeli ATM'nin 2012/290 Esas sayılı dosyasında alınan 03/07/2015 tarihli bilirkişi raporunun eklendiği, alacaklı davacı vekilinin 28.2.2017 tarihinde takibin 5.389-Euro'sundan feragat ederek, kalan 7.743,31-Euro + 89,10-Euro işlemiş faiz bakımından takibe devam ettiklerini belirterek kapak hesabı yapılmasını talep etmiş ,icra müdürünce hesaplanan 40.520,16-TL dava değeri göstererek elde ki davayı açtığı anlaşılmıştır.
 
@@ -127,6 +139,8 @@ Sigorta A.Ş.'ye sigortalı ... teknesine verdiği hasar neticesi yapılan ek ö
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123985800)
 
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 Davacı tarafın, müvekkilinden Lande Rover marka ... model ...(Yeni plaka ...) plakalı aracı satın aldığını, davacı tarafın aracı satın almadan önce tüm araştırmasını yaptığını, her türlü hata ve hasarlarını sorgulattığını ve aracı satın aldığını, davacı tarafın aracı aldıktan sonra araçta oluşan motor hasarından dolayı müvekkiline ulaştığını ve müvekkilinin kendisinden kaynaklanan bir durum söz konusu ise ödeyeceğini bildirdiğini, akabinde müvekkili ile birlikte servis ve sanayide araştırmalar yaptığını, yapılan araştırmalar neticesinde araçta oluşan hasarın tamamen sürücü hatasından kaynaklandığı araçta gizli bir ayıbın söz konusu olmadığı sonucuna varıldığını, davacı tarafın durumu bile bile böyle bir dava ikame etmiş olmasının tamamen kötü niyetle hareket ettiğini, müvekkili ile davacı tarafın birkaç sanayiciden aldıkları bilgiler neticesinde aracın darbe sonucu turbo hortumunun delindiğini ve söz konusu delikten motorun içerisinde ki yağın yavaş yavaş boşaldığını, yağın tamamen boşalmasının akabinde motorun yağsız kalması ile motorun kilitlendiği ve kullanılmaz hale geldiğinin öğrenildiğini, sürücünün tamamen kendi kusuru ve vurdumduymazlığı neticesinde araçta hasar oluştuğunu
@@ -145,6 +159,8 @@ Bu durumda mahkemece ihtilafın çözümünde - dosyaya rapor ibraz eden bilirki
 HMK'nın 353/1-a.,6md. gereğince, KAYSERİ 1.ASLİYE TİCARET MAHKEMESİ'NİN istinafa konu edilen 19/11/2024 tarih ve 2022/969E -2024/1039K sayılı kararın KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2025/509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124384200)
 
 Davalı Mapfre Sigorta vekili cevap dilekçesinde; kazaya karışan ... plakalı araç 29.09.2020 başlangıç-29.09.2021 bitim tarihli ve ... numaralı Zorunlu Mali Mesuliyet (Trafik) Sigorta Poliçesi ile ... adına maddi hasarda araç başına kaza tarihi itibarıyla 43.000,00 TL’sine kadar azami sorumluluk hadleri ile davalı şirkete sigorta ettirildiğini, söz konusu maddi teminat miktarı davalı sigorta şirketinin işbu poliçeden doğan sorumluluğunun üst limiti olduğunu, huzurdaki davaya konu değer kaybı ve araç maddi hasar talebi için davacı vekilinin davalı şirkete başvurusu üzerine 4100871669/1-2 nolu hasar dosyası açıldığını, davalı şirket tarafından davacı asile araç hasarı için 27.07.2021 tarihinde 21.000,00 TL ödendiğini, yapılan tüm ödemeler sonrasına davalı şirketin kaza tarihi itibariyle bakiye teminat limiti 20.000,00 TL olup davayı kabul etmemek kaydı ile; davacının zararının tespit edilmesi ve davalı şirket aleyhine tazminat hükmedilmesi durumunda azami bakiye teminat limiti olan 20.000,00 TL'ye kadar sorumlu olacağını, davalı sigorta şirketinin meydana gelen zarardan yalnızca sigortalısının kusuru oranında sorumlu olacağını, faize hükmedilecek ise sigortalı aracın hususi olması
 sebebiyle davalı şirketin dava tarihinden itibaren yasal faizden sorumlu tutulabileceğini, davanın reddine, karar verilmesini talep etmiştir.
@@ -189,6 +205,8 @@ hızını mahal koşullarına uygun hale getirmemek kuralını ihlal ettiğinden
 Davalı ... .... AŞ vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2025/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125325900)
 
 Davalı vekilinin cevap dilekçesinden özetle; davalı ... şirketinin sorumluluğunun sigortalısının kusur ve bakiye poliçe limiti ile sınırlı olduğunu, davacı tarafın aracında meydana gelen hasar tazminatı için 17/05/2021 tarihinde 28.212,75-TL, 30/06/2021 tarihide 5.078,30 KDV ödemesi gerçekleştirildiğini, 21/04/2021 tarihinde 589,26-TL ücret ödemesi, 17/05/2021 tarihinde 177,00-TL tazminat ödemesi gerçekleştirildiğini, sigorta şirketinin tüm sorumluluklarını yerine getirdiğini, zarar gören aracın onarıldığını, gerekli ödemeler yapıldığını ve zararın karşılandığını, değer kaydının ZMSS genel şartlarında belirtilen hesaplama yöntemlerine göre hesaplanması gerektiğini, davacıya ait aracın davaya konu kazadan önce bir kazaya karışıp karışmadığının ve aynı bölgeden hasar almış olup olmadığını, aracın 165.000 km'nin üzerinde olup olmadığının tespitini, davacının reeskont faizi talebine itiraz ettiklerini, bu nedenlerle davanın esastan reddini, davacının zararının daha önce karşılandığı için davanın reddini, aksi halde ödeme tarihinden itibaren faizi güncellenmek suretiyle tazminattan mahsubunu, bakiye zarar iddiasında bulunan karşı yan tarafından bakiye ödeme yapıldığını tevsik eden
 dekont ve belge bulunduğu için ispat edilmeyen davanın reddini, davanın kabulü halinde dava tarihinden itibaren yasal faize hükmedilmesini, yargılama giderleri ile vekalet ücretinin davacıya yükletilmesini talep etmiştir.

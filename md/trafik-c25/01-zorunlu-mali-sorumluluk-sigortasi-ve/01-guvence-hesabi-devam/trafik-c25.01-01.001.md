@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2013/12881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785223700)
+
 Davacı vekili, müvekkiline Grup Sağlık Sigortası Poliçesi kapsamında sigortalı olan dava dışı ...'in, davalıya trafik sigortalı araçla meydana gelen kazada yaralandığını, davalıya sigortalı aracın sürücüsünün kusurlu olduğunu, 46.277,40 TL tedavi giderinin 4.2.2011 tarihinde ilgili hastaneye ödendiğini belirterek bu meblağın ödeme tarihinden işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı ...Ş vekili, 25.2.2011 tarihli RG'de yayınlanarak yürürlüğe giren 6111 sayılı Kanun gereğince, trafik kazası sonucu oluşan yaralanmalara ilişkin tedavi giderlerinin, SGK'dan talep edilmesi gerektiğini, bu kanunun yürürlük tarihinden önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedellerininde SGK tarafından karşılanacağını, sigortalının kusuru oranında azami 175.000 TL poliçe limiti olduğunu temerrüde düşmediklerini belirterek davanın reddini savunmuştur.
@@ -38,6 +40,8 @@ Yasanın 98/3.maddesinde sigorta şirketi ve güvence hesabı tarafından ödene
 SONUÇ: Yukarıda açıklanan nedenlerle davalı ...Ş vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2013/11402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460476600)
 
 Dava, rücuan tazminat istemine ilişkindir.
 
@@ -57,6 +61,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2013/11395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460278400)
+
 Dava, rucüan tazminat istemine ilişkindir.
 
 Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
@@ -73,6 +79,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2013/9494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448468700)
+
 Dava, rucüan tazminat istemine ilişkindir.
 
 Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne karar verilmiştir.
@@ -87,9 +95,13 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/8507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602453500)
+
 Somut olayda, talep zorunlu mali sorumluluk sigortası bulunmayan aracın neden olduğu çalışma gücü kaybına ilişkin zararın giderilmesinin Güvence Hesabından tahsili istemine yönelik olup, Güvence Hesabının sorumluluğunun TTK'nın 1483/I. maddesinden kaynaklanmasına ve aynı yasanın 4. maddesine göre TTK'dan kaynaklanan uyuşmazlıkların ticari dava sayılacağının açıkça belirtilmesine göre, uyuşmazlığın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 10. HD 2013/6745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448175900) ⚠ Bedesten künyesindeki karar tarihi (04.04.2013) metindeki hüküm tarihiyle (02.05.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, rucüan tazminat istemine ilişkindir.
 
@@ -105,6 +117,8 @@ S O N U Ç: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA 
 
 ## Yargıtay 10. HD 2013/5872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524906500)
+
 Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
 
 …
@@ -119,6 +133,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2013/5712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/266310100)
+
 Sigorta şirketi tarafından verilen parayı tazminat hesabının yapıldığı günden önce alan davacılar, bu paranın tazminat hesabının yapıldığı güne kadar işleyen yasal faizi kadar kazanım sağlamış olacaklarından; zarar ve yararın denkleştirilmesi ilkesi gereğince, sigorta şirketi ve Güvence hesabı tarafından yapılan ödemelerin, tazminat hesabının yapıldığı güne kadar geçen süreye ilişkin yasal faizinin belirlenmesi amacıyla sigorta ödemesinin güncellenerek, hesaplanan tazminattan indirilmesi gerekir.
 
 …
@@ -126,6 +142,8 @@ Sigorta şirketi tarafından verilen parayı tazminat hesabının yapıldığı 
 SONUÇ: Temyiz olunan kararın yukarıda (2/a-b) sayılı bentte gösterilen nedenlerle BOZULMASINA; davalının öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 27/03/2013 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2013/4152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556030300)
 
 Davacı vekili, davalıların sürücü ve maliki olduğu trafik sigortası bulunmayan aracın 20.11.2009 tarihinde sebep olduğu kazada yolcu ...’ın vefat etmesi nedeniyle, mirasçılar eş ... ve kızı ...’ya müvekkilinin toplam 49.325 TL tazminat ödediğini, ödemenin rücuen tahsili amacıyla davalılar hakkında icra takibine itiraz edildiğini ileri sürerek, itirazın iptalini talep ve dava etmiştir. Davalı ..., davaya cevap vermemiştir.
 
@@ -141,6 +159,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 10. HD 2013/4143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443430400)
+
 Dava; trafik kazası sonucu ölen sigortalının hak sahiplerine yapılan sosyal sigorta yardımları nedeniyle uğranılan Kurum zararlarının tahsili istemine ilişkindir.
 
 …
@@ -152,6 +172,8 @@ Avukatlık ücretinin takdirinde, 1136 sayılı Avukatlık Kanunu’nun 168. mad
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/3263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555938100)
 
 Davacı vekili dava dilekçesinde, davalıların sürücüleri, işletenleri ve zorunlu mali mesuliyet sigortacısı oldukları araçların karıştığı trafik kazasında kaldırımda yaya olan müvekkilinin yaralandığını, davalı ...'nın davalı ...'ya ait aracın trafik sigortası bulunmaması sebebiyle sorumlu olduğunu ileri sürerek fazlaya ilişkin haklarını saklı tutmak suretiyle 1.000 TL maddi tazminatın tüm davalılardan, 10.000 TL manevi tazminatın davalılar ..., ..., ... ve ...'dan olay tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -169,6 +191,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ...'ın te
 
 ## Yargıtay 10. HD 2013/2911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444810000)
+
 Davacı, trafik kazasında ölen sigortalının haksahiplerine yapılan harcamalar üzerine uğranılan Kurum zararının rücuan ödetilmesini istemiştir.
 
 …
@@ -180,6 +204,8 @@ Bu durumda, mahkemece Güvence Hesabının mecburi dava arkadaşlığı dışın
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/2699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545310700)
 
 Davacı vekili dava dilekçesiyle,davalıların sürücü ve işletenleri oldukları zorunlu mali sorumluluk sigortası bulunmayan araçların karıştığı kaza sonucu davalı ...’ın kullandığı araçta yolcu olan dava dışı ... ın yaralanması nedeni ile kendisine 12.4.2005 günü 16.336 TL daimi iş göremezlik tazminatı ödediğini açıklayıp, fazlaya dair haklarını saklı tutarak 16.336 TL nin ödeme tarihinden itibaren işleyecek faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -197,6 +223,8 @@ Açıklanan nedenlerle davalı ...'in temyiz itirazlarının kabulü ile yerel m
 
 ## Yargıtay 10. HD 2013/2604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/443255100) ⚠ Bedesten künyesindeki karar tarihi (19.02.2013) metindeki hüküm tarihiyle (12.02.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
 
 …
@@ -208,6 +236,8 @@ Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/2052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548889200)
 
 Davacı vekili, davalının kendine ait tescilsiz ve ZMSS poliçesi bulunmayan aracı ile kaza yaptığını, kaza tutanağında davalıya kusur verilmediğini, davalının Uludağ Üniversitesinde tedavi edildiğini ve 19.217 TL tedavi giderinin ilgili sağlık kurumuna müvekkilince ödendiğini, daha sonra yapılan tahkikatta olayın tamamen davalının kusuru ile meydana geldiğinin anlaşıldığını, kazaya kendi kusuru ile sebebiyet veren davalı sürücü için yapılan ödemenin yersiz hale geldiğini, davalı ve Uludağ Üniversitesi hakkında İcra Müdürlüğünün 2011/76 sayılı dosyasında icra takibi yapıldığını, davalının itirazı üzerine takibin durduğunu belirterek itirazın iptali ile takibin devamına ve inkar tazminatına karar verilmesini talep etmiş; 7.12.2011 tarihli dilekçesinde dava dışı Uludağ Üniversitesi Döner Sermaye İşletme Müdürlüğü tarafından dava açıldıktan sonra 14.10.2011 tarihinde 19.217,29 TL asıl alacağın ödendiğini, faiz yargılama, harç ve giderleri ile vekalet ücreti yönünden davaya devam ettiğini bildirmiştir.
 
@@ -227,6 +257,8 @@ Mükerrer ödemeleri önlemek amacıyla sağlık hizmeti sunucuları kaza tespit
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davacı ... vekilinin temyiz itirazının kabulü ile hükmün davacı yararına BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 21.3.2013 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2013/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247439900)
 
 Davacı vekili, davalı tarafa zorunlu mali sorumluluk sigortası ile sigortalı araç sürücüsünün kusurlu hareketi ile meydana gelen kazada dava dışı .........'nın yaralandığını, .........'nın ....597,74.- TL tedavi giderlerine ilişkin fatura bedelleri toplamından fazlaya ilişkin hakları saklı kalmak kaydı ile ....000 TL sinin fatura teslim tarihi olan ........ 2009 tarihinden itibaren davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -248,6 +280,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı .... vekilinin temyiz itirazlar
 
 ## Yargıtay 10. HD 2012/23852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151344100)
+
 Dava, trafik kazasında yaralanan sigortalı için yapılan tedavi giderleri ile ödenen geçici işgöremezlik ödenekleri nedeniyle uğranılan Kurum zararının rücuan tazmini istemine ilişkindir.
 
 …
@@ -260,6 +294,8 @@ Kanunun 59'uncu maddesine göre belirlenecek tutarın üç yıl süreyle ayrıca
 SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/18176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065303600)
 
 Davacı vekili, müvekkilinin kardeşinin içinde bulunduğu yolcu otobüsünün kaza yapması nedeniyle vefat ettiğini, kazaya sebebiyet veren otobüsün Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası bulunmadığını, ... Yönetmeliği’nin 9 (1)/b maddesine göre Güvence Hesabının mezkur sigorta bedelinin ödenmesinden sorumlu olduğunu, alacağının tahsili için giriştiği ilamsız takibe davalının itirazı üzerine takibin durduğunu ileri sürerek; icra dosyasına yapılan itirazın iptalini ve takibin devamını, İİK'nun 67. maddesine göre takibe konu alacağın %40’ı oranında icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
@@ -281,6 +317,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 10. HD 2012/14094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132779100)
+
 Dava, rücuen tazminat istemine ilişkin olup, mahkemece, davanın kısmen kabulüne karar verildiği, hükmün Dairemizce; “ 6111 sayılı Yasanın 59 ve geçici 1.
 
 …
@@ -292,6 +330,8 @@ Bu düzenlemelerden anlaşılacağı üzere, Kanun değişikliğindeki amaç, ka
 Akatarım olmaması halinde, sorumluluğun eski düzenleme gibi devam edeceği ve Kurumun sigorta şirketine, güvence hesabına, işletene ve şoföre rücu hakkının devam edeceğinin kabulü, kanunun amacına ve Kurumun uygulamasına aykırıdır. Yasada aktarım için üç yıllık bir süre öngörülmüştür. Sorumluluk için aktarımın başladığı tarih mi yoksa aktarımın bittiği tarih mi esas alınacaktır? Aynı zamanda aktarım tarihine kadar sorumluluğun devam edeceği kabul edilirse 6111 sayılı Yasanın geçici 1. maddede düzenlenen geçmiş dönemlerin prim ve katkı paylarının aktarımı hususu fiilen uygulanamaz hale gelecektir. Bu durumda Kurum, hem geçmiş dönemin primlerini ve katkı paylarını tahsil edecek hem de sigorta şirketlerinden, sürücü ve işletenden zararını rücuan tahsil edeceğinden Kurumun sebepsiz zenginleşmesine yol açacaktır.
 
 ## Yargıtay 17. HD 2012/13780 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789581500)
 
 Davacılar vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacılar için 4.000'er TL manevi ve 1.000 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir. Davacılar vekili ıslah ile maddi tazminat talebi miktarını bilirkişi raporu doğrultusunda ... için 284,57 TL, ... için 540,55 TL, ... için 532,98 TL, ... için 1.258,82 TL, ... için 2.276,72 TL, ... için 17.969,49 TL'den toplam zarar 22.863,13 TL'ye yükseltmiştir.
 

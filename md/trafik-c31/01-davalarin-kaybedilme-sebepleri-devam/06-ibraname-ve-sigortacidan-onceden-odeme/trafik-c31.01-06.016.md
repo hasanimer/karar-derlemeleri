@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2023/2205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972924000)
+
 Yukarıda anlatılanlar ışığında ... Aş. ile davacı arasında düzenlenmiş olan “Sulh Protokolü, İbraname, Feragatname ve Makbuz” başlıklı belgenin ve yine davalı ... Aş.(... Aş.) arasında düzenlenmiş olan 30/04/2019 tarihli "İbraname, Feragat beyanı ve Sulh Anlaşması" başlıklı belgenin ibraname sayılması halinde, belgenin düzenlenmiş olduğu tarihten itibaren iki yıl geçtikten sonra ibraname geçerli hale gelecek ve iptali istenemeyecektir. Eğer ibranamenin düzenlenmesinden itibaren iki yıl geçirilmeksizin, ibranamede düzenlenen tazminat kalemleri yönünden dava açıldığı takdirde, 2918 sayılı KTK'nın 111.maddesi gereğince ibranamenin yetersiz olduğu ya da hesap edilen tazminat ile ibranamede kararlaştırılan bedel arasında fahiş fark olduğu takdirde, ibraname geçersiz sayılacak, ibraname gereğince davacı tarafa ödenen bedeller rapor tarihi itibariyle güncellenerek, hesaplanan tazminattan mahsup edilecektir.Somut olayda, davacı ile davalı ... AŞ arasında “Sulh Protokolü, İbraname, Feragatname ve Makbuz” başlıklı olarak düzenlenmiş belgenin tarihi belirli olmamakla birlikte bu ibranamenin Ankara 10.
 Asliye Ticaret Mahkemesi'nin 2019/24 Esas 2019/72 Karar sayılı dosyasına 07/02/2019 tarihinde bildirilmiş olduğu, Ankara 10. Asliye Ticaret Mahkemesi'nin 2019/24 Esas 2019/72 Karar sayılı davacı tarafça işgücü kaybı ve ekonomik geleceğin sarsılmasından kaynaklı olarak açılan davanın 18/01/2019 tarihinde açıldığı, davanın arabuluculuk şartı sağlanmadan açılmış olması nedeniyle 05/02/2019 tarihinde usulden reddine karar verildiği ve davalı sigorta tarafından davacıya 19/02/2019 tarihinde 40.000-TL asıl ve 4.740-TL dava vekalet ücreti olmak üzere toplam 44.740-TL'nin ödenmiş hususu değerlendirildiğinde, ibranamenin düzenlenmesinden itibaren iki yıl geçirilmeden eldeki davanın açıldığı; yine davalı ... AŞ ( ... AŞ) arasında 30/04/2019 tarihli "İbraname, Feragat beyanı ve Sulh Anlaşması"başlıklı belgenin düzenlenmesinden itibaren iki yıl geçmeden eldeki davanın açıldığı; aktüerye bilirkişisi tarafından davalı ... AŞ tarafından 19/02/2019 tarihinde yapılan 40.000-TL ve davalı ...
 
@@ -34,6 +36,8 @@ gerektiği anlaşılmakla; davalı sigorta vekillerinin iki yıllık hakdüşür
 
 ## İstanbul BAM 8. HD 2023/2087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982489000)
+
 Tarafından düzenlenen poliçe ve hasar dosyasının incelenmesinde; ... plakalı aracın 27/10/2015 başlangıç tarihli 27/10/2016 bitiş tarihli Zorunlu Mali Sorumluluk Poliçesi ile sigortalandığı, sigortalının dava dışı ... olduğu, poliçe limitinin sakatlanma ve ölüm kişi başına 290.000,00 TL olduğu, aracın kullanım tarzının otomobil olarak belirtildiği, davacılar vekili tarafından imzalanan 02/09/2016 tarihinde "ibraname" başlıklı belge ile davacılar adına 50.000,00 TL asıl alacak 5.850,00 TL vekaletname ücreti olmak üzere toplam 55.850,00 TL ödeme karşılığında davalı yan hakkından açılan Tatvan 2. Asliye Hukuk Mahkemesi'nin 2016/335 Esas sayılı dosyası ile doğmuş ve doğacak haklarından feragat edildiğinin ifade edildiğini, ibranamenin ödemenin yapıldığı zaman hüküm ifade edeceğinin belirtildiği, davalı sigorta tarafından davacılar vekiline 19/09/2016 tarihinde 55.850,00 TL ödeme yapıldığı, Tatvan 2.
 
 …
@@ -41,6 +45,8 @@ Tarafından düzenlenen poliçe ve hasar dosyasının incelenmesinde; ... plakal
 yapılan yargılama sırasında davalı taraf ile yaptıkları anlaşmaya ve ödemeye binaen davadan feragat ettikleri, ancak yapılan ödemenin yetersiz olduğu belirtilerek feragatin 2918 sayılı KTK'nın 111.madesi gereğince iptali talep edilmiş, davalı tarafça, kesin hüküm nedeniyle davanın reddi gerektiği savunulmuştur. Dosya içerisinde yer alan bilgi ve belgelerin incelenmesinde; davacılar tarafından davalı aleyhine, destekleri ... vefatı nedeniyle destekten yoksun kalma zararlarının tazmini için 01.09.2016 tarihinde Tatvan 2. Asliye Hukuk Mahkemesi'nin (Asliye Ticaret Mahkemesi Sıfatıyla) 2016/335 Esas sayılı dosyasında görülen davanın açıldığı, 02.09.2016 tarihinde davacılar vekili Av. ... tarafından ibraname düzenlendiği, ibraname ile davacıların zararlarına karşılık 50.000,00-TL asıl alacak ve 5.850,00-TL vekalet ücreti ödenmesinin kararlaştırıldığı, aynı günlü dilekçe ile vekaletnamesinde davadan feragat yetkisi bulunan davacılar vekili Av. ...'ın davadan feragat ettiğini beyan ettiği ve mahkemece davanın feragat nedeniyle reddine karar verildiği görülmüştür.Sayın Heyet çoğunluğu tarafından hükme esas alınan bu kararda mahkemece, feragat nedeniyle davanın reddine karar vermiş ise de …
 
 ## İzmir BAM 20. HD 2023/1760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973550900)
 
 Davacı vekili 16/04/2021 havale tarihli harçlandırılmış ıslah dilekçesi ile, HMK m.107 uyarınca; hasar zararına ilişkin taleplerini 27.441,96 TL'ye çıkarttıklarını, bu itibarla 27.441,96 TL hasar tazminatının, 50,00 TL değer kaybı zararının davalıdan temerrüt tarihi olan 19.06.2020 tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmesini talep etmiştir.
 
@@ -67,6 +73,8 @@ Davalı vekilinin İzmir 6. Asliye Ticaret Mahkemesi'nin 28/04/2021 tarihli 2020
 
 ## İzmir BAM 11. HD 2023/1724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974003200)
+
 Trafik Sigortası Genel Şartları c.8. maddesi 2.fıkrasında (Karayolları Trafik Kanunu'n 109. maddesi 2. fıkrasına ve B.K 60/2. maddesi (yeni B.K 72. maddesi ) koşut olarak) ölüm ve yaralanmalarda sigortacının sorumluluğu yönünde uzamış ceza zamanaşımı sürelerinin uygulanacağı hükmünün yer aldığı, uzamış (ceza) zaman aşımı sürelerinin eski 765. Sayılı T.CK'nun 455-456 maddelerindeki eylemler nedeniyle 102. maddeye göre bir ölü veya bir yaralı varsa 5 yıl, birden fazla ölü ile bir veya birden fazla yaralı varsa 10 yıl iken 5237 sayılı Yeni TCK 66 maddesine göre, bir yolcu ölmüş veya biri yaralanmış ise zaman aşımı süresinin 8 yıl, ölü sayısı birden fazla ise ya da bir ölümle birlikte bir veya birden fazla yaralı varsa zaman aşımı süresinin 15 yıl olduğu belirlenmiştir.
 
 Yargıtay Hukuk Genel Kurulu'nun yerleşik kararlarında belirtildiği üzere, bedensel bütünlüğün zarar gördüğü ve tedavinin uzunca bir süreye yayıldığı durumlarda, oluşan zararın miktarı tıbbi bakım ve tedavi sonucunda düzenlenen hekim raporuyla belirli bir açıklığa kavuşmaktadır. Gelişen bir durumun bulunduğu, zararın niteliği ve kapsamının bu nedenle sonradan öğrenildiği hallerde zamanaşımı zararın kesin miktarının öğrenildiği tarihten başlayacaktır. (Yargıtay HGK 21.03.2001 gün ve 2001/4-258 E., 2001/276 K.; 05.06.2002 gün ve 2002/4-470 E., 2002/477 K.; 15.05.2015 gün ve 2013/21-2035 E., 2015/1345 K. ve 01.03.2017 gün ve 2014/21-2372 E., 2017/379 K. Sayılı ilamları) Buna göre davacının süregelen kazaya bağlı psikiyatrik rahatsızlığı nedeniyle tanzim edilen rapor tarihine nazaran davanın açıldığı 31.05.2017 tarihi itibariyle zamanaşımı ve KTK 111.maddesindeki hak düşürücü süresinin dolmadığı anlaşılmıştır.
@@ -76,6 +84,8 @@ Yargıtay Hukuk Genel Kurulu'nun yerleşik kararlarında belirtildiği üzere, b
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/1721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951165000)
 
 Dava yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -90,6 +100,8 @@ A- Davalı vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve
 
 ## İstanbul BAM 9. HD 2023/1715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951408200)
+
 Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -103,6 +115,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacılar vekilinin i
 
 ## İstanbul BAM 40. HD 2023/1710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979473200)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
 …
@@ -115,6 +129,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... AŞ vekilinin
 
 ## İstanbul BAM 8. HD 2023/1702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952707400)
+
 Müvekkilinin sigorta şirketinden ödeme alabilmek için ibra işlemini gerçekleştirdiği, KTK'nın 111.maddesine göre; tazminat miktarına ilişkin olup da yetersiz ve fâhiş olduğu açıkça belli olan anlaşmalar veya uzlaşmaların, yapıldıkları tarihten itibaren iki yıl içinde iptal edilebilecekleri, yasanın bu hükmünden yararlanmak için ibra belgesinin iptalinin açıkça ve ayrıca istenmesine gerek olmayıp, dava sırasında bu hususun ileri sürülebileceği gibi yapıldığı tarihten itibaren iki yıl içinde hükümlerinin kabul edilmediğine ilişkin bir irade açıklamasının da yeterli olduğu, ödemenin yeterli olmadığı anlaşıldığından, davanın kabulü yerine reddine karar verilmesinin hatalı olduğu, hususlarına ilişkindir.Dava kasko sigorta poliçesine dayanılarak açılmış, eksik ödenen araç bedelinin tahsili istemine ilişkindir.6762 sayılı TTK'nın 1269. maddesi (6102 sayılı TTK'nın 1453. maddesi) uyarınca malı rehin alan kimse, o mal üzerindeki menfaatini kendi adına sigorta ettirebileceği gibi, aynı yasanın 1270. maddesi (6102 sayılı TTK'nun 1406. maddesi) uyarınca bir başkasının da rehin konusu malı rehin alan hesabına ve onun lehine sigorta ettirmesi mümkündür.
 Ayrıca Türk Medeni Kanunu’nun 879. maddesi ve 6102 sayılı TTK'nın 1456/1-2 maddesi uyarınca da sigorta tazminatının öncelikle rehin hakkı sahibine verilmesi ya da rehin hakkı sahibinin malın sahibine sigorta tazminatının ödenmesine açık muvafakatinin alınması gereklidir. Böyle bir durumda, sigortalı durumda olan rehin hakkı sahibi olduğundan, sigorta şirketinden tazminat talep etme hakkının da öncelikle ona ait olması gerekir ve sigorta ettiren, ancak sigortalı malın dain-i mürtehini olan ve lehine sigorta edilenin açık muvafakatini almak suretiyle sigortadan, şayet kendi menfaati de zedelenmişse tazminat isteme hakkına sahip olur.
 
@@ -124,6 +140,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı vekilinin istinaf başvur
 
 ## İstanbul BAM 8. HD 2023/1690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958918700)
+
 Bilirkişi raporunda iki farklı hesaplama yapıldığı, mahkeme tarafından ödemenin bugünkü değerinin hükme esas alınmasının hatalı olduğu, hükme esas alınan bilirkişi raporunda, müvekkili tarafından yapılan ödemenin yeterli olup olmadığı değerlendirilirken müterafik kusur indirimi düşülmediğinden hatalı hesaplama yapıldığı, davacı ...’ın ödeme tarihindeki verilere göre maddi zararının 52.127,61-TL, davacı ...’ın ödeme tarihindeki verilere göre maddi zararının 44.900,35-TL olarak hesaplandığı, daha sonrasında müvekkili sigorta şirketi tarafından yapılan ödemenin düşüldüğü ve ödemenin yetersiz olduğu kanaatine varıldığı, ancak buradaki bakiye farkın mahkemenin de aynı kanaatte olduğu üzere %20 müterafik kusur indiriminden kaynaklandığı, davacı ... için ödeme tarihindeki verilere göre maddi zarar 52.127,61-TL - %20 müterafik kusur indirimi (10.425,40-TL) = 41.702,21-TL olup müvekkili sigorta şirketi tarafından 13.12.2020 tarihinde ... için 43.188,00-TL ödendiği dikkate alındığında ödemenin yeterli hatta fazla olduğu, aynı şekilde davacı ... için ödeme tarihindeki verilere göre maddi zararı 44.900,35-TL - %20 müterafik kusur indirimi (8.980,07-TL) = 35.920,08-TL olup müvekkili sigorta
 şirketi tarafından 13.12.2020 tarihinde ... için 38.170,00-TL ödendiği dikkate alındığında ödemenin yeterli hatta fazla olduğu, bu nedenle davanın reddi gerekirken kabulüne karar verilmesinin hatalı olduğu, bizzat avukat tarafından ibra edildikten sonra bakiye destek tazminatı iddiası ile yeniden müvekkili şirket aleyhine dava açılmasının da yersiz olduğu, ölenin müterafik kusurunun sabit olduğu, hatır taşıması ile ilgili indirim yapılması gerektiği, müvekkili sigorta şirketinin başvurudan itibaren sulh görüşmelerine başlamış olup süresi içerisinde temerrüde düşmeden 13.12.2018 tarihinde ödemeyi gerçekleştirdiği, 05.10.2018 tarihinden itibaren yasal faize hükmedilmesinin hatalı olduğu, ayrıca müvekkili sigorta şirketi temerrüte düşmediğinden aleyhine yargılama giderine de hükmedilmemesi gerekirken hükmedilmesinin hatalı olduğu, hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan ölüm nedeniyle destekten yoksun kalma maddi tazminatı istemine ilişkindir.
 
@@ -132,6 +150,8 @@ Bilirkişi raporunda iki farklı hesaplama yapıldığı, mahkeme tarafından ö
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Bakırköy 2. Asliye Ticaret Mahkemesi'nin 19/06/2020 tarih ve 2018/1239 Esas 2020/328 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2023/1561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947728500)
 
 Mahkemece yapılan yargılama sonucunda, "Davanın davalılar ... Tic.
 
@@ -149,6 +169,8 @@ Bu durumda, adi ortaklıkların tüzel kişiliği bulunmadığından ancak davac
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekili ile davalı ...' ün istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/1556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960005400)
 
 Davacılar vekili dava dilekçesinde özetle; ... plakalı aracın davalı ...'ın sevk ve idaresinde iken 01.01.2012 tarihinde trafik kazasına karıştığını, kazada davacılar murisi olan ...'ın vefat ettiğini, aracın ... A.Ş tarafından sigortalandığını, meydana gelen kazada davalı ...'ın asli ve tam kusurlu olduğunu, İstanbul Adli Tıp Kurumu Trafik İhtisas Dairesi'nin 21.03.2012 günlü raporuna göre şüpheli sürücünün, idaresindeki otomobille çift yönlü yolda sollama yasağı bulunan yerde, trafiği tehlikeye düşürecek tarzda hatalı sollamaya geçip şerit ihlali yapması neticesinde neden olduğu olayda asli kusurlu görüldüğünü, müteveffa sürücünün ise kusursuz olduğunun belirtildiğini, İstanbul Adli Tıp Kurumu Trafik İhtisas Dairesi'nin 29.01.2013 günlü raporuna göre de davalı sürücü ...'ın asli ve tam kusurlu, müteveffa sürücü ...'ın kusursuz olduğunun belirtildiğini, davalı ...
 
@@ -170,6 +192,8 @@ Yine, diğer davacılar bakımından, dosyada mevcut belgelere göre hakdüşür
 
 ## İzmir BAM 20. HD 2023/1237 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940111700)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafça, 07.06.2019 tarihinde meydana gelen kazada müvekkili şirkette kasko sigortası bulunan ... plakalı aracın kaskosundan hasar bedeli işbu dava ile talep edilse de, haksız ve mesnetsiz olan bu talebin reddi gerektiğini, hasar miktarına ilişkin olarak inceleme yapıldığını ve bu hususta ekpertiz raporu alındığını, ... Otomotiv 48.000, ...
 
 …
@@ -187,6 +211,8 @@ Bununla birlikte, dosyada mevcut deliller gözetilerek yeniden yargılama yapıl
 
 ## İstanbul BAM 8. HD 2023/1088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908172000)
+
 Kaza tarihinde yürürlükte bulunan 2003 tarihli ZMMS genel şartlarına göre sakatlanma ve ölüm teminatı ile sağık giderleri teminatı ayrı teminat klozları olup, bakıcı gideri talebi sağlık giderleri teminatı kapsamında kalmaktadır. İbraname bakıcı giderini kapsamadığından KTK 111. maddesinde öngörülen 2 yıllık hak düşürücü sürenin dava konusu olayda uygulanma yeri bulunmamaktadır. Bu itibarla Mahkemece davanın esasına girilerek yargılama yapılması gerekirken davanın hak düşürücü süre nedeniyle reddine karar verilmesi doğru bulunmamaktadır. " gerekçesi ile kaldırılmasına karar verilmiş, kaldırma kararı sonrasında yapılan yargılama neticesinde mahkemece;
 
 …
@@ -194,6 +220,8 @@ Kaza tarihinde yürürlükte bulunan 2003 tarihli ZMMS genel şartlarına göre 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 3. Asliye Ticaret Mahkemesi'nin 20/12/2022 tarih ve 2019/417E.-2022/920K. sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2023/863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899733900)
 
 Sayılı ilamında ceza davasında şikayetçi olmayan kişinin beyanının yorumlanması gerektiği belirtilmiş olduğunu, diğer yandan kabul anlamına gelmemekle birlikte sigortalı araç sürücüsünün kusurunun ve zararın da kaza ile illiyetinin tespiti halinde ortaya çıkan zarardan kaynaklanan tazminatın hesaplanması için dosyanın aktüer siciline kayıtlı aktüerya uzmanına gönderilmesini talep ettiklerini, Yargıtay yerleşik içtihatlarında açıkça belirtildiği üzere, her yıl için hesaplanan gelir bir önceki yılın toplam gelirinin %10 artırılmasını takiben % 10 iskonto edilmesi ile tespit edilmeli olduğunu, yine davalı şirket tarafından işbu dava açılmadan önce ödeme yapılmış olup KTK 111 çerçevesinde ibranamenin iptali için gerekli olan açık şekilde eksik ödeme olgusunun vuku bulup bulmadığının tespiti açısından ödeme yapıldığı tarihteki asgari ücret ve şartlar üzerinden hesaplama yapılması gerektiğini, destekten yoksun kalma tazminatı, mirastan ayrı ve bağımsız bir hak olduğundan; destek iddialarının kanıtlanması gerekmekte olduğunu, davacı tarafından işbu dava açılmadan önce davalıya herhangi bir başvuru yapılmamış olduğunu, temerrüt süresi delillerin (tamamlanmış olması halinde) tümünün
 davalıya tebliği tarihinden itibaren 8 iş günü geçmesi ile başladığını belirterek davanın reddine karar verilmesini istemiştir.Davalı ...

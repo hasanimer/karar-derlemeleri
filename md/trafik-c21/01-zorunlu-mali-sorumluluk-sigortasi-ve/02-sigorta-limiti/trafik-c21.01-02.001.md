@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137885800)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin sürücü olan desteğinin 13.01.2016 günü meydana gelen çift taraflı trafik kazasında öldüğünü, kazada desteğin tam ve asli kusurlu olduğunu, müvekkillerinin destekten yoksun kalan üçüncü kişi sıfatıyla dava açtıklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 500,00 TL destekten yoksun kalma tazminatının başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte ölenin kullandığı aracın zorunlu malî sorumluluk sigortacısı olan davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel 
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2024/20 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025204700)
 
 4\.
 
@@ -64,6 +68,8 @@ B) bendinde belirtilen nedenlerle direnme kararının yukarıda açıklanan değ
 
 ## Yargıtay HGK 2022/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792629400)
+
 Davacı vekili dava dilekçesinde; davalı şirkete zorunlu malî sorumluluk sigortası ile sigortalı olan aracın geri manevra yaptığı esnada müvekkili şirkete kasko sigortası ile sigortalı kamyona çarptığını, çarpışan iki aracın dava dışı ... Liman İnşaatı San.
 
 …
@@ -82,6 +88,8 @@ Bu açıklamalar karşısında; davaya konu talebin, yukarıda içeriği açıkl
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761761400)
 
 Davacı vekili dava dilekçesinde; davalı ...'nin sürücüsü olduğu diğer davalı ... Paz.
 
@@ -105,6 +113,8 @@ Davalı kurum vekilinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2015/1541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114723600)
+
 Davalı sigorta şirketleri vekilleri, davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma ve toplanan kanıtlara göre; asıl davanın kabulü ile, davacı dilek için 50.000 TL, ... için 30.000 TL destekten yoksun kalma tazminatının 13.12.2007 den işleyecek avans faizi ile davalıdan tahsiline, birleştirilen davanın kabulü ile, davacı ... için 60.000 TL, ... için 20.000 TL destekten yoksun kalma tazminatının 30.3.2011 den işleyecek avans faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalılar vekilleri tarafından temyiz edilmiştir.
@@ -120,6 +130,8 @@ Bu itibarla, kazaya neden olan her iki aracın zorunlu mali sorumluluk sigortala
 S O N U Ç : Yukarıda (I) nolu bentte açıklana nedenlerle asıl ve birleşen dosyalarda davalılar vekillerinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2015/1338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115868000)
 
 Davalı vekili, kazada alkolün etkisi bulunmadığını savunmuştur.
 

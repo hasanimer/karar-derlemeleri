@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/1070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936368700)
+
 Davacı vekili dava dilekçesinde; 11.08.2014 tarihinde davalılardan ...’a ait olup diğer davalı ...’in sürücüsü olduğu araç ile davacıya ait aracın çarpışması sonucu meydana gelen kazada davacıya ait aracın perte ayrıldığını belirterek şimdilik 1.000,00 TL araç hasar bedelinin temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile dava değerini 15.375,00 TL olarak arttırmıştır.
 
 Davalı ... vekili cevap dilekçesinde; davanın reddine karar verilmesini istemiştir.
@@ -59,6 +61,8 @@ Kaldı ki TCK’da suç tanımı faile değil fiile göre yapıldığından, cez
 
 ## İstanbul BAM 40. HD 2023/979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910080600)
+
 6102 sayılı Türk Ticaret Kanunu'nun 1420/1. maddesinde "sigorta sözleşmesinden doğan bütün istemler, alacağın muaccel olduğu tarihten başlayarak iki yıl geçmekle zamanaşımına uğrar" düzenlemesine yer verilmiş olup aynı yöndeki düzenleme, Kara Araçları Kasko Sigortası Genel Şartları'nın C.10. maddesinde de yapılmıştır. Aynı yasanın 1427. maddesinde de sigorta bedelinin rizikonun gerçekleşmesini müteakip ve rizikoyla ilgili belgelerin sigortacıya verilmesinden sonra sigortacının edimine ilişkin araştırmaları bitince ve her halde 1446. maddeye göre yapılacak ihbardan 45 gün sonra muaccel olacağı belirtilmiş, aynı maddenin 4. bendinde borç muaccel olunca sigortacının ihtara gerek kalmaksızın temerrüde düşeceği belirtilmiştir.Somut olay bakımından, 01/08/2016 tarihinde gerçekleşen rizikonun ihbar edildiği tarihten itibaren 45 günlük sürenin bitiminde başlayan iki yılık zamanaşımı süresi geçtikten sonra, 01/04/2021 tarihinde verilen ıslah dilekçesi ile talep edilen alacak bölümü, zamanaşımına uğramıştır.
 Uzamış zamanaşımı süresinin düzenlendiği (KTK m.109/2), 2918 sayılı Yasanın, "Hukuki Sorumluluk ve Sigorta" başlıklı 8. kısmında, trafik kazalarından kaynaklı hukuki sorumluluğa dair hükümler düzenlenmiş olup bu bölümde, bir mal sigortası türü olan kasko sigortasına dair bir düzenleme bulunmamaktadır. Dolayısıyla, sözü geçen yasal düzenlemenin, kasko sigorta sözleşmesinden kaynaklı alacak/tazminat davalarında uygulanması olanağı yoktur. Bu durumda, davacı vekilinin zamanaşımı süresinin esasen altı yıl olduğu yahut ceza zamanaşımı süresinin geçerli olduğu ve ayrıca, zamanaşımı başlangıç tarihinin, zararın belirlendiği bilirkişi raporunun tanzim tarihi olduğu yönündeki istinaf itirazlarında ve bu yöne ilişkin sair istinaf itirazlarında isabet bulunmamaktadır.
 
@@ -67,6 +71,8 @@ Uzamış zamanaşımı süresinin düzenlendiği (KTK m.109/2), 2918 sayılı Ya
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Temlik alan davacı vekilinin istinaf başvurusunun kabulüne,Hukuk Muhakemeleri Kanununun 353/1-b/2. maddesi hükmü uyarınca düzeltilerek yeniden esas hakkında karar verilmek üzere ilk derece mahkemesi kararının kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2023/970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909050600)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -103,6 +109,8 @@ A.Ş. vekilinin süresinde ileri sürdüğü ıslaha ilişkin zamanaşımı defi
 
 ## İzmir BAM 20. HD 2023/844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892294800)
+
 İlk derece mahkemesince, "...Davacı vekilinin ihtiyati haciz ve ihtiyati tedbir talebinin, alacak yargılamayı gerektirdiğinden ve yaklaşık ispat koşulu gerçekleşmediği..." gerekçesiyle davacı vekilinin talebinin REDDİNE karar verilmiştir.
 
 …
@@ -110,6 +118,8 @@ A.Ş. vekilinin süresinde ileri sürdüğü ıslaha ilişkin zamanaşımı defi
 Uyuşmazlığın giderilmesi istemine konu olan dava, haksız eylem nedeniyle destekten yoksun kalma ve manevi tazminat istemiyle açılmıştır. Zarar haksız eylemden kaynaklandığından tazminatın, haksız eylemin gerçekleştiği tarihte muaccel hale geldiği açıktır. Bunun yanı sıra eldeki dava dosyasında 2918 sayılı KTK'nın 109/2. maddesi uyarınca uzamış ceza zamanaşımı sürelerin uygulanması gerektiği, buna göre eylem için (TCK 85/1) kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 68 maddesinde öngörülen ceza zamanaşımı süresinin 15 yıl olduğu dikkate alındığında kaza ve dava tarihi arasındaki 15 yılın dolmadığı anlaşılmaktadır.
 
 ## İstanbul BAM 40. HD 2023/803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905999300)
 
 Dava, hemzemin geçitte gerçekleşen trafik kazasından kaynaklı ölüm nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
@@ -124,6 +134,8 @@ KARAR: Yukarıda açıklanan gerekçe ile; 1-Hukuk Muhakemeleri Kanununun 353/1-
 
 ## İstanbul BAM 40. HD 2023/793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906503400)
+
 Davaya konu trafik kazası 24/01/2014 tarihinde gerçekleşmiş olup, eldeki dava ise, KTK'nın 109/2. maddesinin yollamasıyla TCK'nın 89/1. ve 66/1-e maddeleri uyarınca 8 yıllık ceza zamanaşımı süresi içerisinde açılmıştır. Davanın belirsiz alacak davası niteliğinde olması ve dava açılmakla alacağın tamamı bakımından zamanaşımının kesilmiş olması ve yine, BK'nın 157/1. maddesi uyarınca hakimin her işleminden sonra kesilen zamanaşımı süresi yeniden başlayacağına göre dava ve ıslah tarihi itibarıyla zamanaşımı dolduğundan bahsedilemez.6098 sayılı TBK'nın 61 ve 62. maddelerinde düzenlenen müteselsil sorumluluk esaslarına göre; birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanır. Aynı yasanın 162 ve 163. maddelerine göre müteselsil sorumlulukta, kural olarak borçlulardan her biri, borcun tamamından sorumludur.
 163/1. maddesinde, “Alacaklı, borcun tamamının veya bir kısmının ifasını, dilerse borçluların hepsinden, dilerse yalnız birinden isteyebilir” demekle zarar göreninin, zararını nasıl ve ne miktarda talep edebileceği gösterilmiştir.İlk derece mahkemesince hükme esas alınan, Yargıtay 12. CD'nin 2020/4166 Esas - 2022/660 Karar sayılı kararıyla onanarak kesinleşen Çorlu 1.
 ACM'nin 2014/295 Esas sayılı dava dosyasında kabul edilen maddi vakıa ile uyumlu 02/10/2019 tarihli bilirkişi raporunda, davalı sigorta şirketi tarafından trafik sigortasıyla teminat altına alınan ... plaka sayılı otomobilin, karşı yönden gelmekte olan ve sola dönüşle yol kenarındaki fabrikaya giriş yapmak isteyen plakası tespit edilemeyen otobüse çarpmamak için sağa manevra ile direksiyon hakimiyetini kaybederek seyrine göre yolun sağında yürümekte olan yayalara çarpması sonucu, yayalardan davacı (temlik eden) ...'un yaralanması şeklinde meydana gelen trafik kazasında, araç sürücüsü dava dışı ...'nın %20 tali, plakası tespit edilemeyen otobüs sürücüsünün ise %80 oranında asli kusurlu olduğu kanaatinde bulunulduğu, bilirkişi raporunun bu haliyle oluş, usul ve yasaya uygun olduğu, kusura yönelik istinaf itirazlarının yerinde olmadığı görülmektedir.
@@ -134,6 +146,8 @@ Buna göre, taleple bağlı kalınarak davalıların teminat limiti (kaza tarihi
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davalı ... Sigorta AŞ vekili ve davalı ... vekilinin birleşen davada hüküm altına alınan bakıcı gideri tazminatına ilişkin istinaf başvurularının HMK'nın 352/1-b maddesi uyarınca reddine, B)1-Davalı ... ve davalı ... Sigorta AŞ vekilinin asıl dava dosyasına yönelik istinaf başvurularının yukarıda açıklanan sebebe hasren kabulüne, 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/2. maddesi hükmü uyarınca ilk derece mahkemesi kararının kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2023/759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893137800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -176,6 +190,8 @@ MADDE 72- "Tazminat istemi, zarar görenin zararı ve tazminat yükümlüsünü 
 
 ## İstanbul BAM 8. HD 2023/277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864638800)
+
 Sigorta'nın zamanaşımı defi bakımından yapılan değerlendirmede; somut olaya uygulanması gereken 2918 sayılı yasanın 109.maddesi gereğince zamanaşımı süresi 2 yıl olarak ön görülmüş, ancak eylemin suç oluşturması nedeniyle uzamış zamanaşımı süresi uygulanması gerektiğinden, 5237 sayılı TCK'nın 89. ve 66.maddeleri gereğince uzamış zamanaşımı süresi 8 ıldır. Somut olayda kaza 11/07/2005 tarihinde meydana gelmiş olup, dava ise 09/07/2015 tarihinde açılmıştır. Zamanaşımı süresinin başlangıcı bakımından Adli Tıp Kurumu'ndan alınan 09/10/2017 tarihli raporda tespit edildiği üzere davacının tedavisinde gelişen bir durum söz konusu olmayıp iş gücü kaybının ise olaydan 9 ay sonrasından itibaren başlayacağı dikkate alındığından, davacının iş gücü kaybının, dolayısıyla zararın olaydan 9 ay sonrası olan 11/04/2006 tarihi itibariyle kesin olarak belirlenebilir hale geldiği anlaşılmaktadır. Bu durumda somut olayda uygulanması gereken zamanaşımı süresi 11/04/2014 tarihi itibariyle dolmuş olup, davanın zamanaşımı süresi dolduktan sonra açıldığı, davalılar ... ve ...
 Sigorta tarafından yasal süresinde zamanaşımı definin ileri sürüldüğü anlaşılmakla, davalılar ... ve ... sigorta aleyhine açılan davanın zamanaşımı nedeniyle reddine karar verilmiştir. Davalı ... aleyhine açılan dava bakımından yapılan değerlendirmede ise; tüm dosya kapsamına göre; davalı ... adına kayıtlı bulunan, davalı ... Sigorta tarafından zorunlu mali sorumluluk sigortası ile sigortalanmış olan ... plaka sayılı aracın davalı sürücü ...'nun sevk ve idaresinde iken, 11/07/2005 tarihinde dava dışı sürücünün kullandığı araçla çarpışması sonucunda meydana gelen trafik kazasında davacının yaralandığı, kazanın oluşumunda davalı ...'nun %15 oranında, dava dışı sürücü ...'ın ise %85 oranında kusurlu olduğunun tespit edildiği, Adli Tıp Kurumu 3.
 
@@ -185,12 +201,16 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Karar başlığında bilgileri yaz
 
 ## İstanbul BAM 8. HD 2023/262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868526100)
+
 Lütfi Kırdar Eğitim ve Araştırma Hastanesi tarafından düzenlenen raporda belirlenen maluliyet oranında fahiş fark bulunduğu, bu nedenle maluliyet oranının tespiti için ATK Genel Kurulu'ndan rapor alınması gerektiği, kazanın meydana gelmesinde tamamen davacının kusurlu olduğu, davacının yaya üst geçidi olmasına rağmen bariyerlerden atlayarak karşıya geçmeye çalıştığı, bu nedenle maddi ve manevi tazminat istemlerinin reddi gerektiği hususlarına ilişkindir.Dava, cismani zarar nedeniyle maddi ve manevi tazminat istemlerine ilişkindir.Dosyadaki bilgi ve belgelere göre ilk derece mahkemesince delillerin tartışılması suretiyle açıklanan gerekçe ve oluşturulan hükümde usul ve yasaya aykırılık bulunmamasına, 25/11/2012 kaza tarihine göre, kazada yaralanmanın olması nedeniyle uygulanması gereken ceza zamanaşımının haksız fiil tarihi ile dava tarihi arasında geçmemiş olmasına, davacının %20 oranında engelli olduğunu belirten raporun kaza tarihine göre uygulanması gereken yasal mevzuat hükümlerine göre düzenlenmemiş olması nedeniyle, davacının bizzat muayene edilmesi ve tedavisine ilişkin tüm kayıt ve belgeler ile film ve grafilerin tetkiki neticesinde düzenlenmiş olan ATK raporu karşısında
 bir çelişkiden bahsedilemeyecek olmasına, bu nedenle mahkemece maluliyete ilişkin ATK raporunun hükme esas alınmasında bir isabetsizlik bulunmamasına, yine oluşa ve dosya kapsamına uygun, gerekçeli, denetlenebilir nitelikteki tarafların trafik kazasının gerçekleşmesindeki kusurlarının tespitine ilişkin ATK raporunun hükme esas alınarak kazanın gerçekleşmesinde davalı sürücünün %15 oranında kusurlu bulunduğunun kabul edilmesinde de bir isabetsizlik bulunmamasına, tarafların mali ve içtimai durumları, trafik kazasının gerçekleşmesinde tarafların kusurları, davacının kazaya bağlı maluliyet oranının gözetilmesi ve değerlendirilmesi neticesinde takdir edilen manevi tazminatın miktarı itibariyle yerinde olmasına göre istinaf edenler vekilinin istinaf başvurularının HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalılar ... San. Ve Tic. Ltd. Şti ve ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/85 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860288700)
 
 2918 sayılı KTK.nun 109. maddesinde haksız fiil niteliğindeki trafik kazalarından doğan tazminat taleplerlerinin, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağı, davanın, cezayı gerektiren bir fiilden doğması ve ceza kanununun bu fiil için daha uzun bir zamanaşımı süresi öngörmüş olması halinde, bu sürenin maddi tazminat talepleri içinde geçerli olacağı hüküm altına alınmıştır. Yine maddi ve manevi tazminat istemlerinin bağlı olduğu zamanaşımı süreleri 6098 sayılı Türk Borçlar Kanunu'nun 72. (mülga 818 sayılı Borçlar Kanunu'nun 60.) maddesinde de düzenlenmiştir. 6098 Sayılı TBK'nın 72/1. maddesinde "Tazminat istemi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yılın ve her halde fiilin işlendiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar. Ancak, tazminat ceza kanunlarının daha uzun bir zamanaşımı öngördüğü cezayı gerektiren bir fiilden doğmuşsa, bu zamanaşımı uygulanır." denilerek mülga 818 sayılı BK'nın 60. maddesinde olduğu gibi üç türlü zamanaşımı süresi öngörülmüştür.
 Dava konusu olayda, trafik kazası 28/12/2006 tarihinde meydana gelmiş, görülmekte olan dava ise 13/02/2017 tarihinde açılmıştır. 2918 sayılı KTK'nın az yukarıda açıklanan madde hükümleri uyarınca, gözden kaçırılmaması gereken husus Yargıtay Özel Dairesinin pek çok benzer İçtihadından da anlaşılacağı üzere (Bkz. Yargıtay 17. Hukuk Dairesinin 2019/4277 Esas - 2021/314 Karar; Yargıtay 4. Hukuk Dairesinin 2021/5681 Esas - 2022/5388 Karar sayılı ilamları), ceza kanununda ön görülen daha uzun zamanaşımı süresinin, tazminat talebi ile açılacak davalar için de geçerli olabilmesi koşulu, sadece eylemin ceza kanununa göre suç sayılması halidir. Böyle olunca, uzamış (ceza) zamanaşımının uygulanabilmesi için eylemi gerçekleştiren fail hakkında soruşturma açılması, mahkumiyetle sonuçlandırılmış bir ceza davası varlığı koşulu aranmamaktadır. Diğer bir ifadeyle, ölenin sürücü olmasının sonuca bir etkisi bulunmamaktadır.

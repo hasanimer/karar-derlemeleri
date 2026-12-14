@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2026/908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204709600)
+
 Davalı ... Araç Kiralama ...
 
 …
@@ -77,6 +79,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 4. HD 2025/13168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198251000)
+
 Davacı vekili dava dilekçesinde; davalı ... şirketi nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın karıştığı tek taraflı trafik kazası neticesinde sigortalı araçta yolcu olan destek ...'ın vefat ettiğini, geride imam nikahlı eşi davacının mütevvefa eşinin desteğinden yoksun kaldığını, destek ...'tan doğma müşterek çocuklarının davacı baba tarafından tanındığını, imam nikahlı eşlerin sabit ikametgah adreslerinin aynı olduğunu, davacı ile mütevvefanın müşterek bir yaşam sürdürdüklerini ve davacının mezkur kaza nedeniyle vefat edenin desteğinden yoksun kaldığının sabit olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 15.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; yargılama sırasında sunulan ıslah dilekçesi talebini 670.000, 00 TL'ye yükseltmiştir.
 
 …
@@ -92,6 +96,8 @@ Bu durumda; hükme esas alınan aktüer bilirkişi raporunda 2023 yılı Zorunlu
 Yukarıda 2 (a), (b) ve (c) numaralı bentlerde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/8872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177750400)
 
 Davacı vekili dava dilekçesinde; davalı ... tarafından Zorunlu Mali Sorumluluk Sigortası(ZMSS) ile teminat altına alınmış olup davalı ... tarafından sevk ve idare edilen aracın 29.08.2017 tarihinde müvekkilinin oğlu ...'a çarptığını ve ...'ın kazada vefat ettiğini, olay nedeniyle davalı ... şirketine başvuru yapıldığını ve kısmi bir ödeme yapıldığını, ancak ödemenin zararı karşılamadığını belirterek 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 107 nci maddesi gereğince 10.000,00 TL maddi tazminat ve 150.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -115,6 +121,8 @@ Somut olayda; her ne kadar İlk Derece Mahkemesince uyuşmazlığın zorunlu ara
 
 ## Yargıtay 4. HD 2024/7656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111523200)
+
 Davacılar vekili dava dilekçesinde; davalının zorunlu trafik sigortacısı olduğu aracın 04.05.2012 tarihinde karıştığı kaza sonucu davacıların desteği olan yaya ...'ın vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla her bir davacı yönünden 1.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -130,6 +138,8 @@ Bu durumda Bölge Adliye Mahkemesince; davacı ... tarafından dava öncesi dava
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle davacılar vekilinin, davacı ... yönünden temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/2653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116854500)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait olup davalı nezdinde genişletilmiş kasko sigortası ile sigortalı olan aracın bakımının yapılması amacıyla özel araç bakım servisine bırakıldığını, aracın bakımının yapılmasından sonra servis yetkilisinin aracı kontrol etmek amacıyla kullandığı sırada 19.10.2019 tarihinde tek taraflı trafik kazası meydana geldiğini, davalıya yapılan başvuru üzerine sigortalı aracın kiralık kullanıldığından bahisle ödeme yapılmadığını, ancak aracın kiralık olarak kullanılmadığını, kaza sırasında aracı kullanan kişinin araç bakım servisinin yetkilisi olduğunu, davalının ödemeden kaçınmak amacıyla bu iddiayı ileri sürdüğünü belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 39.000,00 TL araç pert bedeli, 1.000,00 TL araç mahrumiyet zararı olmak üzere toplam 40.000,00 TL'nin davalıdan tahsilini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2024/714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037565600)
+
 Davacı vekili dava dilekçesinde; davacı şirkete sigortalı araç sürücüsünün 11/07/2015 tarihinde yaya olan ...'e çarpması sonucu kaza meydana geldiğini, kaza sonucu yayanın yaralandığını, Sigorta Tahkim Komisyonu tarafından alınan 4/07/2017 tarihli bilirkişi raporunu esas alarak 08/09/2017 tarihli karar ile davacı şirket tarafından yaya ...'e iş göremezlik tazminatı adı altında ödeme yapılmasına karar verildiğini, işbu kararın Ankara 26. İcra Müdürlüğü'nün 2017/18299 sayılı dosyası ile icraya konulması üzerine davacı şirket tarafından zarar görene ödeme yapıldığını, Ankara Batı 7.ASCM’nin 2015/708 Esas sayılı dosyasında yapılan yargılamada davacı şirkete sigortalı araç sürücüsünün kaza anında 0,69 promil alkollü olduğunun tespit edildiğini, ödenen tazminatın rücuu amacıyla davalı aleyhine 01/08/2023 tarihinde Ankara 18.
 
 …
@@ -47,6 +49,8 @@ Açıklanan ilkeler ışığında somut olay incelendiğinde, tazminatı doğura
 Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2024/697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016631300)
 
 Davalı ...
 
@@ -75,6 +79,8 @@ Bu durumda ilk derece mahkemesince , davaya konu araçtaki ayıplarla ilgili ola
 
 ## İstanbul BAM 40. HD 2024/662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035317200)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
 …
@@ -88,6 +94,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :I-Davalı ... vekilinin, 
 
 ## İstanbul BAM 8. HD 2024/573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022109300)
+
 Ovaakça Osmangazi/Bursa" adresine yapıldığından savunma haklarının kısıtlandığı, kaldı ki müvekkilinin tarafına vekalet vermesi üzerine davadan haberdar olunarak sunulan 17/12/2018 günlü dilekçe ile müvekkili şirkete ve tarafına tebliğ edilmeyen bilirkişi raporunun tebliği istenerek rapora karşı beyanlarını sunabilmeleri için süre talep edildiği halde bu dilekçenin dahi dikkate alınmadığı, dolayısı ile adil bir yargılama bulunmadığı, sonuç itibariyle ilk derece mahkemesince verilen kararın kaldırılarak zamanaşımı süresinin geçirilmesinden sonra açılan ve dürüslük kuralına aykırı bulunan davanın reddine karar verilmesi gerektiğine yöneliktir. Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat isteğine ilişkin olup; istinaf edenlerin sıfatına, istinaf edenlerin istinaf dilekçelerinde açıkça ileri sürdükleri sebeplerle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;
 (1)Görülmekte olan davada; davacının yaralanmasıyla sonuçlanan tek taraflı trafik kazasına sebebiyet veren ve istinaf yasa yoluna başvuran şirketin maliki bulunduğu ... plaka sayılı aracın yolcu otobüsü olduğu ve kazanın da ticari taşımacılık sırasında meydana geldiği, eldeki davanın ise taşımacılık işini yapan ... Ticaret Limited Şirketi aleyhine açıldığı, dava dilekçesinin ve tensip zaptının bu şirketin ticaret sicil gazetesinde gösterilen "... Yolu ... Km Ovaakça Osmangazi/Bursa" adresinde usulüne uygun şekilde tebliğ edildiği, dava dilekçesi ile kendisine husumet yöneltilen şirketin davaya cevap vermediği, onun yerine davalı sıfatıyla ... Sey.ve Oto.İşl.Tic.Ltd Şirketi vekili tarafından cevap dilekçesi sunulduğu dosya kapsamından anlaşılmaktadır.
 
@@ -96,6 +104,8 @@ Ovaakça Osmangazi/Bursa" adresine yapıldığından savunma haklarının kısı
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe gereğince; 1/a-İlk derece mahkemesinin kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun yukarıda (3) nolu maddede açıklanan sebeple kabulüne, davalı vekilinin istinaf başvurusunun yukarıda (1) ve (2) no lu maddede açıklanan sebeplerle reddine, 1/b-Davacı tarafça istinaf başvurusu sırasında yatırılan karar ve ilam harcının talebi halinde davacı tarafa iadesine, 1/c-Davalı tarafça karşılanması gereken 14.075,63-TL istinaf karar ve ilam harcından başvuru sırasında peşin olarak yatırıldığı anlaşılan 6.666,00-TL karar ve ilam harcının mahsubu ile bakiye 7.409,63-TL istinaf karar ve ilam harcının davalıdan tahsili ile Hazine'ye gelir kaydına, 2/a-İstinaf istemine konu olan İstanbul 10. asliye Ticaret Mahkemesi'nin 20/02/2019 tarihli 2014/1277 Esas, 2019/143 Karar sayılı kararının kaldırılmasına …
 
 ## Adana BAM 3. HD 2024/535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003235000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın zamanaşımı nedeni ile reddine karar verilmiştir.
 
@@ -115,6 +125,8 @@ Bu durumda, eldeki davanın henüz zamanaşımı süresi dolmadan 25.07.2017 gü
 .... Asliye Ticaret Mahkemesinin 17.05.2022 tarih ve ... Esas, ... Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2024/515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015627500)
 
 Şti'ne ait ... plaka sayılı aracın hasarlanmasıyla sonuçlanan 10/05/2017 günlü çift taraflı ve maddi hasarlı trafik kazasının oluşumunda, davalı ... şirketi nezdinde ZMM sigortalı bulunan ... plaka sayılı araç sürücüsü ... tam kusurlu olduğu, ... plaka sayılı karşı araç sürücüsünün ise kusuru bulunmadığı, her ne kadar yargılama sırasında temin edilen 10/01/2020 günlü bilirkişi raporunda ... plaka sayılı araçta kaza neticesinde KDV dahil 14.367,62-TL hasar meydana geldiği, değer kaybı zararının ise ZMM sigortası genel şartlarındaki formülasyona göre 968,79-TL olduğu, piyasa metoduna göre de 1.250,00-TL bulunduğu bildirilmiş ise de; görülmekte olan davanın kısmi dava niteliğinde olduğu ve davacı vekili tarafından sunulan ıslah dilekçesine karşı süresi içerisinde zaman aşımı definde bulunulduğu, bu durumda zaman aşımı süresinin geçirilmesinden sonra yapıldığı anlaşılan ıslah doğrultusunda karar verilemeyeceği şeklindeki özet gerekçeyle; -Davanın KISMEN KABULÜ ile 3.300-TL hasar bedeli, 100-TL değer kaybı ve 250-TL ekspertiz ücret alacağının temerrüt tarihi olan 20/10/2017 tarihinden itibaren işleyen yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine,-Islah ile arttırılan
 miktara ilişkin talebin zamanaşımı nedeni ile reddine, karar verilmiştir. Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; görülmekte olan dava HMK'nın 107.madde hükümlerine dayanılarak açılan belirsiz alacak davası olmasına rağmen kısmi dava olarak kabul edilmesi neticesinde, yazılı biçim ve şekilde karar verilmiş olmasının usul ve yasaya aykırı olduğu, ilk derece mahkemesi tarafından verilen hatalı kararın kaldırılması gerektiğine yöneliktir. Dava; trafik kazası neticesinde meydana gelen araç hasarına dayanılarak açılmış maddi tazminat isteğine ilişkindir.Benzer bir olaya ilişkin olarak 4. Hukuk Dairesi tarafından verilen ve Dairemizce de benimsenen 2021/21378 Esas-2022/12096 Karar sayılı ilamda da işaret edildiği üzere;
@@ -141,6 +153,8 @@ Dava konusu kaza tarihi ............ olup, dava ........... tarihinde açılmı�
 
 ## İstanbul BAM 8. HD 2024/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011418400)
+
 Dava, trafik kazasına bağlı cismani zarar nedeniyle geçici ve sürekli iş göremezlik, bakıcı gideri ve tedavi masrafı tazminatı istemine ilişkindir.
 
 …
@@ -153,6 +167,8 @@ Gelişen-değişen durum olup olmadığı da hekim raporuyla belli bir açıklı
 GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca,1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenle kabulü ile İstanbul 5.Asliye Ticaret Mahkemesi'nin 2023/280 esas, 2024/28 karar sayılı ve 16/01/2024 tarihli kararının HMK'nın 353/1-a/4.maddesi hükmü uyarınca kaldırılmasına …
 
 ## Ankara BAM 35. HD 2024/274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010594100)
 
 Davacılar vekili dava dilekçesinde; 15.10.2008 tarihinde davacının sevk ve idaresindeki araca davalı ...'in işleteni (malik) olduğu, davalı ...'ın sevk ve idaresindeki araçla çarptığını, meydana gelen kazada davacı ...'nin yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla davacı ... için 5.000,00 TL geçici iş göremezlik zararı tazminatı, 5.000,00 TL sürekli iş göremezlik zararı tazminatı, 100,00 TL hastane ve tedavi giderleri tazminatı ile 45.000,00 TL manevi tazminatın, davacı ...'in eşi ... için 45.000,00 TL manevi tazminatın davalılardan alınarak davacılara verilmesine karar verilmesini talep etmiş, ıslah dilekçesi ile davacı ... yönünden maddi tazminat talebini davalı ... yönünden geçici iş göremezlik zararına yönelik 10.692,62 TL, sürekli iş göremezlik zararına yönelik 260.736,30 TL, hastane ve tedavi giderine yönelik 100,00 TL olarak artırmış, diğer davalılar yönünden ıslah talebinde bulunmamıştır.
 
@@ -170,6 +186,8 @@ Somut uyuşmazlıkta eldeki davanın 14/08/2015 tarihinde açıldığı, davaya 
 
 ## İzmir BAM 11. HD 2024/132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997917300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davanın 10/12/2018 tarihinde açıldığı, icra takibinin ise 27/03/2018 tarihinde açıldığı, buna göre icra takibinin yapıldığı tarih ile ödeme tarihi dikkate alındığında 2918 sayılı KTK'nun 109/son maddesinde belirtilen iki yıllık zamanaşımı süresi dolduğundan davanın zamanaşımı nedeniyle reddine karar verilmiştir.
 
 …
@@ -182,6 +200,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## Adana BAM 3. HD 2024/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985274400)
+
 Davalılar ...-... vekili cevap dilekçesinde özetle; kazaki kusur hesaplamasını kabul etmediklerini, iddia edildiği gibi bir zararın oluşmadığını, talep edilen tazminat bedelinin fahiş olduğunu, davanın ... Sigorta'ya ihbarını talep ettiklerini, neticede davanın reddini talep ettiklerini beyan etmiştir .
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın pert total talebi yönünden; davalı sigorta şirketi yönünden tahsilde tekerrür olmamak kaydıyla kısmen kabulü ile; 1.000,00 TL tazminatın 05/06/2018 tarihinden itibaren reskont faiziyle beraber davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin zaman aşımı nedeniyle reddine, davalı ...-... yönünden tahsilde tekerrür olmamak kaydıyla kısmen kabulü ile; 50.000,00 TL tazminatın 1.000,00 TL'sine kaza tarihi olan 13/04/2018 tarihinden ıslah tarihi olan 12/10/2021 tarihine kadar, bakiye kalan 49.000,00 TL'sine 12/10/2021 tarihinden itibaren reskont faiz uygulanmasına, davanın kazanç mahrumiyeti talebi yönünden; davalı sigorta şirketi yönünden reddine, davalı ...-... yönünden tahsilde tekerrür olmamak kaydıyla kısmen kabulü ile; 19.875,00 TL tazminatın 1.000,00 TL'sine kaza tarihi olan 13/04/2018 tarihinden ıslah tarihi olan 12/10/2021 tarihine kadar, bakiye kalan 18.875,00 TL'sine 12/10/2021 tarihinden itibaren reskont faiz uygulanmasına karar verilmiştir.
@@ -191,6 +211,8 @@ Davalılar ...-... vekili cevap dilekçesinde özetle; kazaki kusur hesaplaması
 Her ne kadar mahkemece sigorta şirketi yönünden dava zamanaşımı sebebiyle reddedilmiş ise de, kazada bir kişinin yaralandığı, bu sebeple KTK 109 ve TCK 88 ve 66.maddelerine göre uzamış ceza zaman aşımının uygulanması gerektiği, 8 yıllık ceza zaman aşımı içinde ıslah yapıldığından zamanaşımı definin reddi ile zararın davalılardan müteselsilen tahsili gerektiğinden bu yöndeki karar hatalı olmuştur.
 
 ## İzmir BAM 17. HD 2024/49 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993385400)
 
 Dava; taşımadan kaynaklı maddi tazminat istemine ilişkindir.
 
@@ -205,6 +227,8 @@ Dava konusu somut olayda 29.03.2016 tarihinde trafik kazası meydana geldiği, d
 Ancak yukarıda belirtilen ıslah edilen kısım haricinde kalan hususlarda; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenlere, ilk derece mahkemesi kararının gerekçesinde dayanılan delillerle, delillerin tartışılması sonucu maddi olay ve hukuki değerlendirmede usul ve yasaya aykırı bir yön bulunmamasına; incelemenin istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılıp, kamu düzenine herhangi bir aykırılığın da bulunmamasına; gerekçeli, tarafların ve mahkemenin denetimine elverişli, oluşa ve dosya içeriğine uygun olarak düzenlenmiş olmakla mahkemece hükme esas alınan bilirkişi raporları uyarınca karar verilmiş bulunmasına davalı sigorta vekilinin ıslahla arttırılan kısma yönelik zamanaşımı def'i dışında kalan diğer tüm istinaf nedenleri yerinde görülmediğinden reddine karar vermek gerekmiştir.
 
 ## Adana BAM 3. HD 2023/2451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973394500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece davanın zamanaşımı nedeniyle reddine karar verilmiştir.
 
@@ -221,6 +245,8 @@ Mahkemesince her ne kadar zamanaşımı nedeni ile davanın reddine karar verild
 Adana 3. Asliye Ticaret Mahkemesinin xx/xx/2021 tarih ve 2021/... Esas, 2021/... Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2023/2088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982510200)
 
 Esas sayılı dosyasında, sürücü, işleten ve sigorta şirketi aleyhine maddi ve manevi tazminat, yargılama gideri, vekalet ücreti, faiz ve harç toplamı 91.415,15-TL üzerinden takip yapıldığı, sonrasında takip yenileme ile ... Esas ve en son ... Esas numarasını aldığı, ... Tic. Ltd Şti tarafından, icra dosyasına 26.11.2013 tarihinde 11.790-TL ödeme yapıldığı, ... vekiline banka kanalı ile 06.03.2014 tarihinde 23.580-TL, 17.06.2014 tarihinde 23.580-TL, 12.12.2014 tarihinde 23.580-TL, 20.01.2015 tarihinde 11.790-TL ve en son 02.03.2016 tarihinde 25.742-TL olmak üzere toplam 120.062-TL ödeme yapıldığı görülmüştür. Eldeki dava 02/03/2018 tarihinde açılmış olup, ödemenin tam olarak yapıldığı 02.03.2016 tarihinden itibaren iki yıllık süre içinde açıldığından, davalı sigorta şirketinin bu husustaki istinaf itirazı yerinde değildir.Diğer yandan, yukarıda açıklandığı üzere eldeki davada davacı işleten, davalı sigorta şirketinden dava dışı zarar gören ... için ödediği maddi tazminat ve ferilerinin rücuen tahsilini talep etmekte olup, her ne kadar zarar gören ... tarafından sürücü ..., işleten ( ... Şirketi) ve ... aleyhine açılan maddi ve manevi tazminat davası, davalı ...
 AŞ yönünden dava zaman aşımı nedeniyle reddedilmiş ve karar kesinlemiş ise de, zarar gören 3. kişinin açtığı talebin trafik sigortacısı ... AŞ yönünden dava zaman aşımına uğramış olması, KTK'nın 85. maddesi uyarınca davacı ...Tic. Ltd .Şti ile davalı ... AŞ'nin müteselsil borçlu olmaları nedeniyle, davacı işleten-sigortalının ödediği bedeli davalı trafik sigortacısından rücuen tahsilini istemesine engel değildir. Başka bir deyişe; davacı ... Şirketi ödediği tazminatın rücuen tahsilini, KTK 109/4 uyarınca 2 yıllık zaman aşımı içerisinde açtığı eldeki dava ile müteselsil borçlu ... AŞ'den isteyebilecektir.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2021/3 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623251200)
+
 Bu durumda davalının işleten sıfatını kazandığı ve pasif husumetinin olduğu anlaşılmıştır. Diğer davalı ... ise aracın zorunlu trafik sigortacısıdır. Ceza yargılamasında ATK’dan rapor alınmış, müteveffanın tam kusurlu, sürücü ...’nin kusursuz olduğu belirtilmiştir. Mahkememizce trafik bilirkişisinden kusur raporu alınmıştır. Vefat eden muris/destek, 69 yaşında vefat etmiş olup, geride bıraktığı dört çocuğu da reşittir. Yine yaya olan desteğin kaza sırasında alkollü olduğu ve kazanın meydana gelmesinde %80 oranında kusurlu olduğu anlaşılmıştır. Her ne kadar ceza yargılamasında tüm kusur müteveffaya verilmiş, sürücü ... kusursuz kabul edilmiş ise de, kesinleşen beraat kararının mahkememiz için bağlayıcı olmayacağı kabul edilmiş, mahkememizce trafik bilirkişisinden alınan kusur raporunda müteveffanın %80 , sürücü ...’nin %20 oranında kusurlu olduğu anlaşılmış, ceza dosyasındaki rapor ile çelişki doğmuş olması nedeniyle İTÜ Trafik Kürsüsünden seçilen uzman bilirkişi heyetinden rapor alınmış, bu raporda da müteveffanın %80 , sürücü ...’nin %20 oranında kusurlu olduğu mütalaa edilmiştir. İTÜ’den alınan raporla, kusur konusu netlik kazanmıştır.
 Davacılardan ...’ın kaza tarihinde 35 yaşında ve evli olduğu, nüfus kayıtları ile sabittir. Davacı ...’ın talep ettiği destekten yoksun kalma talebinin, davacının kaza tarihinde reşit olması (Yerleşik Yargıtay uygulamalarına ve kabul gören uygulamaya göre de kız çocuklarının 22 yaşına kadar, yüksek öğrenim gören veya görme ihtimali halinde 25 yaşına kadar destek alacağı; aksi durumun somut delillerle ispatının gerekeceği ) göz önüne alınarak reddine karar verilmiştir. Davacılardan ...’ın talep ettiği cenaze ve defin gideri ile ilgili belediyeye yazılan müzekkere sağlıklı bir cevap gelmemiş ise de, talep edilen 1200 TL nin makul nitelikte olduğu anlaşılarak (Yargıtay 17 HD.nin cenaze ve defin giderlerinin hakim tarafından yöresel adetlere göre uygun ve makul olup olmadığını bilirkişi incelemesine gerek olmadan takdir edebileceğine dair kararları da nazara alınarak) cenaze ve defin giderinin talep ve ıslah dilekçesine uygun olarak kabulüne karar verilmiştir. Manevi tazminat talebi yönünden de 6098 sayılı TBK. md.
 
@@ -30,6 +32,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan İstanbul Anadolu 1. As
 
 ## İstanbul BAM 8. HD 2019/3636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533935600)
+
 AŞ'ye yönelik davanın yeterli inceleme ve değerlendirme yapılmadan husumet yokluğundan reddedilmesinin de hatalı bulundğu, kabule göre de, dava açarken kiralama durumunu bilmesi mümkün olmayan vekil edeni aleyhine davalı ... lehine vekalet ücreti takdir edilmesinin de usul ve yasaya aykırı bulunduğu hususuna yöneliktir. İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava, trafik kazasından kaynaklanan araç değer kaybı zararının tahsili isteğine ilişkindir.
 1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle, konusunda uzman olduğu anlaşılan İTÜ Makine Fakültesinde öğretim üyesi bulunan Doç.Dr.... tarafından düzenlenen dosyaya, oluşa ve Yargıtay uygulamalarına uygun olan ve denetlenebilir gerekçeler içeren, 15/02/2017 günlü raporun hükme esas alınmasında, usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin aşağıda belirtilen husus dışındaki istinaf itirazlarının reddi gerekmiştir.2-Ne var ki, kaza tarihi itibariyle malik tarafından aracın başka bir şirkete uzun süreli olarak kiraya verildiği hususunun davacı tarafça bilinmesi mümkün değildir. Davacı tarafından resmi kayıtlara göre dava açıldığından ve kiralama hususu bilinmediğinden davalı .... A.Ş. yönünden davanın reddi nedeniyle adı geçen davalı lehine vekalet ücreti takdir edilmesi doğru görülmemiştir(Yargıtay 17. Hukuk Dairesi'nin 17/11/2015 tarih ve 2015/11658 E., 2015/12308 K. Sayılı kararı).
 Ancak bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, davacı vekilinin bu yöne ilişen istinaf itirazının kabulü ile, mahkemece verilen kararın kaldırılmasına, istinaf yasa yoluna başvuru konusu yapılmayarak usuli kazanılmış hak oluşturan hususlar gözetilerek, davalı .... A.Ş. lehine vekâlet ücreti takdirine yer olmadığı şeklinde yeniden hüküm kurulmasına karar verilmesi gerekmiştir. (HMK 353/1-b/2)
@@ -37,6 +41,8 @@ Ancak bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, da
 HÜKÜM: Gerekçe uyarınca;1-İstinaf isteminde bulunan davacı şirket vekilinin itirazlarının, yukarıda (2) sayılı bentte gösterilen nedenle KABULÜNE, öteki itirazlarının ise (1) sayılı bentte açıklanan nedenlerle REDDİNE,2-İstinaf yasa yoluna başvuran davacıdan peşin olarak alındığı anlaşılan 31,40-TLmaktu istinaf karar ve ilam harcının talep halinde kendisine İADESİNE, 3-İstinaf incelemesinin duruşmasız olarak yapılması nedeniyle, avukatlık ücreti takdirine YER OLMADIĞINA,4-İstinaf aşamasında davacı tarafından yapılan giderlerin takdiren üzerinde bırakılmasına,5-İstinaf istemine konu ve başlıkta yazılı İstanbul 5. Asliye Ticaret Mahkemesi'nin 31/05/2017 gün ve 2016/245-2017/450 sayılı kararının KALDIRILMASINA;5/1-Davalı .... AŞ'ye karşı açılan davanın HUSUMET YOKLUĞU NEDENİYLE REDDİNE …
 
 ## İstanbul BAM 9. HD 2019/3343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525585500)
 
 Dava, trafik kazasından kaynaklanan hasar, değer kaybı ve mahrumiyet zararı nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -50,6 +56,8 @@ Gerek doktrinde, gerekse Yargıtay'ın uygulamalarında, kiracının işleten s�
 KARAR: Gerekçesi yukarıda açıklandığı üzere;A-Davacı vekilinin tüm ile davalı ... vekilinin vekalet ücreti dışındaki istinaf başvurusunun HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2019/1167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507702800)
 
 2918 sayılı KTK'nın 3. maddesinde işleten sıfatını belirlenmesinde şekli ve maddi ölçüt olmak üzere iki ayrı ölçütten yararlanılmıştır. Şekli ölçüte göre trafik sicilinde malik görülen kişi işletendir. Maddi ölçüte göre ise, trafik sicilinde adı geçen kişinin önemi bulunmamakta olup önemli olan araç üzerindeki fiili hakimiyet, araçtan ekonomik yarar sağlama, masraf ve rizikolara katlanma gibi ölçütlerdir. İşletenin belirlenmesinde doktrin ve Yargıtay'ın kabul ettiği görüş maddi ölçüttür.
 2918 sayılı KTK'nın 85. maddesi ise “Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar” hükmünü içermektedir.Bu yasal düzenleme karşısında, kazaya karışan araçların meydana getirdikleri zararlardan araç sahiplerinin hukuken sorumlu olacağı ilkesi benimsenmiş ise de, bu araçların sahipleri tarafından herhangi bir sebeple yararlanılmasının bir başka kimseye devir edilmesi halinde (çok kısa bir süre olmaması kaydıyla), artık üzerindeki fiili hakimiyetin kalmaması ve bu sebeple ekonomik yönden de bir yararlanma olanağının kalktığı durumlarda, o aracı kaza sırasında fiili hakimiyeti altında bulunduran ve ondan iktisaden yararlanan kimsenin işleten sıfatıyla meydana gelen zarardan sorumlu tutulması gerekip, bunun sonucu olarak da araç malikinin sorumlu tutulmaması gerekecektir.
@@ -75,6 +83,8 @@ Davacı ... tarafından TTK'nın 1301/2 maddesi, 2918 Sayılı KTK 95/2 maddesi 
 
 ## İstanbul BAM 8. HD 2018/943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435179600)
+
 Davacı vekili dava dilekçesi ile; 15/06/2009 tarihinde sürücü ...'nın sevk ve idaresindeki... plakalı araç ile ...'ın sevk ve idaresindeki ... plakalı aracın çarpışması şeklinde meydana gelen kazada davacının murisi ...'nın vefat ettiğini, kazaya karışan ... plakalı aracın ZMMS poliçesinin ...tarafından, ... plakalı aracın ZMMS poliçesinin ... Sigorta tarafından düzenlenmiş olduğunu, davacının destekten yoksun kalma tazminatı talebinin davalı ... şirketlerince karşılanmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik, 5.000,00-TL destekten yoksun kalma tazminatının davalı ... şirketlerinden müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, itiraz hakem heyetince yapılan yargılama sırasında dosyaya sunduğu 05/04/2017 tarihli ıslah dilekçesi ile talebini 228.011,74-TL'ye yükseltmiştir.
 
 Davalı ...Ş.vekili cevap dilekçesi ile; davanın zamanaşımına uğradığını, kazanın meydana gelmesinde davacının murisinin kusurlu olduğunu, talebin teminat kapsamı dışında bulunduğunu, sorumluluklarının poliçe limitiyle sınırlı olduğunu, talep edilen faiz türünün ve faizin başlangıç tarihinin hukuki dayanaktan yoksun olduğunu belirterek, talebin reddine karar verilmesini istemiştir.
@@ -91,6 +101,8 @@ Sigorta A.Ş'nin kaza tarihi itibariyle poliçe limitinin 150.000,00-TL olduğu,
 Davacı vekilinin istinaf başvurusunun KABULÜ ile, Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti'nin 11/04/2017 tarih ve 2017.İ.139-140-2017/İHK-1092 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/415923900)
 
 Davacı vekili dava dilekçesi ile; 08/12/2013 tarihinde, müvekkili şirket tarafından Genişletilmiş Kasko Sigorta Poliçesi ile sigortalanan ... plaka sayılı araç ile davalının araç maliki olduğu ... plaka sayılı aracın çarpışması şeklinde trafik kazası meydana geldiğini, müvekkili tarfından ... plaka sayılı aracın sigortalısına araçta meydana gelen hasar bedeli olan 7.186,00-TL'nin ödendiğini, davalının mülkiyetindeki araç sürücüsünün kazanın meydana gelişinde %100 kusurlu olduğunu, bu nedenlerle fazlaya ilişkin hakları saklı kalmak kaydıyla 7.186,00-TL'nin ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -110,6 +122,8 @@ Buna göre; meydana gelen trafik kazasına karışan ... plakalı araç davalı 
 İstanbul 8 Asliye Ticaret Mahkemesi'nin 20/02/2017 tarih ve 2015/1 E., 2017/76 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406297100)
 
 Davacılar vekili dava dilekçesinde özetle; Zorunlu Mali Sorumluluk Sigortası bulunmayan ... plâka sayılı aracın sürücüsü olan destek ...'un asli ve tam kusuru neticesinde 06/08/2014 tarihinde meydana gelen trafik kazasında hayatını kaybettiği belirtilerek(belirsiz alacak) fazlaya ilişen haklar saklı kalmak kaydıyla her bir davacı için ayrı ayrı 1.000,00-TL olmak üzere toplam 2.000,00-TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek avans faiziyle birlikte ...ndan tahsiline karar verilmesini istemiş, 09/11/2015 günlü dilekçe ile de davacı baba ... için olan istek miktarını 38.761,48-TL'ye, davacı anne ... için olan istek miktarını ise 41.531,21-TL'ye çıkardıklarını açıklamıştır.
 

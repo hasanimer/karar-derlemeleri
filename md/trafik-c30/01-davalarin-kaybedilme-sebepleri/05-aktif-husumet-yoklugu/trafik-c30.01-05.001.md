@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2019/5234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525622600)
+
 Dava, rücuan tazminat istemine ilişkindir.
 
 Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
@@ -33,6 +35,8 @@ Alman Sosyal Sigorta Merciinin Türkiye’de trafik kazası geçiren sigortalıy
 S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318685200)
 
 Davacı vekili, müvekkiline zorunlu trafik sigortalı aracın ehliyetsiz olarak kullanımı sonucu zarar gören dava dışı aracın kasko sigortacısına 2.470 TL hasar tazminatı ödediğini, davalıların sigortalının mirasçıları olduğunu, ödenen bedelin davalılardan rücuen tahsili için başlatılan takibe davalıların haksız itirazlarının iptali ile takibin devamını, %40'tan aşağı olmamak üzere icra ve inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -51,6 +55,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz isteminin k
 
 ## Yargıtay 17. HD 2016/290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/226148400)
+
 Davacı vekili; 17.01.2014 tarihinde müvekkili adına kayıtlı ... plakalı aracın ... plakalı araca çarpması neticesinde maddi hasarlı trafik kazası meydana geldiğini, ve toplamda 5.147,85 TL tamir bedelini kendisinin ödemek zorunda kaldığını, müvekkilinin hasar bedelini ödemesi için aracının kasko sigortacısı davalı ... 'ye kazayı ihbar ettiğini ancak sigorta şirketinin söz konusu hasarı kasko poliçesinin kaza tarihinden sonraki bir tarihte yapıldığı gerekçesi ile karşılamadığını, kazanın meydana geldiği tarihte kasko poliçesinin geçerli olduğunu ileri sürerek 5.147,85 TL alacağın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili; dava konusu meydana gelen kazaya dair taraflarca 17.01.2013 tarihli maddi hasarlı trafik kazası tespit tutanağı hazırlandığını ve davacı asıl tarafından kaza tarihinin 12.01.2014 olarak bildirildiğini, sigorta ettirenin beyan yükümlülüğüne uymaması ve kazanın ve hasarın ifade edilenden başka yerde biçimde meydana gelme ihtimalinin yüksek olması ve kaza-hasar ve kusur durumlarının net olmaması nedeniyle poliçe genel ve özel şartları uyarınca başvurunun reddedildiğini belirterek haksız davanın reddi gerektiğini savunmuştur.
@@ -67,6 +73,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 17. HD 2011/4027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792859000)
+
 Davacı vekili, davalı şirkete trafik sigortalı müvekkili ... adına trafikte kayıtlı, diğer müvekkilinin sürücüsü olduğu aracın, 28.4.2007 tarihinde karıştığı trafik kazası sonucu dava dışı 3. kişi aracının hasarlandığını, zarar gören aracın kasko sigortası şirketi (... Sigorta A.Ş) tarafından, müvekkilleri aleyhine Torbalı 1.Asliye Hukuk Mahkemesinin 2008/104-377 sayılı dosyasında rücuen tazminat istemiyle dava açıldığını ve 16.10.2008 tarihli karar ile 30.000 TL tazminatın müvekkilerinden tahsiline karar verildiğini, müvekkillerinin bu ilama istinaden dava dışı ... Sigorta ...ne toplam 37.000 TL ödemede bulunduğunu, davalının müvekkili ... ile araçlarında düzenlenen ZMSS poliçesi gereğince 11.500 TL kaza başına maddi zarar limitini ödemediğini belirterek 11.500 TL.nin dava tarihinden işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
 
 …
@@ -81,6 +89,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... vekilinin sair
 
 ## Yargıtay 3. HD 2010/9553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17209700)
+
 Dava, davacı tarafından davalıya kiralanan aracın trafik kazasında hasarlanması nedeniyle değer kaybı ve araç mahrumiyetinden kazanç kaybı istemine ilişkindir.
 
 …
@@ -90,6 +100,8 @@ Sigorta şirketleri sadece ödedikleri miktar üzerinden rücu etmektedirler. İ
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 17. HD 2010/8089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794083700)
 
 Davacı vekili, müvekkillerinin malik ve sürücüsü oldukları araca, davalıların malik, sürücü ve trafik sigortacısı oldukları aracın tam kusurlu çarpması sonucu pert total olduğunu belirterek, hasar bedeli ve kazanç kaybı olarak, ıslah ile arttırılmış toplam 3.900.00 TL’nın, kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen (sigorta şirketi poliçe limitiyle sınırlı olarak) tahsiline karar verilmesini talep etmiştir.
 
@@ -123,6 +135,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun es
 …
 
 ## İstanbul BAM 8. HD 2025/1237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164793500)
 
 K A R A R:Görülmekte olan dava, trafik kazasından kaynaklanan tazminatın tahsili için başlatılan icra takibine itirazın iptali talebine ilişkin olup, ilk derece mahkemesince yapılan yargılama neticesinde; davanın aktif husumet yokluğu nedeniyle reddine karar verilmiş, davacı vekili tarafından; kararın usul ve yasaya aykırı olduğu belirtilek istinaf yasa yoluna başvurulmuştur.Dava dosyası ile icra takip dosyası içeriğine göre, davacı tarafından davalı aleyhine toplam 15.000,00-TL alacağın tahsili hususunda ... sayılı dosyası kapsamında icra takibine geçildiği, davalının icra takibine itirazı üzerine duran takibin devamını temin için ise görülmekte olan davanın açıldığı, ilk derece mahkemesinin kararına ve davacı vekilinin istinaf başvurusuna konu dava değerinin icra takip değeri olan 15.000,00-TL olduğu anlaşılmıştır.04/06/2025 tarihinde yürürlüğe giren 7550 sayılı Yasanın 20.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ek-1 maddesi ikinci fıkrasında yapılan değişiklik dikkate alındığında,mahkemenin kararının kesin olduğu değerlendirilerek, HMK.nun 346/1 madde hükmü uyarınca, miktar itibariyle ret kararının mahkemesince verilmesi gerekli ise de; temyiz merciine de aynı
 yetkinin tanındığı 01/06/1990 gün ve 1989/03-1990/04 sayılı İçtihadı Birleştirme Kararı da gözetilmek suretiyle, davacı vekilinin istinaf dilekçesinin ve isteminin HMK.nun 346/1 ve 352. maddeleri gereğince; ilk derece mahkemesinin kararının kesin olması nedeniyle, reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.

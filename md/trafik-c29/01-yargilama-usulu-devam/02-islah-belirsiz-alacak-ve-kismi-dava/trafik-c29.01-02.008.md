@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2025/1662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173204800)
+
 Davacı vekili; ... tarihinde davacı ...’un sevk ve idaresindeki ve diğer davacıların yolcu olduğu ... plakalı araç ile davalı ... şirketine ait olup davalı sigorta şirketi tarafından sigortalanmış ve davalı ... tarafından kullanılan ... plakalı kamyonun çarpışması sonucu yaralanmalı ve maddi hasarlı trafik kazasının meydana geldiğini, olayda asli kusurlunun davalı ... olduğunu, olaya ilişkin olarak Kayseri C.
 
 …
@@ -46,6 +48,8 @@ Açıklanan ilkeler ışığında somut olay incelenecek olursa; davalı araç s
 
 ## İzmir BAM 11. HD 2025/1654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181345000)
+
 Davacı vekili 15/03/2024 uyap tanzim tarihli ıslah dilekçesi ile, davalı sigorta şirketinin poliçe limiti ile sorumlu olması kaydıyla, 500,00 TL kalıcı iş göremezlik tazminatını 390.000,00 TL ye, 250,00 TL tedavi gideri talebini 2.700,00 TL ye çıkartarak temerrüt tarihi olan 10.03.2020 tarihinden itibaren işleyecek olan avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -68,6 +72,8 @@ Yapılan açıklamalar kapsamında, gerek kusur, gerek maluliyet ve gerekse akt�
 
 ## Sakarya BAM 3. HD 2025/1637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169117100)
+
 Davacı vekili dava dilekçesinde; 18.05.2023 tarihinde davalı şirkete ait diğer davalı sigorta şirketi nezdinde zorunlu mali mesuliyet sigorta poliçesi ile sigortalı bulunan aracın davacıya ait araçla çarpışması neticesinde maddi hasarlı trafik kazası meydana geldiğini,davacı firma tarafından 87.500 TL değişen parça ücreti, 72.000 TL de işçilik masrafı yapıldığını, davalı sigorta şirketince taraflarınca arabulucuya başvurulduktan sonra 03.10.2023 tarihinde 47.950 TL ödeme yapıldığını ve davacıya ait araçta kaza sonrası değer ve kar kaybı oluştuğunu iddia ederek, fazlaya ilişkin haklarını saklı tutarak şimdilik kısmi dava olarak 1.000,00 TL hasar bedeli, 500,00 TL değer kaybı ile 500,00 TL kâr kaybının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... Sigorta A.Ş vekili cevap dilekçesinde; davalı şirketin 120.000,00 TL'lik poliçe limitine sahip olduğunu, davacıya 02.10.2023 tarihinde 47.950,00 TL, 10.10.2023 tarihinde 863,11 TL eksper ......'ye ödendiğini, hasar kapsamında davalı şirket tarafından aynı kazada yer alan 41....... plakalı araç sahibi ...'e; hasar ödemesi 08.08.2023 tarihinde 870,00 TL olarak ....
@@ -84,6 +90,8 @@ Ayrıca davacıya ait araçtaki değer kaybı Yargıtay yerleşik içtihatları 
 
 ## Ankara BAM 26. HD 2025/1448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183587500)
+
 Dava, trafik kazasından kaynaklanan yaralanma nedeniyle geçici ve sürekli iş göremezlik ile bakıcı gideri tazminatı istemine ilişkindir.
 
 …
@@ -96,6 +104,8 @@ Somut olayda, yaralamalı ve maddi hasarlı trafik kazasının 14.10.2014 tarihi
 
 ## İstanbul BAM 17. HD 2025/1369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177533600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili nezdinde sağlık sigorta poliçesi ile sigortalının 01.03.2017 tarihinde gerçekleşen tek taraflı trafik kazasında yaralandığını, sigortalının tedavisi için müvekkil şirket tarafından tedavinin yapıldığı hastaneye toplam 12.550,39 TL ödendiğini, 6111 Sayılı Yasanın 59. maddesi ile değişik 2918 Sayılı Karayolları Trafik Yasası'nın 98. maddesi gereğince davalı ...'nın trafik kazasından kaynaklanan tedavi giderinden sorumlu olduğunu, diğer davalı sigorta şirketinin kazaya sebep olan aracın ZMMS sigortacısı olması nedeniyle sorumlu olduğunu ve davalı gerçek kişinin aracın sürücüsü olarak kazada kusurlu olması nedeniyle sorumlu olduğunu ileri sürerek 12.550,39 TL'nin kaza tarihlerinden itibaren işleyecek reeskont faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.Davalı ... vekili cevap dilekçesinde özetle; davadan önce kuruma yazılı olarak başvurulmadığından davanın usulden reddi gerektiğini, davada görevli mahkemenin İş Mahkemesi olduğunu, davanın KTK 109/2.
 
 …
@@ -107,6 +117,8 @@ Davacı vekili dava dilekçesinde özetle; müvekkili nezdinde sağlık sigorta 
 Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1b-1 bendi gereğince esastan REDDİNE,2-Davalı ... vekilinin istinaf başvurusunun KISMEN KABULÜ ile, İstanbul 14. Asliye TicaretMahkemesinin 2020/422 Esas, 2021/963 Karar sayılı ve 08/11/2021 tarihli kararının HMK'nun 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165671600)
 
 K A R A R:Görülmekte olan dava, trafik kazasından kaynaklanan tazminatın tahsili için başlatılan icra takibine itirazın iptali talebine ilişkin olup, ilk derece mahkemesince yapılan yargılama neticesinde; davanın kısmen kabulü ile, ... sayılı takip dosyasında davalı borçlular tarafından yapılan itirazın KISMEN İPTALİ ile, takibin 2.500,00-TL asıl alacak ve 79,52-TL işlemiş faizi olmak üzere toplam 2.579,52-TL üzerinden DEVAMINA, anapara tutarına takip tarihinden tahsil tarihine kadar işleyecek % 9,00 oranında ve ... tarafından belirlenen değişen oranlarda yasal faizi uygulanmasına, fazlaya ilişkin talebin reddine ve alacağın varlığı ve miktarı yargılamayı gerektirdiğinden davacının icra inkar tazminatı talebinin reddine, karar verilmiş, davacı vekili tarafından; kararın usul ve yasaya aykırı olduğu belirtilerek istinaf yasa yoluna başvurulmuştur.Dava dosyası ile icra takip dosyası içeriğine göre, davacı tarafından davalı aleyhine 12.000,00-TL asıl alacak, 381,70-TL işlemiş faiz olmak üzere toplam 12.381,70-TL alacağın tahsili hususunda ... sayılı dosyası kapsamında icra takibine geçildiği, davalının icra takibine itirazı üzerine duran takibin devamını temin için ise görülmekte olan
 davanın açıldığı, ilk derece mahkemesinin kararına ve davacı vekilinin istinaf başvurusuna konu dava değerinin icra takip değeri olan 9.802,18-TL olduğu anlaşılmıştır.29906 sayılı Resmi Gazetede yayınlanarak 02/12/2016 tarihinde yürürlüğe giren 6773 sayılı kanunun 41.maddesi ile değişik HMK'nın 341/2.madde hükmü uyarınca miktar ve değeri 3.000,00-TL'yi geçmeyen mal varlığına ilişkin davalarda ilk derece mahkemesince verilen karar kesin olup, hüküm tarihi olan 2024 yılı itibariyle kesinlik sınırı 28.250,00-TL'ye çıkartılmıştır.Bununla birlikte, 04/06/2025 tarihinde yürürlüğe giren 7550 sayılı Yasanın 20.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ek-1 maddesi ikinci fıkrasında yapılan değişiklik dikkate alınarak ve HMK'nın 448.maddesi gözetilerek ilk derece mahkemesinin karar tarihinde az yukarıda yazılı yasanın yürürlükte olmadığı ve mahkemenin kararının verildiği tarihte kesin olduğu, yasanın yürürlük tarihinde tamamlanmış bir işlem bulunduğu (-HMK.m.448-) değerlendirilerek, HMK.nun 346/1 madde hükmü uyarınca, miktar itibariyle ret kararının mahkemesince verilmesi gerekli ise de; temyiz merciine de aynı yetkinin tanındığı 01/06/1990 gün ve ... sayılı İçtihadı Birleştirme
@@ -128,6 +140,8 @@ Davacı tarafından açılan davanın tazminat davası olduğu ve tazminat mikta
 
 ## İstanbul BAM 9. HD 2025/1277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164321600)
+
 Müvekkilinin uğradığı zararın, uzman eksper bilirkişi tarafından yapılacak bilirkişi incelemesi sonucu tam ve kesin olarak belirlenebileceğini, huzurdaki davanın açılmış olan icra takibine ilişikli olarak açılmamış, müvekkilinin zararlarının mahkeme huzurunda objektif olarak tespit edilmesi gerektiğinden belirsiz alacak davası olarak açıldığını, müvekkilinin alacağının belirli olsa idi itirazın iptali davasının açılmasının müvekkile %20 icra inkar tazminatı kazandıracağından bahisle yargılama neticesinde müvekkilin daha yüksek bir meblağa ulaşacağının da açık olduğunu ancak müvekkilinin alacağının belirli olmadığından huzurdaki davanın belirsiz alacak davası olarak açıldığını, kusur oranına göre; hasar gören aracın bilirkişi tarafınca araçtaki hasarın durumu, resim, fatura ve dosyada mevcut diğer belgelerin birlikte değerlendirilmesi neticesinde hesaplanan aracın hasar miktarı belirlenerek hesaplanması gerektiğini, müvekkilin uğradığı zararın, uzman eksper bilirkişi tarafından yapılacak bilirkişi incelemesi sonucu tam ve kesin olarak belirlenebileceğini, işbu davanın belirsiz alacak davası olarak usul yönünden bir hukuki engel taşımadığının açıkça ortada olduğunu, Yerel mahkemenin
 verdiği kararın gerçekle ilgisi olmadığı ve hukuk kurallarıyla bağdaşmadığının açık olduğunu, verilen kararın hatalı olduğunu belirterek istinaf yasa yoluna başvurmuştur. HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonucunda:Açılan davada; HMK'nın 107.maddesine göre belirsiz alacak davası olduğu açıklanarak, fazlaya ilişkin hakları saklı kalmak üzere davacının hasarlı olan aracını kullanamaması nedeniyle kazanç kaybı talep edilmiştir. Yargıtay Hukuk Genel Kurulu'nun 16.04.2019 tarih, 2017/17-1099 E. ve 2019/460 K. sayılı kararında "Somut olay bakımından davacının belirsiz tazminat alacağı davasına konu ettiği, aracında oluşan değer kaybının varlığının ve miktarının belirlenebilmesi ancak yargılama sırasında delilerin toplanıp değerlendirilmesinden yani HMK 107/2 maddesinde belirtildiği gibi tahkikatten sonra mümkün olabilecektir. Bir başka anlatımla değer kaybının miktarının tespiti bilirkişi incelemesini gerektirmektedir.
 
@@ -139,6 +153,8 @@ Bu durumda eldeki dava, itirazın iptali olarak açılmadığına göre açılan
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/4. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/1265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177691000)
 
 Davacı vekili dava dilekçesinde özetle; 06.07.2013 tarihinde, davalı ... AŞ tarafından zorunlu mali mesuliyet sigortası ile sigorta edilen ... plakalı araç ile plakası tespit edilemeyen aracın karıştıkları kaza sonucu, ... plakalı araç içeresinde yolcu olarak bulunan davacının yaralandığını, kazanın araç sürücülerinin kusuru ile meydana geldiğini ve doğan zararından davalıların sorumlu olduğunu belirterek HMK’nın 107. Maddesi uyarınca belirsiz alacak davası olarak şimdilik davalı ...
 
@@ -156,6 +172,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 
 ## Kayseri BAM 3. HD 2025/1243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154777900)
+
 Davalılar ... ve ...vekili, cevap dilekçesinde özetle; Görevli mahkemenin Asliye Hukuk Mahkemesi olduğunu, olayda kusurun...'ta olduğu, olayda hatır taşımasının bulunduğunu, olayın ... tarihinde meydana geldiğini, müteveffanın 21/08/2016 tarihinde akciğer enfeksiyonuna bağlı solunum yetmezliği sebebiyle vefat ettiğini, kaza ile ölüm olayı arasında illiyet bağı olmadığını, talep edilen manevi tazminat miktarının fahiş olduğunu bildirerek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -168,6 +186,8 @@ Tek bir olaya bağlı aynı haksız eylemden değişik hukuki nedenlerle sorumlu
 Bu nedenle ilk derece mahkemesinin 23/06/2023 tarihli asıl karar ve 27/09/2023 (UYAP sistemindeki tarih) tarihli ek kararında davalı ...A.Ş.'nin maddi tazminatlardan müteselsilen sorumlu tutulması ayrıca kusur oranında sorumluluğa gidildiğinde davacılar bakımından garameten paylaştırma yapılmasına gerek olmamasına rağmen garameten yapılan hesaplamaya göre belirlenen maddi tazminatlara hükmedilmesi doğru olmayıp davacılar vekilinin ve davalı ... A.Ş. vekilinin bu kapsamda yaptığı istinaf itirazlarının yerinde olduğu ve kabul edilmesi gerektiği belirlenmiştir.
 
 ## İzmir BAM 11. HD 2025/1233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168444200)
 
 Davacı vekili 16.02.2022 tarihli ıslah dilekçesi ile tazminat alacağına ilişkin olarak dava dilekçesinde talep edilen miktar olan 500,00-TL'yi, 21.882,04 TL daha artırarak toplam 22.382,04 TL'nin davalıdan tahsilini istemiştir.
 

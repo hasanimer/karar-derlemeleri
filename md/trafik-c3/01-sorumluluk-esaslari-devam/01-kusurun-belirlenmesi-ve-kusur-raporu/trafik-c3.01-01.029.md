@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/2256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982426700)
+
 Dosya içindeki Trafik kazası tespit tutanağına göre ... plakalı araç sürücüsünün güvenli takip mesafesi kuralını ihlal etmesi nedeniyle önündeki ... plakalı araca çarptığı, bu çarpmanın etkisi ile ... plakalı aracında önünde durmakta olan müvekkiline ait ... yabancı plakalı aracına çarptığını, kazaya en arkada kurallara aykırı bir şekilde seyir eden ve güvenli takip mesafesini korumayan, hızını yol şartlarına göre ayarlamayan ... plakalı araç sürücüsü sebebiyet vermesine rağmen dosyaya sunulan Adli Tıp Kurumu Trafik İhtisas Dairesinin 21.05.2019 tarihli raporunun hükme esas alınmasının hatalı olduğu, ayrıca müvekkilinin Almanya'da yaşıyor olması ve aracını orada tamir ettirecek olması gerçeği karşısında, aracındaki hasarın Türkiye şartlarına göre tamir masrafının tespit edilmesinin de mümkün olmadığı hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan araç hasar bedelinin tahsili istemine ilişkindir.
 Toplanan delillerin ilk derece mahkemesinin kararı ve gerekçesiyle birlikte istinaf başvuru nedenleri de gözetilmek suretiyle incelenmesi ve değerlendirilmesi neticesinde, dosyadaki bilgi ve belgelere göre ilk derece mahkemesince delillerin tartışılıp değerlendirilmesi ile çıkarılan sonuç ve oluşturulan hükümde usul ve yasaya aykırılık olmamasına, dosya kapsamında alınan kusurla ilgili ATK Trafik İhtisas Dairesinin 21/05/2019 tarihli raporunun; davacı tarafa usulüne uygun tebliğ edilmesine rağmen davacı tarafça rapora itiraz edilmemiş olması karşısında yazılı biçim ve şekilde karar verilmiş olmasında usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin istinaf itirazlarının HMK'nın 353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
@@ -70,6 +72,8 @@ Davaya konu olayda, ....... plaka sayılı araç sürücüsü davalı ......önd
 
 ## Kayseri BAM 3. HD 2023/2205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972924000)
+
 Dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uzun bir zaman aşımı süresi öngörmüş bulunursa, bu süre, maddi tazminat talepleri için de geçerlidir.Zamanaşımı, tazminat yükümlüsüne karşı kesilirse, sigortacıya karşı da kesilmiş olur.Sigortacı bakımından kesilen zamanaşımı, tazminat yükümlüsü bakımından da kesilmiş sayılır.Motorlu araç kazalarında tazminat yükümlülerinin birbirlerine karşı rücu hakları, kendi yükümlülüklerini tam olarak yerine getirdikleri ve rücu edilecek kimseyi öğrendikleri günden başlayarak iki yılda zamanaşımına uğrar.Diğer hususlarda, genel hükümler uygulanır.” hükmünü içermektedir.Açıklanan ilkeler ışığında somut olay incelenecek olursa; trafik kazası neticesinde ceza davası açıldığı ve yapılan yargılama neticesinde dava dışı ... plaka sayılı araç sürücüsü ... ile ... plaka sayılı araç sürücüsü ... 'in cezalandırılmasına karar verildiği, yapılan eylemin aynı zamanda suç teşkil etmesi nedeniyle zamanaşamı süresinin 19/12/2017 tarihinden itibaren sekiz yıl olduğu, davacı tarafça davanın zamanaşımı süresi içerisinde 19/01/2019 tarihinde açılmış olduğu anlaşılmakla, davalı ...
 AŞ vekilinin aksi yöndeki istinafının yerinde olmadığı görülmüştür.Manevi tazminat, 6098 sayılı Türk Borçlar Kanunu'nun 56. maddesinde düzenlenmiştir. Anılan hükme göre, manevi zarar; mutlak hak olan ve dolayısıyla herkese karşı korunmuş bulunan kişilik haklarının kapsamına giren değerlerden birisinin ihlali ile doğar. Şahsiyet hakkı hukuka aykırı bir şekilde tecavüze uğrayan kişi, uğradığı manevi zarara karşılık manevi tazminat namı ile bir miktar para ödenmesini talep edebilir. Şahsi menfaatleri ihlal edilen kimseye ihlalin ve kusurun özel ağırlığının haklı kılması halinde hakimin manevi tazminat olarak verilmesine hükmedeceği para miktarının belirlenmesinde hakkaniyet gözetilmelidir. Çünkü kanunun takdir hakkı verdiği hususlarda hakimin hak ve nisfetle hüküm vereceği Medeni Kanun'un 4. maddesinde belirtilmiştir. Ödettirilecek para miktarı ise aslında ne tazminat, ne de cezadır. Çünkü mamelek hukukuna ilişkin bir zararın karşılanmasını amaç edinmediği gibi kusurlu olana yalnız hukukun ihlalinden dolayı yapılan bir kötülük de değildir.
 
@@ -84,6 +88,8 @@ AŞ vekillerinin dava tarihinden itibaren faiz işletilmesi gerektiği yönünde
 1-) Davalılar ... AŞ, ... AŞ ve ... AŞ'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b/1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/2197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981407000)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -125,6 +131,8 @@ Konya ... Asliye Ceza Mahkemesinin 23/03/2020 tarihli ....... esas sayılı dava
 
 ## İstanbul BAM 9. HD 2023/2059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972572800)
+
 Müvekkilinin taraf sıfatının hiç değerlendirilmediğini, sanki tek başına mirasçıymış gibi hüküm verildiğini bu hususun usul yönünden bozma nedeni olduğunu, kusur yönündeki itirazları dikkate alınmaksızın hesaplanan rapordaki meblağlara göre fahiş ve gerekçesiz şekilde müvekkiline maddi ve manevi yük verilmiş olmasının hukuka aykırı olduğunu, usulen iki defa avukatlık ücreti vs. masraflar çıkartılması, yargılama harç ve masraflarının yüksek hesaplanması hususuna itiraz ettiklerini, trafik kazası neticesinde yapılan tüm müdahalelerin özel hastane-devlet hastanesi ayrımı yapılmaksızın SGK sorumluluğunda olduğunu, davacının kendi insiyatifiyle özel hastaneye giderek zararı artırıcı işlemde bulunduğunu, diş muayene ve işlemlerinin kaza ile illiyeti olduğuna ilişkin hiçbir tespitin bulunmadığını, dava dilekçesinde davacının geçici iş göremezlik talebinin bulunmadığını, bununla birlikte ev hanımı olduğundan zaten geçici iş göremezlik zararı bulunmayacağını, dava konusu kazanın meydana gelmesinde sigortalı araç sürücüsüne atfı kabil kusur bulunmadığını, faiz ve başlangıç tarihlerinin hatalı olduğunu, kabul anlamında olmamak kaydı ile olsa olsa hüküm tarihinden itibaren faiz
 işletilebileceğini ve faiz oranının da yüksek olduğunu, manevi tazminatı ispatlayan deliller ve şartların mevcut olmadığını, yükletilen oranın yüksek olduğunu, müvekkilinin taraf sıfatının değerlendirilmediğini, müvekkilinin tek başına değil, başka bir mirasçı ile birlikte araç maliki olup olmadığının dikkate alınmadığını belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemie ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Bakırköy 38. Asliye Ceza Mahkemesinin 2015/378 Esas sayılı dosyası içinde bulunan bilirkişi raporunda; ... plaka sayılı minibüs sürücüsü sanık ...'nin 1. dereceden asli ve tam kusurlu olduğu, müşteki yaya ... kendisinin yaralanmasıyla sonuçlanan bu trafik kazasının oluşumunda atfı kabil bir kusurunun bulunmadığı belirtilmiştir.
 
@@ -154,6 +162,8 @@ Bu hale göre haksız fiilini bir türü olan trafik kazası nedeniyle yaralanma
 
 ## İstanbul BAM 8. HD 2023/2018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980613500)
+
 Dava, kasko sigortalı araçta, trafik kazası sonucunda oluşan araç hasar bedelinin ve kazanç kaybının poliçe kapsamında tahsili istemine ilişkindir.
 
 …
@@ -169,6 +179,8 @@ mahkemesince hükme esas kabul edilerek karar verilmesinde bir isabetsizlik bulu
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2023/2010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976529000)
 
 Dava, kasko sigorta poliçesi kapsamında tazminat istemine ilişkindir.
 

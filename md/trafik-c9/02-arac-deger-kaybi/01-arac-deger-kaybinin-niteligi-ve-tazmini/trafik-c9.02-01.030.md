@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 3. HD 2022/789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764732200)
+
 Davacı vekili dava dilekçesinde, 31.03.2016 tarihinde davacının arkadaşı olan ...'nın davacının aracı ile seyir halinde iken davalılardan ...sevk ve iradesindeki aracın çarpışması sonucu trafik kazası meydana geldiğini, maddi hasarlı kazanın taraflarca sigorta şirketlerine bildirilmiş olmasına rağmen davalı sigorta şirketinin poliçeye uymayarak aracında meydana gelen hasarı tanzim etmediğini, davacıya ait araçta 6.500,00 TL hasar meydana geldiğini, değer kaybı da oluştuğunu beyan ederek yapılacak yargılama ile davacının aracında meydana gelen zararın tespiti ile davalılardan tahsilini talep etmiştir.
 
 Davalı Sompo Japan Sigorta AŞ. vekili cevap dilekçesinde, kazaya karıştığı belirtilen... plakalı aracın 10.03.2016 – 2017 vadeli Zorunlu Mali Sorumluluk Sigorta Poliçesi (Trafik Poliçesi) ile sigortalı bulunduğunu, kaza tarihi ile teminat limitinin 31.000,00 TL olduğunu, davalı şirketin sorumluluğunun sigortalısının sorumluluğu ve poliçe teminatı ile sınırlı olduğunu, şirkete yapılan başvuru üzerine ... nolu hasar dosyasının açıldığını, dosyadan yapılan değerlendirmede, davacı tarafın beyan ettiği gibi hasarın ret nedeni “belirsiz sürücü” olmadığını, hasarın reddedilme nedeni, sigortalı araç sürücüsünün kusurunun olmadığının, Ekli Tramer komisyon raporuna göre müvekkili şirkete sigortalı araç sürücüsünün meydana gelen kazada bir kusuru bulunmadığını, araç da ayrıca değer kaybı oluşmadığını beyan ederek davanın reddini talep etmiştir.
@@ -41,6 +43,8 @@ Dosya üzerinde yapılan incelemede,... plakalı aracın davalı sigorta şirket
 İlk derece mahkemesince, dosya kapsamına uygun olduğu değerlendirilen 02.11.2017 tarihli bilirkişi raporu uyarınca davanın kısmen kabulüne karar verilmesi gerekir iken, delillerin yanlış değerlendirilmesi neticesinde davanın reddine karar verilmesi hatalı bulunmuş ise de; bu hatanın giderilmesi için yeniden yargılama yapılmasına ihtiyaç duyulmadığından HMK'nun 353/1-b-2 maddesi uyarınca dosya üzerinden yapılan inceleme sonucunda, davacı vekilinin istinaf isteminin kabulü ile ilk derece mahkemesinin kaldırılmasına karar verilmiş, davacı yararına 4.850,00 TL hasar tazminatı ve 1.000,00 TL değer kaybı tazminatı olmak üzere toplam 5.850,00 TL tazminata hükmedilmek suretiyle davanın kısmen kabulüne dair yeniden esas hakkında hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2022/782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758307300)
 
 Görüldüğü üzere 03.12.2018 tarihli bilirkişi raporu ile mahkemece hükme esas alınan 22.09.2019 tarihli bilirkişi heyeti raporu arasında dava konusu kaza ile davacıya ait araçtaki hasarların uyumlu olup olmadığı, hasarlanan parçalar ve hasar ile değer kaybı miktarları arasında ciddi farklar ve çelişkiler bulunmaktadır. Ayrıca mahkemece hükme esas alınan 22.09.2019 tarihli bilirkişi heyeti raporunda 03.12.2018 tarihli bilirkişi raporuna neden itibar edilmediği gerekçeli olarak açıklanmadığı gibi rapor denetime elverişli de değildir. Bilirkişi raporları arasındaki ciddi çelişkiler giderilmeden mahkemece 22.09.2019 tarihli bilirkişi heyeti raporu hükme esas alınarak eksik inceleme ile karar verilmiştir. Eksik inceleme ile karar verilemez.
 Bu durumda mahkemece İTÜ'den seçilecek bilirkişi heyetinden kaza tespit tutanağını, önceki alınan raporları irdeleyen, yukarıda açıklanan şekilde raporlar arasındaki çelişkileri gideren davacıya ait araçta meydana gelen hasar bedeli ile Yargıtay içtihatlarına uygun aracın kazadan önceki ikinci el piyasa rayiç değeri ile kazadan sonra onarılmış haldeki piyasa rayiç değeri arasındaki farka göre değer kaybı bedeli konusunda gerekçeli ve denetime elverişli bilirkişi raporu alınarak ortaya çıkacak sonuca göre bir karar verilmesi gerekirken bu yöndeki esaslı deliller toplanıp değerlendirilmeden raporlar arasındaki çelişkiler giderilmeksizin son alınan 22.09.2019 tarihli bilirkişi heyeti raporuna istinaden hüküm kurulması doğru görülmemiştir.
@@ -68,6 +72,8 @@ Dosya içerisinde üç bilirkişiye ait toplam 3 adet rapor bulunduğu değer ka
 
 ## İzmir BAM 20. HD 2022/678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765592800)
+
 Davacı vekili dava dilekçesinde özetle; 11/01/2018 tarihinde, müvekkilinin sevk ve idaresindeki ... plaka sayılı araç ile davalı sigorta şirketine ZMSS poliçesi ile sigortalı bulunan, dava dışı sürücü ...'nin sevk ve idaresindeki ... plaka sayılı araçların çarpışması neticesinde maddi hasarlı trafik kazası meydana geldiğini, taraflarca tanzim edilen kaza tespit tutanağından da anlaşılacağı üzere, kazaya tam kusuru ile sebebiyet veren tarafın ... plaka sayılı araç sürücüsünün olduğunu, kaza sonrasında müvekkiline ait araçta oluşan hasar nedeniyle, davalı sigorta şirketine başvuruda bulunulduğunu, ancak açılan hasar dosyası kapsamında, araçta oluşan hasar bedelinin eksik ödendiğini belirterek, 10,00 TL bakiye hasar yönünden, 50,00 TL değer kaybı yönünden maddi tazminatın, dava tarihinden itibaren davalıdan tahsiline, yargılama giderleri ve vekalet ücretinin de davalıya tahmiline karar verilmesini dava ve talep ettiği görülmüştür.
 
 …
@@ -94,6 +100,8 @@ Davalı vekilinin yukarıda açıklanan hususlara ilişkin olmak üzere istinaf 
 
 ## İstanbul BAM 9. HD 2022/647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748463000)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -109,6 +117,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ...vekilinin is
 
 ## İstanbul BAM 45. HD 2022/634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786631800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Dosya içerisinde mevcut İstanbul Anadolu ... İcra Müdürlüğünün ...
 
 …
@@ -121,6 +131,8 @@ Bilirkişiler Muhasebe Uzmanı ... ve Sigorta Hukukçusu ... tarafından düzenl
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2015/1094 E. 2020/594 K. Sayılı 04/11/2020 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745019300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, alınan bilirkişi raporu uyarınca kazanın meydana gelmesinde davacının kusursuz olduğu, davalı tarafından sigortalanan aracın gireceği şeritteki aracın emniyetle geçişini beklemeden, hızını ona göre ayarlamadan dikkatsiz ve tedbirsiz şekilde şerit değiştirmesi ve kazaya sebebiyet vermesi nedeniyle %100 oranında kusurlu olduğu, davacıya ait araçta 20.393,26 TL hasar meydana geldiği, dava konusu aracın piyasa rayiç değerinin 26.000,00 TL, sovtaj bedelinin 12.250,00 TL olduğu da nazara alındığında aracın ağır hasarlı olduğu, pert-total olarak değerlendirilmesinin teknik ve ekonomik açıdan uygun olduğu, piyasa değeri olan 26.000,00 TL'den sovtaj değeri olan 12.250,00 TL'nin mahsubundan sonra geriye kalan 13.750,00 TL'nin gerçek zarar olduğu, pert kabul edilen araçta değer kaybı oluşmayacağı, davacının zararından davalının zorunlu mali mesuliyet sorumluluk poliçesi kapsamına göre sorumlu olduğu, gerekçesiyle davanın kısmen kabulü ile 13.750,00 TL hasar bedelinin 20.04.2018 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline, değer kaybı isteminin reddine karar verilmiştir.
 
@@ -193,6 +205,8 @@ Dosya kapsamına, kararın dayandığı delil ve gerekçelere göre, hükme esas
 Davacılar vekili ve davalı ... vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2022/317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745595500)
 
 Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz." hükmünün yanı sıra, aynı maddenin 2'nci fıkrasında; "200'üncü ve 201'inci maddelerdeki parasal sınırların uygulanmasında hukuki işlemin yapıldığı, 341'inci, 362'nci ve 369'uncu maddelerdeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktar esas alınır." biçiminde düzenlemeler bulunmaktadır. İlk derece mahkemesinin hükmünü verdiği 2019 yılı için HMK'nin 341/2'nci maddesinde öngörülen istinaf başvuru sınırı, aynı Kanunun ek 1/1-2'nci maddesi uyarınca her takvim yılı başından geçerli olmak üzere yeniden değerleme oranında artırılması suretiyle hesaplandığında 4.400,00 TL olacaktır. İlk derece mahkemesince değer kaybı tazminatı olarak 120,00 TL, araç mahrumiyet tazminatı olarak ise 100,00 TL maddi tazminata hükmolunmuştur.
 Bu durumda, davalı ... aleyhine hükmolunan tutara göre istinafa konu olan hükmün, 2019 yılı için öngörülen kesinlik sınırının altında kaldığının anlaşılması ve HMK'nin 341/2'nci maddesi karşısında istinaf başvurusuna konu hükmün incelenmesine yasal olanak bulunmadığından, davalı ...'in değer kaybı tazminatı ve araç mahrumiyet tazminatına ilişkin istinaf dilekçesinin reddine karar verilmesi gerekmiştir.

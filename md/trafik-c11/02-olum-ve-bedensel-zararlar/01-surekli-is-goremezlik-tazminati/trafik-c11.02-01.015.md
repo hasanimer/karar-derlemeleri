@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903403600)
+
 Dosya kapsamında bulunan dekont ve ödeme belgeleri gereğince, başvurucuların tüm tazminat alacaklarına ilişkin olarak müvekkili kurumdan başka bir hak ve alacağının kalmadığını, başvurucuların başvuru konusu kaza ile ilgili olarak daha önce müvekkili kuruma yapmış olduğu müracaatı üzerine 210.410,00 TL tazminat ödendiğini, eksik ödeme bulunmadığın bu nedenle müvekkili ödeme yaptığından davanın reddi gerektiğini, bakıcı gideri talebinin genel şartlarda yapılan değişiklik ile iş göremezlik tazminatı kapsamına alındığını ayrıca geçici bakıcı gideri tedavi giderlerinden olup müvekkilinin sorumlu olmadığını, genel şartlarda yapılan değişikli ile sürekli iş göremezlik ve bakıcı giderinin tek bir kalem olarak düzenlendiğinden ayrıca bakıcı gideri talep edilemeyeceğini, davalı sadece sürekli iş göremezlik sorumlu olup bunun da ödendiğini, geçici iş göremezlik zararının teminat içinde olmadığını, SGK'nın sorumlu olduğunu, kaldı ki bakıcı ücretinin hesaplanmasında kaza tarihindeki asgari ücretin net tutarının (tamamının) esas alınması gerektiğini, kazaya karışan aracın türü, tescil belgelerinin araştırılması gerektiğini, motorlu bisikletten ...'nın sorumlu olmadığını, maluliyet raporunun
 yanlış yönetmeliğe göre düzenlendiğini, Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmeliğe uygun olarak hazırlanmış sağlık raporu alınması gerektiğini, kusurun belirlenmesi gerektiğini, müvekkilinin sorumluluğunun kusur oranında ve poliçe limiti ile sınırlı sorumluluk olduğunu, müvekkili kurum aleyhine karar verilmesi halinde ancak temerrüt tarihinden itibaren faiz istenebileceğini belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. İlk Derece Mahkemesince alınan kusur raporunda;... plakalı motosiklet sürücüsü ...'in olayda %100 kusurlu olduğu, bisiklet sürücüsü olan davacının kusurunun olmadığını bildirilmiştir.
 
@@ -55,6 +57,8 @@ miktarın davacının zararını karşılamadığının tespit edildiği, davac�
 
 ## Gaziantep BAM 17. HD 2023/884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915652800)
+
 Davacı vekili dava dilekçesinde özetle; .............. tarihinde faili meçhul sürücünün yol açtığı trafik kazasında ............ plakalı motosikleti kullanan davacının yaralandığını, kazaya ilişkin ............ Cumhuriyet Başsavcılığınca soruşturma başlatıldığını ancak kazaya sebebiyet veren araç sürücüsünün tespit edilemediğini, kaza nedeniyle davalı ............ yapılan başvurunun sonuçsuz kaldığını, bu nedenlerle .............
 
 …
@@ -86,6 +90,8 @@ Somut uyuşmazlıkta, davalı nezdinde zorunlu mali sorumluluk poliçesiyle sigo
 Davalı sigortanın istediği belgeler maluliyet tazminat talebi için Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartları ekinde belirtilen belgelerden ise de dava açmadan önce sigorta şirketine başvuru yapılmasına dair adı geçen yasanın 97. maddesinde bu belgelere yer verilmediği gibi davacının başvuru dilekçesinde eklenmesi gereken diğer tüm belgeleri ekleyerek başvuru yaptığı,davalı sigortanın cevabi ile dava tarihi arasında geçen süre de gözetildiğinde davalı sigortanın davacıya verdiği cevabın talebi karşılamadığı dolayısıyla davacının dava açmadan önce yasada öngörülen sigortaya başvuru koşulunu yerine getirdiği sonucuna ulaşıldığı,bu halde yasada belirtilen başvuruya ilişkin ön koşulun yerine getirildiği de açıktır. İstinaf itirazları yerinde değildir.
 
 ## Ankara BAM 26. HD 2023/720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957188100)
 
 Davacı vekili dava dilekçesinde özetle; 03.08.2014 günü, davalı ... şirketine zorunlu mali sorumluluk sigortası ile sigortalı, dava dışı sürücü ...’ün sevk ve idaresindeki aracın direksiyon hakimiyetini kaybetmesi sonucu araçta yolcu olarak bulunan davacının yaralandığını ve malul kaldığını, kaza tespit tutanağı ve ceza yargılamasında alınan ATK raporunda araç sürücüsünün tam kusurlu olduğunun tespit edildiğini, Ankara Batı 9.Asliye Ceza Mahkemesi'nin 2015/114 Esas sayılı dosyası ile sanık sürücü hakkında mahkumiyet hükmü verildiğini, maluliyet tazminatı için davalı ... şirketine başvurulmuşsa da, davalının özür oranını oldukça eksik tespit edilip, yetersiz ödeme yaptığını ileri sürerek, HMK’nın 107.
 
@@ -131,6 +137,8 @@ Davacılar vekili, davalı ... vekili, davalı ... vekillinin istinaf başvurula
 
 ## Ankara BAM 26. HD 2023/619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950757400)
+
 Davacı vekili, 17.05.2018 tarihinde dava dışı ... sevk ve idaresindeki ve davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı olan ...plakalı aracın, davacının sevk ve idaresindeki ... plakalı araç ile dava dışı ... sevk ve idaresindeki ... plakalı araca çarpması neticesinde davacı ...'ın ağır yaralandığı, geçici ve sürekli iş göremez hale geldiği, tespit tutanağında ...plakalı araç sürücüsünün asli ve tam kusurlu olduğunun belirtildiğini, davalı sigorta şirketine başvuru yapıldığını ancak taraflarına ödeme yapılmadığını ileri sürerek belirsiz alacak davası olarak fazlaya ilişkin hakların saklı kalmak kaydıyla sürekli iş göremezlik için 4.500,00 TL, geçici iş göremezlik için 500,00 TL olmak üzere toplam 5.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsil edilmesine karar verilmesini istemiş, yargılama sırasında talebini sürekli iş göremezlik yönünden 129.122,59 TL, geçici iş göremezlik yönünden 6.053,67 TL olarak artırmıştır.
 
 Davalı vekili, sigortalı sürücüye %100 oranında kusur izafe edilmesinin doğru olmadığını, davanın usul ve yasaya aykırı olduğunu belirterek reddini savunmuştur.
@@ -153,6 +161,8 @@ Yapılması gereken Yargıtay tarafından da görüş değişikliği ile gerçek
 Davalı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886056500)
 
 Turizm acentesine ait olduğunun belirtildiğini, bu durumda her ne kadar işleten ... olarak gözükse de aracın uzun süreli kiralama ile acente firmasına kiralandığı ve artık araç üzerindeki hakimiyetin firmaya geçtiği dolayısı ile işletenin değiştiğinin dava dosyasında bulunan kaza zaptında da yazılı olduğu üzere maddi hukuk açısından mahkeme tarafından yapılan yargılama da kiralama ilişkisinin net bir şekilde belirlenmesine yönelik olarak dava dışı (kaza zaptında yazılı olan) ... Turizm Seyahat Acentasına mesleki faaliyet kapsamında taşıma yapan firmaya yazı yazılarak sorulması gerekirken bu hususta da işlem yapılmamış olunmasının da bir istinaf bozma/kaldırılma nedeni olduğunu, bu uzun süreli kiralamanın mevcut olduğu ve bu nedenledir ki poliçe de sigortalı olarak görünen ...'ün işleten sıfatına haiz olmadığı ve sonuç olarak müvekkili sigorta şirketininde davaya konu edilen olay nedeni ile de iddia edilen maddi zarardan da sorumlu olmayacağını belirterek istinaf yasa yoluna başvurmuştur.
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Mahkemece ilk verilen hükmün davalı vekili tarafından maluliyet raporu yönünden istinaf edilmesi üzerine Dairemizin 21/04/2021 tarih, 2019/1067 Esas ve 2021/748 Karar sayılı kararı ile maluliyet raporu alınması gerekçesiyle kararın kaldırılmasına karar verilmiştir.2918 sayılı Karayolları Trafik Kanunu'nun 94. maddesinde, sigortalı aracı işletenlerin değişmesi halinde, devreden kişinin 15 gün içinde sigortacıya durumu bildirmek zorunda olduğu, sigortacının sigorta sözleşmesini durumun kendisine tebliği tarihinden itibaren onbeş gün içinde feshedebileceğini ve fesih halinde sigortanın fesih tarihinden onbeş gün sonrasına kadar geçerli olduğu düzenlenmiştir.

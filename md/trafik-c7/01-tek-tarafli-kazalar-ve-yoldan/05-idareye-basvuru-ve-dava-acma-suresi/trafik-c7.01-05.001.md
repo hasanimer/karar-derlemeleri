@@ -25,6 +25,8 @@ Anılan Kanun hükmünde öngörülen tam yargı davalarının, idari eylem nede
 
 ## Danıştay 8. D. 2023/5760 E., 2025/6661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182997000)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararının ...
 
 …
@@ -36,6 +38,8 @@ Yukarıda yer verilen yargı kararları, mevzuat hükümleri ve açıklamalar ı
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2022/5340 E., 2025/5170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170376500)
 
 Görüldüğü üzere, idari işlemler ve bu işlemlerin uygulanması ile idari eylemler sonucu meydana gelen hak ihlallerinin giderilmesi istemiyle açılacak tam yargı davalarına yönelik olarak 2577 sayılı Kanun'da ayrı usul hükümleri ve farklı başvuru süreleri öngörülmüştür. Kanun'un 13. maddesi uyarınca, idari eylemler nedeniyle uğranılan zararın tazmini için bu eylemlerin yazılı bildirimi üzerine veya başka suretle öğrenildiği tarihten itibaren bir yıl ve her halde eylem tarihinden itibaren beş yıl içinde ilgili idareye başvurularak, başvurunun kısmen, tamamen veya zımnen reddi halinde bu tarihten itibaren dava açma süresi içinde dava açılması gerekirken; 12. maddede yer alan düzenleme uyarınca; idari işlemlerin yol açtığı hak kayıplarının giderilmesinin istenilmesi halinde ise doğrudan doğruya tam yargı davası veya iptal ve tam yargı davasının birlikte açılması veya ilk önce iptal davası açılarak bu davanın karara bağlanması üzerine veya işlemin icrası nedeniyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içerisinde tam yargı davasının açılması gerekmektedir.
 2577 sayılı Kanun'daki bu farklı düzenleme nedeniyle öncelikle zarara yol açtığı öne sürülen tasarrufların nitelendirilmesi, idari işlem mi yoksa idari eylem mi olduklarının belirlenmesi gerekmektedir. İdari işlemler; idari makam ve mercilerin idari faaliyetleriyle ilgili alanda, idare hukuku kuralları çerçevesinde, tek taraflı irade açıklamasıyla hukuk aleminde sonuç doğuran, kesin ve yürütülmesi zorunlu nitelikteki tasarruflarıdır. Temelinde bir idari karar veya işlem olmayan, fizik alanında görülen iş, hareket, ameliye ve çalışmalar ile Devletin bayındırlık işlerinde olduğu gibi temelindeki idari işlem ve kararın icrasının tamamlanması sonucu başlangıçta herhangi bir ilgi kurulmaması nedeniyle söz konusu idari işlemlerin tebliğ edilmediği üçüncü kişiler bakımından bu işlem ve karardan bağımsız bir hüviyet kazanmış fizik alemde sonuç doğurmaya devam eden faaliyetler ve idarenin hareketsiz kalması ise, idari eylem olarak adlandırılmaktadır. Öte yandan, idari işlemle idari eylemin içiçe girdiği durumlarda da dava açma sürelerinin idari eylemlerdeki gibi belirlenmesi, hak kayıplarının önüne geçilmesi bakımından yargısal içtihatlarla benimsenmiş uygulamalardandır.

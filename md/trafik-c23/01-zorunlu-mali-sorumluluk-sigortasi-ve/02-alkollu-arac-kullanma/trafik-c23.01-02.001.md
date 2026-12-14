@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/1143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828831400)
+
 Davacı vekili dava dilekçesinde; müvekkili şirkete zorunlu mali sorumluluk sigortası ile sigortalı, davalının işleteni ve sürücüsü olan araçta yolcu olan dava dışı üçüncü kişinin tek taraflı trafik kazasında yaralandığını, kazanın davalı tarafın kusurundan kaynaklandığını, kazadan hemen sonra davalı sürücünün olay yerini terk etmesi nedeniyle alkol ve ehliyet durumunun belirlenemediğini, iş gücü kaybı ve tedavi gideri nedeniyle dava dışı üçüncü kişiye ödenen toplam 14.648,84TL’nin Trafik Sigortası Genel Şartları’nın B. 4. maddesi uyarınca rücuen tahsili amacıyla davalı taraf aleyhine başlatılan icra takibine haksız yere itiraz edildiğini ileri sürerek vaki itirazın iptali ile davalının icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781965400)
+
 Davacı vekili dava dilekçesinde; davalıların sürücüsü ve işleteni olduğu, müvekkili şirkete zorunlu malî mesuliyet sigortası ile sigortalanan araçta yolcu olarak bulunan ...’nin 21.06.2009 tarihinde yaşanan tek taraflı trafik kazasında vefat ettiğini, araç sürücüsünün kaza anında 246 promil alkollü ve asli kusurlu olduğunun belirlendiğini, hak sahiplerine ödenen destekten yoksun kalma tazminatının davalılardan rücu amacıyla İzmir 6. İcra Müdürlüğünün 2011/1058 E. sayılı dosyasında başlatılan icra takibine davalıların haksız yere itiraz ettiğini ileri sürerek takibe vaki itirazın iptaline karar verilmesini talep etmiş; yargılama aşamasında davalılardan ... hakkındaki davayı takip etmediklerini beyan etmiştir.
 
 …
@@ -51,6 +55,8 @@ Davalı ... cevap dilekçesinde; araç sürücüsünün vefat eden arkadaşını
 Bununla birlikte, Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4.d maddesinin dayanağını teşkil eden KTK'nun 48. maddesinin yasaklamayı düzenleyen ilk fıkrasında, alkollü içki almış olması nedeniyle güvenli araç sürme yeteneklerini kaybetmiş kişilerin kara yolunda araç sürmeleri yasaklanmış olup aynı maddenin 2. fıkrasındaki yönetmelik düzenlenmesine olanak tanıyan hükümde, yasaklama yetkisi yönetmeliğe bırakılmış olmadığından, Karayolları Trafik Yönetmeliğinin 97. maddesinde, yukarıda anılan yasa hükmü tekrarlandıktan ve müteakip, uyuşturucu veya keyif verici maddeler ile alkollü içkilerin oranlarının ne şekilde saptanacağı belirlendikten sonra, yasada yer alan hükmü dikkate almadan salt 0.50 promilin üstünde alınan alkol miktarına göre araç kullanma yasağı getirilmesinin yasal dayanağı bulunmadığından, geçersiz bulunmaktadır. Geçersiz yönetmelik hükümlerinin yasaya aykırı bir şekilde genel şart olarak kabulü de mümkün değildir.
 
 ## Yargıtay HGK 2019/431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512402000)
 
 Davalı vekili, kaza sırasında sigortalı araç sürücüsünün alkollü olduğunu ve salt alkolün etkisiyle kazanın meydana geldiğini, hasarın teminat dışında kaldığını bildirerek davanın reddini savunmuştur.
 
@@ -66,6 +72,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2014/1018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84235100)
+
 Davalı vekili, davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kabulü ile, 31.959 TL alacağın 18.05.2006 tarihinden itibaren işleyecek kanuni faizi ile birlikte davalı taraftan alınarak davacı tarafa verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
@@ -79,6 +87,8 @@ ZMSS poliçesi genel şartlarına göre riziko, işleten veya eylemlerinden soru
 Sonuç olarak 115 promil alkollü olan sürücü, güvenli sürme yeteneğini kaybetmesi nedeni ile olay gerçekleşmiş olup Poliçe Genel Şartları'nın B.4.d maddesi gereğince sigortacının sigorta ettirene rücu şartı gerçekleştiğinden yerel mahkemenin usul ve yasaya uygun direnme kararının Onanmasına karar verilmesi gerekirken, yasal dayanağı bulunmayan “kazanın münhasıran alkolün etkisi ile gerçekleştiğine ilişkin şartın gerçekleşmediği” gerekçesi ile yerel mahkemenin direnme kararının bozulmasına karar veren sayın çoğunluk görüşüne karşıyız.
 
 ## Yargıtay HGK 2005/118 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76625300)
 
 Davalı vekili, davacıya ait aracın müvekkil şirkete kasko poliçesi ile sigortalı olduğunu, müvekkil şirketin sürücüsünün alkolün etkisi altında olması nedeniyle kaza yaptığını dolayısıyla hasara sebebiyet verdiği gerekçesiyle tazminat ödemeyi uygun bulmadığını, bu durumun açıklığa kavuşturulması için nöroloji uzmanı bir doktor ile trafik uzmanı bilirkişilerden oluşacak bilirkişi heyetince inceleme yaptırılmasını, ayrıca davacı vekilinin reeskont oranında temerrüt faizi talebinin de yerinde olmadığını, faiz talebinin ancak yasal faiz olabileceğini ileri sürerek, davanın reddini savunmuştur.
 
@@ -96,6 +106,8 @@ Bu durumda, sigortalı aracı kullanan sürücünün %50 promil alkollü olması
 
 ## Yargıtay 4. HD 2025/16146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206400400)
+
 Davacı vekili dava dilekçesinde; davacının yolcu konumunda bulunduğu ve davalı tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı olan aracın 27.10.2020 tarihinde karıştığı çift taraflı trafik kazası sonucu davacının yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydı ile toplam 1.000,00 TL sürekli ve geçici iş göremezlik tazminatının kaza tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 15.09.2023 tarihli talep arttırım dilekçesi ile sürekli iş göremezlik tazminatı yönünden talebini 410.000,00 TL'ye yükseltmiştir.
 
 …
@@ -111,6 +123,8 @@ Somut olayda; davalıya sigortalı araçta yolcu konumunda bulunan davacının t
 Yukarıda (2-a) ve (2-b) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/9899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188912000)
 
 Davacı vekili dava dilekçesinde; davacının sürücüsü olduğu araç ile Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi bulunmayan aracın 28.11.2021 tarihinde karıştığı trafik kazası sonucu davacının yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydı ile 3.900,00 TL tazminatın temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; ıslah ile toplam talebini 453.941,14 TL'ye yükseltmiştir.
 
@@ -129,6 +143,8 @@ Dosyanın incelenmesinde; davaya konu trafik kazası nedeniyle düzenlenen kaza 
 Yukarıda açıklanan nedenlerle temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/7669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166260300)
 
 Davalı ... vekili cevap dilekçesinde; yetkisizlik kararı verilerek dosyanın yetkili İstanbul Tüketici Mahkemelerine gönderilmesini, esasa girilmesi halinde ise Kasko Sigortası Genel Şartlarına aykırı olarak alkollü araç kullanıldığından dava konusu hasarın sigorta teminatı dışında kaldığını belirterek davanın reddi gerektiğini savunmuştur.
 
@@ -151,6 +167,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi 
 
 ## Yargıtay 4. HD 2024/11733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120462900)
+
 Davalı vekili cevap dilekçesinde; davacıların ölen araç sürücüsünün salt mirasçısı sıfatıyla değil, destekten yoksun kalan 3.kişi sıfatıyla davacı olup ölüm nedeniyle doğrudan davacılar üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davacılara yansıtalamayacığını, dolayısıyla tam kusurlu araç şoförünün (aynı zamanda işleten) kusurunun kendisinin desteğinden yoksun kalan davacıları etkilemeyeceğini, davalı ... şirketinin meydana gelen zararda davacıların hem mirasçı olarak zarar sorumlusu sıfatıyla oluşan zarardan sorumlu olduğunu hem de üçüncü şahıs olarak tazminat talep etme hakkına sahip olduğunu, Türkiye'de uygulanmakta bulunan uluslarası sözleşmelere göre de kadının evlenme hakkının hiçbir şekilde ihlal edilemeyeceği kabul gördüğünden açılmış davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -168,6 +186,8 @@ O hâlde, hasarın teminat dışı kalabilmesi için kazanın meydana geliş şe
 
 ## Yargıtay 4. HD 2024/10214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128162000)
+
 Davalı vekili cevap dilekçesinde; dava konusu talebin zamanaşımına uğradığını, davalının işleten olması sebebiyle davalı müvekkiline husumet yöneltilmesinin hukuka aykırı olduğunu, davacı yanın dava dışı araç sürücüsünün alkollü olduğunu ispat edemediğini ve dava konusu alacağın %20'sinden aşağı olmamak üzere kötüniyet tazminatının davacıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -180,6 +200,8 @@ tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi hükümlerine gö
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/2700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114006600)
 
 Davacı vekili dava dilekçesinde; davalı ...'a ait ... plakalı aracın dava dışı sürücü...'ın sevk ve idaresinde iken 22.04.2008 tarihinde bisikletli ...a çarpması sonucu maddi hasarlı ve yaralamalı kaza meydana geldiğini, kazada dava dışı sürücünün alkollü (59,08 promil) ve %100 kusurlu olduğunu, Malatya 1. Sulh Ceza Mahkemesinin 2008/598 Esas-2009/447 Karar sayılı kararı ile cezalandırılmasına karar verildiğini, kaza nedeniyle dava dışı sürücü ...a 100.000,00 TL ödendiğini ileri sürerek bu bedelin ödeme tarihinden itibaren yasal faizi ile davalıdan alınarak davacıya ödenmesini talep etmiştir.
 
@@ -196,6 +218,8 @@ Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın B.4/b ve c maddeleri uy
 Değerlendirme bölümünde açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile 6100 sayılı HMK'nun 371/1-a maddesi gereğince, Bölge Adliye Mahkemesi kararının kaldırılmasına ve İlk Derece Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/2044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119573800)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -217,6 +241,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle daval
 
 ## Yargıtay 4. HD 2024/740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108776300)
+
 Davacı vekili asıl dava dilekçesinde; davacıya zorunlu mali sorumluluk sigorta poliçesi ile sigortalı aracın 16.06.2018 tarihinde çift taraflı trafik kazasına karıştığını sigortalı aracın sürücüsü ...'in ehliyetsiz olarak aracı kullandığını, karşı şeride geçerek kazaya sebebiyet verdiğini, kazada yolcu konumundaki ...'ın yaralandığını, ...'a 26.11.2019 tarihli aktüerya raporu uyarınca 147.217,60 TL sürekli iş gücü kaybı tazminatı ödendiğini rücuya konu alacağın takibe konulduğunu belirterek davalının İstanbul 6. İcra Müdürlüğünün 2019/48215 sayılı takip dosyasına yaptığı haksız itirazın iptaline karar verilmesini talep etmiştir.
 
 …
@@ -232,6 +258,8 @@ Zorunlu Mali Sorumluluk Sigortasında sigortacının rücu hakkı, 2918 sayılı
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/13638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115912100)
 
 Davacı vekili dava dilekçesinde; davacının kullanımındaki motosikletle davalı ... tarafından Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile teminat altına alınan aracın karıştığı 11.09.2019 tarihli trafik kazasında davacının yaralandığını ve %14 oranında maluliyet oluştuğunu belirterek, fazlaya dair hakları saklı kalarak 5.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsilini talep etmiş; talebini 75.564,68 TL'ye yükseltmiştir.
 

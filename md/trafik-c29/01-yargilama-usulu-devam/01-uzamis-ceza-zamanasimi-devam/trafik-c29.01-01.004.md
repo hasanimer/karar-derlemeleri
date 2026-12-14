@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/1045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157625100)
+
 Burada on yıllık sürenin başlangıç anı, zarar verici eylemin gerçekleştiği tarih gibi objektif bir koşula bağlanmıştır.Olağan zamanaşımı süresi iki yıllık olan kısa zamanaşımı süresidir. Yani zarar ve zararın sorumlusu olan kişi öğrenildiği takdirde davanın kısa zamanaşımı süresi içerisinde açılması gerekir. Ve bu iki yıllık zamanaşımı süresi on yıllık süre ile sınırlıdır. Bu nedenle zarar veren eylemin işlenmesinden itibaren on yıl geçtikten sonra zarar ve zararı veren kişi öğrenilmiş olsa bile tazminat istemi, zamanaşımı def'î ile karşılaştığında reddedilir(Yargıtay Hukuk Genel Kurulu 20/12/2017 tarih ve 2017/3-2786 E., 2017/2016 K. Sayılı kararı).TBK'nın 72/1.(BK'nın 60/2.) maddesinde düzenlenen üçüncü süre ise "ceza zamanaşımı süresi"dir. Zarara neden olan eylem, aynı zamanda ceza kanunları uyarınca suç teşkil eden bir eylem oluşturuyor ve bu eylem için ceza kanunlarının öngördüğü zamanaşımı süresi daha uzun bir süre ise bu takdirde uygulanacak olan zamanaşımı süresi, o suçun bağlı olduğu ceza zamanaşımı süresidir.
 Ceza zamanaşımı süresinin başlangıç anı da zarar verici eylemin gerçekleştiği tarihtir.Ne var ki, bazı hallerde ortaya çıkan zarar kendi özel yapısı içerisinde sonradan değişme-gelişme eğilimi gösteriyor, zararı doğuran eylem ve işlemin doğurduğu sonuçlarda (zararın nitelik veya kapsamında) bir değişiklik ortaya çıkıyor ise, böyle hallerde zararın kapsamını belirleyecek husus gelişmekte olan bu durumdur ve bu gelişme sona ermedikçe zarar henüz gerçekleşmiş olmayacağı için 2 yıllık kısa zaman aşımına ilişkin süre bu değişen-gelişen durumun durduğunun veya ortaya kalktığının öğrenilmesiyle başlayacaktır.Gelişen-değişen durum olup olmadığı da hekim raporuyla açıklığa kavuşturulmalıdır.Somut olayda; davacı dahil birden çok kişinin yaralanmasıyla sonuçlanan trafik kazası 09/12/2009 tarihinde meydana gelmiş olup, kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 89/1-2 ve 66/1.e madde hükümleri uyarınca uzamış (ceza) zamanaşımı süresi 8 yıldır.
 
@@ -30,6 +32,8 @@ Ceza zamanaşımı süresinin başlangıç anı da zarar verici eylemin gerçekl
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun kabulüne, (HMK.m.353/1-b/2)2/İstinaf karar harcının talep halinde davalı tarafa iadesine 3/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,4/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin takdiren kendi üzerinde bırakılmasına,5/İstanbul Anadolu 5.Asliye Ticaret Mahkemesi'nin 2018/273 esas, 2021/876 karar sayılı ve 12/10/2021 tarihli kararının HMK'nın 353/1-b/2.maddesi hükmü gereğince kaldırılmasına …
 
 ## İzmir BAM 11. HD 2025/879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146985900)
 
 Davalı vekili süresinde dosyaya sunduğu cevap dilekçesinde ve ıslah dilekçesine karşı beyanlarında zamanaşımı definde bulunmuş olup, ilk derece mahkemesince bu savunma hakkında olumlu ya da olumsuz bir değerlendirme yapılmamıştır.
 
@@ -43,12 +47,16 @@ Karşıyaka Asliye Ticaret Mahkemesinin 06.10.2022 tarih 2021/632 E. - 2022/643 
 
 ## İstanbul BAM 40. HD 2025/808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157366000)
+
 Ancak zarar ve onun faili, uzamış zamanaşımı süresinin bitmesinden sonra öğrenilmiş ise davanın, öğrenme tarihinden itibaren 2 yıllık süre içerisinde açılması gerekir.Eyleme uyan taksirle yaralama suçunun ceza davası zamanaşımı süresi 5237 sayılı Türk Ceza Kanunu'nun 66/1-e maddesine göre 8 yıl olduğundan açılan dava 8 yıllık dava zamanaşımı süresine tabidir.Haksız fiile dayanan tazminat isteminde zamanaşımının işlemeye başlayacağı tarih, zararın ve zarar sorumlusunun öğrenildiği andır. Zararın öğrenilmesi kavramıyla kastedilen ise haksız fiil nedeniyle oluşan bedensel zararın kapsamının öğrenilmesi olup, bu bedensel zararın sebep olacağı maluliyet oranının belirlendiği tarihin, zararın öğrenilmesi kavramına bir etkisi yoktur. Bedensel zararın (yaralanmanın) gerçekleşmesi ve bu yaralanmayla ilgili tedavinin tamamlanması ile zararın kapsamının belli olduğu kabul edilmelidir (Yargıtay 4. Hukuk Dairesinin 2021/4765 Esas ve 2021/7355 Karar sayılı kararı).Somut uyuşmazlıkta davalı vekili cevap dilekçesinde süresinde zamanaşımı defi ileri sürmüştür.
 Yaralamalı trafik kazası 13/07/2006 tarihinde gerçekleşmiş, daimi maluliyet tazminatı talepli asıl dava 23/06/2016 tarihinde, bakıcı gideri talepli birleşen dava ise 29/06/2016 tarihinde açılmıştır.Davacının dava açtığı tarihte, kaza tarihinden dava tarihine kadar 8 yıldan fazla bir süre geçtiği ve bu şekilde uzamış zamanaşımı süresinin de dolduğu görülmektedir. Davacının olay nedeniyle uğradığı zararın kapsamını öğrenmesi de 8 yıllık uzamış zamanaşımı süresi içerisinde olup, davacı uzamış zamanaşımı süresi içerisinde dava açmadığı ve öğrenme tarihi uzamış zamanaşımı süresi içerisinde olduğu için KTK'nin 109/2. maddesindeki 2 yıllık zamanaşımı süresinin uygulanması olanağı da bulunmamaktadır. 25/01/2007 tarihinde sigorta tarafından yapılan ödeme zamanaşımının kesilmesi sebebi olsa da yeniden işlemeye başlayan zamanaşımı yönünden de sürenin dolduğu anlaşılmaktadır. Bu nedenle İlk derece mahkemesince asıl ve birleşen davanın zamanaşımı nedeniyle reddine karar verilmesi gerekirken işin esasına girilerek yazılı olduğu şekilde karar verilmesi doğru olmamıştır.
 
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:A-Davalı vekilinin istinaf başvurusunun kabulü ile,Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2025/675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143679300)
 
 İlk derece mahkemesince şahsına gerekli ve zorunlu tebligatlar yapılmadan karar verildiğini, yargılama sırasında birçok usuli işlem yapıldığını, bu kapsamda çok sayıda bilirkişi raporları alındığını ve sair incelemeler yapıldığı halde, dosyaya ibraz edilen raporlar usulünce kendisine tebliğ edilmediğini, böylelikle savunma, delil bildirme, karşı beyanda bulunma hakkının ihlal edildiğini, gerek dava gerekse ıslah tarihi itibarıyla zamanaşımı süreleri dolduğunu, trafik kazasında herhangi bir kusuru olmadığı halde kendisine kusur izafe edildiğini, kazanın ...'un kaza sırasında hareket halinde olan aracı hatalı sollaması sonucunda meydana geldiği dikkate alınarak tüm kusur davalı ...'a izafe edilmesi gerektiğini, Yargıtay'ın yerleşik içtihatlarına göre. belirlenen bakım gideri üzerinden hakkaniyete uygun düşecek bir oranda hakkaniyet indirimi yapılması gerektiğini, hükmedilen manevi tazminat miktarı fahiş olduğunu, olay tarihi itibarıyla PMF yaşam tablosuna göre bir değerlendirme yapılması gerekirken hükme esas alınan bilirkişi raporunda TRH 2010 yaşam tablosu kullanıldığını, ayrıca bakıcı giderleri Yargıtay içtihatlarına aykırı olarak belirlendiğini belirterek istinaf yasa yoluna
 başvurmuştur.Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Mahkemece hükme esas alınan 13/06/2022 tarihli bilirkişi raporunda; davacı ...in içinde yolcu bulunduğu ... plakalı kamyon sürücüsü ...'a kusur izafe edilmediği, ... Sigorta A.Ş. tarafından ZMMS poliçesi ile sigortalı olan ... plakalı kamyonet aracın sürücüsü Davalı ...'un %37,50 oranında, ... plakalı ZMMS poliçesi bulunmayan traktör sürücüsü davalı ...'in %62,50 oranında kusurlu olacağı bildirilmiştir.
@@ -62,6 +70,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekili davalı
 
 ## İstanbul BAM 40. HD 2025/629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142735300)
+
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -71,6 +81,8 @@ Davaya konu trafik kazası 02/08/2014 tarihinde meydana gelmiş olup, dava dilek
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2025/594 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136642300)
 
 Davacı alacağı, yabancı para cinsinden meydana gelmiş olup fiili ödeme tarihindeki döviz kuru üzerinden TL karşılığının tahsiline karar verilmesi gerekir.Kanuni Faiz ve Temerrüt Faizine İlişkin Kanunun Yabancı para borcunda faiz işletilmesine ilişkin 4/a maddesinde"Sözleşmede daha yüksek akdi veya gecikme faizi kararlaştırılmadığı hallerde, yabancı para borcunun faizinde Devlet Bankalarının o yabancı para ile açılmış bir yıl vadeli mevduat hesabına ödediği en yüksek faiz oranı uygulanır." hükmü düzenlenmiştir.Yukarıda ifade olunan yasal düzenlemeler de göz önünde bulundurulduğunda, yabancı para borcunun alacaklısı olan davacı tarafın, fiili ödeme günündeki kur üzerinden talepte bulunma hakkına sahip olduğu gözetilerek ve davacının talebiyle de bağlı kalınarak karar verilmesinde ve ödeme tarihinden itibaren 3095 sayılı yasanın 4/a maddesi uyarınca temerrüt faizine hükmedilmesi gerektiğinden oluşturulan hükümde bir isabetsizlik bulunmamaktadır. (Yargıtay 17. Hukuk Dairesinin 2016/1715 E. ve 2016/6513 K.sayılı kararı).Somut uyuşmazlıkta yaralamalı trafik kazası 01/10/2012 tarihinde gerçekleşmiş, dava 15/06/2017 tarihinde açılmıştır.
 Dava itibariyle 8 yıllık uzamış ceza zamanaşımı süresi dolmadığından zamanaşımına ilişkin istinaf talebi yerinde değildir.Davalılar vekillerinin esasa ilişkin diğer istinaf taleplerinin ilk derece mahkemesi tarafından denetime elverişli gerekçeli karar yazılmasından sonra değerlendirilebileceğinden bu aşamada değerlendirilmemiştir. ..." gerekçesiyle kararın kaldırılmasına karar verilmiştir.Daire kararımız ile zamanaşımı, görev, faiz yönünden istinaf incelemesi yapılarak karar verilmiş olduğu anlaşıldığından aynı yöne ilişkin istinaf talepleri yerinde görülmemiştir.Dosya kapsamından davacı sigorta şirketi tarafından 01/10/2012 tarihinde meydana gelen trafik kazasında sigortalının yaralanması nedeniyle tedavi giderleri, geçici işgöremezlik tazminatı içen ödediği 21.854.00 ... davalılardan halefiyet kuralı gereği tahsilini talep ettiği anlaşılmıştır.Yargıtay İçtihadı Birleştirme Kurulu'nun 22/03/1944 tarih, E. 37, K. 9, R.G.
@@ -119,6 +131,8 @@ Maddesi uyarınca başvuruda bulunulduğu, ancak ilgili madde metninde başvuru 
 
 ## Tekirdağ BAM 4. HD 2025/202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120006300)
+
 Davalı ....... vekili cevap dilekçesinde özetle; davacılar tarafından açılmış olan işbu tazminat davasında arabuluculuk dava şartı olduğunu, davacı taraflarca davalı müvekkili hakkında herhangi bir arabuluculuk görüşmesi yapılmadığını, dava şartı yokluğundan davanın reddine karar verilmesini talep ettiklerini, gerçekleşen trafik kazasında davacı motosiklet sürücüsü .......'ın kazayı önlemeye yönelik herhangi bir tedbir almadığını, kaza saatinde havanın karanlık olması nedeniyle KTK gereğince sürücülerin araçlarının ışıklarının belirtilen standartlarda yanması zorunlu iken davacı .......'ın kullandığı motosikletin ışıklarının olması gereken renkte değil mor renginde olduğunu, davacı tarafın dava dilekçesinde maddi tazminat ödemesini davalı ......'den aldığını belirttiklerini, bu nedenle davalı ........'nin davacılara ödemiş olduğu bedel dolayısıyla aynı olay, aynı zarar ve aynı talebe ilişkin olarak davacıların, diğer davalı ....... ile anlaştıklarından artık poliçe sahibi olan davalı .......'yu da ibra ettiğini, davacıların maddi tazminat taleplerinin reddine karar verilmesi gerektiğini, manevi tazminatın oldukça yüksek olduğunu, avans faizi talebinin hukuka aykırı olduğunu ancak
 yasal faiz talep edilebilir olduğunu beyanla iddia olunan vakıaları inkar ile davanın reddine hükmedilmesi gerektiğini savunmuştur.
 
@@ -155,6 +169,8 @@ Denizli 1. Asliye Ticaret Mahkemesinin ... - ... Karar sayılı, 02/07/2020 tari
 
 ## İstanbul BAM 9. HD 2024/1960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097699700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -170,6 +186,8 @@ Haksız fiillerde temerrüt tarihi, haksız fiilin meydana geldiği tarih olup, 
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere :A-Davalılar... Şti. ve ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/1908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094181100)
 
 Dosyada bulunan Ankara Cumhuriyet Başsavcılığı'nın 25/02/2025 tarihli Daimi Arama Kararında olay tarihi 15/12/2014 olarak belirtilmiştir. Arabuluculuk son tutanağında da trafik kaza tarihi 15/12/2014 olarak gösterilmiştir.Mahkemece 27/03/2024 tarihli celsede davacı vekilinden açıklama istenmiş, davacı vekili de kaza tarihinin 15/12/2014 olduğunun dava dilekçesinde sehven diğer tarihin yazıldığını beyan etmiştir.Somut uyuşmazlıkta yaralamalı trafik kazası 15/12/2014 tarihinde gerçekleşmiş, dava ise 12/04/2023 tarihinde açılmıştır. Davacının dava açtığı tarihte, kaza tarihinden dava tarihine kadar sekiz yıldan fazla bir süre geçtiği ve bu şekilde uzamış zamanaşımı süresinin de dolduğu görülmektedir.Davacının olay nedeniyle uğradığı zararın kapsamını öğrendiğini belirttiği Kahramanmaraş Sütçü İmam Üniversitesi Hastanesi'nden alınan 03/11/2022 tarihli raporun 8 yıllık uzamış zamanaşımı süresi içerisinde alındığı sabittir.
 Ancak davacı uzamış zamanaşımı süresi içerisinde dava açmadığı ve öğrenme tarihi uzamış zamanaşımı süresi içerisinde olduğu için KTK'nın 109/2. maddesindeki 2 yıllık zamanaşımı süresinin uygulanması olanağı da bulunmadığından İlk Derece Mahkemesince arabuluculukta geçen süre ve pandemi dönemi duraklama süreleri de dikkate verilen kararda isabetsizlik bulunmamaktadır.Bu nedenlerle; davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilmiştir.

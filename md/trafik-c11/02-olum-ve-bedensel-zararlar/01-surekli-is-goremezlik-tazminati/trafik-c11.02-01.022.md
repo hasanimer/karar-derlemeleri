@@ -87,6 +87,8 @@ Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle işgücü kaybı ve
 
 ## Gaziantep BAM 17. HD 2021/1575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694623100)
+
 Davacı vekili dava dilekçesinde özetle;13/05/2015 tarihinde yaya olarak giden müvekkili .... uyruklu .....'nın yolun karşısına geçtiği esnada gri renkli, plakasını alamadığı bir aracın çarpması sonucunda yaralandığını, müvekkilinin ağır yaralanarak hayati tehlike geçirdiğini, olayı gerçekleştiren sürücünün meçhul olduğunu, bu sebeple Karayolları Trafik Kanunu, Sigortacılık Kanunu, Ticaret Kanunu ve Güvence Hesabı Yönetmeliği gererği faili tespit edilemeyen trafik kazalarında zarar görenlerin zararının tazmininin .....Hesabı tarafından karşılandığını, müvekkilinin zarara uğradığını ve zararının karşılanması için şimdilik 10.000,00 TL maddi tazminatın davalıdan alınarak müvekkiline ödenmesini talep ve dava etmiş, davacı vekili talebini hesap raporu doğrultusunda ıslah etmiş ve kalıcı maluliyet talep etmiş olup; ıslah dilekçesi ile bilirkişi raporu davalı tarafa tebliğ edilmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; davanın yetkili mahkemede açılmadığını, mahkemenin yetkisiz olduğunu, davacının geçici iş göremezlik talebinin teminat dışı olmasından dolayı muhatabının ......olmadığını, davacı vekilinin talebinin reddi gerektiğini, tazminata konu olayın gerçek bir trafik kazası neticesinde meydana geldiğinin somut deliller ile ispat edilmesi gerektiğini, somut delillere dayanmayan haksız ve hukuka aykırı davanın reddini ve gerekli yerlerden raporların alınmasını belirterek davanın reddini savunmuştur.
@@ -118,6 +120,8 @@ Davacılar vekilinin istinaf başvurusunun KABULÜ ile; ... 1. Asliye Ticaret Ma
 
 ## İzmir BAM 11. HD 2021/1519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708793700)
+
 Davalının sürücüsü ve maliki olduğu ... plakalı traktör ile dava dışı ...'in sürücüsü olduğu ... plakalı aracın 14.11.2015 tarihinde çarpışması sonucunda çift taraflı trafik kazası gerçekleştiği, davalının aracında yolcu olarak bulunan dava dışı ...'in yaralandığı dosya kapsamıyla sabittir. Olaya ilişkin olarak açılan Ödemiş Cumhuriyet Başsavcılığı'nın 2014/5271 Soruşturma sayılı dosyasında 12.01.2015 tarihli 2015/50 sayılı Kovuşturmaya Yer Olmadığına dair karar verildiği anlaşılmaktadır. Savcılık tarafından Ceza Muhakemeleri Kanunu'nun 253. maddesi kapsamında, uzlaştırma faaliyetlerinde bulunulmuş, kazadaki yaralanma nedeniyle şüpheli (eldeki davada davalı) ... kazada yaralanan dava dışı ...'e meydana gelen kazadan kaynaklı olarak maluliyeti nedeniyle uğramış olduğu zarara ilişkin olarak 1.500,00 TL’nin ödenmesi karşılığında uzlaşmayı kabul ettiği, tarafların birbirlerinden ileride hiçbir hak talep etmeyecekleri konusunda tarafların uzlaştıklarına dair 09.01.2015 tarihli uzlaştırma raporu düzenlenmiştir.
 Dava dışı ...'in uzlaştırma teklifini kabul etmek suretiyle raporun altını imzaladığı, Cumhuriyet Başsavcılığınca da uzlaşma nedeniyle kovuşturmaya yer olmadığına karar verildiği görülmüştür.
 
@@ -126,6 +130,8 @@ Dava dışı ...'in uzlaştırma teklifini kabul etmek suretiyle raporun altın�
 Davacı vekilinin istinaf başvurusunun REDDİNE, Davalı vekilinin istinaf başvurusunun KABULÜ ile Karşıyaka Asliye Ticaret Mahkemesi'nin 13.11.2018 tarih 2016/706 Esas 2018/506 Karar sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2021/1340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698875900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının tespitini istediği hususun halihazırda görülmekte olan diğer derdest eda davalarının yargılaması sırasında da ileri sürülebilecek konular olduğu, İzmir 20.Asliye Hukuk Mahkemesi'nin 2019/258 Esas sayılı dosyasında açılmış davanın dayanağını teşkil eden vakıaların zaten somut olaydaki maluliyete ilişkin olduğu, öne sürülen iddia ve yapılan savunmaların bu dosyada incelenecek olduğu, bu şekilde yeni bir tespit davası açılmasında da hukuki yarar bulunmadığı gibi, aynı vakıaların başka yargı makamınca tartışılmak ve çözümlenmek istenmesinin usul ve yasaya aykırı olduğu, hukuki yararın HMK'nın 114/1 h maddesi gereğince dava şartı olduğu ve aynı Kanun'un 115. maddesi gereğince dava şartlarının mahkemece re'sen gözetilmesi gerektiği gerekçesiyle HMK 114/1-h ve 115. maddeleri uyarınca hukuki yarar dava şartı yokluğundan davanın reddine karar verilmiştir.
 
@@ -162,6 +168,8 @@ Davacı ... vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 mad
 
 ## İstanbul BAM 9. HD 2021/1243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670254600)
+
 Dava, yaralamalı trafik kazası nedeni ile tedavi gideri, maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -175,6 +183,8 @@ Her ne kadar davalı ... vekili, uzun süreli araç kiralama sözleşmesi yapıl
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekili ile davalı ... Vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2021/956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660810500)
 
 İstinaf nedenleri; her ne kadar mahkemece KTK'nun 111.maddesi gereğince 2 yıllık hak düşürücü sürenin geçirilmiş olduğundan bahisle davanın reddine karar verilmiş ise de, hükme dayanak kılınan "Makbuz ve İbraname" başlıklı belgenin taraflarına tebliğ edilmediği gibi, belge aslının da mahkemeye sunulmadığı, oysa belgenin aslının getirtilerek imzanın müvekkile ait olup olmadığının araştırılması gerektiğini, zira belgedeki imzanın vekil edenine ait olmadığını düşündüklerini, kaldı ki belgede belirtilen ödemenin hangi zarar kalemine ilişkin olduğunun da açıklanmadığı, ödemeye konu hasar dosyasında vekil edenine ait bir maluliyet raporu da bulunmadığından, yapılan bu ödemenin kalıcı iş göremezlik zararına ilişkin olduğunun kabulü edilmeyeceği, vekil edenince zararının boyutunun dosyada temin edilen ATK raporu ile öğrenildiği, eldeki davanın da 8 yıllık ceza zaman aşımı süresi dolmadan açılması karşısında, zaman aşımı süresinin de geçirilmediğinin gözetilmesi gerekirken, hatalı bir takım değerlendirmeler sonucunda yazılı biçim ve şekilde davanın reddine karar verilmesinin usul ve yasaya aykırı olduğuna yöneliktir.
 Dava, trafik kazası sonucunda meydana gelen yaralanmaya bağlı olarak açılmış kalıcı iş göremezlik zararının tazmini isteğine ilişkindir. İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dosya kapsamından 01/03/2006 tarihinde meydana gelen trafik kazasında, davacının yaralandığı, kendisine sigorta şirketi tarafından "makbuz ve ibraname" başlıklı belge uyarınca 01/06/2006 tarihinde 7.381,00-TL tazminat ödemesi yapıldığı, anlaşılmaktadır. Ne var ki ödemeye dayanak kılınan bu belgede, ödemenin hangi zarara ilişkin olduğu konusunda bir açıklık bulunmadığı gibi, söz konusu bu belgede "...ödenen tazminat nispetinde her türlü hukuk ve müddeiyattan rücu kabil olmamak üzere ibra ettiğimizi beyan ve tespit ederim" denildiğinden, bu ödemenin kısmi bir ödeme olduğu konusunda duraksamamak gerekir.

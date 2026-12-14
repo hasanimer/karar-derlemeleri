@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2020/285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577184600)
+
 İlk Derece Mahkemesince, "Asıl ve Islahla açılan davanın kabulü ile toplam 54.600-Tl nin 29.01.2015 tarihinden itibaren yasal faizi ile birlikte ... Sigorta A.Ş.'den alınıp davacıya verilmesine, Diğer davalılardan ... Sigorta A.Ş hakkında açılan davada sulh olduklarından hüküm verilmesine yer olmadığına, Davalı ... Sigorta A.Ş yönünden bu sigortanın düzenlediği ZMSS poliçesi işlerlik kazanmadığından reddine," karar verilmiştir. Bu karara karşı ... Sigorta vekili istinaf yasa yoluna başvurmuştur. Davalı ...
 Sigorta vekili istinaf başvuru dilekçesinde; müvekkili şirkette bulunan poliçenin karayolu yolcu taşımacılığı zorunlu koltuk ferdi kaza sigorta poliçesi olduğunu, poliçe kapsamında sakatlanma teminatı "meslekte kazanma gücü kaybı" oranına göre hesaplanan bir teminat çeşidi olmadığını, buna rağmen yerel mahkeme tarafından adli tıp kurumu tarafından verilen meslekte kazanma gücü kaybı olan %31,2 oran üzerinden koltuk poliçesinden ödeme yapılmasına karar verilmesinin hatalı olduğunu, genel şartlara göre değerlendirilme yapılması gerektiğini, davacının poliçe genel şartlarında belirtilen uzuv kayıplarına yönelik bilirkişi raporu yüksek mühendis, aktüerya hesap uzmanı sıfatına haiz bilirkişiden alındığını, bilirkişinin uzman doktor vasfı olmadığını, sakatlık arazlarının poliçe genel şartlarında belirtilen oranlara uygun olup olmadığı hususunda uzmanlığı bulunmadığını, konusunda uzman olmayan bilirkişiden rapor alınarak karar verildiğini kararın iptalinin gerektiğini, yerel mahkemenin kararının kaldırılmasına kararı verilmesini talep etmiştir. Dava, yaralamalı trafik kazasından kaynaklanan maddi tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu;
 HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
@@ -47,6 +49,8 @@ Davacı her ne kadar davalılardan avans faizi talebinde bulunmuş ise de davan�
 
 ## İstanbul BAM 40. HD 2020/101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577689000)
+
 1/6/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarına ilişkin hükümlerin, 6704 sayılı yasa ile KTK'da yapılan değişikliklerin yürürlüğe girdiği, 26/04/2016 tarihinden itibaren değil, Genel Şartların yürürlüğe girdiği tarihten itibaren uygulanacağına hükmetmiş bulunmaktadır. KTK'nın 90'ıncı maddesinde, tazminatın biçim ve kapsamının Türk Borçlar Kanunu'nun haksız fiillere ilişkin hükümleri doğrultusnda belirleneceği öngörülmüş iken, bu maddede 6704 sayılı yasa ile değişikliğe gidilerek tazminatların bu kanun ve bu kanuna göre hazırlanan Genel Şartlarda öngörülen usul ve esaslara tabi olduğu düzenlenmiştir. Bu madde hükmü esasen aynı zamanda zımni bir yürürlük hükmüdür. Zira, atıf yapılan Genel Şartlar işbu yasal düzenlemeden önce yürürlüğe girdiğine göre, madde hükmünün yürürlüğü, Genel Şartların yürürlük tarihine uzanacak şekilde, bir başka deyişle madde hükmü, geriye etkili hüküm doğuracak biçimde düzenlenmiş olmaktadır. Bu değerlendirmeler doğrultusunda somut olay ele alındığında;
 Kazaya sebebiyet veren araca ilişkin, Zorunlu Mali Sorumluluk Sigortası poliçesinin tanzim tarihi 29/07/2015 olup, bu tarih 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarından sonradır. Bu durumda davalının sorumluluğunun kapsamı davaya konu trafik kazasından önce yürürlüğe giren, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları’na ve özgürlük ölçütü sınıflandırması yönetmeliğine göre belirlenmesi gerekiren, Maluliyet Tespit İşlemleri Yönetmeliği esas alınarak, PMF yaşam tablosu doğrultusunda hazırlanmış olan rapor çerçevesinde karar verilmiş olması doğru değildir.Buna yönelik istinaf itirazları yerindedir.
 
@@ -55,6 +59,8 @@ O halde, tazminat hesabının 01/06/2016 tarihinde yürürlüğe giren Genel Şa
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun ESASTAN KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570012000)
 
 Hükme esas alınan Dokuz Eylül Üniversitesi Uygulama ve Araştırma Hastanesinin 20/01/2017 tarihli sağlık kurulu raporunda, davacının kaza nedeniyle Meslekte Kazanma Gücü Kaybına göre fonksiyon kaybı oranının %24 olduğunun belirtildiği, hesap bilirkişisi tarafından tazminat hesabının PMF 1931 Yaşam Tablosu ve prograsif rant esası uygulanmak suretiyle yapıldığı, tahkim sürecinde kusur raporu alınmadığı, kaza tespit tutanağındaki kusur tespiti ile yetinilerek kazanın meydana gelmesinde ... plakalı araç sürücüsü %100 (tam kusurlu) olduğu kabul olunarak yapılan hesaplamaya göre karar verildiği anlaşılmaktadır. Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Yeni Genel Şartları 01/06/2015 tarihinde yürürlüğe girmiştir. Yeni genel şartların C.11. maddesine göre; yeni genel şartlar, yürürlük tarihi olan 01/06/2015 tarihinden sonra akdedilmiş sözleşmelere uygulanacaktır. Maluliyete ilişkin alınacak raporların olay tarihlerine göre;
 11.10.2008 tarihinden önce Sosyal Sigortalar Sağlık İşlemleri Tüzüğü, 11.10.2008 ila 31.08.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 ile 31.05.2015 tarihleri arasında Maluliyet Tespiti İşlemleri Yönetmeliği, 01.06.2015 tarihinden sonra ise Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir. Somut uyuşmazlıkta, kaza tarihi 17/06/2016 ve ZMSS poliçesi düzenlenme tarihinin 27/01/2016 tarihi olduğuna göre, tazminat hesabında bu tarihte yürürlükte olan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca değerlendirme yapılması gerekmektedir ( Aynı doğrultuda Yargıtay 17. Hukuk Dairesinin 08/05/2018 tarih, 2017/4323 E. ve 2018/4743 K. sayılı kararı, Yargıtay Hukuk Genel Kurulu'nun 2017/17-1315 E. 2017/1239 K. sayılı kararı).
@@ -66,6 +72,8 @@ Buna göre davacının maluliyetinin belirlenmesi için Özürlülük Ölçütü
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/26 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564233600)
 
 Dava, trafik kazası nedeniyle sürekli ve geçici tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355.
 
@@ -84,12 +92,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin isti
 
 ## İstanbul BAM 8. HD 2019/4181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553475500)
+
 Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle, davaya konu kazanın 16/04/2016 tarihinde meydana geldiği anlaşıldığından,14/05/2015 tarihli 29355 sayılı Resmi Gazete'de yayınlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları 01/06/2015 tarihi itibariyle yürürlüğe girmiş bulunduğundan, bu durumda kaza tarihinin 01/06/2015 tarihinden sonra olması dikkate alındığında, görülmekte olan davada; 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları gözetilerek;
 Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince, TRH 2010 Yaşam Tablosu baz alınarak yapılan hesaplamaya ilişkin 26/12/2017 günlü bilirkişi raporunun hükme esas alınmasında usul ve yasaya aykırı bir yön bulunmamasına, hükme esas alınan aktüer bilirkişi raporunun düzenlenme tarihi gözetildiğinde Ocak 2018 tarihinde asgari ücretteki artışın yapılan hesaplamada gözetilemeyeceğinin de açık olmasına göre davacı vekilinin yerinde olmayan tüm istinaf itirazlarının HMK.m.353/1-b/1 hükmü uyarınca esastan reddi gerektiği sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir.
 
 HÜKÜM: Gerekçe uyarınca;1-Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 05/01/2018 gün ve 2017/İ.5529-2018/İHK.107 sayılı kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun yukarıda gösterilen nedenlerle HMK.353/1-b/1 madde gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2019/4067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564550000)
 
 Davacı vekili başvuru dilekçesinde özetle; 04/01/2012 tarihinde meydana gelen ve davalı ... şirketine trafik sigortalı ... plakalı araç ile ... plakalı aracların karıştığı kazada ... plakalı araç içinde yolcu konumunda bulunan ...'ün yaralı olarak hastaneye kaldırıldığı ve kazadan 4 ay 12 gün sonra vefat ettiği, sigorta şirketine, bakıcı gideri, sürekli iş göremezlik, destekten yoksun kalma ve cenaze ve defin gideri taleplerinin karşılanması için başvuruda bulunmalarına rağmen taleplerinin karşılanmadığı, sonuç olarak; fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL iş göremezlik, 100,00 TL bakıcı gideri, müteveffa ...'ün eş ... için 40.000,00 TL, oğlu ... için 100,00 TL destekten yoksun kalma, 3.500,00 TL cenaze ve defin gideerleri olmak üzere toplam 43.900,00 TL tazminatın temerrüt tarihinden itibaren avans faizi ile birlikte ödenmesini talep etmiştir.
 
@@ -107,6 +119,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere : A-Davalı vekilinin dava
 
 ## İstanbul BAM 8. HD 2019/3969 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544863600)
+
 Taraflar arasında 30/10/2016 günlü trafik kazasına neden olan ... plaka sayılı aracın, davalı ... nezdinde trafik sigortalı olduğu, kaza sonucunda hayatını kaybeden destek ...'ın söz konusu araçta yolcu olarak bulunduğu ve kazanın meydana gelmesinde dava dışı sigortalı araç sürücüsünün tam kusurlu olduğu konularında bir uyuşmazlık bulunmamaktadır.
 Sigorta Tahkim Komisyonunca PMF Yaşam Tablosu esas alınarak progresif rant hesabına göre gelirin %10 arttırım %10 iskontoya tabi tutularak teknik faiz 0 uygulanmak suretiyle yapılan hesap bilirkişi raporu esas alınarak karar verilmiş ve destek zararının hesaplamasında ölenin asgari ücretin 2 katı gelire sahip olduğu varsayımından hareket edilmiştir.Dosyadaki bilgi ve belgelerle davaya konu kazanın 30/10/2016 tarihinde meydana geldiği ve davalı ... şirketinin sorumluluğunun dayanağını oluşturan poliçenin düzenlenme tarihinin de 30/11/2015 olduğu anlaşılmaktadır.14/05/2015 tarihli 29355 sayılı Resmi Gazetede yayınlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları 01/06/2015 tarihi itibarıyla yürürlüğe girmiş bulunmaktadır.Destekten yoksun kalma teminatı ilgili genel şartların A.5/ç maddesinde düzenlenmiş yine genel şartlara ek olarak çıkarılan cetvel Ek:2'de destekten yoksun kalma tazminatı hesaplamasının ne şekilde yapılacağı, belirtilmiştir.
 Ek:2 cetvelin 3.maddesinde 01/06/2015 tarihinden sonra meydana gelecek trafik kazalarında TRH-2010 tablosunun dikkate alınacağı belirtilmiş, yine diğer maddelerde de, destekten yoksun kalma tazminatının ne şekilde hesaplanacağı ve Ek 2. cetvelin 5.maddesinde de hesaplamada kullanılacak gelirin de nasıl belirleneceği ifade edilmiştir.
@@ -118,6 +132,8 @@ HÜKÜM: Gerekçe uyarınca;1- Davalı .... vekili tarafından yapılan istinaf 
 
 ## İstanbul BAM 8. HD 2019/3740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535903600)
+
 Ayrıca genel şartlar A:5/c maddesinde, sürekli sakatlık tazminatına ilişkin sakatlık oranının belirlenmesinde, Sakatlık Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporlarına İlişkin Mevzuat doğrultusunda hazırlanacak sağlık kurulu raporu dikkate alınacağı belirtilmiştir.Bu durumda, kazaya karışan ve davalı ... şirketi nezdinde sigortalı bulunan ... plaka sayılı karşı aracın ZMM sigortacısına yöneltilerek sürekli iş göremezlik zararının giderilmesi talebiyle açılan böyle bir davada, 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca değerlendirme yapılıp, sürekli maluliyetin varlığı ve oranının (sakatlığın) Sakatlık Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporlarına İlişkin Mevzuat doğrultusunda hazırlanacak sağlık kurulu raporu ile belirlenmesi, ondan sonra zararın ve tazminatın miktarının buna göre belirlenmesi gerekmektedir.
 Dosya kapsamından, davacının maluliyetine ilişkin olarak hükme esas alınan ve Hacettepe Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlendiği anlaşılan 15/08/2017 tarihli raporun kaza tarihinde yürürlükte olmayan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre hazırlanmış olduğu, dolayısıyla raporun geçersiz rapor niteliğinde olduğu anlaşılmaktadır. Yukarıda açıklanan şekilde, usulüne uygun bir biçimde düzenlenmiş maluliyete (sakatlık) ilişkin rapor alınmadan uyuşmazlık hakkında karar verilmiş olması hali, HMK.m.353/1-a/6 hükmündeki hali oluşturacağından, ...Sigorta A.Ş. vekilinin istinaf başvurusunun açıklanan nedenle kabulü ile, Sigorta Tahkim Komisyonunca verilen kararın kaldırılması ve tarafların iddia ve savunmaları doğrultusunda yeniden yargılama yapılarak bir karar verilmek üzere dosyanın tahkim komisyonuna gönderilmesi gerektiği; kaldırma gönderme gerekçesi gözetildiğinde, davalı ... şirketinin diğer istinaf itirazlarının bu aşamada değerlendirilmesine yer olmadığı sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir.
 
@@ -126,6 +142,8 @@ Dosya kapsamından, davacının maluliyetine ilişkin olarak hükme esas alınan
 Davalı ... şirketi vekilinin istinaf başvurusunun yukarıda açıklanan nedenle KABULÜ ile, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 07/09/2017 gün ve 2017/İ.2984-2017/İHK.3161sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA;
 
 ## İstanbul BAM 9. HD 2019/3591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540784400)
 
 Dava ölümlü trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -139,6 +157,8 @@ Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Yeni G
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davacılar vekilinin ve davalı ...vekilinin istinaf başvurusunun KABULÜNE, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2019/3585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539540300)
 
 01/06/2015 yürürlük tarihli Zorunlu Trafik Sigortası Genel Şartları dikkate alınmadan verilen kararın hukuka aykırı olduğunu, TRH 2010 Yaşam Tablosu ve %1,8 Teknik Faiz oranı esas alınarak tazminat hesabı yapılması gerekirken, PMF Tablosu esas alınarak hesaplama yapıldığı, 01/06/2015 yürürlük ve 04/05/2015 tarihli Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları gereği maluliyet oranı Özürlülük Ölçütüne göre belirlenmesi gerektiği, vekalet ücreti hakkında, Sigortacılık Kanunu 30.maddesi ve Yargıtay tarafından mevcut kanuni düzenlemenin nasıl yorumlanması gerektiği açıklanmış olmasına rağmen Sigorta Tahkim Komisyonu hakemleri tarafından hukuki güvenlik ilkesini zedeleyen birbiri ile çelişki kararlar verilmesinin usul ve hukuka aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur.
 Dava trafik kazasından kaynaklanan iş göremezlik tazminatı istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İtiraz Hakem Heyeti tarafından verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından, 06/06/2016 tarihinde sigorta şirketine ZMSS sigorta poliçesi ile sigortalı ... plakalı aracın kusuru ile meydana gelen trafik kazası sonucu araçta yolcu olarak bulunan davacının yaralandığı ve bu yaralanma nedeniyle kalıcı iş göremezlik tazminatı talep edildiği anlaşılmaktadır. Davalı vekilinin maluliyet raporu yönünden istinaf sebebinin incelenmesinde; Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının tespiti açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir.

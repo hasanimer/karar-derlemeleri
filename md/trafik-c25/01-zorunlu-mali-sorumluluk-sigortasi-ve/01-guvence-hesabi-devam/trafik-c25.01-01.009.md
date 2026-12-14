@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2022/384 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749334000)
+
 İlk Derece Mahkemesince; "Davanın kabulüne, 100.000,00TL tazminatın dava tarihinden 86.323,00TL ıslah edilen tazminatın ise ıslah tarihi olan 01/03/2019 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine," karar verilmiştir.Bu karara karşı, davacı vekili ile davalı vekili istinaf kanun yoluna başvurmuşlardır.Davacı vekili istinaf başvuru dilekçesinde özetle; müvekkili lehine toplamda 186.323,00 TL tazminata hükmedildiğini, vekalet ücretinin bu miktar üzerinden hesaplanması gerekirken, sehven 100.000,00 TL üzerinden hesaplandığını, kararın bu yönden usul ve yasaya aykırı olduğunu belirtmiştir.
 
 …
@@ -45,6 +47,8 @@ Güvence Hesabı, Yönetmeliğinin 16.maddesi uyarınca yapılan ödemeler neden
 
 ## İstanbul BAM 9. HD 2022/266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734974900)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -60,6 +64,8 @@ O halde, Mahkemece yapılması gereken, davalıya iddiasını ispat bakımından
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2022/258 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725530700)
 
 Dava, trafik kazasında meydana gelen yaralanmadan kaynaklı maddi tazminat istemine ilişkindir.
 
@@ -77,12 +83,16 @@ Adana 2. Asliye Ticaret Mahkemesinin ../../..... tarih ve 2019/... Esas, 2020/..
 
 ## İstanbul BAM 8. HD 2022/97 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726689000)
+
 Davacıların murisinin kullanmakta olduğu motosikletle koyun sürüsüne çarpması nedeniyle meydana gelen kazada vefat ettiği, müvekkili güvence hesabına koyun sürüsü/ çoban sebebiyle sorumluluk yüklenemeyeceği, dava konusu yapılan hayvanlarla ilgili herhangi bir sigorta türü bulunmadığından Güvence Hesabına herhangi bir sorumluluk izafe edilemeyeceği, davanın reddi gerekirken koyun sürüsü çobanına atfedilen %75 kusur sebebiyle müvekkilinin tazminattan sorumlu tutulacak şekilde hüküm kurulmasının hatalı olduğu, hususlarına ilişkindir. İstinaf edenlerin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazasına bağlı ölüm nedeniyle destekten yoksun kalma maddi tazminatı istemine ilişkindir. 25/05/2015 tarihinde davacıların desteği ...'ün sevk ve idaresindeki motosikletiyle, ...'ün idaresindeki koyun sürüsüne çarpması sonucu hayatını kaybettiği, davacıların Güvence Hesabı aleyhine destekten yoksun kalma tazminatı istemiyle bu davayı açtıkları anlaşılmıştır. Tarafların iddia ve beyanları ile tüm dosya içeriğinin, istinaf nedenleri göz önünde bulundurularak incelenmesi ve değerlendirilmesi neticesinde;
 Dosyadaki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırılık olmamasına, uzman bilirkişi raporundaki belirlemelerin ve hesap yönteminin oluşa, yerleşmiş uygulamalara uygun denetime elverişli gerekçeler içermesi nedeniyle hükme esas alınmasında bir isabetsizlik bulunmamasına, somut olayın özelliklerinin gözetilmesi suretiyle ilk derece mahkemesince sonuca ulaşılmasına ve verilen kararda da usul ve yasaya aykırılık bulunmamasına göre, tarafların avukatlarının istinaf başvurularının HMK'nın 353/1-b/1 maddesi gereğince ayrı ayrı esastan reddine karar verilmesi gerektiği sonucuna varılarak aşağıda ki karar verilmiştir.
 
 H Ü K Ü M/ Gerekçe uyarınca, 1-)Usul ve yasaya uygun, başlıkta yazılı ilk derece mahkemesinin kararına yönelik davacılar vekili ile davalı vekilinin istinaf başvurularının HMK'nın 353/1-b/1. maddesi hükmü uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/2211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718374500)
 
 Sigorta A.Ş'ye yapılan başvurunun reddedilmesi nedeniyle ...na başvuruda bulunulduğunu ve davalı ...ndan da talep yerinde bulunarak diğer bir ifade ile ZMM sigortacısı yerine geçerek ve sorumluluğu üstlenerek yetersizde olsa tazminat ödemesi yaptığı halde güvence hesabının oluşan zarardan sorumlu olmadığı sonucuna varılarak davanın pasif husumet yokluğundan reddine karar verilmiş olmasının usul ve yasaya aykırı olduğu bu nedenle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir. İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava trafik kazasından kaynaklanan maddi tazminat isteğine ilişkindir. 2918 sayılı Karayolları Trafik Kanununun 85. maddesinde, motorlu aracın işletilmesinden doğan zararlardan işletenin sorumlu olduğu belirtilmiş olup, işletenin kim olduğu üçüncü maddede açıklanmış ve 91. maddesinde de işletenin sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmasının zorunlu olduğu bildirilmiştir.
 Aynı yasanın 104. maddesinde ise ''Motorlu araçlarla ilgili mesleki faaliyette bulunan teşebbüslerin sahibi, gözetim, onarım, bakım, alım satım, araçta değişiklik yapılması amacıyla veya benzeri bir amaçla kendisine bırakılan bir motorlu aracın neden olduğu zararlardan dolayı işleten gibi sorumlu tutulur. Aracın işleteni ve araç için zorunlu mali sorumluluk sigortası yapan sigortacısı bu zararlardan sorumlu değildir.'' şeklinde düzenleme mevcuttur. Aynı maddenin alt bentlerinde de bu durumda gerçek işletenin ve araç içi zorunlu mali mesuliyet sigortası yapan sigortacının bu zarardan sorumlu olmadıkları, teşebbüs sahiplerini kendilerine bırakılan motorlu araçların tümü için ZMSS yaptırmaya mecbur oldukları hüküm altına alınmıştır. Keza Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigortası Genel Şartlarında da ''motorlu araçlarla ilgili mesleki faaliyette bulunan teşebbüslere gözetim, onarım, bakım, alım-satım, araçta değişiklik yapılması amacı ile veya benzeri bir amaçla bırakılan aracın sebep olacağı zararlara ilişkin her türlü taleplerin'' teminat dışında kalacağı belirtilmiştir.
@@ -123,6 +133,8 @@ Davacının istinaf başvurusunun ESASTAN REDDİNE; alınması gereken harç yet
 
 ## Kayseri BAM 3. HD 2021/1707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717005700)
+
 Somut olayda; davacı...’nun destek alacağı üniversite öğrencisi olması nedeniyle 25 yaşına kadar hesaplanmıştır. Dosyadaki bilgi ve belgelerden davacı...’nun desteğin ölüm tarihinde Kayseri Üniversitesi Sosyal Bilimler Meslek Yüksekokulu ... bölümü öğrencisi olduğu anlaşılmakla; davacı...’nun üniversite öğrencisi olması nedeniyle 25 yaşına kadar destekten yoksun kalma tazminatının hesaplanarak, hüküm altına alınması isabetli olup, davalı vekilinin davacı...’nun olay tarihinde 18 yaşından büyük olması nedeniyle destekten yoksun kalma tazminatı alamayacağı yönündeki istinafının yerinde olmadığı görülmüştür.ZMMS’nin trafik kazasından sorumluluğu poliçe sorumluluğu ile sınırlıdır. ZMMS’ i olmayan tescilli araçların sebep olduğu trafik kazalarından doğan zararların tazmini için 5684 sayılı Sigortacılık Kanunu'nun 14/2-b maddesi ve Güvence Hesabı Yönetmeliği'nin 9/1-b maddesi gereğince Güvence Hesabına başvurulabilecektir. Dava öncesi tazminatın ödenmesi için Güvence hesabına başvurulması halinde Güvence Hesabı tarafından sekiz iş günü içerisinde ödeme yapılmadığında, Güvence Hesabı temerrüte uğramış sayılacak, alacağa sekiz iş günü geçtikten sonra faiz işletilecektir.
 
 …
@@ -132,6 +144,8 @@ Somut olayda; davacı...’nun destek alacağı üniversite öğrencisi olması 
 …
 
 ## İstanbul BAM 9. HD 2021/1675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696496000)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -185,6 +199,8 @@ KTK'nun 108/2-3 maddesinde Güvence Hesabı'nın ödeme yaptıktan sonra kazaya 
 Bu durumda, kaza esnasında aracı muris ...'ün kullandığı ve kazanın meydana gelmesinde tam kusurlu bulunduğu uyuşmazlık konusu olmadığına, davalılar kaza tarihinde zorunlu mali mesuliyet sigortası bulunmayan aracı kullanan ve kazanın meydana gelmesinde tam kusurlu olan sürücünün mirasçıları olarak, ödenen bedeli davacıya rücuen ödemek zorunda oldukları, iadeye konu tazminatı alan "zarar gören kişi" aynı zamanda rücu borçlusu da olmasına göre Güvence Hesabı'nın sürücünün mirasçılarına KTK'nun 108/3 maddesi ile Yönetmeliğin 16/c maddesi gereğince rücu edebileceğinin kabulüyle mahkemece verilen kararda bu yönden bir isabetsizlik bulunmamakla, davalılar vekilinin buna yönelik itirazının yerinde olmadığı görülmüştür. (Bkz. Yargıtay 11. Hukuk Dairesi 2013/6233 ESAS, 2013/14679 KARAR sayılı ilamı)
 
 ## İstanbul BAM 8. HD 2021/660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648127700)
 
 Somut olaya dönüldüğünde; esasen davacının, davalı sigorta şirketine ilk defa olaya ilişkin olarak görülen ceza yargılamasına konu kararın 20/06/2012 tarihinde kesinleşmesiyle, yani zarar sorumlusunun öğrenildiği tarihten itibaren henüz iki yıllık zamanaşımı süresi geçirilmeden 14/08/2013 tarihinde başvurulduğu, bu başvurunun 12/08/2013 günlü cevabi yazıdan da anlaşılacağı üzere belge eksikliği neden gösterilerek karşılanmadığı, davacının 12/08/2013 günlü cevap ile kendisine bildirilen eksik evrakları ikmal ederek 21/02/2014 tarihinde ikinci kez başvuruda bulunduğu ve davacı tarafından ibraz edilen belgeler doğrultusunda davalı sigorta şirketince ekspertiz incelemesi yaptırıldığı, bu inceleme sonucunda %3 maluliyet oranı üzerinden düzenlenen 02/02/2015 ekspertiz raporunda davacının 3.391,66-TL iş gücü kaybı zararının olduğunun belirlendiği ve bu belirleme doğrultusunda da davacıya 26/05/2015 tarihinde Güvence Hesabı tarafından davalı sigorta şirketinin yönlendirmesi ile ödemede bulunulduğu dosya kapsamından anlaşılmaktadır.
 Davalı sigorta şirketi tarafından kendisi tarafından temin edilen 02/02/2015 günlü ekspertiz raporu doğrultusunda ödeme yapıldığına göre, davacı tarafa borçlu olduğunu kabul ettiği dolayısı ile de zamanaşımının ikinci kez başvuruda bulunulduğu tarihte veya en geç ekspertiz raporunun düzenlendiği 02/02/2015 tarihinde kesildiği kabul edilmelidir.TBK'nun 156. Madde hükmüne göre de kesilmiş olan zamanaşımı yeniden işlemeye başlayacağından ve zamanaşımının kesildiği tarihten davanın açıldığı tarihe kadar yeniden başlayan 2 yıllık kısa zamanaşımı süresinin dava tarihi itibariyle dolmadığı konusunda herhangi bir duraksama bulunmadığı gibi Karayolları Trafik Kanunun 111.maddesinde düzenlenen 2 yıllık hak düşürücü süresinin de geçirilmediği anlaşıldığından, davalı sigorta şirketi vekilinin bu yönü amaçlayan istinaf başvurusunun yerinde olmadığı, reddi gerektiği sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir. (HMK.m.353/1-b/1)

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2023/1388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964784300)
+
 Hastanesinde yapılan humerus, radius, ve klavikula krıklarının redüksiyon ve fiksasyon operasyonları karşılığında ödendiği ileri sürülen 12.500 TL ile ilaç reçete katkı payı 1.000 TL'nin kadri maruf olduğu buna göre Sosyal Güvenlik Kurumu (SGK) tarafından ödenmeyen tedavi giderleri toplamının 13.500 TL olarak hesaplandığı, böylece davacının trafik kazasından kaynaklanan bedensel zararının, Kanuna ve Yargıtay'ın süreklilik gösterilen kararlarına uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişi raporlarını hükme esas alınarak nihai karar verilmesinin yerinde olduğu sonucuna ulaşılmıştır. Davalılardan ... Sigorta AŞ, kazaya karışan davalı ...'a ait, davalı ... Limited Şirketi tarafından bilet kesilerek işletilen ... plakalı otobüsün Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası poliçesini; davalı ... Sigorta AŞ ise kazaya karışan otobüsün Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesini; dava dışı ... Sigorta Şirketi ise Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası poliçesini düzenlemiştir.
 26/4/2016 gün ve 29695 sayılı Resmi Gazete yayımlanarak yürürlüğe giren 6704 sayılı 65 Yaşını Doldurmuş Muhtaç, Güçsüz ve Kimsesiz Türk Vatandaşlarına Aylık Bağlanması Hakkında Kanun ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un 17'nci maddesiyle, Zorunlu Karayolu Taşımacılık Malî Sorumluluk Sigortasının düzenlendiği 4925 sayılı Karayolu Taşımacılık Kanununun 18'inci maddesi yürürlükten kaldırılmış ise de, eldeki davaya konu trafik kazası anılan yasal düzenleme yürürlüğe girmeden önce 11/4/2016 günü meydana gelmiştir.4925 sayılı Karayolu Taşıma Kanununun 19/son ve Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası Genel Şartlarının B.8'inci maddeleri hükümlerine göre, meydana gelen zarar öncelikle taşımacının sorumluluk sigortasından karşılanır.
 
@@ -33,6 +35,8 @@ Başka bir anlatımla, yolcunun uğradığı bedeni zararlar, taşımayı yapan 
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı ... vekili ile davalılar ... mirasçıların ..., ... ve ... vekili ve davalı ... Limited Şirketi vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi gereğince ayrı ayrı esastan reddine …
 
 ## Kayseri BAM 3. HD 2023/1219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908892200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama sonucunda; davanın kısmen kabulü kısmen reddi ile, 123.149,37 TL kalıcı iş göremezlik ile, 3.069,60 TL bakıcı gideri olmak üzere toplam 126.218,97 TL'nin temerrüt tarihi olan 27/03/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacılara velayeten verilmesine, fazlaya ilişkin talebin reddine dair karar verildiği görülmüştür.
 
@@ -46,6 +50,8 @@ Raporlar arasında çelişki olduğu takdirde çelişkinin mahkemece Karayollar�
 
 ## İstanbul BAM 40. HD 2023/1195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937090400)
+
 İlk derece mahkemesince yeniden yapılan yargılama sonucunda; davacıların maddi tazminat taleplerinin reddine, davacıların manevi tazminat talepleri yönünden; ... için 10.000 TL, ... icin 4.000 TL, ... için 4.000 TL, ... için 4.000 TL ve ... için 4.000 TL manevi tazminatın 13/05/2017 tarihinden itibaren yasal faiziyle davalılar ... ve ...'den alınarak davacılara verilmesine, fazla istemin reddine karar verilmiştir.
 Karara karşı davacılar vekili; ...’ın 30 yıldır evli olduğu eşi ...’ı kaybetmesi sonucu duyduğu acı ve elemin manevi tazminat olarak karşılığı 10.000 TL takdir edildiğini, 30 yıllık hayat arkadaşlığının karşılığı hiçbir şekilde para ile ölçülemeyeceği gibi, manevi tazminat boyutu açısından tutarın belirtilen meblağ olmasının da kabul edilemeyeceğini, kaza günü annesinin yanında olan ve bir çocuğun hayatta yaşayabileceği en kötü anı yaşayarak annesinin vefatını görmüş olan ...’ın çekmekte olduğu ızdırap ve duyduğu acının manevi tazminat tutarının 4.000 TL olamayacağını, bilirkişi tarafından yapılan destekten yoksun kalma tazminatı hesabının hatalı olduğunu, raporda açık çelişki olduğunu, destek hesaplanmasında eşlerin birbirine destekliği 1/2, ancak raporda %45'lik bir orandan bahsedilip müvekkilin destek payı %5 eksik hesaplandığını belirterek ... için 40.000 TL, ..., ..., ..., ve ... için 10.000 TL, destekten yoksun kalma tazminatına ilişkin hesaplamanın Yargıtayın yerleşik içtihadı uyarınca 1/Kn katsayısına göre her yıl %10 oranında artırılmak ve iskonto edilmek suretiyle belirlenerek buna göre tazminata hükmedilmesini talep etmiştir.
 Dava, trafik kazasından maddi ve manevi tazminatına istemine ilişkindir. HMK'nin 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonunda;
@@ -56,6 +62,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacılar vekilinin isti
 
 ## İstanbul BAM 8. HD 2023/637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885910200)
+
 İlk derece mahkemesince yapılan yargılama sonunda; "tüm dosya kapsamının ve mahkememizce de benimsenen 07/08/2018 tarihli bilirkişi raporunun birlikte değerlendirilmesinde; ... plaka numaralı otomobilin dava dışı sürücüsü ...’un hatalı sevk ve idaresinin, birinci derecede ve takdiren % 60 oranında etkili olduğu, ... plaka numaralı motosikletin dava dışı sürücüsü ...’un hatalı sevk ve idaresinin, ikinci derecede ve takdiren %40 oranında etkili bulunduğu, davacı yakını motosiklet yolcusu ...'ün etkili hatalı bir davranışının sabit görülmediği, davacının talep edebileceği destekten yoksun kalma tazminatı tutarının 25,709,32 TL, temerrüt tarihinin 25/01/2017 ve davalının KTK 93.maddesi gereği talep edilen tazminat miktarının limit dahilinde olduğu anlaşılmış olmakla, davacının davasının kabulü ile, 25.709,32 TL destekten yoksun kalma tazminatının 25/01/2017 tarihinden itibarden değişebilir oranlarda işleyecek yasal faizi ile birlikte davalıdan alınıp davacıya verilmesine karar verilmesi gerekmiştir." gerekçesi ile; Davanın kabulü ile;
 25.709,32 TL destekten yoksun kalma tazminatının 25/01/2017 tarihinden itibarden değişebilir oranlarda işleyecek yasal faizi ile birlikte davalıdan alınıp davacılara verilmesine karar verilmiş, verilen karar davalı vekili tarafından süresinde istinaf edilmiştir. Davalı vekilinin istinaf sebepleri; davaya konu trafik kazasında, kask ve koruyu elbise giymeden seyahat eden müteveffanın, araç sürücüsünün alkollü olduğunu bilerek bu araçta seyahat etmesi, ortaya çıkabilecek zararı öngördüğü ve buna rağmen ehil olmayan kişinin kontrolündeki araçta seyahat etmesi anlamına geldiğinden hesaplanacak tazminattan müterafik kusur indirimi yapılması gerekken yapılmamasının hatalı olduğu, kaza sebebiyle alınan kusur bilirkişi raporlarında taraflara isnat edilen kusur oranları arasında çelişki bulunmasına rağmen raporlar arasında bu çelişki giderilmeden hüküm kurulmasının hatalı olduğu, müteveffa, motosiklette ekonomik bir karşılığı olmaksızın yolcu olarak bulunduğundan hatır taşıması indirimi yapılması gerektiği, mahkeme tarafından temerrüt tarihinin hatalı olarak hesaplandığı, hususlarına ilişkindir.
 
@@ -65,9 +73,13 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Karar başlığında bilgileri yaz
 
 ## İstanbul BAM 8. HD 2023/402 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874940300)
+
 GEREĞİ DÜŞÜNÜLDÜ: Sigortalı araç sürücüsünün sebep olduğu ölümlü trafik kazası neticesinde, hak sahibine fazladan ödenen destekten yoksun kalma maddi tazminatının sebepsiz zenginleşme hükümleri kapsamında tahsili için başlatılan icra takibine itirazın iptali istemli davada, ilk derece mahkemesince verilen karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. Dosyada yapılan incelemede; davacı vekilinin istinaf başvuru dilekçesinin, davalı ...'e tebliğ edilmediği, iddia ve savunma hakkına ilişkin bulunması nedeniyle istinaf başvuru dilekçesinin davalıya usulüne uygun tebliğinin sağlanması gerektiği, anlaşılmıştır. Hal böyle olunca, davacı vekilinin istinaf başvuru dilekçesinin, davalıya tebliğine ilişkin varsa tebligat bilgi ve belgelerinin dosyaya eklenmesi, adı geçene istinaf başvuru dilekçesinin tebliğ edildiğine ilişkin bilgi ve belge yok ise, istinaf başvuru dilekçesinin usulüne uygun tebliğinin sağlanması, sonucunun beklenmesi ve daha sonra istinaf incelemesi yapılmak üzere dosyanın dairemize gönderilmesi için dava dosyasının mahkemesine geri çevrilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
 ## İstanbul BAM 40. HD 2023/388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885255200)
 
 İlk Derece Mahkemesince 22/10/2019 tarihli kararıyla; "1-Davacı ... yönünden 34.095,06 TL, Davacı ... yönünden 841,01 TL, Davacı ... yönünden 1.732,13 TL destekten yoksun kalma tazminatı olmak üzere toplam 36.668,20 TL tazminatın davalı ...'ndan 30/05/2016 tarihinden, diğer davalılardan ... ve ...'dan 23/02/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen alınarak bu davacılara verilmesine, 2-Davacı ... yönünden talep edilen fazlaya dair destekten yoksun kalma talebinin reddine, 3-Davacıların manevi tazminat taleplerinin kısmen kabulü ile davacı ... yönünden 5.000,00 TL, diğer davalılar ..., ..., ..., ..., ... ve ... yönünden 2.000,00 er TL olmak üzere toplam 17.000,00 TL manevi tazminatın 23/02/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ...'dan müştereken ve müteselsilen tahsili ile bu davacılara ödenmesine, 4-Fazlaya dair manevi tazminat taleplerinin reddine, 5-Davanın davalı İBB yönünden reddine, 6-Davacı tarafın defin giderine ilişkin taleplerinin reddine," karar verilmiştir.
 
@@ -82,6 +94,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin ist
 
 ## İstanbul BAM 40. HD 2023/360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883428000)
+
 Sigorta AŞ'ye ZMSS poliçesiyle sigortalı ... plakalı otomobil sürücüsü dava dışı ...'ın seyir halinde iken aracın sol arka tekerinin hasar görmesinin ardından direksiyon hakimiyetini kaybetmesi nedeniyle oluşan kazada KTK'nin 30/1-a maddesini ihlal ettiği belirtilmiş; olaydan dolayı kusurunun bulunmadığı, davalıya sigortalı araç sürücüsünün ise şeride tecavüz etme kuralını ihlal ettiği bildirilmiş; bilirkişiler tarafından düzenlenen raporda ise, yolcuların can güvenliğini gözetme konusunda ihmalkar davranan, yüksek hız etkisi ve fazla yolcu ağırlığının oluşturduğu baskı altındaki seyri sırasında arka sol lastiğin patlaması sonucu 24 metre fren izi yaptıktan sonra araç hakimiyetini tamamen yitirerek yolun sağ tarafındaki tarlaya savrulan ve kaya parçasına çarpmak suretiyle durduğu anlaşılan araç sürücüsü dava dışı ...'ın asli derecede kusurlu olduğu, araç içinde yolcu olarak bulunan ve olayı önleme olanağı bulunmayan davalı ...'e ise kusur yüklenemeyeceği belirtilmiştir.
 Bilirkişiler tarafından düzenlenen raporda; dava dışı sürücünün davranışları ve kazanın oluş biçimi irdelenerek, olayın meydana gelmesine neden olan kusur oranının; yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde; dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığı anlaşılmış; aktüerya uzmanı bilirkişi raporunda, davacının sürekli sakatlığından kaynaklanan zararının PMF 1930 yaşam tablosunda öngörülen olası yaşam süresi ile öğretmen olarak görev yaptığı anlaşılan davacının çalıştığı kurum tarafından onaylanmış bordrolarında yer alan maaş bilgilerine göre gelirin her yıl için % 10 artırılıp, % 10 iskonto edilmesi esasına dayalı olan progressive rant hesap yöntemine göre Kanuna ve Yargıtay'ın süreklilik gösterilen kararlarına uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279 uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişiler kurulu raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı kabul edilmiştir.
 
@@ -94,6 +108,8 @@ Bu nedenle; işgücü kaybı tazminatı hesabında, yeni ZMSS Genel Şartları e
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2 nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2023/356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873518900)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
@@ -109,6 +125,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacılar vekilinin yukar
 
 ## İzmir BAM 11. HD 2023/192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858404500)
+
 Ne var ki, KTK'nun 96. maddesindeki hükme göre, garameten ödeme ilkesi; bir rizikonun gerçekleşmesi ile zarar görenlerin birden fazla olması ve tazminat alacaklarının da sigorta sözleşmesinde öngörülen sigorta bedelinden fazla olduğu hallerde, zarar görenlerden her birinin sigortacıya karşı yöneltebileceği tazminat miktarı isteminden, sigorta bedelinin tazminat alacaklıları toplamına olan oranına göre indirim yapılmasını ifade etmektedir. Burada amaç, zarar görenlerin birden fazla olması halinde, sigortacının poliçede gösterilen limitle sorumlu olacağı da dikkate alınarak, zarar görenler arasında eşitliği sağlayıcı ve poliçe limitini de aşmayacak şekilde eşit paylaştırmanın sağlanmasıdır.
 
 Somut olayda; davalı ... tarafından düzenlenen zorunlu mali sorumluluk sigorta poliçesine göre kaza tarihi itibariyle ölüm halinde kişi başına teminat limitinin 330.000,00 TL olduğu anlaşılmaktadır. Davaya konu kazada ölen davacı desteği ...'ın hak sahibi olan anne ve babasının talep edebileceği tazminatlardan, davalı sigortacının bu limitle sınırlı olarak sorumlu olacağı açıktır.Mahkemece hükme esas alınan ek bilirkişi raporunda, desteğin hak sahibi olabilecek anne ve babasının alacakları paylar gözetilmeden davacı eş için destekten yoksun kalma tazminat alacağının 309.601,43 TL olduğu, davalı tarafça davacıya önceden ödenen ve güncelleştirilen 59.413,77 TL'nin mahsubu sonrasında davacı eşin bakiye destekten yoksun kalma tazminat alacağının 250.187,66 TL olacağı belirtilmiş, dava dışı destek alacaklılarının destek tazminat miktarları hesaplanmamış, desteğin annesi ve babası tarafından açıldığı anlaşılan Sarıgöl Asliye Hukuk Mahkemesi'nin 2017/90 E. sayılı dosyası da dikkate alınmak suretiyle, teminat limiti yönünden garame hesabı yapılmamıştır.
@@ -118,6 +136,8 @@ Somut olayda; davalı ... tarafından düzenlenen zorunlu mali sorumluluk sigort
 İzmir 1. Asliye Ticaret Mahkemesi'nin 17.05.2022 tarih 2021/786 Esas 2022/447 Karar sayılı kararının KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2022/2400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846215500)
 
 Davacı vekili 25/10/2019 havale tarihli dava artırım dilekçesi ile davacılardan ... için başlangıçta 1.000,00 TL destekten yoksun kalma maddi tazminat taleplerini, dosyaya sunulan bilirkişi raporu doğrultusunda 237.152,86 TL arttırarak 238.152,86 TL üzerinden, ... ... için başlangıçta 1.000,00 TL destekten yoksun kalma maddi tazminat taleplerini, dosyaya sunulan bilirkişi raporu doğrultusunda 35.480,68 TL arttırarak 36.480,68 TL olmak üzere toplamda 274.633,54 TL üzerinden, manevi tazminat taleplerinin ise, dava dilekçesinde belirtildiği şekilde karar verilmesini talep etmiş, dava artırım harcını da yatırdıkları görülmüştür.
 
@@ -140,6 +160,8 @@ sigorta sorumluluğunun olmadığını, zarardan kurumun sorumlu olmadığını,
 Erzurum Asliye Ticaret Mahkemesi'nin 28/02/2020 tarih ve 2015/437 Esas, 2020/120 Karar sayılı kararının, HMK’nın 355, 353/(1)-a-6. maddesi gereğince RE'SEN KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2022/2398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849747200)
 
 Davacılar vekili dava dilekçesinde: Davalı şirket nezdinde Zorunlu Mali Sorumluluk sigorta poliçesi ile kayıtlı bulunan aracın...'nin sevk ve idaresinde iken 10.09.2016 tarihinde Manisa İli Turgutlu İlçesi sınırları içerisinde aşırı hızı nedeniyle yaya olan müteveffa/muris ...'ya çarparak hayatını kaybetmesine neden olduğunu, müteveffa ...'nın ölümü nedeniyle davacıların desteğinden yoksun kaldığını, davacıların zararının giderilmesi amaçlı... Sigorta A.Ş.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2019/269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536511700)
+
 Kaza tespit tutanağı ve bilirkişi raporuna göre davalı şirketin işleteni olduğu, sürücüsü ... olan davaya konu kamyonun yine işleteni olduğu sürücüsü ... olan dava dışı bir başka kamyona arkadan çarpması neticesinde çarpmanın etkisiyle ...'in idaresindeki kamyonun sağ tarafa savrularak park halindeki 8 adet araca çarptığı, yine olayda kusuru bulunmayan ... idaresindeki kamyonun da çarpmanın etkisiyle aralarında davacının da aracının olduğu park halinde bulunan 3 adet araca çarptığı, bu şekilde çoklu trafik kazası meydana geldiği, kazanın oluşumunda ... tam kusurlu olduğu, diğer araç sürücüsünün kusursuz olduğu, davacının, kazanın gerçekleşmesine dair herhangi bir kusurunun bulunmadığı anlaşılmaktadır.Öte yandan davacı vekili tarafından yargılama sırasında 21/07/2015 tarihli ibraname ve sulh anlaşması gereğince davalı ... şirketini ibra ettiği, hakkındaki davadan haricen feragat ettiği anlaşılmaktadır.
 6098 sayılı BK'nın 165. maddesi uyarınca müteselsil borçlulardan biri, kendi davranışıyla diğerinin durumunu ağırlaştıramaz.2918 sayılı KTK’nın 96. maddesi uyarınca zarar görenlerin tazminat alacakları, sigorta limitinden fazla ise, sigortacıya karşı yöneltilebilecek tazminat talebi, sigorta tutarının tazminat alacakları toplamına olan oranına göre indirime tabi tutulacağı, garamaten ödeme yapılacağı (garameten-oranlı eşit paylaştırma esasına göre) düzenlenmiştir.
 Ancak başka tazminat taleplerinin bulunduğunu bilmeksizin ödeme yapan sigortacı, yaptığı ödeme çerçevesinde diğer zarar görenlere karşı da borcundan kurtulmuş sayılacaktır.Öncelikle somut olay bakımından kaza tespit tutanağına göre aralarında davacının da aracının bulunduğu çoklu trafik kazası meydana geldiği, davacının dava öncesinde sigortaya başvuru yaptığı, dolayısıyla sigortacının başkaca tazminat taleplerinin bulunduğunu bilmeden ödeme yapmasının, giderek davacı bakımından da borcundan kurtulmuş sayılmasının mümkün olmadığı karşısında davacıya karşı garameten ödeme yapmakla yükümlü olduğu anlaşılmaktadır.Bu durumda kazaya karışan ... ve ... kullanımında olan her iki kamyonun işleteni ve sigortacısının davalılar ... şirketi ile ...
@@ -31,6 +33,8 @@ gönderilmesi karar vermek gerekmektedir.
 H Ü K Ü M :Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-a/6. maddesi uyarınca davalı vekilinin istinaf kanun yoluna başvuru talebinin gerekçeli kararın B.2 numaralı madde bendinde belirtilen sebeple KABULÜNE,2-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-a/6. maddesi uyarınca davacı vekilinin istinaf kanun yoluna başvuru talebinin gerekçeli kararın A.1 numaralı madde bendinde belirtilen sebeple KABULÜNE,3-İlk Derece Mahkemesi KARARININ BÜTÜNÜYLE KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435204900)
 
 Davacı vekili dava dilekçesi ile; davalının ZMMS sigortacısı olduğu ... plaka sayılı aracın sürücünün %100 kusuru ile 21.07.2008 tarihinde çarpması sonucu davacının %98 oranında sürekli sakat kaldığını, davacının sürekli-geçici maluliyet zararına ilişkin HMK 107 maddesi uyarınca sonradan artırılmak üzere şimdilik 5.000,00-TL(bedel artırımı ile 40.000,00-TL) tazminatın avans faizi ile birlikte davalıdan alınarak davacıya ödenmesini talep etmiştir.
 
@@ -45,6 +49,8 @@ Davalı ... vekili cevap dilekçesiyle;Talebin zamanaşımına uğradığını, 
 Davacı vekilinin istinaf talebinin kabulü ile, istinaf talebine konu Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 27/03/2017 tarih ve 2017/İHK.-998 sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2018/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407048500)
 
 Davalı vekili cevap dilekçesinde; davacıların müracatı üzerine, müvekkili şirket tarafından ödeme yapıldığını, yapılan ödemeler nedeniyle sorumluluklarının kalmadığını, bakiye tazminat tespitinde, ödeme tarihi verilerinin dikkate alınması gerektiğini, yapılan ödemenin yetersiz olduğunun anlaşılması halinde, ödenen tazminatın, faizi ile birlikte güncellenmesi gerektiğini ve müvekkili şirketin dava tarihinden itibaren faiz sorumluluğunun sözkonusu olacağını beyan etmiştir.
 

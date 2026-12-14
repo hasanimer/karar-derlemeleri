@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Trabzon BAM 4. HD 2020/727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702286700)
+
 Davalı .......
 
 …
@@ -34,6 +36,8 @@ Davalının istinaf sebepleri incelendiğinde; davalı tazminat hesaplamasının
 Dosyanın incelenmesinde .....'ın Rize Ağır Ceza Mahkemesi'nin 2009/217 Esas 2010/39 Karar sayılı dosyasında müteveffa ... mirasçıları, dosyamız davacısı ... dışında diğer davacıların (ayrıca ceza dosyasında ..... vekili) vekili olduğu anlaşılmıştır. Bu haliyle yapılan aktüerya hesaplamasının yanlış olacağı görülmektedir. Aktüerya bilirkişisinin de bu hususa değindiği açıktır. Mahkemece bu aşamada yapılacak iş 17.991,00 TL ödemenin sabit olduğu anlaşıldığından, yeniden istinaf yoluna başvuran sigorta şirketine kesin süre verilip hangi mirasçıya ne oranda ödeme yapıldığının sorulması, bu hususun tespit edilememesi halinde yeniden hesaplamayı yapan aktüer bilirkişisine bu yönde de görev verilip ödeme oranlarının öncelikle tespitinin sağlandıktan sonra güncel değerlerinin hesaplattırılıp aktüer bilirkişi ......'dan 11/05/2019 tarihli raporuna ek rapor düzenlenmesinin istenmesi sağlanarak alınacak ek rapor çerçevesinde sonuca gidilmesinin yerinde olacağı anlaşılmış olup bu sebeplerle verilen kararın kaldırılması gerekmiştir.
 
 ## İstanbul BAM 40. HD 2020/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580488300)
 
 San.A.Ş.'nin malik-işleteni ve davalı ...'nun sürücüsü olduğu ... plakalı ticari kamyonet ile davacı ...'in sürücüsü olduğu ve diğer davacıların da içerisinde yolcu olarak bulunduğu aracın 13/10/2012 tarihinde çarpışması nedeniyle meydana gelen trafik kazası neticesinde, davacılar ... ile ...(...)'in oğulları ve diğer davacıların kardeşi ...'in vefat ettiği, diğer davacıların yaralandığı, bu yaralanmalar nedeniyle Adli Tıp Kurumu raporlarına göre davacı ...(...)'in %57 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme süresinin 9 aya kadar uzayabileceği ve yüz sınırları dahilindeki izlerin muayen bir mesafeden bakıldığında belirgin, dikkat sarfetmeden görülebildiği; davacı ...'in sürekli maluliyet tayinine mahal olmadığı, iyileşme süresinin 1 aya kadar uzayabileceği ve yüz sınırları dahilindeki izlerin muayen bir mesafeden bakıldığında belirgin, dikkat sarfetmeden görülebildiği; ...'in sürekli maluliyet tayinine mahal olmadığı ve iyileşme süresinin olay tarihinden itibaren 1,5 aya kadar uzayabileceğinin mütalaa edildiği, davacıların trafik kazası nedeniyle gerçekleşen ölüm ve yaralanmalar nedeniyle maddi ve manevi tazminat talebinde bulundukları, yukarıda da
 belirtildiği şekilde Mahkemece davanın kısmen kabulüne karar verildiği anlaşılmıştır. A-) Davacılar vekilinin istinaf başvurusunun değerlendirilmesi: 29/08/2016 tarihli "Sulh Protokolü - İbraname" başlıklı belgede davacılar ...(...) ve ... için maluliyet ve destekten yoksun kalma tazminatları ile birlikte faiz tutarlarının da ödendiği ayrıntılı bir şekilde belirtilmiştir. Dolayısıyla davacılar vekilinin faize yönelik istinaf iddia ve itirazı yerinde değildir. Davacılar vekili her ne kadar, davalı ... A.Ş. lehine hükmedilen 23.950,00 TL nispi vekalet ücretinin hatalı olduğunu ve vekalet ücretinin 18.850,00 TL olması gerektiğini iddia etmiş ise de, reddedilen toplam miktar üzerinden 2017 tarihi itibariyle AAÜT gereğince yapılan hesaplamada, Mahkemece hükmedilen vekalet ücretinde herhangi bir hata bulunmadığı anlaşıldığından, bu yöndeki istinaf iddia ve itirazı yerinde değildir.
@@ -59,6 +63,8 @@ Davacı her ne kadar davalılardan avans faizi talebinde bulunmuş ise de davan�
 
 ## İstanbul BAM 8. HD 2020/225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574005200)
+
 Ek:3 cetvelin 3.maddesinde 01/06/2015 tarihinden sonra meydana gelecek trafik kazalarında TRH-2010 tablosunun dikkate alınacağı belirtilmiş, yine diğer maddelerde de, sürekli sakatlık tazminatının ne şekilde hesaplanacağı ifade edilmiştir. Ayrıca genel şartlar A:5/c maddesinde, sürekli sakatlık tazminatına ilişkin sakatlık oranının belirlenmesinde, Sakatlık Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporlarına İlişkin Mevzuat doğrultusunda hazırlanacak sağlık kurulu raporu dikkate alınacağı belirtilmiştir. Kaza tarihinin 01/06/2015 tarihinden sonra olması dikkate alındığında, açılan davada 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca değerlendirme yapılıp, sürekli maluliyet tazminatının buna göre belirlenmesi gerekmektedir. Dosya kapsamında davacının maluliyetine ilişkin olarak esas alınan Balıkesir Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen 05/05/2017 tarihli raporunun kaza tarihinde yürürlükte olmayan Çalışma Gücü ve Meslekte Kazama Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre hazırlanmış olduğu anlaşılmaktadır.
 Bu itibarla söz konusu raporun esas alınarak karar verilmesi isabetsiz olmuştur." gerekçesiyle kararın HMK 353/1-a/6 maddesi uyarınca kaldırılmasına karar verilmiştir. Kararın kaldırılmasından sonra dava dosyası itiraz hakem heyetine gönderilmiş ve yargılamaya buradan devam olunmuştur. İtiraz Hakem Heyetince alınan bilirkişi raporları doğrultusunda; davacının davasının kısmen kabulü ile 76.865,69-TL tazminatın 22/06/2017 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar vermiştir. Davalı vekili tarafından istinaf yoluna başvurulmuştur. Davalı vekili istinaf dilekçesinde; itiraz hakem heyetinin maluliyet raporuna itiraz süresi dolmadan aktüerya bilirkişine dosyanın tevdii ile ihsas-ı rey yasağına aykırı şekilde hareket ettiğini, maluliyet raporuna itirazlarının dikkate alınmadığını, aktüerya bilirkişi raporunu hatalı olduğunu, hatır taşıması indirimi yapılmadığını, davacı lehine fazla vekalet ücretine hükmedildiğini belirterek istinaf yoluna başvurmuştur.
 
@@ -67,6 +73,8 @@ Bu itibarla söz konusu raporun esas alınarak karar verilmesi isabetsiz olmuşt
 HÜKÜM: Gerekçe uyarınca; 1-Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 10/08/2019 tarih 2017/İ.2948 E. - 2019.KIT/93 K. sayılı kararına karşı davalı vekilince yapılan istinaf talebinin kısmen KABULÜNE, 2- İstinaf yasa yoluna başvuran davalı tarafından peşin olarak yatırılan 44,40-TL maktu karar ve ilam harcının istek halinde iadesine, 3- Davalı tarafından istinaf aşamasında yapılan giderlerin takdiren kendi üzerinde bırakılmasına, 4- İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, 5- İstinaf talebine konu ve başlıkta yazılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 10/08/2019 tarih 2017/İ.2948 E. - 2019.KIT/93 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576161600)
 
 Sorumluluğunun kapsamı ise poliçenin düzenlenme tarihi itibariyle 01.06.2015 tarihinden önce yürürlükte olan 12/8/2003 tarihli ve 25197 sayılı Resmi Gazete’de yayımlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları’na göre belirlenecektir. Bu doğrultuda davacıların davalıdan destek tazminatı Yargıtay Hukuk Genel Kurulu'nun 1989/4-586 esas, 1990/199 sayılı kararı ve Dairemizin yerleşik içtihatları gereği, davacıların muhtemel yaşam süresinin belirlenmesinde PMF-1931 Tablosu esas alınarak yapılan hesaplamaya göre mahkemece hüküm tesis edilmesi doğru olmuştur. (Yargıtay 17. Hukuk Dairesi'nin 2017/4180 Esas 2019/9766 Karar sayılı ilamı)6098 sayılı TBK'nın 51. maddesinde hakimin, tazminatın kapsamını, durumun gereğine ve özellikle kusurun ağırlığına göre belirleyeceği belirtilmiştir.
 Dosya içerisinde mevcut olan tanık ifadelerine göre araçta yolcu olarak bulunan davacıların desteği ile araç sürücüsünün aynı okulda görev yapıkları oldukları, işe birlikte gelip gittikleri, araç sürücüsünün karşılığında ücret almadığı ancak desteğin aracın yakıntın aldığı anlaşılmakta bu kapsamda hatır taşıma ilişkisinin değerlendirilmesinde sürücü ile taşınanın sadece arkadaş olmaları hatır taşımasının kabulü için yeterli olmayıp taşıma ya da kullanmanın kimin çıkar ve yararına olduğunun saptanması önemlidir. Taşıma ve kullanmada işletenin veya eylemlerinden sorumlu olduğu kişilerin bir çıkarı veya yararının bulunması halinde hatır taşımasından söz edilemeyecektir. Somut olayda, destek ile sürücünün iş arkadaş oldukları , desteğin taşımanın karşılığı olarak araca yakıt alması nedeni ile taşımanın sürücünün çıkarına olduğu anlaşılmaktadır. Bu halde, belirlenen tazminattan hatır taşıması indirimi yapılmamasında yargısal uygulamalara, usul ve yasaya aykırılık bulunmadığı sonucuna varılmıştır.
@@ -77,6 +85,8 @@ Dosya kapsamında tazminat hesabına esas mahkemece aldırılan 08/03/02017 tari
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davalı vekilinin istinaf başvurusunun KISMEN KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574051800)
 
 Dava trafik kazasına dayanan maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -93,11 +103,15 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davalı vekilinin istina
 
 ## İstanbul BAM 40. HD 2020/124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573508100)
+
 07/09/2017 tarihli kusur bilirkişisi raporunun yapılan incelemesinde, raporun, HMK'nın 279.ve devamı maddelerine uygun olarak düzenlendiği, raporda, trafik kazası tespit tutanağı ve diğer tüm kusur bilirkişi raporlarının tartışıldığı ve irdelendiği, raporun, dosya kapsamına uygun ve hüküm kurmaya elverişli olduğu görülmüştür. Bu durumda, İtiraz Hakem Heyetince, 07/09/2017 tarihli kusur bilirkişisi raporu dikkat alınarak güç kaybı tazminatına hükmedilmesi usul ve yasaya uygundur. Başka bir deyişle, davalı vekilinin kusur oranlarına yönelik istinaf iddia ve itirazı yerinde değildir.Aktüerya raporunda, 2006 doğumlu davacının güç kaybı tazminatının olay tarihinden itibaren hesaplanması da doğrudur. Başka bir deyişle, davalı vekilinin bu yöndeki istinaf iddia ve itirazı da yerinde değildir.Bu bağlamda, HMK.353/1/b-1. maddesi gereğince davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin, istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571683200)
 
 Dava; trafik kazası nedeniyle sürekli iş göremezlik tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -111,6 +125,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2020/71 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578482100)
+
 Yargıtayın yerleşik kararlarına göre, 28/10/2010 tarihinde gerçekleşen dava konusu trafik kazası nedeniyle vefat eden sigortalı araç sürücüsünün eşi olan davacı üçüncü kişi kapsamında olduğundan ve olay trafik kazasından kaynaklandığından, tazminatın tümü açısından faiz başlangıç tarihinin, temerrüt tarihi olarak alınması doğru olduğundan, davalı vekilinin bu yönlere ilişkin istinaf iddia ve itirazı yerinde değildir. Kazanın gerçekleştiği tarihte yürürlükte bulunmayan 01/06/2015 tarihli ZMSS Genel Şartları ile getirilen TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz hususlarının somut uyuşmazlığa uygulanması mümkün değildir. Dolayısıyla tazminat hesaplamasının PMF Yaşam Tablosuna göre yapılmasında herhangi bir hata bulunmadığından davalı vekilinin bu yöndeki istinaf ve itirazı yerinde değildir.
 Davalı vekilinin vekalet ücretine yönelik istinaf iddia ve itirazına gelince ise, Avukatlık Kanunu'nun, "Avukatlık Ücret Tarifesinin Hazırlanması" başlıklı 168. maddesine göre avukatlık ücretinin takdirinde, hukukî yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarife esas alınır. 169. maddesine göre de yargı mercilerince karşı tarafa yükletilebilecek avukatlık ücreti, avukatlık ücret tarifesinde yazılı miktardan az ve üç katından fazla olamaz. Dayanağını Avukatlık Kanunu'nun bu hükümlerinden alan 30/12/2017 tarihli ve 30286 sayılı AAÜT'nin "Tahkimde ve Sigorta Tahkim Komisyonu'nda Ücret" başlıklı 17/2.maddesine göre, "Sigorta Tahkim Komisyonları, vekalet ücretine hükmederken tarifenin 2. kısmının 2. bölümünde asliye mahkemeleri için öngörülen ücretin altında kalmamak kaydıyla tarifenin 3. kısmına göre, avukatlık ücretine hükmeder.
 Tarifenin 3. kısmına göre, nispi avukatlık ücretine hükmedilen durumlarda da talebi kısmen ya da tamamen reddedilenler aleyhine tarifeye göre hesaplanan nispi ücretin 1/5'ine hükmedilir." 5684 sayılı Sigortacılık Kanunu'nun 30. maddesine 13/06/2012 tarihli ve 6327 sayılı Kanun'un 58.maddesi ile eklenen 17. fıkrasında, "Talebi kısmen ya da tamamen reddedilenler aleyhine hükmolunacak vekalet ücreti Avukatlık Asgari Ücret Tarifesinde belirlenen vekalet ücretinin beşte biridir." şeklinde düzenleme getirilmiştir.
@@ -120,6 +136,8 @@ Tarifenin 3. kısmına göre, nispi avukatlık ücretine hükmedilen durumlarda 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/26 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564233600)
 
 Dava, trafik kazası nedeniyle sürekli ve geçici tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355.
 
@@ -138,6 +156,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin isti
 
 ## İstanbul BAM 9. HD 2020/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568209200)
+
 Dairemizin kararı üzerine Hacettepe Üniversitesi Adli Tıp Anabilim Dalı öğretim üyelerinden, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğine göre alınan raporda, davacının çalışma ve meslekte kazanma gücü kaybı oranının %100 olduğu, başka birinin sürekli bakımına muhtaç durumda olduğu, tıbbi iyileşme süresinin 18 aya kadar uzayabileceği belirlenmiş ve aktüer bilirkişiden alınan rapor üzerine İtiraz Hakem Heyetinin 30/04/2018 tarihli kararı ile itirazın reddine karar verilmiştir. Karara karşı istinaf başvurusunda bulunan davalı ... vekili istinaf dilekçesi ile;
 Trafik Sigortası Genel Şartlar ve kanunda yapılan değişikler sonrasında, sakatlık tazminatının tüketilmesi sebebiyle artık bakıcı gideri bakımından ödenecek bir tazminatın kalmadığını, sakatlık tazminatının üst limiti olan 310.000,00 TL'nin 20/02/2016 tarihinde davacıya ödendiğini, bakıcı giderinin sakatlık teminatı kapsamında olduğunu, hükmedilen tazminatın hesabında da yaşam tablosunun TRH 2010, teknik faizin %1,8 olarak uygulanması gerektiğini, bilirkişi raporunda genel şartlardaki düzenlemelere uymadığını, ayrıca aleyhlerine hükmolunan vekalet ücretinin de 1/5 oranda olması gerektiğini belirterek kararın bozulmasını istemiştir. Dava, yaralamalı trafik kazasından kaynaklanan bakım ve bakıcı giderine yönelik tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İHH tarafından verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 Dosya kapsamından 20.02.2016 tarihinde davalıya ZMMS sigortalı ...'un sevk ve idaresindeki ... plakalı araç sürücünün direksiyon hakimiyetini kaybetmesi sonucu meydana gelen trafik kazasında araçta yolcu olarak bulunan davacının yaralandığı ve sürekli bakıcı gideri talebi ile Sigorta Tahkim Komisyonuna başvurarak tazminat talebinde bulunulduğu anlaşılmıştır. Türk Ticaret Kanunu’nun 1425. maddesine göre sigorta poliçesi genel ve varsa özel şartları içerir. Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Yeni Genel Şartları 01.06.2015 tarihinde yürürlüğe girmiştir.
@@ -146,6 +166,8 @@ Somut olayda kaza tarihi 31.03.2016, davalı tarafından ZMSS ile sigortalanan a
 Bu nedenle zorunlu sigorta genel şartlarını Türk Borçlar Kanunu’nun 20. maddesinde düzenlenen genel işlem koşulu kapsamında değerlendirmek mümkün değildir. Bir sözleşmenin genel işlem koşulu kapsamında olması için sözleşme yapılırken taraflardan birinin önceden tek taraflı olarak sözleşme şartlarını hazırlayarak diğer tarafa sunması gerekir. Oysa Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta Genel Şartları, sözleşmede taraf olmayan Hazine Müsteşarlığı tarafından kanundan aldığı yetkiye dayalı olarak belirlenir. Ayrıca Genel şartları, Türk Borçlar Kanunu 20. maddesinin son fıkrasında “Genel işlem koşullarıyla ilgili hükümler, sundukları hizmetleri kanun veya yetkili makamlar tarafından verilen izinle yürütmekte olan kişi ve kuruluşların hazırladıkları sözleşmelere de, niteliklerine bakılmaksızın uygulanır.” düzenlemesi kapsamında düşünmekte mümkün değildir.
 
 ## İstanbul BAM 8. HD 2019/4181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553475500)
 
 Dosya içerisindeki bilgi ve belgelere, hakem kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle, davaya konu kazanın 16/04/2016 tarihinde meydana geldiği anlaşıldığından,14/05/2015 tarihli 29355 sayılı Resmi Gazete'de yayınlanan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları 01/06/2015 tarihi itibariyle yürürlüğe girmiş bulunduğundan, bu durumda kaza tarihinin 01/06/2015 tarihinden sonra olması dikkate alındığında, görülmekte olan davada; 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları gözetilerek;
 Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince, TRH 2010 Yaşam Tablosu baz alınarak yapılan hesaplamaya ilişkin 26/12/2017 günlü bilirkişi raporunun hükme esas alınmasında usul ve yasaya aykırı bir yön bulunmamasına, hükme esas alınan aktüer bilirkişi raporunun düzenlenme tarihi gözetildiğinde Ocak 2018 tarihinde asgari ücretteki artışın yapılan hesaplamada gözetilemeyeceğinin de açık olmasına göre davacı vekilinin yerinde olmayan tüm istinaf itirazlarının HMK.m.353/1-b/1 hükmü uyarınca esastan reddi gerektiği sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir.

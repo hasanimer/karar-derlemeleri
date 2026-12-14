@@ -141,6 +141,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca ESA
 
 ## Adana BAM 3. HD 2026/1007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200492300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kısmen kabul kısmen reddi ile;-222.400,00 TL kalıcı iş göremezlik tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine,-8.000,00 TL geçici iş göremezlik tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine,-1.600,00 TL bakıcı gideri tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, Fazlaya dair talebinin reddine karar verilmiştir.
 
 …
@@ -152,6 +154,8 @@ Dava, yaralanmalı trafik kazasından kaynaklanan maddi (geçici ve kalıcı mal
 Trafik kazalarına dayalı tazminat davalarında sigorta şirketine yazılı başvuru zorunluluğu, 2918 sayılı Karayolları Trafik Kanununun (KTK) 97. maddesinde yapılan değişiklikle getirilmiştir. Bu düzenleme, 14 Nisan 2016 tarihinde kabul edilen 6704 sayılı Kanunun 5. maddesi ile yapılmıştır. Eldeki dava ise bu düzenlemeden önce 10.03.2016 tarihinde açıldığından davacı yönünden böyle bir başvuru şartı bulunmamaktadır. Davalı vekilinin bu yöndeki istinafı yerinde değildir.
 
 ## İstanbul BAM 9. HD 2026/915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203934600)
 
 Davacı vekili dava dilekçesinde özetle; 05/05/2012 tarihinde ...plaka sayılı otobüsün direksiyon hakimiyetinin kaybedilmesi nedeniyle tek taraflı kazaya karıştığını, kaza sırasında otobüste yolcu olarak bulunan müvekkilinin yaralandığını, yaralanma nedeniyle müvekkili nin bedeninde geçici ve kalıcı hasarların oluştuğunu, bu hasarlar nedeniyle müvekkilinin maddi zarara uğradığını belirterek, 100,00-TL tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

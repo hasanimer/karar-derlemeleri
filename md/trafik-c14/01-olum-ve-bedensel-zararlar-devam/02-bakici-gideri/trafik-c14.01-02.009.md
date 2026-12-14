@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198177500)
+
 Davacı vekili dava dilekçesinde özetle;
 02.07.2015 tarihinde davalıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı sürücü ...'in sevk ve idaresindeki ... plakalı otobüsün, ...'ın sevk ve idaresindeki ... plakalı kamyonet ile çarpışması neticesinde meydana gelen kazada otobüste yolcu olan davacının yaralanarak malul kaldığını, kazanın meydana gelmesinde ... plakalı kamyonet sürücüsü ...'ın asli kusurlu olduğunu, olaya ilişkin Türkoğlu Asliye Ceza Mahkemesinin 2015/341 Esas sayılı dosyasında ...'ın hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına karar verildiğini, davacının yaralanması nedeni ile Hacettepe Üniversitesi Tıp Fakültesi hastanesince maluliyetinin %28, tıbbi iyileşme süresinin 6 aya kadar uzayabileceği, bakıcı ihtiyaç süresinin 1 ay olduğunun rapor edildiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile 100,00-TL sürekli iş göremezlik, 100,00-TL geçici iş göremezlik, 100,00-TL bakıcı gideri, 100,00-TL tedavi ve yol gideri olmak üzere toplam 400,00-TL maddi tazminatın, temerrüt tarihi olan 17.10.2022, 1.280,00-TL rapor ücretinin ise ödeme tarihi olan 18.08.2021 tarihinden itibaren işlemiş avans faiziyle birlikte tahsiline karar verilmesini talep etmiş,
 yargılama sırasında sürekli iş göremezlik tazminatı talebini 284.552,24-TL, geçici iş göremezlik talebini 5.447,76-TL, bakıcı ücreti talebini 1.201,50-TL ve tedavi ve yol gideri talebini 3.751,05-TL olarak artırmıştır.
@@ -42,6 +44,8 @@ Davalı vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi karar�
 
 ## Ankara BAM 26. HD 2026/190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197937700)
+
 Davacı vekili asıl davada, 30.04.2022 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı çekicinin direksiyon hakimiyetinin kaybetmesi sonucunda dorse kısmının kayarak karşı yönden gelen davacının idaresindeki ... plakalı araç ile çarpışması sonucunda davacığının ağır şekilde yaralandığını, kazanın meydana gelmesinde sigortalı araç sürücüsü kusurlu olup davacının kusuru bulunmadığını, davacının yaralanma nedeniyle uğradığı geçici ve sürekli iş göremezlik zararı ile bakıcı gideri ve tedavi giderleri için dava açıldığını, davalı sigorta şirketine başvuru ve arabuluculuk aşamasından sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL sürekli iş göremezlik tazminatı, 100,00 TL bakıcı gideri ve 250,00 TL tedavi giderinin temerrüt tarihi olan 10.06.2022 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, 10.07.2023 tarihli dilekçesi ile tedavi gideri talebinden vazgeçtiğini bildirmiş, yargılama sırasında sürekli iş göremezlik
 tazminatı talebini 500.000,00 TL, geçici iş göremezlik tazminatı talebini 20.920,54 TL ve bakıcı gideri talebini 5.004,00 TL olarak artırmıştır.
 
@@ -59,6 +63,8 @@ Bu durumda mahkemece, davacının kaza sonucu sağ dizinden yaralandığı belir
 Kabul şekline göre; Asıl davanın yalnız zorunlu mali sorumluluk sigorta şirketi aleyhine trafik kazasından kaynaklanan yaralanma nedeniyle geçici iş göremezlik tazminatı, sürekli iş göremezlik tazminatı, bakıcı gideri ve tedavi gideri talepleriyle açıldığı, başka davalı bulunmadığı, davalı sigorta şirketinin olay tarihinde geçerli olan teminat limitleri ile sınırlı olarak sorumlu olduğu, bu durumda kaza tarihi itibariyle zorunlu mali sorumluluk sigortası poliçe limitinin sakatlanma ve ölüm nedeniyle kişi başına 500.000,00 TL, bakıcı gideri ve tedavi giderleri için kişi başına 500.000,00TL olduğu nazara alınarak talep edilen geçici ve sürekli iş göremezlik tazminatı yönünden kişi başına sakatlık teminat limiti olan 500.000,00TL ile sınırlı olarak hükmedilmesi gerekirken sakatlık teminat limitini aşacak şekilde hüküm oluşturulmuş olması da isabetsizdir.
 
 ## Ankara BAM 26. HD 2026/173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196831700)
 
 Davacı vekili dava dilekçesinde;25.07.2016 tarihinde davalı sigorta şirketine zorunlu mali mesuliyet sigortası poliçesi ile sigortalanan aracın karıştığı tek taraflı trafik kazasında araç içerisinde yolcu olarak bulunan davacının ağır şekilde yaralandığını, %100 oranında iş gücü kaybına uğradığını ve ömür boyu bir başkasının bakımına muhtaç hale geldiğini, geçici bakıcı gideri zararının Güroymak Asliye Hukuk Mahkemesinin 2020/85 Esas 2021/159 Karar sayılı dosyasında karara bağlandığını, karar gereğince 15.318,90 TL'nın hüküm altına alındığını ve zararın davalı sigorta şirketi tarafından karşılandığını, davalı sigorta şirketinin kaza tarihi itibariyle geçici ve yaşam boyu bakıcı gideri zararından da 310.000,00 TL tedavi giderleri teminatıyla sorumlu olduğunu, davalı tarafça davacıya 15.318,90 TL geçici bakıcı zararı tedavi giderleri teminatından ödendiğini, poliçe gereği tedavi giderleri teminatında kalan bakiyenin 294.681,10 TL olduğunu, davacının zararının karşılanması için davalı sigorta şirketine başvuru yapıldığını ancak ödeme yapılmadığını belirterek 25.07.2016 tarihli trafik kazası nedeniyle sürekli olarak bir başkasının bakımına muhtaç kalan davacının yaşam boyu bakıcı
 gideri zararına istinaden tedavi giderleri teminat kapsamında 294.681,10 TL'nin temerrüt tarihi olan 05.11.2016 tarihinden itibaren işleyecek avans faizi ile birlikte davalından tahsilini istemiştir.
@@ -81,6 +87,8 @@ Sayılı kararında; kaldırma kararından sonra bu defa yeniden alınan rapor i
 Davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/68 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189650900)
 
 Davacı vekili dava dilekçesinde;
 14/11/2021 tarihinde ... plakalı kamyonet ile Eruh istikametinden Siirt istikametine seyir halindeyken Eruh-Siirt-Şırnak kavşağında sola dönüş yaparken Siirt istikametinden Şırnak istikametine seyir halindeki ... plakalı araca çarpmasıyla çift taraflı yaralanmalı trafik kazasının meydana geldiğini, bu kazada ... plakalı araç içinde yolcu olarak bulunan müvekkilinin yaralandığını, uzun süren bir tedavi süreci geçirdiğini, neticede tam iyileşemeyerek sürekli maluliyeti oluştuğunu, kazaya sebebiyet veren aracın davalı şirket nezdinde ZMSS poliçesi ile sigortalı olduğunu, kaza sebebiyle uğranılan zararın tazmini için dava öncesi sigorta şirketine başvurduklarını, ancak şirketin ödeme yapmadığını, arabuluculuk görüşmelerinden netice alınmadığını belirterek, 100,00-TL sürekli iş göremezlik, 100,00-TL geçici iş göremezlik ve 100,00-TL bakıcı gideri olmak üzere kalıcı dönemde uğranılan maluliyet sebebiyle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 300,00-TL maddi tazminatın temerrüt tarihinden işleyecek avans faizi ile davacıdan alınarak davalıya verilmesine karar verilmesini talep etmiş, bedel artırım dilekçesi ile dava değerini toplam 414.947,85-TL'ye artırmıştır.
@@ -146,6 +154,8 @@ Keza Kaza tarihi itibariyle 6098 sayılı TBK md. 54 gereğince vücut bütünl�
 
 ## İstanbul BAM 9. HD 2025/2285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188455500)
+
 Davalı ...
 
 …
@@ -163,6 +173,8 @@ Ancak belgeli/faturalı sağlık giderlerinden Sosyal Güvenlik Kurumu, belgesiz
 
 ## İstanbul BAM 9. HD 2025/1998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183451500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -176,6 +188,8 @@ Hesabına başvuru yaptıktan sonra verilen olumsuz yanıt üzerine dava açıld
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Hesabı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/1914 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183451300)
 
 Davacı vekili dava dilekçesinde özetle;10.05.2024 tarihinde davacının ... E-80 karayolu üzerinde yürürken beyaz renkli kasası çadırlı transit model bir araç davacının yanında durarak, sürücüsü müvekkili gideceği yere bırakabileceğini beyan ederek müvekkili aracına almış akabinde yaşanan tartışma sonrası müvekkili araçtan itmesi ve aracın müvekkilin bacağının üzerinden geçmesi sonucu davaya konu yaralanmalı trafik kazası meydana geldiğini, kazada davacının ağır şekilde yaralanmış olup geçici bakıcı ihtiyacı doğduğu, trafik kazasının meydana gelmesinde müvekkilinin kusuru bulunmadığını, aracın plakası, dolayısı ile sigortası ve sigortalısı tespit edilemediğini, kaza sonrasında Kanuni Sultan Süleyman Eğitim ve Araştırma Hastanesinde tedavi görmüş ve çeşitli cerrahi operasyonlar geçirdiğini, HMK madde 107/2 uyarınca belirsiz alacak davası niteliğinde kalıcı iş göremezlik bedeli olarak şimdilik, 100,-TL, geçici iş göremezlik bedeli olarak şimdilik, 100,-TL, bakıcı gideri tazminatı olarak şimdilik, 100,-TL olmak üzere toplam 300,-TL’nin kaza tarihi olan 10.05.2024 tarihinden itibaren işleyecek değişen oranlarda avans faizi ile birlikte davalı ...
 

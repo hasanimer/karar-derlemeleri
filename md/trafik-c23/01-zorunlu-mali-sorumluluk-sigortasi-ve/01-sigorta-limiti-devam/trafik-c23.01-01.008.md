@@ -43,6 +43,8 @@ Sigorta A.Ş. tarafından tanzim edilmiş Karar taşıtları Çarpmasından kayn
 
 ## İstanbul BAM 13. HD 2019/553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496822900)
+
 Ancak TTK 886. maddesine göre taşıyıcı zarara kasden veya pervasızca bir davranışla ve böyle bir zararın meydana gelmesi ihtimalinin bilinci ile sebep olmuş ise sorumluluk sınırlamasından faydalanamayacaktır. Davaya konu hasar tek taraflı trafik kazası nedeniyle meydana gelmiş olup, hasarın kasden veya pervasızca hareket sonucu meydana geldiği davacılar tarafından ispatlanamamıştır. Bu nedenle davalı taşıyıcının meydana gelen zarardan sınırsız sorumlu olduğuna dair istinaf başvurusu yerinde değildir.
 Buna bağlı olarak davalı taşıyıcının sorumluluğu TTK 882. maddesi gereğince sınırlı sorumluluk olup, sorumluluğu kilogram başına 8.33 özel çekme hakkını karşılayan tutarla sınırlı olduğundan ve bilirkişice anılan maddeye göre taşıyıcının sorumlu olduğu zarar miktarı tespit edildiğinden davacılar vekilinin gerçek zararın daha fazla olduğuna ilişkin itiraz sebepleri esasa etkili olmadığından inceleme konusu yapılmamıştır.Davacılar vekilinin, davalı sigorta şirketinin poliçe limitinin tamamı üzerinden tazminatla sorumlu tutulması gerektiği, oluşan hasar nedeniyle dava dışı sigorta şirketinin ödediği tazminat miktarından rucüen talep edebileceği miktarın garameten tenzili yapılması gerekmediği yönündeki istinaf sebebine gelince, davaya konu hasar nedeniyle taşıma konusu eşyanın dava dışı .... A.Ş tarafından .... ve ... nolu .... kovan yangın ve nakliyat sigorta poliçesi kapsamında sigortalandığı, sigorta limiti içinde hasar bedelinin bir kısmının dava dışı ... A.Ş tarafından davacılara ödendiği hususu çekişme konusu değildir. TTK 'nın 1472 maddesine göre sigortacı sigorta tazminatını ödediğinde hukuken sigortalının yerine geçer.
 Sigortalının gerçekleşen zarardan dolayı sorumlulara karşı dava hakkı varsa tazmin ettiği bedel kadar bu hak sigortacıya geçer. Buna göre dava dışı .... A.Ş. oluşan hasar nedeniyle poliçe kapsamında davacılara ödeme yaptığından TTK 1472. maddesine göre ödediği miktar kadar davacıların sahip olduğu dava hakkına sahip olmuştur. Bu miktar kadar sorumlular aleyhine sigortalının talep edebileceği hakkı halefiyet ilkesi gereğince dava dışı sigorta şirketine geçmiştir.
@@ -55,6 +57,8 @@ Yine dava dilekçesinde davalı sigorta şirketinden taleplerinin dayanağını 
 HÜKÜM : Yukarıda açıklanan nedenlerle; Davacılar vekilinin istinaf başvurusunun KISMEN KABULÜ ile; İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 20/09/2017 tarih ve 2014/1203 Esas - 2017/792 Karar sayılı kararının HMK 353/1-b2 maddesi uyarınca KALDIRILMASINA ve dairemizce yeniden esas hakkında düzeltilerek hüküm kurulmak suretiyle;1-Davanın KISMEN KABULÜ ile …
 
 ## İstanbul BAM 9. HD 2018/607 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401194900)
 
 Davalı taraf cevap dilekçesinde, davaya konu taleplerin zamanaşımına uğradığını, davayı kabul anlamına gelmemekle müvekkili şirketin sorumluluğunun sigorta poliçe limiti ile sınırlı ve araç sürücüsünün kusuru nispetinde olduğunu, davacının yasal faiz talep edebileceğini belirterek açılan davanın reddine karar verilmesini talep etmiştir.
 
@@ -74,6 +78,8 @@ Ancak; kazayı yapan aracın zorunlu mali sorumluluk sigortacısı olan davalı 
 Davalı tarafın istinaf başvurusunun KABULÜ ile istinaf istemine konu ve başlıkta yazılı ilk derece mahkemesi kararının HMK.353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402528100)
 
 Davacılar vekili dava dilekçesinde özetle; vekil edenlerinin eşi ve babası olan ...'in sevk ve idaresindeki mobilet ile trafik sigortası bulunmayan ... plaka sayılı kamyonetin çarpışması sonucunda 28/12/2014 tarihinde meydana gelen çift taraflı trafik kazasında destek ...in hayatını kaybettiğini, kazanın meydana gelmesinde sigortasız ... plaka sayılı araç sürücüsünün tam kusurlu bulunduğunu belirterek (belirsiz alacak) fazlaya ilişen haklar saklı kalmak kaydıyla her bir davacı için ayrı ayrı 1.000,00 TL olmak üzere toplam 3.000 TL destekten yoksun kalma tazminatının dava tarihinden işletilecek yasal faizi ile birlikte davalı
 
@@ -97,6 +103,8 @@ Ancak bu yanılgının giderilmesi yeniden yargılamanın yapılmasını gerekti
 İstinaf istemine konu olan ve başlıkta yazılı bulunan İstanbul 7.Asliye Ticaret Mahkemesi'nin 09.03.2017 gün ve 2015/82-2017/166 sayılı kararının KALDIRILMASINA;
 
 ## İstanbul BAM 8. HD 2018/250 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397325700)
 
 Davalı ... şirketi vekili cevap dilekçesi ile, davacıların dava hakkı olmadığını, 08/03/2010 tarihinde davacı ...'e 31.529,00-TL, 05/03/2010 tarihinde diğer davacı ...'e 1.341,00-TL ödendiğini, yapılan bu ödeme sonucunda davacıların zararının tazmin edilmiş olup, başkaca bir zararlarının kalmadığını, ibra tarihinden itibaren 2 yıllık "İbranın iptalini talep edebilme süresi" geçtiğinden davanın bu nedenle reddi gerektiğini, 2 yıllık bu sürenin hak düşürücü bir süre olduğunu belirterek, davanın reddine karar verilmesini talep etmiştir.
 

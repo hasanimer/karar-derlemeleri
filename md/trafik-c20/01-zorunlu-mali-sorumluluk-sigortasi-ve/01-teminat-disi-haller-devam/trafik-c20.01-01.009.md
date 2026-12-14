@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 3. HD 2025/1503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150653000)
+
 Davalılar ..., ..., ... ve ... vekili tarafından sunulan cevap dilekçesinde özetle; davacı tarafın sunmuş olduğu arabuluculuk anlaşamama belgesinde görüleceği üzere karşı tarafın ... olduğunu, ancak bu davanın tarafı ... ve müvekkilleri olduğunu, ticari uyuşmazlıklarda arabuluculuğa başvurmanın zorunlu hale gelmesine binaen, müvekkilleri ile davacı taraf arasında zorunlu arabuluculuk süreci işletilmeden dava yoluna gidildiğini, bu nedenle açılmış olan davanın müvekkilleri açısından usulen reddinin gerektiğini, aracın müvekkili ...'un izin verdiği alan dışına çıkarılması nedeni ile iradesi dışında kullanım söz konusu olduğunu, davacı ...'in etrafını kontrol etmeden dikkatsiz ve tedbirsiz davranarak karşıdan karşıya geçmeye çalışırken kazaya sebebiyet verdiğini, zarar görenin ağır kusuru olduğunu, bu nedenle aracın işleteni ...'un murisleri olan müvekkillerinin herhangi bir hukuki sorumluluğu bulunmadığını, müvekkillerinin ...'un mirasçıları olduğunu, müvekkillerinin miras payları oranında araca malik olduklarını, müvekkillerin müşterek ve müteselsil sorumluluğunun düşünülemeyeceğini, mirasçı olmaları nedeni ile aralarında zorunlu dava arkadaşlığının mevcut olduğunu, hem maddi hem de
 manevi tazminatı da kabul etmediklerini, davacının maluliyet oranının doğru tespit edilmesinin önemli olduğunu, tüm alacaklar açısından zamanaşımı itirazlarının olduğunu beyan ederek davanın reddini talep etmiştir.
 
@@ -41,6 +43,8 @@ Söz konusu bu madde 25.02.2011 tarihli Resmi Gazete’de yayımlanarak yürürl
 
 ## İstanbul BAM 8. HD 2025/1385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170229800)
+
 A.Ş'nin hak ve alacaklarını, alacağın temliki hükümleri uyarınca talep hakkı bulunduğu konusunda herhangi bir duraksama bulunmamaktadır.TTK'nın 1409/2. maddesi uyarınca kural olarak, rizikonun teminat dışı kaldığını ispat yükü sigortacıya aittir. Öngörülen kural, rizikonun iyi niyet kurallarına uygun olarak ihbar edildiği hallerde geçerlidir. TTK.'nun 1446 ve devamı md. (1292 maddesi) gereğince, sigortalının rizikoyu kasten ihbar etmediğini sigortacı ispat etmelidir. Sigortalı, rizikonun gerçekleştiğine dairihbarı süresindeyapmış olmakla birlikte; iyi niyetkurallarına aykırı biçimde olayın gerçekleşme şekli yanlış bildirilmiş ve TMK.'nun 2. maddesi uyarınca hakim, sigorta ettirenin kötü niyetini dosyadaki delil ve emarelerden tespit etmiş ise, bu durumda sigortacıya ispat külfeti yüklenmemelidir. Bu halde ispat külfeti, sigortalıya ait olmalı ve meydana gelen rizikonun teminat içinde kaldığı hususu sigortalı tarafından ispat edilmelidir. Bu varılan sonuç, hem yasa koyucunun amacına hem de tarafların menfaatler dengesine uygun olacaktır.TTK'nın hükümlerine göre sigortalının rizikoyu 5 gün içinde sigortacıya ihbar etmesi gerekmektedir.
 Rizikonun bu süre içinde ihbar edilmemesi durumunda ne gibi bir yaptırımın söz konusu olduğu hakkında açık bir düzenleme bulunmamaktadır. Ancak, ihbarın kasten yapılmaması hali sigorta haklarının zayiine, kusura bağlı olarak yerine getirilmemesi halinde ise kusurun ağırlığına göre sigorta tazminatında indirim yapılması gerektiği belirtilmiştir. Yine Sigorta Poliçesi Genel Şartlarının B.l.l maddesinde öngörülen (5) günlük ihbar süresi hak düşürücü süre değildir.Somut olayda; trafik kazası 05/11/2017 tarihinde meydana gelmiştir. Davacı tarafından hasar bildirimi, davalı sigorta şirketine 07/02/2018 tarihinde yapılmıştır. Davalı sigorta şirketince kazanın iddia edildiği şekilde gerçekleşmediği de ileri sürülmemiş olduğundan, davacı tarafın hasar talebinin değerlendirilmesi ve sonucuna göre karar verilmesinde usul ve yasaya aykırılık bulunmamakta olup, ilk derece mahkemesince açıklanan hususlarda her hangi bir inceleme ve değerlendirme yapılmaması yerindedir.Yargıtay 4.
 
@@ -52,6 +56,8 @@ GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca, 1/İstanbul 5. Asliye Ticaret Mahk
 
 ## Adana BAM 3. HD 2025/1335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144952700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kabulüne, 290.000,00 TL maddi tazminatın 11.08.2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
 
 …
@@ -59,6 +65,8 @@ GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca, 1/İstanbul 5. Asliye Ticaret Mahk
 Açıklanan sebeplerle eldeki davada; iptal edilen Karayolları Trafik Kanun’un 90. maddesindeki "Genel Şartlar" ibaresi gereğince teminat dışı bırakılan geçici iş göremezlik tazminatı yönünden, yukarıda yazılı Anayasa Mahkemesi kararı gereği zararın teminat içinde kaldığı anlaşılmakla bu yöndeki istinaf sebebi yerinde görülmemiştir.
 
 ## Ankara BAM 35. HD 2025/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174232100)
 
 Davacılar vekili dava dilekçesinde;
 01.10.2021 tarihinde sürücü ... idaresindeki ... plakalı kamyonun yoldan çıkarak devrilmesi sonucu araçta yolcu olarak bulunan ... ve sürücü ...'ın vefat ettiğini, kazanın meydana gelmesinde ...'ın hiçbir kusurunun bulunmadığını, kaza tespiti tutanağına göre aracı ...'ın kullandığının belirlendiğini, davalı sigorta şirketine yapılan başvuruya rağmen sürücünün tespit edilemediği gerekçesiyle zararlarının giderilmediğini, ...'ın ölümüne neden olan aracın davalı sigorta şirketinde hem ZMMS hem de İMMS ile sigortalı olduğunu, sonuç olarak ... plakalı aracın hem ZMMS sigortası hem de kasko sigortası ile davalı tarafından sigortalandığından poliçe limitleri dahilinde destekten yoksun kalma tazminatları ile manevi tazminatlardan sorumlu olacağını ileri sürüp şimdilik her bir davacı için 1000'er lira destekten yoksun kalma tazminatı, davacı ... için 15.000,00-TL davacı ... için 10.000,00-TL, davacı ... için 10.00,00-TL, davacı ... için 7.500,00-TL, davacı ... için 7.500,00-TL manevi tazminatın ZMMS ve kasko poliçesi kapsamında kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalı sigorta şirketinden tahsiline karar verilmesini talep etmiştir.
@@ -93,6 +101,8 @@ Somut olayda ; 2918 sayılı KTK'nın 92. Maddesinin e bendi gereğince motorlu 
 
 ## Ankara BAM 26. HD 2025/1146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174971500)
+
 Davacı vekili 22.12.2022 tarihli dilekçesi ile; daha önce ...'nin vefatı nedeniyle davasını ıslah etmediğini, ödemede bulunan ... Sigorta AŞ tarafından sigortalı aracın sürücüsü ve işleteni olan davalılar ... Nakliyat Ltd Şti ve ... yönünden de, destek tazminatına yönelik talebini ıslah ederek, bu davalılar yönünden de 163.940,02 TL destek tazminatının, müştereken ve müteselsilen tahsilini istemiştir.
 
 …
@@ -104,6 +114,8 @@ Davalı ... Sigorta Şirketi vekili cevap dilekçesinde; davanın yetkisiz mahke
 Birleşen dava davacıları ... Sigorta AŞ'nin zarardan müşterek ve müteselsilen sorumlu olduğunu ileri sürmüşler ise de; ... Sigorta AŞ'nin, vefat eden ...'nın sürücüsü olduğu, vefat eden ...'nin işleteni olduğu aracın ZMMS sigortası olmasına, ... Sigorta AŞ tarafından tanzim edilen poliçe tanzim tarihindeki Genel Şartlar ve 2918 Sayılı Yasanın 92/1-g-h-j maddeleri gereğince, sigortalı araç sürücüsünün ve sigortalı araç işletenin zararlarının sigorta teminatı kapsamında olmaması nedeniyle birleşen davacıların maddi tazminat taleplerinden davalının sorumluluğunun bulunmamasına göre, bu davalı hakkında açılan maddi tazminat taleplerinin reddedilmiş olmasında isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 45. HD 2025/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172008100)
 
 Davacı vekili dava dilekçesinde özetle; ... Sigorta A.Ş.'nin, ... Sigorta A.Ş.'yi tüm aktif ve pasifleri ile birlikte devralması suretiyle birleştiğini, ...
 
@@ -136,6 +148,8 @@ Anayasa Mahkemesinin 09.10.2020 tarihinde Resmi Gazetede yayımlanan 17.07.2020 
 görene ödemek zorunda olmalarına ve (Yargıtay 17 HD'nın 05.06.2014 tarih ve 2014/9038 E. - 2014/9078 K. ) kesinleşen hasar miktarına ilişkin fatura ibraz edilmese dahi, davacı lehine KDV dahil edilerek hasar bedeline hükmedilmesi gerektiğine; davacı davadan önce davalı sigorta şirketine başvuru yaparak temerrüt şartını sağladığından mahkemece 2918 Sayılı KTK 99. Maddesi gereği başvurudan itibaren 8 iş günü hesaplanarak faiz başlangıç tarihinin bulunmasında bir isabetsizlik bulunmamasına göre ilk derece mahkemesi karar ve gerekçesinin usul ve yasaya uygun olduğu, kanunun olaya uygulanmasında hata edilmediği, ihtilafın doğru tanımlandığı anlaşmakla; davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi uyarınca esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 9. HD 2025/1078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159628900)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

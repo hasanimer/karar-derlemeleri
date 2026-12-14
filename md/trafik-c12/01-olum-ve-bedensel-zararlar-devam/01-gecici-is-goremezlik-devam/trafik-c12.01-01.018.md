@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2024/1106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064476200)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: Davalı ... Sigorta AŞ'ye Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı dava dışı ...'na ait ... plakalı otomobilin karıştığı trafik kazasında, davacı ... 'in yaralandığı konusunda uyuşmazlık bulunmamaktadır. Somut olayda tartışılması gereken hukuki sorun, davalı ... Sigorta AŞ tarafından davacılara ödenen tazminatların yetersiz olup olmadığına ilişkindir.
 Hükme esas alınan aktüerya hesap uzmanı bilirkişi tarafından düzenlenen raporda ise; davalı sigorta şirketi tarafından henüz dava açılmadan önce bedensel yaralanmadan kaynaklanan maddi tazminata ilişkin paranın ödendiği tarihteki veriler kullanılarak hesaplanan davacının geçici ve sürekli sakatlığından kaynaklanan maddi zararının toplam tutarının, sigorta şirketinin ödediği tarih itibarıyla 56.886,81 TL olduğu; ödeme tarihindeki sürekli sakatlıktan kaynaklanan maddi zararı %80 oranında karşılanan davacıya yapılan sürekli sakatlık tazminatı ödemesinin yetersiz olduğu kanısına varıldığı; gelirinin asgari ücret düzeyinde olduğu kabul edilen ve olası yaşam süresi TRH 2010 Yaşam Tablosuna göre belirlenen davacının sürekli sakatlıktan kaynaklanan zararının, işleyecek (bilinmeyen) devre bakımından her yıl için gelirin %10 artırılıp %10 iskonto edilmesi esasına dayanan progressive rant yöntemi kullanılarak hesaplandığı, böylece davacının geçici iş göremezlikten ve sürekli sakatlıktan kaynaklanan zararının Kanuna ve Yargıtay'ın süreklilik gösterilen kararlarına uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut
 olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan aktüerya uzmanı bilirkişinin raporunun hükme esas alınmasında hukuka aykırılık bulunmadığı kabul edilmiş;
@@ -38,6 +40,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ v
 
 ## İstanbul BAM 40. HD 2024/1097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066871000)
+
 Kurumu'nun yalnızca özel veya devlet hastanelerine yapılan ödemeleri yaptığını ancak tedavi giderlerinin kişinin iyileşmesi adına yapılan tüm işlemler olarak nitelendirildiğini, müvekkilinin tedavisi salt hastane masrafları ile sınırlı olmadığından SGK tarafından tüm ödemelerin yapılmayacağını ve bu alacak kalemi yönünden talepleri reddedildiğinden müvekkilinin mağdur olacağını belirterek istinaf başvurusunda bulunmuştur.HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:
 Dava, trafik kazasından kaynaklanan yaralanma nedeniyle maddi ve manevi tazminat istemine ilişkindir.İlk Derece Mahkemesince hükme esas alınan 28/12/2021 tarihli aktüer bilirkişi ek raporunda; davacının % 3,3 oranındaki maluliyeti ve 9 ay geçici iş göremezlik süresi ile iyileşme süresi içerisinde 1 ay süresince bir başkasının yardımına gereksinim duyabileceği yönündeki Adli Tıp Kurumu ...Kurulu'nun raporu uyarınca, ...yaşam tablosu kullanılarak progresif rant yöntemine göre ve davacının gelirinin asgari ücret düzeyinde olduğu kabul edilerek rapor tarihindeki veriler dikkate alınarak yapılan hesaplamada; davacının geçici iş göremezlik zararının 5.780,77 TL, sürekli iş göremezlik zararının 75.095,68 TL ve bakıcı giderinin 796,50 TL olduğu tespit edilmiştir.Davacı tarafın istinaf itirazının ilk derece mahkemesinin kararından sonra asgari ücretteki artışlara ilişkin olmasına, bilirkişi raporunun hesaplama tarihindeki veriler dikkate alınarak düzenlenmiş olmasına göre davacı vekilinin bu yöne ilişkin istinaf itirazları yerinde görülmemiştir.Tedavi giderlerine yönelik istinaf itirazına gelince; karara dayanak yapılan aktüer bilirkişi ek raporu davacı vekiline e-tebliğ ile tebliğ edilmiş,
 davacı vekili tarafından bu rapora itiraz edilmemiştir. HMK'nın 357. maddesi gereğince, bölge adliye mahkemesince resen göz önünde tutulacaklar dışında, ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenilmez, yeni delillere dayanılamaz.
@@ -47,6 +51,8 @@ davacı vekili tarafından bu rapora itiraz edilmemiştir. HMK'nın 357. maddesi
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2024/1072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048941800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -64,6 +70,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A-Davalı vekilinin istina
 
 ## İstanbul BAM 9. HD 2024/1066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052797000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -77,6 +85,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile daval�
 
 ## İstanbul BAM 8. HD 2024/1032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039596900)
+
 Dava; trafik kazası neticesinde meydana gelen, bedensel zarara dayanılarak açılmış, maddi tazminat isteğine ilişkindir.
 
 …
@@ -89,6 +99,8 @@ A.Ş. unvanlı iş yerinde hizmet akdi ile çalıştığı ve gelirinin de asgar
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul 1. Asliye Ticaret Mahkemesi'nin 06/12/2023 tarih ve 2015/954 Esas 2023/755 Karar sayılı kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun yukarıda (2) sayılı bentte gösterilen nedenle KABULÜNE, öteki istinaf itirazlarının ise (1) sayılı bentte açıklanan sebeplerle REDDİNE, a-)İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine, b-)İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c-)İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren üzerinde bırakılmasına, 2-)İstanbul 1. Asliye Ticaret Mahkemesi'nin 06/12/2023 tarih ve 2015/954 Esas-2023/755 Karar sayılı kararının HMK.m.353/1-b/2 hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061248700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin yolcu olarak bulunduğu davalı sigorta şirketi tarafından ZMMS sigortası ile sigortalı olan aracın tek taraflı olarak karıştığı kazada 10.06.2016 tarihinde yaralandığını, geçici ve kalıcı iş göremez hale geldiğini belirterek, kalıcı iş göremezlik tazminatı olarak şimdilik 50,00 TL, geçici iş göremezlik tazminatı olarak şimdilik 50,00 TL olmak üzere toplam 100,00 TL'nin temerrüt tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -107,6 +119,8 @@ Geçici iş göremezlik zararlarının TBK'nın 54. maddesi kapsamında zarar g�
 Davacı vekilinin ve davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/990 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060746900)
 
 Davacı vekili dava dilekçesinde; 09.01.2019 tarihinde dava dışı ... sevk ve idaresinde olup davalı Sigorta şirketine ZMMS poliçesiyle sigortalı olan ... plakalı otobüsün tek taraflı yaptığı kaza sonucu araçta yolcu olarak bulunan davacının yaralandığını, bu sebeple; şimdilik geçici iş göremezlik zararı nedeniyle 100,00 TL, sürekli işgöremezlik zararı olarak toplam 100,00 TL tazminatın davalıdan kaza tarihinden itibaren yasal faizi ile tahsilini istemiştir.
 
@@ -127,6 +141,8 @@ Her iki rapor arasında, trafik kazasına ilişkin benzer yaralanmalar tespit ed
 
 ## İzmir BAM 11. HD 2024/982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027831900)
+
 Davalı ... ve ... Ltd Şti. vekili, mahkemenin görevli olmadığını, kazanın Torbalı ilçesinde meydana geldiğini, yetkili mahkemenin Torbalı mahkemeleri olduğunu, müvekkili ...'ın kusursuz olduğunu, ceza dosyasında kendisine atfedilen kusuru kabul etmediklerini, davacının astsubay emeklisi olması nedeniyle maddi zararının bulunmadığını, kendisine ait zeytinlikleri işleyememesinden kaynaklanan zararın kazadan doğmadığını, taleplerinin sebepsiz zenginleşmeye yönelik olduğunu, faiz talep edilebileceğini savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -144,6 +160,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 40. HD 2024/973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058866500)
+
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -159,6 +177,8 @@ Sigorta AŞ'nin zimmetini kabul ettiklerini, iş bu hasar dosyasına ilişkin he
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davacılar ... ve ... vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2024/972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038119000)
 
 Geçici iş göremezlik zararı 12.212,13-TL, sürekli ve kısmi iş göremezlik zararı 57.822,87-TL, bakıcı gideri kalemi 7.465,50-TL olmak üzere toplam 77.500,50-TL'nin KTK'nın 99. maddesi gereğince 31/05/2017 tarihinden itibaren işleyecek ve hesaplanacak yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine" karar verilmiş, karara karşı davalı vekilince istinaf kanun yoluna başvurulmuştur.Davalı vekilinin istinaf nedenleri; başvuru şartının usulüne uygun şekilde yerine getirilmediği, hükme esas alınan maluliyet raporunun yanlış yönetmelik hükümleri uygulanarak düzenlendiği, kusur oranının Adli Tıp veya alanında uzman bilirkişi heyetinden alınması gerektiği, kusura yönelik raporun hüküm kurmaya elverişli olmadığı, geçici iş göremezlik zararının ve bakıcı giderinin teminat kapsamında bulunmadığı, davacıya ailesi tarafından bakılması nedeniyle bakıcı gideri tazminatından %50 oranında indirim yapılması ve bakıcı giderinin net asgari ücret üzerinden hesaplanması gerektiği, varsa SGK tarafından yapılan ödemenin mahsubu gerektiği, davacının koruyucu ekipman takmaması nedeniyle müterafik kusur indirimi yapılmamasının hatalı olduğu, usulüne uygun başvuru olmadığından müvekkili şirketin
 temerrüde uğramadığı için ancak dava tarihinden itibaren faiz işletilebileceği, kaza sonrası davacı tarafça şikayetçi olunmaması nedeniyle tazminat talep hakkının da bulunmadığı hususlarına ilişkindir.Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, başvurunun yazılı olarak yapılmış olmasına, hükme esas alınan maluliyet raporunun kaza tarihinde yürürlükte bulunan Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümleri uygulanarak düzenlenmiş olmasına, dosya kapsamına, kazanın oluş şekline uygun, ayrıntılı ve denetime açık nitelikteki kusura yönelik bilirkişi raporunun hükme esas alınmasında usulsüzlük görülmemesine, bedensel zarar niteliğindeki geçici iş göremezlik zararı ile bakıcı giderine ilişkin zararın davalının sorumluluğunda olmasına, bakıcı giderinin, brüt asgari ücret üzerinden hesaplanmasının ve hükmedilen bakıcı giderinden aile içi dayanışma gerekçesiyle hakkaniyet indirimi yapılmamasının Yargıtay ilgili

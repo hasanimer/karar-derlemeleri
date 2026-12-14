@@ -83,6 +83,8 @@ itibaren 2 yıl içerisinde açılmış olması nedeniyle sonuca etkisi olmadı�
 
 ## İstanbul BAM 40. HD 2021/1178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683210700)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -118,6 +120,8 @@ Dairemiz kaldırma kararı doğrultusunda İDM tarafından Müteveffa .... iliş
 
 ## İstanbul BAM 45. HD 2021/1040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701042000)
+
 Dava, trafik kazası sonucu cismani zarara uğrayan sigortalısı için tedavi gideri ödeyen davacı sağlık sigortacısının ödediği bedelin, rücuen tahsili istemine ilişkin başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -132,6 +136,8 @@ Mahkemece verilen karar sonuç itibariyle doğru olduğundan hükmün, gerekçes
 HÜKÜM: Yukarıda açıklandığı üzere; 1-Davalı tarafın istinaf başvurusunun kabulü ile, 6100 sayılı HMK'nun 353/1.b.2 bendi uyarınca İstanbul Anadolu 8. Asliye Ticaret Mahkemesi, 2016/1202 Esas, 2018/346 Karar ve 19/04/2018 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 9. HD 2021/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664228000)
 
 Dava, yaralamalı trafik kazası, sürekli işgöremezlik tazminatı ve sürekli işgöremezlik nedeni ile bakıcı gideri istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -149,6 +155,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2021/956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660810500)
+
 İstinaf nedenleri; her ne kadar mahkemece KTK'nun 111.maddesi gereğince 2 yıllık hak düşürücü sürenin geçirilmiş olduğundan bahisle davanın reddine karar verilmiş ise de, hükme dayanak kılınan "Makbuz ve İbraname" başlıklı belgenin taraflarına tebliğ edilmediği gibi, belge aslının da mahkemeye sunulmadığı, oysa belgenin aslının getirtilerek imzanın müvekkile ait olup olmadığının araştırılması gerektiğini, zira belgedeki imzanın vekil edenine ait olmadığını düşündüklerini, kaldı ki belgede belirtilen ödemenin hangi zarar kalemine ilişkin olduğunun da açıklanmadığı, ödemeye konu hasar dosyasında vekil edenine ait bir maluliyet raporu da bulunmadığından, yapılan bu ödemenin kalıcı iş göremezlik zararına ilişkin olduğunun kabulü edilmeyeceği, vekil edenince zararının boyutunun dosyada temin edilen ATK raporu ile öğrenildiği, eldeki davanın da 8 yıllık ceza zaman aşımı süresi dolmadan açılması karşısında, zaman aşımı süresinin de geçirilmediğinin gözetilmesi gerekirken, hatalı bir takım değerlendirmeler sonucunda yazılı biçim ve şekilde davanın reddine karar verilmesinin usul ve yasaya aykırı olduğuna yöneliktir.
 Dava, trafik kazası sonucunda meydana gelen yaralanmaya bağlı olarak açılmış kalıcı iş göremezlik zararının tazmini isteğine ilişkindir. İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dosya kapsamından 01/03/2006 tarihinde meydana gelen trafik kazasında, davacının yaralandığı, kendisine sigorta şirketi tarafından "makbuz ve ibraname" başlıklı belge uyarınca 01/06/2006 tarihinde 7.381,00-TL tazminat ödemesi yapıldığı, anlaşılmaktadır. Ne var ki ödemeye dayanak kılınan bu belgede, ödemenin hangi zarara ilişkin olduğu konusunda bir açıklık bulunmadığı gibi, söz konusu bu belgede "...ödenen tazminat nispetinde her türlü hukuk ve müddeiyattan rücu kabil olmamak üzere ibra ettiğimizi beyan ve tespit ederim" denildiğinden, bu ödemenin kısmi bir ödeme olduğu konusunda duraksamamak gerekir.
 
@@ -161,6 +169,8 @@ Hal böyle olunca mahkemenin söz konusu bu belgenin, kalıcı sakatlık tazmina
 HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664223700)
 
 Dava, yaralamalı trafik kazası nedeniyle tedavi ve iyileştirme masrafları istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

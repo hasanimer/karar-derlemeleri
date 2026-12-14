@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/1930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704213600)
+
 Dava yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -60,6 +62,8 @@ Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 ma
 
 ## İstanbul BAM 40. HD 2021/1875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717005000)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -75,6 +79,8 @@ Nitekim 5607 sayılı Sigortacılık Kanununun Sigorta Sözleşmeleri başlıkl�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar ... ve ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2021/1869 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702319800)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -107,6 +113,8 @@ Sigorta şirketi yönünden davanın reddine karar verilmesi gerekmiş ve aşağ
 
 ## İstanbul BAM 9. HD 2021/1863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702877800)
+
 Caddesinin ana arter olduğu bu nedenle de İstanbul Büyükşehir Belediyesinin uhdesinde olduğu belirtildiğini, ayrıca zabıta müdürlüğü tarafından da bahse konu yerde yapılan incelemede herhangi bir kanaate varılamadığı belirtildiğini, bu nedenle de konunun Beylikdüzü Kaymakamlığı İlçe Emniyet Müdürlüğü ekipleri veya İBB tarafından değerlendirilmesi gerektiği belirtildiği halde, yerel mahkemece İBBye müzekkere yazılmadığı geçiş üstünlüğünün hangi araca ait olduğu tam olarak araştırılmadığını, dosyada alınan bilirkişi raporunda her ne kadar kaza mahalline gidilip keşif yapılmış olsa da hatalı verilerle hatalı kusur değerlendirmesi yapıldığını, davacıya ait aracın kavşaklarda geçiş önceliğine uymadığı belirtilerek asli ve tam kusurlu bulunmuş ise de kaza mahallinde kavşak olmadığını, bilirkişinin kusura ilişkin değerlendirmelerinin hatalı olduğunu belirterek istinaf başvurusunda bulunmuştur. Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 Mahkemenin hükme esas aldığı keşif sonucu düzenlenen kusur bilirkişi raporuna göre, kazanın meydana geldiği yerin bölünmüş yol olduğu, bu durumda Karayolları Trafik Kanunun 57B/4 maddesi gereğince bölünmüş yola çıkan sürücülerin yoldan geçen araçlara geçiş hakkını vermek zorunda olup, bölünmüş yola çıkan ... plakalı araç, ... plakalı çekici kamyonun geçişini beklemediği ve çarptığı için ve sürücülerin sağ veya sola dönerken karayollarını kullananlar için tehlike oluşturabilecek ve bunların hareketlerini zorlaştıracak şekilde davranmaları kuralı gereğince ... plakalı aracın dönüş yapacağı esnada ... plakalı çekici kamyonun hareketini zorlaştırdığından davacıya ait ... plakalı aracın şoförünün kusurlu olduğu belirlenmiştir. Kaza nedeniyle düzenlenen kaza tespit tutanağında; davacıya ait ... plakalı aracın sürücüsünün KTK 157/8 (kavşaklarda geçiş önceliğine uymama) maddesini ihlal ettiği tespit edilmiştir.
 
@@ -116,6 +124,8 @@ Caddesinden kavşağa giren aracın geçiş üstünlüğü olduğu açıklanarak
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/1836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700809600)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -130,6 +140,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## Adana BAM 3. HD 2021/1799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695844400)
+
 Davalı ... vekili cevap dilekçesinde özetle; ... tarihinde meydana gelen, ... plakalı aracın karışmış olduğu kaza neticesinde araç sürücüsü ...'in vefat ettiğini, müvekkilleri aleyhine her ne kadar müteveffanın eşinin %100 oranında kusurlu olduğundan bahisle dava açılmış ise de taraflarınca Ankara 2 Asliye Ticaret Mahkemesinin ... Tal.
 
 …
@@ -143,6 +155,8 @@ Soruşturma sayılı dosya içeriği, trafik kazası tespit tutanağı, olay yer
 levhası ve trafik emniyet konileri ile kendisine bildirilmişi olduğu halde normal seyrine seyrini sürdürmeye çalışmakla aracın hızını düşürmemekle, yolun sağ kenarındaki emniyet şeride üzerinden seyrini sürdürmek isterken emniyet şeridi üzerinde trafik zorunluluğu nedeni ile duraklamış bulunan araçları gördüğü halde sol arkasından gelmekte olan trafiği kontrol etmeden aniden ve kontrolsüz olarak sola doğru manevra yaparak, sol arkasından gelmekte olan ... plakalı kamyonun seyir şeridine tecavüz edip bu araç tarafından sol yan arka kısmına çarpılmakla olayın meydana gelmesinde %50 oranında kusur olduğu kanaatine varılmıştır. Bu nedenle yazılı şekilde kusur oranın kabulü ile karar verilmiş olaması yerinde görüldüğünden taraf vekillerinin istinaf başvurusu haksız bulunmuştur.
 
 ## İstanbul BAM 9. HD 2021/1793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701306800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

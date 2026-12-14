@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885505400)
+
 Dairesince "2918 sayılı Kanun'un 25.02.2011 tarihinde yürürlüğe giren değişik 98. maddesinde, trafik kazaları sebebiyle sunulan sağlık hizmet bedellerinin Sosyal Güvenlik Kurumu tarafından karşılanacağının belirtilmesine rağmen, dava konusu Yönetmelik hükmüyle, tedavi giderlerinin, Kurumun sosyal güvenlik politikaları uyarınca belirlemiş olduğu Sağlık Uygulama Tebliğinde yer alan hükümler doğrultusunda karşılanacağı yönünde kısıtlama getirilmesinde hukuka uyarlık bulunmamaktadır." gerekçesiyle;
 Trafik Kazaları Nedeniyle İlgililere Sunulan Sağlık Hizmet Bedellerinin Tahsiline İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 4. maddesinin 1. bendinde yer alan "Kurum tarafından Sağlık Uygulama Tebliğinde (SUT) yer alan hükümler doğrultusunda" ibaresinin 14/11/2013 tarihinde yürütmesinin durdurulmasına, 16/03/2016 tarihinde de "Trafik Kazaları Nedeniyle İlgililere Sunulan Sağlık Hizmet Bedellerinin Tahsiline İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 4. maddesinin 1. bendinde yer alan "...Sağlık Uygulama Tebliğinde (SUT) yer alan hükümler doğrultusunda" ibaresinin iptaline karar verilmiş olmakla trafik kazalarına bağlı acil hal teşkil eden tedavi giderlerinden özel veya devlet hastanesi ayrımına gidilmeksizin ve SUT konusunda bir değerlendirme yapılmaksızın “tüm” tedavi giderleri Sosyal Güvenlik Kurumunca karşılanacağı anlaşılmış olup Danıştay 15.
 Dairesinin verdiği yürütmeyi durdurma kararından sonra 23/04/2015 tarihli Resmi Gazetede yayımlanan 6645 sayılı Kanunun 60. maddesiyle 2918 sayılı Karayolları Trafik Kanunu'nun 98. maddesinin birinci fıkrasına “kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın” ibaresinden sonra gelmek üzere “genel sağlık sigortalısı sayılanlar için belirlenen sağlık hizmeti geri ödeme usul ve esasları çerçevesinde” ibaresi ile “Ancak, Sosyal Güvenlik Kurumu, bu kapsama girenler yönünden genel sağlık sigortalısı sayılanlar için belirlenen sağlık hizmetlerine ilave sağlık hizmetlerini belirler, protez ve ortezler için farklı birim fiyatı tespit eder.
@@ -35,6 +37,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İstanbul BAM 13. HD 2023/380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871582900)
+
 İş dosyasından rapor tanzim edildikten sonra, davacının piyasa değerinin kat ve kat altında bir değerle ayıplı bu aracı sattığını, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 25.000 TL araçtaki değer kaybının davalı taraftan tazminini talep ettiklerini belirterek davanın kabulü ile araçtaki gizli ayıptan kaynaklanan fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 25.000 TL ve davacının yoksun kaldığı kar olan şimdilik 5.000 TL'nin 21/06/2016 tarihli ihtarnamenin tebliğ tarihinden itibaren işleyecek ticari faizleriyle ile birlikte davalıdan alınarak davacıya verilmesine, vekalet ücreti ve yargılama giderlerinin karşı taraftan tahmiline karar verilmesini talep ve dava etmiştir.
 Davalı vekili cevap dilekçesi ile, davacının ... plakalı aracı satın almak için ön ödeme yaptığını ancak 3 gün içinde almadığından aracın başkasına satıldığını, bunun üzerine davacıya daha pahalı olan ... plakalı aracın satıldığını, davacının 1000 TL ön ödeme yaptığını, aracın 129.000 km de olduğunu, davacının 3 gün içinde aracın satış bedelini ödemesi gerektiğini aksi halde sistemin rezervasyonu otomatik olarak iptal ettiğini, davacının usulüne uygun ayıp ihbar yapmadığını, gönderilen ihtarnamenin süresinde gönderilmediğini, davacının aracı alırken muayene ettiğini, bu durumda ayıpları kabul etmiş olduğunu, davacının aracı dava tarihinden önce sattığından aktif husumet ehliyetinin olmadığını, davanın reddinin gerektiğini, davacının aracın noter satış evrakını sunması gerektiğini, tespit işleminin davalının yokluğunda yapıldığını, bu nedenle kabul etmediklerini, davacının 2011 model ikinci el araç satın aldığını, araç üzerinde uzman akademisyenlerden oluşan heyetçe rapor düzenlenmesi gerektiğini, aracın ileri teknoloji barındırdığını, ayıplı olup olmadığının ancak uzmanlarca anlaşılabileceğini, davacının henüz şirket kurmadan fatura düzenlediğini, şirketin 30/12/2016 tarihinde
 kurulmasına rağmen 27/06/2016-27/07/2016-19/08/2016-26/11/2016 tarihinde fatura düzenlediğini, davacının henüz kurmadığı bir şirketle ticari kazanç elde edemeyeceğini belirterek davanın reddini istemiştir.
@@ -44,6 +48,8 @@ kurulmasına rağmen 27/06/2016-27/07/2016-19/08/2016-26/11/2016 tarihinde fatur
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; Bakırköy 6. Asliye Ticaret Mahkemesi'nin 06/10/2020 tarih ve 2018/496 Esas - 2020/529 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 4. HD 2023/24 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850002600)
 
 İLK DERECE MAHKEMESİ KARARI: Kayseri 2.Asliye Ticaret Mahkemesinin 2022/443 D.İş esas ve 2022/448 karar sayılı kararı ile ; davalı/birleşen dosya davacısı ... vekilinin celse harcına hükmedilmesine dair 02/06/2022 tarihli ara karardan dönülmemesine dair reddi hakim talebine ilişkin sebebinin HMK'nın 36. Maddesinde yazılı sebepler arasında olmadığı, ayrıca hakimin tarafsızlığından şüpheyi gerektirecek başkaca somut bir delil de sunulmadığı, iddiaların soyut mahiyette olup hukuki bir dayanak gösterilmediği kanaatine varılmakla davalı/birleşen dosya davacısı ... vekilinin reddi hakim talebinin reddine, 1.000,00 TL para cezası ile cezalandırılmasına karar verilmiştir.
 
@@ -63,6 +69,8 @@ Kayseri 2.Asliye Ticaret Mahkemesi'nin 09/11/2022 tarih 2022/443 D.İş esas ve 
 
 ## İstanbul BAM 13. HD 2022/1802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842860400)
+
 Yazılı bir yıllık zamanaşımı süresinde olacak şekilde 30.12.2015 tarihinde açıldığı anlaşılmakla zamanaşımı itirazının reddine karar vermek gerektiği, Dava konusu olayda faturalar, gümrük beyanamesi, dolaşım belgesi, konişmento talimatında, davacı ihracatçı firma, dava dışı ...ise alıcı olarak yer aldığı, Davalının da akdi taşıyıcı sıfatında olduğu ve fiili taşımanın dava dışı ... firması tarafından yapılmış olduğu, dolayısıyla davalının aktif husumet itirazının reddi gerektiği, Dava konusu 620.00 kg. ağırlığındaki 500 adet meta flans niteliğindeki emtianın fiili taşıyıcı ... firması tarafından ... /... pkalı çekici -dorse tır ile taşınmakta iken 25.01.2015 tarihinde Bulgaristan'da tek taraflı trafik kazası yaparak devrildiği, olay sonrası yapılan inceleme sonucu düzenlenen ekspertiz raporuna göre dava konusu emtianın sağlam olduğunun tespit edildiği, emtianın taşıma sırasında hasarlandığına dair her hangi bir hasar tespiti bulunmadığı, davacının dava konusu malların hasarlandığı gerekçesi ile uğradığı zarar bedeli 2.259,21 Euronun talep edildiği, faturalarda da mal değerinin 2.259,21 Euro olarak yazılı olduğu, ancak bilirkişi raporunda ve ekspertiz raporunda malın hasarlanmadığı
 tespit edilmekle; davacının hasar bedeli talep edemeyeceği, gecikmeden doğan zarar bedeli ve navlun bedeli talep edebileceği; oysa davacının dava dilekçesinde sadece hasar bedeli talep ettiği, gecikmeden doğan zarar bedeli ve navlun bedeli talebinin bulunmadığı anlaşılmakla; taleple bağlılık ilkesi de dikkate alınarak davanın reddine karar vermek gerektiği " gerekçesi ile " Davanın reddine, " dair verilen karar davacı tarafça istinaf edilmiş, İstanbul Bölge Adliye Mahkemesi'nin 2017/439 Esas 2017/493 Karar sayılı ve 27/09/2017 karar tarihli ilamıyla; "... Davacı vekilinin dava ve istinaf dilekçesinde de açıkça belirtildiği gibi davacının tazminat talebi taşıma konusu ürünlerin zarar görmesi nedenine dayalı olmayıp bu ürünler yerine üretilip alıcıya gönderilen ürünler nedeniyle uğranıldığı iddia edilen zararın tazmini istemine ilişkindir.
 
@@ -71,6 +79,8 @@ tespit edilmekle; davacının hasar bedeli talep edemeyeceği, gecikmeden doğan
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/1771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816761000)
 
 Takip yetkisi, sigortacılık yapan kurum veya kuruluşlar ya da Hesap nezdinde yapılacak işlemleri kapsar. (2)Tazminat alacağı, sadece hak sahibine veya avukatına ödenir ve birinci fıkrada belirtilen kişiler de dahil olmak üzere hiç kimseye devredilemez. (3)Bu maddenin uygulanmasına ilişkin usul ve esaslar Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumunca belirlenir." düzenlemesi getirilmiştir. İlk Derece Mahkemesince "Huzurdaki dava, dava dilekçesi ekinde bulunan 07.06.2021 tarihli temlik sözleşmesinden de anlaşılacağı üzere davacı davayı bu temlik sözleşmesi kapsamında açmıştır. Kanunun emredici hükmü gereği temlik söz konusu olamayacağından HMK 114/1-d. madde hükmü gereği davacının aktif husumet ehliyetine sahip olmadığı" gerekçesiyle açılan davada dava şartlarının mevcut olmadığı açıklanarak davanın usulden reddine karar verilmiştir. Somut uyuşmazlıkta dosya incelendiğinde sigortalı ... plakalı aracın trafik kaydına göre malikinin ... A.Ş. olduğu , dava dışı ...
 A.Ş. ile davacı arasında uzun dönem otomobil operasyonel kiralama ve hizmet sözleşmesi imzalandığı, aracın bu sözleşme kapsamında kiracı olan davacıya teslim edildiği, araç davacının kullanımındayken 01/03/2021 tarihinde çalındığı, çalındıktan sonra da trafik kazasına uğramış ve hasarlı şekilde bulunduğu, davacı kiracının hasar bedelini kiralayana ödemesi nedeniyle dava dışı kiralayan ... A.Ş. ile davacı arasında ayrıca 07/06/2021 tarihli temlik sözleşmesi de imzalandığı, araç için davalı ... nezdinde kaza tarihini de kapsar 18/12/2020 başlangıç tarihli genişletilmiş kasko filo sigorta poliçesi bulunduğu, bu poliçe kapsamında hasar bedelinin tazmininin talep edildiği anlaşılmaktadır.
@@ -81,6 +91,8 @@ Mahkemece, işin esasına girilip iddia ve savunma doğrultusunda inceleme ve de
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/1333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785913300)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -96,11 +108,15 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 8. HD 2022/1015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782883800)
+
 6100 sayılı HMK'nun dava şartlarını düzenleyen 114.maddesinin d bendi hükmü uyarınca; bir davada, davacının taraf ehliyetine sahip bulunması gerekli olup, kamu düzeninden olan dava şartı davanın her aşamasında mahkemece re'sen gözetilmelidir. Hal böyle olunca, ilk derece mahkemesince; dava açan ... kimlik numaralı ...'nun talep konusu kaza neticesinde bedensel zarara uğrayan ve aynı zamanda 22/06/2009 günlü trafik kazasına karışan ... plaka sayılı sigortalı araç sürücüsü olan kişi olup olmadığı, bu kişi değil ise eldeki davada aktif husumet ehliyetine sahip bulunup bulunmadığı hususu üzerinde durulmadan, yazılı biçim ve şekilde karar verilmiş olması, HMK.m.353/1-a/4 hükmü kapsamındaki hali oluşturacağından, davacı vekilinin istinaf başvurusunun açıklanan bu nedenle kabulü ile ilk derece mahkemesince verilen kararın kaldırılması gerektiği sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir.
 
 KARAR/ Gerekçe uyarınca; 1/Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 7. Asliye Ticaret Mahkemesi'nin 23/02/2021 tarih ve 2015/525 E.- 2021/150 K. sayılı kararının HMK.m.353/1-a/4 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782861400)
 
 Dava; trafik kazasından kaynaklanan araç hasar bedeli ve değer kaybı istemine ilişkindir.
 
@@ -110,6 +126,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usûl ve yasaya uygun olan ve başlıkta yazılı
 
 ## İstanbul BAM 8. HD 2022/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757312000)
+
 Şti.ne ihbarı ile Sigorta Tahkim Komisyonunun 2017/E.170163 sayılı dosyasının celbi gerektiği, davacının aktif husumet ehliyetinin bulunmaması nedeniyle davanın husumet yokluğundan reddine karar verilmesi gerekirken eksik inceleme sonucu kabulüne karar verilmesinin hatalı olduğu, bilirkişi raporunda hatalı olarak belirlenen değer kaybı tutarının hükme esas alınmasının hatalı olduğu, kabul anlamına gelmemek kaydı ile ıslah edilen rakam için ıslah tarihinden faize hükmedilmesi gerekirken temerrüt tarihinden faize hükmedilmesinin hatalı olduğu hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazasından kaynaklanan araçtaki değer kaybı bedelinin ve ekspertiz ücretinin temliken tahsili istemine ilişkindir. Davalıya ZMMS ile sigortalı ve dava dışı ... San. Tic. Ltd. Şti'ne ait ... plakalı aracın 18/01/2017 tarihinde dava dışı ... Tic. Ltd Şti.’ne ait ... plakalı araca çarpmak suretiyle maddi hasarlı trafik kazası meydana geldiği, kaza sonucu ... plakalı araçta değer kaybı oluştuğu, meydana gelen değer kaybı alacağının dava dışı araç maliki ... Tic. Ltd.
 Şti.nin davacıya temlik ettiği, davacının da bu temliknameye dayanarak bu davayı açtığı, anlaşılmıştır. Somut olayda temlik alan davacı taraf 21/03/2017 tarihli dilekçesi ile; fazlaya ilişkin haklarını saklı tutarak 300,00-TL değer kaybı zararı ile 354, 00-TL ekspertiz ücretinin davalıdan tahsiline karar verilmesini istemiş, temlik eden dava dışı ... plakalı araç maliki ise 22/03/2017 tarihli dilekçesi ile davalı sigorta şirketi aleyhine Sigorta Tahkim Komisyonuna başvurarak araçta oluşan değer kaybının tazmini talep etmiş, Sigorta Tahkim Komisyonunca 17/05/2017 tarihinde "başvurunun kabulü ile 4.250,00 TL'nin 17/03/2017 tarihinden itibaren işleyecek yasal faizi ile davalı ... Sigorta A.Ş'den tahsili ile ... San. Tic. Ltd.
 
@@ -118,6 +136,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usûl ve yasaya uygun olan ve başlıkta yazılı
 HÜKÜM/ Gerekçe uyarınca; 1-)Davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.nun 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733509300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, davacının alacağı temlik aldığı dava dışı ...'nun, ... plaka sayılı aracın maliki olan dava dışı ... tarafından verilen 17/08/2017 tarihli vekaletname ile vekil tayin edildiği, ancak ...'ün 03/10/2017 tarihli azilname ile ...'yu vekaletten azlettiği, azilnameye ilişkin tebligatın 05/10/2017 tarihinde ...'ya tebliğ edildiği, ...'nun duruşmadaki beyanlarında aynı gün ya da bir gün sonra temlik alan davacıya durumu bildirdiğini belirttiği, iş bu davanın da 05/10/2017 tarihinde açılması bir bütün olarak değerlendirildiğinde, ... tarafından davacıya yapılan temlikin geçersiz olduğu, bu nedenle davacının aktif husumetinin bulunmadığı gerekçesiyle davanın aktif husumet yokluğu nedeniyle usulden reddine karar verilmiştir.
 
@@ -151,6 +171,8 @@ Kazaya karışan ..... plakalı aracın ZMSS poliçesi dava dışı ... ile dava
 
 ## İstanbul BAM 9. HD 2021/2085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712209200)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -163,6 +185,8 @@ ATK'dan alınan maluliyet raporuna göre davacı ...'ın trafik kazasına bağl�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalılar ... Ltd. Şti ve ... vekilinin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/1398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715649400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece ''Mahkememizin 2020/578 Esas sayılı dava dosyasının ön inceleme duruşmasında davalı ... Sigorta A.Ş yönünden tefrik kararı verilmiş, diğer davalı SGK yönünden halefiyet kuralı gereği Asliye Hukuk Mahkemesine görevsizlik kararı verilmiş, yukarıda adı geçen davalı ...
 

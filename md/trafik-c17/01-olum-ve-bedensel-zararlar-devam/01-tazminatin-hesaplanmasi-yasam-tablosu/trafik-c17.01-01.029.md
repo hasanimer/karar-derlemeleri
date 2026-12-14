@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2022/1192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808664400)
+
 23.12.2016 tarihinde davacı ... adına 131.824,50-TL, davacı ... adına 10.971,78-TL tazminat ödemesi yapılmış olup bu ödemeler nedeniyle müvekkili şirket ve sigortalı araç sürücüsünün davacı tarafından maddi tazminat bakımından ibra edildiği, müvekkilinin herhangi bir sorumluluğu kalmadığından davanın reddi gerekirken kabulüne karar verilmesinin hatalı olduğu, hükme esas alınan 06.11.2018 tarihli hesap bilirkişi raporunda hesaplamanın 01.06.2015 tarihinde yürürlüğe giren Trafik Sigortası Genel Şartları’nda belirtilen aktüeryal yöntemle “ iskonto oranı (teknik faiz) %1,8” esas alınarak yapılması gerekirken, %10 artırım-%10 iskonto yöntemine göre yapılmış olmasının hatalı olduğu, hükme esas alınan bilirkişi raporunda da bakiye ömre ilişkin tespitler bölümünde Genel Şartlara atıf yapıldığı ve bu doğrultuda TRH 2010 yaşam tablosunun esas alındığı belirtilmiş olmasına rağmen aynı Genel Şartlar’da yer alan %1,8 iskonto oranının hesaplamada kullanılmamış olmasının, raporun kendi içerisinde çelişki yarattığı, bilirkişi raporunda müteveffanın oğlu davacı ...’ın 22 yaşına kadar destekten yoksun kalacağı belirtilerek hesaplama yapıldığı, ancak yerleşik Yargıtay uygulamalarına göre destekten
 yoksun kalan çocuğun yükseköğrenim yaptığı tespit edilemediği takdirde erkek çocukları için 18 yaşında desteğin sona ereceği açık olduğu, ...’ın yükseköğrenim gördüğüne ilişkin herhangi bir resmi evrak bulunmadığı gibi hakkında yapılan sosyal ve ekonomik durum araştırması tutanağında görüleceği üzere davacının ‘ortaokul mezunu’ olduğu beyanıyla sabit olup 22 yaşına kadar destekten yoksun kalma tazminatı hesaplanmış olmasının hatalı olduğu, müvekkili sigorta şirketi ödemeyi gerçekleştirdiğinden, diğer şartların varlığı halinde ancak dava tarihinden itibaren faiz işletilmesi gerekirken 23/12/2016 tarihinden itibaren faiz işletilmesinin hatalı olduğu, hususlarına ilişkindir. İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Asıl ve birleşen dava, trafik kazasından kaynaklanan destekten yoksun kalma maddi tazminatı istemine ilişkindir. Dosya kapsamından; 27/10/2016 kaza tarihinde davalı ...
 
@@ -35,6 +37,8 @@ HÜKÜM/ Gerekçe uyarınca,1/İstanbul 6. Asliye Ticaret Mahkemesi'nin 30/05/20
 …
 
 ## İstanbul BAM 8. HD 2022/1181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808345300)
 
 İhtisas Dairesinden temin edilecek raporla belirlenmesini ve 01/06/2015 tarihinde yürürlüğe giren ZMMS Genel Şartlardaki değişiklik nedeniyle, geçici iş görememezlik dönemine ait zararların poliçenin teminatı kapsamı dışına çıkarıldığının gözetilmesi gerektiğini beyanla, davanın reddine karar verilmesini savunmuştur.
 Mahkemece yapılan yargılama sonucunda; davacının yaralanmasıyla sonuçlanan trafik kazasının oluşumunda tescilsiz motosiklet sürücüsünün tam kusurlu olduğu, davacının kaza neticesinde %15 maluliyete uğradığını, iyileşme süresinin 9 ay bulunduğu, tescilsiz ve sigortasız aracın silindir hacminin 50 cc nin üzerinde olması nedeniyle ZMM sigortası yaptırması zorunlu araçlardan olduğu, bu durumda ...nın sorumluluğu yoluna gidilebileceği, TRH 2010 yaşam tablosu, %100 kusur, %15 maluliyet baz alınarak yapılan aktüer bilirkişi hesaplamasının hükme esas alınabileceği, ancak sigortasız araç sürücüsü ... ve davacı kazalının arkadaş oldukları ve taşınmanın davacının menfaatine uygun bulunduğu, bu durumda belirlenen geçici ve kalıcı iş göremezlik zarar miktarlarından %20 oranında hatır taşıması indirimi yapılarak hüküm tesis edilmesi ve dava tarihinden itibaren temerrüt faizine hükmedilmesi gerektiği anlaşılmış ise de kısa kararda hata yapılarak geçici iş görememezlik zararından hatır taşıması indirimi yapılmaksızın hüküm tesis edildiği ve dava tarihi de 10/11/2015 olmasına rağmen hiç ilgisi bulunmadığı halde faiz başlangıcı olarak kısa kararda 07/08/2014 tarihi olarak gösterildiği, kısa kararda
@@ -62,6 +66,8 @@ Davalı ... Sigorta A.Ş. vekili ve davalı ... Sigorta A.Ş. vekilinin istinaf 
 
 ## İzmir BAM 20. HD 2022/1131 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789305100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket nezdinde ZMMS poliçesi ile sigortalı olan ... plaka sayılı aracın 03/12/2015 tarihinde dava dışı sürücü ... tarafından ehliyetsiz ve alkollü olarak sevk ve idare edilmekte iken %100 kusurlu olarak ... plakalı araca arkadan çarpması sonucunda ...'in vefat ettiğini, kazada vefat eden mirasçıları tarafından müvekkil şirkete yapılan destekten yoksun kalma tazminatı talepli başvuruya istinaden hasar dosyası açıldığını, 92.265,00-TL tazminatın 29/04/2016 tarihide poliçe limiti kapsamında destekten yoksun kalanlara ödendiğini, tazminat ödeyerek poliçeden kaynaklanan sorumluluğu yerine getiren müvekkilinin sigorta sözleşmesinin karşı akidi olan davalı sigortalısına rücu etme hakkına sahip olduğunu belirterek dava konusu aracın trafik kaydına ve davalının mal varlıklarına ihtiyati tedbir konulmasını, davalıya ödenen 92.265,00-TL'nin 29/04/2016 tarihinden itibaren işleyecek olan avans faizi ile birlikte hasiline yargılama giderleri ve vekalet ücretinin davalıya yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -83,6 +89,8 @@ Davacı vekili ve davalı vekilinin İzmir 3. Asliye Ticaret Mahkemesi'nin 23/05
 
 ## İstanbul BAM 9. HD 2022/1109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782665500)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -98,6 +106,8 @@ O halde Mahkemece yapılması gereken, dosyada ki mevcut delil durumuna göre m�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2022/1092 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783924800)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
@@ -153,6 +163,8 @@ Davalı ... ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile Konya 
 
 ## Trabzon BAM 4. HD 2022/1023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846955700)
+
 Davalı vekili cevap dilekçesinde özetle; davanın zamanaşımı süreleri geçtikten sonra açıldığını, müteveffanın sigortalı aracın sürücüsü olduğunu ve müvekkil şirketten tazminat talep etme hakkı bulunmadığını, müteveffanın destek olduğu hususunun ispatlanması gerektiğini, müvekkil şirketin faizden sorumluluğunun sınırlı olduğunu beyan ederek davanın reddini istemiştir.
 
 …
@@ -173,6 +185,8 @@ Davacılar vekili müvekkillerinin murisi ve tek desteği ......'in 28/03/2008 t
 HD'nin 2021/3173-2944 E.K. sayılı artık yerleşik hale gelen içtihadına aykırı olarak PMF 1931 Yaşam Tablosuna göre düzenlenmiş ise de davalı vekili tarafından açıkça bu yönde istinaf talebinin bulunmadığı anlaşıldığından usul ve yasaya uygun olarak verilen karara karşı yapılan istinaf itirazlarının HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2022/1004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780037800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kaza anında yolcu olarak bulunan davacının araç sürücüsü ... ile amca yeğen oldukları, olayda hatır taşımasının söz konusu olduğu, bu itibarla belirlenen tazminatlardan takdiren %20 oranında indirim yapılması gerektiği, davacının hak ettiği geçici iş göremezlik tutarı 9.847,55 TLx80/100=7.878,04 TL, sürekli iş göremezlik zararı tutarı ise 37.961,36 TLx80/100=30.369,08 TL olduğu, davalı ... şirketi sürekli iş göremezlik zararını davadan önce fazlasıyla karşıladığı gerekçesiyle davanın kısmen kabulü ile sürekli iş göremezlik (maluliyet) tazminatı davasının reddine, geçici iş göremezlik tazminatı davasının kısmen kabulüne, 7.878,04 TL geçici iş göremezlik tazminatının ödeme tarihi olan 11.10.2013 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmiştir.
 

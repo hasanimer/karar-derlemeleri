@@ -60,6 +60,8 @@ Bu düzenleme ile sigortacıya başvuru bir dava şartı olarak getirilmiştir. 
 
 ## Ankara BAM 35. HD 2026/297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197265100)
+
 Davalı ... Sigorta A.Ş. vekili cevap dilekçesinde; davacının talebinin açık olmadığını, davanın hak düşürücü süre nedeniyle reddi gerektiğini, ibranameden sonra davayı kabul anlamına gelmemekle birlikte müvekkili şirket sorumluluğunun sigortalısının kusuru ve poliçe limiti ile sınırlı olduğunu, geçici iş göremezlik ve tedavi gideri taleplerinin teminat dahilinde olmadığını, zararın hesabı için seçilecek bilirkişinin aktüerler siciline kayıtlı kişilerden olması gerektiğini, müvekkili şirketin faizden yalnızca dava tarihinden itibaren sorumlu olabileceğini ve bu faizin yasal faiz olması gerektiğini bildirerek, davanın reddini talep etmiştir.
 
 …
@@ -102,6 +104,8 @@ Somut olayda, TTK'nın 5/A maddesi, Karayolları Trafik Kanunu'nun 97 nci maddes
 
 ## İstanbul BAM 8. HD 2026/100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189376500)
+
 Davacı vekili dava dilekçesinde özetle; davalıya ait ... plaka sayılı aracın firari sürücüsünün kusuru ile meydana gelen 11/06/2018 günlü trafik kazasında, vekil edeni şirketin maliki bulunduğu ... plakalı aracın hasarlandığını, müvekkili aracında meydana gelen hasar bedelinin davalıya ait aracın ZMM sigortacısı tarafından karşılanmaması üzerine araç onarımının müvekkili tarafından gerçekleştirildiğini ve bunun için 6.531,30-TL ödeme yapıldığını, ayrıca vekil edeninin kaza neticesinde 400,00-TL kazanç kaybı ve 4.100,00-TL değer kaybı zararına uğradığının da yaptırmış oldukları ekspertiz incelemesiyle belirlendiğini, müvekkilinin uğradığı zararın davalı tarafından giderilmesi gerektiğini, bu nedenle davalı aleyhine İstanbul 31.
 
 …
@@ -124,6 +128,8 @@ faaliyetini sona erdirir ve son tutanağı düzenleyerek durumu derhal adliye ar
 
 ## İzmir BAM 11. HD 2026/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190129000)
+
 Dava, davacıya ait yabancı plakalı araçta oluşan hasar ve değer kaybının karşı aracın zorunlu mali mesuliyet sigortacısı ile işleten ve sürücüsünden tahsili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -131,6 +137,8 @@ Dava, davacıya ait yabancı plakalı araçta oluşan hasar ve değer kaybının
 Davacı tarafça davadan önce davalı sigorta şirketine 2918 Sayılı Kanunun 97.maddesi gereğince başvuru yapıldığından, ayrıca 6325 Sayılı Yasanın 18/A maddesi gereğince arabuluculuk yoluna başvurma şartı aranmadığı halde bu yola başvurulmuş olması nedeniyle dava şartı arabuluculuk ücretinin davacı üzerinde bırakılmasına, …
 
 ## İzmir BAM 4. HD 2025/2333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182641600)
 
 Davacı vekili dava dilekçesinde özetle; 11/07/2020 tarihinde ...Şti. adına kayıtlı, .... tarafından sigortası yapılan ...plakalı aracın ... kontrolünde iken, müvekkilinin maliki olduğu ... kontrolündeki ... plakalı araca çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, polis ekiplerince tanzim edilen maddi hasarlı trafik kaza tutanak ve olay krokisinden de anlaşılacağı üzere meydana gelen kazada müvekkilinin bir kusurunun bulunmadığını, ...'in aracı alkollü (1.16 promil ) kullanması ve tam kusurlu (8/8) olarak gerçekleştirdiğini, ... Şirketinde ... hasar numarası ile dosya açıldığını, zararın giderilmediğini, sigorta şirketinin de zararın kendi ekspertiz raporları ile 17.000,00 TL'ye kadar karşılanacağını, aşan miktarda sorumluluğunun bulunmadığını beyan ettiğini, İzmir 7.
 
@@ -174,6 +182,8 @@ Arabuluculuk ücretine yönelik istinaf itirazları yönünden ise; ilk derece m
 
 ## İstanbul BAM 9. HD 2025/2064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183453400)
+
 Dava, maddi hasarlı trafik kazası nedeniyle hasar bedelinin tahsili talepli maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -187,6 +197,8 @@ A- Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar n
 
 ## İstanbul BAM 8. HD 2025/1328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167396000)
+
 Yasal değişiklikle, zarar gören hak sahipleri ZMSS sigortacısına karşı artık doğrudan dava açamayacak olup yasa ile özel bir dava şartı getirilmiştir.KTK'nın 97. madde değişikliği ile sigorta şirketine başvurunun dava şartı haline getirilmesinin amacı zorunlu mali sorumluluk sigortası kapsamında dava yoluna gitmeden önce rizikonun gerçekleştiği konusunda bilgisi olmayan ilgili sigorta kuruluşuna yazılı başvuruda bulunulmasının sağlanması suretiyle taraflar arasındaki uyuşmazlığın yargıya taşınmadan çözülmesi böylece hem talepte bulunanın tazminat alacağına bir an önce kavuşmasının temini hem de yargının iş yükünün azaltılmasıdır. Görülmekte olan davada; dava tarihi itibariyle 2918 sayılı KTK'nın 97. maddesinde yapılan değişiklik yürürlükte olup, davacı tarafça dava tarihinden önce davalı sigorta şirketine başvuru yapılıp yapılmadığı, dava dilekçesinin içeriğinden anlaşılamadığı gibi bu hususta dosyada her hangi bir bilgi ve belgeye de rastlanmamıştır.Dava şartları, davanın esası hakkındaki yargılamanın devamı için gerekli olan şartlar olup, davanın açılabilmesi için değil, mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır.
 HMK'nın 115/2.maddesi uyarınca mahkeme dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı, dava şartı yokluğu sebebiyle usulden reddeder.Dava açılmadan önce sigorta şirketine başvurulması yönündeki dava koşulu, davanın devamında giderilmesi mümkün dava koşullarından olup, mahkemece resen gözetilmelidir.6325 sayılı Arabuluculuk Kanunu'nun “Dava şartı olarak arabuluculuk” başlığı altında düzenlenen 18/A maddesinin (18) numaralı bendinde “Özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvurma zorunluluğunun olduğu veya tahkim sözleşmesinin bulunduğu hallerde, dava şartı olarak arabuluculuğa ilişkin hükümler uygulanmaz.” hükmü yer almıştır.
 
@@ -198,6 +210,8 @@ HD'nin 27.02.204 tarihli 2022/2982 E. - 2024/2110 K. sayılı ilamı) Dairemizce
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/4 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2025/1102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162920100)
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:Dava trafik kazasından kaynaklanan değer kaybı ve kazanç kaybı tazminatı istemine ilişkindir.2918 sayılı KTK'nin 109. maddesinde haksız fiil niteliğindeki trafik kazalarından doğan tazminat taleplerlerinin, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağı, davanın, cezayı gerektiren bir fiilden doğması ve ceza kanununun bu fiil için daha uzun bir zamanaşımı süresi öngörmüş olması halinde, bu sürenin maddi tazminat talepleri içinde geçerli olacağı hüküm altına alınmıştır.Yine maddi ve manevi tazminat istemlerinin bağlı olduğu zamanaşımı süreleri 6098 sayılı Türk Borçlar Kanunu'nun 72. maddesinde de düzenlenmiştir.6098 Sayılı TBK'nin 72/1. maddesinde "Tazminat istemi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yılın ve her halde fiilin işlendiği tarihten başlayarak on yılın geçmesiyle zamanaşımına uğrar.
 Ancak, tazminat ceza kanunlarının daha uzun bir zamanaşımı öngördüğü cezayı gerektiren bir fiilden doğmuşsa, bu zamanaşımı uygulanır." denilmektedir.Bu durumda taraflar arasında görülen dava; maddi hasarlı trafik kazasından kaynaklanan tazminat isteğine ilişkin olduğundan, uygulanması gereken zamanaşımı süresinin 2 yıl olduğu konusunda herhangi bir duraksama bulunmamaktadır.6098 sayılı TBK'nin 153.maddesinde zamanaşımının durması, 154.maddesinde ise zamanaşımının kesilmesi düzenlenmiştir.Zamanaşımının durması demek, o ana kadar işlemiş olan zamanaşımı süresinin işlediği noktada durması, buna yol açan sebebin ortadan kalktığı andan itibaren kaldığı yerden işlemeye devam etmesi demektir. Zamanaşımının kesilmesi ise, borçlunun veya alacaklının ya da hakimin belli fiillerinin sonucu olarak işlemiş bulunan zamanaşımı süresinin yanması ve kesilmeye neden olan olaydan itibaren yeni bir zamanaşımı süresinin işlemeye başlamasıdır. Zamanaşımının kesilmesi için, zamanaşımının işlemekte olması gerekir.

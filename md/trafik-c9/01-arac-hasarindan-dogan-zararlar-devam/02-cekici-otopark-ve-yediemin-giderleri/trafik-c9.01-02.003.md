@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2024/605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019569500)
+
 Davalı vekili cevap dilekçesinde özetle; Yetkili mahkemenin İstanbul Anadolu Mahkemeleri olduğunu, iş bu sebeple yetkisizlik kararı verilerek davanın usulden reddini talep ettiklerini, davacı tarafından HMK hükümlerine aykırı olarak sunulan dava dilekçesindeki açıklamaları kabul etmediklerini, davacı tarafından sunulacak olan yeni delil listesine ilişkin beyan ve itirazda bulunma hakkını saklı tutarak delil olarak sunulan belgeleri kabul etmediklerini, davacı tarafça dava dilekçesi ekinde gösterilen delillerin taraflarına tebliğ edilmemiş olmakla anılan delillerin taraflarına tebliğini talep ettiklerini, ...
 
 …
@@ -40,6 +42,8 @@ belgesi kayıt ve belgeleri ile davalı ...'in sürücü belgesi fotokopisinin i
 dolayısıyla kaza nedeniyle davacıya ait ... plakalı çekicide 150.072,00 TL hasarın, ... plakalı dorsede 20.000,00 TL+%18 KDV dahil 23.600,00 TL hasarın oluştuğu anlaşılmıştır.
 
 ## Ankara BAM 26. HD 2024/175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002463500)
 
 Davalı ... vekili, haksız fiilden doğan tazminat alacaklarının 2 yıllık zamanaşımı süresine tabi olduğunu ve davanın zamanaşımı nedeniyle reddine karar verilmesi gerektiğini, kazanın meydana gelmesinde davalının kusurlu olmadığını, kazanın meydana gelmesinde davacının aslı kusurlu olduğunu, kaza tespit tutanağında davacının asli kusurlu olduğunun belirtildiğini ve davalıya kusur izafe edilmediğini, davacının kaza sonucunda yaralanmadığını, davacının zararının olduğunu kabul etmemekle birlikte bir zararı varsa zarara ve zararın artmasına kendisinin sebep olduğunu, emniyet kemeri takmayarak buna neden olduğunu, davacının elem ve ızdırap duymasına neden olacak nitelikte bir yaralanması olmadığını, düzenlenen adli raporda hayati tehlikesinin olmadığı, travmanın basit tıbbi müdahale ile giderilebilecek nitelikte olduğunun belirtildiğini, davacının maddi tazminat taleplerinin hukuki ve gerçekçi dayanağı bulunmadığını, talep edilen tazminat miktarının fahiş olduğunu, manevi tazminatın zenginleşme aracı olmadığını belirterek davanın reddini savunmuştur.
 
@@ -65,6 +69,8 @@ Davacı vekili ve davalı ... Sigorta Anonim Şirketi vekilinin istinaf başvuru
 
 ## İstanbul BAM 9. HD 2024/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988590200)
+
 Dava, yaralamalı ve hasarlı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -78,11 +84,15 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ...'ın İlk De
 
 ## İstanbul BAM 37. HD 2023/3419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975192900)
+
 K A R A R Dava, itirazın iptaline ilişkindir. İstanbul 14. Asliye Hukuk Mahkemesince, "... rücuen tahsile konu araç ticari araç olup, yine de davacı ile sigortalısının her ikisinin de ticari şirket olduğu anlaşılmaktadır. Yine birleşen dosya davalısı da gerçek kişi tacir olup, aracın otoparkta kalması amacıyla yapılan bir sözleşme kapsamında araç park halinde iken zararın gelmesi nedeniyle, istemin TTK kapsamında ticari işletmeyi ilgilendirdiği kanaatine varılmakla, yine davacı sigortanın davasının da halefiyete dayanması nedeniyle asıl ilişkideki mahkeme görevli olacağından ticari dava niteliğindeki davada Asliye Ticaret Mahkemelerinin görevli olduğu ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 3.
 Asliye Ticaret Mahkemesi ise, "... davacı sigorta şirketinin kasko poliçesi ile sigortaladığı ... plakalı binek taksiye davalı ...'un işlettiği otoparkta park halindeyken üzerine ağaç devrilmesi sonucu, araçta meydana gelen hasar, onarım bedeli ve değer kaybı zararının rücuen tazmini için dava edildiği,araç malikinin tacir olmadığı , davanın mutlak ticari davalardan olmadığı ve olayın haksız fiilden kaynaklandığı uyuşmazlığın nispi ticari dava niteliğinde de bulunmadığı anlaşılmakla, uyuşmazlığın Asliye Hukuk Mahkemesinde görülerek çözümlenmesi gerekmektedir ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. Yargıtay İçtihadı Birleştirme Genel Kurulunun, 3 Temmuz 1944 tarih ve 5746 sayılı Resmî Gazetede yayımlanan 22.3.1944 tarih ve 37 E. - 9 K. sayılı kararında halefiyet "sigortacının sorumlu kişi aleyhine açacağı dava sigorta poliçesinden doğan bir dava değildir. Bu nedenle, halefiyet davası bir ticari dava sayılamaz. Bu dava, aynen sigortalı kimsenin sorumlu kişiye karşı açmış olduğu bir dava gibidir. Sigortalının muhtelif mahkemelerde dava açma hakkı varsa aynı hak sigortacının halefiyet hakkına dayanan rücu davası için de söz konusudur" şeklinde vurgulanmaktadır.
 Somut olayda, uyuşmazlık, 6102 sayılı TTK'nın 1472. maddesi uyarınca sigorta şirketi tarafından "Kasko Poliçesi" kapsamında sigortalısına ödenen tazminatın, kazasının meydana gelmesinde kusurlu bulunankişlerde rücuan tahsili isteminden kaynaklanmaktadır. Davacı sigorta şirketi ise de, halefi olduğu dava dışı sigortalı tacir olduğuna dair dosyada bir delilin bulunmadığı, bu yönde araştırmanın yapılmadığı, araç her ne kadar münibüsse de niteliğinde sigortalının tacir olduğuna dair delil bulunmadığı, davalılarında tacir olmadığı, uyuşmazlığın haksız fiilden kaynaklandığı anlaşıldığından, davanın İstanbul 14. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İzmir BAM 20. HD 2023/1793 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977821000)
 
 Davacılar vekili dava dilekçesinde özetle;
 19/06/2015 tarihinde Sarıgöl İlçesi’nde Alaşehir yolu üzerinde, müvekkili ...’ya ait ... plakalı çekici ile buna bağlı ... plakalı römorkun arıza yapması nedeni ile yol kenarında park ettiğini, yardıma gelen diğer davacı ...'çı ile birlikte aracın sorunu ile ilgilendikleri esnada, davalı sürücü ...'in yönetiminde, diğer davalı ...'e ait, davalı ...'nde zorunlu mali mesuliyet sigortası ile sigortalı ... plakalı aracın tam kusurlu olarak müvekkillerine çarptığını, davacı ...’ya ait ... plakalı aracın ağır hasara uğradığını, 3.540,00-TL çekici masrafı ödediğini, araçta bulunan malların nakliye masrafı olarak 2.242,00-TL ödeme yaptığını, aracın 40 günde onarıldığını, müvekkilinin kaza sebebi ile önce Sarıgöl Devlet Hastanesi'nde, ardından Aliağa Tıp Merkezi'nde gördüğü tedavisinin halen devam ettiğini, 10 gün boyunca çalışamaz raporlarının olduğunu, kamyon şoförü olan müvekkilinin taşıma işi yaptığı aracın 37 gün boyunca onarımda olması nedeniyle iş ve gelir kaybına uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla ... için ... plakalı aracın değer kaybı nedeniyle 1.000,00-TL, kaza sonrasında aracın yetkili servise çekilme masrafı nedeniyle 3.540,00-TL, aracın
@@ -105,6 +115,8 @@ Bu durumda sigorta şirketinin yaptığı toplam hasar ödemesinin davalıların
 
 ## İstanbul BAM 9. HD 2023/1426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935363400)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -121,6 +133,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davacı vekilinin ve da
 
 ## İstanbul BAM 43. HD 2023/1199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976845500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dosyadaki delillerin birlikte değerlendirilmesinde hatalı yakıt doldurulması sonucu aracın motor aksamında meydana gelen hasarın davalı tarafından giderildiği sabittir. Yapılan tamiratın aracın kaportasına ilişkin olmayıp kullanılarak eskiyen parçaların orijinal yenileri ile değiştirilmiş olması nedeniyle araçta herhangi bir değer kaybı bulunmadığı aksine aracın değerinde artış olduğu sonucuna varılmış davacının değer kaybına ilişkin tazminat talebinin reddine karar verilmiştir.
 
 …
@@ -133,6 +147,8 @@ HMK'nın 355. maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçes
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2023/980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948042200)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, davalı işhanı yöneticiliğinin kat malikleri adına üçüncü kişilerle sözleşme yaptığı ve taşınmazı sigorta ettirdiği, bu nedenle davalı işhanı yöneticiliğinin pasif husumetinin bulunmadığı; binanın bodrum katının hem otopark hem depo olarak kullanılmasının binanın kullanım kusurunu ifade ettiği, sigortalı kat maliklerinin binanın kullanılması ve korunmasında ihmal ve kusurlarının bulunduğu, davalı sigorta şirketinin de sigortalının üçüncü şahıslara karşı hukuki sorumluluğunu teminat altına alması nedeniyle, üçüncü şahıs mali sorumluluk klozu gereği, üçüncü şahıslara verilen maddi zarardan sorumlu olduğu, sözkonusu klozda dolaylı zararların teminat kapsamı dışında olduğuna dair hüküm yer almadığı, araçtaki onarım bedelinin 19.628,56 TL, değer kaybı bedelinin 10,800,00 TL, aracın 20 gün kullanılmamasından kaynaklı kazanç kaybı bedelinin 1.200,00 TL olduğu, muafiyet tenzilinden sonra 29.301,91 TL'nin davalı sigorta şirketinden tahsili gerektiği gerekçesiyle davalı ...
 

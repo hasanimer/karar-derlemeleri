@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2020/4136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619387200)
+
 Dava değeri belirlenebilir olduğundan davanın kısmi dava veya belirsiz alacak davası olarak açılması olarak açılmasının usul ve yasaya aykırı olduğunu, kazanın müteveffanın kusurundan dolayı meydana geldiğinden davanın reddi gerekirken kısmen kabul edildiğini, bilirkişi raporlarında yapılan hesaplamaların hukuka uygun olmadığını, ATK'dan alınan 20.09.2017 tarihli rapora karşı itirazlarının dikkate alınmadığını, müteveffanın olay esnasında koruyucu başlık kullanmadığından dolayı oluşan kusuru değerlendirilmediğini, 30.10.2017 tarihli bilirkişi raporunda işlemiş ve işleyecek aktif devre hesaplamalarındaki net asgari ücret tutarlarının resmi tutarlar üzerinden alınmadığını ve devre sonu hesaplamalarının daha yüksek hesaplandığını belirterek istinaf yasa yoluna başvurmuştur.
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.6100 sayılı HMK’nın belirsiz alacak davasını düzenleyen 107. maddesinde "(1) Davanın açıldığı tarihte alacağın miktarını yahut değerini tam ve kesin olarak belirleyebilmesinin kendisinden beklenemeyeceği veya bunun imkânsız olduğu hâllerde, alacaklı, hukuki ilişkiyi ve asgari bir miktar ya da değeri belirtmek suretiyle belirsiz alacak davası açabilir." hükmüne yer verilmiştir. Bu hükme göre belirsiz alacak davasının alacak miktarının veya değerinin tam ve kesin olarak belirlenemediği ya da imkansız olduğu hallerde olanaklı olduğu anlaşılmaktadır.6100 sayılı HMK’nın kısmi davayı düzenleyen 109. maddesine göre, talep konusunun niteliği itibarıyla bölünebilir olduğu durumlarda, sadece bir kısmı da dava yoluyla ileri sürülebilir.Somut olayda dava ölümlü trafik kazası nedeniyle maddi ve manevi tazminat istemine dayanmaktadır.
 
@@ -37,6 +39,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacılar vekili, daval�
 
 ## İstanbul BAM 9. HD 2020/4034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618332000)
+
 Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 
 …
@@ -50,6 +54,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı ... Sigorta A.
 
 ## İstanbul BAM 8. HD 2020/3793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610611400)
+
 İstinaf edenlerin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede; 23/02/2015 kaza tarihinde davacıların desteği ... yönetimindeki ... plakalı araç ile davalı ... yönetimindeki ... plakalı aracın karıştıkları kaza neticesinde ...'ın hayatını kaybettiği ve davacıların destekten yoksun kaldığı anlaşılmıştır. Dava, trafik kazası nedeniyle maddi ve manevi tazminat talebine ilişkin bulunmaktadır. 6098 sayılı Türk Borçlar Kanunu’nun 56/1. maddesine göre, hakimin olayın özelliklerini göz önünde tutarak manevi tazminat adı ile hak sahibi yararına takdir edeceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, malvarlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir. O halde, tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerektiği kadar olmalıdır.
 22/06/1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde, takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar açıkça gösterilmiştir. Bunlar, her olaya göre değişebileceğinden; hakim, bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir. Dava konusu olayda, kazanın meydana geldiği tarih, kusur durumu, davacıların desteğinin olayda ölmüş bulunması, desteğin yaşı, davacıların ölenle yakınlık durumu ve, dosyaya yansıyan ekonomik ve sosyal durumları, olay tarihindeki paranın alım gücü, manevi tazminatın bir sebepsiz zenginleşme aracı olmaması ile yukarıda açıklanan ilkeler göz önünde tutulduğunda; Mahkemece takdir edilen manevi tazminat miktarı azdır. Ayrıca davacılar arasında ihtiyari dava arkadaşlığı bulunduğu, bu nedenle her bir davacı yönünden kabul edilen manevi tazminat için ayrı ayrı vekalet ücretine hükmedilmesi gerekirken tek bir vekalet ücretine hükmedilmesinin hatalı olduğu anlaşılmıştır.
 
@@ -59,6 +65,8 @@ HÜKÜM: Gerekçe uyarınca; 1- İstanbul 10. Asliye Ticaret Mahkemesi'nin 01/02
 
 ## İstanbul BAM 8. HD 2020/3781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611565700)
+
 GEREĞİ DÜŞÜNÜLDÜ:Davacı, kendilerine ait ... plakalı aracın 14/03/2005 tarihinde şirket çalışanı ... sevk ve idaresinde iken trafik kazasına karıştığı ve sürücü ... vefat ettiği, kaza nedeniyle Bakırköy 25. İş Mahkemesi'nin 2013/128 E. 270 K. Sayılı dosyası ile yapılan yargılama sonucunda (Gaziosmanpaşa .... İcra Müdürlüğü'nün ... E. Sayılı dosyasına) toplam 129.550,00 TL ödediklerini, meydana gelen trafik kazasının davalı ... şirketinin düzenlendiği ZMMS poliçesi kapsamında olması nedeniyle bedelin davalı ... şirketinden tahsili isteminde bulunmuştur.Davalı ise; aradaki poliçe ilişkisinin ve kaza tarihinde poliçenin yürürlükte olduğunu kabul etmekle birlikte, poliçe toplam teminatının 50.000,00 TL olduğunu, davacının vefat eden sürücünün yakınlarına ödemek zorunda kaldığı destekten yoksun kalma tazminatının rücuen tahsilini talep ettiğini, rücu şartlarının olup olmadığını mahkemenin araştırmasını istediklerini, davayı kabul etmediklerini savunmuştur.Mahkemece yapılan yargılama sonucunda;
 1-Davanın kısmen kabulü ile; davalının icra dosyasına yapmış olduğu itirazın kısmen iptaline, takibin (23.562,78 TL asıl alacak, 588,81 TL işlemiş faiz olmak üzere ) toplam 24.151,53 TL üzerinden devamına, fazlaya ilişkin istemin reddine, Alacağa takip tarihinden itibaren yasal faiz uygulanmasına, 2-Alacak hesabı yargılamayı gerektirdiğinden davalı aleyhine icra inkar tazminatı hükmedilmesine yer olmadığına, karar verilmiştir. Davacı vekili ve davalı vekili tarafından istinaf yoluna başvurulmuştur. Davalı vekili istinaf dilekçesinde; sürücü yakınlarının destekten yoksun kalma tazminatı talep edemeyeceklerini belirterek istinaf yoluna başvurmuştur.Davacı vekili istinaf dilekçesinde; mahkemenin gerekçeli kararında birleşik kasko sigorta poliçesi yönünden gerekçe yazılmadığını " Hukuksal Koruma Sigortası Klozu" yönünden sorumluluğun belirlenmediğini, davalının manevi tazminattan sorumluluğunun bulunduğunu, faiz başlangıç tarihi ve faiz oranının hatalı belirlendiğini belirterek istinaf yoluna başvurmuştur.İstinaf edenlerin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede;
 
@@ -67,6 +75,8 @@ GEREĞİ DÜŞÜNÜLDÜ:Davacı, kendilerine ait ... plakalı aracın 14/03/2005
 HÜKÜM: Gerekçe uyarınca;1- İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 17/05/2018 tarih ve 2015/578 E., 2018/499 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin HMK 353/1/b-2 maddesi uyarınca KISMEN KABULÜNE, Davalı vekilinin istinaf talebinin ise HMK 353/1-b/1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2020/3756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608074600)
 
 Motorlu araç kazalarından doğan maddi tazminat taleplerine ilişkin zamanaşımı 2918 sayılı KTK'nın 109.maddesinde düzenlenmiş olup, "zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve her halde kaza gününden başlayarak 10 yıl içerisinde zamanaşımına uğrar" hükmünü içermektedir. TBK'nun 154.maddesinde ise zamanaşımını kesen sebepler düzenlenmiş olup, davanın açılması ile zamanaşımı kesilir ve kesilen zamanaşımı kesilme tarihinden başlayarak yeniden başlar. Somut olayda ceza davası ile zamanaşımı kesilmiş olup, en son zamanaşımını kesen işlem 2005 yılında yapılmıştır. Bu tarih itibariyle zamanaşımını kesen başkaca bir sebep bulunmayıp, dava tarihi itibariyle zamanaşımının ve uzamış zamanaşımının ve doğduğu anlaşıldığından davanın zamanaşımı nedeniyle reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur." gerekçesiyle "Davanın zamanaşımı nedeniyle reddine," karar verilmiştir. İlk derece mahkemesi tarafından "Davanın zamanaşımı nedeniyle reddine" dair karar aleyhine davacılar vekili tarafından süresi içinde istinaf başvurusu yapılmıştır. Davacılar vekilinin istinaf nedenleri:
 Zamanaşımı gerçekleşmediği halde davanın zamanaşımı nedeniyle reddine karar verilmesinin usul ve yasaya aykırı olduğuna yöneliktir. Eldeki davada davacıların müşterek çocukları ...'a 09/09/2005 tarihinde dava dışı sürücü ...'nın sevk ve idaresindeki ... plaka sayılı kamyonetin çarpması sonucunda ölmesi nedeniyle aracın ZMM sigortacısı olan davalıdan destekten yoksunluk tazminatı talep edilmiştir. Dava konusu kaza tarihi itibariyle somut olaya, 818 sayılı Borçlar Kanunu ve 2918 Sayılı KTK ve 5237 sayılı Türk Ceza Kanununun uygulanması gerekir. Olay tarihinde yürürlükte bulunan 818 sayılı BK'nun 60 ve 2918 Sayılı KTK'nun 109/2. maddesindeki düzenlemeler, zamanaşımı süresinin başlangıcı yönünden birbirine paraleldir.
@@ -80,6 +90,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Davacılar vekilinin istinaf başvurusunun yukar�
 
 ## İstanbul BAM 8. HD 2020/3724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610587500)
+
 Somut olayda, davaya konu trafik kazası 08/07/2003 tarihinde gerçekleşmiştir. Dosya içerisindeki delil durumuna göre davacıların desteği ...'in öldüğü olayda ceza zamanaşımı süresi 765 Sayılı TCK'nın 455/2. ve 102/4. maddelerine göre 10 yıldır. Dava 05.07.2018 tarihinde açılmıştır. 765 Sayılı TCK'nın 455/2 ve 102/4. maddesine göre kaza tarihi olan 08/07/2003 tarihinden itibaren dava tarihi 05.07.2018 tarihine kadar uzamış zamanaşımı süresi olan 10 yıllık süre dolmuştur. Davalı vekilince süresinde zamanaşımı def'inde bulunulması karşısında, davanın zamanaşımı nedeniyle reddine karar verilmiş, verilen karara karşı davacılar vekili tarafından süresinde istinaf kanun yoluna başvurulmuştur.
 Davacılar vekili istinaf dilekçesinde; taraflarınca açılan ölümlü trafik kazasına ilişkin destekten yoksun kalma tazminatı davasında uzamış zamanaşımına göre işlem yapılması gerektiğini, zira davaya konu trafik kazasında 2 kişi ölmüş olup bu durumda uzamış zamanaşımı süresinin 15 yıl olduğunu, yerel mahkemece bu hususun gözden kaçırıldığını belirterek, kararın ortadan kaldırılmasını ve müvekkillerinin destekten yoksun kaldıkları miktarın bilirkişilere hesaplatılmasını, davalarının kabulüne karar verilmesini talep etmiştir. İstinaf edenin sıfatı ve istinaf sebepleri ile sınırlı yapılan inceleme sonunda; Dava, trafik kazası nedeniyle maddi tazminat istemine ilişkindir. 08/07/2003 tarihinde davacıların çocuğu ...'in kullanmış olduğu ... plakalı araçla ... plakalı araca çarpması neticesinde meydana gelen trafik kazasında davacıların çocuğu ... ve aynı araçta bulunan ...'in hayatını kaybettiği, anlaşılmıştır.
 2918 sayılı KTK.nun 109. maddesinde haksız fiil niteliğindeki trafik kazalarından doğan tazminat taleplerinin zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrayacağı, davanın, cezayı gerektiren bir fiilden doğması ve ceza kanununun bu fiil için daha uzun bir zamanaşımı süresi öngörmüş olması halinde, bu sürenin maddi tazminat talepleri içinde geçerli olacağı hüküm altına alınmıştır.
@@ -89,6 +101,8 @@ Davacılar vekili istinaf dilekçesinde; taraflarınca açılan ölümlü trafik
 H Ü K Ü M: Gerekçe uyarınca; 1-Usûl ve yasaya uygun İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 23/06/2020 tarih ve 2018/808 Esas, 2020/292 Karar sayılı kararına karşı davacılar vekili tarafından yapılan istinaf talebinin HMK.nun 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2020/3438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601242000)
 
 Dava, trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -100,6 +114,8 @@ Sigorta tarafından yapılan ödeme dikkate alınmasına rağmen davalı ... tar
 HÜKÜM: Gerekçe uyarınca; 1-Davacı ve davalılar vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan İstanbul 3. Asliye Ticaret Mahkemesi'nin 13/06/2019 tarih 2015/15 Esas, 2019/474 Karar sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582097400)
 
 Dava trafik kazasından kaynaklanan destekten yoksun kalma tazminatına istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355.
 
@@ -113,6 +129,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 9. HD 2020/363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577253700)
+
 Destekten yoksunluk zararı doktrinde ve Yargıtayın uygulamasında bir yansıma zarar olarak kabul edilmediğinden, Yargıtay'ın emsal birçok kararında araç sürücüsünün %100 kusurlu olması halinde mirasçılarının da kendi trafik sigortasından tazminat talep edemeyeceği yönünde karar verildiğini, davacıların desteğinin de davalının trafik sigortacısı bulunduğu aracın işleteni ve sürücüsü olan kişinin tek taraflı olarak kendisinin yaptığı kazada öldüğü, tam kusurlu bulunduğu, davalı trafik sigortacısının bir sorumluluğunun olmadığı dikkate alınmadan yazılı şekilde hüküm kurulması doğru olmadığını, ilke olarak sürücünün (desteğin) ölümünden işletenin sorumlu olduğu, dolayısıyla davacıların işletenden talepte bulunma haklarının bulunduğu kabul edildiğini, yansıma yoluyla zarar görmüş olan destek tazminatı isteyenlerin, kendisine destek sağlayan kişinin sahip olduğu haktan fazlasına sahip olmaları mümkün olmadığını, desteğin kusurlu davranışlarının da aynı şekilde destek görenlere yansıyacağının kabul edilmesi gerektiğini belirterek istinaf kanun yoluna başvurmuştur.
 Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatına istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere itiraz verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından, davacıların murisi ...sürücüsü olduğu ... plakalı araç ile karşı yönden gelen ... plakalı sürücüsü ... yönetimindeki traktöre çarpması sonucu 25/04/2010 tarihinde meydana gelen çift taraflı trafik kazasında motosiklet sürücüsü ... vefat etmiştir. Kaza ile ilgili kaza tespit tutanağında ve savcılık aşamasında aldırılan ATK kusur raporuna göre muris ... asli ve tam kusurlu olduğu tespit edilmiş, mahkemece aktüer bilirkişi raporunda hesaplanan tazminat miktarları hüküm altına alınmıştır.
 
@@ -121,6 +139,8 @@ Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatı
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2020/299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697960100)
 
 Davalı ..... vekili cevap dilekçesinde özetle; Yargıtay 22.
 
@@ -139,6 +159,8 @@ Somut olayda davacıların destekleri .....'nın 23/11/2007 tarihinde ..... plak
 
 ## İstanbul BAM 9. HD 2020/268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577168400)
+
 Dava, ölümlü trafik kazasından kaynaklanan maddi tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 
 …
@@ -151,6 +173,8 @@ Bu durumda aynı trafik kazası nedeniyle temyiz edildiği için henüz kesinle�
 KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2020/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/576389500)
 
 Bu durumda davacı ... mirasçılarının tespit edilerek, mirasçıların davada taraf olarak yer almalarının sağlanarak yapılacak yargılama sonucunda karar verilmesi gerekirken bu husus gözardı edilerek karar verilmiş olması hatalı bulunmakta olup İtiraz Hakem Heyetince verilen kararın HMK.353/1-a/4 maddesi gereğince kaldırılmasına, davacılar vekilinin diğer istinaf talepleri ile davalı vekilinin istinaf taleplerinin bu aşamada değerlendirilmesine yer olmadığına" karar verilmiş, karar sonrasında davacılar vekili Av. ... tarafından koordinatör hakem ... hitaben gönderilen 30/04/2019 tarihli mailde ...'nın mirasçılarına ulaşılmaya çalışıldığı, kendilerine vekâlet verilmediği, sözlü olarak davaya devam etmeyeceklerini bildirdikleri, bu haliyle dosyanın rapor alınması için bilirkişiye gönderilmesini istedikleri yönünde beyanda bulunulduğu, İtiraz Hakem Heyetince yeniden rapor alınmadan, davacı vekilinin beyanı karşısında ... mirasçılarının başvuran sıfatıyla davaya dahil edilmesi imkanı kalmadığı, ... mirasçıları hakkında hüküm kurulmaması sonucuna varıldığı gerekçesiyle, ... mirasçıları dışındaki başvurunun kabulüne, davacı eş ... için 72.284,53-TL, davacı çocuk ... için 10.270,10-TL,
 davacı çocuk ... için 16.696,90-TL destekten yoksun kalma tazminatının başvuru tarihinden itibaren işleyecek yasal faiziyle birlikte davalı sigorta şirketinden tahsiline, ... mirasçıları hakkında hüküm kurulmasına yer olmadığına karar verilmiş, karara karşı davacılar vekili tarafından istinaf yoluna başvurulmuştur.Davacılar vekilinin istinaf sebepleri; davacılardan ...

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/2125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105028400)
+
 Zamanaşımına yönelik istinaf iddia ve itirazları yerinde görülmemiştir.5521 sayılı İş Mahkemeleri Kanunu'nun birinci maddesi uyarınca; İş Kanununa göre işçi sayılan kimselerle işveren veya işveren vekilleri arasında iş akdinden veya iş Kanununa dayanan her türlü hak iddialarından doğan hukuk uyuşmazlıklarının çözülmesi ile görevli olarak lüzum görülen yerlerde İş Mahkemeleri kurulur. Bu tür davalara iş mahkemelerince bakılır. İş mahkemesi kurulmamış olan yerlerdeki bu davalara o yerde görevlendirilecek mahkeme tarafından, bu kanundaki esas ve usullere göre bakılır. Somut uyuşmazlıkta davacı trafik kaza nedeniyle yaralanmasına kusuruyla sebep olan aracın işleten, sürücü ve ZMM sigortacısından talepte bulunduğuna, davacı işçi, davalılar işveren olmadığı gibi iş akdinden veya İş Kanununa dayanan talepte de bulunulmadığından davanın İş Mahkemesinde görülmesi gerektiğine ilişkin istinaf talebi yerinde görülmemiştir.Kaza tespit tutanağında, her iki sürücü de kusurlu bulunmuştur. Ceza Mahkemesinde alınan bilirkişi raporunda; İncelenen bu yaralamalı ve maddi hasarlı trafik kazasının meydana gelmesinde önceden teknik olarak belirlenmiş hukuk normunu (KTK' 59.
 Mad, KT yönetmelik 116, 117/ a,cve 135/a. Md. Yerleşim Birimleri Dışında, Arızi Hallerde Durma ve Park etmede Alınacak Tedbirler.) ihlal ile aracını meydana gelen arıza nedeni ile park ederken dikkat ve özen yükümlülüğünü yerine getirmeyen ... plakalı kamyon sürücüsü ...' nın asli kusurlu olduğu ATK Trafik İhtisas Dairesinden alınan raporda ikili ayrım yapılarak; olayın, sanık sürücünün ifadesinde belirttiği üzere kamyonun dörtlülerinin yanması esnasında gerçekleştiği şeklinde kabul edildiğinde sürücü ...' nın tali kusurlu, aksi halde her iki sürücünün eşit kusurlu olduğu belirtilmiştir.İstanbul Anadolu 15. Asliye Ceza Mahkemesince yapılan yargılama sonucunda verilen sanığın (...) kazada tam kusurlu olduğu, sanığa yüklenen taksirle yaralama suçunun (m.89/1-2.b) yasal unsurlarının oluştuğu sanığın taksire dayalı kusurunun ağırlığı gözetilerek cezanın alt sınırından uzaklaşılarak mahkumiyetine karar verilmiş, bu karar İstanbul Bölge Adliye Mahkemesi 19.
 
@@ -30,6 +32,8 @@ Mad, KT yönetmelik 116, 117/ a,cve 135/a. Md. Yerleşim Birimleri Dışında, A
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere A-Davacı vekili, davalı ... Şti. vekilinin istinaf başvurusunun REDDİNE, davalı ... Sigorta Şirketi vekili, davalı ... A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2024/2110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095864100)
 
 Davalı ... Nakliyat İnş.San.Tic.Ltd.Şti cevap dilekçesinde; kaza tarihi itibariyle davalı aracın davalılardan ...'e bir yıl sureyle kiralandığını ve bu nedenle kusurlarının bulunmadığını beyanla, davanın reddini talep etmiştir.
 
@@ -96,6 +100,8 @@ Somut olayda, ... tarihli kaza tespit tutanağı, kusur raporu, olay anını gö
 
 ## İstanbul BAM 9. HD 2024/1972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098798500)
+
 HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonucunda: Davacı trafik sigortacısı tarafından zarar görene ödenen tazminatın sigortalısından ehliyetsizlik nedeniyle rücuan tahsili için başlatılan icra takibine itiraz üzerine itirazın iptali istemine ilişkindir.Davalıya ait ... plakalı araç davacı sigorta şirketi 25.09.2018/2019 tarihili ZMMS poliçesi ile sigortalıdır. Trafik sigortalı ... plakalı araç ile ... plakalı araç arasında 09/05/2019 tarihinde gerçekleşen trafik kazasında ... plakalı araçta maddi hasar oluşmuş, bu hasar bedelini ödeyen davacı sigortalı araç sürücüsünün ehliyetsiz olması nedeniyle eldeki davayı açmıştır.2918 sayılı Karayolları Trafik Kanunu 95/2. maddesinde; "Ödemede bulunan sigortacı, sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre, tazminatın kaldırılmasını veya azaltılmasını sağlayabileceği oranda sigorta ettirene başvurabilir." hükmü ve Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4/2 maddesinde;
 “Ödemede bulunan sigortacı, sigorta sözleşmesine ve bu sözleşmeye ilişkin kanun hükümlerine göre, tazminatın kaldırılmasını veya azaltılmasını sağlayabileceği oranda sigorta ettirene rücu edebilir” düzenlemesi mevcuttur.Sigorta sözleşmesine dayalı rücu davalarında, tarafların yükümlülüklerinin belirlenmesinde, taraflar arasındaki ilişkinin sözleşme ilişkisi olması nedeniyle, poliçe ve poliçenin tanzim tarihinde yürürlükte bulunan sigorta genel şartları nazara alınır. Davaya konu trafik kazası 09/05/2019 tarihinde gerçekleşmiştir. Karayolları Trafik Kanununun 92.maddesinde değişiklik yapan 6704 sayılı Kanun 26/04/2016 tarihinde, yeni Genel Şartlar ise 01/06/2015 tarihinde yürürlüğe girmiştir. Bu halde davalının sorumluluğunun kapsamı 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk(Trafik) Sigortası Genel Şartları'na göre belirlenecektir.Zorunlu trafik sigorta şirketi ehliyetsiz araç kullanılması sebebine dayanarak kendi sigortalısına onun veya sigortalı aracın sürücüsünün kusuru oranında rücu edebilir.
 
@@ -108,6 +114,8 @@ Kaza tarihine göre sigortalı araç sürücüsünün ehliyetsiz olması nedeniy
 KARAR:Gerekçesi yukarıda açıklandığı üzere :1- Davalı vekilinin istinaf başvurusunun REDDİNE, Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/1970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097639900)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -125,6 +133,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekilinin yukar
 
 ## Sakarya BAM 3. HD 2024/1955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086822500)
+
 Davacı vekili dava dilekçesinde, 05.12.2023 tarihinde davalı sürücü ... sevk ve idaresinde bulunan araç ile seyir halinde iken ... plakalı davacı şirketin aracına çarpması sonucu maddi hasarlı trafik kazası meydana geldiğini, taraflar arasında yapılan arabuluculuk görüşmelerinde anlaşma sağlanamadığını, davalı araç sürücüsünün %100 kusurlu olduğunu beyan ederek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 100,00 TL hasar bedeli, 10.000,00 TL araç değer kaybı, 5.000,00 TL araç mahrumiyet tazminatının davalılardan tahsilini ve trafik kazasına sebebiyet veren ... plakalı aracın tescil kaydına ve davalılar adına başkaca taşınır ve taşınmaz olması durumunda taşınırların tescil kaydına, taşınmazların ise tapu kayıtlarına, 3.kişilerdeki hak ve alacaklarına ihtiyati haciz konulmasını talep etmiştir.
 
 İlk derece mahkemesince, 05.08.2024 tarihli ara karar ile davacı vekilinin ihtiyati haciz talebinin kabulüne karar verilmiş, davalı ... vekilinin itirazı üzerine verilen 05.09.2024 tarihli ara karar ile ihtiyati hacze karşı yapılan itirazının reddine karar verilmiştir.
@@ -139,6 +149,8 @@ Dava, trafik kazasında oluşan araç hasarı, değer kaybı ve araç mahrumiyet
 
 ## İstanbul BAM 9. HD 2024/1946 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096805800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -152,6 +164,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ile daval�
 
 ## İstanbul BAM 9. HD 2024/1940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097292000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -164,6 +178,8 @@ Buna göre maluliyete ilişkin alınacak raporların, 11/10/2008 tarihinden önc
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/1935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096516900)
 
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin rücuen tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

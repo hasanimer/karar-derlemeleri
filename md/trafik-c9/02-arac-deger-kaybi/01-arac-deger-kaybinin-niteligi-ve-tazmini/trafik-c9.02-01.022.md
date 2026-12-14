@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/1907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097306000)
+
 Hukuk Dairesinin istikrar kazanan içtihatları doğrultusunda aracın serbest piyasa koşullarına göre kaza tarihi itibariyle hasarsız haldeki ikinci el rayiç değeri ile aracın yaşı, özellikleri, hasar miktarı ve hasarlı kısımların özelliği dikkate alınarak kazadan sonraki onarılmış halinin rayiç değeri tespit edilip bu iki miktar arasındaki azalmaya (farka) göre hesaplanması gerektiği, dosya kapsamındaki bilirkişi raporuna göre değer kaybı zararının 1.000,00-TL olduğu, taleple bağlılık ilkesi nazara alınarak davanın 500,00-TL üzerinden kabulünün gerektiği, davacının maluliyeti kalıcı olmasa da davalı ...'ın haksız eylemi neticesinde yaralandığı ve böylece bedensel bütünlüğünün zedelendiği, bu nedenle meydana gelen trafik kazası sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla tarafların ekonomik gücü, manevi tazminatın zenginleşme aracı olamayacağı hususları gözetilerek manevi tazminat isteminin kısmen kabulü gerektiği kanaati ile;
 " Davanın KISMEN KABUL KISMEN REDDİ İLE,-Davacının bedensel zararları nedeniyle açılmış olan maddi tazminat davasının tüm davalılar bakımından REDDİNE,-Davacının araçta meydana gelen değer kaybı isteminin kabulü ile 500-TL maddi tazminatın davalı sigorta yönünden temerrüt tarihi olan 27/08/2016 tarihinden, diğer davalılar yönünden kaza tarihi olan 02/01/2016 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan alınarak davacıya verilmesine, -Manevi tazminat isteminin kısmen kabulü ile , 3.000-TL manevi tazminatın 02/01/2016 tarihinden itibaren işleyecek yasal faizi ile davalılar ... ve ... ŞTİ.'den alınarak davacıya verilmesine" karar verilmiş, karara karşı davacı vekilince istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri;
 
@@ -33,6 +35,8 @@ Hukuk Dairesinin istikrar kazanan içtihatları doğrultusunda aracın serbest p
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca, 1/Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KISMEN KABULÜ ile, başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/1777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085473500)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 07/03/2024 tarih ve 2024/22 D.İş Esas- 2024/23 Karar sayılı Ek kararında;"...Dosya kapsamına göre ihtiyati haciz talebinde bulunan ... numaralı ... isimli geminin donatanı ... Limited arasında imzalanan 02/10/2023 tarihli Voyage Çarter Sözleşmesi kapsamında bir kısım dökme yükün Reni/Ukrayna'dan ...
 
@@ -61,6 +65,8 @@ Aşağıda belirtilen husus dışında, kaldırma kararında belirtilen biçimde
 
 ## Ankara BAM 22. HD 2024/1755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104288400)
+
 Davalı vekili, davacının tacir olduğunu, iddia edilen ayıbı yasal ihbar süresi içinde müvekkili şirkete bildirilmediğini, davacının seçimlik hakkını kullandığını, aracın onarılması sürecinde davacıya ikame araç tahsis edildiğini, davacının ortaya çıkan herhangi bir zararının söz konusu olmadığını, davacının onarım için onay verdiğini, davalı şirket tarafından dava konusu aracın motorunun tamamı garanti kapsamında ve üretici şirket bilgisi dahilinde ücretsiz değiştirildiğini, aracın motor şase numarasının değişmesiyle haliyle araç ruhsatı da değiştirilerek davacıya teslim edildiğini, onarım sonrası üreticinin ...-...'in açıkça belirttiği üzere aracın motorunun tamamen değişmesi araçta herhangi bir değer kaybına neden olmadığını, davacının ücretsiz onarım hakkını kullandığını, aracın motorunun ve ruhsatının da bu kapsamda değiştiğini, aracın servise bırakılmasından itibaren 1 ay süre ile onay verilmeksizin aracın serviste bırakılması sırasında davacıya ikame araç verildiğini, bu nedenle doğan zararlarına karşı dava hakkını saklı tuttuklarını bildirerek davanın reddini istemiştir.
 
 …
@@ -71,6 +77,8 @@ Davacı şirketin, davalı şirketten 2.218.873,69 TL karşılığında, sıfır
 hususları dosya kapsamından anlaşılmıştır.
 
 ## Kayseri BAM 6. HD 2024/1725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066963500)
 
 Davacı vekilinin dava dilekçesinden özetle; Davalı ...Limited Şirketi yetkilisi...'nın 09/07/2020 tarihinden müvekkili şirkete gelerek elinde bulunan ... plakalı ...
 
@@ -110,6 +118,8 @@ Bilirkişi raporlarında davacının aracının 30.03.2019 tarihinde yaptığı 
 
 ## İstanbul BAM 43. HD 2024/1696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097782700)
+
 Dava , otopark hizmeti veren davalı şirkete teslim edilen aracın hasarlanmasından dolayı hasar bedeli ve değer kaybından kaynaklı maddi tazminatın tahsili istemine ilişkindir.
 
 …
@@ -124,9 +134,13 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı ve davalı v
 
 ## Ankara BAM 35. HD 2024/1687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098810200)
+
 Karar tarihi olan 18/01/2022 itibariyle istinaf kesinlik sınırı 8.000,00-TL olup, davacının kararı kusura ilişkin olarak istinaf ettiği, bilirkişi raporunda hasar miktarının 5.289,92 TL , değer kaybının ise 3000,00 TL olarak belirlendiği, 1.322,48 TL araç hasar tazminatı ile 750,00 TL araç değer kaybına hükmedildiği, reddedilen 6217,44 TL miktar bu tutarın altında kaldığından davacı vekilinin istinaf dilekçesinin kesin olan karara ilişkin olması nedeniyle HMK'nın 341/2 ve 352.maddeleri gereğince reddi gerekmektedir.
 
 ## İstanbul BAM 14. HD 2024/1676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095874400)
 
 Diğer bir anlatımla, bütün masrafları satıcıya ait olmak üzere satılanın ücretsiz onarılmasını isteme hakkını kullanmasına rağmen, araçtaki ayıplar garanti süresi içinde giderilememiş ve ayıpların tam ve kalıcı olarak giderilmemesi nedeniyle bu seçimlik hakkın kullanıldığından söz edilemez. TBK'nın 227. maddesinde ve garanti sözleşmesindeki seçimlik haklardan ücretsiz tamir hakkının seçilmesi ve araçtaki ayıbın giderilerek aracın ayıpsız şekilde davacıya teslim edilmiş olması halinde artık davacının başka bir hakkı kullanamayacağı kabul edilebilirdi. Araçtaki ayıbın kalıcı olarak giderilmemesi nedeniyle, ayıpsız misli ile değiştirilmesi talebi yerinde olup, mahkemece, araç üzerinde inceleme yapılarak konusunda uzman bilirkişilerden alınan ayıbın belirlenmesi nedeniyle aracın misli ile değiştirilmesinde mahkeme gerekçesinde bir isabetsizlik bulunmamaktadır. Bu nedenle davalıların aksi yöndeki istinaf sebepleri yerinde görülmemiştir.Davalı ...
 AŞ vekili kullanım bedelinin, davacının elde ettiği yararların da araç bedelinden düşülmesini, değer kaybının tespiti gerektiğini istinaf sebebi olarak ileri sürmüş ise de, somut olayda aracın misliyle değişimine karar verildiği, satış bedelinin de davalı satıcının uhdesinde ve tasarrufuna açık bulunduğu (Yargıtay 19. Hukuk Dairesi'nin 09/02/2014 tarihli, 2013/6084 E.2014/3237 K; 17/05/2012 tarihli 2011/13713 E. 2012/8309 Karar sayılı kararı) dikkate alındığında davalının aksi yöndeki istinaf nedeni yerinde görülmemiştir. Kaldı ki araçta değer kaybı oluşturacak bir durumun varlığı da iddia edilmediği gibi tespit edilmemiştir.Davalı ... AŞ vekilince, araç üzerinde varsa rehin, haciz vergi borcu ve sair tahditlerden ari olarak iadesi gerektiği istinaf sebebi olarak ileri sürülmüştür.Mahkeme hükmünün infazı anına kadar aracın davacının elinde kalacak olması nedeniyle, çeşitli şekillerde aracın üzerine haciz veya rehin gibi kısıtlamaların konulması ihtimal dâhilindedir. Bu nedenle mahkemece, davalı satıcıya iade edilecek aracın her türlü takyidattan ari olarak iadesine karar verilmesi gerekir.
@@ -137,6 +151,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; Davalı ... Şti vekilinin istinaf 
 
 ## İstanbul BAM 12. HD 2024/1644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087524800)
+
 Bu nedenle mahkemece ayıpsız benzeriyle değişim yerine bedelden indirime hükmedilmesinde bir isabetsizlik bulunmamakta olup, taraf vekillerinin bu hususa ilişkin istinaf nedenleri yerinde görülmemiştir.TBK'nın 227/4 maddesi hükmüne uygun olarak hakimin takdiri ile davacının ayıpsız benzeri ile değişim talebi hakkaniyet gereği değiştirilmek suretiyle bedelden indirim kabul edilmiş olmakla, davanın kısmen kabulü şeklinde hüküm kurulması ve buna bağlı olarak davacı aleyhine vekalet ücretine hükmedilmesi mümkün değildir. Ayrıca davacının bedelden indirim mahiyetindeki değer kaybı yönünden faiz talebi bulunmamakta olup, taleple bağlılık ilkesi ihlal edilerek hükmedilen değer kaybı bedeline faiz işletilmesine hükmedilmesi de doğru olmamıştır.
 
 …
@@ -144,6 +160,8 @@ Bu nedenle mahkemece ayıpsız benzeriyle değişim yerine bedelden indirime hü
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı ve davalılar vekillerinin istinaf başvurusunun kabulüne; İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 14/09/2021 Tarih 2018/481 Esas 2021/891 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA;"Davanın kabulüne …
 
 ## Ankara BAM 26. HD 2024/1612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103699200)
 
 Davacı vekili, 18.04.2016 tarihinde davalılardan ... Taşımacılık Gıda İnşaat San Tic Ltd Şti’ne ait ... Sigorta Şirketine ihtiyari mali mesuliyet sigorta poliçesi (artan mali mesuliyet sigorta) ile sigortalı ...’ın sevk ve idaresindeki ... plakalı araçın davacıya ait sevk ve idaresindeki ... plakalı araca çarpması sonucu davacının yaralandığını, aracın ise hasar gördüğünü, Eskişehir 1.
 
@@ -165,6 +183,8 @@ Hükme esas alınan makine mühendisi bilirkişi tarafından düzenlenen 09.12.2
 Asliye Hukuk Mahkemesi'nin 2016/88 D.İş dosyası ile 10.05.2016 tarihinde keşif yapıldığı, yapılan keşif ile ilgili çekilen fotoğrafların ve hasarlı parçaların listesinin ve bedellerinin bilirkişi raporu ile dosyada yer aldığı 06.10.2021 tarihli ek raporun Eskişehir 1. Asliye Hukuk Mahkemesi'nin 2016/88 D.İş dosyasındaki 10.05.2016 tarihli bilirkişi raporundaki parça ve işçilik bedelleri denetlenerek ve uygun olduğu görülerek hazırlandığı hasarlı parça toplamı sehven 16.597.00 TL olarak yazılmış olup düzeltilmiş hali ile değişmesi gereken parça toplamının 16.587.00 TL + KDV, işçilik bedelinin 11.240,00 TL+KDV olmak üzere genel toplamın KDV’siz 27. 827,00 TL; KDV’li 32 835.86 TL olup davalıların %25 kusur oranına göre 8.208,96 TL’den sorumlu olduğu bildirilmiş olup anılan raporun aracın hasar bedeli yönünden denetime müsait ve yeterli olmadığı, 1994 model olup kaza tarihinde 22 yaşında olan aracın belirtilen yedek parçaların kaza ile uyumlu olup olmadığı, parça değişimi nedeniyle kıymet kazanma tenzili yapılıp yapılmaması ve onarımının ekonomik olup olmadığı hususları değerlendirilmediğinden hükme esas alınması doğru görülmemiştir.
 
 ## İstanbul BAM 46. HD 2024/1544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067260400)
 
 Dava; Ayıplı akaryakıt satışından kaynaklandığı iddia olunan hasar onarım bedeli ile aracın kullanılamamasından kaynaklı maddi zararın tazmini talebine ilişkindir.
 

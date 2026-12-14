@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 3. HD 2024/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982515700)
+
 İlk derece mahkemesince yapılan yargılama sonucunda; "...Davanın KABULÜ İLE, 150.456,65 TL kalıcı iş göremezlik tazminat bedelinin temerrüt tarihi olan 15/03/2021 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine," şeklinde karar verildiği görülmüştür.
 
 …
@@ -39,6 +41,8 @@ istinafının yerinde olmadığı görülmüştür.01/06/2015 tarihinden önce m
 01/06/2015 tarihinde yeni Genel Şartların yürürlüğe girmesiyle birlikte, 01/06/2015 tarihinden sonra meydana gelen ve 01/06/2015 tarihinden sonra düzenlenmiş olan poliçelerde PMF 1931 yaşam tablosu ve %10 artırım %10 iskonto yönteminden vazgeçilerek poliçelerin eki niteliğindeki genel şartlar gereğince tazminat hesabında TRH - 2010 yaşam tablosu ve 1,8 Teknik Faiz yöntemi kullanılmaya başlanıldı. Anayasa Mahkemesi’nin 17/07/2020 tarih 2019/40 Esas 2020/40 Karar sayılı kararıyla 2918 sayılı KTK’nın 90. ve 92. maddelerinde “genel şartlara” atıf yapan cümlelerin iptaline karar verilmiş ve bu karar 09/10/2020 tarihli Resmi Gazetede yayımlanarak yürürlüğe girmiş olmasıyla birlikte, Yargıtay 17. Hukuk Dairesince zarar görenlerin cismani zarar ve destekten yoksun kalma tazminatı alacağının hesaplanmasında TRH 2010 ve %10 artırım %10 iskonto yöntemi benimsenmiş olup TRH 2010 yaşam tablosunun uygulamasından vazgeçilmemiştir. (Yargıtay 17.HD.’nin 2019/5206 E. 2020/8874 K.
 
 ## Ankara BAM 26. HD 2024/22 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992442400)
 
 Davacı vekili, 08.05.2019 tarihinde davalıların sürücüsü, işleteni ve zorunlu mali mesuliyet sigortacısı olduğu ... plakalı aracın davacıya ait sevk ve idaresindeki ... plakalı araca arkadan çarpması sonucu davacının aracıyla takla attığını, aracın pert hale geldiğini, davacının yaralandığını ve malul kaldığını, davacının ...’de oto tamir işi yapıp aylık gelirinin 3.500 TL olduğunu, davalı sigorta şirketine başvurmalarına rağmen ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik pert olan araç için 7.800 TL, geçici ve sürekli işgöremezlik tazminatı için 500 TL, efor ve hayatı idame kaybı için 500 TL, tedavi gideri için 100 TL, manevi tazminat için 5.000 TL olmak üzere toplam 8.900 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini, 5.000 TL manevi tazminatın yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş;
 21.06.2021 tarihli ıslah dilekçesi ile araç hasarını 7.000 TL, geçici ve sürekli işgöremezlik talebini 21.137,41 TL, efor ve hayatı idame kaybını ( bakım ücreti) 596,96 TL, tedavi giderinin 1.400 TL olduğunu belirterek toplam 30.134,37 TL maddi tazminatın davalı sigorta şirketinden 11.07.2019 temerrüt tarihinden, diğer davalılardan kaza tarihinden itibaren işleyecek ticari faiziyle birlikte müştereken ve müteselsilen tahsilini, 5.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalı sigorta şirketi dışındaki davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
@@ -63,6 +67,8 @@ Davalılar ... San Ve Tic. Ltd. Şti. ve ... vekili ile davalı ... Sigorta AŞ 
 
 ## İzmir BAM 4. HD 2023/2270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953682000)
+
 Davalılar ... ve ...'a dava dilekçesinin tebliğ edildiği, davaya cevap vermedikleri görüldü.
 
 …
@@ -81,6 +87,8 @@ Bu hali ile somut olayda kaza tespit tutanağı , soruşturma aşamasında alın
 
 ## İstanbul BAM 9. HD 2023/2235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972730900)
+
 Karayolları Trafik Yönetmeliği’nin sürücülerin ve yolcuların koruyucu tertibat kullanma mecburiyeti başlıklı 150. maddesinde “M1, M1G, N1, N1G, N2 ve N3 sınıfı araçlarda 150 cm’den kısa ve 36 kg’ın altındaki çocukların taşınması sırasında çocukların ağırlığına uygun bu Yönetmeliğin ekinde yer alan (1) sayılı cetvelde yer alan çocuk bağlama sistemlerinin kullanılması zorunludur. Ancak 135 cm’den uzun çocuklar çocuk bağlama sistemleri yerine ön koltukta oturmamak şartıyla diğer koltuklardaki emniyet kemerlerini kullanabilirler.” şeklinde düzenleme bulunmaktadır.Dosya içerisindeki belge ve bilgiler ile davacının kaza tarihinde 4 yaşında olduğu dikkate alındığında, araç içerisinde yolculuk yaparken yönetmelik maddesinde açıklandığı üzere özel donanımlı tertibatla taşınıp taşınmadığı araştırılarak sonucuna göre değerlendirme yapılması gerekirken emniyet kemeri ile ilgili değerlendirme yapılarak karar verilmesi hatalı olmuştur. Mahkemece son olarak alınan ATK 2.
 Adli Tıp İhtisas Kurulu tarafından düzenlenen 12/10/2021 tarihli raporda; ...'nin 14/08/2019 tarihinde geçirdiği trafik kazasına bağlı yaralanması sebebiyle Erişkinler için Engellilik Değerlendirmesi Hakkındaki Yönetmelik hükümlerine göre, kişinin tüm vücut engellilik oranının %47 olduğu, iyileşme (iş göremezlik) süresinin olay tarihinden itibaren 12 aya kadar uzayabileceği, küçüğün 24 ay sonra yeniden değerlendirilmek üzere kurumumuza gönderilmesi gerektiği" bildirilmiştir.İlk Derece Mahkemesince hükme esas alınan maluliyet raporunda, küçüğün maluliyet ve iş göremezlik süresinin değerlendirilmesi bakımından 24 ay sonra yeniden kuruma gönderilmesi gerektiği belirtildiğinden belirtilen sürenin geçmesi ile davacının yeniden muayenesi sağlanarak ek maluliyet raporu alınarak karar verilmesi gerekirken 24 aylık süre beklenmeden ve kontrol muayenesi yapılmadan eksik inceleme ile karar verilmesi doğru olmamıştır. Yargıtay 4. Hukuk Dairesi'nin yerleşmiş içtihatlarına göre 18 yaşından küçük olup aktif çalışması bulunmayan çocuk yararına geçici iş göremezlik tazminatı hükmedilemez.
 
@@ -93,6 +101,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2023/2154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980610000)
+
 Yargıtay 17.Hukuk Dairesince verilen 16/11/2020 gün, 2019/1962 Esas, 2020/7067 sayılı kararla; Bakıcı giderlerinin, tedavi giderleri kapsamında zorunlu trafik sigortası ve sağlık gideri teminatı kapsamında da zorunlu karayolu taşımacılık mali sorumluluk sigortası teminatında bulunduğu, tedavi giderlerinin yaralanan kişinin iyileşmesi için yapılan giderler olması nedeniyle, bu kapsamda yapılan muayene, ilaç, bakıcı gideri, ulaşım giderlerin de tedavi giderleri kapsamında değerlendirileceği ve dolayısıyla bakıcı giderlerinin tedavi giderleri kapsamında, Zorunlu Koltuk Ferdi Kaza Sigortası teminatına dahil olduğunun kabulü gerektiği açıklandıktan sonra; "25.04.2016 tarihinde yürürlüğe giren 6704 sayılı Kanun'un 17. maddesi ile yürürlükten kaldırılan, ancak kaza ve dava tarihi itibariyle yürürlükte bulunan 4925 sayılı KTK’nın 18. maddesi uyarınca taşımacılar, yolcuya gelebilecek bedeni zararlar için bu Kanun'un 17. maddesinde düzenlenen sorumluluklarını sigorta ettirmek zorundadırlar.
 Anılan Kanun'un 19/son ve Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası Genel Şartlarının B.8. maddeleri hükümlerine göre, meydana gelen zarar öncelikle taşımacının sorumluluk sigortasından karşılanır. Ancak, bu sigortanın hiç yapılmamış olması, yapılmış fakat geçersiz hale gelmiş olması, süresinin bitmiş olması veya meydana gelen zararın bu sigorta teminatlarının üzerinde bulunması halinde teminatların üzerinde kalan kısım için; sırasıyla zorunlu mali sorumluluk sigortasına ve varsa ihtiyari mali sorumluluk sigortasına başvurulur. Bahse konu düzenlemelerden de anlaşılacağı üzere, yasa koyucu yolcuların uğradığı bedeni zararlar bakımından taşımayı yapan aracın zorunlu karayolu taşımacılık sigortacısı, trafik sigortacısı ve varsa ihtiyari mali sorumluluk sigortacısı bakımından müştereken ve müteselsilen bir sorumluluk öngörmemiş, sıralı bir sorumluluk düzenlemiştir. Başka bir anlatımla, yolcunun uğradığı bedeni zararlar, taşımayı yapan aracın zorunlu karayolu taşımacılık sigortası kapsamında ise bu sigorta için limit aşımında, sırasıyla zorunlu ve ihtiyari mali mesuliyet sigortacılarının sorumluluğu söz konusu olacaktır.
 
@@ -103,6 +113,8 @@ Söz konusu bu bozma kararı sonrasında dairemizce duruşma açılarak 28/09/20
 Esas sayılı dosyası ile başlatılan icra takibi sonucunda Zorunlu Koltuk Ferdi Kaza Sigortası kapsamında 175.000,00-TL ödeme yapıldığı tespit edilmiştir." "Hükmüne uyulan bozma ilamında da belirtildiği üzere, ilk derece mahkemesince yapılan yargılama sırasında temin edilen 23/10/2016 günlü bilirkişi raporunda bakıcı gideri toplamının 434.123,10-TL olduğu tespit edilmiş olup, ıslah talebi de poliçe limitine göre, 175.000,00-TL üzerinden yapılmıştır.Dosyada mevcut diğer poliçe bilgilerine göre, davalı ... nezdinde düzenlenen Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta Poliçesinin Sağlık Giderlerine ilişkin kişi başı teminat limitinin 290.000,00-TL, dava dışı ... Sigorta Şirketi nezdinde düzenlenen Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigorta Poliçesinin Sağlık Giderlerine ilişkin kişi başı teminat limitinin de 290.000,00-TL olduğu anlaşılmaktadır.
 
 ## İstanbul BAM 9. HD 2023/2059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972572800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemie ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -122,6 +134,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı ... Şirketi veki
 
 ## İstanbul BAM 8. HD 2023/1999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978078700)
+
 Sigorta A.Ş nezdinde ZMM sigortalı bulunan araç sürücüsünün kazanın meydana gelmesinde herhangi bir kusuru bulunmadığı belirlendiğini beyanla, davalı ...na yönelik dava bakımından davacı ... için olan istek miktarını 135.342,70-TL'ye, davacı ... için olan istek miktarını 115.410,37-TL'ye, davacı ... için istek miktarını 170.938,01-TL'ye ve davacı ... için istek miktarının da 139.061,99-TL'ye çıkarttıklarını açıklayarak, toplam 560.753,07-TL maddi tazminatın davalı ...'ndan temerrüt tarihinden itibaren işletilecek avans faiziyle birlikte alınarak müvekkillerine verilmesini talep etmiştir. Davalılar vekilleri aracılığıyla ayrı ayrı verdikleri cevap dilekçelerinde özetle; davanın reddine karar verilmesini savunmuşlardır. Mahkemece yapılan yargılama sonucunda; iddia, savunma, toplanan deliller, bilirkişi raporları ve tüm dosya kapsamı değerlendirilerek; "...
 09/09/2016 tarihinde meydana gelen kaza sonucunda sürücü ... ile yolcu eşi ...'ın vefat ettiği, geriye mirasçı olarak anne ve babaları olan davacıları bıraktıkları, Adli Tıp Kurumu raporlarına göre olayın meydana gelmesinde sürücü müteveffa ...'ın kusursuz olduğu, yola dökülen kaygan maddenin kazanın oluşumunda %100 oranında etkili olduğundan, bu kaygan maddeyi dökenin %100 kusurlu olduğu, dava konusu trafik kazasının meydana gelmesinde yola kaygan madde dökerek giden aracın tespit edilememesi nedeniyle meydana gelen zarardan, zorunlu mali sorumluluk sigortasının kaza tarihindeki limitleri dahilinde ...nın sorumlu olduğu, bilirkişi tarafından hesap edilen tazminat miktarlarının kaza tarihindeki kişi başı 310.000 TL ve kaza başına 1.550.000 TL teminat limitleri dahilinde olduğu, bu nedenle davalı ...nın hesap edilen tazminat miktarlarının tamamından sorumlu olduğu, sürücü müteveffa ...'ın kazanın meydana gelmesinde herhangi bir kusuru olmaması nedeniyle aracın sigorta poliçesini düzenleyen davalı ...
 
@@ -130,6 +144,8 @@ Sigorta A.Ş nezdinde ZMM sigortalı bulunan araç sürücüsünün kazanın mey
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-İstanbul 9. Asliye Ticaret Mahkemesi'nin 13/07/2020 tarih ve 2016/1270 Esas - 2020/352 Karar sayılı kararına karşı davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2023/1890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952376300)
 
 11/10/2008 tarihinden önce ise Sosyal Sigorta Sağlık İşlemleri Tüzüğüne, 11/10/2008 ila 01/09/2013 tarihleri arasında ise Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği'ne, Maluliyet Tespiti İşlemleri Yönetmeliği'ne, 01/06/2015 tarihinden sonra ise Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik, 20.02.2019 tarihinden sonra Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümleri, yaralananın çocuk olması halinde ise 20/02/2019 tarihinde yürürlüğe giren Çocuklar İçin Özel Gereksinim Değerlendirilmesi Hakkındaki Yönetmelik hükümlerine göre maluliyetin tespiti gerekmektedir.Somut olayda, Ankara Üniversitesi Tıp Fakültesi Dekanlığı Dahili Tıp Bilimleri Bölümü Adli Tıp Anabilim Dalı Başkanlığı'ndan dava öncesinde davacının maluliyet oranının tespitine ilişkin 10/04/2018 tarihli raporda, davacının vücut genel çalışma gücü kayıp oranının %43 oranında kaybettiğinin, trafik kazası nedeniyle davacının mutat iş ve gücünden kaldığı sürenin 3 ay olduğunun rapor edilmiş olduğu bildirilmiştir.
 Ankara Üniversitesi Tıp Fakültesi Dekanlığı Dahili Tıp Bilimleri Bölümü Adli Tıp Anabilim Dalı Başkanlığı'ndan alınmış olan 10/04/2018 tarihli raporun "Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği'ne" göre düzenlenmiş olduğu; eldeki dosyada Erciyes Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı'ndan davacının maluliyet oranının tespitine ilişkin 17/02/2020 tarihli raporda davacının vücut genel çalışma gücü kayıp oranının %25 oranında kaybettiğinin, trafik kazası nedeniyle davacının mutat iş ve gücünden kaldığı sürenin 6 ay olduğunun rapor edilmiş olduğu bildirilmiştir. Erciyes Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı'ndan alınmış olan 17/02/2020 tarihli raporun "Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" hükümlerine göre düzenlenmiş olduğu; mahkemece iki rapor arasında çelişki olduğu gerekçesiyle İstanbul ATK.

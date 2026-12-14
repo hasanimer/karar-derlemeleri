@@ -145,6 +145,8 @@ Davacı vekilinin istinaf itirazlarının KABULÜ ile; Aydın Asliye Ticaret Mah
 
 ## Ankara BAM 26. HD 2026/792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208367500)
+
 Davacı vekili, 05.05.2018 tarihinde, davalı ... şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ... sevk ve idaresindeki ... plakalı aracın kırmızı ışık ihlâli yaparak karşıdan karşıdan geçmekte olan yaya davacıya çarpmasına sonucu meydana gelen trafik kazası neticesinde, davacının T12 vertebra korpusundaki çökme kemik kırığı oluşmak suretiyle ağır şekilde yaralandığını, kazadan sonra düzenlenen kaza tespit tutanağında sürücü ...'ın 2918 sayılı Karayolları Trafik Kanununun 52/1-b maddesini, davacı yayanın da anılan Kanunun 68/1-b-3 maddesini ihlâl ettiği belirtilmiş ise de, bahse konu kusur belirlemesini kabul etmediklerini, davacının maluliyetinin tespiti için Ankara Yıldırım Beyazıt Eğitim ve Araştırma Hastanesinden alınan 11.11.2019 tarihli Erişkinler için Engellilik Sağlık Kurulu raporuna göre davacının %3 oranında maluliyetinin bulunduğunu belirterek HMK'nın 107.maddesi gereğince belirsiz alacak davası olarak 500,00 TL sürekli iş göremezlik, 500,00 TL geçici iş göremezlik ve 100,00 TL fatura edilmemiş tedavi gideri olmak üzere toplam 1.100,00 TL maddi tazminatın başvuru tarihi itibariyle işleyecek avans faizi ile birlikte davalıdan tahsilini
 istemiş, yargılama sırasında sürekli iş göremezlik tazminatı talebini 241.769,73 TL, geçici iş göremezlik tazminatı talebini 4.352,73 TL, geçici bakıcı gideri ve tedavi giderini 2.584,72 TL olarak artırmıştır.
 
@@ -162,6 +164,8 @@ araç sürücüsünün eşit kusurlu kabul edildikleri, mahkemece raporlar aras�
 
 ## Ankara BAM 26. HD 2026/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208347700)
+
 Davacı vekili, 06.09.2016 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın yaya konumundaki davacıya çarpması sonucunda meydana gelen kazada davacının yaralandığını, kazanın meydana gelmesinde sigortalı araç sürücüsünün tam kusurlu olduğunu, dava açılmadan önce sigorta şirketine başvuru yapıldığını ancak ödemenin eksik olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere 499,50 TL sürekli iş göremezlik tazminatı, 499,50 TL geçici iş göremezlik tazminatı ve 1,00 TL tedavi giderinin temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında sürekli iş göremezlik tazminatı talebini 35.270,98 TL, geçici iş göremezlik tazminatı talebini 1.817,50 TL ve tedavi gideri talebini 150,00 TL olarak artırmıştır.
 
 Davalı vekili, davacının maluliyeti nedeniyle 16.02.2018 tarihinde 11.259,05 TL ödeme yapıldığını, davalının sorumluluğunun sona erdiğini, esas yönden ise hesaplamanın TRH 2010 yaşam tablosuna göre yapılması gerektiğini davacının kusur, zarar ve maluliyetinin belirlenmesi için Adli Tıp Kurumundan rapor alınmasını, geçici iş göremezlik tazminatı ve tedavi giderlerinin sigorta teminatı kapsamında olmadığını, bu nedenle taleplerin reddine karar verilmesi gerektiğini savunmuştur.
@@ -178,6 +182,8 @@ Asliye Ceza Mahkemesinin 2017/1075 Esas, 2018/607 Karar sayılı kararı ile sü
 Mahkemece Daire kaldırma kararı doğrultusunda yapılan araştırma ve inceleme sonucunda gerekçeli, denetime ve hüküm vermeye elverişli aktüer ve doktor bilirkişi raporu ve 01.05.2024 tarihli ek rapordaki tespit ve hesaplamalar esas alınarak sürekli iş göremezlik tazminatı ve tedavi gideri talepleri yönünden yazılı şekilde karar verilmiş olmasında hukuka aykırılık bulunmadığı anlaşılmıştır. Davalı vekili ile davacı vekilinin bu yönlere değinen istinaf nedenleri yerinde görülmemiştir.
 
 ## İstanbul BAM 9. HD 2026/577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202164000)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili sigorta şirketine ... numaralı zorunlu mali mesuliyet sigortası poliçesi ile sigortalı olan ... plaka sayılı sürücüsünün kaza yapması sonucu ... plakalı araçta hasar meydana geldiğini, sigortalı araç sürücüsünün kaza esnasında alkollü olması sebebiyle müvekkili sigorta şirketi tarafından ödenen hasar tazminatının Trafik Sigortası Genel Şartları uyarınca rücuen tahsili amacıyla davalı aleyhine İstanbul ....
 

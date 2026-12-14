@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2024/1526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100325500)
+
 Davacı vekili, 27.07.2019 tarihinde davalı ...’e ait olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın davacı şirkete ait ... plakalı araca çarpışması sonucunda meydana gelen kazada davacıya ait aracın hasar gördüğünü ve değer kaybı oluştuğunu, davalı araç sürücüsünün ışık ihlali yaptığını, olay yerinden ayrılması nedeniyle Kocaeli 4. Sulh Hukuk Mahkemesinin 2019/41 D.İş sayılı dosyası ile tespit yaptırıldığını, hasar bedelinin kasko şirketi tarafından karşılandığını, pek çok parçası değişen davacıya ait aracın değer kaybına uğradığını, sigorta şirketine yapılan başvurudan ve arabuluculuk aşamasından sonuç alınamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 60.000,00 TL değer kaybının kaza tarihi itibariyle işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalı ... vekili, davalıya ait aracın ışık ihlalinin söz konusu olmadığını, davacı şirkete ait aracın hız kurallarına uymadığını, kazanın oluşumunda % 100 kusurlu olduğunu, davacının kusurunun illiyet bağını kesecek nitelikte olup davanın reddi gerektiğini, olay yerini terk etmenin söz konusu olmadığını, davalı ve arkadaşının can güvenliği endişesiyle araçtan inemediklerini, davalının araçta yolcu konumunda olduğunu, aracı arkadaşı kullandığını, tek taraflı olarak tutulan kaza tespit tutanağının gerçeği yansıtmadığını, değer kaybı olarak talep edilen tutarın fahiş olduğunu belirterek davanın reddini savunmuştur.
@@ -90,6 +92,8 @@ Bu duruma göre; davacı tarafından aracında meydana gelen değer kaybına ili
 
 ## Ankara BAM 26. HD 2024/1304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086738300)
+
 Davacı vekili, 05.10.2018 tarihinde ... AŞ’ne ait, davacıya finansal kiralama sözleşmesi ile devri yapılan dava dışı ...’in sevk ve idaresindeki ... plakalı aracın kontrolsüz U dönüşü yapmak isteyen davalılardan ... Turizm Tic San AŞ’ne ait, ...
 
 …
@@ -112,6 +116,8 @@ Davacı vekili ile davalılar vekillerinin istinaf başvurusunun ayrı ayrı KAB
 
 ## İstanbul BAM 13. HD 2024/1132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047954100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 07/03/2024 tarih ve 2024/22 D.İş Esas- 2024/23 Karar sayılı Ek kararında;"...Dosya kapsamına göre ihtiyati haciz talebinde bulunan ... ile Panama bayraklı ... IMO numaralı ... isimli geminin donatanı ...
 
 …
@@ -121,6 +127,8 @@ Ekspertiz firmasının 05.04.2024 tarihli bağımsız gözetim raporuna göre ge
 alınan teklifin değerlendirme dışı tutulması hâlinde ise hasarlı yükün 60,00 USD'den satıldığı bilgisi uyarınca 135.279,70 USD'ye indirilmesine dair karar verilmesi gerekirken, taleplerinin reddine dair verilen 19.04.2024 tarihli ek kararın kaldırılarak, teminat tutarının indirilmesine karar verilmesini, istinaf taleplerinin kabulü ile İstanbul 17. Asliye Ticaret Mahkemesi'nin 19.04.2024 tarihli ek kararının kaldırılarak ihtiyati haciz ve sunulan teminat tutarının indirilmesine dair karar verilmesini talep etmiştir.
 
 ## İstanbul BAM 17. HD 2024/1127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079156000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; bilirkişi heyeti tarafından hazırlanan 20/10/2020 tarihli bilirkişi heyet raporundaki "dava konusu zemin kat konuta 27/07/2017 tarihindeki yağış nedeni ile ana atık su kanalının tıkanarak atık suların dairenin banyo bölümünden geri teperek eve dolması sonucunda davalı ...'nin mezkur olayda meydana gelen zarar ziyandan %100 oranında sorumlu olduğu, bu sorumluluğunun işi yapan kendi yüklenicisi ... Şti. firması ile birlikte müştereken ve müteselsilen olduğu" yönündeki tespit uyarınca itirazın iptali ile takibin devamına, dava dilekçesinde icra inkar tazminat talebi olmadığından bu hususta karar verilmesine yer olmadığına karar verilmiştir.
 
@@ -134,6 +142,8 @@ sorumluluğu vardır. Nitekim ... kanalizasyon sisteminin sorunsuz bir şekilde 
 
 ## İstanbul BAM 43. HD 2024/1047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059491300)
+
 Ancak ilk derece mahkemesince alınan bilirkişi ve ek raporunda davacı tarafça sunulan onarım faturalarının ayrıntılı olarak değerlendirilmediği görülmüştür. Dolayısıyla alınan bilirkişi raporu birleşen davaya konu hasar tespiti noktasında da yeterli değildir.Birleşen dava davacılarının manevi tazminat taleplerinin reddine karar verilmiş olmakla davacı vekilinin buna yönelik istinaf istemi bakımından ise; davacı taraf davaya konu çatma olayı nedeniyle yatta oluşan zarardan dolayı yatın kullanılamamış, başka bir yat kiralanmış ve onda da alışkın oldukları kaptan ve personelin hizmetinden mahrum kalmış olduklarından dolayı üzüntü ve sıkıntıya maruz kaldıkları iddiasıyla manevi tazminat talep etmiştir. TBK'nın 58. Maddesinde kişisel hakları zarara uğrayan kimselerin manevi tazminat isteyebileceği düzenlenmiş olup bu durumdaki bir kimseye belli miktardaki paranın ödenmesi ilgilinin ruhsal olarak yaşadığı acılarını kısmen de olsa giderme amacına yöneliktir. Bu noktadan hareket edildiğinde mal varlığına yönelik bir eylem TBK'nın 58. Maddesi anlamında doğrudan kişisel hakları ihlal eden bir eylem niteliğinde değildir.
 Dolayısıyla madde hükmünce manevi tazminata hükmedilebilmesi ve kişisel yararların haleldar olması ön şart olarak aranmakta, bu hüküm mal varlığına ilişkin zarar halini kapsamamaktadır. Somut olayda yasal koşulları oluşmadığından manevi tazminat talebinin reddine karar verilmesinde isabetsizlik görülmemiştir.İlk derece mahkemesince asıl ve birleşen her iki dosyada hasarlanan yatlarla ilgili olarak değer kaybı talebi bakımından dosyada alınan raporlar değer kaybının oluşup oluşmadığı yönünde yeterli kanaat oluşturmadığından ilgili taleplerin bu davadan tefrik edilerek ayrı bir esas üzerinden yargılamaya devam edilmesine karar verilmiştir. İlk derece mahkemesince verilen tefrik kararı HMK'nın 168. maddesi gereğince ancak esas hükümle birlikte incelenir. Ancak şu halde tefrik kararı sonrasında mahkemenin esasına aldığı dosya üzerinden yargılama devam etmekle birlikte bahsedilen dosya dairemizin incelemesine konu da değildir.
 
@@ -142,6 +152,8 @@ Dolayısıyla madde hükmünce manevi tazminata hükmedilebilmesi ve kişisel ya
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Asıl ve birleşen dava taraf vekillerinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2024/1010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034333300)
 
 MAHKEMECE: "...İzmir 25. İcra Müdürlüğünün 2016/14696 Esas sayılı takip dosyası celb edilerek dosyamız içine alınmış yapılan inclemesinde; alacaklısının dosyamız davacısı şirket olduğu, borçlunun dosyamız davalısı gerçek kişi olduğu, cezai şart ve yatırım iadesi bedellerini açık satış noktası sözleşmesine istinaden genel haciz yolu ile başlatılan icra takibine itiraz edildiği, takibe ve yetkiye itirazın söz konusu olduğu, takibin durdurulmasına karar verildiği görülmüştür.
 
@@ -163,6 +175,8 @@ Davacının sözleşme gereğince isteyebileceği cezai şarttan, TBK'nın 182/f
 İzmir 25. İcra Müdürlüğünün 2016/14696 Esas sayılı takip dosyasında davalının itirazının kısmen iptaline …
 
 ## Adana BAM 6. HD 2024/900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044438000)
 
 DAVALI ... VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Müvekkil şirketin sorumluluğunun, ancak iç ilişkide diğer davalı ile arasındaki hukuki ilişkiye dair olabileceğini, ancak bu sorumluluğunda bu davanın konusu olamayacağını, somut olayda, davacı bir zarara uğramış ise, müvekkil şirketi bu zarar dolayısıyla yasadan (mevzuattan), akitten ya da başkaca bir borç doğurucu işlemden dolayı sorumlu tutma imkanının olmadığını, davanın müvekkil bakımından reddine karar verilmesini talep etmiştir.
 
@@ -198,6 +212,8 @@ Somut dosyada hükme esas alınan bilirkişi raporunda ise bilirkişi tarafında
 
 ## İzmir BAM 20. HD 2024/869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041740700)
+
 Davalı vekili cevap dilekçesinde özetle, müvekkilinin yabancı ülke Yeşil Kart Büroları ile yaptığı Internal Regulations anlaşma çerçevesinde yabancı plakalı araçların Türkiye’de karıştıkları kazalarda şayet geçerli bir Yeşil Kart sigortaları mevcutsa Yeşil Kart Sigortacıları adına kusur esasına göre zarar gören üçüncü şahısların hasarlarını, Türk mevzuatına göre tedvir ettiğini, müvekkili büronun, araçların sahip veya sürücüleri adına hareket etmeyip yabancı sigorta şirketi adına hareket ettiğini, bu durumda, kusur esasına göre ve yabancı sigorta şirketi adına Mali Sorumluluk Sigortası limit ve şartları çerçevesinde müvekkili büronun sorumluluğunun doğduğunu, kusurun ve kusur oranının tespitinin Karayolları Fen Heyetinden seçilecek 3 kişilik heyet ve/veya Adli Tıp Kurumu tarafından tespit edilmesi gerektiğini, ... plakalı aracın geçiş üstünlüğü olması için görev halinde olması gerektiğini, kaza tespit tutanağında görev halinde olduğuna dair hiçbir emare bulunmadığını, her iki aracın yol seyrinin de caddede olup aksine sağdan gelen aracın geçiş üstünlüğü olduğunu ve sağdan gelen aracın da yabancı plakalı araç olduğunu, bu sebeplerle yabancı plakalı araç sürücüsünün tamamen kusursuz
 olduğunu, kabul anlamına gelmemekle birlikte değer kaybı talebinin Karayolları Motorlu Araçlar Zorunlu Mali sorumluluk sigortası genel şartları ekinde yer alan değer kaybı formülüne göre yapılması gerektiğini, davacıya ait ... plakalı araçta değer kaybı oluşturacak aksamların boya aksamı ile kaynak yapılan kaporta aksamı olduğunu, afaki 10.000,00 TL değer kaybı talebinin reddi gerektiğini beyanla, davanın reddine karar verilmesini talep etmiştir.
 
@@ -219,6 +235,8 @@ kayıtlarına havi CD ve tüm dosya kapsamına göre, davacı tarafa ait resmi g
 Davacı vekilinin ve davalı vekilinin İzmir 3. Asliye Ticaret Mahkemesi'nin 2019/536 Esas - 2021/849 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince AYRI AYRI ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038044900)
 
 Dava, trafik kazasına bağlı araç hasarı nedeniyle zarar sorumluları araç maliki ile ZMM sigortacısından araç hasar bedeli ile değer kaybı tazminatı, terditli olarak kasko sigorta poliçesi kapsamında tazminat istemine ilişkindir.
 

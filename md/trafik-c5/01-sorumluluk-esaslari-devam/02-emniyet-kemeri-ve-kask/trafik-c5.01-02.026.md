@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2024/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012905900)
+
 Davacı vekili, 17.05.2018 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç sürücünün neden olduğu tek taraflı kazada araçta yolcu olarak bulunan davacının yaralandığını, davalıya yapılan başvuruya rağmen ödeme yapılmadığını, arabuluculuk faaliyetlerinin olumsuz sonuçlandığını belirterek şimdilik 100,00 TL sürekli iş göremezlik tazminatı, 50,00 TL geçici iş göremezlik tazminatı ve 50,00 TL bakıcı gideri olmak üzere toplam 200,00 TL maddi tazminatın başvuru tarihinden itibaren işleyecek faiziyle ve poliçe limitleriyle sınırlı olmak koşuluyla davalıdan tahsiline karar verilmesini talep etmiş, 22.11.20121 tarihli ıslah dilekçesi ile sürekli iş göremezlik tazminatını 101.187,03 TL, geçici iş göremezlik tazminatını 26.558,78 TL ve bakıcı giderini 4.059,00 TL olarak artırmıştır.
 
 …
@@ -44,6 +46,8 @@ Davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1.b-1 maddesi
 
 ## Ankara BAM 21. HD 2024/348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011161400)
+
 Davacı vekili ıslah dilekçesi ile 20.000,00 TL olan taleplerini 6.616,93 TL artırarak 26.616,93 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -65,6 +69,8 @@ Dosya kapsamına uygun, gerekçeli ve denetime elverişli makine mühendisi bili
 
 ## Ankara BAM 21. HD 2024/333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007844900)
+
 Davacı vekili 10/01/2020 tarihli dilekçesi ile 1.000,00 TL olarak açtıkları davalarını fazlaya ilişkin haklar saklı kalarak 88.500,00 TL artırarak, 89.500,00 TL'nin kazanın meydana geldiği 28.08.2018 tarihinden itibaren işleyecek en yüksek ticari faizi ile davalı sigorta şirketinden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -81,6 +87,8 @@ Düzenleme ile birlikte somut olaya değerlendirildiğinde, davacıya ait ... pl
 Dosya kapsamına uygun, gerekçeli ve denetime elverişli makine mühendisi ve sigorta alanında uzman bilirkişi heyetinden alınan rapor ve ek raporunda da belirtildiği üzere dosya kapsamında davacıya ait sigortalı araçla aynı marka model 6 adet aracın Ocak 2019 tarihi itibariyle ikinci el satış fiyatlarını gösterir listenin dosya kapsamında yer aldığı, davaya konu kazanın 28/08/2018 tarihinde meydana geldiği gözetildiğinde davacıya ait sigortalı aracın ikinci el değerinin 180.000,00 TL olduğu, araçtaki hasarın yedek parça ve işçilik dahil iskonto düşüldükten sonra 146.891,53 TL olup, araç tamirinin ekonomik olmadığından pert total kabulü gerektiği, araç sovtaj bedelinin ise 90.500,00 TL olması nedeniyle bu bedelin 180.000,00 TL araç değerinden düşülmesi sonucu kalan miktar olan 89.500,00 TL'nin davalıdan tahsili ile davacıya verilmesine yönelik ilk derece mahkemesi kararı usul ve yasaya uygundur.
 
 ## Sakarya BAM 3. HD 2024/310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993948000)
 
 Davacı vekili dava dilekçesinde;
 25.02.2017 günü sürücü ... sevk ve idaresindeki ... plakalı otomobil ile seyir halinde iken araçta davacıların murisi ... olduğu halde viraja dar bir açı ile mevcut hızı ile girmesi akabinde sevk ve idare hatası ile direksiyon hakimiyetini kaybederek yolun sağ tarafından yoldan çıkıp yol dışında devrildiğini, kazada sürücü ...'ın asli ve tam kusurlu olduğunu, davalı sigorta şirketine yaptıkları başvurunun sigorta genel şartlarına göre teminat dışı olduğunu ileri sürerek tazminat taleplerini reddettiğini belirterek fazlaya ilişkin hak ve alacaklarının saklı kalması kaydı ile davacı baba ... ve ... için 500,00'er TL, destekten yoksun kalma tazminatının, yine davacı ... ve ... için 1.000,00 TL cenaze ve defin giderinin, tüm davalılardan kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, davacılar ... ve ... için 75.000,00' er TL, diğer davacı kardeşler için 50.000,00 er TL olmak üzere toplam 300.000,00 TL manevi tazminatın, kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'dan tahsiline, fazlaya ilişkin haklarının saklı kalması kaydıyla 1.000,00 TL maddi tazminatın davalı ...'dan tahsiline karar
@@ -132,6 +140,8 @@ ANTALYA 3. ASLİYE TİCARET MAHKEMESİnin ... Esas - ... Karar sayılı, 16/07/2
 
 ## İstanbul BAM 9. HD 2024/230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002205700)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -146,6 +156,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin isti
 
 ## İzmir BAM 11. HD 2024/222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998528600)
+
 Açıklanan tüm bu hukuki ve maddi vakıalar karşısında;
 İDM tarafından öncelikle davacının aracının kendi kasko sigorta poliçesi bulunup bulunmadığı tespit edilerek var ise kaza nedeniyle davacıya bu poliçe kapsamında ikame bir araç sağlanıp sağlanmadığının tespit edilmesini mütekaip, ikame araç bedeli ve değer kaybı zararı yönünden dosyanın yeniden bilirkişi kuruluna tevdi edilerek ikame araç bedeli yönünden davacıya kendi kasko şirketi tarafından ikame bir araç sağlanıp sağlanmadığı da gözetilerek, ikame araç bedeli ile davacının aracının markası, yaşı, modeli ve hasar gördüğü kısımları dikkate alınarak aracın kaza tarihindeki hasarsız el satış değeri ile kazadan aracın tamir edilmiş hali ile ikinci el satış değerinin ayrı ayrı tespit edilerek, her iki değer arasındaki fark üzerinden hesaplanan değer kaybı bedelini gösterir açıklamalı, ayrıntılı, denetime elverişli bilirkişi ek raporu alınarak, varsa rapora yönelik itirazlarda giderilerek oluşacak sonuca göre usuli kazanılmış haklar da gözetilerek, davalı sigorta şirketinin sorumlu olduğu poliçe limitide belirtilmek suretiyle infaza elverişli şekilde karar verilmesi gerekirken, eksik araştırma ve incelemeyle yazılı biçimde karar verilmesi doğru görülmemiştir.
 
@@ -154,6 +166,8 @@ Açıklanan tüm bu hukuki ve maddi vakıalar karşısında;
 Karşıyaka Asliye Ticaret Mahkemesinin 02.06.2023 tarih ve 2022/436 E. - 2023/392 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2024/220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042856900)
 
 Somut olayda; motosiklet sürücüsü olan davacının kaza tespit tutanağında kask durumuna ilişkin herhangi bir bilgi olmadığı, ancak tanık ...'un beyanı ve yaralanma şekli, yaralanan bölgenin kafa bölgesi olması kask ve koruyucu ekipmanların takılmadığı ve desteğin kask takmamasının zarara etkili olduğu anlaşılmıştır. Bu nedenle hesaplanan tazminattan Yargıtay 17.Hukuk Dairesinin yerleşmiş içtihatları da göz önüne alınarak %20 oranında müterafik kusur indirimi yapılması yerinde olup davacılar vekilinin istinaf itirazı yerinde değildir. KTK'nin 98. maddesinde SGK'nin sorumlu olduğu tedavi giderleri açıkça sayılmış olup bu giderler kapsamında geçici iş göremezlik tazminatının bulunmadığı açıktır. Yeni Genel Şartların A.5.b maddesinde açıklanan sağlık giderleri teminatının SGK'nin sorumluluğunda olduğu düzenlenmesi ile aynı yönde değişiklik KTK'de yapılmadığından yeni Genel Şartların A.5.b maddesi sigorta şirketinin sorumluluğunu daraltan nitelikte olduğundan uygulanamayacaktır. Nitekim, Yargıtay 17.
 Hukuk Dairesi genel şartlar değişikliğinden önce ve halen yürürlükte bulunan KTK'nın 98.maddesinin kapsamının belirlenmesi bakımından vermiş olduğu 27/03/2014 tarih, 2013/ 4616 E. ve 2014/4465 K. sayılı kararında; "2918 sayılı Yasa'nın 98. maddesi kapsamında kalan tedavi giderlerinden Sosyal Güvenlik Kurumu, yasa kapsamı dışında kalan bakıcı veya tedaviye bağlı sair giderlerden varsa trafik şirketi yoksa ... ve her iki halde de diğer haksız fiil sorumlularının (işleten ve sürücü gibi) sorumlulukları devam edecektir" yönünde karar vermiştir. Bu nedenle davalı sigorta vekilinin geçici iş göremezlik ve bakıcı zararının poliçe teminatı kapsamında olmadığına ilişkin istinaf itirazı yerinde değildir. İlk Derece Mahkemesince hükme esas alınan 11/01/2023 tarihli aktüerya ve makine mühendisi bilirkişi raporunun; davacı için belirlenen maluliyet oranı, kaza tarihindeki yaşı, geliri esas alınarak, PMF 1930 yaşam tablosuna göre düzenlendiği, kusur oranlarına göre tazminatın ve hasar bedelinin ayrıca belirlendiği anlaşılmıştır.
@@ -165,6 +179,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davacılar vekilinin, d
 …
 
 ## İzmir BAM 20. HD 2024/146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003045500)
 
 Davacı vekili dava dilekçesinde özetle; davacıya ait ve davalının kasko sigortacısı olduğu ... plakalı aracın tek taraflı kaza yapması sonucu davacı aracında meydana gelen hasar nedeni ile davalı nezdinde açılan hasar dosyasında 14.05.2020 tarihinde 36.000,00. TL ödeme yapıldığını, hasarın daha fazla olduğunu, dilekçe ekinde sunulan proforma faturaya göre 79.302,29 TL'lik hasar olduğunun belirtildiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile kısmi olarak şimdilik 100,00 TL hasar tazminatının Sigorta şirketinin eksik ödeme yaparak temerrüde düştüğü 14.05.2020 tarihinden itibaren işleyecek avans faizi ile ödenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -186,6 +202,8 @@ Bu davalarda kasko sözleşmelerinde uygulanamayacak olan KTK. 111. Maddesine da
 Bu durumdan anlaşılacağı gibi, maddede aşırı yararlanmayı düzenleyen TBK'nin 28. maddesinde öngörülen zarar görenin zor durumda kalmasından veya düşüncesizliğinden ya da deneyimsizliğinden yararlanılmış olması gibi halleri aranmamış diğer bir deyişle sübjektif unsurlara yer verilmemiş, TBK’de öngörülen aşırı yararlanmanın şartları aranmaksızın sadece açıkça yetersizlik veya fahişlik objektif unsurunun yeterli olacağı kabul edilmiştir. Ayrıca, davacı tarafından dava dilekçesinde TBK 28. maddeye de dayanılmamıştır. Sonuç olarak, KTK 111. maddenin kasko sözleşmelerinde uygulanamayacağı, davacı tarafından, dava dilekçesinde TBK'nin 28. maddesine dayanılmadığı hususu da dikkate alınarak mutabakatname gereği yapılan 36.001,00 TL'lik ödeme kabul edilirken davacı tarafından herhangi bir ihtirazi kayıt ileri sürülmediği de nazara alınarak davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir ( aynı yönde Yargıtay 17. Hukuk Dairesi’nin Tarih 19.06.2017, E. 2016/14093, K. 2017/6940 sayılı ).
 
 ## İstanbul BAM 9. HD 2024/34 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988590200)
 
 Dava, yaralamalı ve hasarlı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

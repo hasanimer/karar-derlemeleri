@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/1824 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/821848200)
+
 Sigorta A.Ş. tarafından aracın pert bedeli karşılığı olarak 37.112,00 TL ödeme yapılmış olduğunun anlaşıldığını, ödenmiş olan tutar bakımından rücu imkanının yalnızca yine bilirkişi raporlarınca belirlenen kusur oranı tutarında mümkün olacağını, bilirkişi raporlarınca belirlenen kusur oranı %75 olduğundan dolayı davacı tarafından rücuya konu edilebilecek toplan tutarın 27.843,00 TL'yi aşmaması gerektiğini bilirkişi raporuna karşı yapılan itirazların dikkate alınmadığını belirterek istinaf yasa yoluna başvurmuştur.Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin rücuen tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından 07.05.2015 tarihinde davacı şirket tarafından kasko sigorta poliçesi ile sigortalanan, sürücü ... sevk ve idaresindeki ... plaka sayılı araç ile davalı şirket tarafından İMSS poliçesi ile sigortalanan, sürücü ... sevk ve idaresindeki ... plakalı aracına çarpmamak için yolun sağ tarafındaki kaldırıma yönelerek,
 kaldırıma park halinde bulunan ... plaka sayılı araca çarpması sonucu maddi hasarlı trafik kazası meydana geldiği anlaşılmıştır. Davacı kendi sigortalısı olan dava dışı ... Hizmetleri A.Ş.'ye 37.112,00 TL hasar bedeli ödemesi yaptıklarını, kazaya karışan ... plakalı aracın zorunlu mali sorumluluk sigortacısı ... Sigorta A.Ş.'ye başvuruda bulunduklarını ve bu sigortadan sigorta limiti dahilinde 29.000,00 TL aldıklarını, kalan 8.112,00 TL için de aynı aracın kasko sigortacısı olan davalı sigorta şirketine başvuruda bulunduklarını beyan ederek eldeki davayı açmıştır. Dosyada bulunan ekspertiz raporuna göre kusur oranı dikkate alınmadan ödeme yapıldığı anlaşılmaktadır. İlk Derece Mahkemesince hükme esas alınan ATK Trafik İhtisas Dairesinden alınan kusur raporuna göre kazanın meydana gelmesinde ... plakalı araç sürücüsü ...'un %25 oranında, ... plakalı araç sürücüsü ...'ın %75 oranında kusurlu olduğu;
 
@@ -33,6 +35,8 @@ Sigorta A.Ş.'den sigorta limiti dahilinde 29.000,00 TL ödeme alındığı aç�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/1783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846945200)
 
 Dava; trafik kazası neticesinde meydana gelen ölüm olayına dayanılarak açılmış, maddi ve manevi tazminat istemine ilişkindir.
 
@@ -47,6 +51,8 @@ HÜKÜM/ Gerekçe uyarınca;1-Usul ve yasaya uygun olan ve yukarıdaki başlıkt
 
 ## İstanbul BAM 8. HD 2022/1731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841103500)
+
 Sigorta'dan tahsil etmesi gerektiği halde hatalı bir takım değerlendirmeler sonucunda yazılı biçim ve şekilde vekil edeninin sorumluluğu yoluna gidilmesinin usul ve yasaya aykırı olduğu, ilk derece mahkemesince verilen kararın kaldırılması gerektiğine ilişkindir.İstinaf edenin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede;Dava; ZMM sigortacısının poliçe limitinin tüketilmesinden sonra dava dışı üçüncü kişi hak sahibine hataen yaptığı ödemenin, sigortalısından ve aracın kasko sigortacısından rücuan tahsili amacıyla başlattığı icra takibine vaki itirazın iptali istemine ilişkindir.Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın "Zarar Görenlerin Haklarının Saklı Tutulması Ve Sigortacının, Sigortalıya Rücu Hakkı" başlıklı B.4 maddesinde sigortalıya hangi nedenlerde rücu edilebileceği maddeler halinde yazılmış olup, eldeki dava bakımından bu hallerin hiçbirisi mevcut olmadığı, zaten böyle bir iddianın da ileri sürülmediği sabittir. Buna karşılık; 6098 sayılı Borçlar Kanunu'nun "Borçlanılmamış edimin ifası" başlıklı 78. maddesinde;
 "Borçlanmadığı edimi kendi isteğiyle yerine getiren kimse, bunu ancak, kendisini borçlu sanarak yerine getirdiğini ispat ederse geri isteyebilir. Zamanaşımına uğramış bir borcun ifasından veya ahlaki bir ödevin yerine getirilmiş olmasından kaynaklanan zenginleşmeler geri istenemez. Borç olmadığı halde ödenmiş olan edimin geri istenmesine ilişkin diğer kanun hükümleri saklıdır." hükmü düzenlenmiş olup benzer düzenleme mülga 818 sayılı Borçlar Kanunu'nun 62. maddesinde de mevcuttur.Burada rücu hakkı veren zenginleşme ve bundan doğan iade talebi söz konusu olup, yani bir başkasına yapılan ödemeden yararlanma söz konusudur. Bunun sonucu olarak ödemede bulunan (somut olayda davacı sigorta şirketi), yararlanan davalıya (somut olayda davalı ... Lojistik A.Ş ve davalı ... Sigorta A.Ş) sebepsiz zenginleşmenin iadesini talebiyle baş vurabilecektir.
 
@@ -60,6 +66,8 @@ HÜKÜM/ Gerekçe uyarınca; 1-İstanbul 2. Asliye Ticaret Mahkemesi'nin 10/07/2
 
 ## İstanbul BAM 40. HD 2022/1672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812076100)
+
 Dava, kasko sigortasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -72,6 +80,8 @@ Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendiril
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2022/1669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824245800)
 
 Dava, kasko sigortacısı davacının, trafik kazası nedeniyle sigortalısına ödediği tazminatı zarar sorumlusu ve işleteninden rücuen tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -88,6 +98,8 @@ Diğer yandan davalı sürücü ile davalı işletenin kasko poliçesiyle sigort
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ...'in yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## Ankara BAM 21. HD 2022/1401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831806800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin dava dışı ...'ya ait ... plaka sayılı araç için 19/10/2017 - 19/10/2018 tarihleri arasını kapsayan kasko sigorta poliçesi tanzim edildiğini, 18/09/2018 tarihinde sürücüsü...' nın sevk ve idaresindeki ... plaka sayılı kamyon ile ... ilçesi istikametinden Nallıhan İlçesi istikametine seyir halinde iken kaza yerine gelindiğinde menfez üstü sathı kaplama malzemesindeki 2 ayrı yerdeki çökme nedeni ile kamyonun geçişi esnasında sol arka taşıyıcı kolun kırılması ve aracın devrilmesi neticesinde maddi hasarlı trafik kazasının meydana geldiğini, mevcut olay nedeniyle bağımsız sigorta eksperi vasıtasıyla sigortalı araçta tespit edilen 57.884,45 TL zarar bedelinin 11/12/2019 tarihinde müvekkili şirket tarafından ödendiğini, Poliçe Genel Şartları ve Türk Ticaret Kanunu' nun 1472.maddesi uyarınca müvekkili şirketin ödediği tazminattan dolayı sigortalısına halef olarak bu hasara sebep olan kişiye ve zarardan kanunen sorumlu bulunanlara rücu etmek hakkına haiz olduğunu, davalı tarafın kazanın meydana gelmesinde kusurlu olduğunu belirterek; fazlaya ilişkin hakları saklı kalmak kaydıyla;
 57.884,45 TL' nin ödeme tarihi olan 11.12.2018 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
@@ -112,6 +124,8 @@ edilmiş olup, davacı ... şirketince sigortalısına halefiyet ilkesi gereğin
 
 ## İstanbul BAM 9. HD 2022/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785416600)
+
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin tahsili için yapılan takibe itiraz üzerine itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -124,6 +138,8 @@ Sigorta nezdinde ZMSS poliçesini düzenlettirmiş olduğu görülmektedir. Poli
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831654300)
 
 Davalı ... Sigorta A.Ş. vekili cevap dilekçesinde özetle; dava konusu kazanın karayolunda gerçekleşmediğini, müvekkili şirketin sorumluluğunun poliçede yazılı limitle sınırlı olduğunu belirterek davanın reddini istemiştir.
 
@@ -146,6 +162,8 @@ Bu durumda, her iki aracın işleteni aynı kişi (... Belediyesi) olup, her iki
 Hal böyle olunca, mahkemece kasko sigorta poliçesi ve ZMMS poliçesi ile teminat altına alınan araçların işleteninin... Belediyesi olduğu, her iki araç bakımından da... Belediyesi'nin 3. kişi durumunda bulunmadığı, TBK'nun 135/1. maddesindeki alacaklılık ve borçluluk sıfatının işleten... Belediyesi'nde birleştiği, KTK'nun 85/1. maddesi uyarınca, işleten olarak kendi sorumluluğunu üstlenenin, davalı zorunlu trafik sigortacısından tazminat talebinde bulunmasının mümkün olmadığı gözetilerek davalı sigorta şirketi yönünden açılan davanın reddine karar verilmesi gerekirken yanılgılı gerekçe ile yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
 
 ## Ankara BAM 21. HD 2022/1068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812080600)
 
 Davacı vekili dava dilekçesinde özetle; davacı tarafa ait ... plakalı aracın davacı şirket ortaklarından ...'ün sevk ve idaresinde iken... Yunusemre Caddesinde önündeki aracın aniden sağa dönmesi üzerine önündeki araca çarpmamak için sol şeride geçtiğini, tekrar kendi şeridine girmeye çalıştığı esnada arkasından gelen ... plakalı aracın önüne geçerek fren yapması sonucu söz konusu araca çarptığını, çarpma sonrası davacının aracının ...
 

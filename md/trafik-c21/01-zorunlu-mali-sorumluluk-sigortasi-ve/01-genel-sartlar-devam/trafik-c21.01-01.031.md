@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/2123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714093800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -39,6 +41,8 @@ Bu durumda kazanın meydana geldiği ve poliçenin tanzim edildiği tarihe göre
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/2078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714684200)
 
 Dava, maddi hasarlı trafik kazası nedeniyle değer kaykı, hasar bedeli ve kazanç kaybı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -81,6 +85,8 @@ Davacılar vekilinin istinaf başvurusunun KABULÜ ile Ankara 6. Asliye Ticaret 
 
 ## İstanbul BAM 9. HD 2021/2000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711111400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -96,6 +102,8 @@ O halde İlk Derece Mahkemesince yapılması gereken, ATK'dan ya da başka bir �
 KARAR: Gerekçesi yukarıda açıklandığı üzere : 1-Davacı ve davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2021/1857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716118800)
 
 Davacı vekili dava dilekçesinde özetle; 27.10.2015 tarihinde, davalılardan ...'nın maliki, ... Sigorta AŞ'nin ZMM sigortacısı olduğu ... plaka sayılı aracın, davalı ...'nin idaresinde iken müvekkili ... ile kızı ...'a çarparak ...'nın yaralanmasına ve kızı ...'ın ölümüne sebep olduğunu, davalı ...'nin kaza tarihinde sürücü belgesi bulunmadığını belirterek 1.000,00 TL maddi tazminatın yasal faizi ile birlikte müştereken ve müteselsilen tüm davalılardan tahsiline ve davacı baba için 100.000 TL, davacı anne için 100.000 TL manevi, ayrıca ....'nın maruz kaldığı kaza nedeniyle 20.000 TL manevi tazminatın yasal faizi ile birlikte davalılar ... ile ...'den müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -136,6 +144,8 @@ Buna göre, davalı ... Sigorta A.Ş.'nin üçüncü kişilerin zararlarından s
 Davalılar ... ve ... vekili ile davalı ... Sigorta A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/1755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700009800)
 
 Bu rücu hakkı, kaynağını halefiyet ilkesinden almamakta, sözleşme ve yasa gereği sigorta ettirene karşı defi hakkı bulunan sigortacı, bu hakka dayanarak kendi sigortasına dönebilmesi kuralından kaynaklanmaktadır. Somut olayda davacı, davalıya ait aracın Zorunlu Mali Sorumluluk Sigortacısıdır. Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının "zarar görenlerin haklarının saklı tutulması ve sigortacının işletene rücu hakkı" başlığı taşıyan B.4 maddesi gereği ödemede bulunan sigortacı, sigorta sözleşmesine ve bu sözleşmeye dair kanun hükümlerine göre, tazminatın kaldırılmasını veya azaltılmasını sağlayabileceği oranda sigorta ettirene rücu edebilir. Rücu sebepleride belirtilmiş olmakla beraber somut olayda olduğu gibi sürücünün kaza mahallini terk etmesi tek başına rücu sebebi değildir. TTK'nın 1409.maddesine göre sigortacı sözleşmede öngörülen rizikonun gerçekleşmesinden doğan zarardan sorumludur. Ayrıca sözleşmede öngörülen rizikolardan herhangi birinin veya bazılarının sigorta teminatı dışında kaldığını ispat hakkı sigortacıya aittir.
 Neticede dosyadaki kayıt ve belgelere, araç sürücüsünün tam kusurlu olmasının ve kaza yerini terk etmesinin tek başına rücu sebebi olmamasına, ZMM Sigorta Genel Şartlarının 4F maddesinin koşullarının somut olayda gerçekleşmemesine, ilk derece mahkemesinin somut olayda sigortacı yararına rücu hakkının gerçekleşmediği yönündeki kabulünde ve delillerin tartışılıp değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacı vekilinin istinaf istemlerinin esastan reddine karar verilmesi gerektiği sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir.

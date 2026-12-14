@@ -69,6 +69,8 @@ Davalı ... ... Sigorta AŞ. vekilinin istinaf başvurusunun 6100 Sayılı HMK'n
 
 ## İstanbul BAM 40. HD 2021/1343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694065100)
+
 Dava, trafik kazasından kaynaklanan bakıcı gideri, geçici iş göremezlik ve sürekli iş göremezlik tazminatı isteminde ilişkindir.
 
 …
@@ -80,6 +82,8 @@ Bu durumda az yukarıda alıntılanan yasal düzenlemeler gereği motosiklet sü
 Kaza tespit tutanağından motosiklet sürücüsünün ehliyetnamesinin bulunmadığı belirtilmektedir. Davacı ile motosiklet sürücüsü arasında da baba oğul ilişkisi bulunmaktadır. Bu durum, ehliyetnamenin olmadığının bilindiğine dair fiili karine teşkil eder. O halde, hesaplanan zarardan müterafik kusur indirimi yapılmamış olması doğru olmamıştır. O halde, davalı vekilinin istinaf başvurusunun kısmen kabulüyle, dosyada mübrez 09/10/2017 tarihli raporda, tam kusura göre hesaplanan 74.883,83 TL zarar bedelinden, davacının işleteni bulunduğu araç sürücüsünün %25 oranındaki kusuruna isabet eden kısmın mahsubundan sonra kalan kısımdan takdiren %20 oranında müterafik kusur indirimi yapıldıktan sonra (74.883,83 x %75 x %80= 44.930,29) hesaplanan 44.930,29 TL tazminatın düzeltilerek yeniden esas hakkında kararla aşağıdaki şekilde (davalı araç sürücüsünün istinaf yasa yoluna başvurmamış olması nedeniyle hakkındaki kesinleşen hüküm ve manevi tazminat vs. kesinleşen yönler aynen tekrar edilmek suretiyle) hüküm altına alınmasına karar vermek gerekmiştir.
 
 ## Gaziantep BAM 17. HD 2021/1256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678414700)
 
 Davacı vekili dilekçesinde, müvekkilinin 10.09.2016 tarihinde yaya olarak karşıdan karşıya geçmeye çalışırken sürücü ....'ın kullandığı .... plakalı aracın çarpması sonucu yaralandığını, kazada aracın kusurlu olduğunu, aracın davalı şirket tarafından sigortalandığını davalı şirkete 02.01.2018 tarihinde başvurduklarını, ancak cevap alamadıklarını beyan ederek 2.000,00 TL kalıcı ve geçici iş göremezlik tazminatı talep etmiştir.
 
@@ -105,6 +109,8 @@ Yani işletenin, karıştığı bir trafik kazası sonucu ölümü halinde, işl
 
 ## Kayseri BAM 3. HD 2021/1228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685893800)
+
 Davalı vekili, cevap dilekçesinde özetle;
 Davanın yetkisiz mahkemede açıldığını, yetkili mahkemenin İstanbul Asliye Hukuk Mahkemeleri olduğunu, dava konusu talebin zaman aşımına uğradığını, dava öncesi yazılı başvuru şartının yerine getirilmediğini, davacılar tarafından alınmış ödemelere ve açılmış tüm dava bilgilerinin bildirilmesi gerektiğini, kazaya sebebiyet verdiği bildirilen olay tarihini kapsayan mecburi mali mesuliyet sigorta poliçesi bulunup bulunmadığının araştırılması gerektiğini, dava dilekçesinde belirtilen kazadaki kusur durumunun ve kusurlu hareket ile meydana geldiği iddia edilen zarar arasındaki illiyet bağının tespit edilmesi gerektiğini, davacının kusuru veya müterafik kusuru hususlarında tespit yapılması gerektiğini, yeni yasa kapsamında müvekkili kurumun sorumluluğunun sona ermesi nedeniyle davanın reddi gerektiğini, tedavi vs. diğer giderlerin belge asılları ile ispat edilmesi gerektiğini, tedavi giderlerinin tespitinde Sağlık Bakanlığı fiyat tarifesinin esas alınması gerektiğini, bunu aşan taleplerin her halükarda reddedilmesi gerektiğini, geçici iş göremezlik zararlarının teminat kapsamı dışında olduğunu, davacıya bu kaza sonucu SGK tarafından ödeme yapılıp yapılmadığının tespit edilmesi
 gerektiğini, ceza dosyasının celbi gerektiğini savunarak davanın reddine, yargılama giderleri ve vekalet ücretinin davacı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
@@ -121,6 +127,8 @@ Ancak ilk derece mahkemesine hükme esas alınan raporda davacı ...'in kaza tar
 1-) Davalı Güvence Hesabı'nın istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2021/1189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688811300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kazanın davalı sürücünün % 100 hatalı araç kullanımı sebebi ile gerçekleştiği, kaza neticesinde davacı aracında 9.140,00 TL değer kaybı oluştuğu, bu miktarların davalılardan müştereken ve müteselsilen istenebileceği, sigorta şirketi yönünden temerrüdün dava tarihinde gerçekleştiği, bu tarihten itibaren bu davalıdan, diğer davalılar yönünden ise kaza tarihinden itibaren yasal faiz istenebileceği gerekçesiyle davanın 8.747,00 TL üzerinden kabulüne, alacağa davalı ... yönünden dava tarihinden, davalı ... ve ... yönünden kaza tarihinden itibaren yasal faiz yürütülmesine, 393,00TL ekspertiz ücretinin yargılama giderlerine dahil edilmesine karar verilmiştir.
 

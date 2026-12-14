@@ -61,6 +61,8 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 8. HD 2021/1577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695162700)
+
 SANAYİ TİC.LTD.ŞTİ. yönünden reddine, 138.053,45-TL kalıcı iş görememezlik tazminatının dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ... SAN.TİC. A.Ş. ve ... A.Ş'den müştereken ve müteselsilen alınarak davacıya verilmesine karar vermek gerekmiştir. Manevi tazminat talebi yönünden yapılan değerlendirmede 16/02/2015 tarihli maluliyet raporuna göre davacının % 42 oranında kalıcı maluliyetinin tespit edildiği, maluliyet raporu içeriğinde tespit edilen vücudunda meydana gelen yaralanmaların davacı üzerinde oluşturduğu elem ve keder ve davalıların kusur oranı gözetilerek davacının acısının bir nebze olsun giderilmesi amacıyla takdiren 10.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ... SAN. TİC. A.Ş.'den müştereken ve müteselsilen alınarak davacıya verilmesine karar vermek gerekmiştir.Birleşen davanın incelenmesinde dava tarihinin 07/03/2017 tarihi olduğu anlaşılmakla dosya kapsamında bulunan hüküm kurmaya elverişli 11/07/2016 tarihli aktüer bilirkişi heyet raporunda davacı tarafça belgelendirilen tedavi giderlerinin 27.974,50 TL olduğu anlaşılmış olup, 2918 sayılı yasanın 98.
 Maddesi gereğince belgelendirilen tedavi giderleri uzman doktor heyetince hesaplandığından 6111 sayılı yasada yapılan değişiklik sonrasında dava tarihi itibariyle SGK nın sorumlu olacağı kanaati varıldığı'', gerekçesiyle;1-ANA DAVA YÖNÜNDEN;a-Davacının geçici iş görememezlik tazminatı talebinin REDDİNE, b-Davacının davasının ... SANAYİ TİC.LTD.ŞTİ.
 
@@ -69,6 +71,8 @@ Maddesi gereğince belgelendirilen tedavi giderleri uzman doktor heyetince hesap
 HÜKÜM: Yukarıda açıklanan gerekçelerle;1-İstanbul 5. Asliye Ticaret Mahkemesi'nin 03/04/2019 tarih ve 2013/243 Esas, 2019/330 Karar sayılı kararına karşı davalı ... AŞ vekili, davalı ... vekili ve davalı ... San. Tic. A.Ş. vekilinin tüm; davacı vekilinin sair istinaf itirazlarının yukarıda (1) nolu bentte açıklanan nedenlerle REDDİNE; davacı vekilinin istinaf itirazlarının (2),(3), (4 )ve (5 ) nolu bentlerde belirtilen nedenlerle KABULÜNE,2-İstinaf yasa yoluna başvuru sırasında davalı ... AŞ, davalı ... ve davalı ... San. Tic. A.Ş. tarafından peşin olarak yatırılan nıspi karar harçlarının talepleri halinde iş bu davalılara ayrı ayrı İADESİNE,3-İstinaf aşamasında davalı ... AŞ, davalı ... ve davalı ... San. Tic. A.Ş. tarafından yapılan diğer giderlerin ise takdiren üzerlerinde bırakılmasına,4-İncelemenin duruşmasız olarak yapılması nedeniyle vekalet ücreti takdirine YER OLMADIĞINA,5-İstanbul İstanbul 5. Asliye Ticaret Mahkemesi'nin 03/04/2019 tarih ve 2013/243 Esas, 2019/330 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2021/1565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712766700)
 
 Davalı .... vekili, davanın reddini istemiştir.
 
@@ -105,6 +109,8 @@ Antalya 1. Asliye Ticaret Mahkemesi'nin ...esas - ...karar sayılı, 29/09/2020 
 
 ## İstanbul BAM 9. HD 2021/1010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663446700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -116,6 +122,8 @@ O halde, Mahkemece, tedavi giderlerine ilişkin faturaların hizmet ile uyumlu v
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı ... ile davalı ... A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664223700)
 
 Dava, yaralamalı trafik kazası nedeniyle tedavi ve iyileştirme masrafları istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -134,6 +142,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarı
 
 ## İstanbul BAM 8. HD 2021/659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648124100)
+
 2918 sayılı Yasanın 98.maddesine bakıldığında; kazazedenin, devlet hastanesi, üniversite hastanesi, özel hastane gibi hiçbir ayırım gözetmeksizin tüm resmi ve özel sağlık kurum ve kuruluşlarından alacakları sağlık hizmet bedellerinin SGK tarafından karşılanacağının açıkça belirtildiği, ödeme esaslarına ilişkin hiçbir sınırlamanın getirilmediği anlaşılmaktadır. Normlar Hiyerarşisi gereğince, Kanunun lafzına ve amacına aykırı olarak Yönetmelik hükmü getirilemeyeceği gibi taraflardan birine Kanunla getirilen sorumluluk Yönetmelik hükmü ile ne daraltılabilir ne de genişletilebilir. Kaldı ki sağlık uygulama tebliğinin 4. Maddesinin 1. Fıkrasının iptali istemi ile Danıştay 15.
 Dairesi 2013/7713 Esas sayılı dosyası ile dava açılmış ve bu dava sonucunda verilen 16/03/2016 günlü kararla anılan düzenlemenin iptaline karar verilmiştir.Bu durumda, Kanun gereği kazazede için özel ve resmi sağlık kurumunda yapılan belgeli tedavi giderleri (gerçek zarara işaret etmesi ve yaralanma ile uygunluk göstermesi şartı ile) için SUT esaslarının kaza tarihi itibariyle uygulama imkanı bulunmamaktadır.Bu açıklamalar ışığında somut olaya dönüldüğünde; davacı sigorta şirketi nezdinde sağlık sigortalı bulunan ..., geçirmiş olduğu trafik kazası sonucunda Özel Silivri Hayat Hastanesinde tedavi gördüğü, hastane tarafından 5.200,00-TL tutarlı fatura düzenlendiği, bu faturanın 4.815,24-TL'lik kısmının davacı sigortacı tarafından ödendiği, ödemeye konu giderlerin tamamının belgeli olduğu ve yaralanma ile uygunluk gösterdiği anlaşıldığından, mahkemece talep konusu tedavi giderleri ile ilgili tüm sorumluluğun 6111 sayılı Yasa ile değişik 2918 sayılı KTK'nun 98.madde hükümleri uyarınca SGK'na geçtiği, aracın işleteni, sürücüsü ve ZMM sigortacısının sorumluluğunun sona erdiği kabul edilerek, aracın işleteni konumunda bulunduğu anlaşılan ...
 A.Ş. yönelik olarak açılan davanın bu nedenle reddine karar verilmesi gerekirken adı geçen davalının sorumluluğu yoluna gidilmesi isabetsizdir.
@@ -144,6 +154,8 @@ Ne var ki yukarıda (4) sayılı bentte gösterilen şekilde davalı ...A.Ş yö
 HÜKÜM: Gerekçe uyarınca; 1-İstanbul 10. Asliye Ticaret Mahkemesi'nin 30/12/2019 gün ve 2015/964 E. - 2019/1101 K. sayılı kararına karşı davalı ... A,Ş vekili tarafından yapılan istinaf başvurusunun yukarıda (1) sayılı bentte işaret edilen nedenle HMK'nın 341/2, 346/1 ve 352. madde hükümleri gereğince USULDEN REDDİNE, 2-İstanbul 10. Asliye Ticaret Mahkemesi'nin 30/12/2019 gün ve 2015/964 E. - 2019/1101 K. sayılı kararına karşı davalı ... A.Ş vekili tarafından yapılan istinaf başvurusunun yukarıda (4) sayılı bentte gösterilen nedenle KABULÜNE, öteki istinaf itirazının ise yukarıda (2) sayılı bentte açıklanan nedenle REDDİNE, 3-İstanbul 10. Asliye Ticaret Mahkemesi'nin 30/12/2019 gün ve 2015/964 E. - 2019/1101 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf başvurusunun ise yukarıda (4) sayılı bentte açıklanan nedenlerle HMK.m. 353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2021/595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649716000)
 
 Dava, trafik kazasından kaynaklı geçici iş göremezlik ve sürekli iş göremezlik tazminatı istemine ilişkindir.
 

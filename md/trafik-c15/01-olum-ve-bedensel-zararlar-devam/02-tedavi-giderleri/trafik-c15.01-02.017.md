@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2025/310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160820900)
+
 Maddesi gereğince trafik sigortası poliçelerinden müvekkili kuruma aktarılan katkı payı dolayısıyla sigorta şirketinin ve Güvence Hesabının sorumluluğunun sona erdiğinin açıkça belirtildiğini, davacı sigorta şirketinin özel sağlık sigortası poliçesi üzerinden de rücu hakkı bulunmadığını, SGK'nın ödeme sorumluluğunun sadece SUT hükümleri ve Karayolları Trafik Kanununun 98.maddesi kapsamındaki belgeli tedavi giderleri ile sınırlı olduğunu, davayı kabul anlamına gelmemek kaydıyla mahkemece sosyal güvenlik mevzuatı ve SUT uygulamaları konusunda uzman aralarında uzman doktorun da bulunduğu bilirkişi heyetinden rapor alınarak dava konusu tedavi giderleri ile kazalının uğradığı trafik kazası arasında illiyet bağı bulunup bulunmadığı, dava konusu tedavi giderlerinin KTK'nin 98.maddesinde belirtilen tedavi giderlerinden olup olmadığı hususlarının araştırılması gerekirken bu irdelemeleri yapmayan sadece fatura tutarını esas alarak eksik incelemeye dayalı bilirkişi raporuna istinaden hüküm tesis edildiğini, ayrıca 5510 sayılı Kanun'un 88. maddesinin 18.fıkrası gözetilmeden aleyhe icra inkar tazminatına hükmedilmesinin usul ve yasaya aykırı olduğunu belirterek kararın kabule ilişkin kısmının
 kaldırılarak davanın tümden reddini talep etmiştir. HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:Dava, trafik kazasından kaynaklanan sağlık sigortası poliçesi kapsamında ödenen tedavi giderinin rücuen tazmini amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir. Dosya kapsamından, davacı sigorta şirketi ile dava dışı sigortalı ... arasında 15/02/2014 - 2015 tarihleri arasında geçerli sağlık sigorta poliçesi düzenlendiği, sigortalı ... 26/02/2014 tarihinde yolun karşısına geçmek üzereyken davalı ...
 
@@ -34,6 +36,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin ve dava
 
 ## İstanbul BAM 40. HD 2025/292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128988800)
+
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
 6111 sayılı Kanun'un 59'uncu maddesiyle değiştirilen 2918 sayılı Karayolları Trafik Kanunu'nun (KTK) 98'inci maddesi uyarınca, Sosyal Güvenlik Kurumu'nun (SGK) sorumluluğunda olmayan belgesiz tedavi gideri niteliğindeki bakıcı gideri tazminatından, Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesini düzenleyen sigorta şirketi, ZMSS poliçesi düzenlenmemiş ise ... ile araç işleteni ve sürücüsünün sorumluluğu devam etmesi; davaya konu kazanın meydana geldiği 15/9/2010 günü itibarıyla tedavi gideri teminat limitinin, otomobil cinsinden araçlar için kişi başına 175.000 TL olarak belirlenmesi, tedavi gideri kapsamında Fırat Üniversitesine ödendiği ileri sürülen belgeli tedavi giderinden ise açıklandığı gibi SGK'nin sorumlu olduğunun anlaşılması karşısında, davalı ... vekilinin dilekçesinde ileri sürdüğü bu konuya yönelen istinaf nedeni yerinde görülmemiş; hükme esas alınan bilirkişi raporunda davalı ... tarafından 30/7/2012 günü ödenen 60.986 TL tazminatın, yasal faiz uygulanarak güncellenmesinin yerleşmiş uygulamaya göre doğru olduğu sonucuna varılmıştır.
@@ -42,6 +46,8 @@ Ancak, davacı ... vekilinin Dairemizin 8/11/2022 gün ve 2020/2130 (E) - 2022/1
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Ankara BAM 35. HD 2025/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121237600)
 
 Davacı vekili dava dilekçesinde; 18/09/2007 tarihinde, müvekkilinin yolcu olarak bulunduğu davalı tarafından sigortalı aracın, karıştığı kaza neticesinde müvekkilinin yaralandığını ve en az %67 oranında maluliyetinin meydana geldiğini, müvekkilinin tedavi giderleri kapsamında, protez giderlerinden de davalının sorumlu olduğunu, protez giderlerini talep edebilemek için fiilen protezin takılmış olmasının da gerekmediğini, müvekkilinin protez bedellerini araştırdığını, davalının protez bedelini de ödemekle yükümlü olduğunu, davalıya müracaat edilmesine rağmen zararının karşılanmadığını belirterek, fazlaya ilişkin haklarını saklı tutarak 64.000,00 TL’nin temerrüt tarihinden itibaren işleyecek olan avans faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -118,6 +124,8 @@ Davalı ....'nin koltuk sigortacısı olduğu, Karayolu Yolcu Taşımacılığı
 
 ## İstanbul BAM 8. HD 2025/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114823200)
+
 Sigorta A.Ş'ne ZMMS trafik poliçesi ile sigortalı araç sürücüsü davalı ...'ın % 75 oranında, davacının yolcu olarak bulunduğu motosikletin dava dışı sürücüsü ...'nın % 25 oranında kusurlu olduğu, ATK raporunda davacının kafa bölgesindeki yaralanmaya da değinilmiş olduğundan davacının kask takmadığı kanaatine varılmakla davacının kendi yaralanmasında müterafik kusurlu olduğu ve kaza nedeniyle davacının geçici ve sürekli iş göremezliğinin oluştuğu anlaşıldığından tedavi gideri talebi dışındaki tazminat taleplerinin davacı tarafın kaldırma ilamı öncesinde verilen hükme ilişkin istinafının olmadığı, davalılar lehine oluşan usuli kazanılmış hakkın korunması gerektiği nazara alınarak hükme esas alınan ek aktüer raporunda hesaplandığı şekilde yerinde olduğu kanaatine varıldığı, %20 müterafik kusur indirimi yapılmak suretiyle tedavi gideri dışındaki talepleri bakımından davanın kısmen kabulüne dair hüküm kurulduğu; tedavi gideri talebi bakımından davacının talebi, belgelendirilen tedavi giderlerine ilişkin olup davanın 08/03/2013 tarihinde 6111 Sayılı Yasa’nın yürürlüğünden sonra açıldığı, trafik kazalarında tüm hastane ve tedavi giderleri 6111 sayılı yasa gereği SGK'nın sorumluluğunda
 bulunduğundan eldeki davada davalılara karşı talep konusu edilmesinin mümkün olmadığı, buna karşılık belgelendirilemeyen tedavi giderlerinden sigorta şirketinin, işleten ve sürücünün sorumlulukları devam etmekte ise de dosya kapsamından belgelendirilemeyen tedavi masrafları için davalı araç maliki tarafından davacıya ödeme yapıldığı anlaşıldığından davacının tedavi giderlerine ilişkin talebi bakımından davanın reddi gerektiği; davacının manevi tazminat talebi bakımından ise davalı sürücünün kazanın meydana gelmesinde % 75 oranında kusurlu davacının ise kusursuz oluşu, oluşan maluliyet durumu, tarafların ekonomik ve sosyal durumları, paranın satın alma gücü gibi etkenler ile hak ve nesafet ilkesi göz önünde bulundurularak 20.000,00 TL manevi tazminat miktarının hakkaniyete uygun olacağı'' kanaati ile;
 
@@ -126,6 +134,8 @@ bulunduğundan eldeki davada davalılara karşı talep konusu edilmesinin mümk�
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili, davalı sigorta şirketi vekili ve davalı ... Ltd. Şti vekilinin tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü uyarınca ayrı ayrı esastan reddine …
 
 ## Sakarya BAM 3. HD 2025/155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109524600)
 
 Davalı Neova Katılım Sigorta A.Ş. vekili cevap dilekçesinde; davacı tarafın 2918 sayılı KTK gereği müvekkili şirkete zorunlu olan başvuru şartını yerine getirmediğini, başvuruda zorunlu belgelerin sunulmaması sebebiyle davanın usulden reddi gerektiğini, iddiaya konu maluliyetin kaza ile illiyet bağının kurulması ve özür olarak belirtilen maluliyetin tespiti konusunda İstanbul Adli Tıp Kurumu Üçüncü İhtisas kurulundan rapor alınması gerektiğini, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlar Gereğince kaza anında müvekkili şirkete sigortalı ... plakalı araç sürücüsünün herhangi bir kusurunun olmadığını, geçici iş göremezlik, bakıcı ve tedavi giderlerinin teminat dışı olduğunu, varsa müterafik kusurun ve SGK tarafından yapılan rücuya tabi ödemelerin dikkate alınması ve mahsubu gerektiğini beyanla, bu ve dilekçesinde belirtilen diğer hususlar dikkate alınarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -144,6 +154,8 @@ Maddesi kapsamında bulunmayan tedavi giderlerinin somut olaya uygun olarak beli
 
 ## İstanbul BAM 9. HD 2024/2215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107443400)
+
 Bu nedenle davacının dava konusu belgeli/faturalı sağlık giderlerinin tümünden Sosyal Güvenlik Kurumu, belgesiz/paramedikal giderlerden ise aracın işleteni, sürücüsü ve Zorunlu Mali Sorumluluk Sigortacısı sorumludur.Tedavi gideri talebi bakımından alınan bilirkişi raporunda "Davacı ...'un kazada çok ağır olmamakla birlikte hareketsiz kalmasına neden olacak oranda yaralandığı ameliyat geçirdiği ve sonunda yardımcı bakımına muhtaç hale geldiği raporlardan anlaşılmaktadır.Yaralanma tarihi 11.07.2013 olup ameliyat sonrası muhtemelen fizik tedavi gördüğü hastaneden taburcu edildikten sonra bir bacağın 2-3 ay kadar bot alçı atelde olacağı, ortalama 5-6 ay başkasının yardımı ile hareket edebildiği, günlük ihtiyaçlarında yardım alacağı bu süre içinde sağlıklı iken yürüyerek gittiği yerlere taksi ile gideceği, beslenme takviyeleri kullanacağı bazen ilaç kullanacağında SGK üzerinden değil kendi imkanı ile alacağı düşünüldüğünde toplamda 6.000,00 TL'nin makul olduğu" bildirildiğinden talep edilen tedavi giderlerinin 2918 sayılı KTK'nın 98. maddesi kapsamında kalmadığı anlaşıldığından paramedikal tedavi giderlerinden sorumlu olan davalı bakımından bilirkişi raporu dikkate alınarak karar
 verilmesinde isabetsizlik bulunmamaktadır.Olay mahallinde kaza tespit tutanağı düzenlenmemiştir.
 
@@ -155,6 +167,8 @@ karşıya geçmek amacıyla tramvay yoluna indiği, karşıya geçmek üzereyken
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacı ve davalı vekillerinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2024/2177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099164900)
 
 Davacı vekili dava dilekçesinde, 13.02.2014 tarihinde davacı idaresindeki araç ile davalıların zorunlu trafik sigortacısı ve İMS teminatlı kasko sigortacısı olduğu aracın karıştığı trafik kazasında davacının ağır şekilde yaralandığını ve ciddi ameliyatlar geçirmek zorunda kaldığını, eski sağlığına kavuşma imkanının bulunmadığını, sürekli iş göremezliğine ilişkin açılan davanın poliçe limitleri dahilinde ödeme yapılmakla davanın sulh nedeniyle konusuz kaldığını, yaşam boyu bakıcı gideri tazminatının 5.000,00 TL'sinin davalılardan Axa Sigorta A.Ş'den 01.10.2014 tarihinden itibaren işleyecek yasal faiziyle 5.000,00 TL'sinin davalılardan Ak Sigorta A.Ş'den dava tarihinden itibaren işleyecek yasal faiziyle poliçe limitlerine orantılı olarak müştereken ve müteselsilen tahsilini talep etmiş; 20.11.2019 tarihli dilekçesi ile taleplerini toplamda 343.000,00 TL'ye yükseltmiştir.
 

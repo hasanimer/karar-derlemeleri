@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2013/3175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547718500)
+
 Davacı vekili, müvekkiline trafik sigortalı, davalılardan ...’ın maliki, ...’ın sevk ve idaresindeki aracın dava dışı 3. şahsa ait araca çarpması sonucu belirtilen araçta bulunan zarar gören kişilerle ilgili tazminat ödediklerini belirtip kaza sırasında sigortalı araç sürücüsünün alkollü olması nedeniyle zarar görenlere ödenen tazminatın tahsili için yapılan icra takibine vaki itirazın iptali ile takibin devamına karar verilmesini istemiştir.
 
 Davalılar vekili yetki itirazında bulunup karşı aracın sürücüsünün kusurlu olduğunu belirterek davanın reddini savunmuştur.
@@ -40,6 +42,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin a
 
 ## Yargıtay 17. HD 2012/5263 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788146800)
+
 Davacı vekili, davalı tarafın işleteni ve sürücüsü olduğu aracın müvekkiline ait araca çarparak hasarladığını, davalı sürücünün olayda asli kusurlu olduğunu, tesbit raporuna göre aracın pertinin uygun görüldüğünü, 25.000 TL hasar bulunduğunu belirterek şimdilik 20.000 TL'nın kaza tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiş; 4.2.2008 tarihli ıslah dilekçesi ile talebini 5.000 TL daha artırarak toplam 25.000 TL'nın davalılardan tahsilini istemiştir.
 
 Davalı ... kazaya karışan aracın kendisine değil kardeşi ...e ait olduğunu, kendisinin de plakası farklı ama aynı marka, aynı özelliklere ait traktörünün bulunduğunu, kazadan sonra ruhsat istendiğinde yanlışlıkla kendi traktörünün ruhsatının görevlilere verildiğini, aracında hasar olmadığını, bilirkişi incelemesi ile de bunun anlaşılabileceğini belirterek davanın reddini savunmuştur.
@@ -55,6 +59,8 @@ Bu durumda mahkemece Yunak Sulh Ceza Mahkemesinin 2008/145 Esas sayılı dava do
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davacı ... vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacı ...'e geri verilmesine 26.4.2012 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2012/4634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789100100) ⚠ Bedesten künyesindeki karar tarihi (12.04.2012) metindeki hüküm tarihiyle (13.04.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkili şirkete kasko poliçesi ile sigortalı aracın, davalı ...’un sürücüsü, diğer davalı ...Ş.nin işleteni olduğu araç ile çarpışması sonucu meydana gelen kazada hasarlandığını belirterek, sigortalı aracın hasar bedeli olarak ödenen 2.750 TL.nin ödeme gününden itibaren başlayacak avans faiziyle birlikte davalılardan müştereken müteselsilen tahsilini talep etmiştir.
 
@@ -74,6 +80,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davalı .....
 
 ## Yargıtay 17. HD 2010/7420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793882700)
+
 Davacı vekili, müvekkili ... adına kayıtlı davacı ... idaresinde bulunan araca, davalıların maliki ve sürücüsü olduğu aracın kırmızı ışıkta geçerek çarptığını belirterek araçta meydana gelen 21.500 TL. hasar bedelinin olay tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
 Davalı ... vekili, davacı ...’in araç sürücüsü olup aktif dava ehliyetinin olmadığını, davasının reddi gerektiğini, davalı şirketin aracı ... San ve Tic.
@@ -89,6 +97,8 @@ Dava konusu olayda, davalı ... ile ... A.Ş. arasında Bursa 15. Noterliği tar
 SONUÇ; Yukarıda 1 ve 2 numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/1128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867531500)
 
 Davacı vekili dava dilekçesinde, müvekkili şirket nezdinde ... ... bulunan davalı taraf aracının ehliyetsiz sürücü davalı ... yönetiminde iken dava dışı araca ve ... Genel Müdürlüğü bariyerlerine çarparak hasarladığını, dava dışı araç hasarı 2.209 YTL'nin 26.5.2006, bariyer hasarı 3.444 YTL'nın 14.2.2006 tarihinde ödendiğini belirterek bu meblağların, ödeme tarihlerinden işleyecek avans faizi ile davalılardan tahsilini talep etmiş; 7.12.2006 tarihli oturumda davalı ... aleyhine sehven dava açtıklarından bu davalı hakkındaki davadan vazgeçtiklerini beyan etmiştir.
 
@@ -235,6 +245,8 @@ A.Ş'nin tüzel kişiliği devam ettiğinden davalı ....nın pasif husumetinin 
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208361200)
 
 Davacı vekili, 24.08.2021 tarihinde davacı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın, Büyükşehir Belediyesi asfalt çalışması sırasında damperini açık unutarak nizamiye girişindeki levha ve kulübeye zarar verdiğini, aracın malikinin davalı şirket olmayıp dava dışı ... Tur. AŞ ile davalı arasında yıllardır süregelen kira sözleşmesinin taraflarınca haricen öğrenildiğini ve işleten sıfatının bu kapsamda davalı şirkete ait olup kazanın meydana gelmesinde sürücünün %100 oranında kusurlu olduğunu, yapılan eksper sonucunda 46.920,00 TL hasar ödendiğini, halefiyet ilkesi gereğince üçüncü kişiye ödenen tutarın rücu edilebileceğini, sürücünün damperi açık unutarak ağır kusurlu olduğunu, davalı hakkında Ankara 8.
 

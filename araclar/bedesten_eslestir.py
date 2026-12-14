@@ -553,6 +553,11 @@ def daire_basta(r, bas):
     ad = "hukuk" if t == "hd" else "ceza"
     ok = re.search(rf"\b{n}\s*\.\s*{ad} dairesi", bas) is not None
     if sehir:
+        # Bazı resmî başlıklar "T.C. İstanbul BAM 8. Hukuk Dairesi" biçimindedir.
+        # Kısaltmada şehir ve daireyi aynı başlıkta, başka bir karar atfından önce ara.
+        kisa = re.match(r"^(?:t\.c\.\s*)?([a-z]+(?: [a-z]+)*) bam (\d+)\s*\.\s*(hukuk|ceza) dairesi\b", bas)
+        if kisa:
+            return kisa[1] == sehir.replace("-", " ") and int(kisa[2]) == n and kisa[3] == ad
         ok = ok and sehir.replace("-", " ") in bas and "bolge adliye" in bas
     return ok
 

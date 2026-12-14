@@ -37,6 +37,8 @@ Yukarıda (1) numaralı bentte açıklanan sebeplerle davalı vekilinin temyiz i
 
 ## Yargıtay 10. HD 2026/908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204709600)
+
 Davalı ... Araç Kiralama ...
 
 …
@@ -71,6 +73,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı vekilinin, (3) ve 
 
 ## Yargıtay 4. HD 2025/16844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203595100)
+
 Davacılar vekili asıl dava dilekçesinde; 08.10.2018 tarihinde davalı sürücünün tam kusurla müvekkillerinden ... ve ... oğulları, diğer davacıların kardeşi yaya ...'a çarpması ile meydana gelen kazada davacıların murisinin vefat ettiğini, davacı anne ve babanın ölen oğullarının desteğinden yoksun kaldığını, davacıların manevi ızdırap içinde olduklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla davacı anne ve baba için ayrı ayrı 500,00 TL olmak üzere toplam 1.000,00 TL maddi tazminatın olay tarihinden itibaren işleyecek en yüksek avans faizi ile birlikte davalıdan tahsilini, davacı anne ve baba için ayrı ayrı 35.000,00 TL, davacı kardeşler için ayrı ayrı 10.000,00 TL olmak üzere toplam 100.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek en yüksek avans faizi ile birlikte davalıdan alınarak davacılara verilmesini talep etmiş; 25.05.2021 tarihli ıslah dilekçesi ile maddi tazminata ilişkin talebini davacı anne için 226.342,73 TL'ye, baba için 86.065,67 TL'ye yükseltmiştir.
 
 …
@@ -82,6 +86,8 @@ Asıl dava, karşı aracın sürücüsüne karşı açılan trafik kazasından k
 Yukarıda (2) numaralı bentte açıklanan nedenlerle birleşen davada davacılar vekilinin temyiz itirazlarının kabulü ile 2020/77 Esas sayılı birleşen dosyası yönünden kurulan mahkeme hüküm fıkrasının 4 numaralı bendinde yer alan "(asıl dava olan Mahkememizin 2018/244 Esas sayılı dosyasında davacı ...'ın maddi tazminat talebi yönünden takdir edilen 24.294,00 TL vekalet ücreti ile tahsilde tekerrür olmamak kaydıyla)" ibaresi ile 5 numaralı bendinde yer alan "(asıl dava olan Mahkememizin 2018/244 Esas sayılı dosyasında davacı ...'ın maddi tazminat talebi yönünden takdir edilen 11.988,53 TL vekalet ücreti ile tahsilde tekerrür olmamak kaydıyla) " ibaresinin çıkartılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2025/16778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203227700)
 
 Davacı ... vekili asıl dava dilekçesinde; 05.04.2024 tarihinde davacı ...'in eşi ...'in yolcu olarak bulunduğu otomobil ile kaza tarihinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) bulunmayan başka bir otomobilin karıştığı çift taraflı trafik kazasında davacı ...'in eşi ...'nın vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 500,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte poliçe teminat limiti ile sınırlı kalmak kaydıyla davalıdan tahsiline karar verilmesini talep etmiş, talep artırım dilekçesiyle talebini 1.800.000,00 TL'ye yükseltmiştir.
 
@@ -99,6 +105,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı ... vekilinin temy
 
 ## Yargıtay 4. HD 2025/15717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189383000)
+
 Davacı vekili dava dilekçesinde; davalının ZMSS poliçesi ile sigortaladığı ve davacının desteğinin sevk ve idaresindeki aracın bariyerlere çarpıp takla atması ile 24.08.2010 tarihinde ölümlü tek taraflı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının eşi olan desteğinin vefat ettiğini, davalı tarafa başvuru yapıldığını beyanla fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 45.000,00 TL destekten yoksun kalma tazminatının 01.06.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiş ve ıslah dilekçesiyle talebini 140.602,71 TL'ye yükseltmiştir.
 
 …
@@ -114,6 +122,8 @@ Görülmektedir ki destekten yoksun kalma tazminatının konusu, desteğin yitir
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/15261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197847100)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davada sulh nedeniyle karar verilmesine yer olmadığında, birleşen davanın reddine karar verilmiştir.
 
@@ -136,6 +146,8 @@ Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazının kabul�
 
 ## Yargıtay 4. HD 2025/15130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201151100)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin murisleri babaları ...ve anneleri ...'ın 21.07.2008 tarihinde meydana gelen kazada vefat ettiklerini ve yaşları küçük olan müvekkillerine Kayseri 1. Sulh Hukuk Mahkemesinin 2008/1471 Esas ve 2008/2048 Karar sayılı dosyası ile amcaları ...'ın vasi olarak atandığını, müvekkillerinin babasının sevk ve idaresindeki araç ile .. istikametinden ... istikametine giderken ..
 
 …
@@ -151,6 +163,8 @@ Davacıların ölenin salt mirasçısı sıfatıyla değil, destekten yoksun kal
 Davalı ... vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan mahkeme kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2025/9768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185123600)
 
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 17.02.2014 tarihinde yaptığı trafik kazası sonucu davacının kızı olan desteğin vefat ettiğini, davacının destekten yoksun kaldığını belirterek fazlaya dair hakları saklı kalmak kaydıyla şimdilik 5.000,00 TL maddi tazminatın davalının temerrüde düştüğü tarihten itibaren işlemiş avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 02.02.2023 tarihli bedel arttırım dilekçesiyle talebini 66.978,00 TL’ye yükseltmiştir.
 
@@ -172,6 +186,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/7081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202217500)
+
 Davacılar vekili dava dilekçesinde; 23.03.2015 tarihinde davacılardan ...' ın eşi, ...' ın babası, ...' ın oğlu olan yolcunun bulunduğu, davalı ... ...Sigorta Şirketi tarafından zorunlu mali sorumluluk sigortası, davalı ... A.Ş. tarafından ihtiyari mali sorumluluk sigortası yapılan ve davalı ...Elektrik Tic. Ltd.
 
 …
@@ -191,6 +207,8 @@ Davaya konu trafik kazasında birden fazla ölü ve yaralı olduğu, kazada vefa
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/6462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108394900)
 
 Davacı vekili dava dilekçesinde; davalıya zorunlu trafik sigortalı aracın 04.11.2013 tarihinde, davacının murisi oğlunun sevk ve idaresinde iken tek taraflı kaza yapması sonucu desteğin öldüğünü, davacının destekten yoksun kaldığını, zarar gören 3. kişi konumunda olan davacının zararından davalının sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL destekten yoksun kalma tazminatının dava tarihinden işleyecek yasal faizi ile tahsilini talep etmiştir.
 
@@ -214,6 +232,8 @@ Değerlendirme bölümünde açıklanan sebeplerle, davacı vekilinin temyiz iti
 
 ## Yargıtay 4. HD 2024/6423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108003000)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davacı ... yönünden davanın reddine karar verilmiştir.
 
 …
@@ -234,6 +254,8 @@ vekilinin temyiz dilekçesinde ileri sürülen nedenler kararın bozulmasını g
 Davacı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2024/3983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106872000)
 
 Mahkemece, 29.11.2022 tarihinde temyiz başvurusunu değerlendirmeye yönelik ek karar verilerek muhtıranın tebliğine rağmen davalı vekili tarafından yatırılan temyiz yoluna başvurma harcının hangi davacı için yatırıldığının bildirilmemiş olması nedeniyle, hakkındaki dava miktarı en yüksek olan ... yönünden temyiz yoluna müracaat edildiğinin kabulü gerektiği, davalı vekilinin diğer davacılar olan ..., ... ve ... yönündeki temyiz başvurularının yapılmamış sayılmasına yönelik ek karar verildiği anlaşılmaktadır.
 

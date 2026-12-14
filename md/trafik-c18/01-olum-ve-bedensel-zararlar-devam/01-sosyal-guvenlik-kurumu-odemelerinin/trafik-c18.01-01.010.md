@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896308800)
+
 Davacı vekili dava dilekçesinde özetle; davacı yaya ...'ın, Reşitpaşa Mh, ..., Sarıyer / İstanbul adresindeki Görme Engelliler İETT durağında otobüs beklerken plakası tespit edilemeyen bir motosikletin çarparak kaçması nedeniyle sürekli sakat kalacak şekilde yaralandığını, kazanın meydana gelmesinde kusursuz olduğunu, plakası tespit edilemeyen araç sürücüsünün de tam kusurlu olduğunu, müvekkilinin kaza neticesinde uğramış olduğu bedensel zararlara ilişkin Okmeydanı Eğitim ve Araştırma Hastanesinde tedavi gördüğünü belirterek fazlaya ilişkin hakları saklı kalması kaydıyla 2.000-TL sürekli sakatlık tazminatının davalıdan kaza tarihi 16.04.2016 itibariyle avans faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.Davalı vekili cevap dilekçesinde özetle; kaza tarihi 16/04/2016 olduğundan, 01.06.2015 tarihinde yürürlüğe giren trafik sigortası genel şartlarının işbu davada uygulanması gerektiğini, davacıların 16/04/2016 tarihinde sürücüsü tespit edilemeyen bir araç nedeniyle maluliyetinin oluştuğuna dair somut bir delil bulunmadığını, soyut iddialar dışında, kazaya plakası tespit edilemeyen araçların sebep olduğu hususunda herhangi bir bilgi ve belge bulunmadığını,
 dosyaya sunulan maluliyet raporunun kaza tarihi olarak ifade edilen 16/04/2016 tarihinden 17 ay sonra düzenlendiğini, başvuranın güncel muayene bulgularını içermediğini, bu nedenle sigorta kuruluşunun ödeme yapabilmesi için gerekli şartları taşımadığını, kazaya sebebiyet veren aracın kaza tarihini kapsar şekilde geçerli trafik sigorta poliçesinin olup olmadığının, kusur, maluliyet raporu alınması gerektiğini, geçici iş göremezlik nedeni ile doğan zararlara ilişkin maddi tazminat taleplerinin teminat dışında olduğunu, Güvence Hesabı’nın sorumluluğunun poliçedeki teminat limiti ve kusur oranı ile sınırlı olduğunu beyanla, davanın reddine karar verilmesini talep etmişlerdir.Mahkemece yapılan yargılama sonucunda, "Davanın kabulü ile, 182.659,11 TL sürekli iş göremezlik maddi tazminatının 04/01/2019 temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine " karar verilmiştir.
 
@@ -36,6 +38,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numa
 
 ## İstanbul BAM 40. HD 2023/658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897953100)
+
 Çalışma ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre alınacak maluliyet raporundan sonra Anayasa Mahkemesinin iptal kararına dayalı olarak PMF Yaşam Tablosunda öngörülen bakiye ömür tespit edilip %10 artırma ve iskonto tekniğinin kullanılması suretiyle hesap yapılması gerektiğini ileri sürerek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355 inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda:Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.Davacı ... vekilinin ekinde Kaza Tespit Tutanağı, İstanbul Üniversitesi İstanbul Tıp Fakültesinden alınan raporlar ile Haseki Eğitim Araştırma Hastanesinden alınan raporlarla birlikte dava açmadan önce davalı ...na 26/3/2018 günü ulaşan dilekçe ile başvurduğu, eldeki davanın ise 19/4/2018 tarihinde açıldığının;
 Sosyal Güvenlik Kurumu (SGK) Esenyurt Sosyal Güvenlik Merkezi tarafından davacıya herhangi bir gelir bağlanmadığından peşin sermaye değerine ilişkin tablo çıkarılmadığının bildirilmesi karşısında, davalı ... vekili tarafından dilekçede ileri sürülen bu konuya ilişkin istinaf nedenleri yerinde görülmemiştir. 25/2/2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 13/2/2011 gün ve 6111 sayılı Bazı Alacakların Yeniden Yapılandırılması ile Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve Diğer Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanunun 59 uncu maddesiyle değiştirilen KTK 98 inci maddesinde trafik kazaları nedeniyle üniversitelere bağlı hastaneler ve diğer resmi ve özel sağlık kuruluşlarının sundukları sağlık hizmet bedellerinin kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın SGK tarafından karşılanacağı öngörülmüştür.
 
@@ -44,6 +48,8 @@ Sosyal Güvenlik Kurumu (SGK) Esenyurt Sosyal Güvenlik Merkezi tarafından dava
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekili ile davalı ... vekilinin istinaf başvurularının ayrı ayrı kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6 ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2023/648 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892703000)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
@@ -54,6 +60,8 @@ Somut uyuşmazlıkta ise kolluk tarafından düzenlenen Trafik Kazası Tespit Tu
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-İhbar edilen ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin kararına yönelik istinaf başvurusunun HMK'nin 352/1-ç maddesi uyarınca reddine, 2-Davalı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1 inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2023/542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885450900)
 
 Dava, trafik kazası nedeni ile cismani zarara dayalı tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -84,6 +92,8 @@ Bu halde Yerel Mahkemece, hükme bağlanan mahkeme kesinleşmiş ilamları da ek
 
 ## İstanbul BAM 9. HD 2023/311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877060500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -97,6 +107,8 @@ Uyap'tan yapılan sorgulamaya göre davacının kaza tarihinde SGK kaydı bulunm
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875759700)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -130,6 +142,8 @@ Davacı ve davalının istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2023/152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867337300)
+
 Davacılar vekili dava dilekçesinde; 16.07.2015 tarihinde ... plakalı aracın sebebiyet verdiği trafik kazasında müvekkillerinden ...'nin ağır yaralandığını, ...'nin hafif yaralandığını, kazanın meydana gelmesinde müvekkillerinin kusurunun olmadığını, kaza nedeni ile müvekkillerinin 162,00 TL taksi ücreti, 1.106,00 TL tedavi masrafı ödediklerini ve bu masraflar dışında da harcamalar yapmak zorunda kaldıklarını belirterek ve fazlaya ilişkin hakları saklı tutarak şimdilik ... için 10.000,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek ticari faiziyle birlikte davalılardan müştereken ve müteselsilen, ... için 150.000,00 TL, ... ... için 5.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan olay tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmesini istemiş, 21/03/2020 günlü ıslah dilekçesi işe davacılardan ... için talep ettiği maddi tazminat talebini toplam 96.934,04 TL'ye artırmıştır.
 
 Davalı ... vekili, davanın reddini istemiştir.
@@ -146,6 +160,8 @@ Dairesinin 16/03/2016 tarih 2013/7712 E. - 2016/1779 K. sayılı kararı ile 291
 Yine 2918 Sayılı Yasanın 98. maddesinin 1. fıkrasına 6645 Sayılı 04/04/2015 tarihli yasa ile SGK'nın sorumluluğu açısından "genel sağlık sigortalısı sayılanlar için belirlenen sağlık hizmeti geri ödeme usul ve esasları çerçevesinde" sorumlu olacağı eklenmiştir. Sorumluluğun belirlenmesinde kaza tarihindeki kanun hükümleri nazara alınması gerektiğinden, 6645 sayılı düzenleme ancak yürürlük tarihinden sonra meydana gelen trafik kazalarında uygulanacağından, öncesinde meydana gelen kazalarda uygulanma imkânı bulunmamaktadır. Davaya konu kaza 16/07/2015 tarihinde meydana geldiğinden, davacının bu madde hükmü gereğince SUT kapsamında bulunmayan giderleri talep etmesi mümkün olduğundan, mahkeme kabulü isabetli bulunmuş, bu yöne ilişkin istinaf sebeplerine itibar edilememiştir.
 
 ## İstanbul BAM 9. HD 2023/135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866294100)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -165,6 +181,8 @@ KTK'nın 109/2.maddesine göre "Motorlu araç kazalarından doğan maddi zararla
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekili ile davalı ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/58 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862987600)
 
 Davacı vekili dava dilekçesinde; 10/05/2014 tarihinde, müvekkilinin içerisinde yolcu olarak bulunduğunu ... plakalı araca, plakası tespit edilemeyen bir aracın bardakçı sokaktan aniden çıkarak, çarpması neticesinde yaralamalı trafik kazasının meydana geldiğini, kazada müvekkilinin ağır şekilde yaralandığını, kazanın meydana gelmesinde plakası tespit edilemeyen aracın kusurlu olduğunu, bu nedenle müvekkilinin zararlarından davalının sorumlu olduğunu, davalı tarafından müvekkiline 26/08/2015 tarihinde 48.535,00 TL ödenmiş ise de ödemenin yetersiz olduğunu ileri sürerek fazlaya ilişkin haklarını saklı tutarak 2.000,00 TL geçici ve sürekli iş göremezlik zararının 10/05/2014 tarihinden itibaren işleyecek avans faizi ile davalından tahsilini istemiştir.
 

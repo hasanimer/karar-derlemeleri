@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 3. HD 2022/484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731383800)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kabulü ile 60.103,44 TL destekten yoksun kalma tazminatının 12/01/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı ... ...' a verilmesine, 31.869,95 TL destekten yoksun kalma tazminatının 12/01/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacı ... ...'a verilmesine karar verilmiştir.
 
 …
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Davacılar desteğinin ölüm nedeninin "trafik kazasına bağlı olarak beyin kanaması ve uzun süre tedavi görmesine bağlı solunum ve dolaşım yetmezliği " olduğu, desteğin baş bölgesinden yaralanmasının kaza sırasında kaskının takılı olmamasından kaynaklandığı, kask takmamasının zararın meydana gelmesinde etkili olduğu, desteğin bu eyleminin müterafik kusur oluşturacağı kabul edilerek ve Yargıtay'ın istikrarlı uygulamalarına göre BK'nın 52. maddesi uyarınca tazminattan %20 oranında indirim yapılması gerekmektedir.
 
 ## Gaziantep BAM 17. HD 2022/411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742965400)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından müvekkili şirketçe sigortalı araç sürücüsünün dava konusu kazanın meydana gelmesinde kusuru bulunduğunun ispat edilmesi gerektiğini, kusur oranının ATK Trafik İhtisas Dairesi tarafından belirlenmesini, müteveffaların davacıların desteği olduğunun ispatlanması gerektiğini, müteveffaların vefatı nedeniyle davacıların elde edeceği miras menfaatinin incelenmesi gerektiğini, elde edilen miras menfaatinin bakım ihtiyacını ortadan kaldırdığı oranda destekten yoksun kalma tazminatının da ortadan kalkacağını, davacıların kaza nedeniyle elde ettiği gelir ve tazminatların mahsup edilmesini, ZMMS ile sigortalı aracın neden olduğunu zarardan müvekkilinin kusur ve poliçe limiti ile sorumlu olduğunu belirterek davanın reddini savunmuştur.
 
@@ -50,6 +54,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi uyarınca 
 
 ## İstanbul BAM 40. HD 2022/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741593000)
+
 Sanayi ve Ticaret Limited Şirketine onarımının yaptırıldığı; dava dışı ... tarafından kaza nedeniyle araçta oluşan değer kaybı ile ayıplı onarım nedeniyle oluşan değer kaybının tazmini için açılan davada İstanbul 4'üncü Asliye Ticaret Mahkemesinin 17/11/2016 gün ve 2015/302 (E) - 2016/858 (K) sayılı kararıyla davanın kısmen kabulüne, kusurlu onarım nedeniyle oluşan 22.276,74 TL tutarındaki değer kaybı tazminatının ... Sigorta Şirketinden tahsiline, sözleşmenin tarafı olmayan davalı ... İhracat Sanayi ve Ticaret Limited Şirketine açılan davanın pasif husumet yokluğu nedeniyle reddine karar verildiği, anılan kararla hükmolunan tazminatın davacı ... Sigorta Şirketi tarafından icra dosyasına 28/12/2016 günü ödenmek suretiyle yerine getirildiği anlaşılmıştır. Davacı ile dava dışı ... arasında kasko poliçesinin akdedildiği tarihte ve halen yürürlükte olan Kara Taşıtları Kasko Sigortası Genel Şartlarının, Tazminatın Hesabı ve Ödenmesi Başlıklı B.3.3.2'nci maddesi uyarınca hasar tazmininin ne şekilde yapılacağı poliçede açıkça belirtilir.
 Onarım yapılacak olması halinde onarımın şirketçe belirlenecek servislerde veya sigortalı tarafından belirlenecek servislerden hangisinde yapılacağı hususu açıkça yer alır. Ayrıca hasarın tazmininde orijinal parça veya eş değer parça gibi seçeneklerinden hangisinin kullanılacağı belirtilir. Bu yönde bir belirleme olmazsa sigortalının tercih ettiği tazmin yöntemi, servis ve parça esas alınır. Davalı ... Limited Şirketinin, trafik kazası nedeniyle hasar gören ve 26/4/2013 günü kasko ekspertiz raporu düzenlenen kasko sigortalı dava dışı ...'e ait ...plakalı aracın 37.000,00 TL karşılığında onarmayı taahhüt ettiği, ardından İstanbul Anadolu 4'üncü Asliye Ticaret Mahkemesinin 2015/302 (E) - 2016/858 (K) sayılı hükmüne esas alınan Bilirkişiler Kurulu tarafından düzenlenen raporlarda, kasko poliçesiyle sigortalı ... plakalı aracın trafik kazasından kaynaklanan onarımının yan sanayi ve çıkma parçalar kullanılarak yapıldığı, kusurlu onarıma bağlı değer kaybının ise 22.276,74 TL olduğu bildirilmiştir.
 
@@ -58,6 +64,8 @@ Mahkemenin hükmüne esas aldığı bilirkişi raporunda ise ... plakalı araçt
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Limited Şirketi vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İzmir BAM 20. HD 2022/241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737424100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ... plakalı ... marka çekici ve ... plakalı yarı römork araçların ruhsat sahibi olduğunu, 16/07/2014 ve 17/07/2014 tarihlerinde düzenlenen poliçelerle davalı sigorta şirketi tarafından kasko sigortası kapsamına alındıklarını, çekicinin şoförü ... tarafından 13/08/2014 tarihinde Burdur yönüne gidiş istikametinde maddi hasarlı kazası yapıldığından, kazanın sürücünün dikkatsizliği ve tedbirsizliği nedeniyle meydana geldiğini, jandarma tarafından kaza tespit tutanağı düzenlendiğini, davacı şirket şöförünün tek başına sebep olduğu maddi hasarlı kaza sonrası davacı şirket yetkilileri tamir için aracı davalı ...
 
@@ -83,6 +91,8 @@ Makine mühendisi ve sigorta hukuku uzmanı bilirkişilerden oluşan bilirkişi 
 Davacı vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 08/03/2017 tarihli 2016/129 Esas ve 2017/188 Karar sayılı dosyasından verilen kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2022/240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726994500)
 
 Davalı ...Sigorta A.Ş. vekili cevap dilekçesinde özetle; meydana gelen kazanın oluşumunda müvekkili şirketin herhangi bir kusurunun bulunmadığını, müvekkili şirketin sorumluluğunun poliçe limiti ile sınırlı olabileceğini, müterafik kusur indirimi talebinde bulunduklarını belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -145,6 +155,8 @@ Davacılar ..., ..., ... ve ... ... vekili ile davalı ... Sigorta A.Ş. vekili 
 
 ## İstanbul BAM 8. HD 2021/2174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715877300)
+
 Davacı vekili dava dilekçesinde özetle, 20/12/2011 tarihinde müvekkiline kasko sigortalı olan dava dışı ...'ın sürücüsü ve işleteni olduğu ... plakalı araca, davalı ...'in sürücüsü olduğu, davalı sigorta şirketine Zorunlu Mali Mesuliyet Sigorta Poliçesi ile sigortalı... plakalı aracın çarpması sonucunda sigortalı aracın hasara uğradığını, meydana gelen hasar nedeni ile müvekkili şirketin dava dışı sigortalısına 16.02.2012 tarihinde 20.068,85-TL ödediğini, 6102 Sayılı TTK 1472.maddesi hükmüne göre davacı şirketin sigortalısının haklarına halef olduğunu, ancak davalıların hasar bedelini ödememiş olmaları nedeni ile İstanbul 34.İcra Müdürlüğü'nün ...
 
 …
@@ -159,6 +171,8 @@ Usûl ve yasaya uygun olan ve başlıkta yazılı bulunan İstanbul 10. Asliye T
 
 ## İstanbul BAM 9. HD 2021/2170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711396000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -171,6 +185,8 @@ Bu durumda, davacının kask takmaması zararın artmasına neden olmadığına 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/2089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714679700)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

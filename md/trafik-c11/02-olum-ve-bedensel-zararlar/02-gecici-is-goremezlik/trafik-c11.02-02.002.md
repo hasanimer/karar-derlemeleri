@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/1741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109019500)
+
 Davalı ... ve ... Turizm ve Seyahat Ltd.
 
 …
@@ -36,6 +38,8 @@ tutulmasının doğru bulunmadığı, davacılar ..., ...,... ile ... hakkında 
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle davalı taraf vekillerinin davacılar ... ve ...'a yönelik temyiz itirazlarının reddiyle, temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105278500)
 
 Davacı vekili dava dilekçesinde; yaya olan davacıya, davalıya zorunlu trafik sigortalı araç sürücünün 03.07.2012 tarihinde çarpması neticesinde müvekkilinin yaralandığını beyanla şimdilik 5.000,00 TL sürekli iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -52,6 +56,8 @@ Davalı vekili süresinden sonra ibraz ettiği cevap dilekçesinde; zamanaşım�
 Değerlendirme bölümününde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105041200)
 
 Davalı EGO Genel Müdürlüğü vekili cevap dilekçesinde; haksız fiil tarihinden itibaren TBK'nın 72.maddesinde öngörülen zamanaşımı süresinin dolduğunu, öncelikle davanın zamanaşımından reddedilmesi gerektiğini, ayrıca aynı olaydan dolayı Ankara 2.Asliye Hukuk Mahkemesinin 1999/90 E sayısı ile açılan davada verilen kararın kesinleştiğini, ortada kesin hüküm bulunduğunu, diğer yandan esasa geçilmesi halinde kusur oranlarının yeniden tespitinin gerektiğini, kabul anlamına gelmemekle birlikte talep edilen tazminatın yüksek olduğunu belirterek açılan davanın usulden, aksi halde esastan reddini istemiştir.
 
@@ -72,6 +78,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddiyle temyiz olunan Bölge Adli
 
 ## Yargıtay 4. HD 2024/270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118697100)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -87,6 +95,8 @@ Yukarıda verilen bilgilerden de anlaşılacağı üzere; zorunlu koltuk ferdi k
 Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan mahkeme kararın BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/11160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114349000)
 
 Davacı vekili dava dilekçesinde; 30.09.2017 tarihinde davacı ... ...’nın idaresindeki araç ile davalı nezdinde ZMSS poliçesi olan aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 2.000,00 TL sürekli iş göremezlik tazminatı ve 500,00 TL geçici iş göremezlik tazminatı olmak üzere toplam 2.500,00 TL’nin olay tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir. Yargılama sırasında, davacı ... ... eldeki davadan doğan alacağını 31.01.2018 tarihli temlikname ile ...'e devretmiş, ..., vekili aracılığıyla davayı takip etmiştir.
 
@@ -105,6 +115,8 @@ Temlik alan davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının r
 
 ## Yargıtay 4. HD 2023/11120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113349800)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl ve birleşen davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -122,6 +134,8 @@ Davacının çalıştığı işyeri olan Anel Telekomünikasyon Elektronik Siste
 Dahili davalı SGK Başkanlığı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/7446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013536200)
 
 Davacılar vekili dava dilekçesinde;
 20.06.2008 tarihinde davacı yaya ile davalı ... şirketinin zorunlu mali mesuliyet sigortasını yaptığı, davalı ...’ un maliki olduğu ve davalı ...’un kullandığı aracın karıştığı çift taraflı trafik kazasında, davacının yaralandığını ve malul kaldığını, kazada oluşan maluliyetin boyutu nedeniyle büyük bir manevi zarara da uğradıklarını iddia ederek, fazlaya ilişkin hakları saklı kalmak kaydı ile davacı ... için tedavi ve hastane masrafı harcamaları için 5.000,00 TL, bakıcı giderleri için 5.000,00 TL, iş ve güçte azalma ve müstakbel gelir kaybı nedeni ile 5.000,00 TL, davacı ... için işinden gücünden kalması ve ayrıca yapmış olduğu hastane, yol v.s gibi masraflar için 2.000,00 TL olmak üzere 17.000,00 TL maddi tazminatın davalılardan kaza tarihinden itibaren işleyecek reeskont faizi oranına göre müştereken ve müteselsilen tahsiline, davacı ... için 90.000,00 TL, davacı ... için 30.000,00 TL, davacı ... için 30.000,00 TL toplam 150.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan kaza tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 12.02.2016 tarihinde sürekli iş göremezlik tazminatı talebini
@@ -143,6 +157,8 @@ Değerlendirme bölümünün (3) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 4. HD 2023/7325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013485400)
+
 Davacı vekili dava dilekçesinde; davalı tarafından zorunlu mali sorumluluk sigortası ile sigortalanan aracın karıştığı çift taraflı trafik kazası sonucu motorsiklet sürücüsü olan davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 107 inci maddesi uyarınca 5.000,00 TL sürekli iş göremezlik tazminatı ve 50,00 TL geçici iş göremezlik tazminatı ile 50,00 TL geçici bakıcı gideri olmak üzere toplam 5.100,00 TL'nin başvuru tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; yargılama sırasında bedel artırım dilekçesi ile talebini 47.473,29 TL'ye yükseltmiştir.
 
 …
@@ -161,6 +177,8 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 4. HD 2023/7053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007028900)
+
 Davacı vekili dava dilekçesinde; 03.01.2018 tarihinde davalının zorunlu trafik sigortacısı olduğu araçta yolcu olarak bulunan davacının karıştığı tek taraflı trafik kazası neticesinde yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı, 900,00 TL geçici bakıcı gideri olmak üzere toplam 21.000,00 TL maddi tazminatın 30.09.2020 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile sürekli iş göremezlik talebini 94.648,62 TL'ye, geçici bakıcı gideri talebini 4.059,00 TL'ye yükseltmiştir.
 
 …
@@ -176,6 +194,8 @@ Davalı vekili cevap dilekçesinde; başvuru şartının gerçekleştirilmediği
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/3844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995532600)
 
 Davacılar vekili dava dilekçesinde; 25.05.2016 tarihinde davalı şirket tarafından trafik sigortalı bulunan araç ile davacı ... idaresindeki davacı ...'nün yolcu olarak bulunduğu aracın karıştığı kazada davacıların yaralandığını, davalı ... şirketine 24.01.2018 tarihinde başvuru yaptıklarını ancak taraflarına herhangi bir ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile davacı ... için 30.000,00 TL, davacı ... için 30.000,00 TL maddi tazminatın tebliğ tarihini izleyen 8. gün olan 02.02.2018 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini, yargılama giderleri ile vekalet ücretinin davalıya yükletilmesini talep etmiştir.
 

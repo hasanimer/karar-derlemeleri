@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/2135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183454300)
+
 Dava; maddi hasarlı trafik kazası nedeniyle bakiye değer kaybının tahsiline dair maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -53,6 +55,8 @@ Uyuşmazlık, davacının sürekli bakıma muhtaç kalması sebebiyle talep etti
 Davalı sigorta şirketi, riziko tarihi itibarıyla yürürlükte bulunan 14.05.2015 tarihli Trafik Sigortası Genel Şartları'nın A.5 maddesinin c bendine dayanarak, sürekli sakatlık oranı belirlendikten sonra ortaya çıkan bakıcı giderlerinin sürekli sakatlık teminatı kapsamında olduğunu, bu teminat limitinin tamamının davacıya ödendiğini ve bu nedenle başka bir sorumluluklarının kalmadığını ileri sürmektedir. Ancak, Anayasa Mahkemesi'nin 17.07.2020 tarihli ve 2019/40 E., 2020/40 K. sayılı kararı ile 2918 sayılı Karayolları Trafik Kanunu'nun (KTK) 90. maddesindeki "...ve bu Kanun çerçevesinde hazırlanan genel şartlarda..." ibaresi ile 92. maddesinin (i) bendinin iptaline karar verilmiştir. Bu iptal kararı neticesinde, zorunlu mali sorumluluk sigortası kapsamındaki tazminatların belirlenmesinde, kanunun emredici hükümlerine ve borçlar hukukunun genel prensiplerine aykırı olan genel şart hükümlerinin uygulanma kabiliyeti ortadan kalkmış; zararın kapsamının öncelikle KTK ve 6098 sayılı Türk Borçlar Kanunu'nun (TBK) haksız fiile ilişkin hükümleri çerçevesinde belirlenmesi gerekliliği doğmuştur.
 
 ## İstanbul BAM 40. HD 2025/1865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187623400)
 
 Davacı vekili dava dilekçesinde özetle; 21/06/2014 tarihinde kimliği meçhul olan bir aracın yaya olan müvekkiline çarptığını ve yaraladığını, davalıya 20/07/2018 tarihinde başvuru yapılmasına rağmen taraflarına ödeme yapılmadığını belirterek şimdilik 100 TL geçici iş göremezlik tazminatı, 100 TL maluliyet tazminatı olmak üzere toplam 200 TL tazminatın davalıdan başvuru tarihinden itibaren işleyecek yasal faizi ile birlikte ödenmesini talep etmiştir.
 
@@ -97,6 +101,8 @@ Poliçenin akdedildiği tarihte yürürlükte bulunan ..., "Tazminatın Azaltıl
 
 ## İstanbul BAM 40. HD 2025/1795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185102500)
+
 Davacı vekili dava dilekçesinde özetle, davalı sürücü ...'in yönetimindeki ... plakalı otomobille seyir halinde iken, davalı ... Sigorta AŞ'ye Zorunlu Mali Sorumluluk Sigortası (ZMSS) ve Genişletilmiş Kasko Poliçesiyle sigortalı davalı sürücü ...'in yönetimindeki ... plakalı taksinin sağ tarafından çarpması sonucu meydana gelen kazada, takside yolcu olarak bulunan davacıların miras bırakanı ... ...'in öldüğünü belirterek, belirsiz alacak davası niteliğinde, davacı ... ... için 100 TL, davacı ... ... için 100 TL, davacı ... ... için 100 TL, davacı ... ... için 100 TL, davacı ... ... için 100 TL, davacı ... için 100 TL, davacı ... ... için 100 TL maddi tazminatın, davalı ...
 
 …
@@ -109,6 +115,8 @@ Poliçesi Genel Şartlarının 1'inci maddesine göre, sigortacının sorumlulu�
 Davacılar vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/3'üncü maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2025/1756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190153000)
 
 Davacı vekili dava dilekçesiyle özetle; müvekkillerinin miras bırakanı ...'in, 27/06/2009 tarihinde, Yunanistan'ın ... bölgesinde, ... plakalı aracın şoförü olarak karıştığı trafik kazası nedeniyle vefat ettiğini, kazaya karışan aracın davalı ...
 
@@ -138,6 +146,8 @@ Anayasa Mahkemesi'nin .. tarihli resmi gazetede yayınlanan .. sayılı iptal ka
 
 ## İstanbul BAM 40. HD 2025/1729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179212600)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede:İhbar edilen ... ... vekilinin istinaf dilekçesinin incelenmesinde:Duruşmanın 18/2/2021 günü yapılan 14'üncü oturumunda verilen ara kararı gereğince, dava dilekçesi ve diğer belgelerin kendisine 5/3/2021 günü bizzat tebliğ edildiği tarihte 18 yaşını doldurmuş ergin olduğu anlaşılan, görülmekte olan davaya da, başvurma harcını yatırarak feri müdahil olarak katılmayan, böylece ilk derece mahkemesinin hükmüne karşı kanun yoluna başvurma hak ve yetkisini edinmeyen davanın ihbar edildiği ... ... vekilinin istinaf başvurusunun reddine karar vermek gerekmiştir. Davalı ...
 Hesabının istinaf başvurusu üzerine yapılan incelemede:Dava dışı sürücü ... ...'nin Erdemli Cumhuriyet Başsavcılığında alınan anlatımında yönetimindeki kazaya karışan aracın tescilsiz motosiklet olduğunu bildirmesi; kolluk tarafından düzenlenen 24/8/2015 tarihli "Araştırma Tutanağı"nda motosikletlerin kaza mahallinde olduğunun belirtilmesi de gözetildiğinde, kolluk tarafından düzenlenen Ölümlü/Yaralanmalı Trafik Kazası Tespit Tutanağı içeriğinde "motosiklet" niteliğinde olduğu belirtilen kazaya karışan dava dışı sürücü ... ...'nin yönetimindeki tescilsiz aracın, tescile tabi olmadığına ilişkin kanıt bulunmadığından, bu konuya yönelen istinaf nedeni yerinde görülmemiş;
 Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetinin 14/6/2017 gün ve 2017/581 (E) - 2017/25621 (K) sayılı kararıyla, davaya konu kazanın meydana geldiği tarihte yürürlükte olan Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının A.5'inci maddesinin "b" bendi uyarınca "sağlık giderleri teminatı" kapsamında olan bakıcı gideri tazminatına hükmolunması; eldeki davada ise anılan genel şartların A.5'inci maddesinin "c" bendi gereğince, "sürekli sakatlık teminatı" kapsamında olan sürekli sakatlık tazminatına hükmolunması, davalı ...
@@ -150,6 +160,8 @@ Hesabının da kazanın meydana geldiği tarih itibarıyla 290.000 TL limitli sa
 İhbar edilen ... ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin kararına yönelik istinaf başvurusuun HMK'nin 352/1-ç maddesi uyarınca reddine,2-Davalı ... Hesabı yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## İstanbul BAM 40. HD 2025/1719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188466400)
 
 Davacılar vekili dava dilekçesinde özetle; 18/08/2017 tarihinde, dava dışı ...'un idaresindeki, kaza tarihi itibarıyla Zorunlu Mali Sorumluluk Sigortası bulunmayan ... plakalı traktörün tek taraflı trafik kazasına karışması sonucu araçta yolcu olarak bulunan müvekkillerinin yakını (davacı ...'in eşi, diğerlerinin annesi) ... ...'ın vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere her bir davacı için ayrı ayrı 250 TL olmak üzere toplam 1.000 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek TCMB kısa vadeli krediler için uygulanan avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 21/04/2020 tarihli bedel belirleme dilekçesiyle talebini müvekkili ... ... için 48.439,14 TL'ye, ...... için 18.656,97 TL olarak belirleyerek toplam 67.096,11 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte tahsilini talep etmiştir.
 

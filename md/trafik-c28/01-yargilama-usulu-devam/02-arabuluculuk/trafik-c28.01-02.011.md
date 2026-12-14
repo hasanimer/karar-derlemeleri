@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2023/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952365700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davanın dava şartı olarak arabuluculuğa tabi olduğu, davacı tarafça 14/09/2022 tarihinde icra takibi başlatılmış olup, itiraz üzerine takip durduğu, davacı tarafça duran takibe yönelik itirazın iptali davası açıldığı, ancak davadan önce bu konuda dava şartı olan arabuluculuğa başvurulmadığı, davacı tarafça icra takibinden önce 18.01.2022 tarihinde dava şartı arabuluculuğa başvurulmuş olup, itirazın iptali davası genel alacağa göre yürümeyeceğinden ve takibe sıkı sıkıya bağlı olduğundan, bu konuda dava şartı arabuluculuğun yerine getirildiğinden bahsedilemeyeceği gerekçesiyle, zorunlu arabuluculuk koşulu yerine getirilmediğinden davanın dava şartı yokluğu sebebiyle usulden reddine karar verilmiştir.
 
 …
@@ -36,6 +38,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## Kayseri BAM 3. HD 2023/1653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941633200) ⚠ Bedesten künyesindeki karar tarihi (09.10.2023) metindeki hüküm tarihiyle (05.10.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Bu haliyle; ilk derece mahkemesince kabul edilen kusur durumunun gerek olayın gelişim şekliyle gerekse hukuk davası dosya kapsamıyla ve ayrıca ceza dosyası kapsamında alınan 23/12/2019 tarihli trafik bilirkişisi raporuyla uyumlu olduğu anlaşıldığından, davacının kusur raporu ve oranı bakımından yaptığı istinaf itirazlarının yerinde olmayıp reddedilmesi gerektiği kanaatine ulaşılmıştır.Maluliyete ilişkin alınacak raporların 11/10/2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01/09/2013 tarihi ile 01/06/2015 tarihleri arasında Maluliyet Tespiti İşlemleri Yönetmeliği, 01/06/2015 tarihi ile 20/02/2019 tarihleri arasında Özürlülük Ölçütü Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik 20/02/2019 tarihinden sonra Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir.02/10/2019 tarihinde gerçekleşen dava konusu olayımızda; davacının geçici ve sürekli iş göremezlik oranının belirlenmesi açısından düzenlenen Erciyes Üniversitesi Adli Tıp Anabilim Dalı
 Başkanlığı'nın 01/02/2021 tarihli raporunda kaza tarihi itibariyle yürürlükte bulunan Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerinin esas alınması doğru olup ilk derece mahkemesinin bu raporu hükme esas alarak davacının sürekli iş göremezliğinin olmadığı kanaatine varması yerindedir. Dolayısıyla davacı vekilinin, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre hazırlanan 28/09/2021 maluliyet raporunun esas alınması ve davacının %6,1 oranında sürekli iş göremezliğinin olduğunun kabul edilmesi gerektiği yönündeki istinaf başvurusunun haklı olmadığı ve reddedilmesi gerektiği sonucuna ulaşılmıştır.Davalı sigorta şirketi, karşı aracın trafik sigortacısı olup, 2918 sayılı KTK'nun 99/1. maddesi ile ZMSS Genel Şartları'nın B.2. maddesi uyarınca, rizikonun ihbar edildiği tarihten itibaren 8 iş günü içinde sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır.
 
@@ -46,6 +50,8 @@ Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalını
 10-) Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca dosyanın tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra İstinafa gönderilmesine veya arşive kaldırılmasına …
 
 ## Ankara BAM 35. HD 2023/1465 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969297900)
 
 Davacı vekili 25/02/2020 tarihli dava dilekçesinde; 10/06/2010 tarihinde davacı müvekkilinin sevk ve idaresindeki motosiklet ile seyir halinde iken, davalı tarafından ZMMS ile sigortalı araç ile çarpışması neticesinde yaralamalı trafik kazası meydana geldiğini, bahse konu kaza neticesinde davacı müvekkilinin ağır şekilde yaralandığını, sürekli iş göremezliğe maruz kaldığını, müvekkilinin zararlarından davalının sorumlu olduğunu, ileri sürerek şimdilik 1.000,00-TL sürekli iş göremezlik nedeniyle uğramış olduğu maddi tazminatın kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalı sigorta şirketinden teminat limiti ile sınırlı olmak üzere tahsili ile müvekkili davacıya ödenmesine karar verilmesini istemiştir.
 
@@ -67,6 +73,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 40. HD 2023/1465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964756500)
+
 Dava trafik kazasından kaynaklanan değer kaybı tazminatı istemine ilişkindir.
 
 …
@@ -79,6 +87,8 @@ Davalılar işleten ile sürücüye karşı açılan ve genel mahkeme niteliğin
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/5'inci maddesi uyarınca kaldırılmasına …
 
 ## Kayseri BAM 3. HD 2023/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908816600)
 
 Davacı vekili dava dilekçesinde özetle; Karayolları 6. Bölge Müdürlüğü yol ağında bulunan 805-02 Kontrol kesim nolu ... yolunun Km: ... mevkiinde 01.07.2021 tarihinde sürücü ... sevk ve idaresindeki ve mülkiyeti aynı kişiye ait, ...
 
@@ -95,6 +105,8 @@ Dairemizce, HMK'nın 355. maddesi kapsamında istinaf dilekçelerinde belirtilen
 Somut olayda, davacı vekilince, 18.11.2021 tarihli dava dilekçesiyle fazlaya ilişkin hakları saklı kalmak koşuluyla 32.405,00 TL hasar bedelinin kaza tarihinden (sigorta şirketi yönünden ise temerrüde düşme tarihinden) itibaren işleyecek yasal faizi ile birlikte davalılardan tahsili talep edildiği, 25.08.2022 tarihli bilirkişi raporunda davacının zararının 32.404,91 TL olduğunun belirtildiği, ilk derece mahkemesince hükme esas alınan bilirkişi raporuna göre 32.404,91 TL hasar bedeline hükmedilmesi gerekirken 32.405,00 TL hasar bedeline hükmedilmesi doğru bulunmamıştır. Dolayısıyla davalı ... A.Ş.'nin bu hususa ilişkin istinaf başvurusu yerinde görülmüştür.
 
 ## İzmir BAM 20. HD 2023/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930742000)
 
 Davacı vekili ıslah dilekçesinde özetle; maddi zararlarından ıslahla birlikte arttırılarak toplam 8.826,26-TL’ ye, değer kaybı taleplerinin ıslahla birlikte arttırılarak toplam 1.000- TL ye ıslah ettiklerini ve iş bu bedellerin davalı yanın temerrüde düşürüldüğü tarih olan 09.08.2019 tarihinden itibaren ticari temerrüt faizi ile birlikte davalı taraftan alınarak davacı müvekkiline verilmesine ve yargılama gideri ve vekalet ücretinin davalılara yükletilmesine karar verilmesini talep etmiştir.
 
@@ -145,6 +157,8 @@ Antalya 3. Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 24/12/2020
 
 ## Kayseri BAM 3. HD 2023/1030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901206600)
+
 Davalı ... vekili cevap dilekçesinde özetle; ... plakalı aracın müvekkili nezdinde ZMMS poliçesi ile sigortalı olduğunu, müvekkilinin sorumluluğunun sigortalı araç sürücüsü kusur oranı ve poliçe limiti ile sınırlı olduğunu, davacı zararlarının ispatı gerektiğini, müvekkili şirket nezdinde sigortalının kusurunun bulunmadığını, kusur oranının tespiti gerektiğini, davacı tarafın oluşan zararlarda müterafik kusurunun olup olmadığının tespiti gerektiğini, davacı vekili tarafından talep edilen manevi tazminatın tutarının fahiş olduğunu, usule ilişkin itirazlarının kabulü ile davanın usulden reddine karar verilmesini talep etmiştir.
 
 …
@@ -158,6 +172,8 @@ Somut olayda, kaza tarihi 26/04/2019 tarihi olup davacı tarafça, davalı ... '
 Yukarıda izah edilen sebeplerle, ilk derece mahkemesi kararında davanın esasıyla ilgili hükme etki edecek tüm delillerin toplandığı, ihtilafın doğru olarak tanımlandığı, kanunun olaya uygulanmasında hata edilmediği anlaşılmakla, davacılar vekilinin ve davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 40. HD 2023/1009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913822500)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -173,6 +189,8 @@ Bu nedenle, yasanın açık hükmü karşısında zorunlu arabuluculukta arabulu
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2023/697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885859800)
 
 19/12/2018 tarihli Resmi Gazetede yayımlanarak yürürlüğüne giren 7155 Sayılı Kanunun 20. maddesi ile 6102 Sayılı TTK'ya eklenen 5/A maddesi gereğince ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmasından önce arabulucuya başvurulmuş olmasının dava şartı olarak düzenlendiği, davacı tarafın Asliye Hukuk Mahkemesi'ne dava açarken arabuluculuğa başvurmadığı, dosyanın görevsiz mahkemeden mahkemelerine geldiği esnada da arabuluculuğa başvurulmadığı, davacı tarafa arabuluculuk yönünden muhtıra çıkartıldıktan sonra 08/07/2022 tarihinden sonra arabuluculuğa başvuruda bulunulduğu, 7155 sayılı kanunun 20.maddesiyle 6102 sayılı TTK'nun 5.maddesine eklenen 5/A maddesi gereğince ticari davalarda konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvuru yapılması gerektiği, bu hususun dava şartı olduğu, söz konusu davadaki talep para alacağını içerdiğinden arabuluculuk dava şartına tabi olduğu, söz konusu eksikliğin tamamlanabilir dava şartı niteliği taşımadığı, mahkemelerine dava açıldıktan sonra arabuluculuğa başvurulduğu anlaşıldığı şeklindeki gerekçeyle görülmekte olan
 davanın Türk Ticaret Kanunu'nun 5/A, 6325 sayılı Kanunun 18/A-2, Hukuk Mahkemeleri Kanunu'nun 114/2 ve 115/2 maddeleri uyarınca dava şartı yokluğu nedeni ile usulden reddine karar verilmiştir.Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. Davacı vekilinin istinaf nedenleri; verilen kararın usul ve yasaya aykırı olduğu, usul ekonomisine de uygun düşmediği, hak arama özgürlüğünü kısıtlar mahiyet taşıdığı, emsal nitelikteki Yargıtay 17. Hukuk Dairesinin 2020/3187 Esas - 2021/762 Karar sayılı içtihatı gözetilerek İstanbul BAM 14. Hukuk Dairesi'nce verilen 2021/321 Esas - 2021/797 Karar sayılı ilamın değerlendirilmediği, bu nedenlerle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir. Dava; trafik kazasına bağlı olarak oluşan araç hasar bedelini kasko sigorta poliçesi kapsamında ödeyen sigortacının halifiyet kuralları gereğince yaptığı ödemenin rücuen tahsili amacıyla başlattığı icra takibine vaki itirazın iptali isteğine ilişkindir.

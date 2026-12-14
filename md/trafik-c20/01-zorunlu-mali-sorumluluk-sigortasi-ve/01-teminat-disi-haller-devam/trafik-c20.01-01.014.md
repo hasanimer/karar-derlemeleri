@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2023/857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899965900)
+
 Davalı ... A.Ş.vekili cevap dilekçesi ile; davacının müvekkili şirkete yaptığı başvurunun usulüne uygun olmadığı için davanın usulden reddi, kabul anlamına gelmemek kaydıyla kazaya karışan müvekkili nezdinde sigortalı araç sürücüsünün kusurunun ve zararının ispatının ve davacının kaza sebebi ile elde ettiği gelir ve tazminatların mahsup edilmesi gerektiğini; müvekkili şirketinin poliçe limiti ile sınırlı olduğunu, temerrüdün dava tarihinde gerçekleştiğini bildirerek davanın reddi gerektiğini savunmuştur.
 
 …
@@ -34,12 +36,16 @@ Davacılar vekili, davalılar ... ve ... vekili, davalı ... vekili, davalılar 
 
 ## İstanbul BAM 40. HD 2023/786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907387300)
+
 Poliçe başlangıcı ve kaza tarihi itibarıyla yürürlükte bulunan ZMSS Genel Şartlarının B.4.f maddesinde, bedeni hasara neden olan trafik kazalarında, sigortalının veya eylemlerinden sorumlu olduğu kişilerin, tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma gibi zorunlu haller hariç olmak üzere olay yerini terk etmesi veya kaza tutanağı, alkol raporu vb. kazanın oluş koşullarına ilişkin gereken belgelerin düzenlenmesi yükümlülüğüne aykırı davranması halinde rücu edilebileceği düzenlenmiştir. Her ne kadar, olay yerinin terk edilmesine ilişkin teminat dışılığa dair halin, sadece cismani zararın olduğu trafik kazalarında söz konusu olabileceğine ilişkin mahkeme kabulünde isabet bulunmamakta ise de (çünkü uygulamada, olay yeri terk nedenine dayalı teminat dışılık halinin ister bedeni zarar ister sadece maddi zarar olsun her iki halde de uygulanabilir olduğu kabul edilmektedir); mahkemenin, davacının olay yeri terkinin haklı nedene dayandığına dair kabulünde ve gerekçesinde usule ve yasaya aykırılık bulunmamaktadır.
 Şöyle ki; davaya konu trafik kazası, 15 Temmuzu 16 Temmuza bağlayan darbe girişiminde bulunulan gece saat 02:00 ila 03:00 arası meydana gelmiş olup kazaya karışan dava dışı araçlardan birinin sürücüsü olan ve her iki tarafa da eşit mesafedeki tanık ...'in yeminli anlatımına göre, kaza mahallindeki karmaşa içerisinde olan kalabalığın, sebepsiz bir şekilde kaza yaptıklarından bahisle üzerlerine yürüdüklerini, kendisinin de polis gelene kadar kazayı yapan aracın sahibi olduğunu söyleyemediğini, zira kalabalıktan korktuğunu ifade ettiği nazara alındığında, toplumsal öfkenin en yüksek sınırda olduğu bir zaman diliminde kalabalığın önünde gerçekleşen trafik kazası sonrasında davacının can güvenliği nedeniyle olay yerini terk etmiş olmasının, darbe gecesi yaşanan olayların akışına uygun olduğu, dolayısıyla teminat dışılığa ilişkin koşullarının bulunmadığı, davalı vekilinin istinaf iddia ve itirazlarının yerinde olmadığı görülmektedir.
 
 KARAR: Yukarıda açıklanan gerekçe ile; 1-Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi uyarınca davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 26. HD 2023/766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961822500)
 
 Davacı vekili; 17.11.2012 tarihinde davalılardan ... Sigorta AŞ’ne Zorunlu Mali Mesuliyet Sigorta poliçesi ile sigortalı, ...’a ait, ...’ın sevk ve idaresindeki ... plakalı araçla davacının oğlu ... ...’ün yolcu olarak bulunduğu ...’ın sevk ve idaresindeki tescilsiz ve plakasız motorsikletin çarpışması sonucu meydana gelen trafik kazasında davacının oğlu ...’nın vefat ettiğini, kaza sırasında her iki sürücünün de alkollü olduğunu, destek ile sürücü ... arkadaş olduğundan ve davalı ... asli ve tam kusurlu olduğundan savcılık aşamasında ...’dan şikayetçi olmadıklarını, davadan önce yapılan başvuru üzerine davalı ...
 
@@ -79,6 +85,8 @@ Mahkemece, davacıların maddi tazminat taleplerinin feragat nedeniyle reddine, 
 
 ## Ankara BAM 35. HD 2023/508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888229000)
+
 Davacı vekili dava dilekçesinde; 23/04/2018 tarihinde davalı ... Sigorta A.Ş.'ye ZMMS poliçesiyle sigortalı olan aracın kusuru ile müvekkilinin yolcu olarak bulunduğu, davalı... Sigorta A.Ş. tarafından ZMMS ile sigortalı araca çarpması sonucu müvekkilinin yaralanmasına neden olduğunu, zararlarından davalıların sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla davalılardan ayrı ayrı 50,00 TL geçici bakıcı gideri, 200,00 TL geçici iş göremezlik tazminatı, 2.250,00 TL sürekli iş göremezlik tazminatı olmak üzere 2.500,00'er TL’den 5.000,00 TL maddi tazminatın tahsilini istemiştir.
 
 …
@@ -101,6 +109,8 @@ Davalılar tarafından hükme esas alınan hesap raporuna da itiraz edilmiştir.
 
 ## İstanbul BAM 8. HD 2023/498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878515000)
+
 ZKTMS sigortası genel şartları A.5.b maddesi gereği yolcu bileti bulunmayan kişilerin taleplerinin teminat kapsamı dışında olduğunu, davacının, sigortalı araç sürücüsünün akrabası olduğu ve hostes koltuğunda seyahat ettiği, zarardan sorumluluğun ZMM sigortacısına ait olduğu, zararın teminat kapsamı dışında olduğuna ilişkin beyanları mahkemece savunmanın genişletilmesi olarak kabul edilerek dikkate alınmamış ise de yasal mevzuatın uygulanmasının kamu düzeninden olduğu ve resen dikkate alınması gerektiği hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir. Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası, 4925 sayılı Karayolu Taşıma Kanunu’nun “Sorumluluk ve Sigorta” başlıklı bölümünde düzenlenmiş olup; Kanunun 17. maddesinde: “Şehirlerarası ve Uluslararası yolcu taşımacıları, duraklamalar dahil olmak üzere kalkış noktasından, varış noktasına kadar geçecek süre içinde meydana gelecek bir kaza nedeniyle yolcunun ölümü, yaralanması ya da eşyanın zarara uğramasından dolayı sorumludurlar” açıklaması yapıldıktan sonra, 18. maddesinde:
 “Taşımacılar, yolcuya gelebilecek bedeni zararlar için bu Kanunun 17. maddesinden doğan sorumluluklarını sigorta ettirmek zorundadırlar” denilmiştir. 4925 sayılı Karayolu Taşıma Kanunu ile Zorunlu Karayolu Taşımacılık Mali Sorumluluk Sigortası Genel Şartları hükümlerine göre, taşımacının sorumluluktan kurtulabildiği durumlarda, onun yolculara karşı sorumluluğunu üstlenmiş olan sigortacı da sorumluluktan kurtulmuş olacaktır. Yani sorumluluk sigortalarında (Trafik Sigortasında ve Taşımacılık Sigortasında) sigortacı, sigorta ettirenin (taşımacının-işletenin) hukuki sorumluluğunu üstlenmiş bulunduğundan, sürücü kusursuz ise, sigortacı tazminat ödemez. Kaza tarihi itibariyle yürürlükte bulunan Karayolu Taşımacılık Kanunu'nun 36/5.maddesinde "Yolcular için ayrılmış ve numaralandırılmış olan oturma yerlerinin dışında yolcu taşınamaz" düzenlemesine ve yine 37/5.maddesinde de aynı şekilde "Yolcular için ayrılmış oturma yerlerinin dışında yolcu taşınamaz" düzenlemesine yer verilmiştir.
 
@@ -109,6 +119,8 @@ ZKTMS sigortası genel şartları A.5.b maddesi gereği yolcu bileti bulunmayan 
 GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca,1/Davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883532800)
 
 Davacı vekili dava dilekçesinde; 19/06/2016 tarihinde davalı tarafından ZMMS ile sigortalı araç ile karşı istikametten gelmekte olan müvekkili ...'in idaresindeki aracın çarpışması sonucu çift taraflı yaralamalı trafik kazası meydana geldiğini, kazanın meydana gelmesinde davalı tarafından sigortalı aracın kusurlu olduğunu, davacının Antalya Atatürk Devlet Hastanesi'nin 01/06/2017 tarih ve ... sayılı engelli sağlık kurulu raporu ile özür oranının %13 olarak tespit edildiğini, davacının özür oranının daha yüksek olduğunu, davalı sigorta şirketine tazminat talebiyle başvurulduğunu ancak sigorta şirketi tarafından yasal süre içerisinde ödeme yapılmadığını ileri sürerek, fazlaya ilişkin haklarını saklı tutarak geçici ve kalıcı iş gücü kaybı için 200,00 TL'nin kaza tarihinden itibaren avans faizi ile birlikte davalıdan tahsilini istemiştir.
 
@@ -135,6 +147,8 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 12. HD 2023/316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870282600)
+
 …
 
 : Dava, davacının güvenlik sözleşmesiyle güvenlik hizmeti verdiği dava dışı ...'ye ait iş yerinde gerçekleşen hırsızlık nedeniyle davacı tarafından iş veren firmanın sigortacısına ödenmiş olan hasar bedelinin, özel güvenlik zorunlu mali sorumluluk sigortacısı olan davalıdan rücuen tahsili istemine ilişkindir. Somut olayda; dava dışı ... firmasına ait iş yerine ait güvenlik hizmetinin, akdedilen güvenlik hizmet sözleşmesiyle davacı tarafından üstlenildiği, 15.05.2014 tarihinde iş yerinde meydana gelen hırsızlık olayı sonucunda ...'nin sigortacısı olan dava dışı ... Sigorta tarafından sigortalısına ödenen hasar bedelinin tahsili istemiyle davacı ... şirketi ve ... Sigorta hakkında İstanbul ... İcra Dairesinin ... esas sayılı dosyasında takip başlatıldığı, borçluların takibe itirazı üzerine dosyamız davacısı aleyhine İstanbul 9.
@@ -147,6 +161,8 @@ Her iki bilirkişi raporu ve ceza soruşturmasında alınan ifadeler birlikte de
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2023/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876512400)
 
 İlk derece mahkemesince; "... davanın reddine ..." şeklinde hüküm kurulmuştur.
 
@@ -162,6 +178,8 @@ sigortası dışında kalan hususlar arasında sayıldığı, 2918 sayılı yasa
 
 ## İstanbul BAM 8. HD 2023/79 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860329900)
+
 Dava; davalı sigorta şirketi ile dava dışı sigortalı arasında düzenlenen kasko sigorta poliçesinin dain-i mürtein hakkı sahibi olarak gösterilen davacı bankanın (temlik eden davacı banka) bu hakka dayanarak davalı sigorta şirketi aleyhine açtığı tazminat isteğine ilişkindir. Taraflar arasında davalı sigorta şirketi nezdinde sigortalı bulunan ve dava dışı ... isimli şahsa ait olan ... plaka sayılı aracın, 26/07/2013 tarihinde meydana gelen tek taraflı trafik kazasında hasarlandığı, dava dışı sigortalı ile davalı sigorta şirketi arasında düzenlenen poliçede ... bank A.Ş'nin Dain-i mürtein olarak gösterildiği, bu nedenle oluşan riziko nedeniyle talep hakkının dain-i mürtein hakkı sahibine ait bulunduğu konularında herhangi bir uyuşmazlık bulunmadığı gibi bu hususlar dosya kapsamından da anlaşılmaktadır. Taraflar arasındaki temel uyuşmazlık talep konusu rizikonun kasko sigorta poliçesinin teminatı kapsamında olup olmadığı ve ispat yükünün hangi tarafa ait bulunduğu hususuna ilişkindir.
 Kasko Sigorta Poliçesinin teminat kapsamını belirleyen A.1 maddesine göre gerek kullananın iradesi dışında araca ve harici etkiler neticesinde sabit veya hareketli bir cismin çarpması veya aracın böyle bir cisme çarpması, devrilmesi, düşmesi, yuvarlanması gibi kazalar ile üçüncü kişilerin kötü niyetli muziplikle yaptıkları hareketler, aracın yanması, çalınması veya çalınmaya teşebbüs sonucu oluşan maddi zararların tümünün sigortanın teminatı kapsamında olduğu anlaşılmaktadır. TTK.nun 1409/1 maddesi uyarınca da sigortacı geçerli bir sigorta ilişkisi kurulduktan sonra oluşan rizikolardan sorumlu olduğu gibi aynı yasanın 1409/2 maddesi hükmüne göre kural olarak rizikonun teminat dışında kaldığına ilişkin iddianın sigortacı tarafından kanıtlanması gerekmektedir. Olayın sigortalının ihbar ettiği şekilde değil de sigortacının iddia ettiği şekilde gerçekleşmesi halinde ise bu oluş şeklinin Kasko Sigortası Genel Şartlarının A.5 maddesinde sayılan teminat dışında kalan hallerden olması gerekmektedir.
 
@@ -170,6 +188,8 @@ Kasko Sigorta Poliçesinin teminat kapsamını belirleyen A.1 maddesine göre ge
 KARAR/ Gerekçe uyarınca;1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/11 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863816200)
 
 Anayasa Mahkemesinin iptal kararı gereğince Yeni Genel Şartların poliçe tarihinde yürürlükte bulunan KTK'nın 92.maddesine göre sigortacının sorumluluğunu daraltan "Teminat Dışında Kalan Haller" başlıklı A.6. maddesi uygulanmayacağından İlk Derece Mahkemesince davacıların destekten yoksun kalma tazminat taleplerinin teminat dışı olduğu gerekçesiyle davanın reddine karar vermesi doğru olmamıştır. ..." gerekçesiyle kararın kaldırılmasına karar verilmiştir. İlk Derece Mahkemesince; Dairemiz kararı doğrultusunda bilirkişi incelemesi yapılarak karar verilmiştir. Dosya kapsamından, 24/03/2016 tarihinde davalı sigorta şirketine 24.12.2015 / 2016 tarihleri arasında ZMSS poliçesi ile sigortalı, müteveffanın işleteni olduğu ... plakalı aracın yine müteveffanın sevk ve idaresindeyken tek taraflı kaza yapması sonucu, destek ..'in vefat ettiği, davacıların bu vefat nedeniyle destekten yoksun kalma tazminatı talebinde bulundukları anlaşılmaktadır.
 Karayolları Trafik Kanunu’nun 91. maddesi uyarınca, aynı Kanunun 85. maddesinde belirtilen, bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olması durumunda, poliçe limiti dahilinde işletenin sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırılması zorunludur. Türk Ticaret Kanunu’nun 1425. maddesine göre sigorta poliçesi, tarafların haklarını, temerrüde ilişkin hükümler ile genel ve varsa özel şartları içerir. Yeni Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik) Sigortası Genel Şartları 01.06.2015 tarihinde yürürlüğe girmiştir. Genel şartların A.3. maddesine ve A.5. maddesinin (ç) bendine göre ancak ''üçüncü kişinin ölümü'' dolayısıyla oluşan destek zararları, destekten yoksun kalma (ölüm) teminatı kapsamındadır. Bunun sonucu olarak, sigortacının destek zararlarından sorumlu olması için motorlu aracın işletilmesi sırasında ölen kişinin mutlaka üçüncü bir kişi olması gerekir.
@@ -180,6 +200,8 @@ Yine Genel Şartların A.6. maddesinin (d) bendinde destekten yoksun kalan hak s
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:A-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/2148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842388900)
 
 Sigorta A.Ş. dışında kalan davalıların süresinde zamanaşımı definde bulunmuş olması ve 2918 Sayılı KTK’nın 109/4. maddesinde düzenlene iki yıllık zamanaşımı süresi geçtiğinden Dairemiz kararı doğrultusunda davanın reddine karar verilmesinde isabetsizlik bulunmamaktadır. Tehlikeli Maddeler ve Tehlikeli Atık Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın Sigortanın Kapsamına ilişkin A.2. maddesine göre "Hasara yol açan kazanın çıkış nedeninin yanıcı, yakıcı, parlayıcı, patlayıcı maddeler olması halinde öncelikle Tehlikeli Maddeler ve Tehlikeli Atık Sorumluluk Sigortası işlemeye başlar" düzenlemesine yer verilmiştir. Konuya ilişkin Yargıtay 11. Hukuk Dairesinin 2012/17932 E. ve 2014/1994 K. sayılı kararında;
 Tehlikeli Maddeler Zorunlu Sorumluluk Sigorta Poliçesinde, sigorta şirketinin bu poliçede yazılı sigorta konusunu teşkil eden yanıcı ve/veya parlayıcı ve/veya yakıcı maddeleri üreten, depolayan, nakleden veya satanların bu mesleki faaliyetleri nedeniyle bu maddelerin doğrudan doğruya neden olduğu olaylar sonucu kusurları olsun olmasın üçüncü kişilere verecekleri bedeni ve maddi zararlara karşı sorumluluklarını sigorta limitlerine kadar poliçenin ayrılmaz cüzünü teşkil eden Genel ve Özel Şartlar dairesinde temin edeceği belirtilmiştir. Üçüncü Şahıslara Karşı Mali Mesuliyet ve Ürün Sorumluluk Sigorta Poliçesi'nde ise sigortalı tarafından üretilen, satılan, temin edilen, monte edilen, tesis edilen, tamir edilen, değiştirilen veya muameleye tabi tutulan herhangi bir mal veya emtianın sebep olduğu bedeni ve maddi zararların temin edildiği belirtilmiştir.

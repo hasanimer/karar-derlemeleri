@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2026/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197272800)
+
 Davacı vekili istinaf dilekçesinde; Yargıtay 4. HD’nin 2022/ 2615 esas - 2024/7426 karar sayılı ilamında sigortaya başvurulmuş ise ayrıca arabuluculuk dava şartının almayacağının belirtildiğini, yine bu nitelikte Adana, İstanbul, Gaziantep Bölge Adliye mahkemelerinin de kararları bulunduğunu, dolayısıyla mahkemece verilen kararın doğru olmadığını belirterek, istinaf isteminin kabulü ile yerel mahkeme kararının kaldırılmasına davanın kabulüne karar verilmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE; Ankara Batı 1. Asliye Tic
 
 ## Sakarya BAM 7. HD 2026/209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197607300)
+
 Davalı vekili cevap dilekçesinde özetle; davalının istiap haddini aştığı iddialarının gerçek dışı olduğunu, ruhsatta yazan istiap haddinin aşılması durumunda para cezası uygulandığını, davalının kusurunun bulunmadığını, ayrıca sırf istiap haddinin aşılmasının sigortacıya rücu hakkı vermediğini, kazanın oluşu ile istiap haddi sınırının aşılması arasında nedensellik bağının kurulması gerektiğini beyan ederek davanın reddini talep etmiştir.
 
 …
@@ -51,6 +55,8 @@ Eldeki davada dava dışı üçüncü kişinin zararının karşılanması üzer
 Somut olaydaki uyuşmazlık; Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.4.a ve B.4.e maddeleri uyarınca, davalı araç sürücüsünün kazanın meydana gelmesinde ağır kusurlu olup olmadığı ve istiap haddinin aşılıp aşılmadığı, bu itibarla davacı yararına rücu şartlarının gerçekleşip gerçekleşmediği noktasında toplanmaktadır.
 
 ## İstanbul BAM 8. HD 2026/157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192811900)
 
 Dosya kapsamında bulunan bilgi ve belgeler ile ceza yargılaması sırasında alınan ifadelerin içeriğinden, davacıların desteğinin kazaya karışan ... plaka sayılı araçta arkadaş grubu ile seyahat ettiği, bu hali ile de, hatır taşımasının mevcut olduğu görülmekle, ilk derece mahkemesinin hatır taşıması bulunmadığına dair gerekçesi yerinde değil ise de, yukarıda belirtildiği üzere hatır taşıması nedeniyle yapılacak indirimden sadece hatır için taşınan ... plaka sayılı aracın işleteni, sürücüsü ve trafik sigortacısının yararlanacağı göz önünde bulundurulduğunda, karşı araç konumunda olan ... plaka sayılı aracın trafik sigortacısı olan birleşen davanın davalısı yönünden hatır taşıması indirimi yapılmamasında usul ve yasaya aykırılık bulunmamaktadır.
 
@@ -98,6 +104,8 @@ Davalı .. Sigorta A.Ş. vekilinin istinaf başvurusunun kabulü ile ... Asliye 
 
 ## İstanbul BAM 43. HD 2026/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191848900)
+
 …
 
 : Dava, zeyilname ile öngörülen sigorta prim alacağının tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.İstinafa gelen uyuşmazlık temelde, davalının prim ödeme borcunun bulunup bulunmadığı noktasındadır.Davacı acente tarafından ... plakalı otobüs hakkında 24/09/2018 tarihinde zorunlu mali mesuliyet sigorta poliçesi düzenlenmiştir. Daha sonra 13/11/2018 tarihinde düzenlenen zeyilname ile sigorta primi araç tarz değişikliği gerekçesiyle 10.489,01 TL arttırılmıştır.Davacı takip alacaklısı tarafından, davalı takip borçlusu hakkında, İstanbul Anadolu 9. İcra Müdürlüğünün ...
@@ -109,6 +117,8 @@ Esas sayılı takip dosyasında, "... plakalı otobüsün trafik sigortası zeyi
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2025/2684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181134300)
 
 Davalı vekili cevap dilekçesinde özetle; "Dava dilekçesine göre; 21.11.2019 tarihinde sürücü ... sevk ve idaresindeki... plakalı araç ile seyir haline iken ...'ye ait ... plakalı araca çarpması neticesinde maddi hasarlı kaza meydana gelmiştir. Dava dilekçesinde aleyhe olan hususları kabul etmiyoruz.
 
@@ -149,6 +159,8 @@ Epikriz Raporu, Genel adli muayene raporu, Tüm tetkik ve tedavilere ilişkin ra
 
 ## İstanbul BAM 13. HD 2025/2205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186758400)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkili ... ...'un diğer müvekkileri ... ... ile ... ...'un çocuğu olduğunu, Dr.... ve Dr. ...'in müvekkili ... ...'un gebeliğini takip eden doktorlar olduğunu, birden çok doktorun gebelik takibi yapmasının hiçbir doktoru müteselsil sorumluluktan kurtaramayacağını, davalı ...Sigorta Şirketi'nin doktorların ZMMS poliçesini düzenlediğinin Sigorta Bilgi ve Gözetim Merkezinde yapılan sorgulamadan anlaşıldığını ve teminat limiti dahilinde doktorlara yüklenen maddi, manevi zarardan doğan sorumluluğu sigorta şirketinin üstlendiğini, sorumluluğun geriye dönük 10 yıl olduğunu, müvekkili ... ...'un gebeliği boyunca davalının sigortalısı doktorlar tarafından takip edildiğini, doktorların genel olarak tıbbi kötü uygulamaları sonucu down sendromunun gebelikte teşhis edilemediğini, ve küçük ...'un down sendromlu doğduğunu, doktorların müvekkilini yeterince aydınlatmadığını, ileri testleri önermediklerini, CVS ve amniosentez yapmadıklarını, sakat bir çocuğun doğumuna sebep olduklarını, müvekkili olan anne ve babayı derin üzüntü ve acı çekmeye mahkum ettiklerini, doktorların kötü tıbbi uygulaması sonucu çocuğun down sendromlu olduğunun doğumdan sonra
 anlaşıldığını, kendilerini bağlayıcı ve sınırlayıcı olmamakla birlikte küçük ...'nun iş görememezlik oranının %43 olarak tespit edildiğini, davalının sigortalısı olan doktorların tam kusuruna dayanılmadığını, müteselsilen talepte bulunduklarını, Asliye Ticaret Mahkemesinin bu davaya bakmakta görevli olduğunu iddia ederek müvekkili ... ... için 15.000 TL. maddi tazminat, 20.000 TL.manevi tazminat, müvekkili ... ... için 10.000 TL.manevi tazminat ve ... ... için 10.000 TL.manevi tazminata hükmedilmesi ve toplam 55.000 TL.tazminatın dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -167,12 +179,16 @@ Davacıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi ge
 
 ## İstanbul BAM 37. HD 2025/2015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154757000)
+
 K A R A R Büyükçekmece 4. Asliye Hukuk Mahkemesince, "...Dava dilekçesinin incelenmesinde; davanın Asliye Ticaret Mahkemesine hitaben açıldığı anlaşılmıştır. Büyükçekmece Adliyesi'nde Asliye Ticaret mahkemesi bulunmadığı gibi Asliye Ticaret mahkemesi sıfatıyla da mahkememizin davalara bakma sıfatı da kaldırılmış olduğu, Asliye Ticaret mahkemesi olarak Bakırköy Asliye Ticaret Mahkemeleri görevli ve yetkili olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 7. Asliye Ticaret Mahkemesi ise, "...her ne kadar Büyükçekmece 4.
 Asliye Hukuk Mahkemesi tarafından dava, davanın Ticaret Mahkemesi sıfatıyla açılmış olması sebebine dayanarak görevsizlik kararı vermiş ise de , dava dilekçesi anlatımı ile sabit olduğu üzere taraflar arasında ticari ilişkinin bulunmadığı, davacının yaptığı ödemenin sebepsiz zenginleşme hükümlerine göre davalıdan tahsiline yönelik eldeki davanın haksız fiile dayalı yapılan ödemenin genel hükümler çerçevesinde iadesi talep edilmekle uyuşmazlığın, yukarıdaki açıklamalar doğrultusunda ticari dava olarak nitelendirilemeyeceği..." gerekçesiyle görevsizlik yönünde karar vermiştir. ... tarafından açılan işbu dava, trafik kazasından kaynaklanan kalıcı maluliyet nedeniyle davalıya ödenen tazminatın, kalıcı maluliyetin olmadığı hususunun sonradan anlaşılması sebebiyle, bu kere istirdatı istemine ilişkindir. 5684 sayılı Sigortacılık Kanununun 14. maddesinde, sigortalının tespit edilememesi durumunda kişilere gelen bedensel zararların, ... tarafından zorunlu sorumluluk sigortaları için saptanan geçerli teminat miktarları üzerinden karşılanacağı düzenlenmiştir.
 2918 sayılı 93. maddesinde, zorunlu mali sorumluluk sigortası genel şartları, teminat tutarları ile tarife ve talimatları Hazine Müsteşarlığının bağlı bulunduğu Bakanlıkça tespit edilip, Resmi Gazetede yayımlanacağı ve Tarife Uygulama Esasları Hakkındaki Yönetmeliğin 3. maddesinde de, sigorta teminatlarının trafik sigortası kapsamında sağlanan maddi teminat ile tedavi gideri, sakatlanma ve ölüm teminatlarını kapsayacağı bildirilmiştir. Bunlara göre ...nın sorumluluğu, üstlendiği zorunlu mali mesuliyet sigortası kapsamında olduğu, bunun da, Sigortacılık Yasası ve TTK.'nun 1483/I. maddesinden kaynaklandığı ve aynı Yasanın 4. maddesine göre TTK'dan kaynaklanan uyuşmazlıkların ticari dava sayılacağı nazara alındığında davanın, Asliye Ticaret Mahkemesinde görülmesi gerekmektedir. (Yargıtay (Kapatılan) 17. Hukuk Dairesinin 03.04.2019 tarihli 2016/10560 Esas, 2019/4062 Karar sayılı kararı)(Yargıtay 4.
 Hukuk Dairesi 2021/17896 esas- 2021/4942 karar sayılı uyuşmazlığın giderilmesine dair kararı ise, ... tarafından üçüncü kişilere(zarar verene/işletene) açılan rücu davalarına ilişkin olup, ...nın sorumluluğuna dayalı açılan davalara -zarar görenin, ...na karşı açtığı veyahut güvence hesabının, zarar görene karşı açmış olduğu istirdat/menfi tespit davaları- ilişkin değildir.)
 
 ## İstanbul BAM 40. HD 2025/1977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187622400)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -192,6 +208,8 @@ Davacılar ... ... ve ... ... vekilinin yukarıda esas ve karar numarası yazıl
 
 ## İstanbul BAM 9. HD 2025/1973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183449800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -204,6 +222,8 @@ Hesabı'nın zarardan sorumlu olduğu davacı tarafça iddia edildiğine göre, 
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı ... Hesabı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2025/1963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187603400)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -225,6 +245,8 @@ Ankara Üniversitesi Tıp Fakültesi Adli Tıp Ana Bilim Dalı öğretim üyeler
 Davacı ... vekili ve davalı ... AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1'inci maddesi uyarınca ayrı ayrı esastan reddine …
 
 ## Ankara BAM 21. HD 2025/1955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191809300)
 
 Davalı vekili cevap dilekçesinde özetle; rent a car kasko poliçelerinin özel nitelikli olup teminat koşulları, muafiyetleri ve poliçe bedellerinin diğer kasko poliçelerinden farklılık gösterdiğini, poliçe içeriğinin taraflar yönünden bağlayıcı olduğunu, yapılan incelemede davacının hasarının 45.453,20 TL olduğunun anlaşıldığını, %25 onarım yeri klozu gereğince 9.363,25 TL muafiyet uygulandığını, sonucunda 29/07/2022 tarihinde 28.090,00 TL ödeme yapıldığını, ekspertiz ücretinin kabulüne olanak olmadığını, talep edilen faiz başlangıç tarihinin ve türünün de haksız olduğunu belirterek davanın reddini istemiştir.
 

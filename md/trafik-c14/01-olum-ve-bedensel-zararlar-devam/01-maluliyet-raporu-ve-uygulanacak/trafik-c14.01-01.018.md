@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738868500)
+
 HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Mahkemece ilk verilen hükmün istinaf edilmesi üzerine Dairemizin 13/03/2020 tarih, 2018/1283 Esas ve 2019/508 Karar sayılı kararı ile " ... uyuşmazlığın çözümünün adli yargının görevinde bulunduğu, davacı, motosiklette yolcu konumunda bulunduğuna göre kusur tespitinin yolcu olan davacı için sonuca etkili olmadığı, davalı idare harçtan muaf olup harçtan sorumlu tutulmaması gerektiği, ... meydana gelen trafik kazası sonucu yaralandığı iddia edilen davacının yaralanmasının mahiyeti, maluliyet oluşmuş ise geçici ya da kalıcı mı olduğu, kalıcı maluliyet oluşmuş ise maluliyet oranı ve iyileşme süresi konusunda davacının Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşlara muayenesi için sevki sağlanarak 29/10/2015 kaza tarihinde yürürlükte bulunan "Özürlülük Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik" hükümlerine göre bilirkişi rapor alınması ile tarafların mali ve sosyal durumları ile yukarıda
 açıklanan ilkeler birlikte değerlendirilerek somut olaya uygun miktarda manevi tazminata hükmedilmesi gerektiği ..." gerekçesiyle kararın kaldırılmasına karar verilmiştir. İlk Derece Mahkemesince; Dairemiz kararı doğrultusunda, Adli Tıp Kurumu Başkanlığından alınan 01/02/2021 tarihli, "Özürlülük Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik" hükümlerine göre bilirkişi raporu alınarak karar verilmiş olmasında isabetsizlik bulunmadığından davalı vekilinin bu hususa değinen istinaf itirazı yerinde görülmemiştir. Davalı vekilinin yargı yoluna, kusura ilişkin istinaf itirazı, Dairemizin önceki kararında değerlendirildiğinden yeniden inceleme konusu yapılmamıştır.
 
@@ -30,6 +32,8 @@ açıklanan ilkeler birlikte değerlendirilerek somut olaya uygun miktarda manev
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı Emniyet Genel Müdürlüğü vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739758500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -47,6 +51,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıd
 
 ## İstanbul BAM 9. HD 2022/316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734847800)
+
 Ağır Ceza Mahkemesi'nin 2012/288 Esas sayılı dosyasına sunulan 07.12.2012 tarihli Adli Tıp Kurumu Trafik İhtisas Dairesi'nin kusur tespitine ilişkin raporunda, otobüs şoförü ... ile müteveffa ...'in eşit oranda kusurlu oldukları tespit edildiğini, yargılama sonunda davalı ... hakkında mahkumiyet kararı verilmiş, yapılan temyiz incelemesi sonucunda Yargıtay 12. Ceza Dairesi'nin 2014/369 esas, 2014/24292 karar sayılı ilamıyla bozulmasına karar verilen dosyanın yerel mahkemeye gönderilmiş, 2015/29 esas numarası alan dosyada, davalı ... hakkında kusursuz olduğundan bahisle beraat kararı verilmiş olduğunu, istinafa konu dosyada yaptırılan kusur incelemesinde müvekkilinin oğlu ...'in asli kusurlu, otobüs şoförü davalı ...'un ise kusursuz oldukları yönünde rapor tanzim edilmiş olduğunu, kusur tespitine yönelik alınan raporlar arasında çelişki olduğunu belirterek istinaf yasa yoluna başvurmuştur.
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından; 28/03/2012 tarihinde müteveffa sürücü ...'in, sevk ve idaresinde bulunan ... plaka sayılı araç ile davalı sürücü ...' un sevk ve idaresinde bulunan ... plaka sayılı körüklü İETT otobüsünün çarpışması ile meydana gelen trafik kazasında ... plaka sayılı araç sürücüsü ...' in araç içinde sıkışarak vefat ettiği, vefat edenin desteğinden yoksun kaldığını iddia eden davacılar tarafından ... plakalı aracın sürücüsü, işleteni, ZMMS sigortacısı ve müteveffanın sürücüsü olduğu ...plaka sayılı aracın ZMMS sigortacısından destekten yoksun kalma tazminatı ve manevi tazminat talep edildiği anlaşılmaktadır. Mahkumiyete konu ilk kararın bozulması üzerine bozmaya uyularak verilen; Yargıtay 12. Ceza Dairesinin 04.10.2018 tarih, 2016/11389 Esas ve 2018/9182 Karar sayılı kararı ile onanan İstanbul Anadolu 8.
 
@@ -55,6 +61,8 @@ Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve ma
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735878600)
 
 İhtisas dairesi tarafından düzenlenen 22.06.2015 tarihli raporda, kişinin kendinde mevcut sol radius alt uçta dev hücreli kemik tümörünün (meydana gelen kazanın etkisiyle) patolojik kırığa neden olduğu, kişiye uygulanan artodez (sabitleme) uygulamasına kendinde mevcut dev hücreli tümörün neden olduğu, kişide trafik kazası nedeniyle meydana gelen arızanın maluliyet oluşturmadığı, iyileşme ( geçici iş göremezlik süresinin) 4 ay olduğu belirtilmiş olup, dosyada mübrez 23.01.2013 tarihli Ümraniye Eğitim ve Araştırma Hastanesi tarafından tanzim edilmiş sağlık raporu, İstanbul Eğitim ve Araştırma Hastanesi tarafından tanzim edilmiş 25.12.2015 tarihli sağlık kurulu raporu ve tüm dosya kapsamı değerlendirilerek ATK Genel Kurulu tarafından hazırlanan 25.05.2017 tarihli raporda; davacının kaza sonrası çekilen grafilerin incelenmesi sonucunda, kişinin kendinde mevcut sol radius alt uçta dev hücreli kemik tümörünün (meydana gelen kazanın etkisiyle) patolojik kırığa neden olduğu, tümör tespit edilmeyen kırıklarda normalde tablonun artodeze gitmesinin beklenmeyeceği, kişiye bilek atrodezi uygulanmasına kendinde mevcut dev hücreli tümörün neden olduğu, bu nedenlerle kişinin trafik kazasına bağlı
 yaralanmasının maluliyet oluşturmadığı, kişinin iyileşme süresinin kaza tarihinden itibaren 4 ay olduğu belirtilmekle, sağlık kurulu raporu ile ATK 3. İhtisas Dairesi raporu arasındaki mevcut çelişkinin giderilmiş olmasına, kaza tarihinde geçerli yönetmelik hükümlerine göre hazırlanan ATK Genel Kurulu raporunun yeterli, taraf ve yargı denetimine açık ve hükme esas alınmaya elverişli olmasına; aktüer raporunun yeterli olmasına; kaza tarihi, davacının yaralanması niteliği, kusur durumu, somut olayın özellikleri ve tarafların sosyal ve ekonomik durumları hep birlikte nazara alındığında yerel mahkemece davacı için hükmedilen manevi tazminatın az olmamasına göre; davacı vekilinin istinaf başvurusunun HMK 353/1.b.1 maddesi gereğince esastan reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
@@ -87,6 +95,8 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 9. HD 2022/283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734565300)
+
 Üst Kurulunundan aldırılan 22/02/2018 tarihli maluliyet raporunda davacının ameliyat olması durumunda durumunun iyileşebileceği ve maluliyet oranın değişebileceği, ameliyat olması durumunda ameliyattan 18 ay sonra gönderildiği takdirde maluliyet yönünden yeniden değerlendirilebileceği, davacının 11/10/2008 tarih ve 27021 sayılı Resmi Gazetede yayımlanan Çalışma Gücü ve Meslekte Kazanma Kaybı Oranı Tespit İşlemleri Yönetmeliğin hükümlerinden yararlanılarak ve meslek grup numarası bildirilmemekle Grup 1 kabul olunarak 3. Kurul tarafından uygulanmayan sol taraf indirimi yapıldığında E cetveline göre % 14,2 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme süresinin kaza tarihinden itibaren 3 aya kadar uzayabileceği bildirilmiştir.
 Mahkemece hükme esas alınan Adli Tıp İkinci Üst Kurulu'nun 22/02/2018 tarihli maluliyet raporunda ve Adli Tıp Kurumundan aldırılan 30/01/2017 tarihli maluliyet raporunda davacının tekrar kontrolü gerektiğine dair bir belirleme bulunmadığı, davacının ameliyat olması ihtimali halinde yeniden değerlendirme yapılabileceğinin belirtildiği, her iki raporda da davacının maluliyet oranının ve iyileşme süresinin net bir şekilde belirlendiği görülmekle maluliyetin oranının belirlenmediğine yönelik istinaf başvurusu yerinde değildir (Yargıtay 4. Hukuk Dairesi'nin 2021/2887 Esas 2021/2408 Karar sayılı kararı). KTK'nın 109/2.maddesine göre "Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrar.Dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uzun bir zaman aşımı süresi öngörmüş bulunursa, bu süre, maddi tazminat talepleri için de geçerlidir." hükmüne yer verilmiştir.
 Bu hükümde, ceza zamanaşımının uygulanması bakımından, sürücü ve diğer sorumlular arasında bir ayrım yapılmamış, kuralın bunların tümü için geçerli olduğu, hepsi için aynı zamanaşımı süresinin uygulanacağı öngörülmüştür. Ceza Kanunu'nda öngörülen daha uzun ceza zamanaşımı (uzamış zamanaşımı) süresi, olay tarihinden itibaren işlemeye başlar.
@@ -96,6 +106,8 @@ Bu hükümde, ceza zamanaşımının uygulanması bakımından, sürücü ve di�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735036200)
 
 İstanbul Bölge Adliye Mahkemesince verilen kaldırma kararından sonra yapılan yargılamada ATK Adli Tıp İkinci Üst Kurulundan temin edilen 04/06/2020 günlü raporda davacının geçici iş göremezlik süresinin 6 ay olduğu belirlendiği halde, iş göremezlik süresinin 7,5 ay olduğu varsayımıyla düzenlenen 12/12/2016 günlü aktuer raporun hükme esas alınmasının hatalı olduğu gibi, kaza nedeniyle SGK tarafından davacıya 3.435,63-TL geçici iş göremezlik ödemesi yapıldığı anlaşıldığına göre, bu ödemenin tamamının belirlenen geçici iş göremezlik tazminatından düşülmesi gerekirken yanılgılı değerlendirme neticesinde sadece 1/2 oranında düşülerek, davacı yararına fazla geçici iş göremezlik tazminatına hükmedilmiş olmasının usul ve yasaya aykırı olduğu, ayrıca hüküm altına alınan manevi tazminatlar bakımından vekil edeni sigorta şirketi aleyhine karar verilmediği halde, herhangi bir ayırım yapılmaksızın maddi ve manevi tazminat miktarları toplamı üzerinden belirlenen karar ve ilam harcından diğer davalı ile birlikte sorumluluğu yoluna gidilmiş olmasının isabetsiz bulunduğu bu nedenlerle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir.Dava; trafik kazası sonucunda meydana
 gelen cismani zarara dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve takdirinde bir isabetsizlik bulunmadığına, kaldırma gönderme kararı uyarınca işlem yapılarak karar verilmiş olmasına, dosyada mevcut SGK sigortalı hizmet dükümünden, davacının güvenlik görevlisi olarak çalışmakta olduğu, aldığı ücretin, asgari ücretin 1.709 katı bulunduğu, her ne kadar dosyada mevcut ATK Adli Tıp 3.
@@ -108,6 +120,8 @@ geçici iş göremezlik süresinin fiilen 7,5 ay olduğu ve geçici iş göremez
 HÜKÜM: Gerekçe uyarınca;1-Bakırköy 1. Asliye Ticaret Mahkemesi'nin 26/04/2021 gün ve 2017/977 E., 2021/505 K. sayılı kararına karşı davalı sigorta şirketi vekili tarafından yapılan istinaf itirazlarının yukarıda (2) ve (3) nolu bentlerde gösterilen nedenlerle KABULÜNE, öteki istinaf itirazlarının ise (1) sayılı bentte açıklanan nedenlerle REDDİNE, 2-İstinaf yasa yoluna başvuru sırasında davalı tarafından peşin olarak yatırıldığı anlaşılan 286,00-TL nispi istinaf karar ve ilam harcının talep halinde istinaf eden davalıya İADESİNE, 3-İstinaf eden davalı tarafından yapılan diğer giderlerin ise takdiren üzerlerinde bırakılmasına,4-İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine YER OLMADIĞINA,5-Bakırköy 1. Asliye Ticaret Mahkemesi'nin 26/04/2021 gün ve 2017/977 E. - 2021/505 K. sayılı kararının HMK.m.353/1-b/2 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739379000)
 
 Adli Tıp İhtisas Kurulu'n dan alınan raporda;
 "sürekli maluliyet tayinine mahal olmadığı" yönünde görüş bildirildiği, muayene ve tetkikler yapılmadan düzenlenmiş olan bu rapora itiraz etmeleri üzerine mahkeme tarafından itirazlarının değerlendirildiği, müvekkilinin fiziki muayenesi yapılarak ve dosyadaki itirazlar değerlendirilerek yeniden rapor alınması ara kararı oluşturulduğu, Adli Tıp ikinci Üst Kurulu'nca 12.07.2018 tarihli raporda da daha önceki rapor sonucuna uygun şekilde bir değerlendirme yapıldığı, mahkemenin ara kararına rağmen yine müvekkilinin fiziki muayenesi yapılmadan rapor düzenlendiği, Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesi'n den verilen Özürlü Sağlık Kurulu Raporunda müvekkilinin %13 oranında sürekli maluliyetinin var olduğunun tespit edildiği, bu raporla ATK'dan alınan rapor arasında açık bir çelişki mevcut olmasına rağmen bu çelişkinin giderilmeden ve bu rapor dikkate alınarak verilen kararın hatalı olduğu, müvekkilinin askeri personel olduğu ve bu nedenle de maluliyet tespitinde esas alınması gereken yönetmeliğin Türk Silahlı Kuvvetleri Sağlık Yeteneği Yönetmeliği olduğu ve buna göre rapor alınması gerekirken alınmamasının hatalı olduğu, mahkemece takdir olunan 10.000,00-TL manevi tazminat
@@ -132,6 +146,8 @@ oranında tali kusurlu bulunmuştur. Bu sebeple davalılar vekilinin müvekkili 
 
 ## Kayseri BAM 3. HD 2022/161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721856300)
+
 Davalı ... vekili cevap dilekçesinde özetle; anılan davanın zamanaşımı süresi geçtiğinden zamanaşımı itirazları doğrultusunda reddi gerektiğini, taraflar arasında devam eden Kayseri 2.
 
 …
@@ -147,6 +163,8 @@ Davalılar ... Belediye Başkanlığı ve ...'nın istinaf başvurularının 610
 
 ## Kayseri BAM 3. HD 2022/160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721880000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesince; davacılar ... ve ...’in maddi tazminat davalarının kabulü ile ... için 50.407,33 TL ve ... için 3.853,48 TL olmak üzere toplam 54.260,81-TL destekten yoksun kalma tazminatının, davalı
 
 ...
@@ -160,6 +178,8 @@ Bu hususa ilişkin istinaf talebi yerinde değildir.Davacıların ihtiyari dava 
 Asliye Ticaret Mahkemesi'nin 2018/899 Esas 2021/269 Karar sayılı kararının kaldırılarak yeniden esas hakkında karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 40. HD 2022/7 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721994000)
 
 Bununla birlikte Sosyal Güvenlik Kurumu, 6111 sayılı Kanun ile değiştirilen 2918 sayılı KTK'nin 98'inci maddesi kapsamında, tüm tedavi giderlerinden değil, yalnızca söz konusu madde kapsamında kalan tedavi giderlerinden sorumludur. Belgeye dayanmayan tedavi giderleri, 6111 sayılı Kanun kapsamında değildir. Belgeli olmayan tedavi giderlerinden SGK sorumlu olmayıp, ... ile araç işleteni ve sürücüsünün sorumluluğu devam etmektedir. Somut uyuşmazlık yukarıda açıklanan yasal düzenlemeler ışığında değerlendirildiğinde; ZMSS poliçesi bulunmayan ... plakalı otomobil sürücüsünün %100 kusuruyla neden olduğu kazada davalı ...'nın belgesiz tedavi gideri niteliğindeki geçici iş göremezlik tazminatı yönünden sorumluluğunun devam ettiğinin anlaşılması karşısında davalı vekilinin dilekçesinde ileri sürdüğü istinaf nedenleri yerinde görülmemiştir. Bir davada mahkemece öncelikle dava şartlarının inceleneceği ve bu konuda karar verileceği HMK'nin 138/1'inci maddesinde hükme bağlanmış; genel dava şartları aynı Kanunun 114/1'inci maddesinde tek tek sayılmış, bu maddenin 2'nci fıkrasında da diğer kanunlarda yer alan dava şartlarına ilişkin hükümlerin saklı olduğu belirtilmiştir.
 Öngörülen dava şartlarının bir bölümü nitelikleri gereği dava açıldıktan sonra giderilmesi olanağı bulunmayan; bir bölümü ise giderilebilecek nitelikteki dava şartlarıdır. HMK'nin 30'uncu maddesiyle yargılamanın makul süre içinde ve düzenli bir biçimde yürütülmesini, gereksiz gider yapılmamasını sağlamak bakımından "usul ekonomisi ilkesi" benimsenmiş, bu ilkeye uygunluğun sağlanması bakımından HMK'nin 115/2'nci maddesiyle dava şartı eksikliğinin giderilmesi olanaklıysa bunun tamamlanması için kesin süre verileceği belirtilmiştir. 2918 sayılı KTK'nin "Doğrudan Doğruya Talep ve Dava Hakkı" başlıklı 97'nci maddesinde “Zarar görenin, zorunlu mali sorumluluk sigortasında öngörülen sınırlar içinde dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerekir.

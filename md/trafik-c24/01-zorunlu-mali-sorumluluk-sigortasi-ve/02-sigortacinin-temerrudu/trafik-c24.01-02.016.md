@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651071400)
+
 Davacı vekili dava dilekçesi ile;
 03/06/2013 günü... sevk ve idaresindeki .... plakalı aracın müvekkiline çarpması sonucu, müvekkilin malul-sakat kaldığını, kazanın ... plakalı aracın sürücüsünün kusur ile meydana geldiğini, kazaya kusuru ile sebebiyet veren ....plakalı aracın, kaza tarihi itibariyle geçerli bir zorunlu mali mesuliyet sigorta poliçesi bulunmadığından oluşan zararın davalının sorumluluğunda olduğunu, müvekkilin kaza neticesinde vücudunun çeşitli yerlerinde ağır şekilde yaralandığını, tedavilere rağmen eski sağlığına kavuşamadığını, malul ve sakat kaldığını, davalıya yapılan başvuru neticesinde bir miktar ödeme yapıldığını ancak eksik ve yetersiz hesaplama yapıldığını, ödeme sonrasında müvekkilin kazaya bağlı maluliyetinin arttığını, maluliyet oranında bir artma olduğu takdirde bu durum yeni bir olgu olduğunu artan miktar için ayrı bir dava açılabileceğini, artan maluliyet farkı için ayrıca manevi tazminatta istenebileceğini, beden gücü kayıp oranındaki her artış ayrı bir maddi olgu olduğunu, önceki iş görmezlikten bağımsız olarak tazmininin gerektiğini belirterek fazlaya dair dava ve talep haklarının HMK 107/1-2 maddeleri uyarınca ilerde dava harcının artırarak dava değerini yükseltme haklı saklı
 kalmak kaydıyla şimdilik 500,00TL geçici iş görmezlik ve 3.000,00TL daimi iş görmezlik olmak üzere toplam 3.500,00TL malullük ve sakatlık tazminatının davalının temerrüt tarihinden itibaren işletilecek ticari ticari temerrüt faiz ve avans faizi ile birlikte tahsilini talep etmiştir.
@@ -42,6 +44,8 @@ Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkeme
 
 ## İstanbul BAM 9. HD 2020/701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582672000)
+
 Dava, iki taraflı trafik kazasından kaynaklanan manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -57,6 +61,8 @@ O halde, tazminatın miktarı onun amacına göre belirlenmelidir. Takdir edilec
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalılar ... Genel Müdürlüğü vekili ve ... Ürünleri San. Tic. Ltd. Şti. Vekilinin davacı ... lehine hükmedilen manevi tazminat miktarı dışındaki istinaf başvurusunun HMK'nın 353/1-b/1 maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 8. HD 2019/3374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522770800)
 
 Bu haliyle rapor bilimsel, denetime elverişli bulunmuş, davalının sorumlu olduğu kanaatine varıldığından ancak; borçlunun takip öncesi temerrüte düşürüldüğü hususu davacı tarafça ispat edilemediğinden işlemiş faiz bakımından davalının sorumlu olmadığı, bu sebeple davanın kısmen kabulüne karar verilmiş, aşağıdaki şekilde hüküm kurulmuştur." denilmek suretiyle,"1-Davanın Kısmen kabulü ile; davalının icra dosyasına yapmış olduğu itirazın iptaline, takibin 6.239,00 TL üzerinden devamına,Borçlunun takip öncesi temerrüte düşürüldüğü hususunu davacı tarafça ispat edilemediğinden işlemiş faizin 251,12 TL lik kısıma yapılan itirazın kabulüne,Asıl alacağa takip tarihinden itibaren yasal faiz uygulanmasına,2-Alacak likit olmadığından davalı aleyhine icra inkar tazminatı hükmedilmesine yer olmadığına," karar verilmiştir.Karara karşı, davalı vekili tarafından süresi içerisinde istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; yerel mahkemece, daha önce görülmüş olan 2016/438 esas -2016/936 karar sayılı dosyanın istinaf incelemesi sonucunda verilen kaldırma kararı ve duruşma günü kendilerine usulüne uygun şekilde tebliğ edilmeden, dosyanın bilirkişiye tevdi edilmesinin ve bu şekilde temin
 edilen raporun esas alınmasıyla da hüküm verilmiş olmasının usulsüz olduğu; ayrıca hükme esas alınan bilirkişi raporuna yaptıkları itirazlarında gözetilmediği, raporun kendi içinde çelişkili ve yetersiz olduğu, alacağın zaman aşımına uğradığı ve itirazın iptali davasının da süresinden sonra açıldığının göz ardı edildiği hususlarına yöneliktir.Dava, zorunlu mali sorumluluk sigorta poliçesi kapsamında, davacı sigortacı tarafından hak sahibi üçüncü kişiye ödenen tazminatın sigortalıdan rücuan tahsili amacıyla başlatılan icra takibine vaki itirazın iptali isteğine ilişkindir.İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;Dosya içerisindeki kayıt ve belgelere göre, talep konusunu oluşturan zararlandırıcı eylem 04/11/2011 tarihinde meydana gelmiş ve davacı sigorta şirketi tarafından üçüncü kişi hak sahibine 04/12/2012 tarihinde ödeme yapılmış ve bu ödemeye dayanılarak sigortalı aleyhine, 14/05/2013 tarihinde yasal zaman aşımı süresi içerisinde icra takibine geçildiği anlaşılmaktadır.6038 sayılı TBK'nun 154/2 ve mülga 818 sayılı Borçlar Kanununun 133/2 madde hükümlerine göre, icra takibi zaman aşımını

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/1152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918469600)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -36,6 +38,8 @@ Yukarıda sayılan tespitler dikkate alındığında Bilirkişi Ek Raporundaki �
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2023/457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915102500)
 
 Davalı sigorta şirketi vekili, yeni genel şartların uygulanması gerektiğini, davacının davalı şirkete başvurusu üzerine sigorta eksperi tarafından aracın tamirinin ekonomik olmadığı belirlenerek online olarak ihaleye çıkarıldığını, sovtaj olarak en yüksek 44.500,00-TL verildiğini, davacı aracın kendisinde kalmasını istediğinden anlaşma sağlanamadığını 60.500,00-TL piyasa değerinden 44.500,00-TL sovtaj değeri düşülerek davacının zararının 16.000,00-TL olduğunun tespit edildiğini, bu durumda aracın pert olmasının tamir edilmesinden daha ekonomik olduğunu, araç davacıya bırakılarak 16.000,00-TL zararının %75 kusur oranına tekabül eden 12.000,00-TL'sinin davacı tarafa 30/01/2019 tarihinde ödendiğini, ancak davacının ödemeyi aynı gün iade ettiğini, bu bakımdan alacaklının temerrüde düştüğünden faizi istenemeyeceğini belirterek davanın reddini savunmuştur.
 
@@ -55,6 +59,8 @@ Bu nedenlerle mahkemece üç kişilik makine mühendisinden oluşan bilirkişi k
 
 ## İstanbul BAM 40. HD 2023/21 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862069300)
+
 Somut uyuşmazlıkta kusuruyla kazaya neden olan davalı sürücü ... ile adı geçen davalıya ait otomobilin ZMSS poliçesini düzenleyen davalı ... Sigorta AŞ, davacıya ait araçta oluşan gerçek zarardan sorumludur. Bu itibarla davacıya ait aracın eş değer parçalarla onarımını kabul etmesinin kendisinden beklenemeyeceği gözetilerek; aracın orijinal parçalar kullanılarak ve işçilik gideriyle birlikte KDV dahil onarım bedelinin belirlenmesi; aracın modeli, onarımında kullanılan parçaların sayısı ve özelliklerine göre kazanacağı kıymetin onarım bedelinden mahsup edilerek gerçek zararın hesaplanması gerekmektedir.
 
 …
@@ -62,6 +68,8 @@ Somut uyuşmazlıkta kusuruyla kazaya neden olan davalı sürücü ... ile adı 
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı İETT Genel Müdürlüğü vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## Ankara BAM 26. HD 2022/1495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780707400)
 
 Davacı vekili dava dilekçesinde; 12.08.2018 günü, ... yönetimindeki, davalı şirkete sigortalı ... plakalı çekici ... plakalı yarı römorkun, davacıya ait ... plakalı araca çarparak hasar verdiğini, davalı tarafa ait aracın ... Bulvarı üzerinde nizami olarak seyretmekte olan davacı aracına çarparak olay yerini terk ettiğini, ... plakalı araç sürücüsünün asli ve tam kusurlu olduğunu, kaza nedeniyle davacı aracında ağır hasar meydana geldiğini, ekspertiz raporuna göre araçta 9.983,80 TL hasar belirlendiğini beyanla fazlaya ilişkin hakları saklı kalmak kaydı ile 100,00 TL hasar bedelinin temerrüt tarihinden işleyecek yasal faizi ile tahsilini talep etmiş; 09/10/2019 tarihli ıslah dilekçesi ile dava değerini 8.018,26 TL'ye çıkarmış, artırılan tutar için avans faizi istemiştir.
 
@@ -82,6 +90,8 @@ Davalı ... AŞ. vekilinin istinaf talebinin 6100 Sayılı HMK'nın 353/1-b-1 ma
 
 ## İstanbul BAM 8. HD 2022/842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784100400)
+
 31/08/2015 tarihinde davalı sigorta şirketine zorunlu mali mesuliyet sigorta poliçesiyle sigortalı, ... İnş. ve Temiz. San. Tic. Ltd.
 Şti.'e ait, davalı sürücü .... yönetimindeki.... plakalı aracın sol yan ön kısmı ile davacı adına kayıtlı sürücü ...yönetimindeki .... plakalı aracın sağ yan ön kısmının çarpması sonucu maddi hasarlı trafik kazası meydana geldiği, davacının aracında oluşan hasar bedelini kusurlu davalı sürücü, araç işleteni ve sigorta şirketinden ZMMS poliçesi kapsamında tahsili istemiyle bu davayı açtığı, anlaşılmıştır.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, yabancı ülkede ikamet eden davacıya ait yabancı plakalı bir araçta oluşan hasarın giderilmesi bakımından, davacının ikamet ettiği ülke koşullarına göre değerlendirme ve hesaplama yapılması ve buna göre tazminat miktarının tespit edilmiş olmasında da bir yanılgı mevcut olmamasına, orjinali ile değişen bir takım parçalar için bilirkişi raporunda 381,83-Euro kıymet kazanma tenzili, 163,79-Euro değişen parçaların hurda ve iade bedeli tenzili yapılmasında bir hata bulunmamasına, tenzil edilen rakamların makul olmasına, hasar gören davacının aracının kullanım amacının hususi olmasına göre ticari faiz uygulanmamasının doğru
 olmasına göre, davacı vekilinin bu yönlere ilişkin istinaf sebeplerinin esastan reddine karar verilmiştir. Ancak davacının ekspertiz ücreti ile ilgili olumlu veya olumsuz karar verilmemesi hatalı ise de; bu husus yeniden yargılama yapılmasını gerektirmediğinden, davacı vekilinin bu yöne ilişkin istinaf başvurusunun kabulü ile HMK'nın 353/1/b/2.maddesi gereğince kararın kaldırılması suretiyle yeniden hüküm kurulması gerektiği sonuç ve kanaatine varılmıştır.
@@ -92,6 +102,8 @@ olmasına göre, davacı vekilinin bu yönlere ilişkin istinaf sebeplerinin esa
 
 ## İstanbul BAM 8. HD 2022/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767989700)
+
 04/07/2017 tarihinde İstanbul İli, Bahçelievler İlçesi,... Sokakta park halinde olan dava dışı ...Tic. Ltd. Şti'ne ait ... plakalı aracın sağ yan arka kısmına, sürücü ... yönetiminde seyir halinde olan ve davalı şirkete sigortalı ... plakalı aracın sağ ön köşe kısmı ile çarpması neticesinde hasar oluştuğu, ... plakalı araç işletenin alacağını davacıya temlik ettiği, temlik edenin araçta oluşan değer kaybı, hasar bedelini kusurlu olduğunu iddia ettiği aracın sigortacısı ile malik ve işleteninden tahsili için bu davayı açtığı anlaşılmıştır. Dosya içindeki bilgi ve belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle; dosya kapsamındaki fotoğraflar, fatura, dekont, kaza tespit tutanağı vs hep birlikte değerlendirildiğinde; kazanın meydana gelmesinde davalının, kazanın oluş şekli itibariyle asli ve tam kusurlu olduğunun anlaşılmasına; davacı vekilinin ıslah dilekçesi ile 1.627,50-TL değer kaybı istemi dikkate alındığında bu miktara hükmedilmesinde bir hata bulunmamasına, orjinali ile değişen bir takım parçalar için bilirkişi raporunda;
 772,24-TL kıymet kazanma tenzili, 778,22-TL değişen parçaların hurda ve iade bedeli tenzili yapılmasında bir hata bulunmamasına, tenzil edilen rakamların makul olmasına, rapor ve ek raporun taraf ve yargı denetimine açık ve yeterli olmakla yerel mahkemece hükme esas alınmasında bir isabetsizlik bulunmamasına göre; davacı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1. maddesi gereğince esastan reddine karar verilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
@@ -99,12 +111,16 @@ HÜKÜM/ Gerekçe uyarınca; 1/İstanbul 15. Asliye Ticaret Mahkemesi'nin 21/05/
 
 ## İstanbul BAM 40. HD 2021/1700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713226100)
+
 Davacının soyut iddiası doğrultusunda araç mahrumiyet zararının hesaplanması mümkün değildir. Hasara ilişkin bilirkişi raporunun HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, raporun hüküm kurmaya elverişli olduğu, tamirat işlemini Almanya'da yetkili serviste yaptırmak zorunda kaldığını ifade eden davacı tarafça da, ibraz etmiş olduğu ekspertiz raporunu destekler nitelikte olacak şekilde Almanya'da yapılan onarım işlemine ilişkin tamirat faturası vs. bir belge sunulmadığı, giderek yapılan hesaplamanın doğru olmadığı yönünde mahkemede kanaat uyandıracak nitelikte bir itiraz sunulmadığı karşısında bu yöne ilişkin istinaf iddiaları yerinde görülmemiştir.
 Almanya'da yaşayan davacının Almanya ülkesi şartları gereğince zararın giderilmesini talep ettiği, bilirkişi raporunda Almanya'da bulunan belli bir yaş üzerindeki araçların, piyasası düşük araçlar olduğu, sözü geçen ülke şartlarına göre 8 yaşındaki bir araçta değer kaybı değil, kıymet kazanma durumu oluştuğu yönünde mütalaada bulunulduğu, davacı tarafından da bilirkişi raporundaki değerlendirmenin doğru olmadığı yönünde mahkemede kanaat uyandıracak yeterlilikte itirazda bulunulmadığı karşısında değer kaybı yönünden verilen kararda da isabetsizlik olmadığı, bu yöne ilişkin davacı vekilinin istinaf başvurusunun yerinde bulunmadığı anlaşılmaktadır.
 
 KARAR: Yukarıda açıklanan gerekçe ile; 1-Davalı sigorta şirketi vekilinin istinaf başvurusunun usulden reddine, 2-Davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 20. HD 2021/1022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692039300)
 
 Davacı vekili dava dilekçesinde özetle, davacı şirket adına kayıtlı ...'ın sevk ve idaresindeki ... plakalı araç ile davalı sigorta şirketi nezdinde KTK ZMM sigortası ile sigortalı ... plakalı aracın 21/04/2017 tarihinde çarpışmalarıyla meydana gelen trafik kazasında davacının aracının hasarlandığını, davalı sigorta şirketine başvurulmasına rağmen hasar bedelinin ve değer kaybının ödenmediğini, İzmir 1.
 
@@ -121,6 +137,8 @@ Davalı taraf, davaya konu trafik kazası sonucu, davacı aracında meydana gele
 İzmir 3. Asliye Ticaret Mahkemesinin 11/09/2018 tarihli, 2017/600 Esas ve 2018/841 Karar sayılı kararına karşı davalı vekilinin istinaf başvuru sebeplerinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664223700)
 
 Dava, yaralamalı trafik kazası nedeniyle tedavi ve iyileştirme masrafları istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

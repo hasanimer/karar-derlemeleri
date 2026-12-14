@@ -39,6 +39,8 @@ Davalı ... vekili ile davalı ... Sigorta A.ş. vekilinin istinaf başvuruları
 
 ## İzmir BAM 11. HD 2021/1599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712174700)
+
 Davalı ... davaya cevap vermemiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
@@ -85,6 +87,8 @@ Davalı ... Hesabı vekilinin istinaf başvurusunun KABULÜ ile Ankara 13. Asliy
 
 ## İzmir BAM 20. HD 2021/1489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718718700)
+
 Davalı .... vekili cevap dilekçesinde özetle; müvekkili adına kayıtlı aracın böyle bir kazaya karışmadığını, imzalı olmayan ve tek taraflı olarak düzenlenen kaza tutanağının davaya delil olarak kabulünün mümkün olmadığını, ayrıca davacının fotoğraf çekmediğini, polis çağırmadığını, ekspertiz raporu, kamera kaydı ve delil tespiti olmadığından hasarın iddia edilen kaza nedeniyle oluştuğunun sabit olmadığını, kazadan sonra sigorta şirketine de başvurulmadığını, faturada belirtilen hasar bedelinin gerçek hasar miktarını yansıtmadığını belirterek, davanın reddine karar verilmesini istemiştir.
 
 …
@@ -105,6 +109,8 @@ Davaya konu trafik kazasının davalılardan .... 'a ait, .... 'ın sevk ve idar
 
 ## Kayseri BAM 3. HD 2021/1411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694717500)
+
 İlk Derece Mahkemesi Kararının Özeti: İlk derece mahkemesince yapılan yargılama sonunda; Maddi tazminat davasının kısmen kabulü kısmen reddi ile, 200,00 TL tazminat bedelinin davalılardan tahsili ile davacıya verilmesine, fazlaya ilişkin talebin reddine, manevi tazminat davasının kısmen kabulü kısmen reddi ile, 1.000 TL tazminat bedelinin davalılar ..., Kayseri Büyükşehir Belediyesi ve ...'tan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine, davalı ... Sigorta Şirketi hakkında açılan manevi tazminat davasının reddine dair karar verildiği anlaşılmıştır.
 
 …
@@ -113,6 +119,8 @@ Mahkemece alınan 03.01.2020 tarihli kusur raporu ve tüm dosya kapsamına göre
 Davalı tarafça istinaf dilekçesinde, kusur raporu ve oranına itiraz edilmesine rağmen ceza yargılamasında alınan kusur raporuyla ve hukuk mahkemesi dosya kapsamıyla tam uyumlu şekilde hazırlanmış hukuk mahkemesince alınan kusur raporunun yeterli ve denetime elverişli olduğu anlaşıldığından davalının kusur raporu ve oranına ilişkin istinaf itirazlarının yerinde olmadığı ve reddedilmesi gerektiği sonuç ve kanaatine varılmıştır.Ceza dosyası arasındaki Erciyes Üniversitesi Adli Tıp Anabilim Dalı Başkanlığı'nın ... tarihli adli raporuna göre trafik kazası nedeniyle davacıda burun kemiğinde çökme kırığı meydana geldiği, bu yaralanmanın basit tıbbi müdahale ile giderilemeyeceği, kırığın hayat fonksiyonlarına etkisinin orta (2) derecede olduğu anlaşılmaktadır.Hükme esas alınan ... havale tarihli doktor bilirkişi raporunda, davacının olay nedeniyle yaralanması bakımından SGK tarafından karşılanmayan ve kazayla illiyet bağı kurulabilen tedavi masrafı 200,00 TL olarak tespit edilmiştir.
 
 ## İzmir BAM 11. HD 2021/1408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702802300)
 
 Davalı ... vekili, yetkili mahkemenin İstanbul Anadolu Asliye Ticaret Mahkemesi olduğunu, Bölge müdürlüğünün şube olarak kabul edilmesinin mümkün olmadığını, yerleşik Yargıtay içtihatları gereği manevi tazminatın zenginleşme aracı olarak kullanılmaması gerektiğini, davacı tarafça talep edilen manevi tazminat tutarlarının fahiş olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -129,6 +137,8 @@ Somut uyuşmazlıkta, davalı sürücü ...'nin sevk ve idaresinde olduğu araç
 Davacılar vekili ile Davalılar ... ve ... vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2021/1405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/718694400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili .... 'in 16/01/2013 günü saat 16:00 sulari asına ait .... plakalı .... model .... Marka motosiklet ile Hürriyet Caddesinde, İzmir istikametinden Bergama istikametine doğru sol şeritle seyir halinde iken, Kültür Mahallesi BP benzin istasyonunun bulunduğu kavşakta sağ şeritte bulunan davalı .... 'un sevk ve idaresindeki .... plakalı .... model ....
 
@@ -150,6 +160,8 @@ Dosyada mevcut makine mühendisi tarafından düzenlenen 01/03/2017 tarihli kusu
 3-6100 sayılı HMK'nın 353-(1)-a)-6) maddesi gereğince; Karşıyaka Asliye Ticaret Mahkemesi'nin 23/11/2018 tarihli, 2015/158 Esas ve 2018/532 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2021/1395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695949500)
 
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE Dava, 6098 sayılı Türk Borçlar Kanunu’nun 53. maddesi gereği cenaze ve defin giderleri, desteğin vefatı sebebiyle idari personele yapılması gereken ödemeler ile destekten yoksun kalma tazminatından oluşan maddi tazminat ve 6098 sayılı Türk Borçlar Kanunu’nun 56/2. maddesi gereği manevi tazminat istemine ilişkindir.İstinaf incelemesi HMK 355. maddesi gereğince ileri sürülen istinaf sebepleri ve kamu düzeni ile sınırlı olarak yapılmıştır.Duruşma açılmasını gerektiren sebepler bulunmadığından HMK'nın 353 ve 355 maddeleri gereğince inceleme ve müzakereler dosya üzerinden yürütülmüştür.Dosya içerisindeki bilgi ve belgeler esas alındığında; 18/01/2017 tarihinde davalı ... AŞ’ye sigortalı, sürücüsü davalı ... ve işleteni davalı ... Nakliye ve Tic. Ltd. Şti. olan ... plaka sayılı otobüsün, davacıların desteği ...’ın sürücüsü ve maliki olduğu ... plaka sayılı kamyona arkadan çarpması neticesinde ölümlü ve maddi hasarlı trafik kazasının meydana gelmiş olduğu, trafik kazası neticesinde kamyon sürücüsü olan davacıların desteği ...’ın vefat etmiş olduğu, trafik kazası nedeniyle ... plaka sayılı araç sürücüsü ... hakkında...
 (KONYA) Ağır Ceza Mahkemesi’nin 2018/42 Esas 2018/384 Karar sayılı dosyasıyla ceza davası açılmış, yargılama neticesinde davalı ...’ın 5 yıl hapis cezasıyla cezalandırılmasına karar verilmiş ve kararın istinaf kanun yolundan geçerek 22/02/2019 tarihinde kesinleşmiş olduğu; ceza dosyasında soruşturma sırasında alınan kusur raporu ile Ankara ATK'dan aldırılmış olan kusur raporunda trafik kazasının meydana gelmesinde otobüs sürücüsü davalı ...’ın asli kusurlu, davacıların desteği kamyon sürücüsü ...’ın ise herhangi bir kusurunun olmadığının rapor edilmiş olduğu, eldeki davada herhangi bir kusur raporunun alınmadığı, ceza mahkemesince alınan raporla yetinildiği ve ceza mahkemesince alınmış olan kusur raporunun hükme esas alınmış olduğu; aktüerya bilirkişisi Av. ... tarafından, Anayasa Mahkemesi’nin 09/10/2020 tarihli Resme Gazetede yayımlanan 17/07/2020 tarih 2019/40 Esas ve 2020/40 Karar sayılı iptal kararı dikkate alınarak PMF 1931 yaşam tablosu ve %10 artırım ve iskonto yöntemi uygulanmak suretiyle davacıların destekten yoksun kalma tazminatının hesaplanmış olduğu, yapılan hesaplamada davacıların desteğinin gelirinin asgari ücretin üzerinde desteğin işletme müdürü sayılmak
@@ -178,6 +190,8 @@ Bu durumda Trafik kaza tespit tutanağı, ceza soruşturması bilirkişi raporu 
 
 ## İstanbul BAM 9. HD 2021/1293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670391600)
+
 Dava, ölümlü trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -188,6 +202,8 @@ Somut olayda, yukarıda belirtilen ve davalının sanık olarak yargılandığı
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670254600)
 
 Dava, yaralamalı trafik kazası nedeni ile tedavi gideri, maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -202,6 +218,8 @@ Her ne kadar davalı ... vekili, uzun süreli araç kiralama sözleşmesi yapıl
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekili ile davalı ... Vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2021/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686695900)
 
 Bir başka deyişle, uzun süreli kiralama sayılması için aranılan ve yukarıda belirtilen unsurlar, somut uyuşmazlıkta gerçekleşmediğinden, davalının işletenlik sıfatı devam etmektedir. Bu nedenle davalı vekilinin bu yöne ilişkin dava ve itirazı yerinde değildir. Davalı vekilinin ikinci itirazı ise, kusur oranına ilişkindir. Mahkemece karara dayanak yapılan 25/12/2017 tarihli bilirkişi kurulu raporunda; kazanın meydana gelmesinde ... plakalı araç sürücüsünün %100 oranında tam kusurlu, ... plakalı araç sürücüsü olan davacının kusursuz olduğu mütala edilmiştir. Bilirkişi kurulu raporunun yapılan incelemesinde, raporun, HMK'nın 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, başta trafik kazası tespit tutanağı olmak üzere dosyadaki bilgi ve belgelere uygun, denetim ve hüküm kurmaya elverişli olduğu kanısına varıldığından, davalı vekilinin bu yöne ilişkin iddia ve itirazları da yerinde görülmemiştir.
 

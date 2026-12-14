@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/2015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185032100)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı sürücü ... ...'un sevk ve idaresindeki ... plaka sayılı araç ile vekil edeni yönetimindeki ... plaka sayılı motosikletin çarpışması neticesinde meydana gelen 16/03/2018 günlü trafik kazasında müvekkilinin ağır bir biçimde yaralandığını, kazanın oluşumunda ZMM Sigorta Poliçesi bulunmayan ... plaka sayılı dava dışı araç sürücüsünün kusuru bulunduğunu ve vekil edeninin kaza neticesinde uğradığı bedensel zararın tazmini için davalı kuruma başvuruda bulunulmuş olmakla birlikte sonuç alınamadığını belirterek, fazlaya ilişkin haklar saklı kalmak kaydıyla (-belirsiz alacak) 100,00-TL sürekli iş göremezlik tazminatının temerrüt tarihinden işletilecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş;
 02/03/2021 günlü bedel arttırım dilekçesi ile sürekli iş göremezlik tazminatına ilişkin istek miktarını 79.567,36-TL'ye, 20/09/2021 günlü ıslah dilekçesi ile de sürekli iş göremezlik tazminatına yönelik talebini 92.457,62-TL'ye arttırdıklarını açıklamıştır.Davalı vekili ise davanın reddine karar verilmesini savunmuştur.Mahkemece iddia, savunma, toplanan deliller, bilirkişi raporları ve tüm dosya kapsamı değerlendirilerek; talep konusu kazanın oluşumunda, dava dışı sigortasız araç sürücüsü ... ...'un %100 oranında tam kusurlu olduğu, davacı sürücünün ise kusursuz bulunduğunun ATK Trafik İhtisas Dairesi'nden temin edilen 27/09/2019 günlü raporla tespit edildiği, ayrıca davacının 16/03/2018 tarihinde geçirmiş olduğu trafik kazasın bağlı yaralanması nedeniyle "Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" hükümleri uyarınca %6 oranında engelli hale geldiği ve yaralanmasına bağlı iyileşme süresinin de 9 aya kadar uzayabileceğinin ATK 2.
 
@@ -33,6 +35,8 @@ yönünde görüş bildiren kusur raporunun hatalı olduğu, ayrıca davacının
 1/İstanbul 13. Asliye Ticaret Mahkemesi'nin 01/12/2021 gün, 2018/703 Esas - 2021/870 Karar sayılı kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2025/1963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187603400)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -56,6 +60,8 @@ Davacı ... vekili ve davalı ... AŞ vekilinin yukarıda esas ve karar numaras�
 
 ## İstanbul BAM 9. HD 2025/1955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183450300)
+
 Davacı vekili dava dilekçesinde özetle; 04/03/2021 tarihinde sürücü ...’ın sevk ve idaresindeki ... plakalı araç ile şerit ihlali yaparak karşı istikamette seyir halinde olan ...’ın sevk ve idaresindeki ...plakalı araçla çarpışması sonucunda çift taraflı, yaralanmalı trafik kazası meydana geldiği, davacının ...plakalı araçta yolcu olarak bulunduğunu, kazaya asli ve tam kusurla sebebiyet veren sürücünün aracının ZMMS kapsamında sigortası olmadığı için ...
 
 …
@@ -77,6 +83,8 @@ A- Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar n
 
 ## İstanbul BAM 9. HD 2025/1938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183451100)
+
 Davacı vekili dava dilekçesinde özetle; 02/08/2008 tarihinde Sakarya ili Hendek İlçesinde meydana gelen trafik kazasında müvekkillerinin murisi...'ın vefat ettiğini, geriye eşi ... ile kızı Kızı ..., babası ... ve annesi ...'ın kaldığını, trafik kazası tespit tutanağına göre işbu kazaya ... plakalı araç sürücüsü davalı ... nün 2/8 tali kusur, ...plakalı araç sürücüsü ...'ün ise 6/8 asli kusuru ile sebebiyet verdiklerini, trafik tespit, hastane acil servis, savcılık iddianamesi ve tanık beyanlarına göre ... sürücü olduğunu ancak Hendek AsCM'nin 2008/263 E.- 2011/129 K. sayılı dosyasında yalan tanık beyanları ile müvekkillerinin murisinin araç sürücüsü olarak gösterilerek ...'ün beraatine karar verildiğini, müvekkillerinin murisinin sürücü belgesi olmadığını, araç kullanmayı bilmediğini, kaza sonrası müvekkili ...'in ... Sigorta A.Ş.'den 15.300-TL maddi tazminat aldığını ayrıca davalı ...
 
 …
@@ -94,6 +102,8 @@ Davalılar... ..., ... ... Taş. Tar. Ürün. San. Tic. Ltd. Şti., ... Hesabı 
 
 ## İstanbul BAM 8. HD 2025/1924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182884400)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirket nezdinde ZMM sigortalı bulunan ... plakalı aracın, yaya konumunda bulunan müvekkiline çarpması neticesinde meydana gelen 26/08/2016 günlü trafik kazasında, davacının ağır bir biçimde yaralanarak yatağa bağımlı hale geldiğini, günlük ihtiyaçlarını dahi bakıcı vasıtasıyla karşılayabildiğini ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla (-belirsiz alacak) 5.000,00-TL'si maluliyet tazminatına, 5.000,00-TL'si de bakım ücretine karşılık olmak üzere toplam 10.000,00-TL maddi tazminatın kaza tarihinden işletilecek yasal faiziyle birlikte davalı sigorta şirketinden tahsiline karar verilmesini istemiş;
 29/09/2021 günlü bedel arttırım dilekçesi ile de vekil edeninin talep edebileceği maddi tazminatların 06/09/2021 günlü aktüer bilirkişi ek raporuyla tespit edildiğini belirterek, 14.792,80-TL'si geçici iş göremezlik, 292.871,58-TL'si de kalıcı iş göremezlik tazminatına ilişkin olmak kaydıyla maluliyet tazminatına ilişkin istek miktarını 307.666,38-TL'ye, bakıcı giderine ilişkin istek miktarını da 14.792,80-TL'ye çıkarttıklarını açıklamıştır.Davalı sigorta şirketi vekili ise cevap dilekçesinde özetle; davanın reddine karar verilmesini savunmuştur.Mahkemece iddia, savunma, toplanan deliller, bilirkişi raporları ve tüm dosya kapsamı değerlendirilerek; davacının yaralanmasıyla sonuçlanan 26/08/2016 günlü trafik kazasının oluşumunda, davalı sigorta şirketi nezdinde ZMM sigortalı bulunan ... plakalı araç sürücüsü dava dışı ...'in %90 oranında, davacı yayanın ise %10 oranında kusurlu olduğunun 09/12/2019 tarihli kusur bilirkişi raporuyla belirlendiğini, ayrıca davacının geçirmiş olduğu kaza nedeniyle, kaza tarihinde yürürlükte bulunan yönetmelik hükümleri uyarınca %48 oranında engelli hale geldiği, iyileşme süresinin de 12 aya kadar uzayabileceği ve iyileşme süresi içerisinde de bakıcı
 ihtiyacı içerisinde olduğunun 19 Mayıs Üniversitesi Sağlık Uygulama ve Araştırma Hastanesi'nden temin edilen raporla tespit edildiği, bu durumda 06/09/2021 tarihli aktüer bilirkişi raporu doğrultusunda davacı taleplerinin kabulüne karar verilmesi gerektiği şeklindeki özet gerekçeyle;
@@ -106,6 +116,8 @@ bunlardan ayrı davacıya atfedilen kusur oranının sadece %10 olduğunun kabul
 1/Davalı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 11/11/2021 tarih ve 2018/533 Esas - 2021/843 Karar sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185034000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, 02/05/2015 tarihinde kullanımındaki ... plaka sayılı motosiklet ile yolun sağ tarafında normal biçimde seyir halinde iken sürücüsü ve plakası tespit edilemeyen beyaz renkli hafif ticari bir aracın, hatalı araç sevki nedeniyle meydana gelen trafik kazasında ağır biçimde yaralanarak maluliyete uğradığını, söz konusu kazanın oluşumunda sürücüsü ve plakası tespit edilemeyen aracın kusurlu olması nedeniyle oluşan bedensel zararların giderilmesi amacıyla davalı ... Hesabı'na başvuruda bulunulmuş ise de sonuç alınamadığını ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla (-belirsiz alacak) 4.700,00-TL'si sürekli iş göremezlik tazminatı, 300,00-TL'si de tedavi süresince yapılmak zorunda kalınan yol giderine karşılık olmak üzerine toplam 5.000,00-TL maddi tazminatın, kaza tarihinden işletilecek avans faiziyle birlikte davalı ...
 
@@ -137,6 +149,8 @@ Ayrıca; Karayolları Trafik Kanunu'nu 36.maddesi ile bu kanuna bağlı yönetme
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve özellikle Karayolları Trafik Kanunu'nu 36.maddesi ile bu kanuna bağlı yönetmelikte motorlu araçların, sürücü belgesi olmayan kişiler tarafından karayolunda sürülmesinin yasaklanmış olmasına; davaya konu olayda, yeterli sürücü belgesine sahip olmayan kimse tarafından kullanılırken ve kanunda geçerli sebepler bulunmaksızın sonrasında olay yerinin terk edilmesi sonucunda riziko meydana geldiğine göre, KTK'nun 95 ve Poliçe Genel Şartlarının 4. maddesi uyarınca sigortacının rücu edebileceği tazminat tutarının, sürücünün kusur oranı ve zarar görenlerin gerçek zararı kadar olabileceği dikkate alınıp, belirtilen sebeplerle meydana gelen zararların teminat dışı olduğunun anılan düzenlemelerde belirtilmesine; ayrıca gerçek zararın da sigortanın yaptığı ödeme kapsamında olduğunun bakımından da alınan maluliyet ve ödemenin dayanağı hesap rapor tarihlerine göre belirlenen aktüer raporları ile de tespit edilmiş olmasına göre bu hususlara yönelik davalının istinaf itirazları yerinde görülmemiştir.
 
 ## İstanbul BAM 9. HD 2025/1771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179552500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

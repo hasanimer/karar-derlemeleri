@@ -39,6 +39,8 @@ Davalılar, davacının yaralanmasıyla sonuçlanan kazaya karışan araçların
 
 ## İzmir BAM 11. HD 2021/1590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712123600)
+
 Dava, trafik kazası sonucu davacının uğradığı geçici ve kalıcı iş göremezlik tazminatının yolcu olarak bulunduğu motosikletin zorunlu mali mesuliyet sigortacısından tahsili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle geçici işgörememezlik tazminatı talebinin reddine, sürekli iş görememezlik tazminatı talebinin kısmen kabulüne karar verilmiştir.
 
 …
@@ -69,6 +71,8 @@ Davalı ... A.Ş. vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b
 
 ## İstanbul BAM 9. HD 2021/1453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687102400)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -82,6 +86,8 @@ HMK'nın 353/1-b/2. maddesi gereğince, davalı ... vekilinin istinaf başvurusu
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı ... vekilinin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Kayseri BAM 3. HD 2021/1228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685893800)
 
 Davalı vekili, cevap dilekçesinde özetle;
 Davanın yetkisiz mahkemede açıldığını, yetkili mahkemenin İstanbul Asliye Hukuk Mahkemeleri olduğunu, dava konusu talebin zaman aşımına uğradığını, dava öncesi yazılı başvuru şartının yerine getirilmediğini, davacılar tarafından alınmış ödemelere ve açılmış tüm dava bilgilerinin bildirilmesi gerektiğini, kazaya sebebiyet verdiği bildirilen olay tarihini kapsayan mecburi mali mesuliyet sigorta poliçesi bulunup bulunmadığının araştırılması gerektiğini, dava dilekçesinde belirtilen kazadaki kusur durumunun ve kusurlu hareket ile meydana geldiği iddia edilen zarar arasındaki illiyet bağının tespit edilmesi gerektiğini, davacının kusuru veya müterafik kusuru hususlarında tespit yapılması gerektiğini, yeni yasa kapsamında müvekkili kurumun sorumluluğunun sona ermesi nedeniyle davanın reddi gerektiğini, tedavi vs. diğer giderlerin belge asılları ile ispat edilmesi gerektiğini, tedavi giderlerinin tespitinde Sağlık Bakanlığı fiyat tarifesinin esas alınması gerektiğini, bunu aşan taleplerin her halükarda reddedilmesi gerektiğini, geçici iş göremezlik zararlarının teminat kapsamı dışında olduğunu, davacıya bu kaza sonucu SGK tarafından ödeme yapılıp yapılmadığının tespit edilmesi
@@ -103,6 +109,8 @@ Bu durum istinaf incelemesi sırasında duruşma yapılmadan karar verilebilecek
 
 ## İstanbul BAM 8. HD 2021/955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660809400)
+
 Dava, trafik kazası sonucunda meydana gelen bedensel zarara dayanılarak açılmış maddi tazminat isteğine ilişkindir.
 
 …
@@ -121,6 +129,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlık
 
 ## İstanbul BAM 8. HD 2021/350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632900600)
+
 Sulh ceza mahkemesinde görülerek sonuçlandırılan 2011/21 E., 2012/1068 sayılı ceza yargılamasına ilişkin dava dosyası ile tüm dosya kapsamı gözetilerek; davacının yaralanması ile sonuçlanan trafik kazasının oluşumunda davalı araç sürücüsünün kusurlu olduğu, yolcu konumunda bulunan davacının ise herhangi bir kusurunun bulunmadığı, kaza sonucunda davacının yaralanmasına bağlı beden gücü kayıp oranının %47 olduğu benimsenen aktüer bilirkişi raporuna göre; davacının uğradığı sürekli iş göremezlik dönem zararının 96.073,34-TL bulunduğu, ancak sigortalı araçta yolcu olarak bulunan davacının hatır taşındığının anlaşıldığı, bu nedenle belirlenen tazminattan %20 oranında hatır taşıması indirimi yapılması gerektiği gerekçesiyle;"1-Davanın KISMEN KABULÜ ile,76.858,67-TL tazminat alacağının dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya ödenmesine, fazlaya ilişkin talebin reddine, " karar verilmiştir.Karara karşı davacı vekili ve davalı ... vekili tarafından istinaf yasa yoluna başvurulmuştur.Davalı vekilinin istinaf nedenleri; hükme esas alınan maluliyete ilişkin raporun yetersiz olduğu, zira raporda davacıda var olduğu belirtilen mluliyetin kaza ile
 illiyetinin usulüne uygun olarak belirlenmediği ve rapora karşı yapmış oldukları itirazlarının gözetilmediği hususlarına ilişkindir.Davacı vekilinin istinaf nedenleri ise; soruşturma evraklarına göre vekil edeninin içinde bulunduğu aracın düğüne gidilmek üzere tutulmuş bir araç olduğunun, tüm yolcuların ortak beyanları ile anlaşıldığı halde hatır taşıması indirimi yapılarak karar verilmesinin hatalı olduğu, kabule göre de reddedilen tazminat miktarının takdiri indirime ilişkin olması nedeniyle, davalı taraf yararına vekalet ücreti takdir edilmesinin de usul ve yasaya aykırı bulunduğuna yöneliktir.Dava, trafik kazasından kaynaklanan bedensel zarara dayanılarak açılmış, sürekli iş göremezlik tazminatının tahsili isteğine ilişkindir.İstinaf edenlerin sıfatına, istinafların kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda;
 
@@ -134,6 +144,8 @@ HÜKÜM: Gerekçe uyarınca;1-İstanbul 10. Asliye Ticaret Mahkemesi'nin 30/12/2
 
 ## İzmir BAM 11. HD 2021/293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635311000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davacının yolcusu olduğu araç sürücüsünün % 100 kusuruyla gerçekleşen kazada yaralanan davacıda, Ege Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı'ndan alınan raporda % 12.3 oranında malul kaldığının tespit edildiği, hesap raporunda kusur ve maluliyet oranına göre, davacının sürekli iş görmezlik ( efor kaybı) tazminatının 84.308,69 TL olduğunun tespit edildiği, bilirkişi raporlarının benimsendiği gerekçesiyle, davanın kabulüne ve 84.308,69 TL'nin dava tarihinden itibaren işleyecek ticari faiz ile birlikte davalıdan tahsiline karar verilmiştir.
 
 …
@@ -145,6 +157,8 @@ Olaya ilişkin düzenlenen kaza tespit tutanağı ve savcılıkça yapılan kovu
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641260000)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -174,6 +188,8 @@ Hukuk Dairesinin görüş değişikliği içeren emsal kararına uygun olarak za
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634057200)
 
 Davacının gözlerinde meydana gelen sakatlığın trafik kazası ile illiyet bağı olmadığı, görme kaybı ve gözdeki diğer arazların trafik kazasından değil, doğuştan oluştuğu tespit edilmiş olup, trafik kazası ile illiyet bağı bulunmadığını, hatır taşıması indirimi yapılmamış olmasının ve sürücü belgesiz sürücünün kullandığı araca bilerek ve istiyerek binilmiş olması nedeniyle zararı arttırıcı etkisi tespit edilerek zarardan düşülmemiş olmasının hukuka aykırı olduğunu ifadeyle istinaf talebinde bulunmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Anayasa'nın 141/3. maddesine göre bütün mahkemelerin her türlü kararları gerekçeli olarak yazılır. HMK'nın 298/2.maddesi gereğince, gerekçeli karar tefhim edilen hüküm sonucuna aykırı olamaz. HGK'nın 24.02.2010 tarihli 2010/1-86 Esas ve 2010-108 Karar sayılı kararında da belirtildiği üzere;
 "Yasanın aradığı anlamda oluşturulacak kararların hüküm fıkralarının açık, anlaşılır, çelişkisiz, uygulanabilir olmasının gerekliliği kadar; kararın gerekçesinin de sonucu ile tam bir uyum içinde, o davaya konu maddi olguların mahkemece nasıl nitelendirildiğini, kurulan hükmün hangi nedenlere ve hukuksal düzenlemelere dayandırıldığını ortaya koyacak; kısaca, maddi olgular ile hüküm arasındaki mantıksal bağlantıyı gösterecek nitelikte olması gerekir.

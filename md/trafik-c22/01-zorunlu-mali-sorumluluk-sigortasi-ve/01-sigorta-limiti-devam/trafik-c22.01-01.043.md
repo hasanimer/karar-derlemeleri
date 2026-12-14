@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2023/127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868582800)
+
 Davacılar vekili dava dilekçesinde: müteveffa ...'in 22/09/2018 tarihinde Çankırı Merkez Ufuk Sokak ile Kamelya Sokak kavşağı üzerinde ... ve ... plakalı araçlar arasında meydana gelen trafik kazasında vefat ettiğini, davacı ...’in desteğin eşi, diğer davacıların ise çocukları olup, zarar gören 3. kişi konumunda bulunduklarından ve müteveffadan maddi yönden düzenli ve eylemli bir yardım aldıklarından destekten yoksun kalma tazminatı talep etme yetkisini haiz olduğunu, kazanın gerçekleşmesinde müteveffanın herhangi bir kusurunun bulunmadığını, destek kusurlu olsa dahi kusurun davacılara yansıtılmasının mümkün olmadığını belirterek ...'in destekten yoksun kalma maddi zararlarına mahsuben şimdilik 50.000,00-TL, ... için şimdilik 10.000,00-TL,... için şimdilik 10.000,00-TL, toplamda 70.000,00-TL destekten yoksun kalma tazminatının temerrüt tarihi olan 08.11.2018'den itibaren hesaplanacak artan oranlardaki avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş;
 28.08.2020 tarihli bedel artırım dilekçesi ile davacı ... için toplam 351.132.58-TL, davacı ... için toplam 40.011.69-TL, davacı... için toplam 89.752.26-TL destek tazminatının davalılardan tahsilini istemiştir.
 
@@ -41,6 +43,8 @@ Halbuki yerleşik Yargıtay uygulamaları gereği hayatta olmaları halinde dest
 Yukarıda 1 ve 2 numaralı bentlerde açıklanan nedenlerle davacılar vekili ile davalı sigorta şirketi vekillerinin istinaf taleplerinin ayrı ayrı kabulü ile HMK.nın 353/1-a-6 maddesi gereğince Ankara 12. Asliye Ticaret Mahkemesinin 17.09.2020 tarihli, 2018/814 esas - 2020/430 karar sayılı kararının KALDIRILMASINA ve davanın yeniden görülüp sonucuna göre bir karar verilmesi için dosyanın yerel mahkemesine GÖNDERİLMESİNE …
 
 ## Ankara BAM 35. HD 2023/102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865634800)
 
 Davacı vekili dava dilekçesinde; 22/01/2014 tarihinde davalı şirkete zorunlu mali sorumluluk sigorta poliçesi ile sigortalı davacıların murisi ...'ün sevk ve idaresindeki motosiklet ile dava dışı ... Sigorta A.Ş.’ye sigortalı aracın karışmış oldukları trafik kazasında, müvekkillerinin murisi ...'ün hayatını kaybettiğini, vefatı ile nikahsız eşi ... ile müşterek çocukları ... ve ...'ün ölenin desteğinden mahrum kaldıklarını, kusur durumuna bakılmaksızın zarardan davalının sorumlu olduğu belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile ... için 5.000,00 TL, diğer davacılar için 2.000,00'er TL destekten yoksun kalma tazminatının kaza tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -62,6 +66,8 @@ YHGK., 16.01.2013 gün, 2012/17-1491 esas, 2013/74 karar sayılı kararları da 
 Netice olarak, kazanın meydana gelmesinde müteveffanın da kusuru olup, davacıların ölenin salt mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava açtıkları, ölüm nedeniyle doğrudan davacılar üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davacılara yansıtılamayacağına; dolayısıyla araç sürücüsünün veya işletenin tam kusurlu olmaları halinde, desteğinden yoksun kalan davacıları etkilemeyeceğine; 2918 sayılı Karayolları Trafik Kanunu ve Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları’na göre, aracın zorunlu mali sorumluluk sigortacısı davalı ..., işletenin üçüncü kişilere verdiği zararları teminat altına aldığına ve olayda işleten veya sürücü tam kusurlu olsalar bile, destekten yoksun kalan davacılar da zarar gören üçüncü kişi konumunda bulunduğundan, davalı ... şirketinin sorumlu olacağına dair HGK'nın 15/06/2011 gün ve 2011/17-142 esas-411 kararı, HGK'nın 22/02/2012 gün 2011/17-787 esas 2012/92 kararı esasları ile yerleşik yargı uygulamaları doğrultusunda verilen ilk derece mahkemesi kararı bu yönden usul ve yasaya uygun görülmüştür.
 
 ## Gaziantep BAM 3. HD 2023/15 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933834100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket adına kayıtlı ....... Sigorta A.Ş. nezdinde kasko poliçesi ile sigortalı olan ........ plaka sayılı aracın ....... tarihli tek taraflı yaptığı kazada hasara uğradığını, hasarın kasko teminat bedeli kapsamında olmasına rağmen zararın sigorta şirketi tarafından karşılanmadığını, müvekkilinin kendi imkanlarıyla aracının yaptırmış olduğunu, bu nedenle hasar bedelinin davalı sigorta şirketinden tahsilini, vekalet ücreti ve yargılama giderinin davalı üzerine bırakılmasını talep etmiştir.
 
@@ -100,6 +106,8 @@ Araç değer kaybı bedeli talebi yönünden; davacının talebinin talep artır
 
 ## Ankara BAM 26. HD 2022/2478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848857200)
+
 Davacı vekili, 02.06.2019 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı aracın, davacının yolcu olarak bulunduğu araca çarpması sonucu davacının yaralandığını belirterek HMK.nın 107. Maddesi gereğince 100,00 TL geçici iş göremezlik tazminatı 100,00 TL bakıcı gideri ve 4.300,00 TL daimi iş göremezlik tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -125,6 +133,8 @@ dosya kapsamı, kararın dayandığı delillerle gerektirici sebeplere göre, ma
 Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2022/2429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848839200)
 
 Davacı vekili dava dilekçesinde özetle; 21/07/2016 tarihinde, sürücü ...'in idaresindeki ... plakalı araç ile direksiyon hakimiyetini kaybederek yaptığı kaza sonucunda araçta yolcu olarak bulunan davacının ağır şekilde yaralandığını, belden altının felç kaldığını, davalı sigorta şirketi tarafından sürekli iş göremezlik tazminatı için 18/05/2017 tarihinde 310.000,00-TL ödeme yaptığını, ancak doğan bakıcı gideri zararını karşılamadığını belirterek, fazlaya ilişkin hakları saklı kalmak üzere 1.000,00-TL bakıcı giderinin kaza tarihinden itibaren işleyen avans faizi ile birlikte davalıdan tahsilini talep etmiş, 10/09/2019 tarihli dilekçe ile bakıcı gideri talebi 74.000,00-TL olarak artırılmıştır.
 
@@ -169,6 +179,8 @@ Bu durumda mahkemece öncelikle desteğin davalı tarafa ait araçta ne amaçla 
 Yukarıda 1, 2 ve 3 no'lu bentlerde açıklanan nedenlerle davacılar ..., ... ve ... vekilinin istinaf başvurusunun KABULÜ ile Ankara 12. Asliye Ticaret Mahkemesi tarafından verilen 18.06.2020 tarihli, 2017/196 Esas 2020/239 Karar sayılı kararının HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/2148 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842388900)
 
 Dosya kapsamında 13/05/2006 tarihinde Sakarya Hendek Jandarma Karakol Komutanlığı emrinde görev yapan ...'un önleyici görevini icra etmekteyken içinde bulunduğu askeri devriye aracında ... plakalı akaryakıt yüklü tankerin arkadan çarpması sonucu dava dışı sürücü ...'un yaralandığı, ... tarafından, Sakarya 2. İdare Mahkemesine İç İşleri Bakanlığı aleyhine 2017/1317 Esas ve 2010/140 Karar sayılı dosyası ile açılan tazminat davası sonucu davanın kabulüne karar verildiği, hükmedilen 38.800,00 TL tazminatın davacı tarafından 06/09/2010 tarihinde dava dışı Er ...'a ödendiği ve 18/08/2017 tarihinde eldeki rücu davasının açıldığı anlaşılmaktadır. Mahkemece ilk verilen hükmün istinaf edilmesi üzerine Dairemizin 28/05/2021 tarih, 2019/1249 Esas ve 2021/1013 Karar sayılı kararı ile '' ...Somut olayda; davacı adına kayıtlı aracın 13/05/2006 tarihinde yaptığı kaza nedeniyle, zarara uğrayanın açtığı dava sonunda, davacının tazminatı 06/09/2010 tarihinde hak sahibine ödediği, zarardan sorumlu olan davalılara karşı rücuya ilişkin eldeki davayı 18/08/2017 tarihinde açtığı, davalı ..., ...Ltd.Şti. Ve ...
 Sigorta A.Ş.vekilinin, yasal süresi (esasa cevap süresi) içinde zamanaşımı def'ini ileri sürdüğü, her ne kadar Mahkemece 2918 sayılı KTK’nın 109/4. maddesinde düzenlenen rücuya ilişkin zamanaşımı yerine 109/1. maddesinde tazminata ilişkin zamanaşımı ve ceza zamanaşımına göre değerlendirme yapılmış ise de sonuç olarak davacı taraf davaya konu alacağın rücuen tahsiline yönelik olarak davalılara aleyhine ödeme tarihi olan 03/07/2017 tarihinden itibaren iki yıllık süre geçtikten sonra eldeki 18/08/2017 tarihinde dava açtığı ve süresinde zamanaşımı definde bulunulmuş olduğu gözönüne alındığında davalılar ..., ...Ltd.Şti. ve ... Sigorta A.Ş. aleyhine açılan davanın zamanaşımı geçtiğinden reddine karar verilmesinde isabetsizlik bulunmamaktadır. Ne varki davalılardan ... Sigorta A.Ş., cevap dilekçesinde zamanaşımı definde bulunmadığı halde bu davalı bakımından da davanın zamanaşımı geçtiğinden reddine karar verilmesi dosya kapsamı ve ile usul ve yasaya aykırı olmuştur." gerekçesiyle kararın kaldırılmasına karar verilmiştir. Kabule göre Davalı ...

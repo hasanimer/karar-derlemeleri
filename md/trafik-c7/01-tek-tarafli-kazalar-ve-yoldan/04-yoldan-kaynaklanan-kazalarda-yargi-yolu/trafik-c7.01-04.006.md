@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2022/377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829169300)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinden ...'ın eşi, ...'ın annesi ...'in 21/02/2012 tarihinde yaya olarak caddede karşıya geçmek isterken, davalılardan ...'in kullandığı, ...'ın maliki olduğu, davalı şirkete ise ZMSS poliçesi ile sigortalı ... plaka sayılı otobüs ile, sürücünün kusuru ile ...’ya çarparak meydana gelen çift taraflı kaza sonucu ölümüne yol açtığı, ... Belediyesinin kazanın olduğu yerdeki alt geçidi kullanılır halde bulundurmadığı için kusurlu olduğunu belirterek, davalı gerçek kişilerden ve ...
 
 …
@@ -41,6 +43,8 @@ Yargıtay uygulamalarında ise, içtihat değişikliği ile AYM'nin kararı, UYM
 
 ## İstanbul BAM 9. HD 2022/332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738868500)
+
 HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Mahkemece ilk verilen hükmün istinaf edilmesi üzerine Dairemizin 13/03/2020 tarih, 2018/1283 Esas ve 2019/508 Karar sayılı kararı ile " ... uyuşmazlığın çözümünün adli yargının görevinde bulunduğu, davacı, motosiklette yolcu konumunda bulunduğuna göre kusur tespitinin yolcu olan davacı için sonuca etkili olmadığı, davalı idare harçtan muaf olup harçtan sorumlu tutulmaması gerektiği, ... meydana gelen trafik kazası sonucu yaralandığı iddia edilen davacının yaralanmasının mahiyeti, maluliyet oluşmuş ise geçici ya da kalıcı mı olduğu, kalıcı maluliyet oluşmuş ise maluliyet oranı ve iyileşme süresi konusunda davacının Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşlara muayenesi için sevki sağlanarak 29/10/2015 kaza tarihinde yürürlükte bulunan "Özürlülük Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik" hükümlerine göre bilirkişi rapor alınması ile tarafların mali ve sosyal durumları ile yukarıda
 açıklanan ilkeler birlikte değerlendirilerek somut olaya uygun miktarda manevi tazminata hükmedilmesi gerektiği ..." gerekçesiyle kararın kaldırılmasına karar verilmiştir. İlk Derece Mahkemesince; Dairemiz kararı doğrultusunda, Adli Tıp Kurumu Başkanlığından alınan 01/02/2021 tarihli, "Özürlülük Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmelik" hükümlerine göre bilirkişi raporu alınarak karar verilmiş olmasında isabetsizlik bulunmadığından davalı vekilinin bu hususa değinen istinaf itirazı yerinde görülmemiştir. Davalı vekilinin yargı yoluna, kusura ilişkin istinaf itirazı, Dairemizin önceki kararında değerlendirildiğinden yeniden inceleme konusu yapılmamıştır.
 
@@ -49,6 +53,8 @@ açıklanan ilkeler birlikte değerlendirilerek somut olaya uygun miktarda manev
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı Emniyet Genel Müdürlüğü vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2022/187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823086000)
 
 Davacı vekili dava dilekçesinde; 25.08.2016 tarihinde davalı sürücü ...'in, sevk ve idaresindeki askeri araç ile davacının sevk ve idaresinde olan aracın çarpışması sonucunda çift taraflı trafik kazası meydana geldiğini, kazada davacının yaralandığını, olayın meyana gelişinde sürücü ... 'in kusurlu olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1000,00TL sürekli iş göremezlik, 1000,00TL geçiçi iş göremezlik tazminatının kaza tarihi olan 25.08.2016 tarihinden ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini ayrıca 10.000,00TL manevi tazminatın davalı ... ile ... kaza tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiş, yargılama sırasında ... aleyhine açtığı davayı HMK 124. madde kapsamında ...’na yönlendirmiş ve 12.11.2019 tarihli celsede alınan beyanında, davalı sigorta şirketi ile sulh olduklarını bu nedenle maddi tazminat talebi ile açtıkları davadan feragat ettiklerini, manevi tazminat talepleri yönünden davaya devam ettiklerini bildirmiştir.
 
@@ -67,6 +73,8 @@ Dava, yaralamalı trafik kazasından kaynaklanan maddi ve manevi tazminat istemi
 Kaza tarihinin 25.08.2016 olduğu, davanın yaralanmalı trafik kazasına ilişkin olması nedeniyle dava konusu olaya 8 yıllık ceza zamanaşımının uygulanması gerektiği, eldeki davanın ceza zamanaşımı dolmadan 17.01.2017 tarihinde açılmış olması nedeniyle zamanaşımına yönelik istinaf talebinin yerinde olmadığı, davacı tarafından, davalılar hakkında açılan davanın 2918 sayılı Yasadan kaynaklanan sorumlulukları çerçevesinde açılmış olması, 2918 sayılı Kanun’un 110. maddesi gereğince de, 2918 sayılı Yasa'dan kaynaklanan sorumluluk nedeniyle açılacak davaların adli yargıda görüleceğinin düzenlemiş olmasına göre davalının yargı yoluna yönelik istinaf sebeplerinin yerinde olmadığı, mahkemece hükme esas alınan kusur raporunun olayın oluşu ve denetime uygun bulunduğu, kaza ile zarar arasında illiyet bağı bulunduğunun anlaşılmasına göre davalı ... vekilinin istinaf talebinin esastan reddine karar vermek gerekmiştir.
 
 ## İzmir BAM 17. HD 2021/1516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696813900)
 
 Davalı sigorta vekili; davacı tarafın müvekkil şirkete eksik evrak ile başvurduğunu, başvuru şartının yerine getirilmiş kabul edilebilmesi için gerekli belgelerin tamamının sigorta şirketine ibraz edilmesi ve ödeme süresi dolmasına rağmen ödeme yapılmamış olması gerektiğini, kazaya karıştığı belirtilen ... plakalı aracın müvekkili şirkete 29/08/2016-29/08/2017 tarihleri arasında geçerli olmak üzere sigortalı olduğunu, poliçe teminat limitinin kişi başı 330.000,00-TL olduğunu, dosyaya öncelikle kusur tespiti yapılması gerektiğini ve davacının maluliyet oranının tespiti ile, kusurun ve maluliyet oranının varlığının tespiti sonunda, yapılacak hesaplamadan hatır taşıması yapılması nedeni ile indirim uygulanmasını, müvekkili şirket temerrüde düşmediğinden, dava tarihinden itibaren işleyecek yasal faize hükmedilmesini ve davanın reddi gerektiğini savunmuştur.
 
@@ -140,19 +148,27 @@ Açılan davada Karayolları Trafik Kanunun 85 ve devam maddelerinde düzenlenen
 
 ## Ankara BAM 22. HD 2021/756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660058500)
+
 Dava konusu uyuşmazlık; trafik kazasından kaynaklanan iş gücü kaybı nedeniyle tazminat istemine ilişkindir.
 
 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun’un 7035 sayılı Kanun ile hukuk ve ceza dairelerinin iş bölümünün belirlenmesi sonucu alınan 25/06/2020 tarih ve 564 sayılı karara konu iş bölümünün "Ortak Hükümler" başlıklı bölümünün 12.bendi uyarınca; "Yeni iş bölümü ile dairesi değiştirilen dava dosyaları mevcut halleri ile önceki dairesinde görülmeye devam eder. Harç, tebligat veya evrak eksikliği sebebiyle dosyanın geri çevrilmesi hâllerinde, eksikliğin ikmalinden sonra yapılacak istinaf incelemesi, geri çevirme kararını veren daireye aittir. Bunun dışında, her ne suretle olursa olsun ilk derece mahkemesine gönderilen dosyanın istinaf incelemesi ise, iş bölümü ile görevli hale gelen yeni daireye aittir." düzenlemesi ile aynı kararın 26.Hukuk Dairesinin ihtisas alanını düzenleyen 1.maddesi ile; ''Trafik kazasından kaynaklanan tazminat davaları (bedensel zarar ile ölümden kaynaklanan tazminatlar dâhil) sonucu verilen hüküm ve karar,'' istinaf incelemesini yapmakla Ankara Bölge Adliye Mahkemesi 26.Hukuk Dairesi görevli kılınmıştır.
 
 ## İstanbul BAM 17. HD 2021/520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646009100)
+
 GEREĞİ DÜŞÜNÜLDÜ:İstanbul 3. Asliye Ticaret Mahkemesi 2016/955 Esas, 2020/312 Karar ve 16/09/2020 tarihli kararına karşı taraf vekillerince istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir.Uyuşmazlık, trafik kazasından kaynaklı tazminat isteme ilişkindir. 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 sayılı kanun ile değişik 35. maddesi gereğince bölge adliye mahkemeleri ceza ve hukuk daireleri arasındaki iş bölümünün belirlenmesine yönelik Hakimler ve Savcılar Kurulu Birinci Dairesinin kararı gereğince, Sigortalının kendi trafik kasko sigortasına, trafik sigortasının da kendi sigortalısına karşı açtığı tazminat davaları ile yolcu taşıma ilişkisi dâhil sigortanın taraf olduğu her türlü cismani ve maddi zararlı trafik kazalarından doğan davalar nedeniyle verilen hüküm ve kararlarına yönelik istinaf kanun yolu başvurularını inceleme görevi İstanbul Bölge Adliye Mahkemesi 8. 9. veya 40. Hukuk Dairesine verilmiştir.
 
 ## İstanbul BAM 45. HD 2021/239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636128200)
+
 GEREĞİ DÜŞÜNÜLDÜ:İstanbul 10. Asliye Ticaret Mahkemesinin 2014/1378 Esas 2020/575 Karar ve 14/10/2020 tarihli kararına karşı istinaf kanun yoluna başvurulmuş ve Dairemize gönderilmiş ise de;Dava, trafik kazası nedeniyle araç işleteni ve zmm sigortacısına karşı açılan geçici iş görmezlik, sürekli iş görmezlik ve manevi tazminatın tahsili istemine ilişkindir.Dairemiz "taşıma hukukundan doğup doğmadığına bakılmaksızın can-hayat sigortası sözleşmelerinden kaynaklanan davalar sonucu (rücu dahil) verilen hüküm ve kararlara" bakmakla görevli olup, davaya konu sigorta can-hayat sigortası değil zmm sigortasıdır. 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 sayılı kanunla değişik 35. maddesi gereğince Hukuk Dairelerinin numaraları ile aralarındaki iş bölümünün belirlenmesine ilişkin Hakimler ve Savcılar Kurulu Birinci Dairesinin kararı gereğince "trafik kazasından kaynaklanan tazminat davaları (bedensel zarar ile ölümden kaynaklanan tazminatlar dâhil) sonucu verilen hüküm ve karara" yönelik istinaf kanun yolu başvurularını inceleme görevi İstanbul Bölge Adliye Mahkemesi 8. 9. ve 40 Hukuk Dairesine verilmiştir.
 
 ## Trabzon BAM 4. HD 2020/859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707703800)
 
 Davalı .. Komutanlığı vekili cevap dilekçesinde özetle; zarar ile istenen tazminat arasında oransızlık bulunduğunu, davacının bulunduğu araca 7 kişi bindirmek suretiyle kişilerin güvenliğini tehlikeye attığını ve zararın artmasına sebep olduğunu, yerleşim yerlerinde belirlenmiş hız sınırlarına uymadığından kazanın meydana geldiğini, davacı ile davalı erin ağır ve şahsi kusurları bulunmadığını beyanla davanın reddini istemiştir.
 
@@ -188,16 +204,22 @@ KTK'nın 97.maddesine değişiklik sonucu getirilen, dava açılmadan önce sigo
 
 ## İstanbul BAM 8. HD 2020/557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580711200)
+
 GEREĞİ DÜŞÜNÜLDÜ:Dava, trafik kazası nedeniyle maddi tazminat talebine ilişkindir.Yasa yolu incelemesi bakımından yetkili makam öncelikle incelenmelidir. (HMK.m.352)Dosya kapsamında İtiraz Hakem Heyetinin 12/08/2015 tarihli kararı gereğince itirazın kabulüne karar verilmiş, bu kararın temyizi üzerine Yargıtay 17. Hukuk Dairesinin 04/10/2018 tarih 2015/16511 E. 2018/8667 K.
 Sayılı kararı ile kararın bozulmasına karar verildiği, bozmaya uyularak yapılan yargılama sonunda verilen itiraz hakem heyeti kararına karşı yasa yoluna başvurulduğu anlaşılmaktadır.Bölge Adliye Mahkemelerinin göreve başlamasından (20/07/2016) önce verilen kararlar bakımından 6723 sayılı yasa ile değişik 6100 sayılı HMK'nın geçici üçüncü maddesinin ikinci fıkrası uyarınca; bu kararların kesinleşinceye kadar 1086 sayılı HMUK'nun temyize ilişkin hükümlerinin uygulanması söz konusudur.Somut olayda, uyuşmazlık konusu davada verilen ilk karar Bölge Adliye Mahkemelerinin göreve başlamasından önce verildiği ve Yargıtay denetiminden geçtiğine göre; yukarıda açıklanan düzenlemeler karşısında yargı yolu inceleme görevi Yargıtay'a ait bulunduğundan dosyanın Yargıtay ilgili dairesine gönderilmek üzere geri çevrilmesi gerektiği sonuç ve kanaatine varılmıştır.
 
 ## İstanbul BAM 17. HD 2019/1163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513094000)
 
 GEREĞİ DÜŞÜNÜLDÜ: İstanbul Anadolu 3. Asliye Ticaret Mahkemesinin 2019/217 D.İş Esas,2019/217 D.İş Karar ve 06/03/2019 tarihli kararı ile saklanmasına karar verilen Sigorta Tahkim Komisyonu İtiraz Hakem heyetinin 14/02/2019 tarihli - 2019/İHK -1678 sayılı kararına karşı başvuran davalı vekili tarafından istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere dairemize gönderilmiştir.Dava, “ Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi‘ kapsamında uğranılan zararın tahsili istemine ilişkindir.Sigorta bir sorumluluk sigortası türüdür.
 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 sayılı kanun İle değişik 35. maddesi uyarınca, ceza ve hukuk dairelerinin numaraları İle aralarındaki iş bölümünün belirlenmesine ilişkin Hakimler ve Savcılar Kurulu Birinci Dairesinin 13.02.2018 tarihli ve 208 sayılı kararı gereğince, “6102 sayılı Türk Ticaret Kanununda yer alan ...sigorta ( hayat, mal, sorumluluk ve deniz sigortaları )...sigorta hukukundan kaynaklanan alacak davaları yanında İİK nun 67. maddesine dayalı İtirazın iptali ve İİK nun 72. maddesinden kaynaklanan borçlu olmadığının tespiti davaları sonucu verilen hüküm ve kararlara yönelik istinaf kanun yolu başvurularını İnceleme görevi İstanbul Bölge Adliye Mahkemesi 12,13 ve 14. Hukuk Dairesine verilmiştir.Aynı kararda, “ Riziko mahalli konut ve iş yeri olan mal ve sorumluluk sigortası Sözleşmesi İle taşıma hukukundan doğup doğmadığına bakılmaksızın can hayat sigortası sözleşmelerinden kaynaklanan davalar sonucu ( rücu dahil) verilen hüküm ve kararlara yönelik istinaf kanun yolu başvuru inceleme görevi İstanbul Bölge Adliye Mahkemesi 17.
 Hukuk Dairesine verilmiştir.Öncelikle , Dairemizin sigorta sözleşmesi ile ilgili görevlerinin iş bölümü kararında tahdidi olarak yani sınırlı şekilde sayıldığını vurgulamak gerekmektedir.Zaten, dairelerin iş bölümünün belirlendiği temel görev arasında , sigorta hukuku Dairemizin temel görevleri arasında sayılmamış, akisine ,Sigorta Hukuku İstanbul Bölge Adliye Mahkemesi 12,13 veya 14.Hukuk Dairesinin görevleri arasında sayılmıştır.Diğer yandan , Dairemizin görevi arasında geçen sorumluluk sigorta sözleşmesi de riziko mahalli konut ve işyeri olan sigorta poliçeleri ile ilgili ve sınırlı olarak kabul edilmiştir. İfade edildiği gibi, sigorta hukuku hem ilgili Dairelerinin temel görevleri arasında gösterildiği gibi, .İstanbul Bölge Adliye Mahkemeleri 12,13 ve 14. Hukuk Dairelerinin sigortaya ilişkin görev tanımında da ayrıca sözleşme ilişkisine dair kısıtlama dahi getirilmemiştir. Bu tür sorumluluk sigortalarına ilişkin uyuşmazlıkta Dairemiz görevli değildir. Kaldı ki taraflar arasında sigorta sözleşmesi de mevcut değildir. Temyiz incelemesi de Yargıtay 11. Hukuk Dairesi tarafından yapılmaktadır.
 
 ## İstanbul BAM 17. HD 2018/1110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410676900)
 
 Davalı ...
 
@@ -206,6 +228,8 @@ Davalı ...
 Yine dayanak gösterilen uyuşmazlık mahkemesi kararları, daha çok trafik kazalarından kaynaklanan tazminat davalarına ilişkin olup, bu tür davaların adli yargıda görülmesi gerektiğine ilişkin uyuşmazlık mahkemesi kararlarının dayanağı da Kara Yolları Trafik Kanununda bulunan özel düzenlemedir.
 
 ## İstanbul BAM 8. HD 2018/161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561965700)
 
 Dava, çift taraflı trafik kazası sonucunda oluşan araç hasarının giderilmesi amacıyla kazanın oluşumuna katkısı bulunan kişilere, kurumlara ve kazaya karışan araçların ZMM sigortacısı olan sigorta şirketlerine karşı müteselsil sorumluluk ilkeleri uyarınca açılmış tazminat isteğine ilişkindir.
 

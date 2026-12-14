@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2023/1291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945828000)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
 …
@@ -39,6 +41,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... vekilinin y
 
 ## Adana BAM 3. HD 2023/1247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912851200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davacının davasının kısmen kabul kısmen reddi ile, cenaze ve defin giderlerine yönelik talebe ilişkin davanın feragat nedeniyle reddine, destekten yoksun kalma tazminat talebi yönünden; anne ... ... için 34.944,71 TL destekten yoksun kalma tazminatı, baba ... ... için 19.365,76 TL destekten yoksun kalma tazminatı olmak üzere toplamda 54.310,47 TL tazminatın temerrüt tarihi olan 27/05/2020 tarihinden işleyecek ticari faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verildiği görüldü.
 
 …
@@ -46,6 +50,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... vekilinin y
 İskenderun 2. Asliye Ceza Mahkemesi'nin 2020/... esas sayılı dosyası içinde mevcut ölü muayene tutanağına ve kaza tespit tutunağına göre davacıların murisi olan ...'in kaskının olduğunun tespit edilemediği, ölü muayene ve otopsi tutanağında ölüm nedeninin trafik kazası sonucu gelişen beden travması ve kafa travmasına bağlı beyin doku hasarı olduğu tespit edilmiştir. Bu durumda mahkemece, 6098 sayılı Türk Borçlar Kanunu'nun 52. (818 sayılı BK 44.) maddesi gereğince sürücünün kask takmamasından dolayı müterafik kusurunun bulunduğu anlaşıldığından tazminattan indirim yapılması gerekir. Bu nedenle belirlenen tazminattan BK'nın 52.maddesi gereğince takdiren %20 oranında indirim yapılması gerekirken, bu indirim yapılmadan yazılı şekilde karar verilmiş olması hatalı görülmekle, davalı vekilinin bu yöndeki istinaf başvurusu haklı bulunmuştur.
 
 ## Ankara BAM 21. HD 2023/1237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945243500)
 
 Davalı vekili cevap dilekçesinde özetle; Davaya konu kazanın çift devre 2x3B 1272 MCM iletkenli 380 kV Gölbaşı Sincan E.İ. Hattı (Yenileme) tesisi işinde iletkenlerin demontajı esnasında vuku bulduğunu, müvekkili kurum ile ....A.Ş. arasında imzalanan 13/06/2018 tarihli ve H 298 refaranslı sözleşme ile 13.D03.1140 proje numarasıyla yer alan 2x3B 1272 MCM İletkenli 380 kv Gölbaşı - Sincan (YENİLEME) E.İ.Hattının anahtar teslimi esasıyla demontaj ve yapım işinin ihale edildiğini, sözleşme hükümleri gereğince yüklenici firma tarafından ...
 
@@ -71,6 +77,8 @@ El piyasa değerinin ise 263.976,00 TL, kasko ekspertiz raporuna göre 275.000,0
 
 ## İstanbul BAM 9. HD 2023/1220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916913100)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -83,6 +91,8 @@ O halde; dosya içeriğine göre zamanaşımını kesen veya durduran nedenlerin
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/1210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915620500)
 
 Davacı tarafından müvekkili şirkete usulüne uygun bir başvuruda bulunulmadığından davanın usulden reddedilmesi gerektiğini, HMK madde 114/2’den atıfla KTK madde 97 hükmü gereği yargı yollarına başvurmadan önce davacıların sigorta şirketine başvuru yapma zorunluluğunun bir dava şartı olduğunu, dosyada mevcut bilirkişi raporuna itiraz dilekçelerinde belirttikleri üzere, Kaza Tespit Tutanağının taraflarına tebliğ edilmediğinden ve uyap sisteminde de bulunmadığından söz konusu iddiaların denetiminin mümkün olmadığını, poliçenin düzenleme tarihi ve kazanın gerçekleştiği iddia olunan tarih arasında sadece 1 gün olmasının kazanın poliçe düzenleme tarihinden önce gerçekleştiği hususunda şüphe uyandırdığını, trafik ihtisası bulunmayan makine mühendisi bilirkişi tarafından tespit edilen sigortalı aracın kusur oranının gerçeğe uygun tespit edilmemiş olup yerel mahkemece dosyanın Adli Tıp Trafik İhtisas Dairesine gönderilmesi taleplerinin değerlendirilmeden hüküm kurulmasının hatalı olduğunu, müvekkili şirkete usulüne uygun başvuru yapılmadığından faizin takip tarihinden değil dava tarihinden itibaren işletilmesi gerektiğini, yeterli incelemeye haiz olmayan bilirkişi raporunda tespit edilen
 hasar bedelinin fahiş olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin rücuan tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
@@ -99,6 +109,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 9. HD 2023/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913043900)
+
 Davacının yaşına göre maluliyet oranı ve tedavi iyileşme süreci çok yüksek hesaplandığını, davacının dava öncesinde müvekkili şirkete yaptığı başvuru sırasında sunmuş olduğu Düzce Üniversitesi Sağlık Uygulama Ve Araştırma Hastanesi'nin 17.09.2014 ve 13.01.2016 tarihli raporlarında davacının maluliyetinin travma sonrası stres bozukluğu + s42.0 klavikula kırığı + s52.3 radius şaft kırığı nedeniyle olduğu tespit edilmişken Ankara Üniversitesi Hastanesi'nin 09.08.2019 tarihli raporunda ise davacının maluliyetinin organik beyin bozukluğu + sol klavikula ters kaynaması bulguları nedeniyle olduğunun tespit edildiğini, buna göre davacının maluliyetinin hangi bulgulara dayalı olarak ortaya çıktığı hususunda belirsizlik/çelişki olduğunu, raporlar arasındaki çelişkilerin giderilmesi için dosyanın İstanbul Adli Tıp Üçüncü İhtisas Kurulu’ na sevki gerektiğini, olayın ve zararın meydana geliş şekli bilhassa davacının maluliyetinin kask bölgesinden ortaya çıktığı dikkate alındığı takdirde, yerel mahkeme tarafından kask takılmamış olması nedeniyle müterafik kusur indirimi yapılmamasının hakkaniyete aykırı olduğunu, kask ve emniyet kemeri müterafik kusur kapsamında değerlendirilmekte olup davacı
 tarafın 31.05.2017 tarihli celsede tazminat taleplerini 100,00 TL sürekli sakatlık, 100,00 TL geçici iş göremezlik ve 50,00 TL bakıcı gideri olmak üzere arttırdığını beyan ettiğini, 11.02.2020 tarihli talep arttırım dilekçesi ile davacı taraf ikinci defa talep arttırımında bulunduğunu, yerel mahkemenin usule uygun olmayan ikinci talep arttırım dilekçesi esas alınarak hüküm kurmasının hatalı olduğunu, aksi halde 09.08.2019 tarihli raporun hiçbir şekilde kabulü anlamına gelmemek üzere davacının bakıcıya ihtiyacı olmadığı tespit edildiğinden bu talep yönünden davanın reddine karar verilmesi gerektiğini belirterek istinaf yasa yoluna başvurmuştur.Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından, 22/06/2014 günü saat 13:10 sıralarında sürücü ... sevk ve idaresindeki ... plakalı otomobil ile Kaynaşlı ilçesi ... mahallesi ...Sokak üzerinde bu sokağı takiben seyreden düğün konvoyu içerisinde seyir halinde iken olay mahalli olan sol
 tarafındaki ...
@@ -108,6 +120,8 @@ tarafındaki ...
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/1162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917690800)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

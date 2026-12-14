@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759926000)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -38,6 +40,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 13. HD 2022/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764177600)
+
 Dava, taraflar arasında imzalanan sigorta acenteliği sözleşmesinin feshinden kaynaklanan denkleştirme bedeli ve maddi tazminat istemine ilişkindir.
 
 …
@@ -51,6 +55,8 @@ bu hükümlerinden kaynaklanan yükümlülüklerinin yerine getirilmemesinden do
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/733 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779266700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirkete ait ... plakalı ... model ... marka aracın davalı sigorta şirketi nezdinde ... poliçe numaralı Genişletilmiş Lacivert Kasko Sigorta Poliçesi kapsamında sigortalı olduğunu, aracın 15/12/2018 tarihinde ... İli ... İlçesi ...
 
@@ -67,6 +73,8 @@ Dava, trafik kazası nedeni ile davacıya ait araçta meydana gelen maddi zarar�
 09/12/2019 tarihli bilirkişi raporunda özetle: 15/12/2018 tarihli Yaralanmak ve Maddi Hasarlı Trafik Kazasının oluşumunda ; ... plakalı aracın alkollü sürücüsü dava dışı ...'in % 75 ASLİ KUSURLU olduğu, ... plakalı aracın kimliği tespit edilemeyen sürücüsünün % 25 TALİ KUSURLU olduğu, Kimliği ve alkol durumu tespit edilemeyen firari sürücünün sakin bir tavırla olay yerinden uzaklaştığının kameraya yansıdığı; herhangi bir acil durum, zorunlu hal ,tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma v.b gibi hal belirlenmediğinden olayın oluşunun Kasko Poliçesi Gpnel Şartları Teminat Dışında Kalan Zararlar 5.10. kapsamında yer aldığı; Ancak, Mahkemede olayın oluşunun Sigorta Poliçesi teminatına dahil olduğu kanaati hasıl olur ise, dava konusu edilen davacı şirkete ait ... plakalı davalı şirkete kasko sigortalı otomobilin dava konusu kaza sonucu ağır hasarlı olduğu, tamirinin ekonomik olmadığı anlaşıldığından davacının zararının 95.000,00 TL olduğu bildirilmiştir.
 
 ## İstanbul BAM 37. HD 2022/647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738801300)
 
 K A R A R Dava, ölüm ve cismani zarar sebebiyle açılan tazminata ilişkindir. İstanbul Anadolu 19. Asliye Hukuk Mahkemesince, "... göre, eldeki dava davacının sevk ve iradesindeki ... plaklı araç ile dava dışı ...'in sevk ve idaresindeki dosya kapsamına sunulu bireysel genişletilmiş kasko sigorta poliçesi kapsamında davalı şirkete sigortalı ... plakalı aracın 13/07/2016 tarihinde karışmış olduğu kaza kapsamında manevi tazminat istemine ilişkindir. davanın sigorta şirketine karşı yöneltilmiş bulunması, dava konusunun sigorta poliçesi gereğince davalı sigorta şirketinin davacıya manevi tazminat ödemesi gerekip gerekmediği hususunda olması, davalı sigorta şirketinin tacir olması ve uyuşmazlığın 6102 sayılı Türk Ticaret Kanununda öngörülen sigorta hükümlerinden kaynaklanmasından dolayı görevli mahkemenin Asliye Ticaret Mahkemesi olması sebebiyle mahkememizin görevsizliğine karar verilmesi gerektiği ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul Anadolu 6. Asliye Ticaret Mahkemesi ise, "... davanın haksız fiilden kaynaklı olması, davacının tacir olmaması, İstanbul Bölge Adliye Mahkemesi 8.
 Hukuk Dairesinin 2019/4582 esas, 2019/3965 karar sayılı kararı ile “ sigorta poliçesinin TTK. 1483. md. düzenlenen Zorunlu Sorumluluk Sigorta poliçesi değil, İhtiyari Mali Sigorta poliçesi oluşuna ve tarafların tacir olmamasına” şeklindeki gerekçelerle aynı mahiyetteki bir davada Asliye Hukuk Mahkemelerinin görevli olduğuna işaret etmesi, bundan başka Yargıtay 17. Hukuk Dairesinin 2015/17559 esas, 2016/4517 karar sayılı ilamında "açılan somut davada davalılar arasında zorunlu mali sorumluluk sigortacısı da bulunmaktadır. Sigorta hukuku 6102 sayılı Türk Ticaret Kanunu'nun 6. kitabında 1401 ve devamı maddelerinde, zorunlu sorumluluk sigortası ise 1483 ve devamı maddelerinde düzenlenmiştir. Bu durumda Türk Ticaret Kanunu'nda düzenlenen hususlardan olması nedeniyle TTK'nun 4/1-a ve 5/1 maddeleri gereği dava ticari dava" olduğu yönündeki görüşüne göre mefhumun muhalifinden, zorunlu mali sorumluluk sigortası olmayan kasko sigortasından kaynaklanan işbu davada mahkememizin görevli bulunmadığı kanaatiyle davanın görev yönünden usulden reddine ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
@@ -93,6 +101,8 @@ Bu durumda ZMSS limitlerini aşan, limitler üzerinde kalan bir destek tazminat�
 
 ## İstanbul BAM 8. HD 2022/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757971600)
+
 Diğer davalı ... Ltd. Şti ise; yargılama oturumlarına katılmamış ve herhangi bir savunmada bulunmamıştır. Mahkemece; iddia, savunma, toplanan deliller, bilirkişi raporları, icra takip dosyası ve tüm dosya kapsamı gözetilerek; Davalı ... Şirketi icra dairesinin yetkisine de itiraz etmiş ise de, davalı borçlu şirket ile davalı ... Sigorta AŞ hakkında birlikte takip başlatıldığı, davalı ...
 Sigorta'nın yerleşim yerinin Anadolu İcra Dairelerinin yetki sınırları içinde bulunduğu, dava konusu olayda sigorta şirketinin merkezinin bulunduğu yerin ortak yertkili yer olduğu dikkate alındığından, davalı ... şti'nin icra dairesinin yetkisine yönelik itirazının yerinde olmadığının ve itiraz dilekçelerinin tebliğ edildiğine ilişkin belgeye de rastlanılmadığından görülmekte olan davanın hak düşürücü süre içinde açıldığının kabulü gerektiği; talep konusu kazanın oluşumunda davalı tarafa ait ... plaka sayılı araç sürücüsünün %75 oranında, davacı sigorta şirketi nezdinde kasko sigortalı bulunan ... plaka sayılı araç sürücüsünün de %25 oranında kusurlu bulunduğu, kasko sigortalı bulunan araçta oluşan hasar bedelinin 6.500,000-TL olduğu tespit edilmiş ise de, talep ve ödeme miktarının 6.598,00-TL olduğu gözetildiğinde, kusur durumuna göre davalıların bu bedelini 4.943,49-TL'sinden sorumlu tutulabileceği, davacı taraf icra takibinde asıl alacaktan başka işlemiş faiz talebinde de bulunmuş ise de takipten önce davalı tarafa ihtarname gönderildiğine ilişkin delil bulunmadığından, işlemiş faiz talebinde haklılık olmadığı, alacak yargılamayı gerektirdiğinden davacı tarafın icra inkar
 tazminatı talebinin yerinde bulunmadığı, davalı ... Sigorta A.Ş'nin davacının kötüniyetli takip başlatıldığına ilişkin iddiasını kanıtlayamaması nedeniyle de bu davanın kötü niyeti tazminatı talebinin de reddi gerektiği gerekçesiyle; "Davanın KISMEN KABULÜNE, 1-Davalıların İstanbul Anadolu ... İcra Müdürlüğünün ... E.
@@ -109,6 +119,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlık
 
 ## İstanbul BAM 40. HD 2022/550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752245700)
+
 Davacı vekili, davalı sigorta şirketine kaskolu bulunan ...plaka sayılı aracın sigorta süresi içerisinde 28/02/2014 tarihinde karıştığı trafik kazasında pert mertebesinde hasarlandığını, kasko poliçesinde aracın kasasına da olacak şekilde teminat verildiğini, ancak davalı sigorta şirketinin kasko bedelini ödemediğini, bu nedenle hakkında yapılan icra takibinde ise icra takip tutarının, aracın kasasız bedeli olan 60.000,00 TL'lik kısmının ödendiğini, ancak klima dahil araç kasasından kaynaklanan hasar tutarına ise itiraz edildiğini belirterek icra takibine vaki itirazın iptaline ve icra inkar tazminatına karar verilmesi talebinde bulunmuştur.
 
 Davalı vekili, gerçek hasar bedelinin ödendiğini belirterek icra inkar tazminatıyla birlikte davanın reddini talep etmiştir.
@@ -119,6 +131,8 @@ doğrultusunda kapalı kasaya isabet eden sigorta bedelinin belirlenebilir ve li
 Hak sahibinin aracın hasarlı haliyle sahibine terk edilmesine onay vermesi halinde aracın riziko tarihindeki rayiç değeri ile hasarlı hali arasındaki tutar kendisine tazminat olarak ödenebilir ..." şeklindeki düzenleme uyarınca davacı tarafın talebi gözetilerek araç hurda belgesinin davalıya teslimi suretiyle araç sovtajının davalı tarafa bırakılmasına karar vermek ve aynen ifa kuralının ancak ihtilafa düşmeksizin rızaen yapılacak ödemeler kapsamında geçerli olduğu karşısında bu şekilde bir şarta bağlı karar verilmeksizin bu yöne ilişkin istinaf itirazının kısmen kabulü ile düzeltilerek yeniden esas hakkında kararla aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## İstanbul BAM 9. HD 2022/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748881300)
 
 Sigorta A.Ş. kasko sigortalısı, dava dışı ... A.Ş.'ye ait, dava dışı sürücü ...'ün sevk ve idaresindeki, ... plakalı, 2016 model, ... marka ... tipi otomobil ile ... TEM istikametine seyir halindeyken, İkitelli ayrımına yaklaşık 100 m. kala, emniyet şeridinden gidiş yönünde en sağ şeride manevrası sırasında direksiyon hakimiyetini kaybederek, aracın sağ yan arka kısımlarıyla, orta şeritte aynı istikamete doğru seyir halinde olan, dava dışı sürücü ... sevk ve idaresindeki, ... plakalı aracın sol yan çamurluk kısımlarına çarpması ve çarpmanın etkisiyle savrularak orta şeride geçmesi, orta şeritte aynı istikamete doğru seyir halinde olan, davalı ... Ltd. Şti.'ye ait, dava dışı sürücü ...'ın sevk ve idaresindeki ... plakalı çekici (kamyon) ön kısımlarıyla, aniden önüne savrulan ... plakalı otomobilin arka kısımlarına çarpması sonucu, dava dışı sürücü ...'ün yaralandığı, maddi hasarlı ve yaralanmalı trafik kazası meydana geldiği, davacı sigorta şirketinin, kasko poliçesi kapsamında dava dışı ... A.Ş.'ye yaptığı ödemenin halefiyet gereği davalıdan rücuen tahsili için yaptığı takibe itiraz nedeniyle itirazın iptali için eldeki davayı açtığı anlaşılmıştır.
 Kaza tarihinde A Bölgesi Trafik Ekipler Amirliğinde görevli polis memurlarınca düzenlenen ve imzalanan Maddi Hasarlı Trafik Kazası Tespit Tutanağında, bahse konu kazanın oluşumunda, ... plakalı otomobil sürücüsü ...'ün 2918 sayılı KTK 46/2 c kusurunu işlediği, ... plakalı çekici sürücüsü ...'ın aynı kanunun 52/1 c kusurunu işlediği belirtilmiştir. Mahkemece alınan bilirkişi raporunda, "Davacı kasko sigortalısı ... plakalı araç ile, ... plakalı çekicinin karıştığı 2. Kaza itibariyle; ... plakalı araç ve sürücüsünün, Karayolları Trafik Kanunu'nun 56. maddesinde belirtilen; “'a) Şerit izleme: 1. Sürücülerin; geçme, dönme, duraklama, durma ve park etme gibi haller dışında şerit değiştirmeleri veya iki şeridi birden kullanmaları, 3. Araçların cinsine ve hızına uygun olmayan şeritten gitmeleri, yasaktır. ” kuralını ve Karayolları Trafik Kanunu'nun 52/c.

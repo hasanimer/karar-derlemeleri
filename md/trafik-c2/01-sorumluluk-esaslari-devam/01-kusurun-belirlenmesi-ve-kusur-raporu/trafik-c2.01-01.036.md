@@ -38,6 +38,8 @@ Ceza mahkemesine sunulan bilirkişi raporunda, trafik kazası, 2918 sayılı KTK
 
 ## İstanbul BAM 9. HD 2026/7 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189456400)
+
 Davalı ... Sigorta A.Ş vekili cevap dilekçesinde özetle; davacı tarafından eksik evrak ile yapılan işbu başvurunun Karayolları Trafik Kanunu madde 97 gereğince geçerli bir başvuru olmadığının açık olduğunu, müvekkili şirketi temerrüde düşmediği gibi dava açılmasına da sebebiyet vermediğini, davacının maluliyet oranının ATK 3.
 
 …
@@ -56,6 +58,8 @@ Mahkemece ATK Trafik İhtisas Dairesi'nden aldırılan kusur raporunda; Davalı 
 Trafik kazası nedeniyle açılan tazminat davalarında maluliyete ilişkin alınacak raporların nasıl düzenleneceğine ilişkin ne Karayolları Trafik Kanun’un da ne de Türk Borçlar Kanun’unda düzenleme yapılmamış, Yargıtay 4. Hukuk Dairesinin içtihatları ile kaza tarihine göre dönemsel olarak uygulanması gereken Yönetmelikler açıklanmıştır. Buna göre maluliyete ilişkin alınacak raporların, 11/10/2008 tarihinden önce Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11/10/2008 tarihi ile 01/09/2013 tarihleri arasında Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik'i, 01/09/2013 tarihi ile 01/06/2015 tarihleri arasında sonrada Maluliyet Tespiti İşlemleri Yönetmelik'i, 01/06/2015 tarihi ile 20/02/2019 tarihleri arasında Özürlülük Ölçütü Sınıflandırması Ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümlerine, 20/02/2019 tarihinden sonrada Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine uygun olarak düzenlenmesi gerekir. (Yargıtay 4. Hukuk Dairesinin 2024/3323 E. - 2024/5474 K., 2021/12907 E. ve 2022/6237 K. sayılı kararları).
 
 ## Adana BAM 3. HD 2025/2804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184103900)
 
 Davalı ...
 
@@ -109,6 +113,8 @@ Somut olayda, kazaya ilişkin resimlerden ve kaza tespit tutanağındaki belirle
 
 ## Adana BAM 3. HD 2025/2613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181065600)
+
 Davalı vekili cevap dilekçesinde özetle; dava konusu kazaya karıştığı iddia edilen ... plakalı aracın ... nolu Zorunlu Mali Mesuliyet Sigorta Poliçesinin ekte olduğunu, kaza ile sakatlık arasındaki illiyet bağının tespit edilmesi gerektiğini, kusur oranlarının tespiti için sayın mahkemece dosyanın İstanbul Adli Tıp Kurumu Trafik İhtisas dairesine sevk edilmesi gerektiğini, maluliyet oranının tespiti için dosyanın İstanbul Adli Tıp Kurumu 3.İhtisas Dairesine sevk edilmesi gerektiğini, geçici iş göremezlik tazminatı talepleri de hem 6111 sayılı kanun gereği hem de trafik sigortası genel şartları uyarınca tedavi teminatı içerisinde değerlendirildiğinden teminat dışında olduğunu, Trafik sigortası genel şartları Ek 2 gereğince hesaplamaya ilişkin standartlar hazine müsteşarlığı tarafından belirleneceğini, hesap raporunun aktüer bilirkişi tarafından hazırlanması gerektiğini, davayı kabul manasında olmamak üzere söz konusu kazanın iş kazası olup olmadığının tespit edilmesi gerektiğini, söz konusu kaza iş kazası ise SGK tarafından bağlanan peşin sermaye değerinin sorulup tenzil edilmesi gerektiğini, gelirin asgari ücret üzerinden hesap edilmesi gerektiğini, hesaplanacak tazminattan hatır
 taşıması ve müterafik kusurun tenzili gerektiğini, müvekkil şirket söz konusu zarardan poliçe teminat limitleri dahilinde sorumlu olduğunu, iş bu dava tarihine kadar herhangi bir ihbar bulunmadığını davayı kabul anlamına gelmemek üzere faizin dava tarihinden itibaren yasal faiz olması gerektiğini, daha önce yapılmış ödemelerin faizi ve güncellenmesi yapılarak mahsup edilmesi gerektiğini bütün bu nedenlerle davanın reddini talep etmiştir.
 
@@ -152,6 +158,8 @@ Olaydan sonra tarafların aralarında tanzim ettikleri maddi hasarlı trafik kaz
 ATK dan alınan rapor ile delil tespiti dosyasında trafik bilirkişisinden alınan rapor ile yargılama sırasında trafik bilirkişisinden alınan raporlar arasındaki çelişki giderildiği gibi , alınan raporda yapılan kusur değerlendirmesinin kazanın oluşum şekli ile tarafların ihlal ettikleri trafik kurallarına uygun olması nedeniyle hükme esas alınmasında isabetsizlik bulunmadığından kesinleşen kusur durumuna ilişkin davalı vekilinin istinaf isteminin reddi gerekmiştir.
 
 ## Adana BAM 3. HD 2025/2580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181126800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın reddine karar verildiği görüldü.
 
@@ -207,6 +215,8 @@ Mahkememizce kazaya ilişkin tarafların kusur oranının tespiti için dosya fe
 
 ## Sakarya BAM 3. HD 2025/2401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185270000)
+
 Davalı HDI Sigorta vekili cevap dilekçesinde; davaya konu kazaya karışan 41 ...
 
 …
@@ -238,6 +248,8 @@ Yapılan incelemeler, tazminat dosyası üzerinde yapılan inceleme, kaza tespit
 
 ## Adana BAM 3. HD 2025/2337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174904300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının davasının kabulü ile; 16.036,65 TL geçici işgöremezlik zararı ile 2.174,64 TL bakıcı gideri olmak üzere toplamda 18.211,28 TL maddi tazminatın 18.07.2019 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -267,6 +279,8 @@ Dava, itirazın iptali istemine ilişkindir.
 Davacı sigorta şirketi, dava dışı sürücünün kaza tarihinde geçerli ehliyeti bulunmadığından bahisle rücu talebinde bulunmaktadır. Davacı sigorta şirketi tarafından sigortalanan ... plakalı araç sürücüsü dava dışı Servet Güler'in kaza tarihinde geçerli ehliyeti bulunmadığı ve sigorta konusu araç, sürücü belgesine sahip olmayan kimse tarafından kullanılırken riziko meydana gelmekle rücu şartlarının oluştuğu anlaşılmaktadır. 2918 sayılı KTK 95 ve Poliçe Genel Şartlarının B 4 maddesi uyarınca sigortacının rücu edebileceği tazminat tutarı sürücünün kusur oranı ve zarar görenlerin gerçek zararı kadar olabilecektir (Yargıtay 17 HD 2019/3161 E-2021/85 K sayılı ilam).
 
 ## Adana BAM 9. HD 2025/2262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180236000)
 
 Davalı vekili cevap dilekçesinde özetle; davanın ... Genel Sigorta AŞ'ye ihbarını talep ettiklerini, davacının açmış olduğu davanın hukuki dayanaktan yoksun haksız ve kötü niyetli olduğunu, iddiaların hiçbirinin kabul edilir nitelikte olmadığını, eksperin görev alanını belirleyen yönetmeliğin dışına çıkarak rapor hazırladığını, dava dilekçesinde soyut bir şekilde belirtilmiş olan tazminat tutarının hiç bir şeklide maddi maddi dayanağı kanıtlayıcı belgesi bulunmadığını beyan ederek haksız ve mesnetsiz bir şekilde açılan davanın reddine karar verilmesini talep ve dava etmiştir.
 

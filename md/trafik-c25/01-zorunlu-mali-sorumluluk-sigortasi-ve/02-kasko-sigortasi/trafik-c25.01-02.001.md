@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792167800)
+
 Davacı vekili dava dilekçesinde; 16.08.2004 tarihinde davalı polis memuru ...'un sevk ve idaresindeki, davalı ... şirketine trafik sigortalı resmî araç ile davalı ...'in sevk ve idaresindeki belediye otobüsünün çarpışması sonucu ölümlü ve maddi hasarlı trafik kazası meydana geldiğini, kazada resmî araçta yolcu olarak bulunan ...'in vefat ettiğini, olay nedeni ile davalı ... tarafından ... mirasçılarına herhangi bir ödeme yapılmadığını, ölenin mirasçıları tarafından ... Asliye Hukuk Mahkemesinin 2005/284 E. sayılı dosyasında açılan davada verilen ve kesinleşen karar gereğince müvekkili Bakanlık tarafından 520.689,24TL'nin 25.06.2010 tarihinde ...
 
 …
@@ -32,6 +34,8 @@ Davalı ... vekili cevap dilekçesinde; ...
 Rücunun amacı, birlikte sorumlular arasında hakkaniyete göre denge kurmaktır. BK’nın 50. maddesi, hâkimin takdirini temel almıştır. Anılan madde hükmüne göre, ilgililerin birbirlerine karşı rücu hakları olup olmadığını ve varsa kapsamını hâkim takdir edecektir. Bu madde, her ne kadar birden çok kimselerin ortak kusurlarıyla zarar oluşturmalarını düzenlemiş ise de onu izleyen 51. maddedeki birden çok kişilerin değişik hukuksal nedenlerden sorumluluğunda da belirtilen kural geçerli olduğundan çok tipli teselsülde de hâkim, rücu kapsamını takdir durumundadır. Kusur, kapsam belirlemede etkin ise de hakkaniyet, onunla birlikte değerlendirilmesi gereken öğelerdendir.
 
 ## Yargıtay HGK 2022/754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792629400)
 
 Davacı vekili dava dilekçesinde; davalı şirkete zorunlu malî sorumluluk sigortası ile sigortalı olan aracın geri manevra yaptığı esnada müvekkili şirkete kasko sigortası ile sigortalı kamyona çarptığını, çarpışan iki aracın dava dışı ... Liman İnşaatı San.
 
@@ -50,6 +54,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759683300)
+
 Davacı vekili dava dilekçesinde; müvekkili şirkete kasko sigortalı araca davalının işleteni olduğu aracın tam kusurlu olarak arkadan çarpıp kaçtığını, sigortalısına ödenen hasar bedelinin tahsili amacıyla başlatılan takibe de davalı tarafça itiraz edildiğini ileri sürerek takibe vaki itirazın iptali ile davalının icra inkâr tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -66,6 +72,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720121900)
+
 Kasko sigortası niteliği itibariyle mal/zarar sigortası türlerinden olup bu sigorta sözleşmelerinde amaç uğranılan gerçek zararın karşılanmasıdır. Sigortacının halefiyeti de zarar sigortalarında geçerli olan “sebepsiz zenginleşme yasağı”nın bir sonucudur.
 
 …
@@ -73,6 +81,8 @@ Kasko sigortası niteliği itibariyle mal/zarar sigortası türlerinden olup bu 
 Yukarıda III-B) bendinde açıklanan nedenlerle birleşen davada davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan genişletilmiş gerekçe ve nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709857600)
 
 Davacı vekili dava dilekçesinde; müvekkiline trafik sigortalı, davalının işleteni olduğu aracın dava dışı sürücü idaresinde iken tam kusurlu ve tek taraflı yaptığı trafik kazası nedeniyle müvekkili şirketin araçta vefat eden yolcunun yakınlarına ödeme yaptığını, dava dışı sürücünün ehliyetsiz ve alkollü olarak araç kullanıp kazaya karıştığı tespit edildiğinden müvekkilinin ödenen bedel bakımından sigortalısına rücu şartlarının oluştuğunu ileri sürerek 138.761,23TL’nin ödeme tarihi olan 29.09.2010 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -90,6 +100,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2020/1001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638312000)
+
 Davacı vekili 12.11.2013 harç tarihli dava dilekçesinde; Kars 2. İcra Dairesinin 2012/1146 E. sayılı dosyasında yapılan icra takibinde davalının 04.11.2012 tarihli itiraz dilekçesi ile borca ve ferilerine itiraz etmesi üzerine takibin durduğunu, yapılan itirazda herhangi bir neden belirtilmediği gibi itirazın da haklı bir yanı bulunmadığını ileri sürerek takibe vaki itirazın iptaline, takibin devamına, davalının %40 icra inkâr tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
 …
@@ -105,6 +117,8 @@ Dava, kasko sigorta poliçesi kapsamında sigortalıya ödenen tazminatın rücu
 Önemle vurgulanmalıdır ki, takibe konu edilen alacaklar, tabi bulunduğu zamanaşımı süresine bağlıdır. Davacı, Kasko poliçesi kapsamında sigortalıya ödenen tazminatın rücuen tahsili amacıyla icra takibine yapılan itirazın iptalini talep etmektedir. Mülga 6762 sayılı Türk Ticaret Kanunu’nun (TTK) 1301. maddesinin 1. fıkrasında sigortacının sigorta bedelini ödedikten sonra hukuken sigorta ettiren kimse yerine geçeceği ve sigorta ettirenin oluşan zarardan dolayı üçüncü şahıslara karşı dava hakkı varsa bu hakkın, tazmin ettiği bedel nispetinde sigortacıya intikal edeceği belirtilmiştir. 818 sayılı BK’nın 60/2. maddesinde, tazminata konu edilen zarar suç teşkil eden bir eylemden kaynaklandığında, tazminat davası içinde bu eyleme öngörülen zamanaşımı süresinin uygulanacağı hususu hüküm altına alınmıştır. Bu noktada 2918 sayılı KTK’nın 109. maddesine değinmekte yarar bulunmaktadır. İlgili madde aynen;
 
 ## Yargıtay HGK 2019/431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512402000)
 
 Davalı vekili, kaza sırasında sigortalı araç sürücüsünün alkollü olduğunu ve salt alkolün etkisiyle kazanın meydana geldiğini, hasarın teminat dışında kaldığını bildirerek davanın reddini savunmuştur.
 
@@ -129,6 +143,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2018/1554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470189500)
+
 Davacı vekili 17.07.2011 tarihinde davalı ...’in sevk ve idaresindeki aracın Kurum sigortalısı ...’ın kullanmakta olduğu araca arkadan çarparak sigortalının ölümüne neden olduğunu, Kurum sigortalısının ölümü nedeniyle hak sahiplerine 157.540,27TL peşin sermaye değerli gelir bağlandığını, kazanın meydana gelmesinde ...’in tam ve asli kusurlu olduğu ileri sürülerek peşin sermaye değerli gelirin şimdilik 10.000,00TL’sinin davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı asil ... hak sahiplerine maddi ve manevi tazminat olarak 451.000,00TL ödeme yapıldığını, karşılığında hak sahiplerinden başka bir hak talep etmeyeceklerine dair yazı alındığını belirterek davanın reddinin gerektiğini savunmuştur.
@@ -142,6 +158,8 @@ Mahkemece 5510 sayılı Kanun’un 39. maddesi uyarınca taksirle meydana gelen 
 Bununla birlikte halef olan kişi rücu hakkı olan kişiye nazaran daha geniş imkanlara sahiptir. Rücu hakkı olan kimse, bu hakkını kullanabilmek için sadece alacaklıya ifada bulunduğunu ispatla yetinmez ayrıca rücua esas teşkil eden sebepsiz zenginleşme, vekaletsiz iş görme veya vekalet akdi gibi hukuki sebeplerden birinin varlığını da ispat etmelidir. Halefiyette ise ödemede bulunan kimse kural olarak sadece ödemeyi ispat etmekle yetinir (Kılıçoğlu A., Özel ve Sosyal Sigortalarda Halefiyet ve Rücu, AÜHFD, Yayın Tarihi: 1974, Sayı: 1, Cilt: 31, s.391). Halefiyet hâlinde borcu yerine getiren kişi alacaklının yerine geçerek aynen alacaklının konumuna sahip olur. Ancak bir borcu yerine getiren kimsenin alacaklının haklarına halef olabilmesi için halefiyetin kanunda açıkça öngörülmüş bulunması gerekir. Kanunda açıkça öngörülmediği sürece bir halefiyetin doğması mümkün değildir. Halefiyet kanunda belirtilmiş hâllerde doğar. Diğer bir anlatımla halefiyet hâlleri sınırlı sayıda olma (numerusclausus) kuralına bağlıdır.
 
 ## Yargıtay HGK 2018/1354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469949300)
 
 Davalı ... vekili; poliçe priminin ödenmemesi nedeniyle poliçenin daha sonra iptal edildiğini, kaza tarihi itibariyle geçerli bir sigorta poliçesi bulunmadığını bildirerek davanın reddini savunmuştur.
 
@@ -158,6 +176,8 @@ Zira sorumluluk davasındaki karar kesin hüküm oluşturmaz ise de rücu davas�
 SONUÇ: Davalı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2018/463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403683500)
 
 Davalı ... Pet.
 
@@ -178,6 +198,8 @@ Mevcut bu durum karşısında, davacılar davasını aracın zorunlu trafik sigo
 (II) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçelerle ONANMASINA …
 
 ## Yargıtay HGK 2015/1745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115304300)
 
 Davalılar vekili, davanın reddi gerektiğini savunmuştur.
 
@@ -249,6 +271,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2025/16318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202981400)
+
 Davacılar vekili asıl dava dilekçesinde; 28.09.2009 tarihinde davalı ... nezdinde ZMSS poliçesi ile sigortalı bulunan, davalı ...'ın maliki olduğu ve davalı ...'ın yolcusu olduğu araç ile zorunlu mali sorumluluk sigortası bulunmayan, davalı ...'ün sürücüsü olduğu, davalı ... Finansal Kiralama A.Ş.'nin maliki olduğu, davalı ...
 
 …
@@ -266,6 +290,8 @@ Açıklanan nedenlerle davalı ... vekili ve davalılar ..., ..., ... ve ... vek
 
 ## Yargıtay 4. HD 2025/15463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194988700)
+
 Davalı vekili cevap dilekçesinde; davacının davalı şirkete başvuru esnasında ibrazı zorunlu evrakın eksik olduğunu, bu nedenle yeterli değerlendirme yapılamadığından davacıya ödemenin yapılmadığını, sigorta şirketinin sorumluluğunun poliçe limiti ile sınırlı olduğunu ve sigortalı araç sürücüsünün kusuru oranında ve zarar nispetinde olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -281,6 +307,8 @@ Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlar�
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/8035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168093900)
 
 Davacı vekili dava dilekçesinde; ... 4 nolu Acil Sağlık Hizmetleri İstasyonu'nda kullanılan ambulansın, 22.12.2016 tarihinde ... İlçesi, ...
 

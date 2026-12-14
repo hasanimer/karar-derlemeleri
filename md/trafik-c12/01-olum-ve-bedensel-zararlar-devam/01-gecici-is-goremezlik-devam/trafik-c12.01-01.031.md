@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897217100)
+
 Davacı vekili dava dilekçesinde; 12/12/2018 tarihinde davalı ... Sigorta A.Ş’ye sigortalı aracın geri manevrası esnasında yaya olan müvekkili ...’ya çarptığını, kazazedenin kaza neticesinde %4 oranında sürekli maluliyetinin olduğunu, geçici iş göremezlik süresinin 9 ay olduğu ve bakıcı ihtiyacının 4 ay olduğunun belirlendiğini, maluliyet raporunun hükme esas alınmasını talep ettiklerini belirterek, fazlaya ilişkin hakları saklı kalmak kaydı ile 400,00 TL geçici iş göremezlik, 100,00 TL bakıcı gideri ve 4.500,00 TL sürekli iş göremezlik ve 1.311,00 TL adli tıp rapor ücreti olmak üzere toplam 6.311,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini istemiştir.
 
 …
@@ -44,6 +46,8 @@ Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 40. HD 2023/652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891711500)
+
 Ticaret AŞ'nin, KTK'nin 3 ve 85 inci maddesinin 1 inci fıkrası uyarınca trafik kazasından dolayı meydana gelen zarardan işleten sıfatıyla sorumlu tutulamasında isabetsizlik bulunmadığı gibi, 6098 sayılı Türk Borçlar Kanununun (TBK) 61 inci maddesi ile KTK'nin 85 inci maddesinin 1 inci fıkrası uyarınca aracın işletilmesinden doğan maddi ve manevi zararın tamamından müştereken ve müteselsilen sorumlu olduğundan, davalı ...
 Ticaret AŞ'nin vekilinin bu konulara yönelen istinaf nedenleri isabetli kabul edilmemiştir.ATK 3 üncü Adli Tıp İhtisas Kurulunun 16/4/2017 gün ve 11302 sayılı raporunda, davacılar ... ve ...'ın 8/1/2013 günü geçirdikleri trafik kazasına bağlı yaralanmalarının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği kapsamında maluliyetine neden olacak düzeyde olmadığından sürekli maluliyet tayinine yer olmadığı, davacı ...'ın iyileşme süresinin trafik kazası tarihinden itibaren 1,5 ay, davacı ...'ın iyileşme süresinin trafik kazası tarihinden itibaren 15 gün olduğu; davacı ...'ın 8/1/2013 tarihinde geçirdiği trafik kazasına bağlı yaralanmasının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğinden yararlanılarak ve mesleği bildirilmemekle "Grup 1" kabul edilerek "E" cetveline göre %5 oranında meslekte kazanma gücünden kaybetmiş sayılacağı, iyileşme süresinin kaza tarihinden itibaren dokuz ay olduğu belirtilmiştir.
 Aktüerya hesap bilirkişi ile hekim bilirkişiden oluşturulan bilirkişiler tarafından düzenlenen raporda ise davalı ...'ın 9 aylık geçici iş göremezlik dönem zararının 6.507,72 TL olduğu, sürekli iş göremezlik dönem zararının ise 44.236,04 TL olarak hesaplandığı, davacı ...'ın geçici iş göremezlik zararının 317,25 TL, davacı ...'ın ise geçici iş göremezlik zararının 951,75 TL olarak hesaplandığı, toplam 1.422,42 TL olarak hesaplanan tedavi giderinin 667,42 TL tutarındaki bölümünün kişi bazında ayrımının yapılamadığı belirtilmiştir.
@@ -53,6 +57,8 @@ Aktüerya hesap bilirkişi ile hekim bilirkişiden oluşturulan bilirkişiler ta
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı SGK vekilinin ilk derece mahkemesinin kararına yönelik istinaf dilekçesinin HMK'nin 352/1-b maddesi gereğince reddine, 2-Davacılar vekili ile davalılar ... Ticaret AŞ ve ... Ticaret Sanayi Limited Şirketi vekillerinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurularının, HMK'nin 353/1-b/1 inci maddesi gereğince ayrı ayrı esastan reddine …
 
 ## Ankara BAM 35. HD 2023/635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898193100)
 
 Davacı vekili dava dilekçesinde;
 28.12.2015 tarihinde davalı sigorta şirketi tarafından ZMM sigorta poliçesi düzenlenen araç sürücüsü ...’in, sevk ve idaresindeki otobüs ile seyri sırasında tek taraflı yaralamalı trafik kazası gerçekleştiğini,bahse konu tek taraflı trafik kazası sebebiyle kazaya karışan belediye otobüsünün içinde yolcu konumunda bulunan davacının ağır şekilde yaralandığını , davalı sigorta şirketi tarafından 25.07.2016 tarihinde davacıya 24.116,00 TL maddi tazminat ödemesi yapıldığını,ancak yapılan bu ödemenin yetersiz olduğunu belirterek fazlaya ilişkin her türlü hakları saklı kalmak üzere şimdilik geçici iş göremezlik tazminatı için 50,00 TL, sürekli iş göremezlik tazminatı için 50,00 TL, bakıcı giderleri için 50,00 TL ve SGK tarafından karşılanmayan zorunlu tedavi giderleri için 50,00 TL olmak üzere toplam 200,00 TL maddi tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalı sigorta şirketinden tahsiline karar verilmesini talep etmiş,ıslah dilekçesi ile, geçici iş göremezlik tazminat talebini 10.578,45TL,sürekli iş göremezlik tazminat talebni 114.480,66TL,SGK tarafından karşılanmayan tedavi gideri talebini 5.000,00TL, bakıcı gideri talebini 14.796,86TL olarak
@@ -99,6 +105,8 @@ Davalı ... vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 26. HD 2023/579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947173000)
+
 Davacı vekili, 07.11.2015 tarihinde davalılardan ...
 
 …
@@ -136,6 +144,8 @@ Bu durumda davacı ... yı kusursuz, davalı karşı araç sürücüsü ... ın 
 
 ## İstanbul BAM 40. HD 2023/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891481300)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -150,6 +160,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekili ile dav
 …
 
 ## İstanbul BAM 9. HD 2023/550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882839500)
 
 Kaza tespit tutanağının kaza anında değil, sonradan gıyabında düzenlendiğini, maddi gerçekleri yansıtmadığını, nitekim kazanın taraflarının imzalarının tutanakta bulunmadığını, çift geliş-gidiş olan Milas-Bodrum karayolunda, olay günü sevk ve idaresindeki araç ile sol şeritte gitmekte iken, sağ şeritte bulunan davacı yan idaresindeki aracın, hiçbir sinyal vermeden önüne kırdığını, kazanın akabinde olay yerine ambulans sevk edildiğini, yaralılarla birlikte hastaneye gittiğini, hastanede iken kendilerini ve tanıkları dinlemeden polis tarafından tutanak tutulduğunu, kendisi arkadan çarpmış gibi rapor tanzim edildiğini, söz konusu olayda hiçbir kusuru bulunmadığını, kazayı gören tanıkları da olduğu halde davacı tarafın asli kusuru dikkate alınmadığından eşit verilen kusur oranlarının usul, yasa ve hakkaniyete aykırı olduğunu, kabul anlamma gelmemek kaydı ile olayda kusuru olmamakla birlikte maaşlı bir işçi olup tek gelir kaynağının maaşı olduğunu, hükmedilen manevi tazminatın fahiş olduğunu, davacının bu davayı zenginleşme aracı olarak kullandığını belirterek istinaf yasa yoluna başvurmuştur.
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından, 03/05/2015 tarihinde davacı ...'ın kullandığı ... plakalı araç ile davalı ...'in kullandığı ... plakalı aracın çarpışması ile meydana gelen trafik kazasında ... araçta sürücü ve yolcu konumunda bulunan davacıların yaralandığı iddiası ile maddi ve manevi tazminat talep ettiği anlaşılmıştır. Aynı kaza nedeniyle ceza yargılamasının yapıldığı Milas 3.Asliye Ceza Mahkemesinin 05/03/2018 Esas sayılı dosyasında alınan ATK kusur raporuna göre davacı ... ile davalı ...'in eşit kusurlu oldukları, yine aynı ceza dosyasındaki bilirkişi ...'ın raporuna göre de iki tarafın kusurlu oldukları tespit edilerek bildirilmiştir.

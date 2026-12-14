@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2024/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005617200)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -57,6 +59,8 @@ Davalı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN
 
 ## İstanbul BAM 9. HD 2024/251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004424500)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -69,6 +73,8 @@ Mahkemece alınan kusur raporu ile ceza soruşturması sırasında alınan kusur
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Asıl ve birleşen davada davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010185600)
 
 İlk Derece Mahkemesi tarafından, dava açılma aşamasında rücu sebebi olarak belirtilen ve yargılama sürecinde de yinelenen “Olay Yeri Terk” rucu sebebi olarak değerlendirilmeden davanın reddine karar verildiğini, Oysaki 01.06.2015 tarihinde yürürlüğe giren Zorunlu Mali Mesuliyet Sigorta Poliçesi Genel Şartlarının “Zarar Görenlerin Haklarının Saklı Tutulması ve Sigortacının Sigortalıya Rucu hakkı” başlıklı B.4 maddesinin (f) bendinde;“(f) Bedeni hasara neden olan trafik kazalarında sigortalının veya eylemlerinden sorumlu olduğu kişilerin, tedavi veya yardım amaçlı sağlık kuruluşuna gitme, can güvenliği nedeniyle uzaklaşma gibi zorunlu haller hariç olmak üzere, olay yerini terk etmesi veya kaza tutanağı, alkol raporu vb. kazanın oluş koşullarına ilişkin gereken belgelerin düzenlenmesi yükümlülüğüne aykırı davranması halinde” sigorta şirketinin sigortalısına rucu edebileceği düzenleme altına alındığını, olay yerini terk, sigortalıya rücu edilebilecek haller arasında sayılmış olmasına rağmen Yerel Mahkemece dikkate alınmadığını, dava dışı sürücünün kaza anında alkollü olduğu Mahkemenin de kabulünde olduğunu, bilirkişi raporundaki kazanın alkolün etkisi altında meydana gelmediği
 tespitinde hatalı olduğunu, kaza alkolün etkisi altında meydana geldiğini, yasal düzenlemeler ve emsal kararlar gereğince kazanın salt alkolün etkisi altında gerçekleşmesi rucu şartı olarak kabul edilemeyeceğini, hükmedilen vekalet ücreti de avukatlık asgari ücret tarifesine aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, sigorta sözleşmesinden doğan rücuan tazminata dayalı itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Mahkemece ilk verilen davanın kabulüne ilişkin hükmün istinaf edilmesi üzerine Dairemizin 24/12/202 tarih, 2019/2816 Esas ve 2021/2250 Karar sayılı kararı ile "...
@@ -83,6 +89,8 @@ Kabule göre İlk Derece Mahkemesince maddi tazminat davasının tamamının red
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005381400)
 
 Davacı vekili dava dilekçesinde; 24/04/2018 tarihinde davalı sürücü...'ın, sevk ve idaresinde olan araçla seyri sırasında karşıdan karşıya geçmekte olan davacı yayaya çarpması sonucu vücudunda kırık oluşacak ve hayati tehlike oluşturacak şekilde ağır yaralandığını, kazanın meydana gelmesinde araç sürücüsünün kusurlu olduğunu belirterek, fazlaya dair hakları saklı kalmak kaydıyla 300,00 TL geçici iş göremezlik, beden gücündeki eksilme nedeniyle 300,00 TL, tedavi harcamaları için 300,00 TL, davacının bozulan psikolojisine ilişkin gerekli uzman yardımı için 50,00.TL, bakıcılık hizmetleri için 50,00.TL tazminat olmak üzere şimdilik 1.000 TL maddi tazminatın ve 50.000.TL manevi tazminatın olay tarihi olan 24/04/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, karar verilmesini talep etmiştir.
 
@@ -102,6 +110,8 @@ Dosya kapsamına, toplanan delillere ve mahkeme gerekçesine göre mahkemece hü
 
 ## İstanbul BAM 40. HD 2024/229 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018110200)
+
 TBK'nın "manevi tazminat" başlıklı 56/1.maddesine göre, "Hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir." TBK’nin 56/1. maddesi gereğince, hükmedilecek para, zarara uğrayanda manevi huzur duygusunu doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir. O halde, tazminatın miktarı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerektiği kadar olmalıdır. Hakim, bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
 Manevi tazminat takdir edilirken, tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli, davacının uğradığı zararın kapsamı, davalının sorumluluğunun niteliği, kusur oranları ve özellikle caydırıcı bir etki doğuracak düzeyde olması gerektiği de göz önünde tutularak, meydana gelen trafik kazası sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla olay tarihindeki paranın alım gücüne uygun düşen tutarlara hükmedilmesi gerekmektedir. Bu açıklamalara göre, kazanın oluş şekli, davacıdaki yaralanmanın niteliği ile kusur oranları ve tarafların dosyaya yansıyan ekonomik ve sosyal durumları değerlendirilerek, manevi tazminat müessesinin amacı ve hakkaniyet ilkesi de dikkate alınarak takdir edilen manevi tazminatın yeterli olduğu kanısına varılmıştır. Somut olayda, davalı vekilinin kusura ilişkin istinaf talebi bakımından değerlendirme yapıldığında;
 Mahkemece alınan 13/10/2017 kusur bilirkişi raporuna göre davalı sürücünün tam kusurlu, davacı yayanın ise kusursuz olduğu, yine itirazlar sonucunda alınan ATK Trafik İhtisas Kurulunun 06/11/2019 ve 08/07/2021 tarihli rapolarına göre de davalı sürücünün %100, yaya davacının ise kusursuz olduğu bildirilmiştir.
@@ -111,6 +121,8 @@ Mahkemece alınan 13/10/2017 kusur bilirkişi raporuna göre davalı sürücün�
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin ve davalı ... vekilinin istinaf başvurularının HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 35. HD 2024/225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999314600)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait ... plakalı ticari aracın Ankara ili Altındağ ilçesi İstiklal caddesinde seyir halinde iken, ...'in sevk ve idaresindeki ... plaka sayılı araç ile kazaya karıştığı, müvekkiline ait aracın hasar durumu ve hasar bedelinin tespiti amacıyla delil tespiti yaptırıldığını, Ankara 6. Sulh Hukuk Mahkemesinin 2020/57 D.İş sayılı dosyası ile araçta toplam 35.100,00 TL hasar meydana geldiği görüş ve kanaatine varıldığını, davalı şirket tarafından uzunca bir süre işlem yapılmaması üzerine davalı şirket aleyhine Ankara 11. İcra Dairesinin 2020/8007 E. sayılı dosyası ile takip başlatıldığını, davalı yanın haksız, kötü niyetli ve süreci uzatmak amacıyla itiraz ettiğini, arabuluculuk görüşmelerinde sonuç alınamadığını ileri sürerek Ankara 11.
 
@@ -136,6 +148,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b.1.
 
 ## İstanbul BAM 8. HD 2024/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006576100)
+
 Dosyada da mevcut ... tarafından hazırlanan bilirkişi raporunda müvekkilinin %25 kusurlu bulunduğu, ancak trafik kazasında kusurun ispatı için Tahkim Komisyonu'nun sınırlarını aşacak şekilde tanık, keşif, bilirkişi ve sair delillerin toplanması ve Adli Tıp Kurumu Trafik İhtisas Dairesi'nce kusur tespitinin yapılması gerektiğinden Sigorta Tahkim Komisyonu'nun kararının aslında bir nevi el çekme mahiyetinde olduğu, söz konusu kazaya ilişkin hukuk mahkemeleri tarafından inceleme yapılmasına engel teşkil edecek nitelikte bir karar olmadığı, kararın kesin hüküm sayılmaması gerektiği hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir. (1)Bilindiği gibi kesin hüküm, ilişkin olduğu konuda uyuşmazlığı ortadan kaldırır. Bu yüzdendir ki açılan bir dava hakkında kesin hüküm bulunmaması bir yargılama koşulu olup, mahkemece re'sen gözetilmesini gerektirir.(HMK.m.303) Tarafları, dava konusu ve dava sebebi aynı olan kesinleşmiş karar, sonradan açılan dava için kesin hüküm teşkil eder.
 Gerek maddi, gerek şekli anlamda kesin hüküm dava şartlarından olmakla hâkim tarafından kendiliğinden gözetilir ve varlığı saptandığı takdirde kesin hükmün varlığı nedeniyle davanın reddi gerekir. Bir kararın kesin hüküm oluşturup oluşturmayacağının değerlendirilmesi için de, evvelce verilen kararın usulüne uygun şekilde kesinleştirilmiş olması zorunludur. Anayasa Mahkemesi'nin 2005/465 nolu başvuru üzerine yaptığı inceleme sonucunda verilen 12/09/2018 günlü kararda; hakem heyeti kararları ile ilgili olarak, kararın mahkemece tebliğ edilmesi gerektiğine hükmedilmiş ve bu kararla aynı mahiyette bulunan Yargıtay 17. Hukuk Dairesi'nin 04/12/2018 gün ve 2018/5787 E.- 2018/11726 K.
 
@@ -144,6 +158,8 @@ Gerek maddi, gerek şekli anlamda kesin hüküm dava şartlarından olmakla hâk
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Bilgileri karar başlığında yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun kabulü ile kararın HMK'nın 353/1-a/4.madde hükmü uyarınca kaldırılmasına …
 
 ## Adana BAM 3. HD 2024/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986294200)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının maddi tazminat talebinin ödeme zararı karşıladığından reddine, davacının manevi tazminata ilişkin açmış olduğu davasının daha önce ödeme aldığından reddine karar verilmiştir.
 

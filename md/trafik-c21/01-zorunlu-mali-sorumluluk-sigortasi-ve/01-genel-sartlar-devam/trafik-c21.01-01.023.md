@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2023/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865189400)
+
 Şahıslara Karşı Mali Sorumluluk Genel Şartları çerçevesinde ve poliçede yazılı bu teminata ait sigorta bedeline kadar temin edilmektedir." düzenlemesine; poliçenin 1. sayfasında "3. şahıs mali mesuliyet sigortası" başlığı altında "Bu teminat; sigortalının beyan edeceği ve buna göre poliçede yazılacak limit üzerinden temin edilir. Sigortalıyı, sigortanın mer'iyet müddeti esnasında vukua gelecek bir hadise neticesinde, a) Üçüncü şahısların ölmesi, yaralanması veya sıhhatinin muhtel olması, b) Üçüncü şahıslara ait mallarda ziya ve hasar (maddi zarar va ziyanlar) husula gelmesi sebebiyle, poliçede gösterilen sıfat, faaliyet ve hukuki münasebetlerinden dolayı, kendisine karşı, üçüncü şahıslar tarafından ileri sürülecek zarar ve ziyan taleplerinin neticelerine karşı, T.C.'nin hukuki mesuliyete müteallik mevzuatı hükümleri dairesinde ve poliçede tespit olunan meblağlara kadar temin eder." düzenlemesine; poliçenin 16. sayfasında "3. şahıs mali mesuliyet sigortası" başlığı altında "3. Şahıs Mali Mesuliyet Sigortası Genel Şartlarının 3.
 Maddesi 8 B 1-2 maddeleri kesin teminat haricidir." düzenlemesine yer verildiği, teminat harici haller konusunda 3. şahıs mali mesuliyet sigortası genel şartlarına atıf yapıldığı anlaşılmıştır. Somut olayda, davalı sigorta şirketinin sigortalısına ait ... plakalı aracın (forklift) çarpması sonucu ... plakalı araçta meydana geldiği belirtilen hasar sebebi ile değer kaybı oluştuğundan bahisle başlatılan icra takibine karşı itiraz üzerine işbu davanın açıldığı, davalının, Kobi Paket Sigorta Poliçesinde değer kaybı ile ilgili bir teminat bulunmadığından davanın reddini savunduğu, Mahkemece ise savunma doğrultusunda davanın reddine karar verildiği anlaşılmıştır. Oysa verilen karar dosya kapsamı ve mevcut delil durumuna uygun düşmemektedir. Şöyle ki hasara sebebiyet verdiği iddia edilen araç dava dışı ... San. Tic.
 
@@ -38,6 +40,8 @@ Somut olayımıza gelince; eldeki uyuşmazlığın, sigortalı aracın karışt�
 Davaya Denizli Asliye Ticaret Mahkemesi’nce bakılması gerektiği halde davaya Antalya Tüketici Mahkemesi'nce bakılması gerektiği belirtilerek görevsizlik kararı verilmesi usul ve yasaya aykırı olup, HMK'nın 353/1-a, 353/3 maddeleri gereğince, Denizli Asliye Ticaret Mahkemesinin 27/10/2022 tarih ve ... esas ... karar sayılı görevsizlik kararının KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/80 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866527600)
 
 Davacı vekili, davalı .... A.Ş.'ye ait ... plakalı sayılı aracın davacı sigorta şirketi tarafından 27.11.2013 tarih, ... no'lu zorunlu mali mesuliyet sigorta poliçesi ile sigortalandığını, aracın ... idaresinde bulunduğu sırda... idaresinde bulunan araç ile çarpıştığını, meydana gelen kaza sonucu yaralanan...’e 17.310-TL ödeme yapıldığını, araç sürücüsü ...'ın 0,86 promil alkollü, ehliyetsiz olduğunu, KTK.nın 95. Maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.4. maddesi gereğince rücu şartlarının oluştuğunu belirterek 17.310,00-TL’nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -62,6 +66,8 @@ Taraflar arasında 27.11.2013 tarihinde düzenlenen zorunlu mali sorumluluk sigo
 Davacı sigorta şirketi vekilinin istinaf başvurusunun KABULÜ İLE; HMK.nın 353/1.a.6 maddesi gereğince ilk derece mahkemesi kararının KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/75 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865607600)
 
 Davacı vekili dava dilekçesinde; 06.06.2018 tarihinde, davacıya ait Almanya plakalı ... model araca, davalı sigorta şirketine zorunlu trafik sigorta poliçesi ile sigortalı olup dava dışı sürücü ... sevk ve idaresindeki çekici ve buna bağlı römorkun çarpması sonucunda davacıya ait aracın hasarlandığını, Almanya'da yaptırılan eksper incelemesine göre araca ilişkin 5.485,42 Euro hasar bedeli ve 195 Euro mahrumiyet bedeli hesaplandığını, davacı tarafından davalı sigorta şirketinden poliçe limiti ile sınırlı olarak 36.000,00 TL talep edildiğini, sigorta şirketi tarafından ödeme yapılmadığını belirterek, 36.000,00 TL'nin başvuru tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline, ekspertiz bedeli ve tercüme masraflarının yargılama giderlerine dahil edilmesine karar verilmesini talep etmiştir.
 
@@ -97,6 +103,8 @@ Davalı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847130900)
+
 İDM'ce taraf delilleri toplanılmak suretiyle bilirkişi incelemeleri yaptırıldığı, Ankara ATK Trafik İhtisas Dairesi'nin 02.11.2018 tarihli raporunda dava konusu trafik kazasının meydana gelmesinde davacı tarafa ait araç sürücüsünün %75 ve davalı sigortalı araç sürücüsünün ise %25 oranında kusurlu olduğu, dava konusu trafik kazası nedeniyle davacıya ait araçta KDV dahil toplam 19.105,34 TL'lik hasar meydana geldiği ve 01.06.2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar ZMMS Genel Şartları Ek'inde belirtilen Değer Kaybı Hesaplaması dikkate alınarak yapılan hesaplama neticesinde dava konusu araçta 1.500,00 TL değer kaybı meydana geldiğinin rapor edildiği, bilahare talimat mahkemesi kanalıyla aldırılan İTÜ'den oluşan 3 kişilik makina mühendisinden alınan 15.11.2019 tarihli heyet raporunda her ne kadar Ankara ATK Trafik İhtisas Dairesi tarafından düzenlenen raporda dava konusu trafik kazasının meydana gelmesinde davalı taraf sürücüsünün %25, davacı taraf sürücüsünün %75 oranında kusurlu olduğu bildirilmiş ve yine Sigorta Bilgi ve Gözetim Merkezi kayıtlarında da davalı sigortalı araç sürücüsünün %100 oranında kusurlu olduğu kayıtlara geçmiş ise de her iki rapor arasında açık
 fark olması nedeninin kavşağın farklı şekilde değerlendirilmesinden kaynaklandığı,Ankara ATK Trafik İhtisas Dairesi'nce düzenlenen raporun kazanın oluşuna uygun olmadığı sonucuna varıldığı, KTK'nun kavşaklarda geçiş ile ilgili 57.maddesinin 5 nolu bendi gereğince tali yoldan anayola çıkan sürücülerin anayoldan gelen araçlara ilk geçiş hakkını vermelerinin gerektiği, buna göre davacı aracının olay sırasında anayolu takiben seyretmekte olduğundan tali yoldan gelerek kavşağa yaklaşırken hızını azaltmayan ve anayolda seyreden aracın yan tarafına çarpan sigortalı aracın sürücüsünün olayda asli kusurlu ve %80 oranında kusurlu olduğu, davacı tarafa ait araç sürücüsünün ise kendi yönetimindeki otomobil ile seyri sırasında kavşağa yaklaşırken tedbirli davranıp görüşünün açık olmasına rağmen tali yoldan gelen ve duramayacak kadar yaklaşmış olan aracı fark ederek kazayı önleyici tedbir alamadığından dolayı olayda %20 oranında tali kusurlu olduğu sonuç ve kanaatine varıldığı bildirilmiş, yine aynı bilirkişi heyetinden aldırılan ek raporda dava konusu trafik kazası nedeniyle davacıya ait araçta KDV dahil toplam 17.807,38 TL'lik hasar meydana geldiği, sigortalı araç sürücüsünün dava konusu
 trafik kazasının meydana gelmesinde %80 oranındaki kusuru dikkate alındığında davalı sigorta şirketinin hasarın (17.807,38 x %80=) 14.245,90 TL'sinden sorumlu olduğu, yine aynı bilirkişi heyeti tarafından düzenlenen ek raporda tespit edildiği üzere 01.06.2015 tarihinde yürürlüğe giren ZMMS Genel Şartları Ek-1'de belirtilen kriterler dikkate alınarak yapılan hesaplama neticesinde dava konusu trafik kazası nedeniyle davacıya ait araçta 655,40 TL'lik değer kaybı meydana geldiği, davalı sigortalı araç sürücüsünün %80 oranındaki kusuru dikkate alındığında davalı sigorta şirketinin araçtaki değer kaybına ilişkin tazminatın (655,40 TL x %80=) 524,32 TL'lik kısmından sorumlu olduğu değerlendirilerek davanın kısmen kabulüne karar verildiği anlaşılmıştır.
@@ -108,6 +116,8 @@ Her ne kadar istinaf eden tarafça dosyada alınan raporlar arasında çelişki 
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2022/2454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849638100)
 
 Davacılar vekili dava dilekçesinde; 09/09/2017 tarihinde ...’un idaresindeki araç ile seyir halinde iken lastiğinin patlaması neticesinde kontrolünü kaybederek refüje çarpması sonucu tek taraflı trafik kazası meydana geldiğini, aracın davalıya trafik sigortalı olduğunu, araçta yolcu olarak bulunan davacı ... ve ...'un ağır şekilde yaralandığını belirterek şimdilik her bir davacı için 100,00’er TL sürekli iş göremezlik tazminatı ve 50,00’şer TL geçici bakım ve bakıcı gideri olmak üzere toplam 300,00-TL maddi tazminatın davalıdan temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiş; 08/01/2020 tarihli bedel artırım dilekçesi ile davacı ... yönünden talebini 162.316,89-TL sürekli iş göremezlik tazminatı, 2.176,08-TL geçici bakıcı gideri olarak, davacı ... yönünden sürekli iş göremezlik tazminatı talebinin 329.950,00-TL’sına yükseltmiştir.
 
@@ -128,6 +138,8 @@ ZMSS genel şartlarının az yukarıda değinilen Anayasa Mahkemesi Kararı gere
 Davalı ...Sigorta A.Ş. vekilinin istinaf talebinin 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2022/2401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849654900)
 
 Davacı vekili dava dilekçesinde; Davalı tarafa ait araç ile davacı şirkete ait aracın karıştığı kaza neticesinde davacı aracında değer kaybı meydana geldiğini, davacı tarafın %25, karşı tarafın %75 oranında kusurlu olduğunu, araçtaki değer kaybının ekspertiz raporuna göre 18.300,00-TL olduğunu, kusur oranı düşüldükten sonra 13.275,00-TL olduğunun tespit edildiğini, davacının ekspertiz raporu için 360,17-TL ödediğini, alacak nedeniyle Ankara 10. İcra Müdürlüğü'nün 2017/22644 Esas sayılı dosyasında takip başlatıldığını ancak davalıların tamamı tarafından borca itiraz edildiğini, davalıların zarardan müştereken ve müteselsilen sorumlu olduğunu beyanla icra dosyasına yapılan itirazın iptalini, %20'den aşağı olmamak üzere inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -171,6 +183,8 @@ Davalı... vekilinin istinaf talebinin HMK.nın 353/1-a-6 maddesi gereğince KAB
 
 ## Gaziantep BAM 17. HD 2022/2326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889252800)
+
 Davalı vekili cevap dilekçesinde özetle; meydana gelen kazada şirketlerinde sigortalı aracın kusurunun bulunmadığını, A olayın oluş biçimi, kusur oranı, değişen parçalar, aracın yaşı, kilometre kaydı dikkate alındığında davacı tarafın Karayolları ....... Sorumluluk Sigortası kapsamında olmayan zararının tazmininden şirketlerinin sorumlu olmayacağını beyanla davanın reddine karar verilmesini talep etmiştir.
 
 Mahkemece yapılan yargılama sonunda; davanın kabulü ile....... TL maddi tazminatın (değer kaybı) temerrüt tarihi olan ...... tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
@@ -203,6 +217,8 @@ Her ne kadar; ZMMS kapsamında ... şirketinin sorumluluğu açısından, ZMMS G
 Davalı ... ... AŞ. vekilinin istinaf başvurusunun KABULÜ ile Ankara 10. Asliye Ticaret Mahkemesi tarafından verilen 23.06.2020 tarihli 2017/368 Esas 2020/254 Karar sayılı kararının, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/2103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852204400)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin sorumluluğunun sona erdiğini, davacının zararı karşılandığını, davayı kabul anlamına gelmemekle birlikte, müvekkili şirketin sorumluluğunun trafik poliçesindeki limitler ve sigortalı araca atfedilebilecek kusur ile sınırlı olduğunu bildirerek, davanın, zamanaşımı ve esastan reddine karar verilmesini talep ettiği görülmüştür.
 

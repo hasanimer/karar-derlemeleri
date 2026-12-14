@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748871500)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -53,6 +55,8 @@ Mahkemece davacı vekilinin talebi üzerine konusunda uzman bilirkişilerden al�
 
 ## Gaziantep BAM 17. HD 2022/505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754100700)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacı iddialarının ispatlanması gerektiğini, müterafik kusur ve hatır taşıması indirimi yapılması gerektiğini belirterek davanın reddini talep etmiştir.
 
 Mahkemece yapılan yargılama sonunda davanın kısmen kabulü ile; ... havale tarihli hesap bilirkişi raporuna göre ... TL olarak hesap edilen maddi tazminat miktarından %20 hatır indirimi yapılarak hesap edilen ...
@@ -66,6 +70,8 @@ Dava trafik kazası nedeni ile maddi tazminat istemine ilişkindir.
 Hükme esas alınan maluliyet raporunun kaza tarihinde yürürlükte bulunan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre tesis edildiği ve rapor içeriğine göre belirlenen maluliyet durumunun kaza ile illiyet bağının olduğu anlaşıldığından ve 2918 sayılı KTK.nun 98/1, 99/1. maddeleri ile Zorunlu Mali Sorumluluk Sigorta Poliçesi Genel Şartları'nın B.2. maddesi uyarınca rizikonun, bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş günü içinde sigortanın tazminatı ödeme yükümlülüğü bulunmakta, bu sürenin sonunda ödememe halinde temerrüt gerçekleştiğinden davacı tarafça davadan önce davalı sigorta şirketine başvuruda bulunduğu başvurunun 08/03/2018 tarihinde tebliğ edildiği ve mahkemece 8 iş günü sonrasında temerrüdün gerçekleştiği kabul edilerek faiz başlangıcının belirlendiği anlaşıldığından davalı tarafın faiz başlangıç tarihi ve maluliyet raporuna ilişkin istinaf itirazları yerinde görülmemiştir.
 
 ## İstanbul BAM 40. HD 2022/501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752263100)
 
 Davacılar vekili dava dilekçesinde özetle; davalı ...
 
@@ -91,6 +97,8 @@ Davalılar ... Sigorta AŞ vekili ile ...vekilinin istinaf başvurularının kab
 
 ## İstanbul BAM 9. HD 2022/499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745270500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -104,6 +112,8 @@ Mahkemece aldırılan 06/11/2017 tarihli kusur raporunda özetle; davacı sürü
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2022/497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765105600)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemlerine ilişkindir.
 
@@ -137,6 +147,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile Ankara 6. Asliye Ticaret Mah
 
 ## İzmir BAM 20. HD 2022/412 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739524600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, 17.05.2014 tarihinde, saat 04:30 sıralarında Gaziemir-Karabağlar İstikametinde kendi idaresindeki ... plakalı aracında seyir halinde iken, yolun ortasında duran kamyonu farkettiğini ve araca çarpmamak için manevralar yaptığını, ancak yağışlı havanın da etkisiyle kamyonun sol arka kısmına çarptığını, bu esnada başka bir aracın da müvekkilin aracına çarpması neticesinde zincirleme trafik kazası meydana geldiğini, çarpmanın etkisiyle müvekkilinin araçtan fırlayarak, kötü bir şekilde yaralandığını, kaza sonrasında kimsenin şikayetçi olmaması nedeniyle, İzmir Cumhuriyet Başsavcılığı tarafından 12.06.2014 tarihinde kovuşturmaya yer olmadığına dair karar karar verildiğini, meydana gelen kaza nedeniyle müvekkilinin sağ bacağında parçalı kırıklar oluştuğunu ve vücudunda da çeşitli yaralanmalar meydana geldiğini, müvekkilinin kaza sonrasında Dokuz Eylül Üniversitesi Uygulama ve Araştırma Hastanesinde tedavi gördüğünü, 02.02.2015 tarihinde heyet raporu alındığını, alınan heyet raporunda müvekkilinin fonksiyon kaybı (özür) oranının %36 olarak belirlendiğini, müvekkilinin, söz konusu kaza sebebiyle oluşan maddi kayıplarının telafisini
 teminen, davalı ... şirketine gerekli başvuruları yaptığını, ancak davalı ... şirketinin, müvekkilinden yeni bir sağlık kurulu raporu almasını istediğini ve dolayısıyla müvekkilinin talebinin haksız olarak reddedildiğini belirterek, tazminat alacağının tam olarak belirlenmesinin dava tarihi itibariyle mümkün olmaması nedeniyle, müvekkilinde oluşan fonksiyon kaybı nedeniyle, fazlaya ilişkin hakları saklı kalmak üzere 10.000,00-TL tutarındaki tazminatın davalı firmadan zorunlu trafik sigortası poliçesi hükümleri gereğince ve kaza tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan tahsiline, yargılama giderleri ve vekâlet ücretinin davalı tarafa yükletilmesine karar verilmesini dava ve talep ettiği görülmüştür.
 
@@ -163,6 +175,8 @@ Davalı vekilinin İzmir 5. Asliye Ticaret Mahkemesi'nin 08/11/2018 tarihli 2015
 
 ## İstanbul BAM 9. HD 2022/393 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740425400)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -179,6 +193,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2022/353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743482700)
+
 Trafik kazalarına ilişkin kusur incelemeleri teknik bir konu olması nedeniyle Adli Tıp Kurumu ya da Trafik Fen Heyeti gibi uzman kurullarca incelenip rapor düzenlenmesi gerektiği, trafik ve kusur konusunda uzmanlığı anlaşılamayan makine mühendisi bilirkişiler tarafından yapılan değerlendirmelerin teknik inceleme şeklinde nitelendirilmesi olanağının bulunmadığı, dava konusu olayla ilgili ceza yargılaması sonucunda Yargıtay denetiminden geçerek kesinleşen karar ile kusur olgusunun kesinleştiği, buna göre sürücünün tali kusurlu olduğu, olayda ceza yargılaması ile kesinleşen olgunun dışına çıkılarak farklı kusur oranı üzerinden değerlendirme yapma olanağı kalmadığı halde sürücünün asli kusurlu değerlendirilmesi suretiyle belirlenen kusur oranı üzerinden yapılan hesaplama ve varılan sonuçların hukuka aykırı olduğu, kusur oranını kabul manasına gelmemek üzere destek paylarının da yüksek hesaplandığı, müteveffanın tüm gelirinin yarısını eşine ayıracağı varsayımı ile yapılan hesaplamanın sebepsiz zenginleşmeye yol açacak mahiyette olduğu, faizin başlangıç tarihinin ve temerrüt tarihinin yanlış hesaplandığı, tüm belgelerle usulünce başvuru olmadığı halde temerrüt tarihinin yanılgılı
 değerlendirme ile hesaplanması sonucu tesis edilen kararın gerçek zararın tazmini ilkesine uygun düşmediği, hususlarına ilişkindir. İstinaf edenlerin sıfatı ve istinaf sebepleri ile kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan incelemede; Dava, trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -187,6 +203,8 @@ değerlendirme ile hesaplanması sonucu tesis edilen kararın gerçek zararın t
 HÜKÜM/ Gerekçe uyarınca, 1-)İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 14/05/2019 tarih ve 2015/114 Esas 2019/522 Karar sayılı kararına karşı davalı S.S Koru Sigorta Kooperatifi vekilinin istinaf başvurusunun HMK'nun 353/1-b/1 maddesi gereğince esastan REDDİNE, davacılar vekili ile davalı ... vekilinin tarafından yapılan istinaf başvurularının ayrı ayrı kısmen KABULÜNE (HMK'nın 353/1-b/2 m.d), a/İstinaf yasa yoluna başvuran davacılar ve davalı tarafından yatırılan nispi istinaf karar ve ilam harcının talep halinde iadesine, b/İstinaf yasa yolu başvuran davalı S.S Koru Sigorta Kooperatifinin yatırması gereken 3.043,93-TL nispi istinaf karar ve ilam harcının peşin yatırılan 761,00-TLnin düşümü ile bakiye 2.327,93-TL harcın bu davalıdan tahsili ile hazineye gelir kaydına, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, d/İstinaf yasa yoluna başvuranlar tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerilerinde bırakılmasına, 2-)İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 14/05/2019 tarih ve 2015/114 Esas 2019/522 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2022/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743608500)
 
 İlk derece mahkemesince yapılan yargılama sonunda;
 "Tüm dosya kapsamı birlikte değerlendirildiğinde; açılan davanın trafik kazasından kaynaklı maddi manevi tazminat talepli olduğu, mahkememizce meydana gelen kazada kusur durumunun Adli Tıp Kurumu Trafik İhtisas Dairesinden sorulduğu, dosyada mezkur rapora göre davalı sürücü ...'ın meydana gelen kazada %100 oranında kusurlu olduğu, davacının ise kusursuz olduğunun rapor edildiği, mahkememizce kusur raporunun gerekçeli, bilimsel ve denetime uygun olmakla hükme esas alındığı, bundan sonra dosyanın safahatindeki hesaplamaların hükme esas alınan kusur raporu doğrultusunda yapıldığı, kaza tarihinin 19/12/2010 tarihi olduğu, kaza tarihi itibariyle maluliyetin tesbit edilmesinde kullanılacak olan yönetmeliğin 11/10/2008 tarihli ve 27021 sayılı Resmi Gazetede yayınlanan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tesbit İşlemleri yönetmeliği olduğu, mahkememizce de kaza tarihinde yürürlükte bulunan doğru yönetmelik hükümlerine göre Adli Tıp Kurumundan maluliyet raporu alındığı ve davacının meydana gelen kaza sebebiyle %15.2 oranında çalışma gücünden kaybettiği ve iyileşmesinin 4 aya kadar uzayacağı ayrıca davacının ayak parmağının ampüte edilmesinin de davaya konu kaza ile illiyetinin

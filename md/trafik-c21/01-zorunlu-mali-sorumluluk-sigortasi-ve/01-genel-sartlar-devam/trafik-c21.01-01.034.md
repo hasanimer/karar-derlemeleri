@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654731900)
+
 Dava, teminat dışı ödemenin rücuen tahsili için yapılan takibe itiraz üzerine açılmış itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -62,6 +64,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile Ankara 5. Asliye Ticaret Mah
 
 ## İzmir BAM 11. HD 2021/609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655942200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacının % 75 oranında, sigortalı araç sürücüsünün % 25 oralında kusuruyla kazanın gerçekleştiği, davacının % 8 oranında maluliyete uğradığı, iyileşme süresinin 3 aya kadar uzayabileceği, davalı tarafın sunduğu özel bir maluliyet raporu ile ... Üniversitesinden alınan rapor arasında çelişki bulunmadığı gerekçesiyle davanın kabulü ile 975,74 TL geçici iş göremezlik, 11.299,32 TL kalıcı iş göremezlik tazminatının temerrüt tarihi olan 01.12.2016 tarihinden itibaren işleyecek yasal faiziyle tahsiline karar verilmiştir.
 
 …
@@ -90,6 +94,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 40. HD 2021/595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649716000)
+
 Dava, trafik kazasından kaynaklı geçici iş göremezlik ve sürekli iş göremezlik tazminatı istemine ilişkindir.
 
 …
@@ -102,6 +108,8 @@ Sigorta Şirketi tarafından sunulan medikal raporda da hükme esas alınan rapo
 KARAR:Yukarıda açıklanan gerekçe ile; 1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1 maddesi hükmü uyarınca davalılar vekillerinin istinaf başvurularının ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2021/551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653796000)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı, maddi tazminat ve manevi tazminat istemine ilişkindir.
 
@@ -170,6 +178,8 @@ Davalının geçici iş göremezlik zararlarından sorumlu tutulmaması gerekti�
 Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2021/415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649518100)
 
 İstinafa konu bir uyuşmazlık trafik kazasında vefat eden ...'in işleten konumunda olması nedeniyle ölümünden kaynaklı destekten yoksun kalma tazminatının sigortacısından talep edilip edilemeyeceği, bir başka ifade ile rizikonun teminat kapsamında olup olmadığı noktasında toplanmaktadır. Anayasa'nın 152 ve 153. maddelerinde öngörülen düzenlemelere göre Anayasa Mahkemesinin iptal kararlarının Resmi Gazetede yayımlanarak yürürlüğe girmesi ile birlikte, elde bulunan ve kesinleşmemiş tüm davalarda uygulanmasının zorunlu olması karşısında, “iptal kararının” Resmi Gazete'de yayımlandığı tarihten sonra; HMK 33. maddesi uyarınca, yürürlükteki yasaları uygulamakla yükümlü bulunan mahkemelerin iptal kararı ile yok hükmünde olan ve böylece yürürlükten kalkan bir yasa maddesine dayanarak inceleme yapma ve karar verme yetkileri bulunmamaktadır. (İBBGK.nun 1960/21 Esas ve 9 sayılı kararı; HGK'nın 21.01.2004/10-44 Esas ve 19 Sayılı; ayrıca 07.04.2004 gün, 214 E ve 19 sayılı ve 2004/448 Esas ve 461 sayılı kararları).
 01.06.2015 tarihinden sonra gerçekleşen davaya konu kaza ile ilgili olarak sözü geçen tarihte yürürlüğe giren genel şartların A.6. maddesi (d) bendindeki "destekten yoksun kalan hak sahibinin, sigortalının sorumluluk riski kapsamında olmakla beraber destek şahsının kusuruna denk gelen destek tazminatı taleplerinin teminat dışı bırakılmasına" ilişkin düzenleme ile bu düzenlemenin kanuni dayanağı olan 6704 sayılı yasanın 4. maddesi ile değişik 2918 sayılı Kanunun 92. maddesinin birinci fıkrasına eklenen (i) bendinde düzenlenen "bu kanun çerçevesinde hazırlanan zorunlu mali sorumluluk sigortası genel şartları ve ekleri ile tanımlanan teminat içeriği dışında kalan talepler” şeklindeki düzenlemeler doğrultusunda uygulama yapmak gerekir ise de; istinaf aşamasında, Anayasa Mahkemesinin 17/7/2020 tarihli ve E.:2019/40;

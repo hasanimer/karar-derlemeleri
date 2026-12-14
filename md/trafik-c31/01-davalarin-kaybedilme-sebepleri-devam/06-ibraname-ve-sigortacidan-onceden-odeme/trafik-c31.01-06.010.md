@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2026/159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200829800)
+
 7251 sayılı Kanun'un 57. md. ile 5684 Sigortacılık Kanunu'na eklenen ve 28/07/2020 tarihi itibarıyla yürürlüğe giren ek 6/2. maddesi uyarınca "Tazminat alacağı, sadece hak sahibine veya avukatına ödenir ve birinci fıkrada belirtilen kişiler de dâhil olmak üzere hiç kimseye devredilemez." hükmüne yer verilmiştir. Ancak eldeki davada davacı alacağının bir kısmını, anılan yasal düzenlemeden önce noterde düzenlenen ve dava dilekçesine ekli belge ile 10/08/2016 tarihinde (dava tarihin olan 01/12/2016 tarihinden de önce) ... adlı kişiye temlik etmiştir. Bu nedenle davacı tarafça dosyaya sunulan temlikname (10/08/2016 tarihli) ile alacağın temlik edildiğinin kabul edilmiş olmasında isabetsizlik yoktur.Somut olayda, kazaya yol açan motosikletin silindir kapasitesinin 50 santimetreküpten fazla olduğunun mahkemece belirlenmesi ve bunun aksinin davalı tarafça ispat edilememesi karşısında davalı vekilinin bu yöndeki itirazının yerinde olmadığı kabul edilmiştir.
 Davacı vekili tarafından sunulan "İbraname, Feragatname ve Makbuz" başlıklı 03/10/2020 tarihli belgenin incelenmesinde, dava konusu kaza nedeniyle haklarından feragat ettiğini belirtildiği anlaşılmıştır.6098 sayılı TBK'nin 131 ve devamı maddelerinde düzenlenen ve borcun sona ermesi hallerinden biri olan ibra; borçluyu borcu ifa etmeden borçtan kurtarmak hususunda alacaklı ile borçlunun anlaşmasıdır. Diğer bir ifade ile ibra alacaklının borçlu ile yaptığı bir akit ile alacağından vazgeçerek borçluyu borçtan kurtarmasıdır.Nitekim TBK'nin 132. maddesinde ibra ve sözleşmenin düzenlenme biçimi; "Borcu doğuran işlem kanunen veya taraflarca belli bir şekle bağlı tutulmuş olsa bile borç, tarafların şekle bağlı olmaksızın yapacakları ibra sözleşmesiyle tamamen veya kısmen ortadan kaldırılabilir." biçiminde düzenlenmiştir. 2918 sayılı Karayolları Trafik Kanununun “Sorumluluğa ilişkin anlaşmalar” başlığını taşıyan 111. maddesinde ise “Karayolları Trafik Kanunu ile öngörülen hukuki sorumluluğu kaldıran veya daraltan anlaşmalar geçersizdir.
 
@@ -46,6 +48,8 @@ Dava; Kasko Sigorta Poliçesinden kaynaklı pert bakiye alacağı ile araç mahr
 Somut olayda, taraflar arasında düzenlenen Mutabakatname ve Tazminat başlıklı belgede 6098 sayılı TBK'nın 132. maddesi uyarınca bir tam ibra olup, eldeki uyuşmazlık kasko sigorta poliçesinden kaynaklandığından ve ZMMS kapsamında düzenlenen mutabakatname olmadığından 2918 sayılı KTK'nun 111. maddesinin olayda uygulanma yeri bulunmamaktadır. (Bkz. Yargıtay 4. HD'nin 31/10/2022 tarihli ve 2022/4883 E., 2022/13349 K. sayılı; 17. HD'nin 19/06/2017 tarihli ve 2016/14093 E., 2017/6940 K. sayılı kararları).
 
 ## Adana BAM 3. HD 2025/2922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185605400)
 
 Dava, ölümlü trafik kazasından kaynaklı maddi (destek) ve manevi tazminat istemine ilişkindir.
 
@@ -95,6 +99,8 @@ Davacı sigortalının aracının karıştığı kaza nedeniyle araç tam hasara
 
 ## İstanbul BAM 9. HD 2025/2097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184864500)
+
 Davacı vekili dava dilekçesinde; 20/01/2017 tarihinde gerçekleşen trafik kazasında davalı ... şirketine sigortalı, davalı ...'in sevk ve idaresinde bulunan, davalı ...'un işleteni olduğu ... plaka sayılı minibüsün müvekkillerinin desteği olan ...'ın kullandığı motosiklete çarptığını ve kaza nedeniyle ...'ın vefat ettiğini, kazaya ilişkin savcılık soruşturması başlatıldığını, ayrıca kamera görüntüleri ile kazanın oluşumunda ... plaka sayılı aracın kusurlu olduğunun anlaşıldığını, tüm davalılarının kazadan birlikte sorumlu olduklarını, müteveffanın vefatı nedeniyle müvekkillerinin destekten yoksun kaldıklarını belirterek ilk aşamada müvekkili ... için 2.500,00-TL ve müvekkili ...için 2.500,00-TL olmak üzere toplam 5.000,00-TL destekten yoksun kalma tazminatının tüm davalılardan; müvekkili ... için 50.000,00-TL ve müvekkili ...için 50.000,00-TL olmak üzere toplam 100.000,00-TL manevi tazminatın davalılar ...'tan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -112,6 +118,8 @@ Davalılar vekillerinin yukarıda esas ve karar numarası yazılı İlk Derece M
 
 ## İzmir BAM 11. HD 2025/1599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181101200)
+
 Esasen, haksız eylem nedeniyle meydana gelen zararda ihtar ve ihbara gerek olmaksızın, zararın doğduğu anda, başka bir anlatımla haksız eylem tarihinden itibaren zararın tamamı için temerrüt oluşmuş sayılır. Dolayısıyla, zarar gören, gerek kısmi davaya, gerekse sonradan açtığı ek davaya veya ıslaha konu ettiği kısma ilişkin olarak haksız eylem tarihinden itibaren temerrüt faizi isteme hakkına sahiptir. Davalı sigorta şirketi yönünden ise 2918 sayılı KTK'nun 99/1. maddesi ile ZMSS Genel Şartları'nın B.2. maddesi gereğince, rizikonun ihbar edildiği tarihten itibaren 8 iş günü içinde, sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır. Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalının temerrüt faizinden sorumlu olduğunun kabulü gerekecektir. Islah edilen miktar yönünden de temerrüt tarihinden itibaren faiz yürütülmelidir.(Yargıtay 4.
 HD'nın 30.06.2022 tarih ve 2022/1725 E. - 2022/9741 K. ) Bu kapsamda Her ne kadar davalı vekilince hükmedilen tazminat yönünden mahkemece faizin başlangıç tarihi yönündeki tespitin yerinde olmadığı ve bu sebeple hükmün kaldırılması talep edilmiş ise de davalı yanın esasen temerrütünün eksik ödeme tarihi olan 14/11/2019 tarihi itibariyle oluşacağı ve ancak mahkemece daha ileri bir tarih temerrüt tarihi olarak benimsendiği görülmekle istinaf edenin sıfatına göre yapılan istinaf sisteminin sonucu etkili olmaması sebebiyle yerinde olmadığı kabul edilmiştir.
 
@@ -124,6 +132,8 @@ Bununla birlikte aktüer raporunda farklı tutarda bir hesaplama yapılmış ise
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179874300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, 26.04.2008 tarihinde gerçekleşen konu trafik kazasından kaynaklı davacının dava dışı şahıslara Torbalı 1.ASHM'nin 2018/203 E.sayılı dosyası üzerinden açtığı geçici ve kalıcı iş göremezlik tazminatına yönelik dosyada verilen karara kesinleşmesi üzerine bahse konu dosya üzerinden alınan ATK Trafik İhtisas Dairesinin 24.12.2012 tarihli raporunun hükme esas alınması ile söz konusu kazada davacının %25 oranında kusurlu olduğu, davacının maluliyet durumunun tespit ve tayinine yönelik yine Torbalı 1 ASHM'nin 2018/203 E.sayılı dosyasına İstanbul ATK 3.İhtisas Kurulunca sunulan 23.07.2019 tarihli raporunun hükme esas alınması ile bahse konu kazadan kaynaklı davacının %13,1 oranında sürekli iş göremezlik durumu oluştuğu gibi olaydan itibaren 9 ay süre ile geçici iş göremezliğe maruz kaldığı yönündeki kanaat kapsamında aktüer bilirkişisine tevdii ile hazırlanan 21.11.2022 tarihli ek aktüer raporu hükme elverişli bulunarak davanın kısmen kabulü ile davalı yanın öndediği tutarın güncellenmiş bedelinin mahsubu ile 83.455,04 TL maddi tazminatın davalıdan tahsili yönünde karar verilmiştir.
 
@@ -159,6 +169,8 @@ Davacı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN
 
 ## İstanbul BAM 13. HD 2025/1325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178413100)
+
 Davalı ...
 
 …
@@ -173,6 +185,8 @@ taşımanın dava dışı iki şirket arasında yapıldığını, CIP türünden
 A-Davalı ... SİGORTA A.Ş. (Eski ünvan: ... Sigorta A.Ş.) vekilinin istinaf başvurusunun KISMEN KABULÜ İLE, İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 10/05/2022 tarih ve 2019/727 Esas - 2022/424 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/1234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177662000)
 
 Davacı vekili dava dilekçesinde;
 31.12.2017 günü saat 18.20 sıralarında davalı ...’ın sürücüsü, davalı ...'ın maliki olduğu ve davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı aracın davacı yaya olarak karşıdan karşıya geçerken çarptığını, davacının yaralandığını, hastane raporu ile ilk etapta %8 oranında kalıcı maluliyeti oluştuğunun tespit edildiğini, davalıların zararlarından sorumlu olduğunu, yapılacak yargılama neticesinde fazlaya ilişkin hakları saklı kalmak üzere; bedelli askerlik ücret farkı, maaş zammı ve pozisyon farkının maddi karşılığı, iş göremezlik raporu uyarınca boşta kalınan her gün için kazanç kaybı, 11 ay boyunca kaza sebebiyle işe gidemediğinden gelir kaybı, kalıcı engel durumu sebebiyle daha düşük bir pozisyonda işe başlaması ile kaza sebebiyle kalıcı engelli raporu da gözetilerek; her türlü hastane, yol, ilaç, bakım, tedavi masrafları, maddi zararı ve çalışamadığı günler için kazanç kaybı ile işyeri statüsünde kaza sebebiyle değişkenlik gösteren maddi zararı için şimdilik 1.000,00 TL maddi tazminatın davalılardan ... ve ... yönünden kaza tarihinden, sigorta şirketi yönünden ise temerrüt tarihinden itibaren işletilecek ticari faizi ile birlikte, müteselsilen ve

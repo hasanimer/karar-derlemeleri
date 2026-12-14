@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2022/1737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816200500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -72,6 +74,8 @@ Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlar�
 
 ## İstanbul BAM 8. HD 2022/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833986200)
+
 Asliye Ticaret Mahkemesine aktarıldığı gözetildiğinde vekil edeni yararına HMK'nın 331/2 madde hükmü uyarınca vekalet ücreti takdir edilmesi gerekirken bunun yapılmamış olmasının hatalı olduğu, kusurlara ilişkin belirlemede isabet bulunmadığı ve kabule göre de davacıda oluşan yaralanmanın niteliği dikkate alındığında vekil edeni aleyhine maddi ve manevi tazminata hükmedilmiş olmasının usul ve yasaya aykırı bulunduğuna ilişkindir. İstinaf edenlerin sıfatına, istinafların kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava; trafik kazası sonucunda meydana gelen yaralanmaya dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.1-Görülmekte olan dava başlangıçta Ankara 2. Asliye Ticaret Mahkemesinde açılmış ve Ankara 2. Asliye Ticaret Mahkemesince verilen 06/04/2015 gün 2012/194 - 2015/237 Karar sayılı yetkisizlik kararının yasa yoluna başvuru yapılmaksızın 24/02/2020 tarihinde kesinleşmesi üzerine, dosyanın yetkili yer mahkemesine gönderildiği dosya kapsamından anlaşılmaktadır.
 6100 Sayılı HMK'nun 331/2. maddesinde "Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmesi halinde yargılama giderlerine o mahkemece hükmedileceği..." düzenlenmiş ise de;Dairemizin de görüşüne katıldığı Yargıtay Hukuk Genel Kurulu'nun 28/02/2019 gün 2017/2-3004 E,-2019/217 K sayılı emsal içtihadından da anlaşılacağı üzere, HMK'nun yargılama giderlerine ilişkin bulunan 323., 326.,ve 327. maddeleri de değerlendirildiğinde sadece HMK'nun 331/2 maddesi hükmüne dayanılarak davaya görevli veya yetkili mahkemede devam edilmesi halinde, yetkisizlik veya görevsizlik kararı veren dolayısı ile de nihai bir karar vermeyen mahkemedeki yargılama için ayrıca bir yargılama gideri ve vekalet ücreti takdir edilmesi gerekmediğinden davalı vekilinin vekalet ücretine yönelik istinaf başvurusunun reddi gerekmiştir.2-Davalı vekilinin diğer istinaf itirazlarına gelince;
 
@@ -81,6 +85,8 @@ HÜKÜM/ Gerekçe uyarınca; 1-İstanbul 7. Asliye Ticaret Mahkemesi'nin 08/06/2
 
 ## Samsun BAM 2. HD 2022/1642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850611000)
+
 Davacı vekili dava dilekçesinde özet ile; "08/06/2019 tarihinde meydana gelen yaralamalı trafik kazasında müvekkilinin yaralandığını, davalı ...'ın sevk ve idaresinde bulunan ve maliki olduğu .... plakalı araç ile geri manevra yaparak park etmek istediği esnada aracının arka tampon kısmı ile yol üzerinde duran müvekkiline çaptığını, kaza sebebiyle müvekkilinin elinde kırıklar ve vücudunun farklı yerlerinde iyileşmesi mümkün olmayan hasarlar oluştuğunu, sürekli ve geçici iş göremezlik ile tedavi giderleri için maddi tazminat talebi olduğu gibi kaza sonucunda vücudunda iyileşmesi mümkün olmayan hasarların yarattığı ruhsal ve yaşamsal olumsuzluklar sebebiyle davalılardan manevi tazminat taleplerinin bulunduğunu belirterek, müvekkilinin alacağının miktarının tam ve kesin olarak belirlenebilmesinin mümkün olduğu anda arttırılmak üzere şimdilik 1.000 TL maddi tazminat ile 40.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini," talep ve dava etmiştir.
 
 Samsun 5. Asliye Hukuk Mahkemesince; "taraflar arasındaki uyuşmazlığın .... plakalı aracın, davacı yayaya çarparak davacının yaralanmasına neden olduğu, davacının yaralamadan kaynaklı olarak maddi ve manevi tazminat talebine ilişkin olduğu, davacının maddi tazminat talebi bakımından davalı ... tarafından ödeme yapıldığından bahisle maddi tazminat talebinden feragat ettiği ancak manevi tazminat talebinin davalıların tahsili talebinin devam ettiği ve talebin davalı ... şirketine de yönelik olduğu anlaşıldığından davalı ... Sigortanın Zorunlu Mali Sorumluluk sigortacısı olduğu, ZMM'nin TTK'nın 1483 ve devamı maddelerinde düzenlediğinden TTK'nın 4/1-a ve 5. maddesi hükümleri nedeniyle davanın mutlak ticari dava olması nedeniyle davaya bakmakta Asliye Ticaret Mahkemesi'nin görevli olduğu," gerekçesi ile görevsizlik kararı verilmiştir.
@@ -88,6 +94,8 @@ Samsun 5. Asliye Hukuk Mahkemesince; "taraflar arasındaki uyuşmazlığın ....
 Samsun Asliye Ticaret Mahkemesince; "Somut olayda; uyuşmazlığın, trafik kazasından kaynaklanan haksız fiil esasına dayanmakta olup bu nevi davaların mutlak ticari dava olarak nitelendirilemeyeceği, bu durumda; davanın ticari dava olarak nitelendirilebilmesi için her iki tarafın tacir ve işin ticari işletmesi ile ilgili olması gerekmekte olup tarafların tacir olduklarına dair herhangi bir iddia olmadığı, kaldı ki davanın davacı yönünden ticari nitelik arz etmediği ve davanın sigorta sözleşmesinden değil, davalı ...'in kusuru ile gerçekleşmesine sebebiyet verdiği iddia edilen haksız fiilden kaynaklandığının anlaşıldığı ve uyuşmazlığın Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerektiği," gerekçesiyle karşı görevsizlik kararı verilmiştir.
 
 ## Adana BAM 3. HD 2022/1524 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791764900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, 14.12.2021 tarihli ara karar ile davacı vekilinin ihtiyati tedbir talebinin reddine karar verilmiştir.
 
@@ -98,6 +106,8 @@ Davaya konu edilen hasarlı aracın ilgili kayıtlarından kullanım amacının 
 Trafik kazaları dayanağını, 2918 sayılı KTK'den alan haksız fiillerdir. 6098 sayılı TBK.nun 49 ve devamı maddelerinde haksız fiillere ilişkin hükümler düzenlenmiştir. Davalılar gerçek kişi olup uyuşmazlık haksız fiilden kaynaklanmaktadır. Açılan dava, mutlak ya da nispi ticari dava niteliğinde olmayıp davaya bakmak görevi HMK'nin 2. maddesi gereğince Asliye Hukuk Mahkemelerine aittir. Bu nedenle tedbir isteminin de görevli Asliye Hukuk Mahkemesi tarafından değerlendirilmesi gerekirken tedbir istemi hakkında görevsiz olan Asliye Ticaret Mahkemesi tarafından değerlendirme yapılması hatalı bulunmuştur.
 
 ## Erzurum BAM 3. HD 2022/1460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803737400)
 
 Davalı vekili cevap dilekçesinde özetle;davacı tarafından davalı aleyhine Sigorta Tahkim Komisyonu'na başvuru yapıldığı ve başvuru sahiplerinin taleplerinin esastan reddine karar verilerek hükmün kesinleştiğini, davanın kesin hüküm nedeniyle dava şartı yokluğundan reddine karar verilmesi gerektiğini, söz konusu kazanın ... A.Ş ye ait taş ocağı şantiyesi sahası içinde gerçekleştiğini, kazanın 2918.Sayılı KTK nın 2.
 
@@ -118,6 +128,8 @@ Somut olayda, davacıların desteğinin, ZMSS'si bulunmayan iş makinası ile ge
 Davacılar vekilinin istinaf isteminin KABULÜ ile, Erzurum Asliye Ticaret Mahkemesi 'nin 19/01/2022 tarih ve 2020/251 Esas, 2022/38 Karar sayılı kararının, HMK’nın 355, 353/(1)- a-3. maddesi gereğince KALDIRILMASINA …
 
 ## Adana BAM 4. HD 2022/1238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750853700)
 
 Adana 4. Tüketici Mahkemesi kararında; Dava konusu olayda, davacı ... nezdinde sigortalı olan aracın traktör olduğu, Yargıtay 13. HD'nin yerleşik içtihatlarına göre (örn: 13. HD.2010/1309 E. 2010/8904 K.) traktörün mesleki amaç dışında kullanımının hayatın olağan akışına aykırı olduğu, 6502 sayılı kanun kapsamında somut olayda bir tüketici işleminden bahsetmenin mümkün olamayacağı, davacı ... ile davalı arasında zorunlu mali sorumluluk sigortası sözleşmesi yapıldığı, sözleşmeye dayalı olarak davacı ... şirketinin davalıdan rücuen tazminat talep ettiği, Sigorta Hukuku'ndan kaynaklanan davalar kural olarak 6102 sayılı TTK'nun 4/1. Maddesi uyarınca mutlak ticari davalar olduğundan davaya Asliye Ticaret Mahkemesinin görev alanına girdiğine hükmetmiştir.
 
@@ -143,6 +155,8 @@ Raporlar arası çelişku bulunması nedeniyle Ankara ...Asliye Ticaret Mahkemes
 
 ## İstanbul BAM 8. HD 2022/1222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822399700)
+
 29.06.2016 tarihli ATK raporuna göre müvekkilinin meslekte kazanma gücü ve geçici işgöremezlik süresinde artış olduğu ve bu artışların manevi tazminat talebinin dayandığı yeni bir olgu olduğu, yeni olguların dava konusu edilebileceği, bu nedenle de 200.000,00 TL manevi tazminat talep ettikleri, yine 29.06.2016 tarihli ATK raporu uyarınca maluliyet oranında artış meydana geldiği, bu nedenle de müvekkilin hayatının kazadan bu yana ağrılar acılar içinde devam etmekte olduğu, bu durumun ileriki yaşamında yeni/ek tedaviler gerektireceği, bu kapsamda ileride yapılması zorunlu tedavi ve iyileşmeyi sağlayan tedavi giderleri için şimdilik 25.000,00 TL maddi tazminata hükmedilmesi isteminde bulundukları, müvekkilinin çok başarılı meslek hayatı varken 2005 yılında performans yetersizliği nedeniyle açığa alındığı, 2007 yılında iş akdinin feshedildiği vb durumlar nedeniyle daha düşük ücretlerle çalışmak zorunda kaldığı, başvurduğu başka bankalardan olumsuz dönüşler aldığı, bu nedenle ekonomik geleceğin sarsılmasına ilişkin şimdilik 25.000,00 TL maddi tazminata hükmedilmesi talebiyle 13.Asliye Ticaret Mahkemesi'nde açtıkları işbu davanın 06.07.2020 tarihli dava dilekçesiyle davalının
 malvarlığına ihtiyati haciz koyulmasını talep ettikleri, fakat mahkemenin 13.07.2020 tarihinde talebi reddettiği, daha sonra geçen sürede davalının malvarlığında müvekkil aleyhine değişiklikler olduğu ve muhtemel alacakların tahsilinin imkansız hale geldiği, bu nedenle İstanbul 13.
 
@@ -156,6 +170,8 @@ KARAR: Gerekçe uyarınca; 1-Davacı vekilinin istinaf talebinin KABÛLÜ ile is
 …
 
 ## Ankara BAM 26. HD 2022/1209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761414900)
 
 Davalı ... vekili, kazada davalı ...’ın değil dava dışı diğer araç sürücüsü ...'un kusurlu olduğunu, kazanın ölümle sonuçlanmasında emniyet kemeri takmayan müteveffanın da kusurunun bulunduğunu, müteveffanın sağlığında davacılara maddi desteğinin olmadığını, davacı ... ...'ın emekli ve gelir getirebilecek gayrimenkullere sahip olduğunu, davacıların desteği ile davalı ...’ın iş arkadaşı olduğunu, talep konusu manevi tazminatların fahiş olduğunu belirterek davanın reddini istemiştir.
 
@@ -194,6 +210,8 @@ Bu itibarla, Yargıtay 4. Hukuk Dairesi tarafından, Dairemiz kararı protez gid
 Ek raporda hesaplanan, doğrudan tedaviye ilişkin olmayan ulaşım ve sair giderler miktarı olan 2.100,00 TL yönünden ise, söz konusu giderler ... Kurumunun sorumluluğundan olmadığından, TBK'nın 54. (BK'nun 46) Maddesi ve 2918 Sayılı Yasanın 90 ve 91. maddesi kapsamında davalı ... şirketinden talep edilebilir. Davalının sorumlu olduğu giderler yönünden de TBK'nın 51 ve 52. (BK'nın 43, 44) maddeleri gereğince indirim uygulanması gerektiren hallerin mevcut olması halinde tedavi giderlerinden de indirim uygulanır. Buna göre, davacının kaza yapan araçta hatır için taşınması halinde davalı tazminat miktarından indirim talep edebileceğinden, davalı tarafından süresi içerisinde verdiği dilekçesinde hatır taşıması nedeniyle indirim uygulanması gerektiğini ileri sürdüğünden, belirlenen tazminattan TBK'nun 51. Maddesi gereğince takdiren %20 oranında indirim yapılması gerekmiş, 1.680,00 TL tazminatın davalından ihtar tarihini takip eden 8 iş günü sonu olan 10.01.2010 tarihinden itibaren işleyecek yasal faizi ile davalından tahsiline karar verilerek aşağıdaki hüküm tesis edilmiştir.
 
 ## İzmir BAM 23. HD 2022/984 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839052500)
 
 Dava, itirazın iptali istemine ilişkindir.
 

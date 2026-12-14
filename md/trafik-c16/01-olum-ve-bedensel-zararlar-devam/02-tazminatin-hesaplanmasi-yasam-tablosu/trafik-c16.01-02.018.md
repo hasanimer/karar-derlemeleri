@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/1764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179021600)
+
 Davacı vekili dava dilekçesi ile; müvekkilinin, 17.03.2015 tarihinde karşıya geçmeye çalıştığı sırada, davalı ...'un sevk ve idaresindeki ... plaka sayılı araç ile seyir halinde iken ters istikamete girmek suretiyle çarpması neticesinde yaralandığını, ceza yargılaması sırasında alınan bilirkişi raporu ile müvekkilinin kazanın meydana gelmesinde kusursuz olduğunun tespit edildiğini, müvekkilinin ayağının iyileşme olanağının bulunmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.000,00-TL maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiş, yargılama aşamasında sunduğu 01.11.2021 tarihli dilekçe ile, müvekkilinin geçici iş göremezliği için 5.316,21-TL, sürekli iş göremezliği için 80.507,78-TL, tedavi gideri için 1.418,21-TL olmak üzere toplam 87.242,20-TL'nin olay tarihinden itibaren işleyecek yasal faizi ile davalılardan ortaklaşa ve zincirleme olarak tahsiline karar verilmesini talep etmiştir.Davalı ... şirketi vekili cevap dilekçesi ile, davanın reddini savunmuştur.Davalı ... vekili cevap dilekçesi ile, davanın reddini savunmuştur.
 
 …
@@ -42,6 +44,8 @@ HD'nin 25.06.2020 tarihli 2019/5879 E. - 2020/4016 K., 01.12.2016 tarihli ve 201
 1/İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 16/12/2021 tarih ve 2016/58 Esas 2021/899 Karar sayılı kararına karşı davalı ... vekilinin istinaf başvurusunun yukarıda (2) nolu bentte açıklanan nedenlerle KISMEN KABULÜNE, (HMK.m.353/1-b/2)a/İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan diğer yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 16/12/2021 tarih ve 2016/58 Esas- 2021/899 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183423800)
 
 Davacı vekili dava dilekçesinde özetle; 06/07/2013 tarihinde davalı ... Sigorta A.Ş. nezdinde Zorunlu Mali Sorumluluk Sigortası ile sigortalı olan... plakalı araç ile plakası tespit edilemeyen aracın çarpışması sonucu trafik kazası meydana geldiğini, müvekkilinin... plakalı araç içeresinde yolcu olarak bulunduğunu ve kaza neticesinde yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla (HMK.m.107) kusur oranına göre ... Sigorta A.Ş.'den 1.000,00-TL, diğer davalı ...
 
@@ -69,6 +73,8 @@ Anayasa Mahkemesi'nin .. tarihli resmi gazetede yayınlanan .. sayılı iptal ka
 
 ## İstanbul BAM 8. HD 2025/1697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177375200)
+
 Davacılar vekili asliye hukuk mahkemesine hitaben sunduğu dava dilekçesinde özetle; davalı ... ... şirketinin işleteni, davalı ...'un maliki, davalı ...'ın sürücüsü olduğu ve davalı sigorta şirketi nezdinde de ZMM sigortalı bulunan... plaka sayılı kamyona, sevk ve idaresindeki ... plaka sayılı araçla arkadan çarpması neticesinde meydana gelen 24/04/2013 günlü trafik kazasında ...'ın hayatını kaybettiğini, kazanın oluşumuna, seyir sırasında arızalanan... plaka sayılı aracı, gerekli güvenlik önlemleri almadan park eden davalı araç sürücünün sebebiyet verdiğini, kaza tarihinde net 1.500.00-TL aylık gelire sahip ...'ın ölümü ile eşi ve çocukları olan davacıların, desteğinden yoksun kaldıklarını, uğranılan zararın giderilmesi için davalı sigorta şirketine yapılan başvuru sonucunda 13/05/2013 tarihinde davacı eş Nursen için 21.244,00-TL, davacı çocuk ... için 2.049,00-TL olmak üzere toplam 23.293,00-TL tazminat ödemesi yapılmış ise de, yapılan bu ödemenin gerçek zararı karşılamadığını belirterek, fazlaya ilişkin haklar saklı kalmak kaydıyla davacı ... için 500,00-TL maddi ve 50.000,00-TL manevi, davacı ... için 500,00-TL maddi ve 15.000,00-TL manevi ve davacı ... için de 25.000,00-TL
 manevi tazminat toplamı olan 91.000,00-TL'nin olay tarihinden işletilecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiş;
 04/05/2017 günlü ıslah dilekçesi ile de davacı eş için talep ettikleri destek tazminatı miktarının 544.126,31-TL'ye, davacı ... için olan destek tazminatı miktarını da 73.456,59-TL'ye çıkarttıklarını açıklamıştır.Davalılar davanın reddine karar verilmesini savunmuşlardır.Mahkemece yapılan yargılama sonucunda;-Davacı yanın davacılar ... ve ... için maddi tazminat istemi ıslah dilekçesi ile birlikte değerlendirilerek;-Davalılardan Sigorta Şirketi açısından poliçe limiti de gözetilerek 170.529,52-TL ... için, 17.265,73-TL ... için 13/05/2013 tarihinden itibaren işleyecek yasal faizi ile birlikte bu davalıdan alınarak, davacılara ÖDENMESİNE, fazlaya ilişkin istemin REDDİNE,-Diğer davalılar açısından davacılardan ... için 19.319,58-TL, ... için 1.956,06-TL maddi tazminat açısından davanın KISMEN KABULÜNE, kaza tarihinden itibaren işleyecek yasal faiziyle birlikte diğer davalılardan dayanışmalı olarak TAHSİLİ ile, davacılara ÖDENMESİNE, fazlaya ilişkin istemin REDDİNE,-Davacıların ayrı ayrı manevi tazminat istemleri davalılardan ...
@@ -83,6 +89,8 @@ nedeniyle indirim yapılması gerekmediği; bunda ayrı, davalılardan ... Ltd. 
 1/İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 03/04/2024, 2022/337 Esas - 2024/202 Karar sayılı kararına yönelik olarak davacılar vekili, davalı ... Ltd. Şti. vekili, davalı ... A.Ş.vekili ile davalılar ... ve ... vekili tarafından yapılan istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/1679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187696500)
 
 Davacı vekili dava dilekçesinde;17.07.2021 tarihinde davacının sevk ve idaresinde bulunan motosikleti ile seyri sırasında tali yoldan seyir halinde bulunan sürücü ...'un sevk ve idaresindeki araçla çarpışması sonucu meydana gelen kazada davacının yaralandığını, davacının kaza tarihinde 28 yaşında olup kuryelik yaptığını geçici ve kalıcı iş göremezliğe maruz kaldığını ve sürekli bakım ihtiyacı içine düştüğünü belirterek, HMK madde 107/2 uyarınca başlangıçta belirttikleri talepleri artırım hakları saklı kalmak üzere, davacının ağır şekilde yaralanması, geçici, kalıcı iş göremezliğe maruz kalması sebebiyle şimdilik 1.000,00-TL maddi tazminatın ve tedavi süresince bakım ihtiyacı doğduğundan şimdilik 100,00-TL bakıcı gideri tazminatının kaza tarihinden itibaren değişen oranlarda avans faizi ile birlikte, davalı Sigorta Şirketinden (teminat limiti ile sorumlu olmak üzere) tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile sürekli iş göremezlik için talep edilen tazminatı 280.222,79 TL, geçici iş göremezlik için talep edilen maddi tazminatı 2.838,96TL, bakıcı giderleri için talep edilen maddi tazminatı 2.862,00 TL olarak artırmıştır.
 
@@ -105,6 +113,8 @@ Bununla birlikte, davalı sigorta şirketi, kazaya karışan aracın trafik sigo
 
 ## İstanbul BAM 40. HD 2025/1679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183009500)
+
 Davacı vekili dava dilekçesinde özetle: Davalı ... tarafından ZMMS poliçesi ile sigortalı ... plaka sayılı aracın, 04/07/2017 tarihinde müvekkilinin idaresindeki ... plaka sayılı motosiklete çarpması sonucu meydana gelen trafik kazasında müvekkilinin yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 100 TL iş gücü tazminatının temerrüt tarihinden itibaren davalıdan tahsiline karar verilmesini talep etmiştir. Davalı vekili cevap dilekçesinde davanın reddini istemiştir.İlk derece mahkemesince: Davanın kısmen kabul, kısmen reddi ile, 330.000 TL sürekli iş göremezlik tazminatının kabulü ile temerrüt tarihide dikkate alınarak 05/01/2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine,fazlaya ilişkin talebin reddine karar verilmiş, bu karara karşı davalı vekili istinaf yoluna başvurmuştur.
 
 …
@@ -120,6 +130,8 @@ Hukuk Dairesinin 2020/2598 E. ve 2021/34 K., 2019/3713 E. ve 2020/2420 K. sayıl
 Davalı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Ankara BAM 26. HD 2025/1627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187224400)
 
 Davacılar vekili, 22.12.2019 tarihinde davalı ... Sigorta AŞ’ye zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı çekili ve bağlı yarı römork ile davalı ...
 
@@ -141,6 +153,8 @@ Davalı davalı ... Sigorta AŞ vekilinin istinaf başvurusunun 6100 sayılı HM
 
 ## İstanbul BAM 8. HD 2025/1627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175497900)
+
 İhtisas Kurulu tarafından ve Erişkinler için engellilik Değerlendirilmesi Hakkında Yönetmelik hükümleri uygulanarak belirlenmesi gerektiği, bakiye ömrün TRH 2010 yaşam tablosuna göre belirlenmesi ve tazminat hesabında 1,8 teknik faiz yönteminin uygulanması gerekirken tazminat hesabının hatalı yapıldığı, tedavi giderleri ve tedavi gideri kapsamında olan geçici iş göremezlik zararının teminat kapsamında olmadığı, bilirkişi raporunda belirlenen değer kaybı miktarının kabulünün mümkün olmadığı hususlarına ilişkindir.Davalılar ... ve ... İthalat ve İhracat Tic. Ltd.
 Şirketi vekilinin istinaf nedenleri; davanın ikinci kez ıslah edilmesinin mümkün olmadığı, ıslah ile artırılan miktar yönünden taleplerin zamanaşıma uğradığı, davacı hakkındaki maluliyet raporunun muayene edilmeksizin düzenlenmesinin hatalı olduğu, kazanın oluş şekline ilişkin yeterli bilgi ve belge bulunmadığı, davacının iddialarının herhangi bir belgeye dayandırılmadığı, kaza tarihinden iki buçuk yıl sonraki uydu fotoğrafı esas alınarak kusur oranının belirlenmesinin usul ve yasaya aykırı olduğu, bilirkişi raporunun hüküm kurmaya elverişli olmadığı, eksik inceleme ile düzenlendiği, müvekkiline atfedilen kusur oranını kabul etmedikleri, kazanın meydana gelen yerin özellikleri dikkate alınmadan sadece trafik kurallarına uyulup uyulmadığı yönünden kusur değerlendirmesi yapılmasının hukuka aykırı olduğu hususlarına ilişkindir.Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir. Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması hâlinde, zararın kapsamının tespiti açısından geçici iş göremezlik süresi ile sürekli iş göremezlik oranının doğru bir şekilde belirlenmesi zorunludur.
 
@@ -149,6 +163,8 @@ Davalı davalı ... Sigorta AŞ vekilinin istinaf başvurusunun 6100 sayılı HM
 1/Davalı taraf vekillerinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 8. Asliye Ticaret Mahkemesi'nin 27/10/2021 tarih ve 2016/906 Esas 2021/757 K. sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/1599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181101200)
 
 Esasen, haksız eylem nedeniyle meydana gelen zararda ihtar ve ihbara gerek olmaksızın, zararın doğduğu anda, başka bir anlatımla haksız eylem tarihinden itibaren zararın tamamı için temerrüt oluşmuş sayılır. Dolayısıyla, zarar gören, gerek kısmi davaya, gerekse sonradan açtığı ek davaya veya ıslaha konu ettiği kısma ilişkin olarak haksız eylem tarihinden itibaren temerrüt faizi isteme hakkına sahiptir. Davalı sigorta şirketi yönünden ise 2918 sayılı KTK'nun 99/1. maddesi ile ZMSS Genel Şartları'nın B.2. maddesi gereğince, rizikonun ihbar edildiği tarihten itibaren 8 iş günü içinde, sigortacının tazminatı ödeme yükümlülüğü bulunmaktadır. Bu sürenin sonunda ödememe halinde temerrüdün gerçekleştiği ve davalının temerrüt faizinden sorumlu olduğunun kabulü gerekecektir. Islah edilen miktar yönünden de temerrüt tarihinden itibaren faiz yürütülmelidir.(Yargıtay 4.
 HD'nın 30.06.2022 tarih ve 2022/1725 E. - 2022/9741 K. ) Bu kapsamda Her ne kadar davalı vekilince hükmedilen tazminat yönünden mahkemece faizin başlangıç tarihi yönündeki tespitin yerinde olmadığı ve bu sebeple hükmün kaldırılması talep edilmiş ise de davalı yanın esasen temerrütünün eksik ödeme tarihi olan 14/11/2019 tarihi itibariyle oluşacağı ve ancak mahkemece daha ileri bir tarih temerrüt tarihi olarak benimsendiği görülmekle istinaf edenin sıfatına göre yapılan istinaf sisteminin sonucu etkili olmaması sebebiyle yerinde olmadığı kabul edilmiştir.

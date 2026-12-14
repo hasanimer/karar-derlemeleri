@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2020/1255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585253300)
+
 Dava, yaralamalı trafik kazası nedeni ile maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -38,6 +40,8 @@ SGK kayıtlarında davacının kaza tarihi itibariyle 06/2012 maaşının 1.061,
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davalı vekilinin istinaf başvurusunun HMK 353/1/b/1 maddesi gereğince reddine, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/2. maddesi gereğince KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2020/879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585502200)
 
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan incelemede:Dava, trafik kazasından kaynaklı maluliyet nedeniyle maddi ve manevi tazminat istemlerine ilişkindir.15/01/2012 tarihinde meydana gelen trafik kazasında davacı kaldırım kenarındaki kafede otururken, davalı sürücülerin karıştığı çift taraflı trafik kazası sonucu yaralanmış ve bir bacağını kaybetmiştir. Davalılar kusura ilişkin olarak istinaf talebinde bulunarak kusur oranında karar verilmesini talep etmiş iseler de dosya kapsamından davacının meydana gelen trafik kazasının oluşumunda bir katkısının/kusurunun olmadığı, araçların ZMS sigortacılarının, işletenlerinin ve kusurlu olan davalı araç sürücülerinin müteselsilen davacıya karşı sorumlu oldukları anlaşılmaktadır. 2918 sayılı Yasanın 88. maddesi gereğince, bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulur.
 6098 sayılı TBK madde 61 ve 62 ile müteselsil sorumluluk esaslarına göre; birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanır. Bu bağlamda somut olayda, dava dilekçesinde müteselsilen talepte bulunulduğuna göre kazanım gerçekleşmesinde kusuru bulunmayan davacıya karşı değişik oranlarda kusurları ve dolayısıyla sorumlulukları bulunan davalılar, zararın tamamından davacıya karşı sorumludurlar. Davalılar arasındaki kusur dağılımının/oranının işbu dava bakımından davacıya karşı etkisi bulunmayıp bu yöne ilişkin davalılar vekilinin istinaf itirazı yerinde değildir.Davacıda kaza neticesi meydana gelen maluliyet durumu Adli Tıp Kurumunca kaza tarihindeki yönetmeliklere uygun olarak belirlenmiştir. Davalı vekilinince davacının şeker hastalığını bildirmemesi sebebiyle maluliyetinin arttığı ve bu nedenle davalıların sorumlu olmadıkları yönündeki iddiasını destekleyici somut delil sunmadıgı için bu yöndeki soyut istinaf itirazlarının da reddi gerekmiştir.
@@ -64,6 +68,8 @@ Mahkemece bu hususta gerekli rapor alındıktan sonra gelişen durumun varlığ�
 Davalı vekilinin istinaf başvurusunun açıklanan sebeplerle KABULÜ ile Yerel Mahkeme kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579668700)
 
 Hastanesinde 2013 yılında ameliyat olmadan önce herhangi bir özürlülük durumu bulunmadığını, ameliyat sebebiyle özürlü kaldığından 2015 yılında özürlülük-engellilik raporu aldığını, davacının kendi kusur ve eylemi ile gereksiz bir ameliyat olarak bu duruma sebebiyet verdiğini, hiç kimse kendi kusurundan hukuksal bir yarar elde edemeyeceğini, hükmedilen manevi tazminatın tarafların mali ve sosyal durumuna göre fahiş olduğunu, talep edilen faiz oranı ve işletilme tarihi haksız olduğunu, tazminata kararın kesinleşmesi tarihinden itibaren ve yasal faiz işletilebileğini, kusur raporuna ve ATK maluliyet raporuna olan itirazlarının dikkate alınmadığını, delillerinin eksik toplandığını, manevi tazminat açısından müvekkil lehine hükmedilen nispi vekalet ücretinin eksik ve hatalı hesaplandığını belirterek istinaf yasa yoluna başvurmuştur. Dava, yaramalı trafik kazasından kaynaklanan maddi ve manevi tazminat isteğine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince ihtiyati hacze itirazın reddi kararının yasaya ve dosya içeriğine uygun olup olmadığına ilişkindir.
 Dosya kapsamından, 12/03/2011 tarihinde davalı sigorta şirketinin ZMSS poliçesi ile sigortalı ve davalı ... sürücülüğünü yaptığını ... plakalı aracın davacının yolcu olarak bulunduğu, ... plakalı ticari taksiye çarpmasıyla meydana gelen trafik kazasında davacı yaralandığı anlaşılmaktadır. TTK'nın 1483 ve devamı maddelerinde “zorunlu sorumluluk sigortalar”ın düzenlendiği, 4. maddesinde, bu kanundan doğan hukuk "davalarının" ticari dava sayıldığı, 5/2. maddesinde, bir yerde ticaret mahkemesi varsa asliye hukuk mahkemesinin vazifesi içinde bulunan ve bu kanunun 4. maddesi hükmünce ticari sayılan "davalara", ticaret mahkemesinde bakılacağı hususları düzenlenmiştir (Aynı yönde Yargıtay 17.Hukuk Dairesinin 24.09.2018 tarih, 2015/ 15145 E. ve 2018/8091 K. sayılı kararı).Somut uyuşmazlıkta davacı gerçek kişi tarafından davalının haksız fiili nedeniyle tazminat talep edilmiş ise de diğer davalı sigorta şirketinin sorumluluğu sigorta hukukundan kaynaklanmaktadır.
@@ -94,6 +100,8 @@ Bu kapsamda, Zorunlu Mali Mesuliyet Sigortası Genel Şartlarının Ek-3'teki "S
 
 ## İstanbul BAM 9. HD 2020/290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577182300)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dava, davalı sigorta kuruluşu tarafından KZMSS kapsamında teminat altına alınan ... plakalı araç ile ... plakalı aracın 16/07/2018 tarihinde karıştığı trafik kazası sonucunda ... plakalı araçta yolcu konumunda bulunan başvuru sahibi ...'da oluşan maluliyet zararının tazmini talebine ilişkindir. Başvuru sahibi sürekli iş göremezlik tazminat talebinde bulunmuştur. Davalı vekili İtiraz Hakem Heyeti kararına karşı istinaf yasa yoluna başvurmuştur. Dava dosyası istinaf incelemesi için Dairemizde bulunduğu sırada, vekaletnamesinde davadan feragat yetkisi bulunan davacı vekili 11/02/2020 tarihli dilekçesiyle; davadan feragat ettiklerini karşılıklı olarak vekalet ücreti ve yargılama gideri hususunda hiçbir talepleri olmadığını beyan etmiştir. HMK’nın 307. maddesine göre feragat, davacının talep sonucundan kısmen veya tamamen vazgeçmesidir. HMK'nın 309 ve 310. maddelerine göre davadan feragat; dava hakkında verilen kararın kesinleşmesine kadar her zaman yapılabilir ve feragat davayı neticelendiren tek taraflı hukuki işlemlerden olup karşı tarafın kabulüne bağlı değildir. HMK’nın 311/1. maddesine göre ise feragat kesin hüküm gibi hukuki sonuç doğuracaktır.
 
 …
@@ -101,6 +109,8 @@ GEREĞİ DÜŞÜNÜLDÜ: Dava, davalı sigorta kuruluşu tarafından KZMSS kapsa
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere : A-HMK'nın 353/1-b/2 maddesi uyarınca, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin yukarıda tarih ve numarası yazılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2020/261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573932300)
 
 Mahkemece; " Dosyada mevcut bilirkişi raporunda kusur tayinin hem ceza dosyası hem de önceki tespitler bakımından aydınlatıcı olması, davalı sürücünün kusurlu olması ve davalı sigortanın sigortalı kusuru oranında ve teminat dahilindeki miktar itibariyle sorumlu olması ilkesi gereği davalı sigorta şirketinin sorumluluğu, davalı ... isimli şirketin işleten sıfatıyla 2918 sayılı Karayolları Trafik Kanunun 85/1 maddesi uyarınca sorumlu olduğu kanaatine varıldığı" gerekçesiyle davanın kısmen kabulü ile; 1-Dosyada mevcut bilirkişi raporuna göre hesaplanan 28.947,26 TL'nin davalılardan müştereken ve müteselsilen alınıp davacıya verilmesine, faiz talep edilmediğinden bu konuda hüküm tesisine yer olmadığına, 2-Manevi tazminat bakımından tarafların kusur durumu dikkate alınarak 1,500.00 TL manevi tazminatın davalılardan müştereken ve müteselsilen alınıp davacıya verilmesine karar verilmiştir. Davalı ... A.Ş vekili , davalı ... vekili ve davalı ... Ltd Şti vekili istinaf yoluna başvurmuştur. Davalı ... A.Ş vekili istinaf dilekçesinde; kazaya karışan aracın kasko ve ihtiyati mali mesuliyet sigortacısı olduklarını, bu araca ilişkin ...
 A.Ş tarafından düzenlenen ZMMS poliçesi bulunduğunu, sıralı sorumluluk gereği ZMMS poliçesi sınırları içerisinde kalan zarar nedeniyle sorumlu tutulamayacaklarını belirterek istinaf yoluna başvurmuştur. Davalı ... Ltd Şti vekili istinaf dilekçesinde; kazaya karışan aracın 02/07/2011- 01/08/2011 tarihleri arasında dava dışı ... isimli kişiye kiraya verildiğini, bu nedenle sorumluluklarının bulunmadığını, kusur, maluliyet ve hesap bilirkişisi raporlarının hatalı olduğunu belirterek istinaf yoluna başvurmuştur. Davalı ... vekili istinaf dilekçesinde; olayda asli ve tek kusurlunun davacı olduğunu, davalının kusurunun bulunmadığını, kusur ve maluliyete ilişkin raporların hatalı olduğunu , itirazların değerlendirilmediğini, tanık beyanın dikkate alınmadığını, mahkeme kararının gerekçesinin yeterli olmadığını belirterek istinaf yoluna başvurmuştur.
@@ -110,6 +120,8 @@ A.Ş tarafından düzenlenen ZMMS poliçesi bulunduğunu, sıralı sorumluluk ge
 HÜKÜM: Gerekçe uyarınca; 1- Davalılar ... Aş vekili ile ... Ltd. Şti. vekilinin istinaf talebinin KABULÜNE, istinaf talebine konu İstanbul 8. Asliye Ticaret Mahkemesi'nin 27/11/2017 tarih ve 2015/3 E., 2017/909 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/93 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570208900)
 
 Dava trafik kazasından kaynaklanan maluliyet tazminatı istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355.
 
@@ -128,6 +140,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2020/86 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562504300)
+
 20/11/2011 tarihinde meydana gelen trafik kazası sonucunda, kazaya karışan ... plaka sayılı aracın ZMM sigortacısı olan davalı tarafından, davacıya 01/08/2014 ve 25/09/2014 tarihlerinde ödeme yapılarak ibraname alındığını, görülmekte olan davanın ise 2918 sayılı KTK'nun 111.maddesinde düzenlenen 2 yıllık hak düşümü sürenin geçirilmesinden sonra 04/04/2017 tarihinde açıldığının anlaşıldığı, davacının başvuru sırasında sunduğu maluliyetine ilişkin rapor ile ödemeye konu edilen maluliyete ilişkin raporun aynı raporlar olduğu, gelişen ve değişen bir durumun varlığının mevcut olmadığı görüşünden hareketle; davanın usulden reddine karar verilmiş; davacı vekilinin Sigorta Tahkim Komisyonu İtiraz Hakem Heyetine yaptığı itiraz üzerine, itiraz hakem heyetince; başvuru sahibince görülmekte olan tahkim yargılamasına başvurulmadan önce, İstanbul 13.
 Asliye Ticaret Mahkemesinin 2015/203 esasına kayıtlı davanın açıldığı, bu dava sonucunda verilen açılmamış sayılmaya ilişkin kararın 20/02/2017 tarihinde kesinleştiği, komisyona yapılan başvurunun 04/02/2017 tarihli olduğu gözetildiğinde, başvuru tarihi itibariyle mahkemece verilen kararın kesinleşmemiş olduğunun anlaşıldığı, sigorta tahkim komisyonuna başvuru için gerekli olan şartlardan birisinin de başvuranın uyuşmazlığın çözümü için daha önce genel mahkemelere başvurmamış olması bulunduğunu, somut olayda bu durumun gerçekleşmemesi nedeniyle uyuşmazlık hakem heyetince, davanın bu nedenle usulden reddine karar verilmesi gerekirken değişik gerekçeyle reddine karar verilmiş olması isabetsiz ise de; sonucun değişmediği görüşünden hareketle, itirazın reddine karar verilmiştir.Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. İstinaf nedenleri; tahkim komisyonuna yapılan başvuru tarihinin 03/04/2017 olduğu dikkate alındığında, İstanbul 13.
 Asliye Ticaret Mahkemesine ait 2015/203 Esas sayılı dosyası kapsamında verilen, açılmamış sayılmaya ilişkin kararın kesinleşmiş olması nedeniyle, ortada genel mahkemelerde açılmış bir dava mevcut bulunmadığından, yazılı biçim ve şekilde itirazın reddine karar verilmesinin usul ve yasaya aykırı olduğu hususuna yöneliktir.
@@ -137,6 +151,8 @@ Asliye Ticaret Mahkemesine ait 2015/203 Esas sayılı dosyası kapsamında veril
 HÜKÜM: Gerekçe uyarınca;1-Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 14/11/2017 gün ve 2017/İ.4422-2017/İHK.4607 sayılı kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK.353/1-b/1 madde gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/71 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572411800)
 
 Dava, trafik kazasından kaynaklanan maluliyet tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

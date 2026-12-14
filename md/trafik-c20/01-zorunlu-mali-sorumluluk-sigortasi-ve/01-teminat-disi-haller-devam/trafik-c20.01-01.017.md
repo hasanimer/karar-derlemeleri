@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2022/972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780752400)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
 …
@@ -37,6 +39,8 @@ Ayrıca destek şahsın kusuruna denk gelen zararlarda sigortanın teminat kapsa
 KARAR: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2022/860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763731300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -54,6 +58,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2022/812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767468500)
+
 Davaya konu trafik kazası ise, Tekirdağ İli sınırları içerisinde olacak şekilde kalkış: Saray, ara durak: Yoncalı, Kapaklı, Çerkezköy, Kızılpınar, Veliköy varış:
 Çorlu güzergahında yapılan yolcu taşımacılığı sırasında gerçekleşmiş olup, buna göre yapılan taşıma, İstanbul İli sınırları içerisinde gerçekleşmediği gibi personel veya öğrenci taşımacılığına da ilişkin olmadığı, sigorta ettiren tarafından, poliçe şartlarına, aydınlatma yükümlülüğünü düzenleyen Türk Ticaret Kanunu'nun 1423. maddesi gereği 14 gün içerisinde itiraz edildiğine dair bir delil de bulunmadığı, sigorta poliçesinin başlığından dahi sigortanın, personel veyahut öğrenci taşımacılığı sırasında gerçekleşen rizikoları teminat altına aldığı hususunun açıkça anlaşılabildiği, poliçenin geçerli olacağı yer ve taşıma faaliyetinin konusuna ilişkin sınırlamaların koltuk ferdi kaza sigortası genel şartlarına aykırılık teşkil eden bir yanının da bulunmadığı, bir an için davalı ... şirketinin sigortaya konu aracın Tekirdağ İli sınırları dışında taşımacılık yapamayacağını bildiği varsayılsa dahi salt poliçedeki teminatların taşımanın personel veyahut öğrenci taşımacılığıyla sınırlı olduğuna ilişkin özel şartın, rizikonun teminat kapsamı dışında kalması bakımından yeterli olduğu görülmektedir.
 Bu durumda yapılan yargılamaya, toplanan delillere, dosya içeriğine, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve yazılı şekilde karar verilmiş olması doğru olduğuna göre; yerinde olmayan istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
@@ -61,6 +67,8 @@ Bu durumda yapılan yargılamaya, toplanan delillere, dosya içeriğine, hükmü
 KARAR: Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi hükmü uyarınca davacılar vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 40. HD 2022/791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765812600)
 
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
@@ -109,6 +117,8 @@ Birleşen dava davalı ... Sigorta AŞ vekilinin yerel mahkeme kararına yöneli
 
 ## İzmir BAM 11. HD 2022/262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727861400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, sigortalı araç sürücüsünün % 100 kusuruyla kazanın gerçekleştiği, davacının dava konusu aracı trafik sigortası genel şartları düzenlemesinin yürürlüğe girdiği tarihten sonra 12.05.2017 tarihinde üçüncü kişiye sattığı, genel şartlardaki hükmün yürütmesi durdurulmuş olsa da belirtildiği şekilde mülkiyet değişikliğinin teminat dışı bırakılacağına dair düzenlemenin aksine bir düzenleme bulunmadığı, mevzuattaki düzenlemenin iptal edilmemiş olması, yürütmenin durdurulmasının her zaman kaldırılabileceği ve tedbir mahiyetinde olduğu, yalnızca yürütmenin durdurulmuş olmasının düzenlemenin kanundaki varlığına engel olmadığı, davacının dava tarihi itibari ile aracın maliki olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -126,6 +136,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ileİzmir 2. Asliye Ticaret Mahk
 
 ## Adana BAM 3. HD 2022/18 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716011200)
+
 Davalı ... ... Türk Sigorta vekili cevap dilekçesinde özetle; meydana gelen kazanın sigortalı aracın otoparkta otopark çalışanının idaresinde iken vuku bulması nedeniyle zararın teminat dışı olduğunu, belirtilerek davanın reddine karar verilmesini talep etmiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kısmen kabulü ile; 82.242,17 TL maddi zarardan davalılardan ... ... Sigorta tarafından sigortalanan araç sürücüsünün %25 kusuruna ve davacının alkollü kişinin aracına binmek suretiyle zararın oluşmasında müterafik kusurlu olması dikkate alınarak uğradığı zarardan %20 müterafik kusur indirimi yapılmak suretiyle 16.448,43 TL'nin davalı ... ...
@@ -139,6 +151,8 @@ Dava, trafik kazası nedeni ile meydana gelen maluliyetten kaynaklı maddi tazmi
 ZMMS genel şartlarının teminat dışı hallerin düzenlenmiş olduğu A-6/ m bendi " 2918 sayılı Kanunun 104 üncü ve 105 inci maddelerinde düzenlenen sorumluluklar (Bu maddeler kapsamına dahil durumlar bu amaçla yaptırılan zorunlu mali sorumluluk sigortasına tâbidir.)" şeklindedir.
 
 ## Ankara BAM 35. HD 2022/16 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808059200)
 
 Davacı vekili dava dilekçesinde; 07/07/2016 tarihinde davalı şirkete ZMMS poliçesi ile sigortalı aracın, müvekkilinin kullandığı motosiklete çarpması sonucu çift taraflı trafik kazası meydana geldiğini, kaza nedeniyle müvekkilinin vücut bütünlüğünü yitirecek şekilde yaralandığını, kazanın oluşumunda davalı şirkete sigortalı aracın sürücüsünün kusurlu olduğunu ve zararlarından davalının sorumlu olduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydı ile geçici iş göremezlik tazminatı olarak 100,00 TL, sürekli iş göremezlik tazminatı olarak 3.800,00 TL, bakıcı gideri tazminatı olarak 100,00 TL olmak üzere toplam 4.000,00 TL maddi tazminatın 07/07/2016 olan kaza tarihinden itibaren işleyecek avans faiz ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -164,6 +178,8 @@ düşürülerek davanın açılmış olduğundan 2918 Sayılı Yasa'nın 99. mad
 Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/14 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715191200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, 2918 sy KTK'nın 107 ve Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının A.6-h maddesi gereğince, çalınan veya gasp edilen araçların sebep oldukları ve Karayolları Trafik Kanununa göre sigortalının sorumlu olmadığı zararlar, aracı çalındığını veya gasp edildiğini bilerek binen kişilerin zarara uğramaları nedeniyle ileri sürülecek talepler ile çalan veya gasp eden kişilerin talepleri teminat kapsamı dışında bırakıldığını, somut olayda; davacının 01/09/2013 tarihinde meydana gelen kazada kullanılan ve trafik poliçesi bulunmayan ... plakalı motosikleti çalanlar arasında yer aldığının Urla 1.
 

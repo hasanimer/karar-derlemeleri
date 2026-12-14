@@ -90,6 +90,8 @@ Dava, kasko sigorta sözleşmesinden kaynaklanan tazminat istemine ilişkindir.
 
 ## Adana BAM 3. HD 2026/815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198415000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile, 50.000,00 TL değer kaybı tazminatının davalı ... Sigorta A.Ş.'den (poliçe limiti ile sınırlı olmak kaydıyla) temerrüt tarihi olan ... tarihinden, davalı ...
 
 …
@@ -115,6 +117,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 3. HD 2026/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201164500)
+
 Davalı vekili cevap dilekçesinde; belirsiz alacak davası şeklinde ikame edilen davanın usulden reddi gerektiğini, davacı tarafın dava dilekçesinin 2 numaralı maddesinde, taraflarına ait araçta meydana gelen ve talep konusu yaptıkları hasar bedelinin 79.331,40 TL, değer kaybının 10.465,00 TL ve 10 günlük de kazan kaybının olduğunu beyan ettiğini, miktarları da, İzmir 1. Sulh Hukuk Mahkemesi'nin 2022/....
 
 …
@@ -135,6 +139,8 @@ Böylece ,mahkemece verilen kararda maddi vakıa ve hukuki denetim yönlerinden 
 
 ## İstanbul BAM 9. HD 2026/592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198453000)
+
 Davacı vekili dava dilekçesinde özetle; 06/03/2020 tarihinde müvekkiline Genişletilmiş ...Sigorta Poliçesi ile sigortalı ... plakalı araç ile davalıya sigortalı ... plakalı aracın çapması neticesinde hasar gören hak sahibi sigortalısına 29/07/2020 tarihinde toplam 11.000,00 TL hasar ödemesi yapıldığını, trafik kazası tespit tutanağına göre davalıya sigortalı ... plakalı aracın sürücüsünün kazanın meydana gelmesinde tamamen kusurlu olduğunu, bu nedenle ödenen 11.000,00-TL tazminatın rücuen tazmin ve tahsili için ....İcra Müdürlüğünün ... Esas sayılı dosyası ile başlatılan takibe davalı borçlunun itirazının iptali ile takibin devamını, %20'den az olmamak koşulu ile icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -148,6 +154,8 @@ Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkeme
 
 ## Tekirdağ BAM 4. HD 2026/570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207498800)
+
 Davalı vekili dava dilekçesinde özetle; davada .................... Mahkemelerinin yetkili olduğunu, aracın kaskolu olduğunu, hasar dosyasında yapılan araştırmada sigortalı aracın ...................'un sanal siparişlerini dağıttığı ve sürücü .................'nun da bu araçta sürekli çalıştığı, sürücünün dağıtımı yapan şirketin personeli olduğu, davacıdan alınan sözleşmenin .....................'den itibaren bir yıl geçerli olduğu ve ............................
 
 …
@@ -159,6 +167,8 @@ Dava, sigortalının kasko şirketine açtığı tazminat talebine ilişkindir.
 Davanın ilk olarak ................. ASHM'de (Tüketici Mahkemesi) sıfatı ile açıldığı, Mahkemece kasko poliçesine konu aracın mesleki amaçla kullanıldığı ve ticari araç olduğu, trafik kazasının da hizmet sırasında gerçekleştiği, davacının somut uyuşmazlıkta 6502 sayılı Kanun'un 3.maddesinde tanımlanan "tüketici" konumunda olmadığı, bu durumda taraflar arasındaki uyuşmazlığın 6502 sayılı kanun kapsamında değerlendirilemeyeceği, davaya bakmakla görevli mahkemenin tüketici mahkemesi olmadığı gerekçesiyle .............. ASTCM'ye görevsizlik kararı verildiği, ................. ASTCM'nin bilirkişi incelemesi yaparak davanın kısmen kabulü ile .............. TL'nin tahsiline karar verildiği, hükme karşı davalı vekilince istinaf kanun yoluna başvurulduğu görülmüştür.
 
 ## İstanbul BAM 8. HD 2026/511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203929500)
 
 Davacı vekili 25/11/2020 tarihli birleşen davaya ilişkin dilekçesinde özetle, müvekkilinin; yolcu olarak bulunduğu ... plakalı aracın 24/03/2018 tarihinde karıştığı trafik kazasında yaralandığını, kazaya karışan aracın genişletilmiş kasko sigorta poliçesi kapsamın da, ferdi kaza sigorta teminatının sakatlık halinde limitinin 5.000,00 Euro olduğunu, davalı ... Anonim Şirketi'ne yapılan başvurunun sonuçsuz kaldığını beyan ederek; 100,00 TL maddi tazminatın (HMK 107) 25/03/2019 tarihinden itibaren avans faiziyle birlikte tahsil ine karar verilmesini talep ve dava etmiş, davacı vekili 24/08/2021 tarihli ıslah dilekçesi ile; fazlaya ilişkin haklarını saklı tutarak, asıl dava yönünden 100,00-TL tazminat talebini 13.900,00-TL artırarak, 14.000,00-TL, birleşen dava yönünden 100,00-TL tazminat talebini 3.325,87-TL artırarak, 3.425,87-TL'nin tahsilini talep etmiştir. Asıl davada davalı ...
 
@@ -175,6 +185,8 @@ Hal böyle olunca da, alacağın muaccel olduğu tarih ile dava tarihi arasında
 
 ## İstanbul BAM 9. HD 2026/472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198508000)
+
 A.Ş. arasında Kasko Sigortası Sözleşmesi bulunmasına rağmen Mahkemece Kasko Sigortacısı davaya dahil edilmemiş, hükmedilen manevi tazminattan yalnızca müvekkilinin sorumlu tutulduğunu, manevi tazminat bedelleri, davacı tarafın daha fazla kusurlu olduğu göz ardı edilerek fahiş miktarda belirlendiğini, davacılardan yalnızca ..., dava konusu kazayı geçirmesine ve yaralanmasına rağmen olayda hiçbir zarar görmeyen diğer davacılar açısından da manevi tazminata hükmedilmesinin hakkaniyete aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Mahkemece hükme esas alınan ATK 2.
 İhtisas Dairesi'nden alınan 23/12/2020 tarihli maluliyet raporunun dosya kapsamı ve davacının kaza nedeniyle düzenlenen tüm tıbbi belgeleri de incelenerek maluliyet oranının tespiti açısından kaza ile yaralanma arasındaki illiyet bağı da açıklanarak düzenlenmiş olmasına göre bu yöne değinen istinaf itirazı yerinde değildir. Yargıtay 4. Hukuk Dairesinin 2021/17743 Esas 2021/9736 Karar sayılı ilamında da görüldüğü üzere ATK 2. İhtisas Dairesinden alınan maluliyet raporu doğrultusunda verilen kararın onandığı görülmekle bu yöne değinen istinaf başvurusu yerinde değildir. Mahkemece alınan kusur bilirkişi raporuna göre davalı sürücü % 25, davacı yaya ise % 75 oranında kusurlu olduğu, aynı olay nedeniyle ceza yargılamasının yapıldığı Didim 3. Asliye Ceza Mahkemesinin 2019/52 Esas sayılı dosyasına sunulan trafik bilirkişi raporuna göre sürücü tali derecede, davacının asli derecede kusurlu olduğunun tespit edildiği görülmektedir. Bu durumda Mahkemece alınan kusur raporu ile ceza yargılaması sırasında alınan kusur raporlarının birbiriyle örtüştüğü ve olayın oluşuna uygun düştüğü nazara alındığında kusura yönelik istinaf itirazı yerinde görülmemiştir.... plakalı aracın .....
 
@@ -186,6 +198,8 @@ Bunlar her olaya göre değişebil eceğinden hakim bu konuda takdir hakkını k
 Davacılar vekili ile davalı ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201919800)
 
 Davacı vekili dava dilekçesinde özetle; 22.10.2022 tarihinde, davacının idaresindeki ... plakalı otomobil ile davalılardan ...'ın maliki, ...'ın sürücüsü, davalı ...
 

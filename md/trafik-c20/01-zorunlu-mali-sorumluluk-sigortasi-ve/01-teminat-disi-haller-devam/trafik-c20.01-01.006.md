@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2009/4611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879471100)
+
 Davacı vekili dava dilekçesinde, davalıya ait aracın müvekkili şirkete trafik sigortalı olduğunu, sigortalı aracın dava dışı 3.kişinin aracına alkollü sürücü idaresinde iken çarparak zarar verdiği, karşı araç zararını ödediklerini ve davalıya rücu haklarının bulunduğunu açıklayarak, 2.474,43.TL.nın ödeme tarihinden itibaren reeskont faizi ile davalıdan rücuen tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -36,6 +38,8 @@ Bu durumda,sürücünün aldığı alkolün oranının doğrudan doğruya sonuca
 SONUÇ; Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulüyle hükmün davalı taraf yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/3435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869275800)
 
 Davacı vekili dava dilekçesinde, davalı şirket nezdinde kasko sigortası bulunan müvekkiline ait aracın, tek taraflı trafik kazasında ağır şekilde hasarlandığını ve pertninin uygun bulunduğunu, olayın davalı şirkete ihbar edilmesine rağmen sürücünün kaza esnasında alkollü olması nedeniyle, hasarın teminat kapsamında kalmadığından bahisle zararın ödenmediğini, oysa ... tarafından olaydan sonra Sağlık Müdürlüğünden alınan raporda alkolsüz olduğunun tesbit edildiğini belirterek, 15.000.YTL araç bedelinin 11.4.2007 (hasar talebinin reddi) tarihinden işleyecek avans faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -52,6 +56,8 @@ HUMK.nun 275.maddesi gereğince mahkeme çözümü Özel veya teknik bir bilgiyi
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 21.5.2009 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2009/218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867161500)
 
 Davacı vekili dava dilekçesinde, müvekillerinin murisinin trafik kazası sonucu hayatını kaybettiğini, davalı ... şirketinin murisin idaresinde bulunan aracın ZMMS sigortacısı olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak üzere 6.000YTL destekten yoksun kalma tazminatın ihbar tarihinden 8 gün sonrasından itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -73,6 +79,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı ... Siorta A.Ş. Vekilinin temyi
 
 ## Yargıtay 17. HD 2008/4988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871360900)
+
 Davacı vekili, müvekkiline trafik sigortalı, davalılardan ...’ın maliki, ...’nın sürücüsü olduğu .... plakalı aracın,.... plakalı araçlara çarparak hasar verdiğini, hasar bedellerinin hak sahiplerine ödendiğini, sigortalı aracın alkollü ve ehliyetsiz sürücü tarafından kullanılması sonucu kazanın meydana gelmesi nedeniyle, 3. kişilere ödenen 10.000,00 YTL. tazminatın muhtelif tarihlerden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalı ... vekili, müvekkiline ait aracın, rızası ve bilgisi dışında ... tarafından alınarak kullanıldığı sırada kazanın meydana gelmiş olması nedeniyle, KTK’nun 107. maddesi uyarınca sorumluluklarının bulunmadığını belirterek davanın reddini savunmuştur.
@@ -89,6 +97,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin sa
 
 ## Yargıtay 17. HD 2008/2890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871064700)
+
 Davacı vekili, davalıların maliki, sürücüsü ve sigortacısı olduğu aracın müvekkiline çarparak yaralanmasına neden olduğunu ileri sürerek, çalışamadığı süre içinde oluşan gelir kaybı ve diğer giderleri için toplam 2.500,00 YTL maddi ve 6.000,00 YTL manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı ... Sigorta A.Ş vekili, müvekkili tarafından düzenlenen poliçenin kaza tarihini kapsamadığını bu nedenle zarardan sorumlu tutulamayacağını savunarak, davanın reddini istemiştir.
@@ -104,6 +114,8 @@ Mahkemece, iddia, savunma ve sunulan kanıtlara göre, davanın kısmen kabulü 
 SONUÇ:Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, 2 ve 3 numaralı bentte açıklanan nedenlerle davalı ... vekilinin, 4 ve 5 numaralı bentte açıklanan nedenlerle davalı sigorta şirketi vekilinin temyiz itirazlarının kabulü ile kararın davalılar ... ve davalı ... Sigorta A.Ş yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2007/1617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870896700) ⚠ Bedesten künyesindeki karar tarihi (11.05.2007) metindeki hüküm tarihiyle (10.05.2007) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkiline kasko sigortalı ... plakalı aracın, davalılardan ...’ye ait ve ...’nin sevk ve idaresindeki ... plakalı aracın çarpması sonucu hasarlandığını belirterek, sigortalıya ödenen 2.895.000.000TL.tazminatın 23.01.2004 ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -152,6 +164,8 @@ Kabul şekline göre; 6100 sayılı HMK'nın 331. Maddesi gereğince davanın ko
 Davacı vekili ile davalı ... Oto Kiralama Hizm. Tic. AŞ vekilinin istinaf başvurusunun kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2026/1642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208315700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, açılan davanın kabulü ile, 53.350,00 TL değer kaybı tazminatının 18/09/2025 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verildiği görüldü.
 
@@ -222,6 +236,8 @@ Dolayısı ile Zorunlu Sigorta Mali Sorumluluk Sigortası poliçesinin bir anlam
 Davalı ... A.Ş ve katılma yolu ile davacı vekillerinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2026/1108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201869400)
 
 Davalı ... vekili cevap dilekçesinde özetle; kazaya karışan ... plaka sayılı aracın müvekkili şirket nezdinde ZMMS poliçesi ile sigortalı olduğunu, müvekkilinin sorumluluğunun sigortalı araç sürücüsünün kusuru oranında olduğunu, raporların Adli Tıp Kurumundan alınması gerektiğini belirterek davanın reddine karar verilmesini talep etmiştir.
 

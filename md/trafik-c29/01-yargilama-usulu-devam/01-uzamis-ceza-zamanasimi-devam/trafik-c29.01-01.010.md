@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/2024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707450100)
+
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ Somut olayda, tazminata konu kazada davacıların yaralanması yanında, davacı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Gaziantep BAM 17. HD 2021/1911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720351300)
 
 Davacı vekili dava dilekçesinde özetle; 26/08/2008 tarihinde davalı ... şirketi nezdinde ZMMS sigorta poliçesi ile sigortalanan .... plakalı aracın kusuruyla meydana gelen kaza sonucu davacı ... ...'ın yaralandığını, davacının bakıcı giderinin tahsili için İzmir 1.Asliye Ticaret Mahkemesi'ne ait 2015/469 E. sayılı dosyada müvekkilinin %20 olarak belirlenen maluliyetinin artarak % 43'e ulaştığını, ilave tazminat için .... İcra Müdürlüğünün .... E. sayılı takip dosyası ile borçlu aleyhine başlattıkları icra takibinin itirazla durduğunu, bu nedenle borçlunun itirazının iptaline, haksız itirazdan dolayı davalı borçlunun alacağın % 20'den aşağı olmamak üzere inkar tazminatına mahkum edilmesine, yargılama gideri ve vekalet ücretinin davalıya yükletilmesine karar verilmesini talep etmiştir.
 
@@ -58,6 +62,8 @@ Dosya içerisindeki bilgi ve belgelere, usuli işlemlerin kanuna uygun şekilde 
 
 ## İstanbul BAM 40. HD 2021/1910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720695100)
+
 Dava, trafik kazasından kaynaklanan sürekli iş göremezlik tazminatı istemine ilişkindir.
 
 …
@@ -67,6 +73,8 @@ Maddi hukuktan kaynaklanan bir defi ve savunma aracı olan zamanaşımının yar
 (2) İddia ve savunmanın genişletilip değiştirilmesi konusunda ıslah ve karşı tarafın açık muvafakati hükümleri saklıdır." düzenlemesine yer verilerek, yargılamanın aşamalarına göre bir ayrım yapılmıştır.
 
 ## İstanbul BAM 9. HD 2021/1789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700803300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -109,6 +117,8 @@ Yukarıda açıklandığı gibi 2918 sayılı yasanın 109/2. maddesi gereğince
 İlk derece mahkemesi kararı usul ve yasaya uygun olduğundan, davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/1349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680128400)
 
 Burada, uygulamada "kısa süreli zamanaşımı" olarak adlandırılan süre söz konusu olup, sürenin başlangıcı sübjektif bir koşula bağlanmıştır. Çünkü, sürenin başlaması zarar görenin zararı ve tazminat sorumlusu kişiyi öğrenmesi gibi sübjektif bir koşulun gerçekleşmesi ile mümkündür. Mutlak nitelikteki "uzun süreli zamanaşımı"nın başlangıç tarihi ise zarar verici eylemin gerçekleştiği tarihtir. Buna göre, tazminat istemi her halde eylemin gerçekleştiği tarihten itibaren on yılın geçmesi ile zamanaşımına uğrar. Burada on yıllık sürenin başlangıç anı, zarar verici eylemin gerçekleştiği tarih gibi objektif bir koşula bağlanmıştır. Olağan zamanaşımı süresi, iki yıllık kısa zamanaşımı süresidir. Diğer bir anlatımla iki yıllık zamanaşımı süresi on yıllık süre ile sınırlıdır.Zarar ve zararın sorumlusu olan kişi öğrenildiği takdirde davanın kısa zamanaşımı süresi içerisinde açılması gerekir. Zarar veren eylemin işlenmesinden itibaren on yıl geçtikten sonra zarar ve zararı veren kişi öğrenilmiş olsa bile tazminat istemi, zamanaşımı def'î ile karşılaştığında reddedilir(Yargıtay Hukuk Genel Kurulu 20/12/2017 tarih ve 2017/3-2786 E., 2017/2016 K. Sayılı kararı). Borçlar Kanununun 72/1.
 (BK'nın 60/2.) maddesinde düzenlenen üçüncü süre ise "ceza zamanaşımı süresi"dir. Zarara neden olan eylem, aynı zamanda ceza kanunları uyarınca suç teşkil eden bir eylem oluşturuyor ve bu eylem için ceza kanunlarının öngördüğü zamanaşımı süresi daha uzun bir süre ise bu takdirde uygulanacak olan zamanaşımı süresi, o suçun bağlı olduğu ceza zamanaşımı süresidir. Ceza zamanaşımı süresinin başlangıç anı da zarar verici eylemin gerçekleştiği tarihtir. Ne var ki, bazı hallerde ortaya çıkan zarar kendi özel yapısı içerisinde sonradan değişme-gelişme eğilimi gösteriyor, zararı doğuran eylem ve işlemin doğurduğu sonuçlarda (zararın nitelik veya kapsamında) bir değişiklik ortaya çıkıyor ise, böyle hallerde zararın kapsamını belirleyecek husus gelişmekte olan bu durumdur ve bu gelişme sona ermedikçe zarar henüz gerçekleşmiş olmayacağı için 2 yıllık kısa zaman aşımına ilişkin süre bu değişen-gelişen durumun durduğunun veya ortaya kalktığının öğrenilmesiyle başlayacaktır.
@@ -170,6 +180,8 @@ Davacı tarafça dava açılmadan önce davalı sigorta şirketlerine zararını
 
 ## İstanbul BAM 9. HD 2021/629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649849600)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -182,12 +194,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 40. HD 2020/4113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608620200)
+
 Yukarıda açıklandığı üzere, KTK'nin 109'uncu maddesinin 2'nci fıkrası uyarınca, ceza zamanaşımının uygulanması için kamu davasının açılmış olması veya mahkûmiyet hükmü verilmesi aranmamakta olup cezayı gerektiren fiilin varlığı yeterlidir. Bir kişinin ölmesiyle sonuçlanan dava konusu trafik kazası da bu anlamda cezayı gerektiren bir fiil niteliğindedir. Yasa koyucunun amacı 2918 sayılı KTK uyarınca tehlike sorumluluğunu doğuran olaylarda sorumlulara karşı daha uzun zamanaşımı içerisinde yönelmeyi sağlamaktır. KTK'nin 109'uncu maddesinin 2'nci fıkrasındaki “cezayı gerektiren fiil” ifadesinin seçilmesi zamanaşımı yönünden yukarıda da açıklandığı gibi soruşturma veya kovuşturma yapılması koşullarının aranmadığı sonucunu doğurmaktadır. Buna göre; 26/11/2016 günü meydana gelen ve 5237 sayılı TCK'nin 85inci maddesinin 1'inci fıkrasına uyan taksirle bir kişinin ölümüne neden olma suçunu oluşturan olay için öngörülen cezanın üst sınırına göre, olay tarihinde yürürlükte bulunan aynı Kanunun 66/1-d maddesinde öngörülen dava zamanaşımının 15 yıl olduğu gözetildiğinde, davanın açıldığı 13/11/2015 günü 15 yıllık zamanaşımının dolmadığı anlaşılmaktadır.
 Bu durumda mahkemece işin esasına girilip, tarafların kanıtları toplanarak sonucuna göre bir karar verilmesi gerekirken, yazılı biçimde davanın zamanaşımı nedeniyle reddine karar verilmesi doğru görülmemiştir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin istinaf başvurusunun KABULÜ ile, yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/3825 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611595100)
 
 Davalılar zarara sebebiyet veren aracın sigortacısı, işleteni ve sürücüsü olduğuna göre aleyhlerine dava açılmasında ve sürücünün kusur oranına göre hüküm kurulmasında usul ve yasaya aykırılık bulunmamaktadır. Bu yöne değinen istinaf itirazı yerinde değildir. Somut uyuşmazlıkta trafik kazası 07/06/2009 tarihinde gerçekleşmiş, davacı yaralanmıştır. Eylem için (TCK'nın 89/1.maddesi) kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 66/1-e maddesinde öngörülen ceza zamanaşımı süresi 8 yıldır. Eldeki dava İstanbul 20. Asliye Hukuk Mahkemesi' nde 2012/387 E. nosu ile 20/07/2012 tarihinde açıldığına göre zamanaşımı süresi dolmadığından davalı ... vekilinin zamanaşımına ilişkin istinaf başvurusu yerinde değildir.TBK'nın "manevi tazminat" başlıklı 56/1.maddesine göre, "Hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir. ". Bu yasal hüküm gereğince, hükmedilecek para, zarara uğrayanda manevi huzur duygusunu doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır.
 Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir. O halde, tazminatın miktarı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerektiği kadar olmalıdır. Hakim, bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir. Manevi tazminat takdir edilirken, tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli, davacının uğradığı zararın kapsamı, davalının sorumluluğunun niteliği, kusur oranları ve özellikle caydırıcı bir etki doğuracak düzeyde olması gerektiği de göz önünde tutularak, meydana gelen trafik kazası sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla olay tarihindeki paranın alım gücüne uygun düşen tutarlara hükmedilmesi gerekmektedir.
@@ -197,6 +213,8 @@ Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanma
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere :A- Davacı vekilinin istinaf başvurusunun REDDİNE, davalı .... San. ve Tic. Ltd. Şti. vekili ile davalı ... vekilinin yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının maddi tazminata yönelik istinaf başvularının HMK'nın 352/1-b maddesi gereğince REDDİNE, B-Davalı ... San. ve Tic. Ltd. Şti. vekili ile davalı ... vekilinin vekillerinin yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının manevi tazminata ilişkin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2020/1349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/603477700)
 
 Dava ,davacılara ait uçağın davalılar tarafından toplam 200 saat izinsiz kullanıldığı gerekçesi ile haksız fiil nedeniyle tazminat davasıdır.
 

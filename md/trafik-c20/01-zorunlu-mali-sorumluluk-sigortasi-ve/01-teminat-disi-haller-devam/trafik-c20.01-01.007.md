@@ -98,6 +98,8 @@ Bilindiği üzere; kasko sigortası mal sigortalarından biridir. Mal sigortalar
 
 ## Ankara BAM 26. HD 2026/754 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208830800)
+
 Davalı ... Sigorta AŞ vekili, cevap dilekçesinde; Dava konusu trafik kazasına karışan aracın davalı şirkete Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet (Trafik) Poliçesi ile sigortalı olduğunu ve sorumluluklarının da sigortalı araç sürücüsünün kusuru oranında 100.000,00 TL poliçe limiti ile sınırlı olduğu, ... no'lu dosya kapsamında alınan ekspertiz raporu neticesinde davacı ...'e 09.11.2022 tarihinde 100.000,00 TL hasar tazminatının ödendiğini ve sorumluluklarının kalmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -136,6 +138,8 @@ Davacı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemes
 
 ## İzmir BAM 11. HD 2026/654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203735000)
+
 2918 sayılı Karayolları Trafik Kanunu'nun 97. maddesi ile zorunlu mali sorumluk sigortasından faydalanmak isteyen hak sahiplerinin dava yoluna gitmeden önce sigortacıya yazılı başvuru yapması gerektiği düzenlenmiş olmakla birlikte, bu başvuru yapılmadan dava yoluna gidilmesi hali dahi HMK'nın 115/2. maddesi gereği tamamlanabilir dava şartı olduğuna göre, başvurunun yapıldığı, ancak eksik ya da usule uygun olmayan belge ile başvurulduğu savunmasının olduğu durumlarda usule uygun olmadığı savunulan belgedeki eksiklik de yargılama aşamasında tamamlanabilecektir. (Yargıtay 4. Hukuk Dairesi'nin 2021/3042 E.- 2021/1562 K. sayılı içtihatı). Somut olayda, tamamlanabilir nitelikte olan bu dava şartı yönünden davadan sonra verilen süre içinde 19/02/2019 tarihinde söz konusu başvuru yapılmakla artık bu yönden usule aykırı bir durum kalmadığından davalı vekilinin bu kapsamdaki istinafının yerinde olmadığı kabul edilmiştir.
 
 2918 sayılı Karayolları Trafik Kanunu'nun 91/1. 85/1. ve 85/son maddeleri ile Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarına göre trafik kazası nedeni ile oluşan davacının maddi zararından davalı sigorta şirketi ile işleten sıfatına haiz araç maliki ve sürücünün, sigortalı araç sürücüsünün kusuru oranında sorumlu olduğu amirdir.(Yargıtay HGK'nun 15.6.2011 tarih ve 2011/17-142 E. - 2011/411 K., 17. HD' nın 20/05/2013 tarih ve 2012/8984 E. - 2013/7276 K.) Bununla birlikte ZMMS sigortacısının sorumluluğu ise poliçe limitleri dahilinde olacaktır. Zararın poliçe kapsamı dışında kaldığı hususunda ispat külfeti davalı sigorta şirketi üzerinde olup, sigorta şirketinin zararın poliçe kapsamı dışında kaldığını somut deliller ile ispat etmesi gerekir.
@@ -146,6 +150,8 @@ Somut olayda, kazaya karışan motorsikletin 50 cc altında olması nedeniyle ge
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205841300)
 
 Davacılar vekili dava dilekçesinde özetle; davalı......... nezdinde ZMMS Poliçesiyle sigortalı ........ plakalı aracın 19/10/2015 tarihinde müteveffa sürücü ...'un sevk ve idaresinde iken direksiyon hakimiyetini kaybetmesi sonucunda meydana gelen trafik kaza sonucu ..........'un vefat ettiğini, müvekkillerinin 3. kişi konumunda olduklarını, Yargıtay'ın istikrar kazanmış kararlarına göre, davacıların salt mirasçı değil 3. kişi konumunda olduklarından tazminat talebinde bulunabileceklerini tespit edildiğini beyanla, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla (HMK.m.107) davacı eş ...... için 2.000,00-TL, çocuk ...... için 1.000,00-TL, çocuk ......için 1.000,00-TL ve çocuk ......için 1.000,00-Tl olmak üzere toplam 5.000,00-TL nin (davalı sigorta şirketinin azami poliçe limitiyle sorumlu olmak kaydıyla) olay tarihinden işleyecek avans faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -159,6 +165,8 @@ Diğer bir ifade ile Hazine Müsteşarlığı tarafın dan düzenlenen Karayolla
 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2026/453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206567700)
 
 Davacılar vekili dilekçesinde özetle; davacılardan ...'in oğlu, davacılar ... ve ...'in ise kardeşi olan müteveffa ...'in davalılardan ...AŞ'ye Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı ... plakalı otomobil ile Adıyaman İli, Besni İlçesi, ...
 
@@ -175,6 +183,8 @@ Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi
 Şu hale göre poliçenin bağıtlandığı tarihte KTK'nin 92/g maddesinin yürürlükte olmadığı da gözetildiğinde; sürücü miras bırakanın, ister kendi kusuru, ister bir başkasının kusuruyla olsun, salt ölmüş olmasıyla, destekten yoksun kalanlar üzerinde doğrudan oluşan zarar, gerek Kanun, gerekse poliçe kapsamıyla teminat dışı bırakılmamış olduğundan, desteğinin kusurunun olması, davacının hakkına etkili bir unsur olarak kabul …
 
 ## Ankara BAM 26. HD 2026/438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201913500)
 
 Davacılar vekili, 31.10.2022 tarihinde sürücü ... idaresinde olup davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı aracın karıştığı üç araçlı trafik kazası meydana geldiğini ve kazada sigortalı araçta yolcu konumunda bulunan davacı ...’in kızı, diğer davacıların annesi ...’in vefat ettiğini, ...’ın vefatıyla davacıların destekten yoksun kaldığını, davalı sigorta şirketine başvuru ve arabuluculuk aşamasından sonuç alınamadığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, talep artırım hakları saklı kalmak kaydıyla davacı ... için 20.000,00 TL, davacı ... için 20.000,00 TL ve davacı ... için 20.000,00 TL maddi tazminatın kaza tarihinden itibaren avans faizi ile davalıdan tahsiline karar verilmesini istemiş, yargılama sırasında talebini davacı ... için 60.095,08 TL, davacı ... için 216.176,84 TL ve davacı ... için 364.634,91 TL olarak artırmıştır.
 
@@ -195,6 +205,8 @@ Somut olayda davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile s
 Davacı vekilinin istinaf başvurularının kabulü ile; ilk derece mahkemesi kararının 6100 sayılı HMK’nın 353/1-a-6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2026/387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205370100)
 
 Dava, davacılara ait aracın dava dışı taşıyıcı şirket tarafından taşınması sırasında meydana gelen hasar bedelinin taşıyıcının sigortacısı davalıdan tahsili istemine ilişkindir.
 

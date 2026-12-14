@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2026/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207698700)
+
 Davalı ...
 
 …
@@ -38,6 +40,8 @@ TRH 2010 Yaşam Tablosu ve %1,8 teknik faiz esas alınarak yapılan hesaplamaya 
 Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206970900)
 
 Davacı vekili dava dilekçesinde özetle; 10.01.2015 tarihinde, davalı şirkete zorunlu mali mesuliyet sigorta poliçesi ile sigortalı ... plakalı aracın tek taraflı kaza yapması sonucu araçta yolcu olarak bulunan davacının yaralandığını ve malul kaldığını belirterek HMK’nın 107. maddesi uyarınca 29.500,00 TL sürekli iş göremezlik tazminatı, 300,00 TL geçici iş göremezlik tazminatı, 200,00 TL bakıcı gideri olmak üzere toplam 30.000,00 TL maddi tazminatın temerrüt tarihinden işleyecek avans faizi ile davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçe ile, geçici iş göremezlik tazminatı için 5.709,86 TL'ye, sürekli iş göremezlik tazminatı için 290.000,00 TL'ye, bakıcı gideri için 2.403,00 TL'ye yükseltmiştir.
 
@@ -59,6 +63,8 @@ Trafik kazasından kaynaklanan yaralanma nedeniyle geçici iş göremezlik tazmi
 Davacı vekilinin ve davalı vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunun 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2026/665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202101000)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -98,6 +104,8 @@ Davacılar vekili ve davalılar vekillerinin istinaf kanun yolu başvurusunun KA
 
 ## Ankara BAM 35. HD 2026/631 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206846400)
+
 Davacılar vekili dava dilekçesinde; dava dışı ... sevk ve idaresindeki ... plaka sayılı aracın 16.08.2022 tarihinde, davacıların oğlu müteveffa ...'nın kullanmakta olduğu ... plaka sayılı motosiklete çarparak ağır şekilde yaralanmasına ve sonrasında ölümüne sebebiyet verdiğini, dava dışı sürücünün kazanın tam kusuruyla meydana gelmesine sebebiyet verdiğini, trafik kazasına karışan ... plaka sayılı aracın kaza tarihi itibariyle davalı sigorta şirketinin teminatı kapsamında olduğunu, müteveffa ...'nın kazadan hemen sonra Ankara Bilkent Şehir Hastanesine kaldırıldığını, aylarca yoğun bakımda, yatağa bağımlı şekilde tedavi gördüğünü, ölümünden kısa bir süre önce Gölbaşı Şehit Ahmet Özsoy Devlet Hastanesine sevk edildiğini, yatağa bağımlı halde tedavisi sürerken 16.03.2023 tarihinde vefat ettiğini, müteveffa ...
 
 …
@@ -116,6 +124,8 @@ KTK 90/1-c maddesinde belirtilen "...Sürekli sakatlık tazminatı, ulusal doğu
 
 ## Ankara BAM 26. HD 2026/619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206236600)
+
 Davacı vekili dava dilekçesinde; 06.04.2016 tarihinde, davalı ... Sigorta AŞ'ne zorunlu mali sorumluluk sigortası ile sigortalı araçta yolcu olarak bulunan davacının, davalı ... Sigorta AŞ'ne zorunlu mali sorumluluk sigortası ile sigortalı araç ile çarpışması neticesinde ağır şekilde yaralandığını ve maluliyetinin meydana geldiğini, zararlarından davalıların sorumlu olduğunu, davalılar tarafından ödeme yapılmış ise de, ödemenin eksik ve hatalı olduğunu, ileri sürerek fazlaya ilişkin haklarını saklı tutarak, davalı ...
 
 …
@@ -128,6 +138,8 @@ Haksız fiilden kaynaklanan maddi tazminat davasında, zarar veren ve eylemlerin
 2918 Sayılı Yasadan kaynaklanan uyuşmazlıklarda, taraflar arasındaki ödeme anlaşmaya dayalı olarak yapılmış olsa dahi KTK'nın 111. maddesinde "(1)Bu Kanunla öngörülen hukuki sorumluluğu kaldıran veya daraltan anlaşmalar geçersizdir. (2) Tazminat miktarlarına ilişkin olup da, yetersiz veya fahiş olduğu açıkça belli olan anlaşmalar veya uzlaşmalar yapıldıkları tarihten başlayarak iki yıl içinde iptal edilebilir." denildiğinden, davacı anlaşma ya da uzlaşmanın yapıldığı tarihten itibaren 2 yıl içerisinde dava açabilir ise de, bu durumda dahi ödemenin yetersiz ya da zarar ve ödeme arasında fahiş derece de fark olduğu, ödemenin yapıldığı tarihteki veriler çerçevesinde değerlendirilecek, bu çerçevede zararının karşılandığının anlaşılması halinde, davanın reddine karar verilecektir. Bu çerçevede yapılacak hesaplamada esas alınacak kusur oranı, mahkemece tespit edilen kusur oranı olup, kusura dayalı açılan davada, mahkemece kabul edilen kusura göre ödemenin yeterli olup olmadığı değerlendirilmelidir.
 
 ## İstanbul BAM 8. HD 2026/617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204066400)
 
 Davacı vekili dava dilekçesinde özetle; davalıların maliki, sürücüsü ve ......... sigortacısı bulunduğu ... plakalı aracın, tek yönlü yolun karşısına geçmeye çalışan vekil edenine çarpması neticesinde meydana gelen 12/11/2015 günlü trafik kazasında, köpek eğitmenliği yaparak hayatını kazanan ve aylık 5.000,00-7.000,00 TL arasında gelir elde eden davacının baş ve yüz bölgesi dahil ağır biçimde yaralandığını, uzun süre tedavi olmak zorunda kaldığını, maluliyete uğradığını, kazanın meydana gelmesinde ehliyetname olmaksızın araç kullanan motosiklet sürücüsünün kusurlu bulunduğunu ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla 5.000,00 TL'si iş göremezlik zararına, 2.000,00 TL'si iş gücü kaybı zararına ve 5.000,00 TL'si de tedavi gideri zararına esas olmak üzere toplam 12.000,00 TL maddi tazminatın tüm davalılardan, 50.000,00 TL manevi tazminatın da davalı sigorta şirketi dışında kalan diğer davalılardan kaza tarihinden işletilecek yasal faiziyle birlikte müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -147,6 +159,8 @@ hükmedilemeyeceği kabul edilerek yazılı biçimde karar verilmiş olmasında 
 
 ## Ankara BAM 26. HD 2026/593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205178300)
+
 Davacı vekili dava dilekçesinde özetle; 02.08.2016 tarihinde davacının sevk ve idaresindeki ... plakalı motosiklete davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı ...’un sevk ve idaresindeki ... plakalı araçla çarpması sonucu davacının yaralandığını ve malul kaldığını, davacının kusursuz olduğunu, davalıya 09.09.2016 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek, HMK'nın 107. maddesine göre şimdilik 20.000-TL sürekli ve geçici iş göremezlik tazminatının kaza tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş; 13.02.2020 tarihli bedel arttırım dilekçesi ile 1.000,00-TL geçici işgöremezlik tazminatının 9.093,21-TL’ye, 19.000,00-TL sürekli işgörmezlik tazminatını 215.307,39-TL olarak belirlemiş, ıslah dilekçesi ile geçici iş göremezlik tazminatı talebini 9.093,21TL, sürekli iş göremezlik tazminatı talebini 310.000,00TL olarak ıslah etmiştir.
 
 Davalı vekili cevap dilekçesinde özetle; ... plakalı aracın 30.05.2016 - 30.05.2017 tarihleri arasında davalı şirket nezdinde zorunlu mali mesuliyet sigorta poliçesi ile sigortalı olup sorumluluklarının gerçek zarar, sigortalının kusuru oranında poliçe limiti ile sınırlı olduğunu, davacının dava öncesi başvuru üzerine % 18 maluliyet oranına göre ödeme teklifinde bulunmalarına rağmen davacı tarafından geri dönüş yapılmadığından ödeme yapılamadığını, bu nedenle davalının yargılama gideri ve vekalet ücretinden sorumlu tutulamayacağını, kabul anlamına gelmemek üzere kusur ve maluliyet yönünden ATK’dan, zarar yönünden aktüer bilirkişiden rapor alınması gerektiğin, dava tarihinden yasal faiz istenebileceğini belirterek, davanın reddine savunmuştur.
@@ -163,6 +177,8 @@ Sorumluluğu doğuran olayın, zarar görenin vücut bütünlüğünü ihlâl et
 Tazminat yükümlülüğünün, bir diğer ifadeyle zarar verenin ödeyeceği tazminat miktarının tespit edilebilmesi için, öncelikle zararın hesaplanması gerekmektedir. Bu kapsamda kaldırma kararından önceki 10.02.2020 tarihli kusur raporu esas alınmak suretiyle dosyaya kazandırılan hesap bilirkişi raporu ile TRH 2010 yaşam tablosu ve prograsif rant formülü esas alınarak, bilinen / bilinmeyen dönem ayrımı yapılıp, asgari ücreti üzerinden yapılan hesaplama doğrultusunda tazminatın sürekli iş görmezlik tazminatının hüküm altına alınmasında bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 8. HD 2026/579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202921800)
 
 Davacı vekili dava dilekçesi ile; 09.08.2015 tarihinde, müvekkilinin, yolun karşısına geçmeye çalıştığı esnada, davalı şirkete trafik sigortalı... plaka sayılı aracın, davalı ...'ün sevk ve idaresinde iken çarpması ile meydana gelen trafik kazasında yaralandığını, davaya konu kazaya ilişkin Gölbaşı (Ankara) ...
 

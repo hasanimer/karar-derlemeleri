@@ -36,6 +36,8 @@ Dava, kasko sigorta sözleşmesinden kaynaklanan tazminat istemine ilişkindir.
 
 ## Adana BAM 3. HD 2026/815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198415000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile, 50.000,00 TL değer kaybı tazminatının davalı ... Sigorta A.Ş.'den (poliçe limiti ile sınırlı olmak kaydıyla) temerrüt tarihi olan ... tarihinden, davalı ...
 
 …
@@ -47,6 +49,8 @@ Somut olayda, davalı ... Sigorta A.Ş. kaza tarihi olan ... itibariyle sorumlu 
 Buna göre davalı ... Sigorta A.Ş'nin düzenlemiş olduğu poliçe kapsamında kaza tarihi itibarı ile maddi hasarlar için araç başına 50.000,00 TL teminat ile sınırlı sorumlu olduğu, davalı sigorta şirketinin söz konusu teminat limitinin tümünü ... tarihinde dava dışı kasko sigortası ... Sigorta A.Ş'ye ödediği, dolayısıyla söz konusu poliçe kapsamında teminat limitini tüketmiş olması nedeni ile ve teminat limitinin üzerinde sigorta şirketinin sorumluluğuna karar verilemeyeceğinden bu davalı yönünden davanın reddi gerekirken kabulü hatalı olmuştur. Bu yönü ile davalının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının yeniden hüküm kurulmak üzere kaldırılmasına karar verilmesi gerektiği kanaatinde olduğumdan dairemizin sayın çoğunluğuna iştirak etmemekteyim.
 
 ## Sakarya BAM 3. HD 2026/804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203469100)
 
 Davalı vekili cevap dilekçesinde; davanın zamanaşımı süresinde açılmadığını, davanın yetkisiz mahkemede açıldığını, KTK'nın 97 maddesi uyarınca şirkete hiçbir başvuru yapılmadığını, iş bu davanın belirsiz alacak davası olarak ikame edilemeyeceğini, HMK'nın 119 maddesi uyarınca dava dilekçesinde bulunması zorunlu unsurların eksik olduğunu, söz konusu poliçede teminat limitinin kişi başı 430.000,00 TL olduğunu, sigorta şirketinin sigortalı araç sürücüsünün kusuru oranında sorumlu olduğunu, davacının emniyet kemeri kullanıp kullanmadığının belirsiz olduğunu ve istiap haddinin aşılmış olduğunu, tazminat hesaplamasının aktüer sıfatına sahip bilirkişiler tarafından ZMMS genel şartlarına göre yapılması gerektiğini, hesaplamada 2918 sayılı Karayolları trafik kanunu uyarınca genel şartlar ile belirlenen TRH 2010 tablosunun dikkate alınması gerektiğini, davacının destekten yoksun kalma tazminatına hak kazanamayacağını, faizin hatalı talep edildiğini, müvekkili şirketin temerrüde düşmediğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -84,6 +88,8 @@ Dava, yaralamalı trafik kazasından kaynaklanan maddi ve manevi tazminat istemi
 
 ## İzmir BAM 11. HD 2026/645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203752700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davadan evvel zorunlu arabuluculuk yolu tüketilmediği için davanın usulden reddine karar verilmiştir.
 
 …
@@ -119,6 +125,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince es
 
 ## Ankara BAM 35. HD 2026/512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202353600)
+
 Davalı vekili cevap dilekçesinde; mezkur kaza neticesi davacı yanda kalıcı araz meydana gelmemiş olduğundan müvekkil şirketin dava konusu taleplerden sorumluluğu bulunmadığını, davacı yanın, mezkur kaza nedeniyle uğramış olduğu iddia olunan iş göremezlik zararına, bakıcı gideri ve sağlık harcamalarına yönelik taleplerinden müvekkil şirketin sorumluluğu bulunmadığını, davacı yanın maddi tazminat taleplerine karşı sunmuş oldukları itirazları bâki kalmak kaydı ile davacı yanın avans faiz talepleri usul ve yasaya aykırılık teşkil ettiğinden reddi gerektiğini, bu nedenlerle davanın öncelikle dava şartı yokluğu sebebiyle reddine, davanın esastan dahi reddine, müvekkil davanın açılmasına sebebiyet vermediğinden dava masrafları ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -139,6 +147,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 sa
 
 ## İstanbul BAM 8. HD 2026/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205833000)
+
 Davalı ...
 
 …
@@ -154,6 +164,8 @@ Kanunun bu hükmünden yararlanmak için ibra belgesinin iptalinin açıkça ve 
 2918 sayılı KTK'nun 111.maddesindeki 2 yıllık hak düşürücü sürenin geçirilmesinden sonra asıl davanın 12/12/2016 tarihinde, birleşen davanın 04/12/2019 tarihinde açıldığı gözetilerek, davalı sigorta şirketi aleyhine açılan destekten yoksun kalma maddi tazminatı davasının hak düşürücü sürenin geçirilmiş olması sebebiyle reddine karar verilmesi gerekirken, anılan madde hükmünün değerlendirme dışı bırakılması suretiyle yazılı biçimde karar verilmiş olması doğru olmamıştır.
 
 ## Kayseri BAM 3. HD 2026/445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197862300)
 
 Davalı ... cevap dilekçesinde özetle; davacı yanın Tramer'de kendilerinin kusursuz olduğundan bahisle tazminat talep ettiğini, aracın sürücüsü olarak meydana gelen kazada herhangi bir kusurunun olmadığını, davada delil olarak sunulan kaza tespit tutanağı tutulurken iradesinin fesada uğradığını ve davacı yana ait aracın sürücüsü tarafından söz konusu tutanak tek taraflı olarak tanzim edilerek kendisine imzalattırıldığını, dava konusu kaza incelendiğinde kazanın kontrollü kavşakta olduğunu, davacı tarafa ait aracın ön tarafının sürücüsü olduğu aracın yan tarafına çarpması suretiyle ... kavşak içerisinde meydana geldiğini, sağ ön kapı ve sağ ön çamurlukta ciddi hasara sebep olduğu dikkate alındığında KTK'nın 52/a maddesi kapsamında kusurlu olduğunu, KTK'nın 57/b-6 maddesinde "... kavşağa gelen sürücüler ... kavşak içindeki araçlara geçiş hakkını vermek zorundadırlar" hükmü gereği geçiş üstünlüğü ve yol hakkının sürücüsü olduğu araçta olduğunu, kendisine verilen %100 kusuru kabul etmediklerini, kaza sonrasında olayın etkisi altında yaşamış olduğu şok neticesinde kaza tespit tutanağının tek taraflı olarak davacı yan araç sürücüsü tarafından, kendi lehine olacak şekilde tanzim edildiğini
 ve kendisine imzalatıldığını, söz konusu kazaya ilişkin sunulan fotoğraflardan da gördürüleceği üzere talebe konu aracın ön taraflından hafif şekilde hasar söz konu olduğunu, araçta değer kaybına yol açmayan ön tamponda hasar ve sol ön far hasar gördüğünü, söz konusu değer kaybı taleplerinin davalı olarak gösterilen ...
@@ -172,6 +184,8 @@ Kanun'un bahsi geçen düzenlemesinden, zorunlu mali sorumluluk sigortacısını
 Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca dava dosyasının tarih ve işlem sırasına düzenlenip dizi listesine bağlanmasına, Yazı İşleri Müdürü tarafından kontrolü yapıldıktan sonra istinaf incelemesine gönderilmesine veya mahkememiz arşivine kaldırılmasına …
 
 ## Sakarya BAM 3. HD 2026/423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198930900)
 
 Davacı vekili dava dilekçesinde; davacıya ait 54 ... plakalı 2015 Model Audi A4 marka/model araç ile davalı ...'a ait olan ve bu davalının kullandığı 54 ... plakalı araç arasında 25.12.2023 tarihinde D-140 Karayolu Akyazı Batakköy kavşağında trafik kazası meydana geldiğini, 54 ... plakalı aracın kaza anında diğer davalı Quick Sigorta A.Ş nezdinde zorunlu mali sorumluluk sigortası ile sigortalı olduğunu, kaza sonrasında taraflarca düzenlenen kaza tespit tutanağında davalı ...'ın gerçek duruma aykırı "kendisine yeşil yanmaktayken hareket ettiği" şeklinde beyanı doğrultusunda tramer komisyon kararında davacının tam kusurlu, davalı ...'ın ise kusursuz olduğunun belirtildiğini, davalı sigorta şirketine 16.02.2024 tarihinde mail yolu ile başvurduklarını, sigorta şirketi tarafından ... nolu dosya oluşturulduğunu ancak sigortalılarının kazada kusuru olmaması sebebiyle başvurularının reddedildiğini, Sakarya 1.
 
@@ -192,6 +206,8 @@ Dava, maddi hasarlı trafik kazasından kaynaklanan araç hasar, değer kaybı v
 Davacı tarafın tazminat isteği haksız fiilden kaynaklanmakta olup, kazaya karışan araç sürücüsü/işleteni ile ZMMS'ye karşı açılan eldeki davada, KTK 97. maddesinde öngörülen başvuru şartının sadece davalı sigorta şirketi bakımından zorunlu olup, dosyada bu şartın sağlanmış olmasına, davalı istinaf eden sürücü/işleten bakımından ZMMS ve İMM sigortasına başvuru şartı bulunmamasına göre davalı ... vekilinin bu yöne temas eden itirazı da yerinde görülmmemiştir.
 
 ## Ankara BAM 26. HD 2026/389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199986300)
 
 Davacı vekili, 26.06.2021 tarihinde, davalı sigorta şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, dava dışı ... sevk ve idaresindeki ... plakalı aracın, davacının yolcu olarak bulunduğu ... plakalı araca çarpması sonucu meydana gelen trafik kazası neticesinde davacının ağır şekilde yaralandığını, Hacettepe Üniversitesi Adli Tıp Anabilim Dalı Başkanlığı tarafından Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre düzenlenen 16.01.2022 tarihli raporda, davacının 26.06.2021 tarihli kaza nedeniyle çalışma ve meslekte kazanma gücü kaybı oranının %35,2 olduğu, sürekli olduğu ve sekel hâlini aldığının tespit edildiğini, kazadan sonra düzenlenen kaza tespit tutanağına göre, kazanın meydana gelmesinde sigortalı araç sürücü ...'in tam kusurlu olduğunu, davacının şirket sahibi bir iş insanı olduğunu, aylık gelirinin en az 50.000,00 TL olduğunu, davalı sigorta şirketine yaptıkları yazılı başvurunun 15.02.2023 tarihinde tebliğ edilmesine ve zorunlu arabuluculuk başvurusunda bulunmalarına rağmen anlaşma sağlanamadığını belirterek HMK'nın 107. maddesi gereğince 25,00 TL geçici iş göremezlik, 25,00 TL sürekli iş göremezlik, 25,00 TL
 bakıcı gideri ve 25,00 TL ulaşım gideri olmak üzere toplam 100,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, yargılama sırasında geçici iş göremezlik tazminatı talebini 100,00TL, sürekli iş göremezlik tazminatı talebini 429.900,00TL, bakıcı gideri talebini 3.557,70 TL, ulaşım gideri talebini 5.178,04 TL olarak artırmıştır.

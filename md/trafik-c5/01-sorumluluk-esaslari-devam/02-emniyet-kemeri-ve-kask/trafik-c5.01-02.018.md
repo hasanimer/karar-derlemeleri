@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/1026 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157341700)
+
 Davaya konu zarardan dolayı davalı İSKİ'nin sorumluluğu sabit olup bunun aksine ilk derece mahkemesi tarafından hukuken geçerli ve İSKİ'nin sorumluluğunu ortadan kaldıran bir gerekçe gösterilmeksizin davanın reddine karar verilmesi usul ve yasaya aykırılık teşkil ettiğini, ilk derece mahkemesi tarafından işbu davanın reddine dair verilen kararın gerekçesinde İBB ile davalı ... arasında düzenlenen protokol dayanak gösterilmiş ise de davalının kanundan doğan sorumluluğu açık bir şekilde ortadayken belirtilen protokol zarar gören 3.kişi olan sigortalının halefi müvekkil şirkete karşı ileri sürülemeyeceğini, davalı ... kanunlarla kendisine yüklenilen yükümlülükleri yerine getirmediğinden dava konusu olay nedeniyle sorumluluğunun tam olduğunu, yerel mahkemece aksi yönde verilen karar usul ve yasaya aykırılık teşkil ettiğini, davalı ... oluşan hasarlardan dolayı haksız fiil sorumluluğunun yanı sıra yağmur ve kanalizasyon suyu rögarlarının yapımından ve/veya muhafazasındaki kusurdan dolayı kusursuz sorumlu olduğunu, davaya konu hasarın meydana gelmesinde gerek yasal mevzuat gerekse örnek kararlar uyarınca ...'nin sorumluluğu bulunduğu açık olduğunu, yargılama sırasında yalnızca
 belediyeden yolun niteliğine göre hangi belediyenin sorumluluğuna girdiğine ilişkin alınan müzekkere cevabına göre işin esasına dahi girilmeden davalı ...'nin sorumluluğunun bulunmadığına karar verilmesi usul ve yasaya aykırı olduğundan kararın kaldırılması gerektiğini belirterek istinaf yasa yoluna başvurmuştur. Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından, davacının sigortalısına ait, iş yerinin otoparkında bulunan davacıya kasko sigortalı ... plakalı aracın 10/07/2022 tarihli su baskınında hasarlanması nedeniyle kasko poliçesi gereği sigortalısına ödeme yapan davacının ödediği bedelin, zarardan sorumlu olduğu iddia edilen davalıdan tazmini talep edildiği anlaşılmıştır.
 
@@ -31,12 +33,16 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## İstanbul BAM 9. HD 2025/1010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157327200)
+
 Davacı tarafça 2010 yılına ait kasko poliçesi, kaza tespit tutanağı, sigorta şirketine başvuru evrakı sunulmamıştır.Davalı sigorta şirketi tarafından 2010 yılını kapsar kasko sigorta poliçesi bulunmadığı, taraflar arasında ... plakalı araç için 06/07/2008-06/07/2009 tarihlerini kapsar kasko poliçesinin düzenlendiği, 25/01/2009 tarihli trafik kazası nedeni ile davacıya 16/12/2009 tarihinde 25.600,00 TL ödeme yapıldığı belirtilmiş, hasar dosyası, poliçe ve ödemeye ilişkin dekont sunulmuştur.Bu durumda davalı vekili tarafından sunulan belgeler çerçevesinde tarihli trafik kazası tarihi 25/01/2009 olarak kabul edilecek ise 01/07/2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun'un 6. maddesi uyarınca 6102 sayılı Türk Ticaret Kanunu'nun yürürlüğe girmesinden önce işlemeye başlayan zamanaşımı süreleri eski kanuna tabi olacağından, ihtilafa 6762 sayılı Türk Ticaret Kanunu'nda ki zamanaşımı hükümleri ile 818 sayılı Borçlar Kanunu'nda ki zamanaşımının kesilmesine ilişkin hükümlerin uygulanması gerekir. 6762 sayılı TTK'nın 1268. maddesi gereğince sigorta sözleşmelerinden doğan davalar 2 yıllık zamanaşımı süresine tabidir.
 Aynı Kanun'un 1292 ve 1299. maddelerine göre zamanaşımı süresinin başlangıcı, alacağın muaccel olduğu gün, yani sigortalının rizikonun gerçekleştiğini öğrendiği günden itibaren başlayan 5 günlük ihbar tarihinin son günüdür. Somut uyuşmazlıkta kaza tarihi itibariyle davacı rizikonun gerçekleştiğini öğrenmiştir. Bu durumda öğrenme tarihinden itibaren 5 günlük ihbar süresinin son günü olan 30/01/2009 tarihi, zamanaşımının başlangıç tarihidir. Bu tarihten itibaren 2 yıllık zamanaşımı süresi 30/01/2011 tarihinde domuş olduğundan İlk Derece Mahkemesince davanın zamanaşımı nedeniyle reddine karar verilmesinde isabetsizlik bulunmamaktadır.Bu nedenlerle; davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilmiştir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152466900)
 
 Kaza tespit tutanağı ve ATK Trafik İhtisas Dairesi tarafından düzenlenen raporlar göz önünde bulundurulduğunda davacının kazanın meydana gelmesinde herhangi bir kusurunun bulunmadığı, ATK Trafik İhtisas Dairesi'nin raporu ile atfedilen kask takılmaması eyleminin sürüş kusurlarından olmayıp, hakim tarafından tazminattan indirim sebebi olarak kabul edilmesi gerekirken kusur raporunda belirlenmesi doğru değil ise de, Yargıtay uygulamalarına göre müterafık kusur nedeni ile yapılacak olan indirim oranı %20 olup, mahkemece hesaplanan tazminattan %15 kusur indirimi yapılmış, davacı tarafça da atfedilen kusura yargılama aşamasında itiraz edilmiş olup, mahkemece yapılacak iş, Yargıtay uygulamalarındaki toplamda %20 oranında müterafık kusur indirimi yapılmasının sağlanması iken davalı tarafın müterafik kusura ilişkin itirazları değerlendirilmeksizin yazılı şekilde karar verilmesi hatalıdır...Davacının hak kazanabileceği işgücü kaybı tazminatının hesaplanması için alınan ve karara esas kabul edilen aktüer raporunda; davacının aktif çalışma devresi olarak kabul edilen sürenin tamamı için AGİ bedeli dahil edilmiş asgari ücret üzerinden hesaplama yapıldığı görülmektedir.
 Asgari geçim indirimi bedeli, fiili çalışmanın karşılığı olan bir ödeme olup, fiilen çalışmayan kişiler için efor kaybı tazminatı hesaplanırken ücrete dahil edilmesi mümkün değildir.
@@ -52,6 +58,8 @@ dönemi maddi kazanç kaybı 34.573,44-TL, bilinemeyen döneme ait 35 yıllık a
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 1. Asliye Ticaret Mahkemesi'nin 18/12/2024 tarih ve 2023/461 Esas 2024/989 Karar sayılı kararına karşı davacı vekili ve davalı vekilinin istinaf başvurularının yukarıda açıklanan nedenlerle KISMEN KABULÜNE, a/İstinaf yasa yoluna başvuran davacı ve davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde yatırana iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran taraflar tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendileri üzerinde bırakılmasına, 2/İstanbul 1. Asliye Ticaret Mahkemesi'nin 18/12/2024 tarih ve 2023/461 Esas- 2024/989 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2025/921 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164475200)
 
 Davacı vekili, ıslah dilekçesi ile; fazlaya ilişkin her türlü alacakları saklı kalmak kaydıyla, zararlarının 111.711,00.-TL’sinin 04.10.2019 hasar tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan alınıp davacıya verilmesini talep etmiştir.
 
@@ -93,6 +101,8 @@ Davalı ... vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1. ma
 
 ## İstanbul BAM 8. HD 2025/916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150830400)
+
 Ağır Ceza Mahkemesinin 2017/162E sayılı dosyasında taksi şöforü olduğunun açıkça anlaşıldığı, İstanbul Şoförler Esnaf Odası ve Birleşik Taksi Şoförleri Derneği'nden olası emsal kazançlara dair cevabi yazı dosyamız arasına kazandırılarak destek hesabı yaptırıldığı, her ne kadar Adli Tıp Kurumu'nun 04/08/2016 tarihli raporunda sürücü ...’in %30 kusurlu olduğu, Sürücü ...’ün %60 kusurlu olduğu, yolcu ...'in %10 kusurlu olduğu belirtilmiş ise de kusur değerlendirilmesinde yolcu konumunda bulunanlara kusur atfedilemeyeceği anlaşıldığından dosya yeniden ATK ya gönderilmiş Adli Tıp Kurumu'nun 11/03/2021 tarihli ek raporunda Sürücü ...’in %35 oranında kusurlu olduğu, sürücü ...’ün %65 oranında kusurlu olduğunun belirtildiği, iş bu rapor dosya kapsamına uygun ve karar vermeye elverişli olduğundan hükme esas alındığı, mahkememizce hüküm tarihine en yakın güncel verilere dayanılarak hazırlanan 24/06/2024 tarihli aktüer bilirkişi raporuna itibar edildiği, davacıların desteği ...'in yolculuk sırasında emniyet kemeri takması zorunlu olup, müteveffanın emniyet kemeri takmadığı yolculuğu sırasında meydana gelen trafik kazasında araç dışına fırlaması akabinde öldüğü olayda tedbirsizliği ve
 kurallara aykırı hareket ettiği dosya kapsamından anlaşıldığı, dolayısıyla davacıların desteğinin TBK'nın 52. maddesi uyarınca müterafık kusurlu olduğunun kabulünün gerektiği, yerleşmiş Yargıtay içtihatlarına göre müterafık kusur halinde %20 oranında kusur indirimi yapılmasının benimsendiği, her bir davacı yönünden sonuç tazminattan ayrı ayrı indirim cihetine gidildiği, hatır taşıması yönünden ise; müteveffa ...'in, dava dışı ...'in sevk ve idaresinde olan ... plakalı araçta yolcu olarak seyahat ederken kazanın meydana geldiği, müteveffa ... ile dava dışı sürücü ...'in arkadaş olduğu, taşımanın, taşınanın menfaatine olduğu, tüm dosya kapsamından ve ceza dosyası içeriğinden anlaşılmış olup yalnızca davalı ...Sigorta cevap dilekçesinde hatır taşıması savunmasını ileri sürüldüğü anlaşılmakla ...Sigorta AŞ aleyhine hükmedilecek maddi tazminattan %20 oranında hatır taşıması indirimi yapılması gerektiği, ancak davacı ..., oğul ... ve ...yönünden hesaplanan tazminat miktarından %20 hatır taşıması yapılsa dahi davalı ...Sigorta AŞ'nin sigorta teminat limiti ile sorumlu olduğundan sigorta teminat limiti kapsamında tazminattan sorumlu tutulduğu,TTK'nun 5.
 
@@ -101,6 +111,8 @@ kurallara aykırı hareket ettiği dosya kapsamından anlaşıldığı, dolayıs
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/İstanbul 14. Asliye Ticaret Mahkemesi'nin 26/09/2024 tarih ve 2023/500 Esas 2024/607 Karar sayılı kararına karşı yukarıda (1) nolu bentte açıklanan nedenlerle davalı sigorta şirketleri vekillerinin tüm, birleşen dosya davacıları ... ve -ölü-...tereke temsilicisi vekilinin sair istinaf itirazlarının ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147848600)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -121,6 +133,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ... Tic. ve Lt
 
 ## Kayseri BAM 6. HD 2025/821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138477600)
+
 Davalı ...
 
 …
@@ -140,6 +154,8 @@ O halde mahkemece davalı... Şirketi tarafından adacın 03.08.2021 tarihinde t
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 17/01/2025 tarih ve 2022/39 E - 2025/61 K sayılı kararın KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143724300)
 
 Dosya kapsamından, 06.06.2018 tarihinde davalı sürücü ....'nun yönetimindeki ... plakalı aracın ... önlerinde duraklamakta olan sürücü ... yönetimindeki davacı şirkete kasko sigortalı ... plakalı araca arkasından çarpması ile sigortalı ... plakalı araçta hasar meydana geldiği ve yaya ...'ın yaralandığı anlaşılmıştır. Davalı ... vekili istinaf dilekçesinde aracın ZMSS ve kasko poliçesi bulunduğunu, bu nedenle zararın sigorta şirketinden tazmin edilmesi gerektiğini belirterek istinaf talep etmiştir. Trafik kazasında zarar gören sigortalısına ödeme yapan davacı kasko şirketi, KTK'nın 85 ve 91. maddelerindeki düzenlemeler ile TBK'nın 61., 162 ve 163. maddeleri gereğince müteselsil sorumluların hepsine karşı dava açabileceği gibi bunlardan sadece birine karşıda tazminat davası açabilir. Davalılar zarara sebebiyet veren aracın ZMMS sigortacısı ve sürücüsü olduğuna göre aleyhlerine dava açılmasında usul ve yasaya aykırılık bulunmadığından istinaf başvurusu yerinde görülmemiştir. Kaza tespit tutanağında davalı sürücünün KTK 84/d arkadan çarpma maddesi ihlal ettiği belirtilmiştir.
 İlk Derece Mahkemesince alınan kusur raporunda dava dışı sigortalı araç sürücüsü ...'ın ... plakalı aracı ile yerleşim yerlerinde bulunan cadde, bulvar vb. yollarda zorunlu halde durma veya duraklama yapabileceği kuralı çerçevesinde yol kenarında duraklama halinde olduğu, davalı ...'nun ise ... plakalı aracı ile görüşün açık olduğu düz yolda, yolun sağ kısmında duraklama yapan ... plakalı araca, güvenli bir hızla seyretmemesi, aksine araçların ikisinin de savrulup sürüklenmesine sebebiyet verecek şekilde yüksek hızla seyrederken çarptığı, dolayısıyla davalı sürücünün kazanın gerçekleşmesinde %100 kusurlu olduğu tespit edilerek bildirilmiştir. Mahkemece alınan kusur raporunun kaza tespit tutanağı ve olayın oluşuna uygun düştüğü nazara alındığında kusura yönelik istinaf itirazı yerinde görülmemiştir. Hasar tespiti için raporda"...

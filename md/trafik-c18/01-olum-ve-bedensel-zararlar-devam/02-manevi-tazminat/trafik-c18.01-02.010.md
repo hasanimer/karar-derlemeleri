@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/1938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183451100)
+
 Davacı vekili dava dilekçesinde özetle; 02/08/2008 tarihinde Sakarya ili Hendek İlçesinde meydana gelen trafik kazasında müvekkillerinin murisi...'ın vefat ettiğini, geriye eşi ... ile kızı Kızı ..., babası ... ve annesi ...'ın kaldığını, trafik kazası tespit tutanağına göre işbu kazaya ... plakalı araç sürücüsü davalı ... nün 2/8 tali kusur, ...plakalı araç sürücüsü ...'ün ise 6/8 asli kusuru ile sebebiyet verdiklerini, trafik tespit, hastane acil servis, savcılık iddianamesi ve tanık beyanlarına göre ... sürücü olduğunu ancak Hendek AsCM'nin 2008/263 E.- 2011/129 K. sayılı dosyasında yalan tanık beyanları ile müvekkillerinin murisinin araç sürücüsü olarak gösterilerek ...'ün beraatine karar verildiğini, müvekkillerinin murisinin sürücü belgesi olmadığını, araç kullanmayı bilmediğini, kaza sonrası müvekkili ...'in ... Sigorta A.Ş.'den 15.300-TL maddi tazminat aldığını ayrıca davalı ...
 
 …
@@ -45,6 +47,8 @@ Davalılar... ..., ... ... Taş. Tar. Ürün. San. Tic. Ltd. Şti., ... Hesabı 
 
 ## İstanbul BAM 8. HD 2025/1805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179797400)
+
 Davacı vekili dava dilekçesinde özetle; davalı ...'un sevk ve idaresinde olan ve diğer davalı sigorta şirketi nezdinde de ZMM sigortalı ve birleşik kasko sigortalı bulunan ... plaka sayılı aracın, müvekkili yayaya asli ve tam kusurlu olarak çarpması sonucunda meydana gelen 04/08/2022 günlü kazada müvekkilinin vücudunda kemik kırığı oluşacak şekilde yaralandığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla (-belirsiz alacak) 60.000,00-TL maddi tazminat ve 300.000,00-TL manevi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiş; dava dilekçesinde ayrıca kazaya sebebiyet veren ... plakalı araç üzerine üçüncü kişilere devrinin önlenmesi amacı ile ve ivedilikle ihtiyati tedbir konulması, ayrıca araç sahibi ve sürücünün taşınır taşınmaz malları ile üçüncü kişilerdeki ve bankalardaki hak ve alacakları üzerine de ihtiyati tedbir uygulanmasını istemiştir.
 
 …
@@ -59,6 +63,8 @@ konulacak bir ihtiyati haczin yeterli ve amaca uygun bir haciz olup olmadığın
 1/Davalı ...vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle kabulü ile,Bakırköy 6. Asliye Ticaret Mahkemesi'nin 2024/848 Esas sayılı dosyası kapsamında alınan 30/09/2025 tarihli ara kararının HMK'nın 353/1-a/6 madde hükmü uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2025/1752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189779200)
 
 İlk derece mahkemesince 18/10/2021 tarihli istinaf talebinden vazgeçilmiş sayıldığına dair kararla; gönderilen muhtıraya rağmen yasal süresi içinde istinaf kanun yoluna başvurma harcı, nispi istinaf karar harcı ve gider avansının yatırılmaması nedeniyle HMK'nin 344/1. maddesi gereğince davalılar... ve ... vekilinin istinaf kanun yoluna başvurma talebinden vazgeçmiş sayılmasına karar verilmiş; adı geçen davalılar vekilinin 24/10/2021 günü tebliğ edilen istinaf talebinden vazgeçmiş sayılmasına ilişkin karara karşı istinaf kanun yoluna başvurmadıkları anlaşılmıştır.
 
@@ -76,6 +82,8 @@ Davalı .... vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğin
 
 ## İstanbul BAM 9. HD 2025/1713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176254800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -92,6 +100,8 @@ Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkeme
 
 ## İstanbul BAM 40. HD 2025/1711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184907400)
+
 HMK'nin 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda:
 Asıl dava, trafik kazasında yaralanan yaya ... ... için geçici ve sürekli iş göremezlik tazminatı ile adı geçen davacının yaralanmasından kaynaklı tüm davacılar için manevi tazminat; birleşen dava, asıl dava dosyasında alınan 02/03/2020 tarihli bilirkişi ek raporu sonucu belirlenen sürekli iş göremezlik tazminatı farkının tazmini istemine ilişkindir.Mahkemece hükme esas alınan 03/10/2019 tarihli bilirkişi raporunda ve 02/03/2020 tarihli ek raporda; ... plakalı tırın sürücüsü ... ...'un, meskun mahaldeki çift yönlü sokakta, sokağı, sokaktaki araç ve insan trafiğini ve aracının uzunluğunu dikkate almadan ve gözcü kullanmadan kontrolsüzce geri geri manevra yaptığı ve sokakta kaldırım kenarında yürüyen çocuğa çarparak, kazaya neden olduğu olayda geri manevra kuralını ve uzun araçlarda gözcü kullanma kuralını ihlal etmesi dalgın, dikkatsiz ve tedbirsiz davranması nedeniyle % 75 oranında kusurlu olduğu, davacı çocuk yaya ... ...'in meskun mahaldeki çift yönlü ve yaya kaldırımları olan sokakta kaldırımda yürümesi gerekirken sokaktaki araç trafiğini dikkate almadan taşıt yoluna girdiği ve taşıta sırtı dönük yürüdüğü, sokakta geri geri manevra yapan aracı fark etmeyerek kazanın oluşumunda
 etkili olduğu sabit olup, zorunlu olmadığı halde taşıt yolunda yürümeme kuralını ihlal etmesi, dalgın, dikkatsiz ve tedbirsiz davranması nedeniyle, olayda % 25 oranında etkili olduğu tespit edilmiştir.Bilirkişi raporunun HMK'nin 279. maddesinde aranılan koşullara uygun olarak düzenlendiği, olayın meydana gelmesine neden olan kusur oranlarının yasal dayanaklarıyla birlikte, eylemler ile sonuç arasındaki nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere uygun olarak saptandığının anlaşılması karşısında davalı ... ... ve davalı ...'in istinaf itirazları yerinde görülmemiştir.Ancak kamu düzenine ilişkin olarak yapılan incelemede ise asıl davada mahkemece hüküm altına alınan manevi tazminat miktarı için kabul edilen miktarın tamamı üzerinden binde 68,31 oranında karar ve ilam harcı alınması gerekirken harç alınmaması doğru olmamıştır.
@@ -101,6 +111,8 @@ etkili olduğu sabit olup, zorunlu olmadığı halde taşıt yolunda yürümeme 
 A-Davalı ... ... ve davalı ...'in istinaf başvurularının kabulü ileYukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Ankara BAM 35. HD 2025/1673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184625300)
 
 Davacılar vekili dava dilekçesinde; davacı ...'nın eşi, davacı ... ve ...'nın oğlu olan müteveffa ...'nin 12/01/2022 tarihinde davalı sigorta şirketine ZMMS ile sigortalı olan ... plakalı aracın çarpması neticesinde 23/01/2022 tarihinde vefat ettiğini, davalı sürücünün tam kusurlu olduğunu, sigorta şirketine yapılan başvuru neticesinde 28/07/2022 tarihinde davacı ... için 113.727,00-TL, davacı ... için 14.304,00-TL ve davacı ... için 18.423,00-TL olmak üzere toplam 146.455,00-TL ödendiğini, müteveffanın emekli maaşı haricinde kalorifer kazanı yakarak ayda 5.000,00-TL ek gelir elde ettiğini, davacıların müteveffanın desteğinden yoksun kaldıklarını belirterek, müvekkillerinin uğradığı manevi zararlara karşılık olmak üzere müteveffanın eşi olan davacı ... için 200.000,00 TL, müteveffanın kızı olan davacı ... için 100.000,00 TL, müteveffanın oğlu davacı ... için 100.000,00 TL, annesi ... için 50.000,00 TL ve babası ... için 50.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte, davalı ...'dan tahsiline, davacı ... için 100,00 TL, ... için 100,00 TL ve ... için 100,00 TL olmak üzere 300,00-TL bakiye destekten yoksun kalma tazminatının olay tarihinden
 itibaren işleyecek yasal faizi ile birlikte, davalılardan müştereken ve müteselsilen tahsiline, davalı sürücü adına kayıtlı olması halinde ... plakalı araç ve ... plakalı motosiklet üzerine ihtiyati haciz şerhi konulmasına karar verilmesini talep etmiştir.
@@ -122,6 +134,8 @@ Tüm dosya kapsamından; olay tarihi olan 12/01/20222 günü saat 00:12 sıralar
 Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/1623 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187581000)
 
 Davacı vekili, 26.08.2019 tarihinde davalı ...’a ait olup davalı ... Sigorta AŞ’ye zorunlu mali sorumluluk sigortası ile sigortalı ters yönden seyreden ... plakalı araç ile davalı ... idaresinde olup davalı ...
 
@@ -145,6 +159,8 @@ Dosya içeriğinden 26.08.2019 tarihinde davalıların sürücüsü ve zorunlu m
 Davalı ... vekilinin ve davalı ... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/1599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183068000)
 
 Davalı ... Sigorta A.Ş. vekili cevap dilekçesinde; ... plakalı aracın müvekkili şirkete 19/03/2019-19/03/2020 tarihleri arasında ... geçerli numaralı Genişletilmiş Kasko Poliçesi ile sigortalı olduğunu, bu poliçelerden dolayı sorumluluklarının sigortalının kusuru oranında olmak üzere bedeni ve maddi zararlar halinde azami 200.000,00 TL ile sınırlı olduğunu, teminat limitini bildirmelerinin bu miktarın mutlak surette ödeneceği ve davayı kabul anlamında olmadığını, aracın ZMMS poliçesi ile sigortalı olduğu ...
 

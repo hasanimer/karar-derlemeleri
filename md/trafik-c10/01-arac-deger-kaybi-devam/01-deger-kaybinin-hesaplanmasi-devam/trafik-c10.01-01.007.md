@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2021/1409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719594400)
+
 Davalı ... vekili cevap dilekçesinde özetle; açılan davanın müvekkili yönünden husumet nedeniyle dava şartı yokluğu sebebiyle reddedilmesi gerektiğini, davaya konu olayın 02/09/2018 tarihinde davacının maliki olduğu ... plakalı aracın park halindeyken müvekkili şirket tarafından ... ’ye kiralamış olduğunu ve bu şirketin de sevk ve idaresini ...’a vermiş olduğu ... plakalı aracın çarpması sonucu meydana geldiğini, müvekkilinin ... plakalı aracı 2017/08/17 sözleşme numaralı Operasyonel Filo Şoförsüz Araç Edindirme Hizmet Alımına Ait Sözleşme ile ... ’ye kiraladığını, eksiksiz olarak aracı teslim ettiğini, dava konusu olayda müvekkili şirketin herhangi bir sorumluluğu bulunmadığını, ayrıca söz konusu davada maddi hasardan kaynaklı bir tazminat istenebilmesi için kusur oranlarının belirlenmesi gerektiğini, bilirkişilerce yapılacak incelemede kusurlu tarafın davalı olduğunun tespiti halinde de müvekkili şirketin herhangi bir sorumluluğu bulunmadığını, yine maddi hasarın hesaplanabilmesi için de aracın mevcut hasarının tespiti ve kaza sebebiyle oluşan hasarın piyasa rayiç değerlerini etkileyecek unsurlarının bulunup bulunmadığının tespiti ve araçta oluşan değer kaybının da ispatlanması
 gerektiğini, davanın açıklanan nedenlerle reddine, yargılama gideri ve vekalet ücretinin davacıya yüklenmesine karar verilmesini dava ve talep ettiği görülmüştür.
 
@@ -44,6 +46,8 @@ Ancak; mahkemece değer kaybı zararının 10.000,00 TL olarak kabul edildiği, 
 
 ## İstanbul BAM 8. HD 2021/897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661373100)
+
 A.Ş.'den dava tarihinden itibaren işleyecek yasal faizi ile birlikte alınarak davacıya ödenmesine,3-Olayın oluş şekli, tarafların kusurları, yaşanan elem keder dikkate alınarak hak ve nesafet gözetilip takdiren 3.000TL manevi tazminatın davalılar .... Ve ... mirasçılarından dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsili ie davacı tarafa ödenmesine,4-Fazlaya ilişkin taleplerin reddine, karar verilmiştir. Davalılar .... ve ... mirasçıları vekili tarafından istinaf yoluna başvurulmuştur. Davalı ... vekili istinaf dilekçesinde; davacının araç kiraladığına ilişkin belge sunmadığını, diğer davalı sigorta şirketinin araç parçalarını geç göndermesi nedeniyle tamir süresinin uzadığını, davacının aracında meydana gelen ikinci zararın dolu yağışından kaynaklandığını, bu nedenle sorumluluklarının bulunmadığını, hükme esas alınan bilirkişi raporunun hatalı olduğunu, manevi tazminatın kaldırılması gerektiğini belirterek istinaf yoluna başvurmuştur.
 Davalı ... vekili istinaf dilekçesinde; aracın davalı serviste ikinci kez hasara uğraması nedeniyle buna bağlı oluşan tamir süresine ilişkin araç mahrumiyeti zararından ve değer kaybından sorumlu bulunmadıklarını, değer kaybından sigorta şirketinin sorumlu bulunduğunu, araç hasar nedeniyle manevi tazminata hükmedilemeyeceğini belirterek istinaf yoluna başvurmuştur. İstinaf edenlerin sıfatı ve istinaf sebepleri ile sınırlı olarak yapılan incelemede; 02/04/2017 kaza tarihinde davacının sürücüsü ve maliki olduğu ... plaka sayılı araca, bir kısım davalıların mirasçısı oldukları ... sürücüsü olduğu ... plaka sayılı aracın çarpması sonucu davacının aracında hasar meydana geldiği, bu aracın onarımı için davalı ...San. Tic.
 
@@ -52,6 +56,8 @@ A.Ş'ye onarım için bırakıldığını, ancak aracın süresi içerisinde ona
 HÜKÜM: Gerekçe uyarınca;1-Davalılar vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2021/862 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704293900)
 
 Davalı Allianz Sigorta şirketi vekili cevap dilekçesinde; dava konusu kazaya karışan aracın poliçe başlangıç tarihinin 20.10.2018 tarihi olduğunu, aracın hasar tarihinin 10.10.2017 tarihi olduğunu, görüleceği üzere dava konusu kazanın poliçe düzenlenme tarihinden 10 gün önce meydana geldiğini, bu nedenle hasar poliçe vadelerine girmediğinden herhangi bir hasar tazminatının ödenmediğini, davayı kabul anlamına gelmemek kaydıyla ödeme yapılmamasının ve davanın açılmasının sorumlusunun müvekkili şirket olmadığını belirterek, davanın reddini istemiştir.
 
@@ -71,6 +77,8 @@ Bu durumda; değer kaybının ZMMS Genel Şartlarına göre hesaplanmasının ya
 Dosya içerisindeki bilgi ve belgelere, usuli işlemlerin kanuna uygun şekilde yapılarak, aşamalarda ileri sürülen iddia ve cevapların denetimi sağlayacak biçimde eksiksiz sergilenip, hükme esas alınan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmadığı, Genel şartlara göre hesaplanan rapora göre 1.700 TL değer kaybı tazminatı üzerinden hüküm kurulmuş ise de davalı istinafa geldiğinden bilirkişi raporunda değer kaybının, kaza tarihindeki serbest piyasa koşullarına göre, aracın kazadan önceki değeri ile onarım sonrası değeri arasındaki farka göre yapılan hesaplama sonucu bulunan rakamın 2.000 TL olduğu, bu hesaplama yönteminin davalı aleyhine olduğu, davalı sigorta şirketinin bir kısım istinaf itirazlarının ek raporda karşılanmış olduğu, bilirkişi raporunun denetime açık ve hüküm kurmaya yeterli olduğu anlaşılmakla ve bu rapora dayanarak oluşturulan hükmün usul ve yasaya uygun olduğu görülmekle dairemizce istinaf kanun yoluna başvuran davalı vekili tarafından ileri sürülen istinaf sebepleri yerinde görülmeyerek 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince başvurunun esastan reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 9. HD 2021/821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657728100)
 
 Dava, ölümlü - yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -105,6 +113,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... A.Ş. vekili 
 …
 
 ## İstanbul BAM 40. HD 2021/659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/674419500)
 
 Bu rapora itiraz edilmesi üzerine aldırılan 25/04/2018 tarihli bilirkişi kurulu ek raporunda, Mahkemenin 02/04/2018 tarihli ara kararına istinaden ZMSS Genel Şartlarındaki tablo dikkate alınarak yapılan hesaplamaya göre ise değer kaybı tazminatının 10.226,03 TL olduğu mütalaa edilmiş ve Mahkemece de işbu ek raporda belirlenen miktar üzerinden değer kaybı tazminatına hükmedilmiştir. Ancak davalı vekili 24/04/2018 tarihli dilekçesiyle bilirkişi raporuna itiraz ederek, cevap dilekçesinde ileri sürdüğü gibi, 30/06/2017 tarihinde davacıya 8.518,00 TL değer kaybı tazminatı ödendiğini bir kez daha belirtmesine rağmen bu husus araştırılmadan ve tartışılmadan karar verilmiştir. Bu durumda, Mahkemece, eksik araştırma ve incelemeye dayalı olarak karar verilmiş olması doğru olmadığından, davalı vekilinin istinaf başvurusundaki iddia ve itirazlar yerinde görülmüştür. O halde Mahkemece, 30/06/2017 tarihli ödemenin değer kaybı tazminatı olup olmadığı hususunun araştırılması, ödenen bu miktarın değer kaybı tazminatı olması halinde, bu miktarın hesaplanacak değer kaybı tazminatından düşülmesi gerektiğinden, bilirkişiden ek rapor alınarak bir karar verilmesi gerekmektedir.
 
@@ -145,6 +155,8 @@ Dava, trafik kazası nedeniyle oluştuğu belirtilen hasar ve değer kaybına il
 Açıklanan nedenlerle, "Bilirkişi raporları kural olarak hâkimi bağlamaz. Hâkim, raporu serbestçe takdir eder." ilkesinden hareketle, ATK'dan alınan bilirkişi raporunun gerek kusur miktarı gerekse de hasar ve değer kaybı talebine ilişkin hesaplama yönünden dosya kapsamına uygun olduğu değerlendirilmiş, davalı vekilinin istinaf istemi bu bakımdan yerinde görülerek, ilk derece mahkemesi kararı kaldırılarak ATK raporundaki verilere göre %50 kusur karşılığı ...850,00.-TL değer kaybı bakımından davanın kabulüne, sair taleplerinin reddine karar verilmelidir.
 
 ## İstanbul BAM 40. HD 2021/196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633219700)
 
 Dava maddi hasarlı trafik kazasından kaynaklanan değer kaybı istemine ilişkindir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126414800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -35,6 +37,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... Sigorta A.�
 
 ## İstanbul BAM 9. HD 2025/219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124197200)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -47,6 +51,8 @@ Ancak, nüfus kayıtlarına göre desteğin anne ve babası sağ olduğu halde h
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121619400)
 
 17/04/2021 tarihli bilirkişisi heyetince hazırlanan tazminat hesabına ilişkin raporda tazminat hesabının yargıtay içtihatlarında belirtildiği şekilde TRH 2010 yaşam tablosu kullanılarak ve progresif rant yöntemi uygulanarak yapılmış olmasına, maluliyet tespiti bakımından kaza tarihi itibariyle yürürlülükte bulunan Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurul Raporları Hakkında Yönetmeliğe göre tespit yapılmış bulunmasına, gerek maluliyete gerekse tazminat hesabına ilişkin raporların davalı vekiline usulüne uygun tebliğ edilmiş ve itiraz edilmemiş olmasına, başvurunun yazılı olarak yapılmış olmasına göre yazılı şekilde karar verilmesinde isabetsizlik bulunmadığından davalı vekilinin bu hususlara temas eden istinaf talebinin reddine karar vermek gerekmiştir.
 Ancak, dava açan dilekçede, Sigorta Tahkim Komisyonundan alınan raporlarda, meydana gelen trafik kazasında ... plakalı kamyonet sürücüsü ...’nun %75 oranında kusurlu, ... plakalı araç sürücüsü davacı ...’ın ise %25 oranında kusurlu olduğunun tespit edildiği, yeni bir kusur raporu alınmadan, bu kusur raporları esas alınarak karar verilmesinin talep edildiği, bu durumda mahkemece davacı tarafın dava açan dilekçesindeki talebine göre davacının %25 kusurlu olduğu kabul edilerek karar verilmesi gerekirken, dosyadan aldırılan 21/01/2021 tarihli kusur raporu hükme esas alınarak talebi aşacak mahiyette, davacının kusursuz olduğu kabul edilerek karar verilmesi doğru görülmemiştir.
@@ -104,6 +110,8 @@ bilirkişi raporunda davacıların sigorta ödemesi ve kusur tenzili olmaksızı
 Karar sayılı ilamı ile dava dilekçesi ile faiz talebinde bulunulmuş ise bunun ıslah ile arttırılan miktara da yansıyacağı kabul edilmiş olup buna göre davacı tarafça belirsiz alacak istemiyle açılan davada da dava dilekçesinde faiz talebinin mevcut olduğu görülmekle bedel artırım talebiyle arttırılan miktar bakımından da mahkemece faize hükmedilmesinde usul ve yasaya aykırı bir husus oluşturmadığı anlaşılmakla bu yöne ilişkin davalı vekilinin istinaf istemlerinin yerinde olmadığı kanaatine varılmıştır.
 
 ## Sakarya BAM 3. HD 2025/155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109524600)
 
 Davalı Neova Katılım Sigorta A.Ş. vekili cevap dilekçesinde; davacı tarafın 2918 sayılı KTK gereği müvekkili şirkete zorunlu olan başvuru şartını yerine getirmediğini, başvuruda zorunlu belgelerin sunulmaması sebebiyle davanın usulden reddi gerektiğini, iddiaya konu maluliyetin kaza ile illiyet bağının kurulması ve özür olarak belirtilen maluliyetin tespiti konusunda İstanbul Adli Tıp Kurumu Üçüncü İhtisas kurulundan rapor alınması gerektiğini, Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlar Gereğince kaza anında müvekkili şirkete sigortalı ... plakalı araç sürücüsünün herhangi bir kusurunun olmadığını, geçici iş göremezlik, bakıcı ve tedavi giderlerinin teminat dışı olduğunu, varsa müterafik kusurun ve SGK tarafından yapılan rücuya tabi ödemelerin dikkate alınması ve mahsubu gerektiğini beyanla, bu ve dilekçesinde belirtilen diğer hususlar dikkate alınarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -193,6 +201,8 @@ O halde mahkemece bu dosyanın yeniden Adli Tıp Kurumu'na gönderilerek kaza ta
 …
 
 ## İstanbul BAM 40. HD 2025/81 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109715500)
 
 Buna karşılık Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik ise, kişinin maruz kaldığı haksız fiil ve bunun sonucu olarak mesleğinde kazanma gücünü hangi oranda kaybettiğini belirlemekte yeterli olmayıp daha ziyade kişide bulunan sistematik hastalıkları ön plana çıkarmakta, malulen emeklilik, vergi indirimi, bakım ücreti, özel eğitim ve özel donanımlı araç kullanımına yönelik olup tazminat hesabında asıl önem arz eden yaş, sanat, meslek, meslek grubu gibi faktörlerin hesaplamada değerlendirilmemesinden dolayı tazminatın unsurlarını ve hak edilen tazminatın belirlenmesinde yeterli ve gerekli parametreleri içermediği için yeterli olmamaktadır.Somut uyuşmazlık yukarıda yapılan açıklamalar ışığında değerlendirildiğinde, davacının, ATK 2'nci İhtisas Kurulu tarafından düzenlenen 28/8/2019 gün ve 19232 sayılı raporuna göre 5/7/2017 günü geçirdiği trafik kazasına bağlı yaralanması sebebiyle Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre meslekte kazanma gücünü %4,2 oranında kaybettiği gözetilerek, aktüerya hesap uzmanı tarafından düzenlenen ve usul ve yasaya uygun olduğu anlaşılan
 7/9/2021 tarihli ek rapor benimsenerek davacı lehine sürekli iş göremezlik tazminatına hükmolunması gerekirken, yazılı biçimde hüküm kurulmasında isabet görülmemiştir.

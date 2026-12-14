@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2025/1446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171931200)
+
 Davacı vekili dava dilekçesinde özetle; 31/12/2016 tarihinde, ... plakalı otomobil sol şeritte ve ... plakalı araç sağ şeritte seyir halinde iken arkalarından gelen davacıya Zorunlu Mali Sorumluluk Sigortası (ZMSS) ile sigortalı, davalı ... Hiz. ve Tıbbi Mal. Tic.
 
 …
@@ -99,6 +101,8 @@ Zorunlu mali sorumluluk sigortasında sigortacının rücu hakkı, 2918 sayılı
 
 ## İstanbul BAM 45. HD 2025/1321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183248800)
+
 Bu nedenle davayı kabul etmiyorum, kazayı yapan kesinlikle ben değilim..." şeklinde beyanda bulunması üzerine mahkemece aynı celsede davalı ...'un zapta geçen beyanlarının resmi evrakın düzenlenmesinde sahtecilik suçunu oluşturabileceği kanaati ile 31/10/2013 tarihli kaza tespit tutanağını düzenleyenler hakkında suç duyurusunda bulunulmasına karar verildiği, Küçüküçekmece Cumhuriyet Başsavcılığının 2018/54590 Sorş. 2020/398 K. sayılı 23/01/2020 tarihli kararıyla "resmi belgenin düzenlenmesinde yalan beyan" suçundan hakkında kamu davası açılması için yeterli şüphe mevcut ise de kamu davası açılmasının beş yıl süreyle ertelenmesine karar verildiği anlaşılmıştır.
 Mahkemece kusur ve hasar uzmanı makine mühendisi bilirkişiden alınan 07/03/2016 tarihli bilirkişi raporunda özetle; kazaya karışan sürücülerin birlikte düzenledikleri kaza tespit tutanağında davalı sürücü ...'un manevraları düzenleyen genel şartlara uymadığı ve yükleyiciye çarptığı için Karayolları Trafik Kanunu’nun 84/j ve Karayolları Trafik Yönetmeliği’nin 157/a/10 maddelerinde açıklanan kusurları işleyerek kazanın meydana gelmesinde asli derecede ve %100 oranında kusurlu olduğu, dava dışı operatör ...nın ise kazanın meydana gelmesinde herhangi bir kusurunun bulunmadığı, davalı ......A.Ş.'nin Karayolları Trafik Kanunu’nun 85. maddesi gereğince ... plakalı kamyonun maliki ve işleteni olarak sürücü ...'un kusurundan ve oluşan hasardan müştereken ve müteselsilen sorumlu olduğu, ... plakalı yükleyicinin ruhsat sahibi dava dışı ... Kiralama A.Ş. tarafından oluşan hasar tazminatının sigortalı dava dışı ... ...
 Endüstri ve Ticaret A.Ş.’ye ödenmesi için muvafakat verildiği, tazminata konu ... plakalı, ... marka, 1221F tipi, 2012 model lastik tekerlekli yükleyicide 31/10/2013 tarihli kaza nedeniyle oluşan hasarın KDV dahil 21.428,74 TL olduğu, davacı sigorta şirketi tarafından ise sigortalısına 01/11/2013 tarihinde 23.750,41 TL hasar bedeli ödendiğinin beyan edildiği ve buna ilişkin cari ödeme listesi sunulduğu, davacı sigorta şirketi tarafından sigortalısına ödediği hasar bedelinin rücuen tahsili amacıyla 20/10/2014 tarihinde davalılar aleyhine İstanbul 32. İcra Dairesi’nin ...
@@ -124,6 +128,8 @@ Somut olayda ; 2918 sayılı KTK'nın 92. Maddesinin e bendi gereğince motorlu 
 23/09/2024 Tarihli Bilirkişi Raporunda özetle; 8.120 kg meye suyu fabrikasına satılan Nar Emtiası ile 3.120 kg kullanılamaz hale gelen Nar Emtiasının toplam hasarının 120.388,66 TL olduğu, davalı sigorta şirketi tarafından 14/10/2022 tarihinde yapılan 36.803,00 TL hasar ödemesinin mahsubu neticesinde Nar Emtiası Bakiye Hasar Bedelinin 83.585,66 TL olduğu, ........ nolu ZMM Poliçesi açısından 2918 Sayılı Kanunun 92/1-e maddesi ile Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının A.6.e. bendine göre davacıya ait araç içerisinde taşınan Nar Emtiasının teminat dışı olduğu, ........ nolu İMM Poliçesi açısından poliçenin 5. Sayfasında zikredilen Artan Mali Sorumluluk Sigortası Klozu ile Sigorta Kapsamında Artan Mali Sorumluluk Teminat Limitinin “Sınırsız” olduğu ve yine poliçenin 7. Sayfasında, Genel Şartlar Başlığı altında; Motorlu Kara Taşıtları Kasko Sigortası Genel Şartları ve Motorlu Kara Taşıt Araçları İhtiyari Mali Sorumluluk Sigortası Genel Şartlarına atıf yapıldığında İMM Poliçesi kapsamında davalı sigorta şirketinin zarardan sorumlu olduğu rapor edilmiştir.
 
 ## Ankara BAM 35. HD 2025/1303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174210300)
 
 Davacı vekili dava dilekçesinde, davacı sigorta şirketine ZMMS poliçesiyle sigortalı olup, davalı ... Hırdavat Turizm Petrol Ürünleri Oto Servis Sanayi ve Tic. Ltd.
 
@@ -160,6 +166,8 @@ Bu nedenle mahkemece Adli Tıp Kurumu Trafik İhtisas Dairesinden kazanın oluş
 
 ## Adana BAM 9. HD 2025/1268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153402100)
+
 Davacı vekili dava dilekçesi ile; Müvekkiline ait ... plakalı araç 08/11/2006 tarihinde ... yönetiminde iken yaya ...’e çarpması sonucu yaralamalı trafik kazası meydana geldiğini, müvekkile ait ... plakalı araç davalı şirketin 01.11.2006 tarih, ... Acente ve ... Poliçe numaralı Karayolları Trafik Kanunu Zorunlu Mali Sorumluluk Sigorta poliçesi ile sigortalı olduğunu, kaza nedeniyle müvekkil aleyhine Mersin 3.
 
 …
@@ -174,6 +182,8 @@ ZMSS şirketi, sigorta edilen aracın neden olacağı bir trafik kazasında 3.ki
 Zorunlu Mali Sorumluluk Sigortası Poliçesi Genel Şartlarının 10-d maddesine göre, sigorta ettiren trafik kazası nedeniyle dava yolu ile tazminat talebi karşısında kaldığı takdirde keyfiyeti sigortacısına bildirmekle yükümlüdür. Keza aynı Genel Şartların 12/b maddesine göre de, sigorta ettiren aleyhine dava açılması halinde sigorta poliçesinde yazılı limitlere kadar davanın takip ve idaresi sigorta şirketine ait olup, davanın kaybedilmesi halinde, dava masrafları ve avukatlık ücretlerini ödemekle sigortacı yükümlüdür.
 
 ## İstanbul BAM 40. HD 2025/1254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180660600)
 
 Davacı vekili dava dilekçesinde özetle: 07/11/2017 tarihinde ... ... Turizm İnşaat Nakliyat Petrol Taahhüt San. ve Tic Ltd. Şti'nin maliki olduğu ... plakalı aracın davalı ...'ın idaresinde iken oluşan tek taraflı trafik kazası sonrasında davacıların desteği ... ...'ın vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla, davalılardan ...
 
@@ -195,6 +205,8 @@ Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun et
 Davacılar vekilinin, davalı ... ... Turizm İnşaat Nakliyat Petrol Taahhüt Sanayi ve Ticaret Limited Şirketi vekilinin, davalı... Sigorta Şirketi vekilinin, davalı ... Sigorta AŞ vekilinin ve davalı ... ... vekilinin istinaf başvurularının kabulü ile İlk Derece Mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## İzmir BAM 11. HD 2025/1231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168337600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, hükme esas alınan rapora göre davacı aracında kazadan kaynaklı hasara yönelik davacı yanca kendi aracının kasko firmasına yaptığı başvuru neticesi araçtaki hasarın 47.200,00 TL olduğunun tespiti üzerine zarar karşılanmakla rücu talebi üzerine davalı yanca 28/04/2021 tarihinde 43.000,0 TL ödeme yapıldığı, ödemenin davalı yanın poliçe üst limiti kapsamında olduğu, davalıya araçtaki değer kaybına yönelik başvuru üzerine davacı yana değer kaybına yönelik 28/04/2021 tarihinde 1.861,21 TL ödeme yapıldığı dolayı ile davalı yanın limiti tükendiğinden ve olayda garame ve proporsiyon hesabı yönünden yapılmasını gerektirir bir değerlendirme bulunmadığından davanın reddine karar verilmiştir.
 

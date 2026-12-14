@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190593900)
+
 Bu durumun aksi ispat edilemediğinden davalı sigorta şirketinin süresinde yapılan hatır için taşıma savunmasına itibar edilerek TBK’nın 51 inci maddesi gereğince hatır indirimi yapılmasında isabetsizlik bulunmamaktadır.Kazaya ilişkin tutulan trafik kazası tespit tutanağında davacının yolcu olduğu araç sürücüsünün sürücü belgesi olmadığı tespit edilmiş ise de davacının otostop yapmak suretiyle araca bindiği sabit olup sürücü ...'in sürücü belgesinin olmadığını bilmesi beklenemeyeceğinden aksinin davalı tarafça da ispat edilememiş olması nedeniyle müterafik kusura yönelik istinaf itirazı yerinde görülmemiştir.Dava tarihi itibariyle 2918 sayılı KTK'nın 97. maddesinde yapılan değişiklik yürürlükte olup, davacı vekilinin dava tarihinden önce davalı sigorta şirketine başvurduğu ancak eksik belge verildiğinden işlem yapılamadığı, eksik belge ile müracaat yapılmış olsa dahi başvuru koşulunun yerine getirildiğinin kabulü ile başvuru tarihinden sonraki 8. işgününün sonu itibariyle davalının temerrüde düşmüş olacağının gözetilerek karar verilmesinde usul ve yasaya aykırılık bulunmamaktadır.
 Mahkemece yasal faize hükmedilmesi nedeni ile aynı yöne dayanan istinaf talebi de yerinde görülmemiştir.Yargıtay 4. Hukuk Dairesinin güncel içtihatları uyarınca tazminat hesaplarında bakiye ömrün belirlenmesinde TRH 2010 tablosu uygulanacak, bilinmeyen (işleyecek) devre bakımından da "progresif rant" formülü kullanılarak tazminatın hesaplanması gerekecektir. Bu nedenle hükme esas alınan aktüerya raporunda hesaplamanın TRH 2010 Yaşam Tablosu ve progresif rant yöntemine göre yapılmasının içtihatlara uygun olmasına göre 1,8 teknik faiz uygulanması gerektiği yönündeki istinaf yerinde görülmemiştir. (Yargıtay 4. Hukuk Dairesinin 2024/3323 E.- 2024/5474 K., 2023/12136 E. - 2024/5730 K., 2022/11212 E. - 2024/8084 K. sayılı kararları).
 
@@ -50,6 +52,8 @@ Dava, trafik kazasından kaynaklı maddi ve manevi tazminat istemine ilişkindir
 Somut olayda, TTK'nın 5/A maddesi, Karayolları Trafik Kanunu'nun 97 nci maddesi ve Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na eklenen 18/A maddesi bir arada değerlendirildiğinde zarar görenin dava açmadan önce sigortacıya başvuru, dava şartı alternatif uyuşmazlık çözüm yolu olarak önümüze çıktığından davacının davadan önce arabulucuk yoluna başvurduğu görülmekle başvuru şartının yerine getirildiği, sigorta şirketinin geçici iş göremezlik zararından sorumlu olduğu, 1,8 teknik faiz sigorta genel şartlarında düzenlenmiş ve 2020 tarihli Anayasa Mahkemesi kararıyla iptal edildiğinden %10 iskonto faizi uygulanarak yapılan hesaplamada hata bulunmadığı, davalı sürücünün sola dönüş kuralına riayet etmeyerek meydana gelen kazada davacının alkollü olmasının kazaya etki eden asli kusur olmaması nedeniyle mahkemece bu konuda ayrıca indirim uygulanmaması yerinde olduğundan davalı vekilinin istinaf itirazlarının reddi gerekmiştir.
 
 ## Ankara BAM 26. HD 2026/41 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193244500)
 
 Davacı vekili 11.09.2018 tarihli dilekçesi ile ... Sigorta AŞ hakkındaki taleplerini atiye bıraktıklarını, asıl davadaki ... hakkındaki davada ve birleşen davadaki taleplerini 23.147,00 TL olarak belirlediklerini belirterek davalılar ... ve ...'ndan tahsilini istemiştir.
 
@@ -108,6 +112,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, yukarıda esas ve karar num
 
 ## Sakarya BAM 3. HD 2025/2173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181689400)
+
 Davacı vekili dava dilekçesinde; kazanın 18/08/2013 tarihinde 34... plakalı araçta olduğu trafik sigorta acentesinin ... Sigorta olduğunu, kaza tespit tutanağını sunarak kaza günü tespit tutanağı ile Tekirdağ CBS 2013/7305 Soruşturmanın başlatıldığını, kaza sırasında yaklaşık 2 yaşındaki davacının yüzünde derin izler kaldığını, Kocaeli Üniversitesi Araştırma ve Uygulama Hastanesi Adli Tıp ABD tarafından düzenlenen 14/12/2020 tarih 2002/642 sayı rapor ile kalıcı izlerin açıklandığı ve sürekli biçimde çalışma gücünde kayıp yaşadığının tespit edildiğini, kara yolları ZMMS kapsamında maddi zararların karşılanması gerektiğini, davalı şirkete 28/12/2020 tarihinde başvurduklarını, 8 iş günü içinde cevap verilmediğini, KTK99 gereği temerrüte düştüklerini, bu sebeple 08/01/2021 tarihinden itibaren avans faizi işletilmesini, davalı şirkete yapılan başvuruya 26/01/2021 tarihinde olumsuz cevap verildiğini, arabuluculuk başvurusundan 2021/13763 numaralı dosya ile sonuç alınmadığını, fazlaya ilişkin talep hakları saklı kalmak üzere başlangıçta 40.000,00 TL maddi zararın sigortacı davalıdan 08/01/2021 den itibaren avans faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; 34... plakalı aracın ... poliçe ile 225.000.000 TL teminata sahip olduğunu, Sigortalı araç sürücüsüne isnat edilen kusurun kabul edilemez olduğunu, bu nedenle poliçe sorumluluklarının bulunmadığını, Yargıtay kararları doğrultusunda BK43/44 uyarınca hatır taşıması indiriminin göz önünde bulundurulmasını, Davacının kaza sırasında emniyet kemerinin takılı olmadığını, BK 52 gereği İndirim yapılması gerektiğini, İyileşme süresince talep edilen bakıcı gideri tedavi gideri olarak SGK ait olduğunu bu nedenle reddi gerektiği, Sigorta şirketince yapılan medikal inceleme ile maluliyetin reddedildiğini, Yargıtay 4 ve 17 HD içtihatları ile Adli tıp kurumu 3.
@@ -125,6 +131,8 @@ Davalı sigorta şirketi yönünden 2918 Sayılı KTK 99.maddesine uygun olarak 
 
 ## Kayseri BAM 3. HD 2025/2136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185194700)
+
 Davalı ...
 
 …
@@ -139,6 +147,8 @@ Az yukarıdaki başlık altında da açıklandığı üzere davalı sigorta şir
 
 ## İstanbul BAM 9. HD 2025/2064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183453400)
+
 Dava, maddi hasarlı trafik kazası nedeniyle hasar bedelinin tahsili talepli maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -151,6 +161,8 @@ Davacının Arabuluculuk Kanunu kapsamında zorunlu dava şartını yerine getir
 A- Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/1964 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183452100)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -173,6 +185,8 @@ Davalı tarafından ödemesi yapılan 304.993,52 TL asıl tazminat miktarı bak�
 
 ## Kayseri BAM 3. HD 2025/1766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176772500) ⚠ Bedesten künyesindeki karar tarihi (05.11.2025) metindeki hüküm tarihiyle (06.11.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davalılar ... ve ...
 
 …
@@ -184,6 +198,8 @@ Dava, ölümlü trafik kazası neticesinde müteveffanın eşi ve çocuklarını
 Somut olayda davacı tarafın davalı sigorta şirketine yazılı olarak başvurmadan eldeki davayı açtıkları, ancak trafik kazasının ... tarihinde yani 2918 sayılı kanunun 97. maddesinde 6704 sayılı kanunun 5. maddesi ile yapılan değişiklikten (14/04/2016 tarihinden) önce meydana gelmiş olması nedeniyle, davacıların dava açılmadan önce sigortaya başvuru zorunluluğu bulunmadığından davalı sigorta şirketi vekilinin itirazının dikkate alınmayacağı kanaatine varılımştır. Sigortaya başvurma sigortanın temerrüte uğramasını sağlama yönünden etkilidir.(Kayseri BAM 3. HD 2022/69 Esas, 2022/1858 Karar)
 
 ## İstanbul BAM 9. HD 2025/1594 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174710700)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -197,6 +213,8 @@ Davalı vekilinin maluliyet raporu, KTK'nın 111/2. maddesinde düzenlene hak d�
 A- Davalı vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2025/1556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177928300)
 
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

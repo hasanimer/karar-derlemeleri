@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726561200)
+
 4\.
 
 …
@@ -38,6 +40,8 @@ Trafik kazası gerçekleştiği tarihte yürürlükte bulunan bu işletme toplu 
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan genişletilmiş gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi uyarınca uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2016/497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/233488300)
 
 Davalı ...Ş. vekili, davanın reddini savunmuştur.
 
@@ -63,6 +67,8 @@ S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar�
 
 ## Yargıtay HGK 2011/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77024500)
+
 Davalı vekili, kaza anında karşı tarafın alkollü olduğunu hatalı ödemenin kendilerinden talep edilemeyeceğini savunmuştur.
 
 Mahkemece, davanın kısmen kabulü ile 5.750.TL'nın 24.5.2007 tarihinden işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
@@ -76,6 +82,8 @@ Kabule göre de; dava konusu araçta meydana gelen gerçek zararın belirlenmesi
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda ve Özel Dairenin bozma kararının (2). bendinde gösterilen nedenlerden dolayı HUMK’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2009/290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76823200)
 
 Davalı vekili, kaza tarihinden itibaren 2 yıllık zamanaşımı süresinin dolduğunu, sigortalı aracın çalınması nedeniyle çalınan araçların neden olduğu zararın teminat dışı olduğunu belirterek davanın reddini savunmuştur.
 
@@ -94,6 +102,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay 4. HD 2025/8578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177494500)
+
 Davacı vekili dava dilekçesinde; 15.02.2022 tarihinde davacının aracı ile davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı karşı aracın karıştığı çift taraflı trafik kazasında davacının aracının hasar gördüğünü belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 15.000,00 TL araç hasar tazminatının davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesiyle talebini 79.763,18 TL'ye yükseltmiştir.
 
 …
@@ -109,6 +119,8 @@ Açıklanan nedenlerle; İtiraz Hakem Heyetince, davalının sorumlu olacağı g
 Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/1983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151643500)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait olan aracın davalı nezdinde kasko sigortası ile sigortalı olduğunu, sigortalı aracın dava dışı ... Gold Ltd Şti'ye kiralandığını, 23.10.2021 tarihinde kiralayan şirketin yetkili dava dışı ...'ın karıştığı çift taraflı trafik kazası sonucunda sigortalı aracın hasara uğradığını, davalı tarafından zararın giderilmediğini belirterek fazlaya ilişkin talep hakkı saklı kalmak kaydıyla 66.705,28 TL maddi tazminatın davalıdan tahsilini talep etmiştir. Davacı vekili ıslah dilekçesi ile dava değerini 88.698,46 TL'ye yükseltmiştir.
 
@@ -126,6 +138,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz i
 
 ## Yargıtay 4. HD 2023/11934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117957900)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait olup davalı nezdinde genişletilmiş kasko poliçesi ile sigortalı olan aracın 08.01.2021 tarihinde karıştığı trafik kazası sonucunda araçta hasar meydana geldiğini, davalıya başvuru yapılması üzerine bir miktar ödeme yapıldığını, ancak yapılan ödemenin zararı karşılamadığını belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 39.000,00 TL hasar tazminatı, 200 TL manevi tazminat, 600,00 TL ekspertiz ücreti olmak üzere toplam 40.100,00 TL'nin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili talep etmiştir.
 
 …
@@ -141,6 +155,8 @@ Davalı vekili cevap dilekçesinde; davacının aracında meydana gelen maddi ha
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/10012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113868600)
 
 Davacı vekili dava dilekçesinde; 10.09.2020/10.09.2021 vadeli, ... sayılı ZMMS/Trafik poliçesi ile davalı ... tarafından teminat altına alınan araçla - ... plakalı - dava dışı ... plakalı araç ve davacıya ait ...plakalı aracın 29.04.2021 tarihinde karıştığı çok taraflı trafik kazası sonucunda davacıya ait araçta hasar oluştuğunu belirterek, fazlaya ait haklar saklı tutularak 5.100,00 TL hasar bedeli, 643,82 TL ekspertiz ücreti olmak üzere toplam 5.743,82 TL'nin davalıdan tahsilini talep etmiş, yargılama sırasında ıslah yoluyla toplam talebini 41.854,44 TL'ye yükseltmiştir.
 
@@ -158,6 +174,8 @@ Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan nedenl
 
 ## Yargıtay 4. HD 2023/8939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015824300)
+
 Davacı vekili dava dilekçesinde; davalı tarafından zorunlu mali sorumluluk sigortası (...) ile sigortalı olan araç ile müvekkili tarafından sevk ve idare edilen aracın 17.07.2021 tarihinde trafik kazasına karıştığını ve müvekkilinin aracında maddi hasar meydana geldiğini, zararın giderilmesi için davalıya başvuru yapılmasına rağmen ödeme yapılmadığını belirterek fazlaya ilişkin talep ... saklı kalmak üzere 5.000,00 TL hasar bedeli ve 10,00 TL değer kaybı olmak üzere toplam 5.010,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir. Davacı vekili ıslah dilekçesi ile dava değerini 43.010,00 TL'ye yükseltmiştir.
 
 …
@@ -174,10 +192,14 @@ Değerlendirme bölümünün (2) numaralı bendinde açıklanan nedenlerle davac
 
 ## Yargıtay 5. HD 2023/6885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921745500)
+
 İtirazın iptali ile davalı yan aleyhine icra-inkar tazminatına hükmedilmesine ilişkin açılan davada Sivas 3. Asliye Hukuk Mahkemesince, dava dilekçesinin Ankara Nöbetçi Asliye Hukuk Mahkemesine hitaben yazıldığı, tevzi bürosunca dosyanın sehven mahkemelerine sevk edildiği gerekçesiyle dosyanın Ankara Asliye Hukuk Mahkemesine gönderilmesine karar verildiği; Ankara 40. Asliye Hukuk Mahkemesince ise davacı vekilinin Sivas Asliye Hukuk Mahkemesinde dava açmak isterken dava dilekçesine sehven Ankara Nöbetçi Asliye Hukuk Mahkemesine ibaresini yazdığını belirten beyan ve talep dilekçesi de göz önünde bulundurularak; tarafların Sivas ilinde ikamet ettikleri, davaya konu trafik kazasının Sivas ilinde gerçekleştiği, mezkur trafik kazası neticesinde meydana gelen hasar bedelinin tahsili amacıyla yapılan ve davalının itirazı üzerine durdurulan takibin Sivas İcra Müdürlüğü tarafından yürütüldüğü gerekçesiyle dosyanın Sivas 3. Asliye Hukuk Mahkemesine tevzi edilmek üzere Sivas Hukuk Mahkemeleri Tevzi Bürosuna iadesine karar verildiği, Sivas 3. Asliye Hukuk Mahkemesince ise Ankara 40.
 Asliye Hukuk Mahkemesi tarafından verilen karar neticesinde iki mahkeme arasında olumsuz yetki uyuşmazlığı çıktığı, söz konusu uyuşmazlığın giderilmesi amacıyla Ankara 40. Asliye Hukuk Mahkemesi tarafından dosyanın yargı yeri belirlenmesi için Yargıtay'a gönderilmesi gerekirken bu yönde hüküm kurulmadığı ve dosyanın sürüncemede kalmaması gerekçesiyle yargı yeri belirlemesi için dosyanın Yargıtay ilgili hukuk dairesine gönderilmesine karar verildiği anlaşılmaktadır.
 
 ## Yargıtay 4. HD 2023/2376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983690200)
 
 Davacı vekili dava dilekçesinde; 09.10.2020 tarihinde davacıya ait davalı şirkete kasko sigorta poliçesi ile sigortalı aracın karıştığı çift taraflı kazada davacının aracının hasarlandığını, davalı tarafa yapılan başvurunun sonuçsuz kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 15.000,00 TL hasar onarım bedelinin 03.11.2020 tarihinden itibaren avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, yargılamada talebini 90.545,92 TL'ye artırmıştır.
 
@@ -195,6 +217,8 @@ Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itir
 
 ## Yargıtay 4. HD 2023/572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981598000)
+
 Davacı vekili; müvekkiline ait araç ile davalıya sigortalı aracın 18.09.2020 tarihinde yaptığı kaza neticesinde davacının aracında hasar oluştuğunu, hasar bedelinin bağımsız eksperden alınan rapor uyarınca 74.307,03 TL olarak belirlendiğini, kendilerine ödeme yapılmadığını, zararlarına KDV'nin dahil olduğu ve iskonto uygulanmaması gerektiğini, fazlaya ilişkin hakları saklı kalmak kaydı ile 15.000,00 TL hasar bedeli, 10,00 TL değer kaybının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir. Davacı vekili talebini 09.03.2021 tarihinde 41.000,00 TL olarak ıslah etmiştir.
 
 …
@@ -211,6 +235,8 @@ Davalı vekilinin temyiz itirazlarının reddi ile temyiz olunan ... kararının
 
 ## Yargıtay 4. HD 2022/12490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892559100)
+
 Davalı vekili, davanın reddini savunmuştur.
 
 …
@@ -222,6 +248,8 @@ HMK'nın 266. ve devamı maddeleri gereğince, çözümü özel ve teknik bilgiy
 SONUÇ: Yukarıda (1/a) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının reddine, (1/b) numaralı bentte açıklanan nedenlerle davalı vekilinin (2/a-b) numaralı bentte açıklanan nedenlerle de davacı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/10181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738927200)
 
 Dava, trafik kazası sonucu oluşan araç hasarı nedeniyle maddi tazminat istemine ilişkindir.
 
@@ -243,6 +271,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ... vekilinin
 
 ## Yargıtay 17. HD 2020/7372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649304100)
+
 Davacı vekili, müvekkilinin kendisine ait araç ile seyir halinde iken 01.09.2013 tarihinde davalının aracının sol ön kısmı ile müvekkiline ait araca çarptığını, araçta oluşan hasarın yan sanayi parçaları kullanılarak giderildiğini, ancak müvekkilinin hava yastığını tamir ettiremediğini, müvekkilinin aracında 10.291,31 TL faturalandırılmış tamir ücreti, 2.000,00 TL hava yastığı ücreti zararının oluştuğunu, aynı zamanda %20 oranında aracında değer kaybı meydana geldiğini, bu nedenlerle ek dava açma ve fazlaya dair hakları saklı kalmak koşulu ile 7.500,00 TL hasar onarım bedeli, 3.000,00 TL değer kaybının olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiş, 13/07/2015 tarihli ıslah dilekçesi ile talep sonucunu 21.487,00 TL olarak arttırmıştır.
 
 Davalılar vekilleri, davanın reddini savunmuştur.
@@ -263,9 +293,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2020/4039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/589205000)
+
 Denetime olanak sağlanması bakımından davalı ... Sigorta A.Ş. tarafından ... numaralı zorunlu trafik sigorta poliçesi kapsamında 29.11.2015 tarihinde meydana gelen trafik kazası nedeniyle, karşı araç olan davacı ...’ya ait ... plaka sayılı, ... marka araç için hasar bedeli ödenip ödenmediği, ödendiyse buna ilişkin ödeme belgelerinin mahkemece ilgili yerden temini ile açıklanan eksiklik giderildikten sonra kanun yararına bozma isteminin incelemesi yapılmak üzere Dairemize gönderilmesini teminen dosyanın Yargıtay Cumhuriyet Başsavcılığı'na geri çevrilmesine karar vermek gerekmiştir.
 
 ## Yargıtay 17. HD 2018/10327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521893600)
 
 Davacı vekili, davalının trafik sigortacısı ve işleteni olduğu aracın kusurlu olarak sebebiyet verdiği trafik kazasında davacının aracının hasarlandığını ve değer kaybına uğradığını,hasar bedelinin 9.702,00 TL'lik kısmının icra takibinden önce müvekkiline ödendiğini, araçta meydana gelen ve ödenmeyen hasar bedeli ve değer kaybı ile ilgili ... Sulh Hukuk Mahkemesi'nde delil tespiti yapılarak ... İcra Müdürlüğü'nün 2012/1208 sayılı dosyasıyla takip başlattıklarını, davalıların takibe itiraz ettiklerini belirterek, takibe yapılan itirazın iptaline ve takibin devamına karar verilmesini talep etmiştir.
 
@@ -282,6 +316,8 @@ Somut olayda mahkemece, bozma ilamından sonra hükme esas alınan ATK hesap rap
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin sair temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA; peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 08/11/2018 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2018/9512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471362800)
 
 Davacı vekili; 31.12.2013 tarihinde davalıların maliki ve sürücüsü olduğu aracın davacının maliki ve sürücüsü olduğu araca kusurlu şekilde çarptığını, kaza sonrasında davacının aracında maddi hasar meydana geldiğini, aracın tamiri için 75 gün beklemesi sonrasında ZMSS poliçesini düzenleyen davalı ...Ş.'ne yaptıkları hasar başvurularının reddedildiğini, davacının aracının uzun süre tamirde kalmasından dolayı mağdur olmamak için günlük 50,00 TL'den araç kiraladığını, hasarın tespiti için ...
 
@@ -300,6 +336,8 @@ Davalı taraf, davaya konu trafik kazası sonucu, davacı aracında meydana gele
 SONUÇ: Yukarıda (1) nolu bentte açıklanan sebeplerle davalılar Şener ve ... vekilinin temyiz dilekçesinin (isteminin) REDDİNE, (2) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine; (3) ve (4) nolu bentlerde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/4435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/382706400)
 
 Davalı asile usullüne uygun tebligat yapılmasına rağmen davaya cevap vermediği gibi duruşmalara da katılmamıştır.
 

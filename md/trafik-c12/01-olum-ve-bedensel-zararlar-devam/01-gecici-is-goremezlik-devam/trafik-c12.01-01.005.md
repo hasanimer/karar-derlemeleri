@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/1771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179552500)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -40,6 +42,8 @@ Bu madde hükmü gereğince, tazminat miktarlarına ilişkin olup da yetersiz ve
 Davacı vekilinin istinaf başvurusunun HMK 353/1/b-1 maddesi gereğince esastan REDDİNE,Davalılar ... vekili ve davalı ...Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179021600)
 
 Davacı vekili dava dilekçesi ile; müvekkilinin, 17.03.2015 tarihinde karşıya geçmeye çalıştığı sırada, davalı ...'un sevk ve idaresindeki ... plaka sayılı araç ile seyir halinde iken ters istikamete girmek suretiyle çarpması neticesinde yaralandığını, ceza yargılaması sırasında alınan bilirkişi raporu ile müvekkilinin kazanın meydana gelmesinde kusursuz olduğunun tespit edildiğini, müvekkilinin ayağının iyileşme olanağının bulunmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.000,00-TL maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiş, yargılama aşamasında sunduğu 01.11.2021 tarihli dilekçe ile, müvekkilinin geçici iş göremezliği için 5.316,21-TL, sürekli iş göremezliği için 80.507,78-TL, tedavi gideri için 1.418,21-TL olmak üzere toplam 87.242,20-TL'nin olay tarihinden itibaren işleyecek yasal faizi ile davalılardan ortaklaşa ve zincirleme olarak tahsiline karar verilmesini talep etmiştir.Davalı ... şirketi vekili cevap dilekçesi ile, davanın reddini savunmuştur.Davalı ... vekili cevap dilekçesi ile, davanın reddini savunmuştur.
 
@@ -62,6 +66,8 @@ HD'nin 25.06.2020 tarihli 2019/5879 E. - 2020/4016 K., 01.12.2016 tarihli ve 201
 
 ## İstanbul BAM 8. HD 2025/1756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183423800)
+
 Davacı vekili dava dilekçesinde özetle; 06/07/2013 tarihinde davalı ... Sigorta A.Ş. nezdinde Zorunlu Mali Sorumluluk Sigortası ile sigortalı olan... plakalı araç ile plakası tespit edilemeyen aracın çarpışması sonucu trafik kazası meydana geldiğini, müvekkilinin... plakalı araç içeresinde yolcu olarak bulunduğunu ve kaza neticesinde yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla (HMK.m.107) kusur oranına göre ... Sigorta A.Ş.'den 1.000,00-TL, diğer davalı ...
 
 …
@@ -75,6 +81,8 @@ geçerli ZMM poliçesi tedavi gideri teminatı kapsamında sorumlu olmasına; da
 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2025/1726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179212400)
 
 Davacı vekili dava dilekçesinde özetle, davalı ... Sigorta Şirketine Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesiyle sigortalı, davalı işleten ... Otomotiv ve İnşaat Sanayi Ticaret Limited Şirketine ait sürücüsü davalı ...'nun yönetimindeki ... plakalı aracın, müvekkili yaya davacı ...'e çarparak yaralanmasına neden olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak koşuluyla güç kaybı tazminatı, tedavi gideri, iyileşme sürecinde ve sonradan yapılan harcamadan kaynaklanan zararları için 2.000 TL maddi tazminat ile 30.000 TL manevi tazminatın davalılar ..., ...
 
@@ -92,6 +100,8 @@ Davacı ...'ün vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve kar
 
 ## İstanbul BAM 8. HD 2025/1703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176660000)
+
 ATM'nin 2020/84 E. Sayılı dosyasının KABULÜ ile,257.996,39-TL sürekli iş göremezlikten kaynaklı maddi tazminatın davalı ... yönünden kaza tarihi olan 11/02/2015 tarihinden itibaren, davalı sigorta şirketi yönünden 23/12/2015 tarihinden itibaren işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine karar verilmiştir.Karara karşı davalı sigorta şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri;
 01/06/2015 tarihinde yürürlüğe giren ZMM Sigorta Poliçesi Genel Şartları uyarınca vekil edeni sigorta şirketinin geçici iş göremezlik zararından ve tedavi gideri zararlarından sorumlu tutulamayacağının karar yerinde gözetilmediği, ayrıca kusura ve maluliyete ilişkin tespitlerde de isabet bulunmadığı gibi davacının kaza nedeniyle elde ettiği gelir ve tazminatlar tespit edilerek belirlenecek tazminatlardan düşülmesi gerekirken bunun yapılmamış olmasının da hatalı bulunduğu ve davacının, kaza anında emniyet kemerinin takılı olup olmadığı belirsiz olduğundan, müterafik kusurlu sayılarak müterafik kusur indirimi yapılması gerekirken, bunun yapılmamış olmasının da isabetsiz olduğuna yöneliktir.Dava; trafik kazası neticesinde meydana gelen bedensel zarara dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.1-Haksız fiil sonucu çalışma gücünün kaybedildiği, bedensel bütünlüğün bozulduğu ve maluliyet oluştuğu iddiasıyla maddi ve manevi tazminat talep edilmesi durumunda; zararın kapsamının belirlenmesi açısından malûliyetin varlığı ve oranı ile davacının iyileşme süresinin ne olduğunun belirlenmesi esaslı unsur olup, bu yöndeki belirlemelerin ise;
 
@@ -103,6 +113,8 @@ Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anab
 1/Davalı sigorta şirketi vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 16. Asliye Ticaret Mahkemesi'nin 17/11/2021 tarih ve 2017/582 Esas - 2021/801 Karar sayılı kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177380100)
 
 Davacı vekili dava dilekçesinde özetle; 26/04/2018 tarihinde, davalıya ZMMS poliçesi ile sigortalı ... plakalı aracın, müvekkilinin sürücüsü olduğu plakasız motosiklete çarpması sonucunda meydana gelen kazada müvekkilinin yaralandığını, yapılan başvuruya rağmen davalı sigorta şirketince herhangi bir ödeme yapılmadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 3.500,00-TL daimi ve 100,00-TL geçici iş göremezlik tazminatının 06/06/2018 tarihinden itibaren hesaplanacak yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş;
 19/10/2021 tarihli dilekçesi ile geçici iş göremezlik talebini 12.163,87-TL artırarak toplam 12.263,87-TL nin tahsilini talep etmiştir.Davalı vekili cevap dilekçesinde özetle; müvekkiline davadan önce başvurulduğunu ancak talep edilen eksik belgeler sunulmadığından açılan hasar dosyasında işlem yapılamadığını, davayı kabul anlamına gelmemek kaydıyla davacının daimi maluliyetinin ve kusur durumunun ve buna ilişkin tazminat taleplerinin belirlenmesi için ATK İhtisas Dairesinden ve aktüerya bilirkişisinden rapor alınması gerektiğini, geçici iş göremezlik tazminatının teminat kapsamında olmadığını belirterek, davanın reddini savunmuştur.Mahkemece iddia, savunma, toplanan deliller, bilirkişi raporları ve tüm dosya kapsamı değerlendirilerek; davalı sigorta şirketi nezdinde ZMM sigortalı bulunan aracın davacının kullandığı motosikletle çarpışması neticesinde meydana gelen 26/04/2018 günlü trafik kazasından davacının yaralandığı, kazanın oluşumunda ... plaka sayılı araç sürücüsünün %85 oranında, plakasız motosiklet sürücüsü davacının ise %15 oranında kusurlu olduğu, kaza neticesinde davacının % 0 oranında maluliyete uğradığı, yaralanmasına bağlı iyileşme süresinin de 9 aya kadar

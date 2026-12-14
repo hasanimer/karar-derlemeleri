@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 4. HD 2024/360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991118300)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin kullandığı ... Plakalı araç ile ... Şti'ye ait ... plakalı aracın 30.07.2016 tarihinde kaza yaptıklarını, davalı şirkete ait araca ilişkin ... sigorta şirketi tarafından ZMMS poliçesi tanzim edildiğini, meydana gelen kaza sonucunda müvekkilinin sahip olduğu aracın uğramış olduğu zarara karşılık, müvekkilinin kasko sigortacısı ...
 
 …
@@ -43,6 +45,8 @@ Ayrıca, 27/08/2011 tarih, 28038 sayılı resmi gazetede yayınlanan "Trafik Kaz
 Davalı ... vekilinin karar ilam harcına ilişkin istinaf başvurusunun 6100 Sayılı HMK'nun 353/1. fıkrası (b-2) bendi gereğince kabulüne, hüküm fıkrasının 5 numaralı bendinde yazılı bulunan "Kabul edilen tedavi giderine yönelik maddi tazminat üzerinden hesaplanmış 311,35 TL karar ve ilam harcının davalı ... Kurumu'ndan alınarak, HAZİNEYE GELİR KAYDINA." ibaresinin çıkartılarak yerine "davalı ... harçtan muaf olduğundan harç alınmasına yer olmadığına, " ibaresinin yazılmasına, bu şekilde kararın DÜZELTİLMESİNE …
 
 ## Ankara BAM 35. HD 2024/328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010623500)
 
 Davacı vekili dava dilekçesinde; 06/01/2014 tarihinde davalı sigorta şirketine trafik sigorta poliçesiyle sigortalı ... plakalı aracın yapmış olduğu tek taraflı trafik kazasında araçta yolcu olarak bulunan davacının yaralandığını, sigorta şirketi tarafından %13 maluliyete göre 31/10/2019 tarihinde yapılan 47.249,28 TL ödemenin yetersiz olduğunu, ibranamede fazlaya ilişkin haklarını saklı tuttuklarını, maluliyetinin daha fazla olduğunu belirtilerek, belirsiz alacak olarak şimdilik 1.500 TL maddi tazminatın (açıklama dilekçesi ile sürekli işgöremezlik nedeniyle iş gücü-efor kaybı için 700 TL, kazanç kaybı için 700 TL ve ekonomik geleceğin sarsılmasından kaynaklanan zarar için 100 TL) kaza tarihinden itibaren avans faiziyle davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile bilirkişi raporu gereğince talebini 29.511,81 TL’ye yükseltmiştir.
 
@@ -66,6 +70,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi
 
 ## Sakarya BAM 3. HD 2024/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996406700)
+
 Davacı vekili dava dilekçesinde; davacıya ait ... plakalı aracın dava ... tarafından kullanılırken ... adına kayıtlı olan ve ... sevk ve idaresindeki ... plakalı araç ile davacıya arkadan çarptığını, bu nedenle değer kaybı ve mahrum kalınan kârın tazmini için davalı sigorta şirketine başvurduklarını, ancak olumlu cevap verilmediğini beyan ederek; şimdilik 5.000,00 TL değer kaybı ve mahrum kalınan kârın davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalı Türkiye Sigorta vekili cevap dilekçesinde; talebin zamanaşımına uğradığı, davanın belirsiz alacak olarak açılamayacağı, talep edilen tazminatın açıkça ispat edilmesi gerektiğini, müvekkilinin davacının taleplerinden sorumlu olmadığını beyan ederek davanın reddini talep etmiştir.
@@ -77,6 +83,8 @@ Mahkemesince davacı aracındaki değer kaybı Yargıtay yerleşik içtihatları
 Ancak, davalı sigorta şirketi, gerçekleşen zarardan sigortalısının kusuru oranında ve poliçe limitiyle sınırlı olarak sorumludur. Dosya kapsamına sunulan poliçe örneğine göre araç başına maddi zarardan 43.000,00 TL limitle sorumludur. Davalı sigorta şirketince davacı tarafa daha önce yapılan hasar bedeli ödemelerinin gözardı edilerek değer kaybına yönelik istemin tamamının diğer davalılarla birlikte davalı sigorta Şirketinden de tahsiline karar verilmesi hatalı olduğundan davalı sigorta şirketi vekilinin bu husustaki istinaf isteminin kabulü gerekmiştir.
 
 ## İstanbul BAM 9. HD 2024/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009384200)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -93,6 +101,8 @@ Sigorta A.Ş. tarafından davacılara dava tarihinden evvel 06/11/2015 tarihinde
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekili, davalı ... Sigorta Şirketi vekili, ve davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002479300)
 
 Davacı vekili dava dilekçesinde; 27.12.2018 tarihinde meydana gelen trafik kazasında temlik eden dava dışı ...'nün ağır şekilde yaralandığını, temlik eden ...'nün söz konusu trafik kazasına karışan aracın ZMSS poliçesini düzenleyen davalı ... Sigorta A.Ş.'den maddi tazminata ilişkin hak ve alacaklarının 30.000 TL'sini davacıya Diyarbakır 2. Noterliği’nin 20488 yevmiye nolu ve 19.12.2019 tarihli temliknamesi ile devir ve temlik ettiğini, işbu temlikname gereğince davalı sigorta şirketinin 30.000 TL'yi davacıya ödemekle yükümlü olduğunu, temlik eden ... tarafından zararlarının tazmini amacıyla davalı sigorta şirketine karşı Ankara 11.
 
@@ -119,6 +129,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1. ma
 
 ## İstanbul BAM 8. HD 2024/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999080100)
+
 Asliye Ceza Mahkemesi'nin 2016/681 Esas sayılı dosyasında yapılan yargılama sırasında mahallinde keşfen yapılan inceleme sonucu düzenlenen bilirkişi raporuna göre müteveffa yayanın kusurunun bulunmadığı, davalı ...'ın asli kusurlu olduğunun bildirildiği, ATK Trafik İhtisas Dairesi'nden alınan raporda da müteveffa yayanın kusurunun bulunmadığı, davalı sürücü ... ile gözcü ...'ın eşit kusurlu olduklarının bildirildiği, müteveffanın ölümünden evvelki beyanları ile kazadan sonraki tespitler ve alınan raporlar göz önünde bulundurulduğunda müteveffa yaya ...'nün kazanın meydana gelmesinde kusurunun bulunmadığı, maddi tazminat talebi yönünden davalı sigorta şirketi ile davacının anlaştıkları ve sunulan ibraname gereğince maddi tazminat talebinin konusunun kalmadığı, manevi tazminat talebi yönünden müteveffanın kusursuz oluşu, davacının müteveffanın eşi olduğu, tarafların kusur oranları hep birlikte değerlendirildiğinde talebin kısmen kabulü gerektiği kanaati ile;
 "1-Maddi tazminat bakımından dava konusuz kaldığından davanın esası hakkında KARAR VERİLMESİNE YER OLMADIĞINA, 2-Manevi tazminat talebinin kısmen kabulü ile 20.000 TL manevi tazminatın 2/2/2016 tarihidnen itibaren işleyecek yasal faizi ile birlikte davalılar ... ve ... Tic. A.Ş.'den müştereken ve müteselsilen tahsili ile DAVACIYA ÖDENMESİNE, Fazlaya ilişkin talebin REDDİNE" karar verilmiş, karara karşı davalı ...şirketi vekili tarafından istinaf kanun yoluna başvurulmuştur. Davalı ... A.Ş vekilinin istinaf nedenleri; kazanın meydana gelmesinde müvekkilinin maliki olduğu araç sürücüsünün kusuru bulunmadığı, kazada müteveffa yaya ...'nün tamamen kusurlu olduğu, kusur oranının tespiti için mahallinde keşif yapılması gerektiği, kusur raporuna itirazlarının dikkate alınmadığı, takdir edilen manevi tazminat miktarının fazla olduğu hususuna yöneliktir. Dava, trafik kazasına bağlı ölüm nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -127,6 +139,8 @@ Asliye Ceza Mahkemesi'nin 2016/681 Esas sayılı dosyasında yapılan yargılama
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı ...şirketi vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000855700)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -139,6 +153,8 @@ O nedenle mahkemece yapılması gereken; ... tarafından 27/04/2018 tarihinde ya
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... vekili ile davalı ...'un istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Gaziantep BAM 3. HD 2024/123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998520600)
 
 Davacı vekili dava dilekçesinde özetle; .......... tarihinde müvekkilinin kullandığı .......... plakalı araca, sürücü ve plakası belli olmayan kamyonetin arkadan çarpması sonucu müvekkilinin yaralandığını, davacının sağ ayağını tarak kemiği seviyesinden kaybettiğini, kazada plakası tespit edilemeyen aracın asli ve tam kusurlu olduğunun tespit edildiğini, davacının yaşam boyu protez kullanmak zorunda kalacağını, yaşam boyunca davacının kullanacağı protez bedeli olarak fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik ........ TL, bakım gideri için ......... TL ve tamir masrafı için .........
 
@@ -164,6 +180,8 @@ Kaza tarihinde yürürlükte olan tarifeye göre davalının, zorunlu trafik sig
 
 ## İstanbul BAM 9. HD 2024/81 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993553800)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -176,6 +194,8 @@ Mahkemece ödeme tarihindeki verilere göre ödemenin yeterli olup olmadığı, 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/18 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993594300)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat ve bakıcı gideri bedelinin istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -190,6 +210,8 @@ Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delill
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/8 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994910100)
 
 Davalı vekili cevap dilekçesinde özetle; Trafik Kanunu ve Ticaret Kanunu hükümleri gereği, yabancı plakalı bir aracın sebebiyet verdiği trafik kazası sonrası ortaya çıkan hasarlar için kusur esasına göre ve yabancı sigorta şirketine izafeten Mali Sorumluluk Sigortası limit ve şartları çerçevesinde müvekkili büronun sorumluluğunun doğduğunu, davacının taleplerinin 5237 sayılı yasanın 89/4 ve 66 e bendine göre zamanaşımına uğradığını, İzmir 10.
 
@@ -211,6 +233,8 @@ Bu itibarla, mahkemece davalı yana kesin süre verilerek, ibraname içeriğinde
 
 ## Kayseri BAM 3. HD 2023/2205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972924000)
+
 Yukarıda anlatılanlar ışığında ... Aş. ile davacı arasında düzenlenmiş olan “Sulh Protokolü, İbraname, Feragatname ve Makbuz” başlıklı belgenin ve yine davalı ... Aş.(... Aş.) arasında düzenlenmiş olan 30/04/2019 tarihli "İbraname, Feragat beyanı ve Sulh Anlaşması" başlıklı belgenin ibraname sayılması halinde, belgenin düzenlenmiş olduğu tarihten itibaren iki yıl geçtikten sonra ibraname geçerli hale gelecek ve iptali istenemeyecektir. Eğer ibranamenin düzenlenmesinden itibaren iki yıl geçirilmeksizin, ibranamede düzenlenen tazminat kalemleri yönünden dava açıldığı takdirde, 2918 sayılı KTK'nın 111.maddesi gereğince ibranamenin yetersiz olduğu ya da hesap edilen tazminat ile ibranamede kararlaştırılan bedel arasında fahiş fark olduğu takdirde, ibraname geçersiz sayılacak, ibraname gereğince davacı tarafa ödenen bedeller rapor tarihi itibariyle güncellenerek, hesaplanan tazminattan mahsup edilecektir.Somut olayda, davacı ile davalı ... AŞ arasında “Sulh Protokolü, İbraname, Feragatname ve Makbuz” başlıklı olarak düzenlenmiş belgenin tarihi belirli olmamakla birlikte bu ibranamenin Ankara 10.
 Asliye Ticaret Mahkemesi'nin 2019/24 Esas 2019/72 Karar sayılı dosyasına 07/02/2019 tarihinde bildirilmiş olduğu, Ankara 10. Asliye Ticaret Mahkemesi'nin 2019/24 Esas 2019/72 Karar sayılı davacı tarafça işgücü kaybı ve ekonomik geleceğin sarsılmasından kaynaklı olarak açılan davanın 18/01/2019 tarihinde açıldığı, davanın arabuluculuk şartı sağlanmadan açılmış olması nedeniyle 05/02/2019 tarihinde usulden reddine karar verildiği ve davalı sigorta tarafından davacıya 19/02/2019 tarihinde 40.000-TL asıl ve 4.740-TL dava vekalet ücreti olmak üzere toplam 44.740-TL'nin ödenmiş hususu değerlendirildiğinde, ibranamenin düzenlenmesinden itibaren iki yıl geçirilmeden eldeki davanın açıldığı; yine davalı ... AŞ ( ... AŞ) arasında 30/04/2019 tarihli "İbraname, Feragat beyanı ve Sulh Anlaşması"başlıklı belgenin düzenlenmesinden itibaren iki yıl geçmeden eldeki davanın açıldığı; aktüerye bilirkişisi tarafından davalı ... AŞ tarafından 19/02/2019 tarihinde yapılan 40.000-TL ve davalı ...
 
@@ -223,6 +247,8 @@ gerektiği anlaşılmakla; davalı sigorta vekillerinin iki yıllık hakdüşür
 
 ## İstanbul BAM 8. HD 2023/2087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982489000)
+
 Tarafından düzenlenen poliçe ve hasar dosyasının incelenmesinde; ... plakalı aracın 27/10/2015 başlangıç tarihli 27/10/2016 bitiş tarihli Zorunlu Mali Sorumluluk Poliçesi ile sigortalandığı, sigortalının dava dışı ... olduğu, poliçe limitinin sakatlanma ve ölüm kişi başına 290.000,00 TL olduğu, aracın kullanım tarzının otomobil olarak belirtildiği, davacılar vekili tarafından imzalanan 02/09/2016 tarihinde "ibraname" başlıklı belge ile davacılar adına 50.000,00 TL asıl alacak 5.850,00 TL vekaletname ücreti olmak üzere toplam 55.850,00 TL ödeme karşılığında davalı yan hakkından açılan Tatvan 2. Asliye Hukuk Mahkemesi'nin 2016/335 Esas sayılı dosyası ile doğmuş ve doğacak haklarından feragat edildiğinin ifade edildiğini, ibranamenin ödemenin yapıldığı zaman hüküm ifade edeceğinin belirtildiği, davalı sigorta tarafından davacılar vekiline 19/09/2016 tarihinde 55.850,00 TL ödeme yapıldığı, Tatvan 2.
 
 …
@@ -230,6 +256,8 @@ Tarafından düzenlenen poliçe ve hasar dosyasının incelenmesinde; ... plakal
 yapılan yargılama sırasında davalı taraf ile yaptıkları anlaşmaya ve ödemeye binaen davadan feragat ettikleri, ancak yapılan ödemenin yetersiz olduğu belirtilerek feragatin 2918 sayılı KTK'nın 111.madesi gereğince iptali talep edilmiş, davalı tarafça, kesin hüküm nedeniyle davanın reddi gerektiği savunulmuştur. Dosya içerisinde yer alan bilgi ve belgelerin incelenmesinde; davacılar tarafından davalı aleyhine, destekleri ... vefatı nedeniyle destekten yoksun kalma zararlarının tazmini için 01.09.2016 tarihinde Tatvan 2. Asliye Hukuk Mahkemesi'nin (Asliye Ticaret Mahkemesi Sıfatıyla) 2016/335 Esas sayılı dosyasında görülen davanın açıldığı, 02.09.2016 tarihinde davacılar vekili Av. ... tarafından ibraname düzenlendiği, ibraname ile davacıların zararlarına karşılık 50.000,00-TL asıl alacak ve 5.850,00-TL vekalet ücreti ödenmesinin kararlaştırıldığı, aynı günlü dilekçe ile vekaletnamesinde davadan feragat yetkisi bulunan davacılar vekili Av. ...'ın davadan feragat ettiğini beyan ettiği ve mahkemece davanın feragat nedeniyle reddine karar verildiği görülmüştür.Sayın Heyet çoğunluğu tarafından hükme esas alınan bu kararda mahkemece, feragat nedeniyle davanın reddine karar vermiş ise de …
 
 ## İzmir BAM 11. HD 2023/1724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974003200)
 
 Trafik Sigortası Genel Şartları c.8. maddesi 2.fıkrasında (Karayolları Trafik Kanunu'n 109. maddesi 2. fıkrasına ve B.K 60/2. maddesi (yeni B.K 72. maddesi ) koşut olarak) ölüm ve yaralanmalarda sigortacının sorumluluğu yönünde uzamış ceza zamanaşımı sürelerinin uygulanacağı hükmünün yer aldığı, uzamış (ceza) zaman aşımı sürelerinin eski 765. Sayılı T.CK'nun 455-456 maddelerindeki eylemler nedeniyle 102. maddeye göre bir ölü veya bir yaralı varsa 5 yıl, birden fazla ölü ile bir veya birden fazla yaralı varsa 10 yıl iken 5237 sayılı Yeni TCK 66 maddesine göre, bir yolcu ölmüş veya biri yaralanmış ise zaman aşımı süresinin 8 yıl, ölü sayısı birden fazla ise ya da bir ölümle birlikte bir veya birden fazla yaralı varsa zaman aşımı süresinin 15 yıl olduğu belirlenmiştir.
 

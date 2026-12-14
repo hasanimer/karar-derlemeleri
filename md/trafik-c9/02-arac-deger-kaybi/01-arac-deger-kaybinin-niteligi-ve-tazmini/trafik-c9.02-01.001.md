@@ -50,6 +50,8 @@ Mülkiyet hakkının ihlali nedeniyle başvurucunun uğradığı zarar miktarı,
 
 ## Yargıtay HGK 2021/771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686745900)
+
 Davacı vekili dava dilekçesinde; davalıların işleteni ve sürücüsü olduğu aracın müvekkilinin aracına çarptığını, kazanın tamamen davalı sürücünün kusurundan kaynaklandığını, müvekkilinin aracında oluşan 11.912TL hasar bedelinin kasko sigortasınca karşılandığını, 02.01.2012 tarihinde trafiğe çıkan aracın 31.08.2012 tarihinde yaşanan kaza sebebiyle değer kaybına uğradığını ileri sürerek 10.000TL değer kaybının olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -65,6 +67,8 @@ Kazanın oluş şekline göre değişkenlik göstermekle birlikte, kazalı bir a
 Davalılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520373500)
 
 Davalı, dava konusu aracın sonradan boyanarak imalat hatalı bir şekilde davacıya satılmadığını, araçta iddia edildiği gibi üretimden kaynaklanan herhangi bir gizli ayıp bulunmadığını, boya kalınlığı konusunda bir standart olmadığını, dolayısıyla boya kalınlığından hareketle gizli ayıp nitelemesi yapılamayacağını, aracın 1.5 yıldır davacı tarafından kullanıldığını, aracın davacıya sonradan boyanmış olarak satıldığına dair hiçbir delil bulunmadığını, ne zaman ve hangi olaydan dolayı kaynaklandığı belli olmayan boyadan sorumlu tutulamayacağını savunarak davanın reddini dilemiştir.
 
@@ -86,6 +90,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay HGK 2019/460 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512437900)
+
 Davalı Yapım İnşaat Ltd Şti vekili; davanın belirsiz alacak davası şeklinde açılmayacağını, davacının sigorta şirketine yönelik dava açması gerektiğini savunarak davanın reddini istemiştir.
 
 …
@@ -106,6 +112,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2015/2660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328537600)
+
 Davalılar davanın reddini dilemişlerdir.
 
 Mahkemece aracın ayıpsız misli ile değişimine karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
@@ -118,6 +126,8 @@ Ayıbın niteliği gözetildiğinde, davacının seçimlik haklarından aracın 
 SONUÇ: Davalılar vekillerinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma ilamında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/2487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329518800)
 
 Davalılar davanın reddini dilemişlerdir.
 
@@ -203,6 +213,8 @@ Temyiz olunan İlk Derece Mahkeme kararının hüküm fıkrasının (1) numaral�
 
 ## Yargıtay 4. HD 2025/14493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190121700)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait olan araç ile davalılardan ...'ya ait olup diğer davalı tarafından sevk ve idare edilen aracın 03.12.2023 tarihinde maddi hasarlı trafik kazasına karıştığını, meydana gelen kazada davalı sürücünün kusurlu olduğunu, olay nedeniyle müvekkilinin aracında değer kaybı meydana geldiğini, ayrıca tamir süresi boyunca aracı kullanamadığını belirterek 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 107 nci maddesi gereğince 50,00 TL değer kaybı, 50,00 TL araç mahrumiyet bedeli olmak üzere toplam 100,00 TL'nin olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir. Davacı vekili bedel arttırım dilekçesi ile dava değerini 19.000,00 TL'ye yükseltmiştir.
 
 …
@@ -218,6 +230,8 @@ Davacının talebi değer kaybı ve araç mahrumiyeti zararına ilişkindir. Ara
 Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz isteminin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/12896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187584300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -239,6 +253,8 @@ f) (8) nolu bendinin hükümden tamamen çıkartılması suretiyle DÜZELTİLERE
 
 ## Yargıtay 4. HD 2025/6015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185141100)
+
 Davacı vekili dava dilekçesinde; davalı ... şirketine kasko poliçesi ile sigortalı araç ile başvuru sahibine ait aracın 08.12.2021 tarihinde karıştığı kaza sonucunda başvurana ait aracın hasarlandığını, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL değer kaybı tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ve ekspertiz ücretiyle birlikte davalı ... şirketinden tahsilini talep etmiş, ıslah ile talebini 49.804,00 TL olarak belirlemiştir.
 
 …
@@ -254,6 +270,8 @@ Dairemizce değer kaybının belirlenmesi hususunda esas alınan kriterin aracı
 Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/2544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168381600)
 
 Davacı vekili dava dilekçesinde; davacıya ait araç ile davalı ... tarafından kasko sigorta poliçesi ile teminat altına alınan aracın 15.06.2021 tarihinde karıştığı kaza sonucu davacıya ait araçta 408.982,54 TL hasar meydana geldiğini, bu hasar bedelinin 43.000,00 TL'sinin kazada %100 kusurlu olan karşı aracın Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesini düzenleyen ...
 

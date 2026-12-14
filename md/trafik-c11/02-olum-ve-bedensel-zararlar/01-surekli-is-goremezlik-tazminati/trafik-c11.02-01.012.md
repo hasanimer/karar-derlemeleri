@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/1895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089269400)
+
 MANEVİ TAZMİNAT YÖNÜNDEN 1-Davacının manevi tazminat talebinin kısmen kabulüyle; 4.000,00-TL manevi tazminatın davalılar ... ve .... Ltd. Şti. den kaza tarihi olan 19/12/2014 tarihinden itibaren işleyecek yasal faizi ile birlikte müteselsilen alınarak davacı tarafa verilmesine, fazlaya ilişkin istemin reddine, karar verilmiş; davalı ... vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri: davalı ... vekili; davacı tarafından maddi tazminat talebinden feragat edildiğinden müvekkili lehine vekalet ücretine hükmedilmesi gerektiğini, davacının maluliyet oranını ve olaya ilişkin kusur tespitini kabul etmediklerini, hükmedilen manevi tazminatın fazla olduğunu belirterek kararın kaldırılmasını istemiştir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle; dosya kapsamında alınan ve hükme dayanak yapılan 03.03.2021 tarihli İTÜ 3 bilirkişiden oluşan heyet raporundaki kusur tespitinin kaza tespit tutanağı ve ceza dosyasında alınıp hükme dayanak yapılan kusur raporu ve tespiti ile örtüşmesine;
 03.03.2021 tarihli kusur raporu kazanın meydana geliş biçimi ve somut olayın özellikleri uyumlu olup kazanın meydana gelmesinde davalının tali ( %25) kusurlu olduğunun anlaşılmasına; dosyada mübrez 29.04.2020 tarihli ATK 2.
 İhtisas Kurulu maluliyet raporu her ne kadar kaza tarihinde yürürlükte bulunan Maluliyet Tespit İşlemleri yönetmeliğine göre değil Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Tespit İşlemleri Hakkında yönetmelik hükümlerine göre hazırlanmış ise de, davalı tarafça maluliyet raporuna bu yönde yapılmış açık bir itiraz bulunmadığından yerel mahkemece iş bu raporun hükme esas alınmasında bir isabetsizlik bulunmamasına; davacı taraf davalı sigorta şirketi ile ödeme nedeniyle sulh olduğundan maddi tazminat talebinden feragat etmiş olmakla, esasen burada feragat hakkın özünden feragat olmayıp davalı taraf kendilerine karşı dava açılmasına yine kendileri sebebiyet vermiş olduklarından, yerel mahkemece kendisini vekil ile temsil ettiren davalı ... yararına red vekalet ücretine hükmedilmemesinde herhangi bir yanılgı bulunmamasına; kaza tarihi, kusur durumu (davalının %25 kusurlu olması), davacının yaralanmasının niteliği, maluliyeti, tarafların sosyal ve ekonomik durumları hep birlikte nazara alındığında davacı için hükmedilen manevi tazminatın fazla olmamasına göre; davalı ... vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine
@@ -30,6 +32,8 @@ karar vermek gerektiği kanaatiyle; (karar kesin)
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı ... vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/1695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112461700)
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan yaralanma nedeniyle maddi ve manevi tazminat istemine ilişkindir.Somut olaya dair, İlk Derece Mahkemesince alınan 25/09/2020 tarihli kusur raporunda davalı sürücünün %40 oranında, davacı yayanın ise %60 oranında kusurlu olduğu tespit edilmiştir.Mahkemece hükme esas alınan bu raporun tarafların beyanları da dikkate alınarak olayın oluşuna uygun düştüğü nazara alındığında kusura yönelik istinaf itirazı yerinde görülmemiştir.Adli Tıp Kurumu (ATK) 2. İhtisas Kurulu tarafından düzenlenen maluliyete ilişkin 24/03/2020 tarihli raporda ise; davacının geçirmiş olduğu trafik kazasına bağlı yaralanması sebebiyle sürekli maluliyetinin olmadığı, iyileşme süresinin de olay tarihinden itibaren 3 (üç) aya kadar uzayabileceği belirtilmiştir.
 Mahkemece hükme esas alınan maluliyet raporu, uygun yönetmelik hükümlerine göre düzenlenmiş olmakla, yaralanan davacının tıbbi belgeleri incelenerek düzenlenmiş olduğundan davacı vekilinin bu yöndeki istinaf itirazı yerinde görülmemiştir.2918 sayılı Karayolları Trafik Kanunu'nda (KTK) manevi tazminat konusunda özel bir düzenleme yapılmadığından trafik kazası nedeniyle oluşan cismani zarar nedeniyle manevi tazminat talep edilmesi halinde 6098 sayılı Türk Borçlar Kanunu'nda (TBK) manevi tazminata ilişkin hükümler uygulanacaktır. TBK'nin "manevi tazminat" başlıklı 56/1. maddesine göre, "Hâkim, bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi tazminat olarak ödenmesine karar verebilir."TBK’nin 56/1. maddesi gereğince, hükmedilecek para, zarara uğrayanda manevi huzur duygusunu doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir. O halde, tazminatın miktarı onun amacına göre belirlenmelidir.
@@ -40,6 +44,8 @@ Hakim, bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de kara
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:A-Davacı vekilinin istinaf başvurusunun kabulü ile, Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Kayseri BAM 3. HD 2024/1602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082415000)
 
 Davalı ...'nun vekilin cevap dilekçesinde özetle; davacının iddia ve taleplerini ve müvekkili aleyhine olan hususları reddettiğini, kaza nedeniyle zarar görenlerin öncelikle sigorta şirketine müracaat etmeleri gerektiğini, davada davacının zararı ile olay arasındaki nedensellik bağının baştan araştırılması ve kusur derecesinin buna göre belirlenmesi gerektiğini, davaya bakmakla görevli mahkemenin Kayseri Asliye Ticaret Mahkemeleri olduğunu, müvekkilinin 20-30 KM hızla seyir halinde iken davaya konu kazanın meydana geldiğini, davacının içinde bulunduğu aracın hızlı olduğunun kendi aracına çarptıktan sonra başka araca çarpmasından belli olduğunu, olayın meydana geldiği yerde tarafların hangisinin geçiş üstünlüğünün olduğu noktasında keşif sonrasında alınan bilirkişi raporunda ve Adli Tıp Kurumu Raporunda bir değerlendirme yapılmadığını, olayda yeterince araştırma yapılmaksızın ve her iki sürücüye de kontrolsüz kavşağa girişte dikkatli olmamak ve geçiş üstünlüğü noktasında kusur verilmesine rağmen asli kusurun tarafına verilmesinin kabul edilemeyeceğini, dosyada yeniden keşif icrası ile eksikliklerin giderilerek dosyanın kusur açısından Üniversitelerin kusuru tespiti konusunda uzman
 heyetlerinden veya Adli Tıp Kurumu Genel Kurulundan rapor alınması gerektiğini, müvekkilimizin çıkış yaptığı yerin tali yol olduğu hususunda yeterince inceleme yapılmadığını, dosya içerisinde Genel Adli Muayene raporları haricinde davacının maluliyetine ilişkin herhangi bir veri bulunmadığını, davacının olay sonrasında iyi olduğunu, müvekkilinin asli kusurlu olduğu hususuna ilişkin tespitin yerinde olmaması nedeniyle sunacağı delillerle kusur incelemesinin yeniden yaptırılmasına ve ayrıca dava şartı noksanlığı ve görev ve yetki itirazları nedeniyle açılan davanın reddine karar verilmesini talep ettikleri görülmüştür.
@@ -58,6 +64,8 @@ Yukarıda izah edilen sebeplerle ilk derece mahkemesi kararında davanın esası
 
 ## İstanbul BAM 8. HD 2024/1559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076682500)
+
 Mahkemece yapılan yargılama neticesinde, davacının yaralanmasıyla sonuçlanan 10/06/2018 günlü çift taraflı trafik kazasının oluşumunda, davacının içinde yolculuk etmekte bulunduğu ... plaka sayılı araç sürücüsünün tam kusurlu olduğu, ... plaka sayılı araç sürücüsünün ise kusursuz bulunduğu, davacının kaza neticesinde 6 ayda iyileşebilecek şekilde yaralandığı, ancak maluliyete uğramadığı, bu durumda sadece geçici iş göremezlik tazminatı talep edebileceği ve davacı tarafından eldeki dava açılmadan önce davalı ... şirketine 03/10/2018 tarihinde başvuruda bulunduğu gözetildiğinde, temerrüt tarihinin 16/10/2018 tarihinde oluşacağı benimsenerek, hükme esas alındığı anlaşılan aktüer bilirkişi raporu doğrultusunda; -Davanın KISMEN KABULÜ ile, -9.618,72 TL geçici iş göremezlik tazminatının sigorta temerrüt tarihi olan 16.10.2018 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden tahsili ile davacıya ödenmesine, -Davacının sürekli iş göremezlik tazminatı ve ekonomik geleceğin sarsılması talebine ilişkin tazminat talebinin reddine, karar verilmiştir.
 Karara karşı davalı ... şirketi vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; vekil edeni sigorta şirketine ait geçici iş göremezlik zararına ilişkin sorumluluğun, 01/06/2015 tarihinde yürürlüğe giren ZMM Sigortası Genel Şartları uyarınca sona erdirildiği gözetilerek, geçici iş göremezlik zararına ilişkin talebin reddine karar verilmesi gerekirken kabulüne karar verilmesinin isabetsiz olduğu, bu nedenle ilk derece mahkemesince verilen kararın kaldırılması gerektiğine yöneliktir. Dava; trafik kazası neticesinde meydana gelen bedensel zarara dayanılarak açılmış maddi tazminat isteğine ilişkin olup; davalı ... şirketi vekilinin istinaf yasa yoluna başvuru dilekçesinde açıkça ileri sürülen sebeplerle sınırlı olarak yapılan inceleme sonucunda;
 
@@ -69,6 +77,8 @@ KTK'nun 98.maddesinde; trafik kazaları nedeniyle, üniversitelere bağlı hasta
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2024/1526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066551600)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -86,6 +96,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 40. HD 2024/1418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098978800)
+
 İhtisas Dairesi tarafından yapılan değerlendirmede kişinin maluliyet durumunun tespit edilebilmesi için eksik belgelerin bulunduğu ve bu nedenle maluliyet oranının tespit edilemediği belirtilmiş olmasına rağmen %6,2 maluliyet oranı üzerinden yapılan hesaplamanın hükme esas alınamayacağını, hazırlanacak bilirkişi raporunda maluliyet tespit edilmesi halinde maluliyetin geçici nitelikte olup olmadığı, kaza ile netice arasında illiyet bağı bulunup bulunmadığı ve maluliyetin sürekli olup olmadığı hususlarının belirlenmesi gerektiğini belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir. HMK'nin 341/2. fıkrasına göre miktar veya değeri Üçbin Türk Lirasını geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. HMK'nin 341/4. fıkrasına göre ise alacağın tamamının dava edilmiş olması durumunda, kararda asıl talebinin kabul edilmeyen bölümü üç bin Türk Lirasını geçmeyen taraf, istinaf yoluna başvuramaz.
 Ayrıca HMK'nin ek 1. maddesinin 1. ıkrasında; "HMK'nin 341. maddesindeki parasal sınırın her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 04/01/1961 tarihli ve 213 sayılı Vergi Usul Kanunu'nun mükerrer 298. maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların on Türk lirasını aşmayan kısımları dikkate alınmaz." hükmünün yanı sıra, aynı maddenin 2. fıkrasında; "HMK'nin 341. maddesindeki parasal sınırların uygulanmasında hükmün verildiği tarihteki miktarın esas alınacağı" düzenlenmiş bulunmaktadır. Yeniden değerleme oranındaki artış sonucu yerel mahkeme hükmünün verildiği 2021 yılı için HMK'nin 341/2. maddesindeki kesinlik sınırı 5.880 TL olacaktır.
 
@@ -94,6 +106,8 @@ Ayrıca HMK'nin ek 1. maddesinin 1. ıkrasında; "HMK'nin 341. maddesindeki para
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İzmir BAM 20. HD 2024/1350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077912800)
 
 Davacı vekili dava dilekçesinde özetle; 02/09/2013 tarihinde sürücü ...'ın sevk ve idaresindeki ... plakalı araç ile ...'ın sevk ve idaresindeki ... plakalı motosiklete çarpması neticesinde davacının yaralandığı, meydana gelen kazada ... plakalı araç sürücüsünün kusurlu olduğunu ve bu aracın ... Sig.A.Ş.tarafından ZMMS ile sigortalandığını, müvekkilinin yaralanması sebebi ile tedavi gördüğünü ileri sürerek, tedavi giderleri için 1.000-TL, kazanç kaybı için 250-TL olmak üzere 1.250-TL maddi tazminatnı, kazanç kaybı ve özel ulaşım giderlerinin davalı sigorta şirketinden, tedavi gidelerinin davalı kurumdan olmak üzere davalılardan müştereken ve müteselsilen tahsiline, 100.000-TL manevi tazminatın davalılar araç sürücüsü ve araç sahibinden müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -140,6 +154,8 @@ Davacı vekilinin istinaf başvurusunun kabulü ile...........sayılı kararın�
 
 ## İstanbul BAM 8. HD 2024/1228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048312400)
+
 …
 
 -MANEVİ TAZMİNAT YÖNÜNDEN,-Davalı ... Sigorta'ya karşı açılmış olan davanın reddine, -Davalı sigorta şirketinin yargılama gideri ve vekalet ücreti talebi olmadığından bu konuda karar verilmesine yer olmadığına, -Davalılar ... ve ...'na karşı açılmış olan manevi tazminat davasının kısmen kabulü ile; 7.500,00-TL manevi tazminatın bu davalılardan müteselsilen alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, karar verilmiştir. Karara karşı davalılar ... ve ... vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; talep konusu kazaya sebebiyet verenin davacı olduğu gözetilerek koşulları oluşmayan manevi tazminat talebinin reddine karar verilmesi gerekirken, yazılı biçim ve şekilde kabulüne karar verilmiş olmasının usul ve yasaya aykırı olduğu; kabule göre de davacı maddi tazminata ilişkin talebinden açıkça feragat ettiği gözetilerek vekil edenleri yararına ret vekalet ücreti takdir edilmesi gerektiği halde, bunun yapılmamış olmasının da isabetsiz bulunduğuna yöneliktir.
@@ -150,6 +166,8 @@ gözetilerek, davalı taraf yararına vekalet ücreti takdir edilmemiş olmasın
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalılar ... ve ... vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/1160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075967500)
 
 Davacı vekili dava dilekçesinde; davacının 30.11.2017 tarihinde meydana gelen trafik kazası sonucunda yaralandığını belirterek, 600,00 TL geçici iş göremezlik zararı tazminatı ve 3.000,00 TL sürekli iş göremezlik zararı tazminatının temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiş, ıslah dilekçesi ile geçici iş göremezlik zararı talebini 26.534,08-TL, sürekli iş göremezlik zararı talebini ise 303.465,92 TL olarak artırmıştır.
 

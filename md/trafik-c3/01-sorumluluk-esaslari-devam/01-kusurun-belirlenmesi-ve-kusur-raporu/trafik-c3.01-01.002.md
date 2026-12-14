@@ -47,6 +47,8 @@ Türk Borçlar Kanunu'nun 49. maddesi gereğince kasten veya taksirle başkasın
 
 ## Ankara BAM 35. HD 2025/877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152851300)
+
 Davacı vekili dava dilekçesinde; müvekkili adına kayıtlı ... plakalı araç ile ... plakalı aracın 24/10/2021 tarihinde trafik kazasına karıştığını, bu kaza nedeniyle müvekkiline ait araçta maddi hasar olduğunu, karşı aracın sürücüsünün ... olup, davalı ... Müh. İnş.
 
 …
@@ -61,6 +63,8 @@ Kusura ilişkin olarak, ... plakalı kamyonetin davalı sürücüsü ...’ın y
 istinaf sebeplerine itibar edilememiştir.
 
 ## Ankara BAM 26. HD 2025/871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157997900)
 
 Davacı vekili, 14.01.2014 tarihinde davalı ... şirketine zorunlu mali sorumluluk sigortası ile sigortalı araç ile davacının idaresindeki motosikletin çarpışması sonucunda meydana gelen kazada davacının ağır şekilde yaralandığını ve malul kaldığını, kazanın meydana gelmesinde sigortalı araç sürücüsünün asli ve tamamen kusurlu olduğunu, geçiş üstünlüğünün davacıda olduğunu, davalı ... şirketine yapılan başvuruya rağmen ödeme yapılmadığını, davacının özel sektörde tecrübeli garson olarak çalıştığını ve aylık ortalama 2.500,00 TL geliri bulunduğunu, müşterek ve müteselsil sorumluluk hükümlerine dayanıldığını, davanın 6100 sayılı HMK’nın 107. maddesi uyarınca belirsiz alacak davası olarak açıldığını belirterek, davacının geçici ve sürekli iş göremezlik zararı nedeniyle 100.000,00 TL maddi tazminatın temerrüt tarihi olan 17.01.2018 tarihinden itibaren işleyecek avans faizi ile davalıdan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
@@ -80,6 +84,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 
 ## Ankara BAM 26. HD 2025/869 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158237000)
+
 Davalılar ... ve ... vekili, davanın Aile Mahkemesinde görülmesi gerektiğini, aksi halde velilere husumet yöneltilemeyeceğini bildirerek davanın usulden reddine karar verilmesi gerektiğini, davanın esası yönünden kaza ile ilgili davalıların da büyük üzüntü yaşadığını belirterek davanın reddini savunmuştur.
 
 …
@@ -96,6 +102,8 @@ Davacılar vekili, 18.09.2015 tarihinde davalıların sürücüsü, işleteni ve
 olduğunun belirtildiği, raporun kaza tespit tutanağı, toplanan deliller ve kazanın meydana geliş şekline uygun olarak düzenlendiği anlaşıldığından davalılar vekilinin kusura ilişkin istinaf nedenleri yerinde görülmemiştir.
 
 ## Ankara BAM 35. HD 2025/865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153083900)
 
 Davacı vekili dava dilekçesinde; 24.10.2022 tarihinde sürücü ...’un, sevk ve idaresindeki aracı ile seyri sırasında seyrine göre yolun solundan sağına doğru karşıdan karşıya geçmek isteyen yaya davacıya çarpması sonucu meydana gelen kazada davacının yaralandığını belirterek, davacıya ödenmesi gereken işgücü kaybından doğan ve belirsiz alacak niteliğinde açılan iş bu davada 100,00-TL daimi maluliyet (sakatlık), 100,00-TL geçici iş göremezlik ve 1,00-TL bakıcı gideri olmak üzere toplam 201,00-TL maddi tazminatın davalı sigorta şirketinin temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -151,6 +159,8 @@ Davalı ... ... AŞ vekili ve davalı ... ... AŞ vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 8. HD 2025/847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150396600)
+
 Görülmekte olan davada davacı, trafik kazası sonucunda Sigorta Bilgi ve Gözetim Merkezi bünyesinde çalışan Tramer Değerlendirme Komisyonu tarafından belirlenen kusur oranlarının hatalı olduğunu, gerekli inceleme yapılarak gerçek kusur durumunun tespit edilmesini istemiş olup; davanın bu niteliği ile bir tespit davası olduğu sonucuna varılmıştır. HMK'nın 106. maddesine göre, “Tespit davası yoluyla, mahkemeden, bir hakkın veya hukuki ilişkinin varlığının ya da yokluğunun yahut bir belgenin sahte olup olmadığının belirlenmesi talep edilir. Tespit davası açanın, kanunlarda belirtilen istisnai durumlar dışında, bu davayı açmakta hukuken korunmaya değer güncel bir yararı bulunmalıdır. Maddi vakıalar, tek başlarına tespit davasının konusunu oluşturamaz.” Bu yasal düzenleme gereğince, kanunlarda belirtilen istisnai durumlar dışında tespit davası açılması için hukuken korunmaya değer bir menfaat bulunmalıdır. Başka bir söyleyişle eda davası açılması mümkün olan hallerde, tespit davası açılmasında hukuki yararın bulunmadığı kabul edilmektedir. Hukuki yararın bulunması dava şartı olup, yargılamanın her aşamasında taraflarca ileri sürülebileceği gibi hakim tarafından da re'sen gözetilir.
 Hukuki yararın bulunmadığının tespiti halinde davanın, dava şartı yokluğu gerekçesiyle usulden reddine karar verilmelidir. Yargıtay 17. Hukuk Dairesinin 27/11/2018 tarih, 2016/18327 Esas ve 2018/11342 Karar sayılı ilamıyla "Davacının tespitini istediği kusursuz olduğu yönündeki iddiasını açılacak bir davada ileri sürmesi mümkün olduğu gibi eda davasında incelenebilecek hususların tespit davasına konu edilemeyeceği, davacının kusursuz olduğunun tespiti ve sigorta bilgi gözetim merkezindeki kayıtlarının düzeltilmesi talebinde hukuki yararının bulunmadığı" yönünde karar verilmiştir (-bkz aynı yönde Yargıtay 17.
 
@@ -195,6 +205,8 @@ Dava; yaralanmalı trafik kazası sebebiyle geçici, sürekli iş göremezlik, t
 Olaya ilişkin tutulan kaza tespi tutanağında dava dışı sürücü Salim'in tali davacının ise asli kusurlu olduğunun tutanağa bağlandığı .Mahkemece Adli Tıp Kurumundan alınan 24/12/20204 tarihli raporda özetle; Sürücü ..........’ın, %100 (yüzde yüz) oranında kusurlu, Davacı yaya ..........’nın, kusursuz olduğunun rapor ediliği rapor ile kaza tespit tutanağı arasında çelişki bulunuğu çelişkinin giderilmesi için Karayolları Fen Heyetinden rapor alındığı çelişkinin giderildiği, .......... plakalı araç sürücüsü ..........;2918 Sayılı Karayolları Trafik Kanunun 53/b, 84/j maddelerini ihlal ettiğinden bu kazanın oluşumunda %25 ( Yüzde Yirmi beş) oranında kusurlu olduğu, Yaya ..........; 2918 Sayılı Karayolları Trafik Kanunun 68/b-3 maddesini ihlal ettiğinden bu kazanın oluşumunda %75 ( Yüzde Yetmiş beş) oranında kusurlu olduğu anlaşılmakla itirazın reddi gerekmiştir.
 
 ## İstanbul BAM 9. HD 2025/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142628200)
 
 Dava, maddi hasarlı trafik kazası nedeniyle sigorta şirketi tarafından ödenen hasar bedelinin sigortalısından tahsili için başlattığı icra takibine yapılan itirazın iptali istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

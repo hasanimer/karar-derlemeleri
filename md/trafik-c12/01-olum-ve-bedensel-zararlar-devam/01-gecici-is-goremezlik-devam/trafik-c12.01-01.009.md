@@ -45,6 +45,8 @@ Denizli 1. Asliye Ticaret Mahkemesinin ... Esas... Karar sayılı, 25/02/2022 ta
 
 ## Ankara BAM 35. HD 2025/674 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152024500)
+
 Davacı vekili dava dilekçesinde; 20.11.2015 tarihinde sürücü ...’ın sevk ve idaresindeki araç ile davacının sevk ve idaresindeki aracın çarpışması neticesinde meydana gelen kazada davacının yaralandığını, davacının kazada herhangi bir kusuru bulunmadığını, sürücü ...’ın sevk ve idaresindeki aracın kaza tarihinde ZMM Sigorta poliçesi bulunmadığının anlaşıldığını belirterek, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla, 500,00 TL geçici iş göremezlik tazminatı ve 9.500,00 TL daimi iş göremezlik olmak üzere toplam 10.000,00-TL malullük-sakatlık (geçici ve daimi iş göremezlik tazminatının) maddi tazminatının, temerrüt tarihinden itibaren işleyecek ticari temerrüt-avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, talep artırım dilekçesi ile daimi iş göremezlik tazminatına ilişkin dava değerini 43.996,76TL olarak, 24/07/2023 tarihli dilekçesi ile de 57.087,66TL olarak artırmıştır.
 
 Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesini talep etmiştir.
@@ -68,6 +70,8 @@ kaza tarihinden itibaren 15 gün olduğu, bakıcı ihtiyacı bulunmadığı, Mal
 Davalı vekilinin istinaf başvurusunun KABULÜ İLE, Ankara 3.Asliye Ticaret Mahkemesi tarafından verilen, 01/11/2023 tarihli, 2021/406 Esas - 2023/774 Karar sayılı kararın, HMK’nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2025/668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139735700)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi tazminat istemine ilişkindir.
 
@@ -135,6 +139,8 @@ Davalı ...Ş. vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğ
 
 ## İstanbul BAM 8. HD 2025/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135714900)
+
 Adli Tıp İhtisas Kurulu'nun 05/12/2016 tarihli raporu ile davacının, %3,3 oranında meslekte kazanma gücünden mahrumiyeti bulunduğu ve iyileşme süresinin 9 ay olduğu kanaatine varıldığı, davacının kaza tarihinde yaşının küçük olması nedeniyle herhangi bir kazancı olmadığı için geçici iş göremezlik tazminatı hakkı bulunmadığı, davacının, kusur oranında yapılan indirim neticesinde talep edebileceği sürekli iş göremezlik tazminatı 240.367,17-TL'nin kaza tarihi itibariyle davalının sorumlu olduğu teminat miktarı 225.000,00-TL'nin üzerinde olduğu, geçici iş göremezlik tazminatı talebinin reddi gerektiği, KTK'nın 97. maddesinde öngörülen başvuru şartının ... yönünden zorunlu olmadığı, dava şartının sigorta şirketleri için zorunlu olduğu, bedel artırım dilekçesi ıslah dilekçesi olmadığından bu dilekçenin davalılara tebliğ edilip iki haftalık cevap bekleme zorunluluğu bulunmadığı, sadece bilgilendirme amaçlı tebliğe çıkarıldığı, usul ekonomisi ve yargıda hedef süre gereği karar verildiği gerekçesi ile;
 "1-Davacının 100,00 TL' lik geçici iş göremezlik tazminatı talebinin REDDİNE, 2-Davacının kalıcı iş göremezlik tazminatı davasının KABULÜ ile, 225.000,00 TL ' nin dava tarihinden itibaren işleyen yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine" karar verilmiş, karara karşı davalı vekilince istinaf kanun yoluna başvurulmuştur.Davalı vekilinin istinaf nedenleri; ıslah edilen tutarın zamanaşımına uğradığı, dava dilekçesinde fazlaya ilişkin haklar saklı tutulmuş ise de davanın belirsiz alacak davası olduğunun belirtilmemiş olması nedeniyle kısmi dava niteliğinde olduğu ve ıslah tarihi itibariyle 8 yıllık zamanaşımı süresinin dolduğu, davacının kask ve koruyucu ekipman takmayarak zararın artmasına sebep olması nedeniyle %20 oranında müterafik kusur indirimi yapılmasının gerektiği, maluliyetin kaza tarihinde yürürlükte bulunan yönetmelik hükümlerine uygun düzenlenmediği, kazanın, plakası tespit edilemeyen bir araçtan kaynaklandığının kesin olarak ispat edilemediği, aktüer bilirkişi tarafından hesaplamanın PMF yaşam tablosu kullanılarak yapılması gerektiği, kusur raporunun hüküm kurmaya elverişli olmadığı, müvekkili şirkete eksik belge ile başvuruda bulunulduğu, başvuruya
 ilişkin dava şartının gereği gibi yerine getirilmediği, dava açılmasına sebebiyet vermeyen davalının yargılama gideri ve vekalet ücretinden sorumlu tutulmasının hatalı olduğu hususlarına ilişkindir.
@@ -144,6 +150,8 @@ ilişkin dava şartının gereği gibi yerine getirilmediği, dava açılmasına
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 11. Asliye Ticaret Mahkemesi'nin 17/12/2024 tarih ve 2023/681 Esas-2024/855 Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun KABULÜNE, a/İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine, b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,c/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul 11. Asliye Ticaret Mahkemesi'nin 17/12/2024 tarih ve 2023/681 Esas- 2024/855 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2025/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125756700)
 
 Davacı vekili dava dilekçesinde; 04.02.2019 tarihinde davacının trafikte seyir halinde iken arka sol şeridinde seyreden davalı ...'in yönetimindeki ... plakalı aracı ile kendi şeridinde seyir halinde olan davacıya arkadan çarptığını, kaza neticesinde davacı ...’ın basit tıbbi müdahale ile giderilemez biçimde ve yaşam fonksiyonlarını ağır derecede etkiler nitelikte yaralandığını, meydana gelen kazada davalı sürücü olan ...’in tam kusurlu olduğunu, davacının ise kusursuz olduğunu, davacının iş gücü kaybından doğan zararlarının ve ileride ekonomik olarak karşılaşılacak olan mahrumiyetten doğan zararlarını ve sair hak ve alacaklarının maddi zararı sebebi ile şimdilik 1.000,00 TL maddi tazminatın davalılardan tahsiline, 100.000,00 TL manevi tazminatın sigorta şirketi dışındaki davalılardan tahsiline karar verilmesini talep etmiştir.
 

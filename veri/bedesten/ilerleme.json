@@ -1,10 +1,10 @@
 {
- "baglanti_mrfg_id": 208303,
+ "baglanti_mrfg_id": 222862,
  "bedesten_kontrol": {
-  "tutar": 6853
+  "tutar": 6893
  },
- "bedesten_kontrol_edilen": 6853,
- "cok_aday": 180,
+ "bedesten_kontrol_edilen": 6893,
+ "cok_aday": 182,
  "derleme": {
   "adi-ortaklik": {
    "eslesmedi": 79,
@@ -424,6 +424,184 @@
    "kesin": 180,
    "olasi": 4
   },
+  "trafik-c1": {
+   "eslesmedi": 50,
+   "kapsam_disi": 4,
+   "kesin": 542,
+   "olasi": 48
+  },
+  "trafik-c10": {
+   "eslesmedi": 82,
+   "kesin": 436,
+   "olasi": 75
+  },
+  "trafik-c11": {
+   "eslesmedi": 82,
+   "kapsam_disi": 1,
+   "kesin": 428,
+   "olasi": 66
+  },
+  "trafik-c12": {
+   "eslesmedi": 6,
+   "kesin": 391,
+   "olasi": 62
+  },
+  "trafik-c13": {
+   "eslesmedi": 54,
+   "kapsam_disi": 1,
+   "kesin": 420,
+   "olasi": 27
+  },
+  "trafik-c14": {
+   "eslesmedi": 28,
+   "kesin": 398,
+   "olasi": 58
+  },
+  "trafik-c15": {
+   "eslesmedi": 22,
+   "kapsam_disi": 1,
+   "kesin": 468,
+   "olasi": 44
+  },
+  "trafik-c16": {
+   "eslesmedi": 60,
+   "kesin": 441,
+   "olasi": 31
+  },
+  "trafik-c17": {
+   "eslesmedi": 4,
+   "kesin": 437,
+   "olasi": 46
+  },
+  "trafik-c18": {
+   "eslesmedi": 46,
+   "kapsam_disi": 5,
+   "kesin": 477,
+   "olasi": 45
+  },
+  "trafik-c19": {
+   "cok_aday": 1,
+   "eslesmedi": 43,
+   "kapsam_disi": 1,
+   "kesin": 568,
+   "olasi": 46
+  },
+  "trafik-c2": {
+   "eslesmedi": 153,
+   "kesin": 413,
+   "olasi": 41
+  },
+  "trafik-c20": {
+   "eslesmedi": 73,
+   "kapsam_disi": 3,
+   "kesin": 517,
+   "olasi": 22
+  },
+  "trafik-c21": {
+   "eslesmedi": 24,
+   "kesin": 427,
+   "olasi": 81
+  },
+  "trafik-c22": {
+   "eslesmedi": 70,
+   "kesin": 429,
+   "olasi": 47
+  },
+  "trafik-c23": {
+   "eslesmedi": 48,
+   "kapsam_disi": 1,
+   "kesin": 430,
+   "olasi": 64
+  },
+  "trafik-c24": {
+   "eslesmedi": 36,
+   "kapsam_disi": 2,
+   "kesin": 530,
+   "olasi": 48
+  },
+  "trafik-c25": {
+   "eslesmedi": 41,
+   "kesin": 489,
+   "olasi": 47
+  },
+  "trafik-c26": {
+   "eslesmedi": 56,
+   "kesin": 509,
+   "olasi": 45
+  },
+  "trafik-c27": {
+   "eslesmedi": 41,
+   "kapsam_disi": 3,
+   "kesin": 507,
+   "olasi": 41
+  },
+  "trafik-c28": {
+   "eslesmedi": 44,
+   "kesin": 513,
+   "olasi": 32
+  },
+  "trafik-c29": {
+   "eslesmedi": 21,
+   "kapsam_disi": 9,
+   "kesin": 311,
+   "olasi": 43
+  },
+  "trafik-c3": {
+   "eslesmedi": 15,
+   "kesin": 399,
+   "olasi": 72
+  },
+  "trafik-c30": {
+   "eslesmedi": 42,
+   "kapsam_disi": 2,
+   "kesin": 458,
+   "olasi": 51
+  },
+  "trafik-c31": {
+   "eslesmedi": 51,
+   "kapsam_disi": 1,
+   "kesin": 446,
+   "olasi": 48
+  },
+  "trafik-c32": {
+   "eslesmedi": 32,
+   "kesin": 434,
+   "olasi": 46
+  },
+  "trafik-c4": {
+   "eslesmedi": 30,
+   "kesin": 431,
+   "olasi": 60
+  },
+  "trafik-c5": {
+   "eslesmedi": 31,
+   "kesin": 423,
+   "olasi": 38
+  },
+  "trafik-c6": {
+   "eslesmedi": 25,
+   "kapsam_disi": 1,
+   "kesin": 447,
+   "olasi": 44
+  },
+  "trafik-c7": {
+   "cok_aday": 1,
+   "eslesmedi": 50,
+   "kapsam_disi": 17,
+   "kesin": 482,
+   "olasi": 43
+  },
+  "trafik-c8": {
+   "eslesmedi": 50,
+   "kesin": 459,
+   "olasi": 41
+  },
+  "trafik-c9": {
+   "eslesmedi": 73,
+   "kapsam_disi": 6,
+   "kesin": 499,
+   "olasi": 64
+  },
   "yemin-delili": {
    "cok_aday": 4,
    "eslesmedi": 240,
@@ -436,58 +614,58 @@
    "olasi": 5
   }
  },
- "eslesmedi": 15911,
+ "eslesmedi": 17394,
  "hatali_kunye": 60,
- "islenen": 233108,
- "kapsam_disi": 1487,
+ "islenen": 250776,
+ "kapsam_disi": 1545,
  "kaynak": "hf:mrfg/turkish-court-decisions@e9062174adcdee8386b94cebd01df7264268e86b",
  "nedenler": {
-  "2_aday": 180,
+  "2_aday": 182,
   "alinti_kismen_uyuyor": 7,
   "alinti_yok": 1171,
-  "esas_veya_tarih_uyusmuyor": 1441,
+  "esas_veya_tarih_uyusmuyor": 1450,
   "hatali_kunye": 60,
-  "kapsam_disi": 1487,
+  "kapsam_disi": 1545,
   "kisa_alinti": 17,
-  "metin_numarasi_farkli": 310,
-  "metinde_karar_no_yok": 5662,
-  "veri_setinde_anahtar_yok": 14470
+  "metin_numarasi_farkli": 383,
+  "metinde_karar_no_yok": 7155,
+  "veri_setinde_anahtar_yok": 15944
  },
- "olasi": 7167,
- "son_checkpoint": "parti 25 (240001-250000) 2026-12-10T18:56:44",
- "son_commit": "243a9a67 Bedesten: batch 24 — 6,809 processed, 5,916 linked (mrfg_id), 20 Bedesten-checked",
- "son_push": null,
- "toplam_kunye": 233108,
+ "olasi": 8733,
+ "son_checkpoint": "parti 27 (243109-250776) 2026-12-14T14:08:07",
+ "son_commit": "53b38bad Trafik kazalarına ilişkin 32 ciltlik karar derlemesini ekle",
+ "son_push": "53b38bad",
+ "toplam_kunye": 250776,
  "tur": {
   "aym": {
-   "kapsam_disi": 1166
+   "kapsam_disi": 1205
   },
   "bam": {
-   "eslesmedi": 8377,
+   "eslesmedi": 9659,
    "hatali_kunye": 16,
-   "kesin": 33796,
-   "olasi": 6008
+   "kesin": 43292,
+   "olasi": 7574
   },
   "danistay": {
-   "cok_aday": 1,
-   "eslesmedi": 1220,
+   "cok_aday": 2,
+   "eslesmedi": 1221,
    "hatali_kunye": 3,
-   "kesin": 11105
+   "kesin": 11113
   },
   "ilk-derece": {
    "kapsam_disi": 4
   },
   "uyusmazlik": {
-   "kapsam_disi": 64
+   "kapsam_disi": 83
   },
   "yabanci": {
    "kapsam_disi": 253
   },
   "yargitay": {
-   "cok_aday": 179,
-   "eslesmedi": 6314,
+   "cok_aday": 180,
+   "eslesmedi": 6514,
    "hatali_kunye": 41,
-   "kesin": 163402,
+   "kesin": 168457,
    "olasi": 1159
   }
  },

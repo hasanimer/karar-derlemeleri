@@ -44,6 +44,8 @@ Davacılar vekili, davalılar ...ve ... vekili ve davalı ... Sigorta Şirketi v
 
 ## Adana BAM 3. HD 2026/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201433500)
+
 Davalı vekilinin cevap dilekçesinde özetle; Öncelikle yetki itirazında bulunduklarını, meydana gelen kazada müvekkili şirketin herhangi bir sorumluluğunun bulunmadığını, müvekkili şirketin sorumluluğunun poliçe limiti ile sınırlı olabileceğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -135,6 +137,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 sa
 
 ## İzmir BAM 4. HD 2026/771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202923700)
+
 Davalı ...
 
 …
@@ -152,6 +156,8 @@ Eldeki davada; davacı şirkete ait aracın hasar görmesi nedeniyle maddi tazmi
 
 ## İzmir BAM 11. HD 2026/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203920600)
+
 Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; ilk derece mahkemesince hükme esas alınan bilirkişi raporunun hüküm kurmaya ve denetime elverişli olmasına, kusur ve hasarın anılan ilke ve esaslar ile örtüşecek şekilde olayın oluş şekli ve dosya kapsamına uygun olarak belirlenmesine, davanın trafik kazasından kaynaklı hasar talebine ilişkin olduğu dikkate alındığında HMK'nun 107.
 Maddesi uyarınca davanın belirsiz alacak davası olarak açılmasında davacının hukuki yararı bulunduğunun anlaşılmasına, yerleşik Yargıtay uygulamasına göre aracın onarımı yapılsın yada yapılmasın, onarıma ilişkin fatura sunulsun yada sunulmasına hasar bedeli üzerinden hesaplanan KDV'nin de zarar görene ödenmek zorunda olmasına, davalı tarafça zarar görenin gerçek zararının karşılanması gerektiğinden bilirkişi raporunda orijinal parça fiyatları dikkate alınarak, iskonto uygulanmamış olmasında hukuka aykırılık bulunmamasına, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, davalı vekilinin istinaf itirazları yerinde değildir.
 
@@ -160,6 +166,8 @@ Maddesi uyarınca davanın belirsiz alacak davası olarak açılmasında davacı
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207997300)
 
 Dava, trafik kazasından kaynaklanan yaralanma nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -193,6 +201,8 @@ Somut olayda; 14.05.2015 tarihinde meydana gelen trafik kazasında davacı yaral
 
 ## İstanbul BAM 3. HD 2026/600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201164500)
+
 Davalı vekili cevap dilekçesinde; belirsiz alacak davası şeklinde ikame edilen davanın usulden reddi gerektiğini, davacı tarafın dava dilekçesinin 2 numaralı maddesinde, taraflarına ait araçta meydana gelen ve talep konusu yaptıkları hasar bedelinin 79.331,40 TL, değer kaybının 10.465,00 TL ve 10 günlük de kazan kaybının olduğunu beyan ettiğini, miktarları da, İzmir 1. Sulh Hukuk Mahkemesi'nin 2022/....
 
 …
@@ -224,6 +234,8 @@ itibaren faizden sorumlu tutulmasında usul ve yasaya aykırılık bulunmamasın
 Davalı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## Adana BAM 3. HD 2026/503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193474600)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından müvekkili şirkete başvuru yapılırken ve arabuluculuk aşamasında gerekli belgelerin sunulmasını talep etmelerine rağmen yine yeterli belgeler sunulmadığından ve müvekkili şirkete iletilmediğinden dava şartı yokluğundan davanın reddi gerektiğini davacı murisi müteveffanın kazanın oluşumunda %100 kusurlu olduğunu, ayrıca müteveffanın alkollü olduğundan kazanın oluşumunda tek ve asli kusurlu olduğunu, davacının, murisinin kazaya %100 kusurlu şekilde sebep olduğu mirasçı üçüncü kişi sıfatı ile desteğinin kusurunun kendinin hakkına etkili olmayacağı gerekçesi ile destekten yoksun kalma tazminatı talebinde bulunduğunu , davanın reddine karar verilmesini talep etmiştir.
 

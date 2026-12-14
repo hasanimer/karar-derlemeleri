@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2008/10591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16735600)
+
 Davacı vekili, trafik kazası sonucu müvekkilinin yaralandığını, yaralanma nedeniyle tedavi gideri yapıldığını iddia ederek tedavi giderini de içerir maddi ve manevi tazminat istemiştir.
 
 Mahkemece tedavi giderinin sağlık kurumu tarafından karşılandığı gerekçesiyle tedavi giderine yönelik istemin reddine karar verilmiştir.

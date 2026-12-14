@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/1172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918701400)
+
 Bu doğrultuda somut olayda yolun buzlanmış olması nedeniyle davalı sürücünün direksiyon hakimiyetini kaybetmesinden kazanın oluştuğu anlaşılmakla davalı belediye aleyhine açılan davanın açıklanan kararlar doğrultusunda adli yargıda görülmesi gerektiğinde davalının 2918 sayılı Kanun’dan kaynaklanan sorumluluğu nedeniyle tazminat talep edilmesine göre uyuşmalığın çözümünde adli yargı görevli olacağından İlk Derece Mahkemesince esastan değerlendirme yapılarak karar verilmesi gerekirken yargı yolu nedeni ile usulden red kararı verilmesi doğru olmamıştır. ...Mahkemece hükme esas alınan aktüerya raporunda Yargıtay kararlarından bir kısım örnekler verilmiş ve bu örnekler doğrultusunda hesabın yapıldığı belirtilmiş ise de hangi yöntem esas alınarak hesaplama yapıldığı anlaşılamadığından denetime elverişli olmayan bu rapor esas alınmak suretiyle karar verilmesi eksik incelemeye davalı olmuştur.
 O halde İlk Derece Mahkemesince yapılması gereken; başka bir aktüerya bilirkişisinden, Yargıtay Hukuk Genel Kurulu'nun 1989/4-586 Esas- 1990/199 sayılı kararı ve olay tarihine göre uygulanması gereken Population Masculine Et – Feminine (PMF 1931) Tablosu esas alınarak desteğin ve hak sahiplerinin muhtemel yaşam süresinin belirlenmesi, desteğin muhtemel gelirinin her yıl için % 10 artırılıp % 10 iskonto edilmesi ile belirlenecek peşin değeri esas alınıp işleyecek dönem tazminat hesabı yapılması ilkelerini de gözeten, pasif devre zararının hesaplanırken asgari geçim indirimsiz asgari ücret üzerinden hesaplama yapılmak üzere ayrıntılı, gerekçeli, denetime elverişli bir rapor alınıp oluşacak sonuca göre ve usulü kazanılmış haklar gözetilerek sonucuna göre karar verilmesi olmalıdır ..." gerekçesi ile kararın kaldırılmasına karar verilmiştir. İlk Derece Mahkemesinin ilk kararına karşı davacılar vekilinin istinaf talep etmesi üzerine Dairemiz kaldırma kararında hükme esas alınan bilirkişi raporunu denetime elverişli olmadığı eksik inceleme olduğu belirtilip yeni bir bilirkişiden rapor alınması gerektiği açıklandığından istinaf kararından önceki ilk kararın davalı ...
 
@@ -34,6 +36,8 @@ A- Davalı İBB vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gere�
 
 ## İstanbul BAM 9. HD 2023/829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896773000)
+
 Bu durumda Mahkemece alınan kusur raporu ile kaza tespit tutanağının birbiriyle örtüştüğü ve olayın oluşuna uygun düştüğü nazara alındığında ATK'nın ön raporundaki eksikliklerin giderilmesine ve kusura yönelik istinaf itirazı yerinde görülmemiştir.Davalı idare ile dava dışı şirket arasında düzenlenen eser sözleşmesi ile işin yapımı dava dışı şirkete bırakılmış ve sözleşme kapsamında hasarın sorumluluğu yüklenicilerin üzerine bırakılmış ise de bu durum sözleşmenin tarafları arasında geçerli olup yapılan iş sırasında araç hasarından dolayı ödeme yapan üçüncü kişi olan davacıya karşı ileri sürülemeyeceğinden davalı idarenin KTK Yönetmeliği kapsamında gerekli önlemlerin alınıp alınmadığını denetleme yükümlülüğü bulunmakla meydana gelen hasardan davacıya karşı sorumlu olduğundan husumet yönünden yaptığı istinafı yerinde görülmemiştir.2918 sayılı Kanun’un 110. maddesinin gerekçesiyle AYM’nin 26/12/2013 tarihli ve 2013/68-165 E-K sayılı kararı, UYM’nin11/04/2016 tarihli ve 2016/163-210 E-K sayılı; 24/09/2018 tarihli ve 2018/530-467 E-K sayılı kararları ile Yargıtay 4.
 Hukuk Dairesi'nin 2020/2045 Esas 2020/1746 Karar sayılı kararları birlikte değerlendirildiğinde, 2918 sayılı Kanun'dan kaynaklanan tüm sorumluluk davalarının adli yargıda görülmesi gerekliliği ortaya çıkmış, bu kapsamda Dairemizin bu husustaki yerleşik görüşünden dönülmüştür. Bu doğrultuda davalı vekilinin yargı yoluna ilişkin istinaf başvurusunun yerinde olmadığı düşünülmektedir.HMK'nın 1.maddesine göre göreve ilişkin kurallar, kamu düzenindendir. HMK'nın 114/1-c bendi ile mahkemenin görevli olması dava şartı olarak kabul edilmiş olup 115/1. maddesine göre de mahkeme dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır.Dava tarihi itibarı ile yürürlükte bulunan 6102 sayılı TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın; bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.
 
@@ -42,6 +46,8 @@ Hukuk Dairesi'nin 2020/2045 Esas 2020/1746 Karar sayılı kararları birlikte de
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı Karayolları Genel Müdürlüğü vekilinin istinaf başvurusunun kısmen KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2023/767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889160600)
 
 Davalı ... BŞB vekili cevap dilekçesinde özetle; öncelikle husumet itirazlarının bulunduğunu, davalı ...'ın dava dışı olan ...
 
@@ -60,6 +66,8 @@ Maddesinden kaynaklandığını belirterek Adli yargının görev alanına girme
 
 ## İstanbul BAM 8. HD 2023/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888159300)
+
 Dava, trafik kazasından kaynaklanan hasar tazminatı, araçta meydana gelen değer kaybı bedeli ile ekspertiz ücreti istemine ilişkindir.
 
 …
@@ -70,6 +78,8 @@ Bu nedenle, davacı vekilinin istinaf talebinin kabulüne, kararın HMK'nın 353
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874786300)
 
 Davacı vekili, 23.05.2019 tarihli dilekçesi ile, müvekkilinin bu davada alınacak kalıcı iş göremezlik raporu sonrası şoförlük yapmasından dolayı iş bulamayacağı, işsiz kalacağı düşüncesi ile maddi tazminat taleplerinden ve kalıcı iş göremezlik raporu alınması talebinden vazgeçtiklerini beyan etmiştir.
 
@@ -108,6 +118,8 @@ Müstenif davalı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861526600)
+
 Anayasa Mahkemesi'nin 26.12.2013 tarih ve 2013/68 E. ve 2013/165 K. sayılı ilamına göre 2918 sayılı kanunda tanımlanan karayolu şeridi üzerindeki araç trafiğinden kaynaklanan sorumlulukların, özel hukuk alanına girdiği, KTK'nın 110. maddesinin karayollarında, can ve mal güvenliği yönünden trafik düzenininin sağlanarak trafik güvenliğini ilgilendiren tüm konularda alınacak önlemleri kapsadığı ve trafikle ilgili kuralları, şartları, hak ve yükümlülükleri, bunların uygulanmasını ve denetlenmesini, ilgili kuruluşları ve bunların görev, yetki ve sorumlulukları ile çalışma usullerini kapsadığını, dolayısıyla oluşan trafik kazası nedeniyle açılacak sorumluluk davalarında adli yargının görevli olacağını, müvekkili şirket sigortalısı ... San. ve Tic.
 A.Ş.'nin tacir olduğunu, davalılardan ... şirketinin de tacir olması göz önüne alındığında, müvekkili şirketin sigortalısına TTK madde 1472'ye göre halef olarak açacağı tacirler arasındaki davanın Asliye Ticaret Mahkemesi'nde görüleceği ve bu nedenle söz konusu davada Asliye Ticaret Mahkemeleri görevli olacağını, dava konusunun haksız fiile ilişkin olduğunu, haksız fiilden doğan davalarda adli yargının görevli olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, kasko sigorta sözleşmesinden kaynaklanan rücuan tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Yargı yolu kavramı, bir hukuk sisteminde, herhangi bir davanın, o hukuk sistemine dahil yargı kollarından hangisinde bakılacağını ifade eder. Uyuşmazlığın hangi yargı kolunda bakılacağı hususu, davanın genel koşullarından olup mahkemece resen dikkate alınması gereklidir. Anayasa'nın 125/1.maddesi ile idarenin her türlü eylem ve işlemlerine karşı yargı yolu açık olduğu;
 2577 sayılı İYUK 2-b bendinde, idari eylem ve işlemlerden dolayı kişisel hakları doğrudan ihlal edilenler tarafından, idari yargı yerinde tam yargı davası açabileceği hüküm altına alınmıştır.
@@ -137,6 +149,8 @@ Somut olayda, davacının haksız fiil iddiasına dayandığı, davalının kamu
 
 ## Ankara BAM 26. HD 2022/1674 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780716700)
+
 Davacı vekili dava dilekçesinde, davacının 14.11.2015 tarihinde Çubuk İlçesinde aracını kullanmakta iken ...
 
 …
@@ -156,6 +170,8 @@ Yine, 2918 sayılı Karayolları Trafik Kanunu’nun 106, 85/90, 110. maddeleri 
 Davacı vekili ile davalı ... Bakanlığı vekillerinin istinaf başvurularının Hukuk Muhakemeleri Kanunun 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 3. HD 2022/1217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803316400)
 
 Davacı vekili dava dilekçesinde, davacının sevk ve idaresindeki araç ile cadde üzerinde kurallara uygun bir şekilde seyir halindeyken davalı ... sevk ve idaresindeki aracın tali yoldan kontrolsüz şekilde çıkarak maddi hasarlı trafik kazasına sebebiyet verdiğini, kazanın meydana gelmesinde sürücü ...'ın asli ve %100 kusurlu olduğunu, ancak sigortalar arasında yapılan görüşmeler sonucunda taraflarına % 50 oranında kusur isnat edilmesinin haksız ve hukuka aykırı olduğunu, davacının aracının hasarı nedeniyle toplamda 23.366,39 TL tamirat bedeli ödediğini ifade ederek, fazlaya ilişkin dava ve talep hakları saklı kalmak kaydı ile; belirsiz alacak olarak bilirkişiler tarafından yapılacak tespitten sonra arttırılmak üzere şimdilik 100,00 TL araçtan mahrumiyetten kaynaklı ulaşım masraflarının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan ... ve Gebze Belediye Başkanlığından müştereken ve müteselsilen tahsiline, uzman bilirkişiler tarafından yapılacak tespitten sonra arttırılmak üzere şimdilik 100,00 TL bakiye değer kaybının kaza tarihinden itibaren yasal faizi ile birlikte, fazlaya ilişkin hakları saklı kalmak kaydı ile ödenen hasar bedelinin şimdilik 1.000,00
 TL'sinin dava tarihinden itibaren faizi ile birlikte müştereken ve müteselsilen davalılardan tahsilini talep etmiştir.
@@ -179,6 +195,8 @@ Ancak; davalı sigorta şirketi, ZMSS poliçesi gereği davacının aracında me
 
 ## İstanbul BAM 8. HD 2022/1101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/800173100)
+
 Dava; trafik kazası sonucunda, davacı aracında meydana gelen meydana gelen hasar nedeniyle oluşan maddi zararın, tazmini isteğine ilişkindir.
 
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle kaza anı görüntülerini içeren CD ile birlikte daha önce dosya kapsamında temin edilen ve davacı araç sürücüsünün de tali kusurlu sayılmasına işaret eden İTÜ Makine Fakültesi Öğretim Üyesi bilirkişi ... tarafından düzenlenen 19/04/2017 günlü kusur raporunun da irdelenmesi sonucunda; davalı belediyeye ait aracın kırmızı ışık ihlali yaparak kavşağa girmesi nedeniyle tam kusurlu sayılması gerekti yönünde görüş içeren veATK Trafik İhtisas Dairesince düzenlendiği anlaşılan 11/10/2018 günlü kusur raporundaki belirleme ve değerlendirmelerin dosya oluşa uygun denetlenebilir gerekçeler içermesi karşısında hükme esas alınmasında usul ve yasaya aykırı bir yön bulunmadığı gibi; KTK 85/son madde hükmü uyarınca araç işleteni konumunda bulunan davalı belediyenin, araç sürücüsünün kusurundan kendi kusuru gibi sorumlu olacağının açık olması ve yine KTK 106.
@@ -187,6 +205,8 @@ Madde hükmü uyarınca Devlet ve diğer kamu kuruluşlarına ait araçların i�
 HÜKÜM/ Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı İstanbul Büyükşehir Belediye Başkanlığı vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/1035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784503500)
 
 Davalı vekili cevap dilekçesinde özetle; işbu davanın haksız, yersiz ve mesnetsiz olup kabul etmediklerini, şöyle ki; idari eylem ve işlemlerden dolayı hakları muhtel olanlar tarafından açılacak tam yargı davalarının idari dava türü olduğunu, bu davanın idare mahkemesinde açılması gerektiğini, kabul anlamına gelmemek kaydıyla işbölümü itirazında da bulunduklarını, zira davanın asliye hukuk mahkemesinde görülmesi gerektiğini, kazada müvekkili teşebbüsün ve personelinin herhangi bir kusuru bulunmadığını, İzmir Liman sahasında araç sürücülerinin uyması gereken bir takım kurallar bulunduğunu, liman içinde muhtelif yerlere araç sürücülerinin görebileceği şekilde levhalar halinde asıldığını ve uyulması gereken kuralların sıralandığını, kazada hasarlanan aracın sürücüsünün bu kuralları hiçe sayarak ve sorumsuzca davranarak aracını kontrolsüz bir şekilde iş makinesinin geliş-gidiş güzergahı üzerine park ederek can ve mal güvenliğini tehlikeye attığını, İzmir Limanının kamuya açık bir yer olmayıp, özel izinle girilen, gerek liman içi trafiğin düzenlenmesi ve gerekse iş güvenliği açısından zorunlu olarak uyulması gereken kuralları olan bir işletme olduğunu, müvekkili teşekkülce davacıya
 gönderilen 15.05.2017 tarihli cevabi yazıda da kazanın araç sürücüsünün aracını gelişigüzel olarak liman araçlarının geliş-gidiş güzergahına park etmesinden meydana geldiği ve bu nedenle herhangi bir ödemenin yapılamayacağının bildirildiğini, kabul anlamına gelmemekle birlikte, talep edilen alacak bedelinin ve faiz talebinin de fahiş olduğunu, ayrıca, alacak likit olmadığından icra inkar tazminatı talebinin kanuna aykırı olduğunu beyanla, davanın reddini talep etmiştir.

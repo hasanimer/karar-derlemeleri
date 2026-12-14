@@ -68,6 +68,8 @@ Davalı ... vekili ve davalı ... Sigorta A.Ş. vekilinin istinaf başvuruların
 
 ## Sakarya BAM 3. HD 2026/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203470400)
+
 Davalı vekili cevap dilekçesinde; Davacının, dava açmadan önce başvuru şartlarını eksiksiz ve zamanında yerine getirdiğini ispatlaması gerektiğini, sürekli sakatlık tazminatına ilişkin sakatlık oranının belirlenmesinde kaza tarihi itibariyle yürürlükte olan yönetmeliğe göre hazırlanacak sağlık kurulu raporu dikkate alınması gerektiğini, trafik kazası ile maluliyet arasında illiyet bağının tespit edilmiş olması gerektiğini, dava dilekçesinde ileri sürülmüş maluliyet taleplerinin kabulünün mümkün olmadığını, maluliyet oranının tespitinin Adli Tıp Kurumu 3.
 
 …
@@ -81,6 +83,8 @@ Dava, trafik kazasında yaralanma nedeniyle maddi tazminat istemine ilişkindir.
 Her ne kadar mahkemece SGK'ya kaza nedeniyle davacıya iş göremezlik ödeneği bağlanıp bağlanmadığı, rücuya tabi ödeme yapılıp yapılmadığı sorulmuş ise de ;hükme esas alınan 07.05.2025 tarihli hesap raporunda bu yönde bilgi bulunamadığı belirtilmiştir. O halde mahkemece davaya konu trafik kazası sebebiyle davacıya ödeme yapılıp yapılmadığı, yapılan ödemenin miktarı ve niteliği (iş kazası sigorta kolundan olup olmadığı) ile ilk peşin sermaye değeri tutarının ne olduğu, rücuya tabi olup olmadığı hususlarının SGK’dan yeniden sorulması, dayanak ödeme belgelerinin temin edilmesi, rücuya tabi ödeme bulunması hâlinde ilk peşin sermaye değeri tutarlarının indirilmesiyle tazminatın hesaplanması için ek rapor alınması ve oluşacak sonucuna göre karar verilmesi gerekirken eksik incelemeyle karar verilmesi doğru değildir.
 
 ## Sakarya BAM 3. HD 2026/804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203469100)
 
 Davalı vekili cevap dilekçesinde; davanın zamanaşımı süresinde açılmadığını, davanın yetkisiz mahkemede açıldığını, KTK'nın 97 maddesi uyarınca şirkete hiçbir başvuru yapılmadığını, iş bu davanın belirsiz alacak davası olarak ikame edilemeyeceğini, HMK'nın 119 maddesi uyarınca dava dilekçesinde bulunması zorunlu unsurların eksik olduğunu, söz konusu poliçede teminat limitinin kişi başı 430.000,00 TL olduğunu, sigorta şirketinin sigortalı araç sürücüsünün kusuru oranında sorumlu olduğunu, davacının emniyet kemeri kullanıp kullanmadığının belirsiz olduğunu ve istiap haddinin aşılmış olduğunu, tazminat hesaplamasının aktüer sıfatına sahip bilirkişiler tarafından ZMMS genel şartlarına göre yapılması gerektiğini, hesaplamada 2918 sayılı Karayolları trafik kanunu uyarınca genel şartlar ile belirlenen TRH 2010 tablosunun dikkate alınması gerektiğini, davacının destekten yoksun kalma tazminatına hak kazanamayacağını, faizin hatalı talep edildiğini, müvekkili şirketin temerrüde düşmediğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -119,6 +123,8 @@ sürekli iş göremezlik nedeni ile oluşan maddi zararının 272.046,27 TL, bak
 gerektiğinin belirtildiği, mahkemece anılan delillerin değerlendirilmesiyle yazılı şekilde karar verildiği anlaşılmıştır.
 
 ## İstanbul BAM 9. HD 2026/740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202258000)
 
 Davacı vekili dava dilekçesinde özetle; davalıya ait ... plakalı aracın ZMMS poliçesi ile sigortalandığını, bu aracın 31/01/2019 tarihinde yaya ...'e çarpması neticesinde yayanın vefat ettiğini, kaza sonrasında davacı şirketin ... mirasçılarına sulh görüşmeleri neticesinde yapılan protokole istinaden 43.659 TL ödeme yaptığını, bu ödemenin rücuen tahsili için davaya konu ....İcra Müdürlüğünün ...esas sayılı dosyasında icra takibi başlattıklarını, kazadan sonra davalının aracının kullananın olay yerinden firar ettiğini ve rücu şartlarının oluştuğunu belirterek, itirazı iptali ile takibin devamına, davalı aleyhine %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.Davalı cevap dilekçesi sunmamıştır.
 
@@ -160,6 +166,8 @@ Tazminat hesabı yönünden yargı kurumları ile .. gibi diğer kurumlar arası
 Haksız eylem faili, ihtar ve ihbara gerek olmaksızın, zararın doğduğu anda, başka bir anlatımla haksız eylem tarihinden itibaren zararın tamamı için temerrüte düşmüş sayılır. Dolayısıyla, zarar gören, gerek kısmi davaya, gerekse sonradan açtığı ek davaya veya ıslaha konu ettiği kısma ilişkin olarak haksız eylem tarihinden itibaren temerrüt faizi isteme hakkına sahiptir. Ancak, trafik kazaları esas itibariyle haksız eylem sayılan hallerden olmakla birlikte trafik sigortasını yapan sigortacı bakımından temerrütün bu tarihte oluştuğunun kabulü mümkün değildir. 2918 sayılı KTK'nın 99/I. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın B.2.b. maddesi uyarınca, rizikonun bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş günü içinde sigortanın tazminatı ödeme yükümlülüğü bulunmakta, bu sürenin sonunda ödememe halinde temerrüt gerçekleşmektedir.
 
 ## İstanbul BAM 9. HD 2026/698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203931100)
 
 Kazaya ilişkin sonradan tutulan trafik kazası tespit tutanağında davacının kask takmadığına ilişkin bir belirleme bulunmadığı gibi aksinin davalı tarafça da ispat edileme -miş olması nedeniyle müterafik kusura; Kazaya karışan araç sürücüsü ve plakası tespit edilememiş olup davacı vekili, ... başvurusu -nu yaptıktan sonra verilen olumsuz yanıt üzerine dava açtığına göre KTK'nın 97.madddesindeki başvuru koşulu yerine getirildiğinin kabulü ile başvuru tarihinden itibaren 8 gün sonrasının faiz başlangıç tarihi olarak kabul edilmesinde usul ve yasaya bir aykırılık bulunmadığından faiz başlangıç tarihine; Davacı kaza tarihinde henüz 17 yaşında olup gelir getirici bir işte çalıştığının ispat edemediğinden geçici iş göremezlik tazminatı talebinin reddine; dava dilekçesinde açıkça efor kaybı talebi bulunmadığı sürekli iş göremezlik tazminatı talep edildiği anlaşıldığından efor kaybı hesap edilmemiş olmasına ilişkin istinaf başvuruları yerinde görülme -miştir.
 İlk Derece Mahkemesince hükme esa s alınan aktüerya bilirkişi raporunun davacının belirlenen %2 maluliyet oranı, kaza tarihindeki yaşı, geliri esas alınarak, geliri asgari ücret üzerinden kabul edilerek TRH 2010 Yaşam Tablosuna göre kaza tarihindeki yaşı belirlenerek ve prograsif rant tekniği uygulanarak, rapor tarihindeki yaşına göre bakiye ömrü esas alınarak rapor tarihine kadar işlemiş dönem, rapor tarihinden kalan bakiye ömür tarihine kadarda işleyecek dönem kabulü ile kimliği tespit edilmeyen araç sürücünün %50 kusur orana göre sürekli iş göremezlik tazminatı belirlendiği anlaşıldığına göre usul, yasa, Yargıtay içtihatları ile belirlenmiş hesaplama yöntemine göre tazminat hesabı içeren aktüerya raporunun hükme esas alınmasında bir isabetsizlik bulunmamaktadır.

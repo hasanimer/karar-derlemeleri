@@ -81,6 +81,8 @@ Kara Araçları Kasko Sigortası Genel Şartlarının B.3.3.2.3 maddesine göre 
 
 ## İstanbul BAM 9. HD 2026/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197237300)
+
 30/03/2015 tarihli trafik kazasında plakası tespit edilemeyen aracın sürücüsünün %100 oranında asli ve tam kusurlu olduğu, davalı şirkete sigortalı ... plakalı aracın sürücüsü ... ve davacı şirkete sigortalı ... plakalı aracın sürücüsü ...'nun kusursuz oldukları, ayrıca dava dışı ... plakalı aracın sürücüsü ...'nın kusursuz olduğu belirtilmiştir.Taraf vekillerinin bilirkişi raporuna itiraz etmeleri ve dosyaya kazaya ilişkin renkli fotoğrafların sunulması üzerine aynı bilirkişiden alınan 15/02/2021 tarihli ek raporda; 30/03/2015 tarihli trafik kazasında, davalı şirkete sigortalı ... plakalı aracın sürücüsü ...'ın % 100 oranında kusurlu olduğu, davacı şirkete sigortalı ... plakalı aracın sürücü ...'nun kusursuz olduğu, dava dışı .....plakalı aracın sürücüsü ...'nın kusursuz olduğu bildirilmiştir.Mahkemece aynı bilirkişiden alınan kusura ilişkin kök ve ek rapordaki çelişkiler giderilmeksizin ek raporun hükme esas alınarak karar verilmesi doğru olmamıştır. Davalı vekilinin bu hususa ilişkin istinaf talebi yerindedir.... icra inkar tazminatı talebinin reddine karar verilmesi gerekirken kabulüne karar verilmiş olması doğru olmamıştır.
 Davacı tarafından yansıtma fatura düzenlenerek KDV dahil ödeme yapıldığı anlaşıldığından zarar hesabına KDV dahil edilmemiş olması; Davacı ile dava dışı sigortalı arasında düzenlenen Genişletilmiş Kasko Sigorta Poliçesinde bulunan Kıymet Kazanma Klozu ile "Genel şartların B.3.3.1.3 maddesi hilafına kısmi hasar halinde kıymet kazanma tenzili uygulanmayacaktır." düzenlemesi kabul edildiğinden tazminattan kıymet kazanma indirimi yapılması da doğru olmamıştır." gerekçesiyle kararın kaldırılmasına karar verilmiştir.
 
@@ -92,6 +94,8 @@ Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delill
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2026/132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191846100)
 
 Davacı vekili dava dilekçesinde; davacıya ait ... plaka sayılı araç ile davalıya sigortalı ... plaka sayılı araçların 19/08/2023 tarihinde neden oldukları trafik kazası sonucu davacı aracının hasara uğradığını belirterek, davacıya ait araçta meydana gelen 100,00 TL hasar bedeli, 100,00 TL değer kaybı ile 100,00 TL araç mahrumiyet bedelinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -106,6 +110,8 @@ Mahkemece yapılan yargılama sonunda; hasara neden olan ... plaka sayılı arac
 Haksız fiil neticesinde maddi zarar meydana gelmiş ise, zarar gören gerçek zararını talep edebilir. Trafik kazasından kaynaklı olarak araçta meydana gelen zararlarda, oluşan hasarın onarılarak giderilmesi halinde, davacının talep edebileceği miktar, kaza tarihi itibariyle piyasa koşullarında onarım bedeli ile sınırlıdır. Bu ilke uyarınca dava konusu aracın kaza tarihindeki değişmesi gereken parçalarının parça ve işçilik bedeli ile değişmesi gerekmeyen parçalar açısından onarım bedelleri değerlendirilip, bu şekilde kaza tarihi itibariyle onarım bedeli tespit edilerek, tespit edilen onarım bedelinden aracın yaşı, yılı, kullanım şekli dikkate alınarak değişen parçalar nedeniyle kıymet kazanma tenzili, hurda ve amortisman uygulanıp uygulanmayacağı hususlarının titizlikle ve denetime elverişli şekilde alınacak rapora göre tespit edilmesi gerekir.
 
 ## İstanbul BAM 14. HD 2025/1843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184649600)
 
 Davacı vekili, dava dilekçesinde özetle; davacı sahibi olduğu, ticari veya mesleki amaçla kullanılmadığını ve tüketim amacıyla alındığını iddia ettiği ...plakalı dizel aracına, davalılardan ... Ürünleri A.Ş.'nin işlettiği akaryakıt istasyonunda benzin konulduğunu ve bu sebeple aracın hasar gördüğünü; bayilik sözleşmesi uyarınca her iki davalının da sorumlu olduğunu; TKHK hükümlerinin uygulama alanı bulacağını; davacının markaya duyduğu güvenle bu istasyonu tercih ettiğini; davalılardan ...'in TKHK m. 4 hükmünce sorumlu olduğunu; Yargıtay kararları gereğince ...
 
@@ -133,6 +139,8 @@ Makina Kırılması Sigortası Genel Şartlarının, Tazminatın Hesabı başlı
 
 ## Diyarbakır BAM 4. HD 2025/728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141232800)
+
 Davacı vekili dava dilekçesinde özetle;
 "Müvekkiline ait .... plakalı araç ile davalı sigorta şirketine .... poliçe numarası ile trafik sigortalı..... plakalı kamyon arasında ..... tarihinde ..... yolu arasında yaralanmalı ve maddi hasarlı trafik kazası gerçekleştiğini, taraflar arasında düzenlenen maddi hasarlı kaza sonrası tutulan kaza tespit tutanağından anlaşılacağı üzere davalı şirket tarafından trafik sigortalı ..... plakalı araç sürücüsünün tamamen kusurlu olduğunu, kaza sonrası onarıma giren araçta birçok parçanın değişimi gerektiğini, parça değişimi ve onarım giderleri sigorta şirketince karşılanmışsa da orijinal parça yerine eşdeğer veya ikinci el değişen parçalar takılmış olduğunu, bu sebeple müvekkiline ait aracın onarımı ile değişen parçalar hasar fark bedeli oluşturduğunu,kaza sonrası müvekkiline ait araçta ağır hasar meydana geldiğini, kaza sonrası müvekkiline ait aracın değer kaybına uğradığını,davalı sigorta şirketinin taleplerine karşılık 5.000 TL ödeme yaptığını ancak ödenen bu tutarın yetersiz olduğunu, bakiye alacak için davalı sigorta şirketine tekrar başvuru yapılmışsa da taleplerine ilişkin herhangi bir cevap verilmediğini,davanın belirsiz alacak davası olarak kabulüyle, fazlaya ilişkin talep ve
 dava hakları saklı kalmak kaydıyla,müvekkiline ait .......plakalı araçta meydana gelen değer kaybı için 100 TL ve hasar fark bedeli için 100 TL'nin tahsiline karar verilmesini talep etmiştir.
@@ -154,6 +162,8 @@ Davacı vekilinin ve davalı vekilinin istinaf başvurusunun açıklanan nedenle
 
 ## Ankara BAM 26. HD 2025/612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147178900)
+
 Davacılar vekili, 14.05.2009 tarihinde davalı sürücü ... idaresindeki ... plakalı araç ile davacıların murisi ...'nın idaresindeki ... plakalı aracın karıştığı kazada ...'nın hayatını kaybettiğini, müteveffanın eşi olan ... ile çocukları olan diğer davacıların destekten yoksun kaldıklarını, dava konusu kazaya ilişkin Ankara 4.
 
 …
@@ -173,6 +183,8 @@ Trafik kazası nedeniyle meydana gelen zararlardan, zarara sebebiyet veren sür�
 
 ## Samsun BAM 3. HD 2024/1603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066522800)
+
 Davalı vekili cevap dilekçesinde özetle: davaya konu kazada davacının asli kusurlu olduğunu, davacıya ait aracın kasko sigortasının bulunduğunu ve kasko sigortacısından hasar onarım bedeli ödemesi yapılıp yapılmadığının sorulması gerektiğini, bu sebeple husumet itirazının bulunduğunu, davacı tarafından tespit edilen araç rayiç değerinin fazla olduğunu, hurda bedelinin düşük gösterildiğini, aracın pert olup olmadığının bilirkişi tarafından tespit edilmesi gerektiğini belirterek davanın reddini talep ettiği anlaşılmıştır.
 
 …
@@ -180,6 +192,8 @@ Davalı vekili cevap dilekçesinde özetle: davaya konu kazada davacının asli 
 Yargıtay 17. Hukuk Dairesinin 24/10/2018 tarih, .... esas .... Karar sayılı ilamında da belirtildiği üzere; Davalı taraf, davaya konu trafik kazası sonucu, davacı aracında meydana gelen gerçek zarardan sorumludur. Davacı, zarar gören konumunda olup, aracında oluşan gerçek zararın tazmini gerekir. Aracının eşdeğer parçalarla onarımını kabul etmesi kendisinden beklenemez. Orjinal parçalar kullanılarak aracın tamir bedeli belirlendikten sonra aracın modeli, onarım işlemi kullanılan parçaların sayısı ve özelliğine göre araçta meydana gelen kıymet kazanma tenzilinin, onarım giderinden mahsubu ile gerçek zararın tesbit edilmesi gerekir. Onarım masrafları, taşıtın rizikonun gerçekleştiği tarihteki değerini aşar yada taşıt onarım kabul etmez ise taşıt tam hasara uğramış sayılır. Bu durumda aracın, olay tarihindeki 2.el piyasa rayiç değeri ile olay tarihindeki sovtaj değeri arasındaki fark davacının gerçek zararıdır.
 
 ## Sakarya BAM 3. HD 2023/1214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935312400)
 
 Davalı vekili cevap dilekçesinde; davalı şirket merkezinin yargı çevresinde yer alan İstanbul Anadolu Mahkemeleri yetkili olduğundan yetki itirazında bulunduklarını, davanın sigortalı ...'e ihbarını talep ettiklerini, dosyada öncelikle kusur tespiti yapılması gerektiğini, davalının sigortalı araç sürücüsünün kusuru oranında sorumlu olduğunu, sigortalı araç sürücüsünün kusuru bulunmaması halinde davanın reddine karar verilmesi gerektiğini, davalı şirketin açılan dava sebebiyle sorumluluğuna karar verilmesi halinde İstiap Haddi aşılması sebebiyle taraflarından mahkeme ilamına göre Sigortalıya rücu edileceğini, sigortalının araç sürücüsünün davacı tarafa çarpmadığını, davacı tarafın olay günü motosikleti alarak sigortalı araç sürücüsünün ve arkadaşlarından hızla kaçmak istediğini, sigortalı araç sürücüsünün kendisini takip etmesi sebebiyle de paniklemesi sonucu trafik kazasına sebep olduğunu, meydana gelen trafik kazasında sigortalı aracın sürücüsünün kusurunun bulunmadığını, davacının meydana gelen trafik kazasında kask takmaması sebebiyle müterafik kusurunun bulunduğunu, tedavi, iyileşme, bakıcı gideri ve geçici iş göremezlik benzeri masraflar bakımından davalı şirketin herhangi bir
 sorumluluğunun bulunmadığını, davayı kabul anlamına gelmemek üzere davalı şirketin yalnızca dava tarihinden itibaren yasal faizden sorumlu olabileceğini, tüm bu nedenlerle davanın öncelikle yetki yönünden, aksi taktirde esastan reddine karar verilmesini, mahkeme aksi kanaatte ise, kusur oranlarının tespit edilebilmesi için kusur raporu, illiyet bağını ve maluliyet oranını tespit eden maluliyet raporu, tazminat hesaplaması için aktüerya raporu alınmasını ve müterafik kusur indirimi yapılmasını talep etmiştir.

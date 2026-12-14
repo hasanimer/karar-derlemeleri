@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/1556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177928300)
+
 Dava, ölümlü ve yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -38,6 +40,8 @@ Sigorta A.Ş' den sadace manevi tazminat talep edildiği halde kurulan hükümde
 A- Davalılar ... Sigorta A.Ş. vekili ve... vekilinin istinaf başvurusunun reddine; Davacılar vekili ve davalılardan ... ... Sigorta A.Ş. vekilinin vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2025/760 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152546400)
 
 Davacı vekili, 27.12.2021 tarihinde, davalı ...’in işleteni, davalı ... şirketinin zorunlu mali sorumluluk sigortacısı olduğu, davalı ... idaresindeki ... plakalı aracın, davacı ... idaresindeki, davacı ...’ye ait ... plakalı araçla çarpışması sonucu meydana gelen trafik kazasında davacıya ait araçta hasar oluştuğunu, davacı sürücü ...'nin yaralandığını, karşı aracın kazadan sonra olay yerinden uzaklaştığını, kazaya ilişkin Ankara Batı Cumhuriyet Başsavcılığı tarafından yapılan soruşturmada karşı aracın tespit edilebildiğini, kazanın oluşumunda davalı araç sürücüsünün asli kusurlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00TL hasar bedeli, 1.000,00-TL mahrumiyet bedeli, 10.000,00TL değer kaybının tüm davalılardan, kazada yaralanan davacıların uğradığı manevi acıların tazmini için 50.000,00-TL manevi tazminatın davalı araç sürücüsü ve işleteninden kaza tarihinden itibaren işleyecek ticari faizi ile birlikte tahsiline karar verilmesini talep etmiş, yargılama sırasında hasar bedeli talebini 37.385,87 TL'ye, araç mahrumiyet bedeli talebini 2.264,00 TL'ye arttırmıştır.
 
@@ -75,6 +79,8 @@ H.D ESAS NO : 2016/4790 KARAR NO : 2016/7260), bilirkişi raporunun yargıtay ka
 
 ## İstanbul BAM 9. HD 2024/1757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083115900)
+
 Dava, yaralamalı ve maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -96,6 +102,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta A.Ş.
 …
 
 ## Ankara BAM 26. HD 2024/1108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074982700)
 
 Davacı vekili, 31.01.2021 tarihinde davalı ...’ın işleteni olduğu ... plakalı araç ile davacıya ait ... plakalı aracın çarpıştığını, kazanın meydana gelmesinde davalıya ait araç sürücüsünün tam kusurlu olduğunu, davacının aracında oluşan hasar bedelinin davalı sigorta şirketi tarafından eksik karşılandığını, sigorta eksperi tarafından tanzim edilen raporda hasar bedelinin 33.195,53 TL olarak tespit edildiğini, kaza nedeniyle araçta değer kaybı oluştuğunu, onarım sürecinde davacının aracını kullanamadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL hasar bedeli, 50,00 TL ekspertiz ücreti 50,00 TL değer kaybı ücreti olmak üzere şimdilik 200,00 TL'nin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, şimdilik 50,00 TL araç mahrumiyet bedelinin davalı işletenden tahsiline karar verilmesini talep etmiş, 28.03.2022 tarihli ıslah dilekçesi ile hasar bedeli talebini 20.595,53 TL, 50,00 TL ekspertiz ücreti talebini 450,00 TL, 50,00 TL araç mahrumiyet bedeli talebini 5.950,00 TL olarak artırmıştır.
 
@@ -126,6 +134,8 @@ Davalı sigorta şirketi vekilinin istinaf başvurusun KABULÜ İLE; ilk derece 
 
 ## İstanbul BAM 12. HD 2024/1082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048577700)
+
 Dava, kasko sigorta poliçesinden kaynaklanan hasar bedelinin tahsili istemine ilişkindir.
 
 …
@@ -139,6 +149,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun
 
 ## Ankara BAM 21. HD 2023/1283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947080300)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin Ankara ili, Gölbaşı ilçesinde otopark işletmecilği yapmakta olduğunu, dava konusu olayla ilgili olarak davacının Gölbaşı Sulh hukuk mahkemesinin 2016/87 D.iş sayılı dosyası ile tespitinin mevcut olduğunu, bu tespitte bilirkişinin aracın çekiciye yüklenmeden önce kutup başlarının sökülmesi gerektiğini belirttiğini, aracın otoparka girdikten 1 veya 2 dakika içersinde hızla alevlenmeye başladığını, yani otoparka girmeden önce yolda şase durumunda olduğunu, Müvekkilinin sanayici ,tamirci, usta olmadığını, Sadece oraya gelen araçların dışardan gelecek zararlardan korumakta olduğunu, aracın kazalı hatta pert halde müvekkilinin otoparkına geldiğini, bilirkişinin 20.000TL değeri aracın sağlam haldeki emsallerinin değerini olarak belirlediğini, Pert haldeki değerini belirlemediğini belirterek, davanın reddine, mahkeme masrafları ve ücreti vekaletin davacı uhtesine bırakılmasına karar verilmesini savunmuştur.
 
 …
@@ -151,6 +163,8 @@ Yargılama sırasında kusur ve hasar uzmanı makina mühendisi bilirkişi taraf
 olan 600.00 TL'nın uygun olduğu dava konusu araçta 20.400.00 TL hasar ve zarar olduğu,dava konusu araç ön kısmından darbe alarak hasarlandığı,ön kısmından alınan darbe sonucu hasarlanabilecek parçalar, ön tampon ve bağlantıları, ön farlar, ön panjur, sağ ve sol çamurluklar ve davlumbazları,soğutma radyatörü, radyatör bağlantıları ana parçalar olmak üzere ilave parçalarla birlikte ortalama 6.000.00 TL hasar olacağı,aracın modeli, hasarlanan parçalar ve piyasa rayiç değeri birlikte değerlendirildiğinde, araçta 1.200.00 TL değer kaybı meydana geleceği,bu miktarın aracın hasar ve zarar durumundan düşülerek, 20.400.00 — 7.200.00 - 13,200.00 TL gerçek hasar olduğu,davacı olayda %50 kusurlu bulunduğundan, kusur oranına göre 6.600.00 TL alacağı olduğu belirtilmiştir.
 
 ## İzmir BAM 20. HD 2022/1451 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810548900)
 
 Davacı vekili dava dilekçesinde özetle; davacının maliki ve sürücüsü olduğu ... Almanya plakalı araç ile davalı şirkete ZMM sigorta poliçesi ile sigortalı, sürücü ... yönetimindeki ... plakalı aracın 25.12.2017 günü Mehmet Akif Ersoy Caddesi ile Taşdelen Caddesi kesişimi dört yönlü kontrolsüz kavşakta çarpıştıklarını, olayda sigortalı araç sürücüsünün tam ve asli kusurlu olduğunu, müvekkiline ait aracın hasarının ... Şti. nin düzenlemiş olduğu 16.01.2018 tarihli fatura ile KDV dahil toplam 5.500,19 TL olarak belirlendiğini ve bedelin ödendiğini, davalı tarafın ZMMS sıfatıyla zararı ödemek zorunda olmasına rağmen ödemeyi yapmadığını ileri sürerek, fazlaya ilişkin hakları saklı tutarak 5.500,19 TL tazminatın, davalı ... şirketin temerrüde 08.02.2018 tarihinden itibaren işleyecek yasal faiziyle davalılardan tahsilini talep ve dava etmiştir.
 
@@ -171,6 +185,8 @@ Davalı taraf, davaya konu kaza nedeniyle araçta meydana gelen gerçek zarardan
 Davacı vekilinin İzmir 3. Asliye Ticaret Mahkemesi'nin 2018/275 Esas - 2019/873 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804821600)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, dava konusu uyuşmazlık yönünden idari yargının görevli olduğunu, kazanın meydana gelmesinde müvekkili kuruma yüklenebilecek bir sorumluluğun olmadığını, kazaya sebebiyet veren rögar kapağının müvekkili kuruma ait olup olmadığının da belli olmadığını ve davanın reddini istemiştir.
 

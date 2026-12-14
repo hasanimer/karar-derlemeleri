@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2010/4080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/502816500)
+
 Davacılar vekili, davalı taraflara ait araç sürücülerinin kusurlu hareketi ile meydana gelen kazada davacı ...’in yaralandığını ve kullandığı aracında hasar gördüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı ... için 10.000 TL manevi ve 300 TL maddi (iş gücü) tazminat ile araç sahibi davacı ... için aracın hurdaya ayrılması nedeniyle 5.000 TL ve ticari taksinin çalışmadığı günlerin karşılığı olarak 300 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen (davalı ... şirketleri sadece poliçe limiti ve sorumluluk sınırında) tahsiline karar verilmesini talep etmiştir. Davacılar vekili ıslah ile maddi tazminat talebi miktarı toplamını bilirkişi raporu doğrultusunda davacı ... için 300 TL olan iş gücü zararını 1.200 TL ye, davacı ... için 5.000 TL olan araç hasarını 13.500 TL ye yükseltmiştir.
 
 Davalılar vekilleri, davanın reddini savunmuştur.
@@ -42,6 +44,8 @@ Kaza 5.9.2007 tarihinde meydana gelmiş olup, davacılar pert olan ticari taksil
 SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... vekilinin tüm, davacılar vekilinin ise sair temyiz itirazlarının reddine, 2,3 ve 4 numaralı bentte açıklanan nedenlerle davacılar vekilinin, 5 numaralı bentte açıklanan nedenle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve aşağıda dökümü yazılı 970 …
 
 ## Yargıtay 17. HD 2006/8723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873426600)
 
 Davacı vekili, davalılardan İstanbul Büyükşehir Belediye Başkanlığına ait ... plakalı çöp kamyonu sürücüsü müvekkiline ait ... plakalı aracına çaptığını belirterek 15.000.00 YTL'sı hasar bedeli ile 21.000.00 YTL'sı kazanç kaybı olmak üzere toplam 36.000.00 YTL'sı tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini istemiş, 24.6.2003 tarihli ıslah dilekçesi ile kazanç kaybının kaza tarihinden itibaren işleyecek yasal faiziyle birlikte ve dava sonuçlanıncaya kadar her gün için 70.00 YTL'sı olarak hesaplanarak tahsiline karar verilmesini talep etmiştir.
 

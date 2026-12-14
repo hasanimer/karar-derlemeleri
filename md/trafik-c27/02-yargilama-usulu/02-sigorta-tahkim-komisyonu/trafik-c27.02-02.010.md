@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2021/1687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667887700)
+
 Davacı vekili, 18/06/2018 tarihinde gerçekleşen trafik kazasında davacının yaralandığını belirterek, fazlaya ilişkin hakkı saklı kalmak kaydıyla 50.000 TL sürekli iş gücü kaybı tazminatının ve 100 TL rapor ücretinin davalıdan tahsilini talep etmiştir.
 
 Davalı vekili davanın reddini savunmuştur.
@@ -38,6 +40,8 @@ Somut olayda da; Dosya kapsamında iki adet maluliyet raporu bulunmaktadır. Bir
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile itiraz hakem heyeti kararının BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 25.05.2021 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. HD 2021/1680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680760000)
 
 Davacı vekili, 13/08/2014 tarihinde gerçekleşen trafik kazasında davacının yaralandığını belirterek, fazlaya ilişkin hakkı saklı kalmak kaydıyla 21.121,00 TL maddi tazminatın tahsilini talep etmiş, talebini 268.000,00 TL’ye yükseltmiştir.
 
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 17. HD 2020/7943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621899300)
+
 Davacılar vekili, davalı ... şirketinin trafik sigortacısı olduğu aracın tek taraflı trafik kazası yapması neticesinde araçta yolcu olarak bulunan davacıların desteğinin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla davacılar için ayrı ayrı 5.050,00 TL destekten yoksun kalma tazminatının temerüt tarihinden itibaren temerrüt faizi ile davalıdan tahsilini talep etmiş, ıslah dilekçesiyle talebini davacı ... için 43.233,00 TL, davacı Nazire için 49.820,00 TL'ye yükseltmiştir.
 
 Davalı vekili davanın reddini savunmuştur.
@@ -66,6 +72,8 @@ Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde, dayanılan delil
 
 ## Yargıtay 17. HD 2019/9091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574969300)
+
 Davacı vekili, başvuru dilekçesi ile temerrüt tarihinden itibaren faiz talep etmiştir.
 
 2918 sayılı KTK.nun 98/1, 99/1. maddeleri ile Zorunlu Mali Sorumluluk Sigorta Poliçesi Genel Şartları\`nın B.2. maddesi uyarınca rizikonun, bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş günü içinde sigortanın tazminatı ödeme yükümlülüğü bulunmakta, bu sürenin sonunda ödememe halinde temerrüt gerçekleşmektedir. Somut uyuşmazlıkta,davacı tarafından davalı ... şirketine 09.04.2014 tarihinde başvurulduğu anlaşıldığından, davalı ... aleyhine temerrüd tarihi olan 22/04/2014 itibaren faize hükmedilmesi gerekirken, Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; 30.06.2016 tarihinden itibaren faiz işletilmesine karar verilmesi doğru görülmeyip kararın bozulması gerekmekte ise de, bu husus yeniden yargılamayı gerektirmediğinden kararın düzelterek onanmasına karar vermek gerekmiştir.
@@ -75,6 +83,8 @@ Davacı vekili, başvuru dilekçesi ile temerrüt tarihinden itibaren faiz talep
 “22/04/2014 temerrüt tarihinden” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 17. HD 2019/3846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514765900)
 
 Davacı vekili, dava dışı LPG tankeri sürücüsünün kaza yaptığını ve LPG tankerinin alev alıp patlaması sonucu, davalının trafik sigortacısı olduğu arkadan gelen otobüsün bu patlama sonucu hasar gördüğünü ve araç içinde yolcu olarak bulunan davacının eşi ....'in öldüğünü, davacının ölenin desteğinden yoksun kaldığını, davalıya yapılan başvurunun sigortalı araç sürücüsünün olayda kusurunun bulunmadığı gerekçesiyle reddedildiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 134.000,00 TL. maddi tazminatın 06.02.2015 tarihinden işleyecek faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -97,6 +107,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2018/11360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465029500)
+
 Somut olayda davacı ...’ın maliki ve davalının zorunlu trafik sigortacısı olduğu aracı kullanan muris 6.11.2013 tarihinde gerçekleşen tek taraflı trafik kazası sonucu vefat etmiş, işleten- sigortalı davacı eş ... kendisi için kendi zorunlu trafik ... şirketinden destekten yoksun kalma tazminatı talep etmiş, hakem heyetince davacı eş ...’ın talebinin kabulüne karar verilmiş, ... Tahkim Komisyonu İtiraz Hakem Heyeti’nce karşı taraf (davalı) vekilinin itirazının reddine karar verilmiştir. ... ki yukarıdaki açıklamalar ışığında zorunlu trafik sigortasının amacı, trafik kazaları sonucu 3. kişilere verilecek zararların güvence altına alınmasıdır. 2918 sayılı Karayolları Trafik Kanunu 92. maddesi ve Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının A.3.b maddesinde "işleten tarafından ileri sürülecek tazminat talepleri"nin teminat kapsamı dışında kalacağı hüküm altına alınmıştır. Buna göre işleten davacı ...’ın, işleten olarak kendi sorumluluğunu üstlenen davalı zorunlu trafik sigortacısından tazminat talebinde bulunması mümkün değildir.
 Zira zorunlu trafik sigortacısı, işletenin üçüncü kişilere verdiği zararları teminat altına aldığından ve olayda davacı işleten ... davalı ... şirketi karşısında zarar gören üçüncü kişi konumunda bulunmadığından, davacı işleten ...’ın talep ettiği destekten yoksun kalma tazminatının reddi yerine kabulüne karar verilmesi ve itiraz üzerine ... Tahkim Komisyonu İtiraz Hakem Heyeti’nce itirazın reddine karar verilmesi doğru görülmemiştir.
 
@@ -105,6 +117,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle karşı taraf (davalı)
 …
 
 ## Yargıtay 17. HD 2018/4769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430996900)
 
 Davalıya zorunlu trafik sigortalı araç muris adına kayıtlı kamyonettir. ... Tahkim Komisyonu İtiraz Hakem Heyeti’nce sicil kaydına göre aracın ticari olduğundan bahsedilerek avans faizine hükmedilmiş ise de, dosya içerisinde aracın kullanım amacını gösteren ruhsatın ilgili sayfası eksik olduğundan, kamyonetin ruhsatının tamamı dosya içerisine kazandırılarak, kamyonetin kullanım amacı hususi ise temerrüt faizi olarak yasal faize, ticari ise avans faizine hükmedilmesi gerektiğinden, bu nedenle de ... Tahkim Komisyonu İtiraz Hakem Heyeti kararının bozulmasına karar vermek gerekmiştir.
 
@@ -197,6 +211,8 @@ Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkeme
 
 ## Adana BAM 3. HD 2026/1089 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201334200)
+
 Davalı vekilinin süresinden sonra vermiş olduğu cevap dilekçesinde özetle; Davanın reddine, müterafik kusur ve hatır taşıması durumlarının araştırılmasına, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -210,6 +226,8 @@ Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalan davacıların ma
 Davalı tarafça dosyaya sunulan müteveffanın eşi ve çocukları tarafından maddi tazminat talebiyle başvurulan Sigorta Tahkim Komisyonu'nun 2023/210295 Esas sayılı dosyasında alınan 14/11/2023 tarihli kusur raporunda; kazanın oluşumunda ... plakalı araç sürücüsü ...'ın 2918 sayılı KTK'nun 52/1-A, 46 ve 84/G maddeleri ile KTKY'nin 94/a maddesindeki kuralları ihlal ettiğinden ASLİ ve TAM kusurlu olduğu, ... plakalı araç sürücüsü ...'ın kural ihlalinin bulunmadığı belirtilmiştir.
 
 ## İstanbul BAM 9. HD 2026/887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203933100)
 
 Davacı vekili dava dilekçesinde özetle;14/03/2020 tarihinde müvekkile ait ... plakalı araç ile davalı sigortalı şirket ile sigortalanmış ... plakalı araç arasında maddi hasarlı trafik kazası meydana geldiğini, davalı sigorta şirketine yapılan başvuruya rağmen hasar bedelinin ödenmediğini, müvekkilinin alacağını ancak 30/05/2022 tarihinde icra kanalı ile tahsil edebiliğini, tahsil edilen faizin müvekkilinin zararını karşılamadığını, ülkedeki enflasyon ve alım gücünün düşmesi durumu göz önüne alınarak müvekkil yararına munzam zararı doğduğunu ileri sürerek, belirsiz olan munzam zararının şimdilik 500,00-TL'sinin davalıdan avans faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -231,6 +249,8 @@ sayılı Resmi Gazetede yayınlanan Trafik Sigortası Genel Şartları A.6/k ben
 Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2026/692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195979900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, Davacının talep edebileceği sürekli iş göremezlik zararının bulunmadığı ve geçici iş göremezlik zararınına ilişkin olarak Sigorta Tahkim Komisyonunun ... tarihli ... karar sayılı tahkim dosyasına istinaden halihazırda tarafına ödeme yapılmış olduğundan davanın reddine karar verilmiştir.
 

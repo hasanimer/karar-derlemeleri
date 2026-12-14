@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/1521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177378700)
+
 Sigortaya başvurulmadan dava açılması veya icra takibi başlatılması halinde ise bu tarihlerde temerrüt gerçekleşir. Araç işletenleri ve haksız fiil failleri yönünden ise, zarar görenin tazminat hakkının, haksız fiil tarihinde muaccel hale geldiğinin kabulü gerekmektedir.Somut olayda, davacı vekili, dava dilekçesi ile, değer kaybı zararına kaza tarihinden itibaren faiz işletilmesi talep edilmiş, ilk derece mahkemesince sigorta şirketleri yönünden dava açılmadan evvel başvuruda bulunulmamış olması nedeniyle dava tarihinden itibaren faiz işletilmesine karar verilmiş ise de, davacı vekili ve davalı ... Sigorta şirketi vekili tarafından kabul edildiği üzere, dava tarihinden evvel 24.02.2016 tarihinde 2.928,93-TL değer kaybı ödemesinde bulunulduğu, davalı ...şirketine ise dava tarihinden evvel başvuruda bulunulmadığı, bu hali ile davalı ... Sigorta şirketi yönünden, kısmi ödeme tarihi olan 24.02.2016 tarihi itibariyle temerrüdün oluştuğu ve bu tarih itibariyle faizden sorumlu tutulması gerektiği göz ardı edilerek davalı ...
 Sigorta şirketi yönünden dava tarihinden itibaren faize hükmolunması hatalı olup, davacı vekilinin bu hususa isabet eden istinaf talebi yerindedir.(4) Davacı vekili tarafından dava dilekçesinde, davalıların kusur oranlarına göre sorumlu tutulmalarının talep edildiği göz önüne alındığında, davalı ... Sigorta Şirketi ve davalı ... Turizm...şirketinin kazaya karışan ... plaka sayılı araç sürücüsüne atfedilen %25 kusur oranına isabet eden değer kaybı zararından, davalı ...'ın ise % 75 kusur oranına isabet eden değer kaybı zararından sorumlu tutulması gerekirken talebi aşar nitelikte davalıların, hükmolunan tazminatın tamamından müştereken ve müteselsilen sorumlu tutulmaları usul ve yasaya aykırı olduğu gibi, davalı ... Sigorta Şirketi'nin bilirkişi ... tarafından düzenlenen asıl ve ek raporda belirlenen 15.000,00-TL değer kaybı zararının %25 kusur oranına isabet eden (15.000x25/100) 3.750,00-TL değer kaybı zararından, davalı sigorta şirketi tarafından ödenen 2.928,93-TL'nin mahsubu neticesinde kalan 821,07-TL zarardan sorumlu tutulması gerekirken, yazılı şekilde fazla tazminata hükmolunması da hatalı olup, davacı vekili ve davalı ...
 
@@ -31,6 +33,8 @@ Sigorta şirketi yönünden dava tarihinden itibaren faize hükmolunması hatal�
 
 ## Erzurum BAM 3. HD 2025/1429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186134000)
+
 Davalı ... Anonim Şirketi vekili cevap dilekçesinde özetle; dava konusu olaya karışan ... plakalı aracın ... poliçe numarası ile müvekkili şirket nezdinde Karayolları Trafik Kanunu Zorunlu Mali Sorumluluk Sigortası poliçesi ile teminat altına alındığını, müvekkili şirketin sigortalısının gerçekleşmiş olan kazadan dolayı herhangi bir kusuru olmamasına rağmen müvekkili şirketin davacının da dilekçesinde belirttiği üzere araçta meydana gelen hasarı ödediğini beyanla davanın reddini talep ettiği görülmüştür.
 
 …
@@ -38,6 +42,8 @@ Davalı ... Anonim Şirketi vekili cevap dilekçesinde özetle; dava konusu olay
 Dava; trafik kazası nedeniyle araçta oluşan değer kaybı ve aracın kullanılamamasından kaynaklı kazanç kaybı tazminatın kusurlu aracın zorunlu mali trafik sigortacısı olan sigorta şirketinden ve araç maliki/sürücüsü olan diğer davalıdan tahsili istemine ilişkindir.
 
 ## Adana BAM 3. HD 2025/1379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145723200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulüyle; 12.842,00 TL değer kaybından kaynaklanan maddi tazminatın yasal faiziyle birlikte 23/11/2021 tarihinden itibaren davalıdan alınarak davacıya ödenmesine karar verildiği görüldü.
 
@@ -89,6 +95,8 @@ Davalının istinaf başvurusunun KABULÜNE;HMK'nın 353/1-a,6 madde ve bendi uy
 
 ## İstanbul BAM 8. HD 2025/1196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158444900)
+
 Bu hükme göre alacaklının, alacağının varlığını ve muaccel olduğunu tam ve kesin şekilde ispat etmesi gerekmez. Bu konuda mahkemeye kanaat verecek delilleri göstermesi yeterli kabul edilmektedir. Başka bir anlatımla ihtiyati haciz kararı verilebilmesi için yaklaşık ispat kuralı gereğince mahkemenin alacaklının alacağı hakkında kanaat sahibi olması yeterlidir.Dava konusu zarar haksız eylemden kaynaklandığından, tazminat haksız eylemin gerçekleştiği tarihte muaccel hale gelmektedir. (6098 sayılı TBK. m.117).
 Buradaki "muacceliyet" kavramı, alacaklı tarafından talep ve dava edilebilir hale gelmiş olma anlamındadır.Görülmekte olan davada trafik kazası nedeniyle meydana gelen zarar (araç hasarı-değer kaybı-) esasen, kazanın olduğu tarihte muaccel hale gelmiş ise de, dava dilekçesi ekinde sunulan kaza tespit tutanağında kusura ilişkin bir belirleme olmadığı gibi, davacıya ait aracın sigortacısı tarafından kazaya bağlı olarak meydana gelen zararlara mahsuben ödeme yapıldığı, yapılan bu ödemeyi aşan davacının zararının bulunup bulunmadığının tespitinin ise yargılamayı gerektirdiği, hal böyle olunca da ihtiyati hacze hükmedilmesine ilişkin koşulların mevcut delil durumuna göre somut olayda gerçekleşmediği, yargılama sırasında değişen durum ve şartlara göre mahkemesince her zaman bu hususta yeniden bir karar verilebilmesinin de mümkün bulunduğu anlaşılmış olup, istinaf eden davacı vekilinin istinaf başvurusu yerinde bulunmadığından HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine karar verilmesi gerekmiştir.
 
@@ -113,6 +121,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Ankara BAM 26. HD 2025/1144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174740900)
+
 Davacı vekili dava dilekçesinde; davacıya ait, dava dışı ...'nın sevk ve idaresindeki araca, ... plakalı yurt dışı kayıtlı aracın, 13.11.2021 tarihinde çarpması ile maddi hasarlı kazanın meydana geldiğini, kazanın meydana gelmesinde yabancı plakalı araç sürücüsünün %100 kusurlu bulunduğunu, kaza nedeniyle hasarlanan davacının aracında değer kaybı meydana geldiğini ve aracın yabancı plakalı olması nedeniyle bu zarardan davalının sorumlu olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere şimdilik 100,00-TL değer kaybı tazminatının kaza tarihinden itibaren işleyecek olan yasal faizi ile birlikte davalıdan tahsilini istemiş, ıslah talebi ile dava değerini 24.000 TL'ye artırarak davalından tahsilini istemiştir.
 
 Davalı vekili cevap dilekçesinde; sorumluluklarının yabancı sigorta şirketi limit ve şartları çerçevesinde olduğunu, kazanın meydan gelmesinde, tam kusuru kabul etmediklerini, kusur oranının hukuka aykırı olarak belirlendiğini, bilirkişi incelemesi yaptırılarak kusur durumunun yeniden belirlenmesi ve davacının değer kaybını kanıtlaması gerektiğini savunarak davanın reddini, istemiştir.
@@ -135,6 +145,8 @@ HMK'nın 353/1-b-1. maddesi gereğince esastan reddine karar verilmesi gerekmiş
 Davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2025/1116 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165680700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkiline ait .... plakalı araç ile karşı taraf sigorta şirketince trafik sigortalı ....plakalı araç arasında 31.7.2021 tarihinde maddi hasarlı bir trafik kazası meydana geldiğini, müvekkilinin aracı ile ... İli ... İlçesi .., ....
 
@@ -162,6 +174,8 @@ Davacı vekilinin itirazlarının yukarıda açıklanan nedenlerle ESASTAN KABUL
 
 ## İstanbul BAM 9. HD 2025/1054 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158821000)
+
 Davacının taleplerinin zamanaşımına uğradığını, davalı sigortacının sorumluluğunun kusurla orantılı olduğundan kusur durumunun tespit edilmesinin gerektiği, davacının aracının vaki kaza tarihi olan 01.10.2018 tarihinden önce de hasarı olup olmadığının tespit edilmesinin gerektiği ve daha önceden hasarı var ise değer kaybı taleplerinin reddi gerektiği, sigortacı tarafından davacıya 19.10.2018 tarihinde yapılan 4.505 TL hasar ödemesi, onarım yapan firmaya 21.01.2019 tarihinde yapılan 1.343,00 TL hasar ödemesi ve yine davacıya 25.01.2019 tarihinde yapılan değer kaybı ödemesi ile davacının hasarının davalı sigortacı tarafından tazmin edilmiş olduğu ve davalı sigortacının sorumluluğunun kalmadığını, davacının hasarının sigortacı tarafından açılan hasar dosyası kapsamında yapılan eksper incelemesi ile tespit edilerek tazmin edildiği, ödemelerin üzerinden 2 yıl geçtiği için KTK nın 111. maddesi gereğince hak düşürücü sürenin sona erdiği, davacı yan tarafından talep edilen değer kaybı tutarının fahiş olduğu, davacı aracında meydana gelen değer kaybının yargı ve eksperler tarafından kabul gören ve sadece rayiç değer değil hasarlı parça, kilometre gibi kriterlerinde hesaba katıldığı
 formüller ile tespit edilmesinin gerektiğini belirterek davanın reddini talep etmiştir.
 
@@ -183,6 +197,8 @@ Davalı .... Sigorta A.Ş. vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 ma
 
 ## İstanbul BAM 8. HD 2025/1030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157326400)
+
 Sigorta A.Ş.'den müştereken ve müteselsilen tahsiline, kaza tarihinden itibaren yasal faiz yürütülmek suretiyle araç mahrumiyet bedeli alacağı olarak 200,00-TL'nin davalı araç sürücüsü ... ve davalı araç işleteni ...'ndan müştereken ve müteselsilen tahsiline, temerrüt tarihinden itibaren avans faizi yürütülmek suretiyle ekspertiz ücreti alacağı (değer kaybı hesaplama raporu alacağı) olarak ödenen şimdilik 100,00-TL'nin davalı sigorta şirketinden tahsiline, davalı ...'na ait ... plaka sayılı araç üzerine ihtiyati tedbir konulmasına karar verilmesini, talep ve dava etmiştir.Davacı vekilinin ihtiyati tedbir talebinin değerlendirilmesi sonucunda alınan 05/05/2025 tarihli ara karar ile, davacı vekilinin kazaya karışan araç üzerine ihtiyati tedbir kararı verilmesi talebinin reddine, müteakip davacı vekilinin ihtiyati haciz talebinde bulunması üzerine alının 13/05/2025 tarihli ara kararla da; davacı vekilinin ihtiyati haciz isteminin reddine karar verilmiş, davacı vekili tarafından; trafik kazasının oluşumunda kazaya karışan araç sürücülerinin kusurlarının tespiti hususunda taraflarca düzenlenen tutanak bulunduğu, ayrıca sunulan faturalarla müvekkilinin zararlarının yaklaşık olarak ispat
 edildiği, bu durumda ihtiyati haciz koşullarının gerçekleşmiş olması nedeniyle talebin reddi yönündeki ara kararın hatalı olduğu belirtilerek, yasal süresi içerisinde istinaf yasa yoluna başvurulmuştur.Dava; trafik kazasına bağlı araç hasar bedeli ile aracın kullanılamamasından kaynaklanan zararların ve ekspertiz ücretinin tahsili talebine ilişkindir.İİK'nın 257.maddesinde "Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarının ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir" denmektedir. Bu hüküm gereğince alacaklı, para alacağı için ancak vadesinin gelmesi halinde ihtiyati haciz talebinde bulunabilecektir. İİK'nın 258/1.maddesinde ise …
 
@@ -199,6 +215,8 @@ denmektedir. Bu hükme göre alacaklının, alacağının varlığını ve muacc
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İlk derece mahkemesinin 2025/274 esas sayılı dosyası kapsamında alınan ihtiyati haciz talebinin reddi yönündeki 13/05/2025 tarihli ara kararın HMK'nın 353/1-a/6.maddesi hükmü uyarınca kaldırılmasına …
 
 ## Ankara BAM 26. HD 2025/1014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170758200)
 
 Davacı vekili, 05.08.2019 tarihinde davalıların işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu ... plakalı araç ile davacı şirkete ait olan ... plakalı aracın karıştığı trafik kazasında davacı şirkete ait aracın hasar gördüğünü ve araçta değer kaybı meydana geldiğini belirterek 23.500,00 TL değer kaybı, 370 TL expertiz ücreti bedelinin olay tarihinden itibaren avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 

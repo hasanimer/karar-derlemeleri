@@ -40,6 +40,8 @@ Davalı ... Şirketi vekilinin tüm istinaf nedenleri yerinde görülmediğinden
 
 ## İstanbul BAM 9. HD 2026/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202172100)
+
 Davacı vekili asıl dosya dava dilekçesinde özetle; davalı ...sevk ve idaresindeki, davalı... firmasına ait, davalı sigorta şirketince sigortalı ... plakalı aracın kusurlu şekilde müvekkillerinin içinde bulunduğu metrobüse çarpması sonucu müvekkillerinin yaralandığını belirterek dava tarihi itibari ie 16.500,00 TL maddi tazminatın davalılardan, 50.000,00 TL manevi tazminatın davalı... ve ...'dan tahsilini talep ve dava etmiştir.
 
 …
@@ -58,6 +60,8 @@ Davacı vekili ve birleşen dosyada davalı ... vekilinin istinaf başvurusunun 
 
 ## Ankara BAM 26. HD 2026/273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198177900)
+
 Davalı ...
 
 …
@@ -75,6 +79,8 @@ Kaza tespit tutanağında, davalı sürücü ...'nın sevk ve idaresindeki ... k
 Davalı ... Sigorta Anonim Şirketi vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1.b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168621300)
 
 Dava, maddi hasarlı trafik kazasından kaynaklanan zarar nedeniyle tazminat istemine ilişkindir.
 
@@ -112,6 +118,8 @@ Davalı ... Sigorta A.Ş. vekili ve davalı ... vekilinin tüm istinaf nedenleri
 
 ## İstanbul BAM 8. HD 2025/1248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165653500)
+
 26/04/2016 tarihinde yürürlüğe giren 6704 sayılı kanunun 5.maddesi ile değişik 2918 sayılı KTK'nun 97.maddesinde zarar görenin dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerektiği düzenlenmiş ve bu şekildeki yasal değişiklikle sigorta şirketine başvuru şartı dava şartı haline getirilmiş ise de, söz konusu bu dava şartının tamamlanabilir dava şartı niteliğinde olduğu gözetildiğinde, mahkemece davacı vekiline yasada öngörülen başvuruya ilişkin eksikliği gidermesi için süre verilmesi ve ondan sonra oluşacak duruma göre karar verilmesi gerekirken, dava şartı yokluğundan davanın usulden reddine karar verilmesinin doğru olmadığına işaret edilerek, davacılar vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesince verilen 06/04/2017 günlü kararının HMK.m.353/1-a/6 hükmü kapsamında kaldırılmasına karar verilmiştir.Kaldırma gönderme kararından sonra dosya yeniden İstanbul Asliye Ticaret Mahkemesinin 2019/255 Esasına kaydedilmiş ve kaldırma gönderme kararından sonra davacılar vekilince Güvence Hesabına yazılı başvuruda bulunulduğu,Güvence Hesabı tarafından hasar dosyası açıldığı ancak herhangi bir ödemede bulunulmadığının tespitini müteakip
 mahkemece yapılan yargılama sonucunda; "... davaya konu trafik kazasında tarafların kusur durumunun net olarak anlaşılamaması sebebiyle Yargıtay Hukuk Genel Kurulunun 2007/11-104 E-2007/180 K.
 
@@ -120,6 +128,8 @@ mahkemece yapılan yargılama sonucunda; "... davaya konu trafik kazasında tara
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2025/525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134598700)
 
 Şirketi aleyhine, trafik kazasına bağlı cismani zarar sebebiyle iş göremezlik tazminatı, tedavi gideri ve manevi tazminat istemiyle dava açıldığı,Mahkemece bu davanın ilk celsesinde davalılar ... ve ... yönünden açılan davanın tefrikine karar verildiği ve tefrik edilen davanın mahkemenin 2017/781 esas sırasına kaydının yapıldığı,Davalı ... Şirketi hakkında yargılamaya devam olunan ... esas sayılı dava dosyasında, 2016/838 Esas, 2017/684 Karar sayılı ve 04/07/2017 tarihli kararı ile, dava açılmadan önce sigorta şirketine başvuru şartının yerine getirilmediği gerekçesiyle davanın usulden reddine karar verildiği, bu karara karşı istinaf yasa yoluna başvurulması üzerine, istinaf incelemesinin İstanbul Bölge Adliye Mahkemesi 9.
 Hukuk Dairesi'nce yapılarak 2017/1736 Esas, 2017/697 Karar sayılı ve 12/10/2017 tarihli karar ile, ilk derece mahkemesinin kararının kaldırılmasına karar verildiği ve davanın mahkemenin ... esas sırasına kaydedildiği,Davaları sigorta şirketinin davasından tefrik edilerek mahkemenin 2017/781 esas sırasına kaydedilen davalı ... ve ... hakkındaki davaya ilişkin yapılan yargılamada, 2017/781 Esas, 2017/733 Karar sayılı ve 17/07/2017 tarihli kararı ile, davaya bakma hususunda görevli mahkemenin Asliye Hukuk Mahkemesi olduğu gerekçesiyle görevsizlik kararı verildiği, bu karara karşı istinaf yasa yoluna başvurulması üzerine, Dairemizin 2019/961 Esas ve 2019/862 Karar sayılı ilamı ile, mahkemece verilen görevsizlik kararının; müteselsil sorumlular hakkındaki yargılamanın birlikte yapılması gerektiği gerekçesiyle kaldırılmasına karar verildiği, Dairemizin açıklanan kaldırma kararından sonra davanın mahkemenin 2019/271 esas sırasına kaydedildiği ve 2019/271 Esas, 2019/782 Karar sayılı ve 18/06/2019 tarihli kararı ile davanın; mahkemenin 2017/1168 esas sayılı (Sigorta Şirketi hakkındaki davayla) dava dosyası ile birleştirilmesine karar verildiği,Özetle ve öz olarak; müteselsil sorumluların
@@ -130,6 +140,8 @@ tamamı hakkında açılan davanın, bir kısım müteselsil sorumlular yönünd
 GEREĞİ DÜŞÜNÜLDÜ/Açıklanan nedenlerle,1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı; yukarıda (1) nolu maddede açıklanan sebeple davalı ... mirasçılarının vekilinin istinaf başvurusunu HMK'nın 346/1 ve 352. maddeleri gereğince usulden reddine, (2) no lu maddede açıklanan sebeplerle istinaf eden davalı mirasçıların vekilinin ve davacı mirasçıların vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 40. HD 2024/1557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099067400)
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 Davaya konu olay nedeniyle İstanbul Cumhuriyet Başsavcılığının 2017/120805 sayılı soruşturması kapsamında kolluk tarafından düzenlenen 11/8/2017 tarihli CD inceleme tutanağında CD içerisindeki görüntülerde saat 17.53'te müştekinin koşar adım belediye kaldırımından karşıya geçmeye çalıştığı esnada, Eyüpsultan ilçe merkezinden Demirkapı istikametine seyir halinde olan motosikletin önünden geçtiğini belirtilmesi; kollukta alınan anlatımda kendisine marka, model ve plakasını görmediği motosikletin çarptığını beyan eden müştekinin olayın ardından 25/5/2017 günü O Hastanesi saat 17.19'da tedavi için götürüldüğünün anlaşılması, böylece davaya konu kazanın oluşunun ispatlanması karşısında, davacı vekilinin dilekçesinde ileri sürdüğü kazanın ispatına ilişkin istinaf nedenleri yerinde görülmemiş; davacı lehine bakıcı gideri tazminatı hükmolunmadığından davalı ... ... vekilinin bu konuya yönelen istinaf nedeni inceleme dışı bırakılmış; davacı vekilinin, eldeki davayı açmadan önce davalı ...
@@ -160,6 +172,8 @@ KTK 97 maddesi uyarınca davadan evvel yazılı başvuru şartı sigorta şirket
 
 ## İstanbul BAM 40. HD 2024/1222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067064900)
+
 21/11/2015 günü meydana gelen trafik kazasına 1/6/2015 tarihinde yürürlüğe giren Karayolları Motorlu Taşıtlar Mali Sorumluluk Sigortası Genel Şartlar uygulanması gerektiğini, müvekkili sigorta şirketine ZMSS poliçesiyle sigortalı araç sürücüsü ve işleteni olan ölenin yakınlarının, destekten yoksun kalma tazminatı talep etme haklarının bulunmadığını, araç işleteni ve/veya sürücüsü ile yakınlarının tazminat taleplerinin ZMSS poliçesi kapsamı dışında olduğunu;
 6704 sayılı Kanun'un 4'üncü maddesine göre de davacıların destekten yoksun kalma tazminatı talep etme haklarının bulunmadığı, öte yandan müvekkili şirket tarafından davcılara tazminat ödendiği takdirde, zarara neden olan ölenin mirasçısı olması nedeniyle ödeme oranında müvekkili şirket tarafından davacıya rücû edileceğini, bu nedenle ölenin kusur oranında alacaklı borçlu sıfatının davacının birleştiğini; hükmolunan tazminattan birlikte (müterafik) kusur nedeniyle indirim yapılmamasının bozma nedeni olduğunu, hükme esas alınan raporda miras bırakanın ileride ikinci çocuğunun olacağı olasılığı değerlendirilmeden gelirin miras bırakan, olası eş, birinci çocuk ve anne bama arasında paylaştırılacağı varsayıma dayanılarak, olası ikinci çocuk için destek payı ayrılmadan, davacıların destek payı fazla tutularak fazla tazminata hükmedildiğini; kusur değerlendirilmesinin hatalı olduğunu, davalı sigorta şirketine dava açılmadan önce başvurulması gerektiğine ilişkin dava şartı yerine getirilmeden açılan davanın reddi gerektiğini; avukatlık ücreti yönünden usulü kazanılmış haklar dikkate alınmadan karar verildiğini belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir.
 HMK'nin 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: Aynı zamanda davacılar ... ve ...'nun oğlu, davacı ...'nun ise babası olan destek ...'nun yönetimindeki, davalı ... Sigorta AŞ'ye ZMSS poliçesiyle sigortalı ... plakalı araçla 21/11/2015 günü seyir halinde iken meydana gelen trafik kazası sonucu öldüğü konusunda bir uyuşmazlık bulunmamaktadır. Somut olayda, tartışılması gereken hukuki sorun, destek ...'nun yönetimindeki davalı ...
@@ -175,6 +189,8 @@ Yukarıda açıklanan madde hükümlerinden ZMSS, motorlu bir aracın karayolund
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi uyarınca esastan reddine …
 
 ## İzmir BAM 11. HD 2024/1198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037917000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece, 23/06/2021 tarihli duruşmada davacı vekiline davalı sigorta şirketine karşı müracaatının hangi tarihte yapıldığının bildirilmesi, varsa buna ilişkin belgelerini 2 hafta kesin süre içerisinde ibraz etmesi, aksi durumda davanın usulden reddedileceği hususunun ihtar edildiği, 22/09/2021 tarihli duruşmada yine davacı vekiline davalı sigorta şirketine müracaatta bulunması ve müracaata ilişkin evraklarını sunması için 2 hafta kesin süre verilmesine, bu kesin süre içerisinde müracaatta bulunmadığı takdirde davanın usulden reddedileceği hususunun ihtaratına karar verildiği, verilen kesin süre içerisinde davacı vekilinin sigorta şirketine müracaatın yapıldığı, müracaatın reddedildiğine ilişkin beyan dilekçesi sunduğu, 6704 Sayılı Kanun’un 5. maddesiyle değişik 97. maddesiyle zarar görenin, dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerektiğinin düzenlendiği, aynı değişiklikle sigorta kuruluşunun başvuru tarihinden itibaren en geç 15 gün içinde başvuruyu yazılı olarak cevaplamaması veya verilen cevabın talebi karşılamadığına ilişkin uyuşmazlık olması hâlinde, zarar görenin dava açabileceğinin belirtildiği, dava tarihi itibariyle 2918 Sayılı
@@ -193,6 +209,8 @@ Dava, özel işyeri paket sigortasından kaynaklanan rücuen tazminat istemine i
 İzmir 6. Asliye Ticaret Mahkemesinin 06.10.2021 tarih 2021/258 E. - 2021/563 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2024/142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998317600)
 
 Dava ve birleşen dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

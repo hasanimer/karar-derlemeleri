@@ -36,6 +36,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 
 ## Ankara BAM 21. HD 2025/1654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186568400)
+
 Davalı vekili cevap dilekçesinde özetle; iddiaya konu hasar bedeli, araç mahrumiyet zararı ve değer kaybının kasko poliçesi teminatı kapsamında olmadığını, davanın zamanaşımına uğradığını, ancak dava tarihinden itibaren faiz işletilebileceğini, avans faizi talebinin yerinde olmadığını, davacının gerçek zararını ispatlaması gerektiğini bildirerek davanın reddini istemiştir.
 
 …
@@ -62,6 +64,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 8. HD 2025/1385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170229800)
+
 A.Ş'nin hak ve alacaklarını, alacağın temliki hükümleri uyarınca talep hakkı bulunduğu konusunda herhangi bir duraksama bulunmamaktadır.TTK'nın 1409/2. maddesi uyarınca kural olarak, rizikonun teminat dışı kaldığını ispat yükü sigortacıya aittir. Öngörülen kural, rizikonun iyi niyet kurallarına uygun olarak ihbar edildiği hallerde geçerlidir. TTK.'nun 1446 ve devamı md. (1292 maddesi) gereğince, sigortalının rizikoyu kasten ihbar etmediğini sigortacı ispat etmelidir. Sigortalı, rizikonun gerçekleştiğine dairihbarı süresindeyapmış olmakla birlikte; iyi niyetkurallarına aykırı biçimde olayın gerçekleşme şekli yanlış bildirilmiş ve TMK.'nun 2. maddesi uyarınca hakim, sigorta ettirenin kötü niyetini dosyadaki delil ve emarelerden tespit etmiş ise, bu durumda sigortacıya ispat külfeti yüklenmemelidir. Bu halde ispat külfeti, sigortalıya ait olmalı ve meydana gelen rizikonun teminat içinde kaldığı hususu sigortalı tarafından ispat edilmelidir. Bu varılan sonuç, hem yasa koyucunun amacına hem de tarafların menfaatler dengesine uygun olacaktır.TTK'nın hükümlerine göre sigortalının rizikoyu 5 gün içinde sigortacıya ihbar etmesi gerekmektedir.
 Rizikonun bu süre içinde ihbar edilmemesi durumunda ne gibi bir yaptırımın söz konusu olduğu hakkında açık bir düzenleme bulunmamaktadır. Ancak, ihbarın kasten yapılmaması hali sigorta haklarının zayiine, kusura bağlı olarak yerine getirilmemesi halinde ise kusurun ağırlığına göre sigorta tazminatında indirim yapılması gerektiği belirtilmiştir. Yine Sigorta Poliçesi Genel Şartlarının B.l.l maddesinde öngörülen (5) günlük ihbar süresi hak düşürücü süre değildir.Somut olayda; trafik kazası 05/11/2017 tarihinde meydana gelmiştir. Davacı tarafından hasar bildirimi, davalı sigorta şirketine 07/02/2018 tarihinde yapılmıştır. Davalı sigorta şirketince kazanın iddia edildiği şekilde gerçekleşmediği de ileri sürülmemiş olduğundan, davacı tarafın hasar talebinin değerlendirilmesi ve sonucuna göre karar verilmesinde usul ve yasaya aykırılık bulunmamakta olup, ilk derece mahkemesince açıklanan hususlarda her hangi bir inceleme ve değerlendirme yapılmaması yerindedir.Yargıtay 4.
 
@@ -72,6 +76,8 @@ GEREĞİ DÜŞÜNÜLDÜ / Gerekçe uyarınca, 1/İstanbul 5. Asliye Ticaret Mahk
 …
 
 ## Erzurum BAM 3. HD 2025/1349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187139300)
 
 Davalı taraf cevap dilekçesi sunmamıştır.
 
@@ -85,6 +91,8 @@ Yukarıda yapılan açıklamalar ışığında somut olay değerlendirildiğinde
 
 ## Adana BAM 3. HD 2025/1335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144952700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kabulüne, 290.000,00 TL maddi tazminatın 11.08.2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
 
 …
@@ -92,6 +100,8 @@ Yukarıda yapılan açıklamalar ışığında somut olay değerlendirildiğinde
 Açıklanan sebeplerle eldeki davada; iptal edilen Karayolları Trafik Kanun’un 90. maddesindeki "Genel Şartlar" ibaresi gereğince teminat dışı bırakılan geçici iş göremezlik tazminatı yönünden, yukarıda yazılı Anayasa Mahkemesi kararı gereği zararın teminat içinde kaldığı anlaşılmakla bu yöndeki istinaf sebebi yerinde görülmemiştir.
 
 ## İstanbul BAM 45. HD 2025/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172008100)
 
 Davacı vekili dava dilekçesinde özetle; ... Sigorta A.Ş.'nin, ... Sigorta A.Ş.'yi tüm aktif ve pasifleri ile birlikte devralması suretiyle birleştiğini, ...
 
@@ -112,6 +122,8 @@ Mahkemece alınan heyet raporunda sigortalı araç sürücüsünde tespit edilen
 Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/1078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159628900)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -144,6 +156,8 @@ Trafik kazaları dayanağını 2918 sayılı KTK'dan alan haksız fiil niteliği
 İlk Derece Mahkemesinin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığından davalı ........ AŞ vekilinin istinaf başvurusunun HMK'nun 353/1-b-1 maddesi gereği ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157998200)
 
 Davacı vekili, 20.04.2021 tarihinde dava dışı ... idaresinde olup davalı sigorta şirketine ihtiyarı mali sorumluluk sigortası ile sigortalı olan ... plakalı araç ile dava dışı sürücünün idaresindeki ... plakalı aracın çarpışması neticesinde ... plakalı araçta yolcu konumunda bulunan davacının yaralandığını, davacı hakkında ... Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre düzenlenen raporda engel oranının %12,5 olarak belirlendiğini, kaza nedeniyle davacının manevi zarar gördüğünü, sigorta şirketine başvuru ve arabuluculuk aşamasından sonuç alınamadığını belirterek, 50.000,00 TL manevi tazminatın kaza tarihinden itibaren avans faizi ile davalıdan tahsili ile davacıya ödenmesine karar verilmesini istemiştir.
 
@@ -182,6 +196,8 @@ Davacılar . . ve . . vekilinin istinaf başvurusunun HMK'nın 353/1-b,1 maddesi
 
 ## İzmir BAM 11. HD 2025/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126635800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, her ne kadar davacı tarafça davalı şirket sürücüsünün alkollü olması sebebi ile kazaya sebebiyet verdiği belirtilerek dava dışı şahıslara ödenen hasar bedeli ve tazminatın ödenmesi talebinde bulunulmuş ise de, davalı şirkete ait aracın karıştığı kazanın münhasıran sürücünün alkollü araç kullanması sebebi ile meydana geldiğinin davacı tarafça ispatlanamadığı ve sadece sürücünün alkollü olması üçüncü şahıslara ödenen hasar bedeli ve tazminatların sigortalıya rücu için yeterli olmaması gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -198,6 +214,8 @@ Eldeki dosyada mahkemece dosyanın trafik bilirkişisine tevdi edilerek 09.03.20
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114597100)
 
 Davacı vekili dava dilekçesinde; mülkiyeti müvekkile ait ... plaka sayılı araç sürücü ...’nün sevk ve idaresinde iken alkollü olan davalı ... idaresindeki ... plaka sayılı araç ile çarpıştığını, kaza neticesinde müvekkile ait olan aracın ağır hasar alıp, kullanılamaz hale geldiğini, davalı ... Ltd. Şti.'nin aracın işleteni olduğu, aracın ZMMS'nın davalı ...
 

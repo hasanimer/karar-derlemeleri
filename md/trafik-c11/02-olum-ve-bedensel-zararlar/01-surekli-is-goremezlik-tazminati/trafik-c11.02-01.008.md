@@ -154,6 +154,8 @@ Antalya 16. Asliye Ceza Mahkemesinin ... sayılı dosyası örneği, kaza tespit
 
 ## Ankara BAM 35. HD 2026/450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202414900)
+
 Davacı vekili dava dilekçesinde; 14/07/2021 tarihinde sürücü adayı ...’ün sevk ve idaresindeki araç ile Bağlar Caddesi üzerinde bulunan sürücü eğitimi için yer işaretlemeleri yapılan sağ şeritteki alana yanaşıp park etmek istediği esnada aracının sağ arka yan kısımlarını, aynı alanda park çalışması yapan sürücü adayı ...'nın sevk ve idaresindeki aracın ön sol kısımlarına çarpıp aracın direksiyon hakimiyetini kaybetmesi ve panikleyip aracı ileri manevra yapması gerekirken heyecanla geriye doğru gelmesiyle bu sırada dışarıdan kendisine müdahale etmek isteyen davacı usta öğretici ...'e çarpmasıyla meydana gelen kazada davacının yaralandığını, davalı ...
 
 …
@@ -178,6 +180,8 @@ Yönetmeliği hükümlerine göre sürekli özür oranının %20 olduğu, 12 ay 
 Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198169400)
 
 Davacı vekili dava dilekçesinde özetle; davalı sigorta şirketi nezdinde ... sigortalı bulunan ... plaka sayılı aracın, D100 Güneyyolda .....sapağına girerken yolun sol tarafından karşıya geçmeye çalışan vekil edeni yayaya çarpması neticesinde meydana gelen ..../06/2018 günlü trafik kazasında davalı ...'ın yaralanarak sakat kaldığını, davalı sigorta şirketine yapılan başvurudan da sonuç alınamadığını ileri sürerek, fazlaya ilişkin haklar saklı kalmak kaydıyla 3.500,00-TL'si kalıcı sakatlık tazminatına, 100,00-TL'si de geçici iş göremezlik tazminatına ilişkin olmak üzere toplam 3.600,00-TL maddi tazminatın davalı sigorta şirketine başvuru tarihi olan 10/08/2018 tarihinden işletilecek yasal faiziyle birlikte davalı sigortacıdan tahsiline karar verilmesini istemiş; 03/01/2020 günlü bedel arttırım dilekçesi ile de kalıcı sakatlık tazminatına ilişkin istek miktarını 30.066,38-TL'ye, geçici iş göremezlik tazminatına ilişkin istek miktarını da 7.214,03-TL'ye çıkarttıklarını açıklamıştır.Davalı sigorta şirketi vekili cevap dilekçesinde özetle; davanın reddine karar verilmesini savunmuştur.Mahkemece yapılan yargılama sonucunda:
 " ...davanın, trafik kazası nedeniyle oluşan cismani zarar nedeniyle maddi tazminat talebine ilişkin olduğu, 6098 sayılı TBK'nın 54. maddesinde, vücut bütünlüğünün ihlali halinde mağdurun malvarlığında meydana gelmesi muhtemel olan azalmanın ve dolayısıyla maddi zararın türlerinin; tedavi giderleri, kazanç kaybı, çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar ve ekonomik geleceğin sarsılmasından doğan kayıplar şeklinde düzenlendiği, bu bağlamda, taraf iddia ve savunmaları doğrultusunda tüm delillerin toplandığı, toplanan tüm deliller ve mahkememizce alınan kusura, maluliyete ve zarar miktarına ilişkin tüm raporlar birlikte değerlendirildiğinde de, davalı sigorta şirketinin sigortalısı olduğu aracın dava dışı sürücüsü ...'ın dava konusu kazanın meydana gelmesinde %75 oranında kusurlu olduğu, yaya konumunda bulunan davacının ise, %25 oranında kusurunun olduğu, meydana gelen kaza sonucu, mahkememizce alınan ATK raporu ile davacının %8 oranında maluliyetinin doğduğu, kusur ve maluliyet durumu birlikte değerlendirilmek suretiyle alınan aktüer raporu ile de davacının zararının hesaplandığı, ayrıca hükme esas alınan, ATK maluliyet ile Kusur ve Aktüerya raporlarının

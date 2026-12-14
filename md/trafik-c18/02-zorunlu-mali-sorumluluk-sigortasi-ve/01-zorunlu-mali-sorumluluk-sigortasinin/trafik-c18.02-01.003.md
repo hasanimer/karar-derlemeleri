@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2026/1307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201002300)
+
 Davacı vekili dava dilekçesinde; 24.02.2023 tarihinde davacının oğlunun yolcu olduğu ve Zorunlu Mali Sorumluluk Sigortası bulunmayan motosikletin yaptığı trafik kazasında davacının desteği oğlunun vefat ettiğini, davacının bu şekilde desteğini yitirdiğini, davalı kuruma yaptıkları başvuruya olumlu yanıt verilmediğini ileri sürerek açtığı belirsiz alacak davasında fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihi olan 13.09.2023 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş, talebini 468.115,18 TL'ye artırmıştır.
 
 …
@@ -38,6 +40,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uy
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2025/16388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189592800)
 
 Davacı vekili dava dilekçesinde; 22.06.2020 tarihinde davacının yolcu olarak bulunduğu davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (...) Poliçesi ile sigortalı kamyonetin karıştığı tek taraflı trafik kazasında davacının kolundan yaralandığını, söz konusu yaralanma sonucu davacının sağ kolunun dirsek üstünden ampute olduğunu, bu nedenle davacının protez kullanmak zorunda olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 45.000,00 TL protez gideri tazminatının temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle talebini 398.000,00 TL’ye yükseltmiştir.
 
@@ -59,6 +63,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı vekili ve davalı 
 
 ## Yargıtay 4. HD 2025/16323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202983000)
+
 Davacı vekili dava dilekçesinde; 11.10.2022 tarihinde davacının sevk ve idaresindeki araç ile zorunlu mali sorumluluk sigortası bulunmayan aracın karıştığı trafik kazasında davacının yaralandığını ve malul kaldığını, davalı kuruma yapılan başvuruya olumlu yanıt verilmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL geçici bakıcı gideri, 100,00 TL tedavi gideri olmak üzere toplam 300,00 TL tazminatın temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -75,6 +81,8 @@ Açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temy
 
 ## Yargıtay 4. HD 2025/15717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189383000)
+
 Davacı vekili dava dilekçesinde; davalının ZMSS poliçesi ile sigortaladığı ve davacının desteğinin sevk ve idaresindeki aracın bariyerlere çarpıp takla atması ile 24.08.2010 tarihinde ölümlü tek taraflı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının eşi olan desteğinin vefat ettiğini, davalı tarafa başvuru yapıldığını beyanla fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 45.000,00 TL destekten yoksun kalma tazminatının 01.06.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiş ve ıslah dilekçesiyle talebini 140.602,71 TL'ye yükseltmiştir.
 
 …
@@ -90,6 +98,8 @@ Bu hükümle kanun koyucu; tehlike sorumlusu zorunlu mali sorumluluk sigortacıs
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/14889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197721400)
 
 Davacı vekili dava dilekçesinde; kaza tarihinde sigorta poliçesi olmayan aracın 27.02.2016 tarihinde dava dışı araçla karıştığı trafik kazası sonucu sigortasız araçta yolcu olarak bulunan müvekkilinin yaralandığını, geçici ve sürekli iş göremezliğe uğradığını, bakıcı giderinin oluştuğunu belirterek belirsiz alacak olarak 8.100,00 TL tazminatın davalıdan tahsiline karar verilmesini talep etmiş; talebini 107.042,01 TL’ye yükseltmiştir.
 

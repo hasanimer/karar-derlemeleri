@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909762400)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ Sayılı İlamı ) Somut uyuşmazlıkta, belirlenen tazminat miktarı her iki ar
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... vekilinin istinaf başvurusunun REDDİNE, B-Davacılar ... ve ... vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/979 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910080600)
 
 6102 sayılı Türk Ticaret Kanunu'nun 1420/1. maddesinde "sigorta sözleşmesinden doğan bütün istemler, alacağın muaccel olduğu tarihten başlayarak iki yıl geçmekle zamanaşımına uğrar" düzenlemesine yer verilmiş olup aynı yöndeki düzenleme, Kara Araçları Kasko Sigortası Genel Şartları'nın C.10. maddesinde de yapılmıştır. Aynı yasanın 1427. maddesinde de sigorta bedelinin rizikonun gerçekleşmesini müteakip ve rizikoyla ilgili belgelerin sigortacıya verilmesinden sonra sigortacının edimine ilişkin araştırmaları bitince ve her halde 1446. maddeye göre yapılacak ihbardan 45 gün sonra muaccel olacağı belirtilmiş, aynı maddenin 4. bendinde borç muaccel olunca sigortacının ihtara gerek kalmaksızın temerrüde düşeceği belirtilmiştir.Somut olay bakımından, 01/08/2016 tarihinde gerçekleşen rizikonun ihbar edildiği tarihten itibaren 45 günlük sürenin bitiminde başlayan iki yılık zamanaşımı süresi geçtikten sonra, 01/04/2021 tarihinde verilen ıslah dilekçesi ile talep edilen alacak bölümü, zamanaşımına uğramıştır.
 Uzamış zamanaşımı süresinin düzenlendiği (KTK m.109/2), 2918 sayılı Yasanın, "Hukuki Sorumluluk ve Sigorta" başlıklı 8. kısmında, trafik kazalarından kaynaklı hukuki sorumluluğa dair hükümler düzenlenmiş olup bu bölümde, bir mal sigortası türü olan kasko sigortasına dair bir düzenleme bulunmamaktadır. Dolayısıyla, sözü geçen yasal düzenlemenin, kasko sigorta sözleşmesinden kaynaklı alacak/tazminat davalarında uygulanması olanağı yoktur. Bu durumda, davacı vekilinin zamanaşımı süresinin esasen altı yıl olduğu yahut ceza zamanaşımı süresinin geçerli olduğu ve ayrıca, zamanaşımı başlangıç tarihinin, zararın belirlendiği bilirkişi raporunun tanzim tarihi olduğu yönündeki istinaf itirazlarında ve bu yöne ilişkin sair istinaf itirazlarında isabet bulunmamaktadır.
@@ -68,6 +72,8 @@ A.Ş. vekilinin süresinde ileri sürdüğü ıslaha ilişkin zamanaşımı defi
 
 ## İstanbul BAM 40. HD 2023/803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905999300)
+
 Dava, hemzemin geçitte gerçekleşen trafik kazasından kaynaklı ölüm nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -81,6 +87,8 @@ KARAR: Yukarıda açıklanan gerekçe ile; 1-Hukuk Muhakemeleri Kanununun 353/1-
 
 ## İstanbul BAM 40. HD 2023/793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906503400)
+
 Davaya konu trafik kazası 24/01/2014 tarihinde gerçekleşmiş olup, eldeki dava ise, KTK'nın 109/2. maddesinin yollamasıyla TCK'nın 89/1. ve 66/1-e maddeleri uyarınca 8 yıllık ceza zamanaşımı süresi içerisinde açılmıştır. Davanın belirsiz alacak davası niteliğinde olması ve dava açılmakla alacağın tamamı bakımından zamanaşımının kesilmiş olması ve yine, BK'nın 157/1. maddesi uyarınca hakimin her işleminden sonra kesilen zamanaşımı süresi yeniden başlayacağına göre dava ve ıslah tarihi itibarıyla zamanaşımı dolduğundan bahsedilemez.6098 sayılı TBK'nın 61 ve 62. maddelerinde düzenlenen müteselsil sorumluluk esaslarına göre; birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanır. Aynı yasanın 162 ve 163. maddelerine göre müteselsil sorumlulukta, kural olarak borçlulardan her biri, borcun tamamından sorumludur.
 163/1. maddesinde, “Alacaklı, borcun tamamının veya bir kısmının ifasını, dilerse borçluların hepsinden, dilerse yalnız birinden isteyebilir” demekle zarar göreninin, zararını nasıl ve ne miktarda talep edebileceği gösterilmiştir.İlk derece mahkemesince hükme esas alınan, Yargıtay 12. CD'nin 2020/4166 Esas - 2022/660 Karar sayılı kararıyla onanarak kesinleşen Çorlu 1.
 ACM'nin 2014/295 Esas sayılı dava dosyasında kabul edilen maddi vakıa ile uyumlu 02/10/2019 tarihli bilirkişi raporunda, davalı sigorta şirketi tarafından trafik sigortasıyla teminat altına alınan ... plaka sayılı otomobilin, karşı yönden gelmekte olan ve sola dönüşle yol kenarındaki fabrikaya giriş yapmak isteyen plakası tespit edilemeyen otobüse çarpmamak için sağa manevra ile direksiyon hakimiyetini kaybederek seyrine göre yolun sağında yürümekte olan yayalara çarpması sonucu, yayalardan davacı (temlik eden) ...'un yaralanması şeklinde meydana gelen trafik kazasında, araç sürücüsü dava dışı ...'nın %20 tali, plakası tespit edilemeyen otobüs sürücüsünün ise %80 oranında asli kusurlu olduğu kanaatinde bulunulduğu, bilirkişi raporunun bu haliyle oluş, usul ve yasaya uygun olduğu, kusura yönelik istinaf itirazlarının yerinde olmadığı görülmektedir.
@@ -91,6 +99,8 @@ Buna göre, taleple bağlı kalınarak davalıların teminat limiti (kaza tarihi
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A)1-Davalı ... Sigorta AŞ vekili ve davalı ... vekilinin birleşen davada hüküm altına alınan bakıcı gideri tazminatına ilişkin istinaf başvurularının HMK'nın 352/1-b maddesi uyarınca reddine, B)1-Davalı ... ve davalı ... Sigorta AŞ vekilinin asıl dava dosyasına yönelik istinaf başvurularının yukarıda açıklanan sebebe hasren kabulüne, 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/2. maddesi hükmü uyarınca ilk derece mahkemesi kararının kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2023/786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896491000)
 
 Müvekkili kurumun sorumluluğunun teminat limiti ile sınırlı olduğunu, yargılamaya konu trafik kazasında müvekkili kurumun sorumluluğunun 200.000,00TL olduğunu, müvekkili kurum tarafından 23/09/2014 tarihinde ...'e 13.197,00TL, ...'e 15.057,00TL ödendiğini, kurum tarafından davacı tarafa yapılan ödemelerin tamamının teminat limitinden düşülmesi gerektiğini, bu hususların dikkate alınmadan karar verilmiş olmasının hatalı olduğunu, davacı tarafın işbu yargılama kapsamında iki kez ıslah dilekçesi ile talebini artırdığını, ikinci kez ıslah yasağı gereği bu yöndeki talebin reddi gerektiğini, ıslah edilen miktarın zamanaşımına uğradığını, emsal ücreti hesabının asgari ücret üzerinden hesaplama yapılması gerekirken hatalı hesaplama yapıldığını, müvekkili kurumun sorumluluğunun Zorunlu Mali Sorumluluk Sigortası yaptırılmamış araç sürücüsünün kusuru oranında olduğunu, bu nedenle müştereken ve müteselsilen tazminata hükmedilmiş olmasının hatalı olduğunu, temerrüt tarihinin hatalı olduğunu, müvekkili kurum dava açılmadan önce temerrüde düşmediğinden faiz başlangıç tarihinin dava tarihi olması gerektiğini belirterek istinaf yasa yoluna başvurmuştur.
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Mahkemece ilk verilen "Davanın kabulüne " ilişkin hükmün istinaf edilmesi üzerine Dairemizin 05/12/2019 tarih, 2018/ 4612 Esas ve 2019/ 3900 Karar sayılı kararı ile "...
@@ -104,6 +114,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı ... A.Ş. ile dav
 
 ## İstanbul BAM 40. HD 2023/775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905995800)
+
 Dava, trafik sigortası bulunmayan aracın sebebiyet verdiği trafik kazasından kaynaklanan sürekli iş göremezlik tazminatı istemine ilişkindir.
 
 Davanın belirsiz alacak davası olarak açıldığı, belirsiz alacak davası açma şartlarının bulunduğu, belirsiz alacak davalarında zamanaşımı süresinin alacağın tamamı bakımından dava açılmakla kesileceği ve dava, KTK 109/2. maddesi uyarınca uzamış ceza zamanaşımı süresi olan 8 yıl içerisinde açıldığına (kaza tarihi 17/12/2010; dava açılış tarihi 06/05/2015) göre zamanaşımı ve ıslah edilen kısmın zamanaşımına uğradığına ilişkin istinaf itirazlarında isabet bulunmamaktadır. İlk derece mahkemesince dosyaya kazandırılan Çukurova Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığında görevli adli tıp uzmanları tarafından düzenlenen raporda, kaza tarihinde geçerli olan 11/10/2008 tarih, 2701 sayılı Resmi Gazetede yayınlanan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik hükümlerine göre değerlendirme yapılarak maluliyet oranının hesaplandığı, raporda maluliyetle kaza arasında illiyet bağının kurulduğu ve alanında uzman ehil bilirkişiler tarafından düzenlenen raporun bu haliyle hüküm vermek bakımından yeterli olduğu, bu yöne ilişkin istinaf itirazının yerinde olmadığı görülmektedir.
@@ -114,6 +126,8 @@ Davanın belirsiz alacak davası olarak açıldığı, belirsiz alacak davası a
 HÜKÜM: Yukarıda açıklanan gerekçe ile; A-Davalı vekilinin istinaf başvurusunun kabulü ile,1-Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2023/695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897954700)
 
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 355 inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan inceleme sonunda:Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.Davacının yaralanmasından kaynaklanan sürekli ve geçici sakatlık oranının belirlenmesi için Adli Tıp Kurumu 2 nci İhtisas Kurulu tarafından düzenlenen 18/11/2019 gün ve 23620 sayılı raporda, davacının iyileşme süresi içerisinde başka birinin bir ay süreyle yardımına gereksinim duyabileceğinin bildirilmesi, bilirkişiler tarafından da bu rapora göre davacı lehine bir ay süreyle bakıcı gideri zararının hesaplanmasında isabetsizlik görülmemiş;
 2918 sayılı Karayolları Trafik Kanununun (KTK) 85 inci maddesinin 1 inci fıkrası ve son fıkrası ile aynı Kanunun 88 inci maddesinin 1 inci fıkrası uyarınca Bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunlar müteselsil olarak sorumlu tutulmalarının gerekmesi, 6098 sayılı Türk Borçlar Kanununun 61 inci maddesinin, 1 inci fıkrası uyarınca, birden çok kişi birlikte bir zarara sebebiyet verdikleri veya aynı zarardan çeşitli sebeplerden dolayı sorumlu oldukları takdirde, haklarında müteselsil sorumluluğa ilişkin hükümler uygulanmasının gerekmesi ve aynı Kanunun 163 üncü maddesi uyarınca da müteselsil borçlulardan her birinin zararın tamamından sorumlu olması, somut uyuşmazlıkta ise kazanın oluşumunda davacının kusurunun bulunmadığının anlaşılması karşısında, kazaya karışan motosikletin ZMSS poliçesini düzenleyen davalı sigorta şirketinin zararın tamamından poliçedeki limitler dahilinde sorumlu tutulmasının yerinde olduğu sonucuna ulaşılmış; davacı vekilinin davayı açmadan önce davalı sigorta şirketine 5/2/2018 günü ulaşan dilekçeyle başvurduğu gözetildiğinde, KTK'nin 97 nci maddesinde öngörülen
@@ -130,6 +144,8 @@ Belgeye dayanmayan tedavi giderleri (geçici iş göremezlik, bakıcı gideri, t
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... Sigorta AŞ vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1 inci maddesi gereğince esastan reddine …
 
 ## İzmir BAM 11. HD 2023/679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888127500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının trafik kazası sonucunda meydana gelen hasara ilişkin talepte kaza tarihi itibariyle mahkememizde görülen dosya nedeniyle belirsiz alacak davasına konu edilip edilmeyeceğidir. HMK'nın 107. maddesine göre: (1) Davanın açıldığı tarihte alacağın miktarını yahut değerini tam ve kesin olarak belirleyebilmesinin kendisinden beklenemeyeceği veya bunun imkânsız olduğu hâllerde, alacaklı, hukuki ilişkiyi ve asgari bir miktar ya da değeri belirtmek suretiyle belirsiz alacak davası açabileceği belirtilmektedir.
 

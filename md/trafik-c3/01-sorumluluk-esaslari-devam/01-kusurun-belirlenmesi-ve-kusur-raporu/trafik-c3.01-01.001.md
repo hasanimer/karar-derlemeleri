@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152115900)
+
 Yönetmeliğin 8. maddesinin (f) fıkrasında açıkça raporda engel oranının yazılmayacağının ifade edilmesi aynı zamanda yönetmeliğin EK.3 de bulunan Çocuklar İçin Özel Gereksinim Raporu (ÇÖZGER) Mevzuatla Uyum Arandığında Kullanılacak Tablo incelendiğinde engel oranı olarak %20 nin altındaki oranların gösterilmediği, Yönetmeliğin amacının engellilik oranları arasında çocukların özel gereksiniminin olup olmadığı ile ilgili olduğu oysa TBK 54. maddesi gereği kişinin bedensel zararının belirlenmesi için “Çalışma gücünün azalmasından ya da yitirilmesinden doğan kayıplar” belirlenerek küçüğün sürekli iş gücü kaybı oranının belirlenerek buna bağlı olarak bedensel zararları tespit edilmesi gerektiği anlaşıldığından çocukların trafik kazası sonucu sürekli sakatlık oranlarının tespitinde Çocuklar İçin Özel Gereksinim Değerlendirmesi Hakkında Yönetmeliğin uygulanma imkanın olmadığı ve Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik ve eklerinin uygulanması gerektiği anlaşılmaktadır." açıklamasına göre Çocuklar İçin Özel Gereksinim Değerlendirmesi Hakkında Yönetmeliğin somut uyuşmazlıkta uygulanma imkanın olmadığından, dosya içerisinde bulunan maluliyet raporu tazminatın
 belirlenmesinde kaza tarihinde yürürlükte bulunan ve emsal olarak alınan Yargıtay kararında da belirtildiği üzere Erişkinler için Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerine göre düzenlenmiş olduğundan maluliyet raporuna ilişkin istinaf yerinde görülmemiştir.Somut olayda; trafik kazasının meydana gelmesinde istiap haddi aşımının etkili olup olmadığının belirlenmesi bakımından değerlendirme yapılmamış olması doğru olmamıştır. Yine mahkemece ATK trafik ihtisas Dairesi'nden aldırılan kusur raporunda istiap haddinin tartışılmadığı görülmüştür. Mahkemece bu yönde araştırma yapılmadan anne ve babanın sorumluluğu yönünde değerlendirme yapılmadan karar verilmesi eksik incelemeye dayalı olmuştur.
 
@@ -29,6 +31,8 @@ O halde İlk Derece Mahkemesince yapılması gereken dosya kapsamındaki tüm id
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2025/966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140936100)
 
 Davalı vekili dosyaya sunduğu cevap dilekçesinde; davacının, iddia ve taleplerini kabul etmediklerini, taleplerinin haksız, hukuka ve hakkaniyete aykırı olduğunu, motosiklet sürücüsü hakkında ceza yargılaması henüz derdest konumda olduğunu, motosiklet sürücüsünün kazanın meydana geldiği hususunda kesinleşmiş bir mahkeme kararı bulunmadığını, motosiklet sürücüsünün kazanın meydana gelmesinde kusurlu olduğunun kabulü halinde dahi kaza mahallinin sebepsiz yere terk edildiği hususunda da somut delil ya da belge sunulmadığını, davacının davalı müvekkili şirkete rücu etmesine ilişkin yasal koşulların bulunmadığını, bu sebeple huzurdaki davanın usulden reddine karar verilmesini, sürücü ...'ın davaya konu talihsiz kaza nedeniyle ifadesi alınmak üzere emniyete götürüldüğünü, bu sebepten dolayı kaza mahallinden ayrılmak zorunda kaldığını, bu durumun emniyet kayıtları ile sabit olduğunu, sürücü ...'ın trafik ekiplerinin çalışması sonucunda yakalanması ve olay yerine intikal ettirilmesi gibi bir durumun söz konusu olmadığını, bu nedenle davacının rücu hakkına ilişkin tüm iddia ve taleplerinin soyut iddialardan ibaret olduğunu ve reddinin gerektiğini, sürücü ...'a izafe edilecek herhangi bir
 kusur bulunmadığını, neticeten davanın öncelikle usulden, esasa girilmesi halinde esastan reddine karar verilmesini talep etmiştir.
@@ -55,6 +59,8 @@ Davacının faiz talep edebilmesi için ayrıca bir ihtar ile temerrüde düşü
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 08/01/2025 tarih ve 2022/1083 E. - 2025/12 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla asıl ve birleşen dosya davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2025/966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136352700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kısmen kabul ve kısmen reddi ile; sürekli iş göremezlikten kaynaklanan 146.458,17 TL ve bakıcı gideri zararından kaynaklanan 1.235,03 TL olmak üzere toplam 147.693,20 TL maddi tazminatın 05.09.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, davacının geçici iş göremezlik sebebine dayanan maddi tazminat talebinin reddine karar verildiği görüldü.
 
@@ -101,6 +107,8 @@ hükümlerinin hukuki yorum niteliğinde olmayıp kusur dağılımında gerekçe
 
 ## İstanbul BAM 40. HD 2025/933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156569400)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede:Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 Adli Tıp Kurumu (ATK) Trafik İhtisas Dairesi tarafından düzenlenen 20/10/2022 gün ve ... sayılı raporda, sevk ve idaresindeki otobüs ile gündüz vakti, yerleşim yeri dışı devlet yolunda seyir halinde iken, hızını aracının teknik özellikleri ile mahaldeki hava - yol ve zemin koşullarına göre düzenlemeyen, seyrini taşıt trafiğine açık şeritler dahilinde sürdürmesi gerekirken, bu hususlara uymayan, sevk ve idare hatasıyla yolun sağından yol dışı kaldığı anlaşılan davalı sürücü ...'in %100 oranında kusurlu olduğunun bildirilmesi; böylece davalı sürücü ...'in yönetimindeki... plakalı otobüs ile otobüste yolcu olarak bulunan ...'ın kaza sırasındaki konumları ve ve adı geçen davalı sürücünün davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranının yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde, dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun olarak saptandığının anlaşılması;
 2918 sayılı Karayolları Trafik Kanunu'nun 85'inci maddesinin 1'inci ve son fıkrası ile 88'inci maddesinin 1'inci fıkrası uyarınca, bir motorlu aracın katıldığı bir kazada, bir üçüncü kişinin uğradığı zarardan dolayı, birden fazla kişi tazminatla yükümlü bulunuyorsa, bunların müteselsil olarak sorumlu tutulmaları karşısında, davalı ... - ...
@@ -110,6 +118,8 @@ Adli Tıp Kurumu (ATK) Trafik İhtisas Dairesi tarafından düzenlenen 20/10/202
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere:I-Davalı ... -... Şirketi vekili yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1'inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2025/920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151817500)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -127,6 +137,8 @@ giderilmiş olduğu, kazanın oluş şekli ve dosya kapsamına uygun olduğu anl
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2025/915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155809900)
 
 Davalı ... vekili asıl davada cevap dilekçesinde, davanın reddine karar verilmesini talep etmiştir.
 

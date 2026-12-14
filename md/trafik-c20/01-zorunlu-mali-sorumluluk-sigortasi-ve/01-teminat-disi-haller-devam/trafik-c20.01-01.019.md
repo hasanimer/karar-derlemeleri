@@ -46,6 +46,8 @@ Davacı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sa
 
 ## İstanbul BAM 8. HD 2021/1125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669211500)
+
 Davacının talebini dayandırdığı 10/07/2014-10/07/2015 vadeli, K-52197985-0-0 sayılı poliçede sigortalı aracın seyir halinde iken haricen sirayet eden ve/veya çarpan sudan kaynaklanan mekanik hasarların teminat dışı olduğuna dair herhangi bir kayıt bulunmadığından sigorta ettirenin kasti bir eyleminden kaynaklanmadığı sürece "5684 Sayılı Kanunun 11/4.maddesine göre" davacının derdest davaya konu ettiği tazminat talebinin davalı sigortacının, davacı yararına düzenlediği sigorta poliçesi kapsamında değerlendirilmesinin gerektiği; bu noktada, rizikonun varlığını ispat yükü davacıya ait ise de, kural olarak, TTK. 1421. maddesi uyarınca sigortacı geçerli bir sigorta ilişkisi kurulduktan sonra oluşan rizikolardan sorumlu olup aynı Yasanın 1409-(2). maddesi hükmüne göre, rizikonun, teminat dışında kaldığına ilişkin savunmanın, sigortacı tarafından kanıtlanması gerektiği; rizikonun varlığını davacı kanıtlamış ve esasen bu husus dosya kapsamı ile de sabit olduğu, bahse konu aracın uyuşmazlığa konu kaza ile birlikte toplam 3 hasar kaydının bulunduğu, aracın serbest piyasa koşullarında dava konusu hasardan önceki 2.
 El piyasa değerinin 190.500,00 TL olduğu, dava konusu hasardan sonra ise 120.000,00 TL olduğu, Yargıtay içtihatları gereği gerçek zararın hasar tarihi itibariyle 190.500,00 TL- hasardan sonraki değeri 120.000,00 TL arasındaki bedelin düşülmesiyle kalan 70.500,00 TL olacağı, aracın tamir sürecinin (7) günden uzun sürecek olmasına rağmen, davalı şirketin sigorta poliçesi kapsamında, kaza başına maksimum (7) günlük araç kiralama bedelini karşılamasının gerekmesine göre, 7x200,00 TL=1.400,00 TL ikame araç kira bedeli ile birlikte davacının uğradığı gerçek zararın 71.900,00 TL bulunduğu, riziko kapsamında davacıya ait araçta oluşan onarım bedelinin ise; KDV hariç 65.400,00 TL olduğu dikkate alındığında, Kara Araçları Kasko Sigortası Genel Şartları 3.3.2.2 maddesinin somut olayda uygulanma ihtimali bulunmadığı anlaşılmakla denilmek suretiyle; davanın kısmen kabulü ile 71.900,00 TL maddi tazminatın davalıdan tahsili ile davacıya ödenmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
 
@@ -54,6 +56,8 @@ El piyasa değerinin 190.500,00 TL olduğu, dava konusu hasardan sonra ise 120.0
 HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili ile davalı sigorta şirketi vekili tarafından yapılan istinaf başvurularının yukarıda açıklanan nedenlerle HMK.m.353/1-b/1 hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Kayseri BAM 3. HD 2021/1059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682864400)
 
 Dava; trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkin olup, dosya içeriğine, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, Kayseri 3.
 
@@ -64,10 +68,14 @@ KTK'nun 96/1. maddesi gereği, garame hesabının trafik sigorta poliçesinden t
 
 ## İstanbul BAM 8. HD 2021/1008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664198800)
+
 Ancak mahkememizce yanılgılı değerlendirme yapılarak davadan önce yapılan tüm ödeme ile davacının tüm zararlarının karşılandığı aktüer raporuyla tespit edilmesine rağmen 3.627,54 TL geçici iş göremezlik tazminatı bedeline sehven hükmedilmiştir. " gerekçesiyle "1-Davanın KISMEN KABULÜ ile 3.627,54 TL tazminatın 16/04/2012 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine," karar verilmiştir. İlk derece mahkemesi tarafından verilen iş bu karara karşı davalı vekili tavzih talebinde bulunmuş;mahkemece 23/02/2021 tarihli ek karar ile tavzih talebinin reddine karar verilmesi üzerine davacı vekili ile davalı vekili süresinde istinaf başvurusunda bulunulmuştur. Davacı vekilinin istinaf nedenleri: Kararın kesin olmadığına, mahsup işleminin sürekli maluliyet talebinden yapılması gerektiğine, vekalet ücreti ile yargılama giderlerine ilişkin hükmün hatalı bulunduğuna yöneliktir. Davalı vekilinin istinaf nedenleri: Kararın kesin olmadığına, tavzih taleplerinin reddi kararının doğru olmadığına, davanın reddine karar verilmesi gerekirken kısmen kabulüne karar verilmesi hatalı bulunduğuna.
 Bakıcı giderlerinin teminat dışı bulunduğuna, davalının sorumluluğunun bulunmadığına yöneliktir. İstinaf edenlerin sıfatı ile istinaf nedenleri ve istinaf kapsamına göre yapılan incelemede: Dava, trafik kazasından kaynaklanan maddi tazminat talebine ilişkindir. Davaya konu kazanın, 23/06/2009 tarihinde plakası belirlenemeyen bir aracın yaya konumunda bulunan davacıya çarpması ile oluştuğu; kaza sonucunda davacının yaralandığı anlaşılmaktadır. 1-Davacı, HMK 107. maddesine dayalı olarak belirsiz alacak davası olarak açtığı davada, fazlaya ilişkin haklarını saklı tutarak sürekli ve geçici iş göremezlik ve bakıcı giderleri için şimdilik 1.000,00 TL maddi tazminat bedelinin davalıdan tahsiline karar verilmesini istemiş; Bilahare 17/11/2020 havale tarihli beyan dilekçesi ile dava değerini toplamda 5.285,07 TL bedele yükseltmiştir.
 
 ## Trabzon BAM 4. HD 2021/713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704828600)
 
 Davalı vekili cevap dilekçesinde özetle; zaman aşımı defilerinin bulunduğunu, sigortalı araç sürücüsünün kusurlu olduğunu, davacının talebinin teminat dışında olduğunu, tam kusurlu sürücü mirasçılarının destekten yoksun kalma tazminatı talebinde bulunamayacağını, sigortalı araç sürücüsünün sorumluluk sigortası kapsamında 3. kişi olarak kabul edilemeyeceğini beyan ederek davanın reddini istemiştir.
 
@@ -84,6 +92,8 @@ Dava, destekten yoksun kalma tazminatına ilişkindir.
 KTK'nun 92/g maddesine göre hak sahibinin kendi kusuruna denk gelen tazminat talepleri sigorta kapsamı dışındadır. Bu madde halen yürürlüktedir. Ancak 2918 sayılı Yasanın 92/g maddesi 14/04/2016 tarih ve 6704 sayılı Yasanın 4. maddesi ile değişmiş olup bu hali ile kaza tarihinde uygulanması mümkün değildir. Dolayısıyla kaza tarihi yasanın değişme tarihinden önce olduğundan ve bu davada uygulanamayacağından davalı vekilinin bu yöne ilişkin istinaf itirazları yerinde görülmemiştir.
 
 ## İstanbul BAM 8. HD 2021/567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641713900)
 
 Dava, destekten yoksun kalma tazminatı talebine ilişkindir.
 
@@ -124,6 +134,8 @@ Davacı vekilinin ve davalı ... Sigorta AŞ vekilinin yerel mahkeme kararına y
 
 ## İstanbul BAM 40. HD 2021/415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649518100)
+
 İstinafa konu bir uyuşmazlık trafik kazasında vefat eden ...'in işleten konumunda olması nedeniyle ölümünden kaynaklı destekten yoksun kalma tazminatının sigortacısından talep edilip edilemeyeceği, bir başka ifade ile rizikonun teminat kapsamında olup olmadığı noktasında toplanmaktadır. Anayasa'nın 152 ve 153. maddelerinde öngörülen düzenlemelere göre Anayasa Mahkemesinin iptal kararlarının Resmi Gazetede yayımlanarak yürürlüğe girmesi ile birlikte, elde bulunan ve kesinleşmemiş tüm davalarda uygulanmasının zorunlu olması karşısında, “iptal kararının” Resmi Gazete'de yayımlandığı tarihten sonra; HMK 33. maddesi uyarınca, yürürlükteki yasaları uygulamakla yükümlü bulunan mahkemelerin iptal kararı ile yok hükmünde olan ve böylece yürürlükten kalkan bir yasa maddesine dayanarak inceleme yapma ve karar verme yetkileri bulunmamaktadır. (İBBGK.nun 1960/21 Esas ve 9 sayılı kararı; HGK'nın 21.01.2004/10-44 Esas ve 19 Sayılı; ayrıca 07.04.2004 gün, 214 E ve 19 sayılı ve 2004/448 Esas ve 461 sayılı kararları).
 01.06.2015 tarihinden sonra gerçekleşen davaya konu kaza ile ilgili olarak sözü geçen tarihte yürürlüğe giren genel şartların A.6. maddesi (d) bendindeki "destekten yoksun kalan hak sahibinin, sigortalının sorumluluk riski kapsamında olmakla beraber destek şahsının kusuruna denk gelen destek tazminatı taleplerinin teminat dışı bırakılmasına" ilişkin düzenleme ile bu düzenlemenin kanuni dayanağı olan 6704 sayılı yasanın 4. maddesi ile değişik 2918 sayılı Kanunun 92. maddesinin birinci fıkrasına eklenen (i) bendinde düzenlenen "bu kanun çerçevesinde hazırlanan zorunlu mali sorumluluk sigortası genel şartları ve ekleri ile tanımlanan teminat içeriği dışında kalan talepler” şeklindeki düzenlemeler doğrultusunda uygulama yapmak gerekir ise de; istinaf aşamasında, Anayasa Mahkemesinin 17/7/2020 tarihli ve E.:2019/40;
 
@@ -132,6 +144,8 @@ Davacı vekilinin ve davalı ... Sigorta AŞ vekilinin yerel mahkeme kararına y
 KARAR: Yukarıda açıklanan gerekçe ile; 1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi hükmü uyarınca davalı sigorta şirketi vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2021/211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642416800)
 
 Aynı Kanunun 85/1'inci maddesinde; bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yararlanmasına yahut bir şeyin zarara uğramasına sebep olursa, araç işletenin bu zarardan sorumlu olacağı belirtilmiş, anılan Kanununun 85'inci maddesinin son fıkrasında maddesinde ise,“ işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur.” hükmüne yer verilmiş, dava konusu rizikonun gerçekleştiği ve kasko poliçesinin akdedildiği tarihte yürürlükte bulunan Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının A-1'inci maddesinde sigortanın kapsamı, “sigortacı bu poliçede tanımlanan motorlu aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermesinden dolayı 2918 sayılı Karayolları Trafik Kanunu’na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder” biçiminde ifade edilmiştir.
 Yukarıda açıklanan madde hükümlerinden, ZMSS; motorlu bir aracın karayolunda işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına neden olması halinde, o aracı işletenin zarara uğrayan 3'üncü kişilere karşı olan sorumluluğunu belli limitler dahilinde karşılamayı amaçlayan ve yasaca yapılması zorunlu kılınan bir zarar sigortası türü olduğu anlaşılmaktadır. Hemen belirtmek gerekirki, tehlike sorumluluğu niteliğindeki işletenin hukuki sorumluluğunu üstlenen zorunlu mali sorumluluk sigortacısının sorumuluğu da 2918 sayılı KTK'nin 91'inci maddesinde düzenlenen sorumluluğu da tehlike sorumluluğu kapsamında değerlendirilmelidir. Öyleyse, hem işletenin hem de sigortacının sorumluluğu, hukuki niteliği itibarıyla tehlike sorumluluğuna ilişkin olduğundan, uyuşmazlığın bu çerçevede ele alınarak, çözümlenmesi gerekmektedir.
@@ -147,6 +161,8 @@ Destekten yoksun kalma tazminatı isteyebilecek kişiler arasında, mirasçılar
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta Şirketi vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesi kararına karşı yapılan istinaf başvurusunun HMK'nin 353/1-b/1'inci maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2021/6 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623806100)
 
 Ceza mahkemesi dosyasında Adli Tıp Kurumu İstanbul Trafik İhtisas Dairesi'nin 18/09/2015 tarihli raporunda ise sürücü ...'in kazanın meydana gelişinde gece vakti aydınlatmanın bulunmadığı meskun dışı mahalde seyreden sevk ve idaresindeki traktöre bağlı makinenin teknik yapısı da dikkate alındığında fotoğraf ve kamera görüntülerinden görünürlüğünün yetersiz olduğu kanaatine varılmış, gerisinde seyreden otomobilin traktöre bağlı makinenin uzantısına çarptığı olayda tali kusurlu olduğu, ölen sürücü ... olay yerinde seyri sırasında yola gereken dikkatini vermesi, önünde seyreden aracı emniyetli mesafeden takip etmesi gerekirken sevk ve idaresindeki otomobilin önünde seyreden traktöre bağlı makineye arkadan çarptığı olayda dikkat ve özen yükümlülüklerine aykırı hareket etmekle asli kusurlu olduğu açıklanmıştır. Mahkemece ayrı bir kusur bilirkişi raporu alınmadan Adli Tıp Kurumu İstanbul Trafik İhtisas Dairesi raporundaki belirlemelerin ve kusur dağılımının yeterli olduğu görüşünden hareketle aktüarya ek bilirkişi raporunda araç sürücüleri için adli tıp raporundaki tali-asli kusura göre %75-%25 olarak belirlenen kusur oranları kabul edilerek hüküm kurulmuştur.
 Kaza tarihi olan 21/05/2015 tarihi dikkate alındığında somut uyuşmazlığın 2918 sayılı kanunun bu tarihte yürürlükte olan hükümleri ile 01/06/2015 tarihinde yürürlüğe giren Zorunlu Mali Mesuliyet Sigortası Genel Şartlarından önceki genel şartların uygulanması gerekir. 21/05/2015 tarihinde yürürlükte olan 2918 sayılı kanun ve Zorunlu Mali Mesuliyet Sigortası Genel Şartları dikkate alındığında, asıl ve birleşen dava davacılarının, ölenlerin salt mirasçısı sıfatıyla değil, destekten yoksun kalan üçüncü kişi sıfatıyla dava açmış olmalarına, ölüm nedeniyle doğrudan davacılar üzerinde doğan destekten yoksunluk zararının oluşumundaki kusurun davacılara yansıtılamamasına; dolayısıyla araç sürücüsünün veya işletenin kusurlu olmaları halinde, bu kusurun desteğinden yoksun kalan davacıları etkilememesine;

@@ -21,11 +21,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2021/555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640270200)
+
 GEREĞİ DÜŞÜNÜLDÜ: Görülmekte olan dava, davalı sigorta şirketi ile dava dışı sigortalısı arasında düzenlenen kasko poliçesi ile sigortalanan araçta trafik kazası sonrasında meydana gelen hasar nedeniyle sigortalıya ödenecek tutarın dain mürtein sıfatına haiz olduğu ileri sürülen davacı ... A.Ş'ne ödenmesi isteğine ilişkin olup; dain mürtein hakkı sahibi olduğu ileri sürülen davacının yargılama sırasında alacağını ... A.Ş'ye temlik ettiğine dayanılarak davaya ... A.Ş'nin davacı sıfatıyla devam ettiği ve daha sonra davayı ... A.Ş'nin devam ettirdiği anlaşılmaktadır. Mahkemece yapılan yargılama sonucunda; davanın reddine karar verilmesi üzerine karara karşı ... A.Ş vekili tarafından istinaf yasa yoluna başvurulmuş ise de dosya arasında alacağın temlik edildiği ... A.Ş'nin istinaf yasa yoluna başvuran ... A.Ş ile birleşmesine ilişkin kayıt ve belgeler dosya arasında bulunmamaktadır. Bu nedenle; 1-Temlik alan ... A.Ş ile istinaf yasa yoluna başvuran ... A.Ş ile birleşmesine ilişkin kayıt ve belgelerin bulundukları yerden getirtilerek dosyası ile birleştirilmesi için;
 2-Ayrıca, istinaf dilekçesi verilirken, istinaf kanun yoluna başvuru harcı ve tebliğ giderleri de dahil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. Bu karara karşı istinaf yoluna başvurulması halinde, 346 ncı maddenin ikinci fıkra hükmü kıyas yoluyla uygulanır. (HMK. m.344). Dosya kapsamından, davacı sıfatıyla istinaf isteğinde bulunan ... A.Ş'nin yargılama harçlarından muaf olduğu düşünülerek, istinaf harçlarının alınmadığı ve dosyanın bu şekilde yasa yolu incelemesi yapılmak üzere dairemize gönderildiği anlaşılmaktadır. Hükme karşı istinaf yasa yoluna başvuran varlık yönetim şirketi 5411 sayılı Bankacılık Kanunun 143/5 maddesi gereğince kuruluş tarihinden itibaren 5 yıl süre ile harçtan muaf ise de, davacı ... A.Ş'nin alacağını temlik alan ... A.Ş eski adıyla ...
 A.Ş olup, söz konusu şirketin isim değişikliğinden önce 01/02/2008 tarihinde ticaret siciline tescil edildiği ve istinaf yasa yoluna başvurun ... A.Ş'nin kuruluş tarihinin de 2008 olduğu gözetildiğinde, istinaf tarihi olan 11/01/2021 tarihi itibariyle harçtan muaf olunmadığı açıktır. Bu nedenle, istinaf yasa yoluna başvuran ... A.Ş tarafından yatırılmadığı anlaşılan istinaf harç ve giderlerinin alınabilmesi için HMK'nun 344.madde hükümleri uyarınca gerekli işlemlerin yapılması, sonucunun beklenilip değerlendirilmesi ve ondan sonra istinaf incelemesi yapılmak üzere dairemize gönderilmesi için dosyanın ilk derece mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Trabzon BAM 4. HD 2021/147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709961200)
 
 Davalı vekili cevap dilekçesinde özetle; zamanaşımı itirazında bulunduklarını, davacının başvuru şartını yerine getirmediğini, müteveffanın kazanın oluşmasına kendi kusuru ile sebebiyet verdiğini, davayı kabul anlamına gelmemek kaydı ile hesaplanacak tazminattan hakkaniyete uygun bir indirim yapılması gerektiğini, müteveffanın davacılara destek olduğu hususunun ispatlanmasının zaruri olduğunu beyan ederek davanın reddini istemiştir.
 
@@ -50,6 +54,8 @@ Davalı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile Trabzon Asliye Ti
 
 ## İstanbul BAM 9. HD 2019/491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492640900)
+
 Dava değer kaybı için maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -59,6 +65,8 @@ Dava dışı araç sahibi ile davacı arasında yazılı olarak yapılan temlik 
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/1272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450263600)
 
 Davacı vekili dava dilekçesi ile; davalı şirkete sigortalı dava dışı ...'e ait ... plakalı aracın 17/01/2018 tarihinde dava dışı ...'e ait ... plakalı araca çarpması şeklinde maddi hasarlı trafik kazası meydana geldiğini, bu kazadan kaynaklanan tazminat alacağını dava dışı ....'in müvekkiline temlik ettiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 300,00-TL değer kaybı bedeli ve 236,00-TL özel ekspertiz ücretinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -76,6 +84,8 @@ Mahkemece, davacının tazminat isteme hakkı bulunduğu kabul edilerek işin es
 Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf talebine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2018/183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561784100)
 
 Noterliğinin 30/05/2011 tarih ve ... yevmiye no'lu vekâletnamesinde ... vekil olarak tayin edildiği, ... tarafından da araçta meydana gelen değer kaybının tahsili talebinin düzenlenen temlik sözleşmesi ile davacıya temlik edildiği, vekâletname ve temliknamenin kanunun aradığı şartları haiz olmasına rağmen asıl davanın dava şartı yokluğu nedeniyle reddine karar verilmesinin hatalı olduğu, birleşen davada kaza tarihinin 26/04/2015 olduğu, değer kaybı zararının tahsili talebiyle 10/04/2017 tarihinde sigorta şirketine ihtarname gönderildiği, sigorta şirketine başvuru yapılması nedeniyle zamanaşımının durması nedeniyle zamanaşımı süresi dolmadan açılan davanın zamanaşımı nedeniyle reddine karar verilmesinin hatalı olduğu hususlarına ilişkindir.Asıl dava ile birleşen dava 06/04/2015 ve 26/04/2015 tarihlerinde meydana gelen kazalarda hasara uğrayan araçların değer kaybı zararı ve değer kaybının belirlenmesi için yaptırılan ekspertiz ücretlerinin davalı sigorta şirketinden tahsili talebine ilişkin bulunmaktadır. 1)Asıl davada davacı taraf kazaya karışan ve maliki ... olan ... plâkalı araçta meydana gelen değer kaybı ile ekspertiz ücretini talep etmiştir.
 Davacı taraf ... tarafından düzenlenen Beşiktaş .... Noterliğinin 30/05/2011 tarih ve.... yevmiye no'lu vekâletnamesi ile ... vekil olarak tayin edildiği, ... tarafından da temlikname ile araçtaki değer kaybı ve diğer taleplerin kendisine temlik edildiğini ileri sürmektedir. Ancak Beşiktaş ... Noterliğinin 30/05/2011 tarih ve ... yevmiye no'lu vekâletnamesi incelendiğinde ... plâkalı araçta meydana gelmiş veya gelecek değer kaybı zararı ile ekspertiz ücretinin tahsili talebiyle ilgili olarak .... vekil tayin edildiğine ilişkin bir ibare bulunmadığı gibi, vekil olunan ... temlik yetkisi verildiğine dair bir düzenleme de yer alamamaktadır.

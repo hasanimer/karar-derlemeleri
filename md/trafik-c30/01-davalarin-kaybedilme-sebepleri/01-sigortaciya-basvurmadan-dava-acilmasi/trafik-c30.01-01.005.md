@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2021/1415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714710400)
+
 Böylece davacıya ait otomobilin kaza tarihindeki hasarsız emsallerinin değeri ile uğramış olduğu hasar ve onarımının ardından satılması durumundaki 2'nci el piyasa değeri arasındaki farktan oluşan değer kaybının, diğer bir anlatımla hasar görmeden önceki değeri ile hasar görmesinin ardından onarılmış durumdaki satış bedelinin piyasa koşullarına uygun biçimde belirlendiğinin anlaşılması karşısında, HMK'nin 279'uncu maddesine uygun düzenlenen ve dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan bilirkişinin raporunun hükme esas alınmasında hukuka aykırılık bulunmadığından davalı ...AŞ vekilinin bu konulara yönelen istinaf başvurusu yerinde görülmemiştir.Tazminat talebine konu 22/03/2015 günü meydana gelen kazaya ilişkin eldeki davanın, dava şartı niteliğindeki dava yoluna gidilmeden önce sigorta şirketine yazılı başvuruda bulunması zorunluluğuna ilişkin 2918 sayılı Karayolları Trafik Kanununun (KTK) 97'nci maddesinde değişiklik yapan 6704 sayılı Kanunun yürürlüğe girdiği 25/4/2016 gününden önce 27/7/2015 tarihinde açıldığının anlaşılması karşısında davalı ...
 Sigorta AŞ vekilinin dilekçesinde ileri sürdüğü dava açılmadan önce müvekkili sigorta şirketine başvurulması gerektiğine ilişkin istinaf nedeni isabetsizdir. Olayda uyuşmazlık, haksız eylemden kaynaklanmaktadır. Haksız eylem faili, ihtar ve ihbara gerek olmaksızın, zararın doğduğu anda, başka bir anlatımla haksız eylem tarihinden itibaren zararın tamamı için temerrüde düşmüş sayılır. Dolayısıyla zarar gören, haksız eylem tarihinden itibaren temerrüt faizi isteme hakkına sahiptir. O halde, haksız fiil faili veya işleten yönünden, maddi tazminata ilişkin faiz başlangıcının kaza tarihinden itibaren olması gerekir. Kazaya karışan ve davacının zarara uğramasına neden olan aracın ZMSS poliçesini akdeden taraflardan olan davalı ... AŞ yönünden ise;
 
@@ -32,6 +34,8 @@ Dosya kapsamından, dava açılmadan önce davalı sigorta şirketine başvuru y
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2021/1400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698365600)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı istemine ilişkindir.
 
@@ -47,6 +51,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta AŞ v
 
 ## İzmir BAM 11. HD 2021/1074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682411100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı nezdinde sigortalı araç sürücüsünün % 100 kusuruyla kazanın gerçekleştiği, davalı tarafından yapılan ödemenin mahsubu ile 2.720,33 TL hasar, 1.500,00 TL değer kaybından davalının sorumlu olduğu gerekçesiyle davanın kabulü ile toplam 4.220,00 TL'nin tahsiline karar verilmiştir.
 
 …
@@ -59,6 +65,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 40. HD 2021/98 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627495000)
+
 Sulh Ceza Mahkemesinin 2012/413 Esas sayılı ceza dosyası üzerinden "...şimdi iyileştim, kazadan dolayı herhangi bir rahatsızlığım yoktur, herhangi bir şikayetim yoktur, şikayetimden vazgeçiyorum" şeklinde beyanda bulunduğuna göre zamanaşımı süresinin zararın ve failin öğrenildiği kaza tarihinden itibaren başlatılması gerekmektedir.Davaya konu trafik kazasının 23/04/2011 tarihinde meydana geldiği, eldeki davanın 01/10/2019 tarihinde açıldığı, buna göre kazada yaya olarak cismani zarara uğrayan davacının yaralanması aynı zamanda suç teşkil ediyor olması nedeniyle eylem tarihinde yürürlükte bulunan 5237 sayılı Ceza Kanunu gereğince uzamış zamanaşımı süresinin 8 yıl olduğu, olayda zamanaşımını kesen veya durduran bir sebep bulunmaması durumunda davanın zamanaşımına uğramış olacağı, ne var ki olayda zamanaşımı süresini kesen bir sebep bulunmadığı, ancak davacının dava öncesinde sigorta şirketine ve arabuluculuğa başvurduğu, davacının eldeki davayı açmadan önce 6704 sayılı Yasayla değişik 2918 sayılı KTK'nun 97. maddesi uyarınca sigorta şirketine başvurması gerektiği, sigorta şirketine başvurmadan eldeki davanın açılamayacağı, dolayısıyla olumsuz dava şartı teşkil eden sigortaya başvuru
 zorunluluğunun, zamanaşımı süresini durduran bir sebep olarak kabul edilmesi gerektiği, aksinin kabulü durumda Kanunda, BK 148. madde uyarınca kesin olarak düzenlenmiş ve tarafların anlaşmasıyla dahi kısaltılamayacak mahiyetteki zamanaşımı sürelerinin sigortaya başvuru ve sonrasındaki devam edecek işlemler süresince kısalması sonucunun doğacağı, bunun da kanuna uygun düşmeyeceği, kaldı ki bu kabul şeklinin BK 153/6. maddesine de uygun düştüğü karşısında sigortaya yapılan başvuru tarihi olan 06/03/2019 tarihi itibarıyla başvurunun zamanaşımı süresi içerisinde yapıldığı ve bu tarih itibarıyla zamanaşımı süresinin durması gerektiği, başvurudan sonuç alınmaması üzerine hemen akabinde arabuluculuğa başvurulduğu ve (155 sayılı Kanun ile 6325 sayılı Kanun'a eklenmesi kabul edilen 18/A maddesinin 15. bendi uyarınca arabuluculağa başvuru sureyi durdurur) arabuluculuk görüşmeleri sonucunda anlaşmazlık tutanağının düzenlendiği, anlaşmazlık tutanağının düzenlendiği tarih olan 21/06/2019 tarihinden itibaren zamanaşımı süresinin kaldığı yerden işlemeye başlayacağı, zamanaşımı süresinin duruduran sigortaya müracaat tarihi olan 06/03/2019 tarihinden itibaren zamanaşımı süresinin dolacağı
 23/04/2019 tarihi arasında 48 gün olduğu, buna göre davanın zamanaşımı süresinin kaldığı yerden başlayacağı tarih olan 21/06/2019 tarihinden itibaren en geç 48 gün içerisinde 08/08/2019 tarihine kadar davanın açılması gerektiği, ne var ki eldeki davanın bu süre geçtikten sonra 01/10/2019 tarihinde açıldığı, dolayısıyla davanın açıldığı tarih itibarıyla davanın zamanaşımına uğramış olduğu görülmektedir.Bu durumda ilk derece mahkemesince davanın zamanaşımı nedeniyle reddine karar verilmiş olmasında usul ve yasaya aykırılık bulunmamakta olup davacı vekilinin istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
@@ -66,6 +74,8 @@ zorunluluğunun, zamanaşımı süresini durduran bir sebep olarak kabul edilmes
 KARAR: Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi hükmü uyarınca davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2020/3842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608152000)
 
 İlk Derece Mahkemesince hükme esas alınan maluliyet raporunun davacının maluliyet oranının tespiti açısından kaza ile yaralanma arasındaki illiyet bağı da açıklanarak kaza tarihi itibari ile yürürlükte bulunan Yönetmelik hükümlerine uygun şekilde düzenlenmiş olmasına göre bu yöne değinen istinaf itirazı yerinde değildir. 2918 sayılı Karayolları Trafik Kanunu'nun 97. maddesinde 6704 sayılı Kanun'un 5. maddesiyle değişiklik yapılarak, zarar görenin, dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerektiği düzenlenmiş, aynı değişiklikle Sigorta kuruluşunun başvuru tarihinden itibaren en geç 15 gün içinde başvuruyu yazılı olarak cevaplamaması veya verilen cevabın talebi karşılamadığına ilişkin uyuşmazlık olması hâlinde, zarar gören dava açabileceği veya 5684 sayılı Kanun çerçevesinde tahkime başvurabileceği belirtilmiştir. 6704 sayılı Kanun'un 26.04.2016 tarih, 29695 sayılı Resmi Gazete'de yayımlanması ile yayım tarihi olan 26.04.2016 tarihinden itibaren KTK'nın 97. maddesinde yapılan değişiklik yürürlüğe girmiştir.
 Yasal değişiklikle birlikte, artık mahkemeye dava açılmadan önce ilgili sigorta kuruluşuna yazılı olarak başvuru yapılması zorunlu hale getirilmiştir.KTK'nın 97. maddesi ile getirilen bu başvuru koşulu HMK’nın “dava şartlarını” düzenleyen 114/2. maddesinde yer alan "Diğer kanunlarda yer alan dava şartlarına ilişkin hükümler saklıdır." hükmü kapsamında özel bir dava şartıdır. Dava şartları, davanın esası hakkındaki yargılamanın devamı için gerekli olan şartlar olup, davanın açılabilmesi için değil, mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır. HMK'nın 115/2. maddesi uyarınca mahkeme dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı, dava şartı yokluğu sebebiyle usulden reddeder.
@@ -95,6 +105,8 @@ KTK'nın 97.maddesine değişiklik sonucu getirilen, dava açılmadan önce sigo
 
 ## İstanbul BAM 9. HD 2019/4103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559116200)
+
 2918 sayılı Karayolları Trafik Kanunu'nun 97. maddeside 6704 sayılı Kanun'un 5. maddesiyle değişiklik yapılarak, zarar görenin, dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerektiği düzenlenmiş, aynı değişiklikle Sigorta kuruluşunun başvuru tarihinden itibaren en geç 15 gün içinde başvuruyu yazılı olarak cevaplamaması veya verilen cevabın talebi karşılamadığına ilişkin uyuşmazlık olması hâlinde, zarar gören dava açabileceği veya 5684 sayılı Kanun çerçevesinde tahkime başvurabileceği belirtilmiştir. 6704 sayılı Kanun'un 26.04.2016 tarih, 29695 sayılı Resmi Gazete'de yayımlanması ile yayım tarihi olan 26.04.2016 tarihinden itibaren KTK'nın 97. maddesinde yapılan değişiklik yürürlüğe girmiştir. Sigorta kuruluşuna yazılı başvuru halinde eklenmesi gereken belgelere madde metninde açıkça yer verilmemiş; Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının B.2.2.1 maddesinde ise kaza veya zararın tespit edilebilmesi için gerekli tüm belgeler ifadesi kullanılarak tek tek belgelerin sayılması yoluna gidilmemiştir.
 Ayrıca sigortacının hak sahibinden münhasıran hak sahibinin tazminat hakkını etkileyen bilgi ve belgeleri talep edebileceği düzenlenmiştir. Bu düzenleme sigorta şirketi için belirlenen sekiz günlük ödeme süresinin başlangıcı için önem taşıyacaktır. Yasal değişiklikle birlikte, artık mahkemede dava açılmadan önce ilgili sigorta kuruluşuna yazılı olarak başvuru yapılması zorunlu hale getirilmiştir. KTK'nın 97. maddesi ile getirilen bu başvuru koşulu HMK’nın “dava şartlarını” düzenleyen 114/2. maddesinde yer alan "Diğer kanunlarda yer alan dava şartlarına ilişkin hükümler saklıdır." hükmü kapsamında özel bir dava şartıdır. Dava şartları, davanın esası hakkındaki yargılamanın devamı için gerekli olan şartlar olup, davanın açılabilmesi için değil, mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır. HMK'nın 115/2 maddesi uyarınca mahkeme dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir.
 
@@ -109,6 +121,8 @@ Eksik olduğu bildirilen Yönetmelikteki kriterleri sağlayan maluliyet oranın�
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun KABULÜ ile; yukarıda esas ve karar numarası yazılı İtiraz Hakem Heyeti kararının HMK'nın 353/1-a/6. maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2019/819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495792500)
 
 Sigortacılık Yasasının 13.ve zorunlu trafik sigortası genel şartlarının C.7.maddesinde belirtilen ve dava şartı niteliğnde bulunan yazılı başvuruda bulunma zorunluluğu şartını gerçekleştirdiği, sigorta şirketinin başvuruya cevabında eksik olduğunu bildirdiği belgelerin niteliği gözetildiğinde bu eksikliklerin başvuru şartının yerine getirilmediği sonucunu doğurmayacağının da açık olmasına göre davalı vekilinin tüm istinaf itirazlarının HMK.m.353/1-b-1 hükmü uyarınca esastan reddine karar verilmesi gerektiği sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir.
 

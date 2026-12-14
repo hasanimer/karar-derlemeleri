@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2026/248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193518300)
+
 Yargıtay’ın yerleşik uygulamasına ve öğretideki genel kabule göre, maddi olgunun tespitine ilişkin ceza mahkemesi kararı hukuk hakimini bağlar.Ceza mahkemesinde bir maddi olayın varlığı ya da yokluğu konusundaki kesinleşmiş kabule rağmen, aynı konunun hukuk mahkemesinde yeniden tartışılması olanaklı değildir. (Yargıtay HGK'nun 11/10/1989 gün E:1989/11-373, K:472 ve 27/04/2011 gün ve E:2011/17-50, K:2011/231 sayılı ilamları) 6098 sayılı Borçlar Kanunu 74. maddesi (818 sayılı BK'nın 53.m) gereğince hukuk hakimi kusurun mevcudiyetine ilişkin Ceza Mahkemesi kararı ile bağlı değil ise de Ceza Mahkemesinde kusurlu olduğu kabul edilerek hakkında mahkumiyet kararı verilen kimse Hukuk mahkemesinde tamamen kusursuz kabul edilemez.
 Ceza mahkemesinin mahkumiyet kararındaki fiilin "hukuka aykırılığını" ve "illiyet bağının varlığını" saptayan maddi olgu konusundaki kabul hukuk hakimini de bağlar.Ceza Mahkemesince, sanık ...'nın mahkumiyetine, sanık ...'nün beraatine karar verildiği ve bu kararların kesinleştiği, kusur oranının hukuk hakimini bağlamayacağı ancak kazanın oluşum şekli ile illiyet bağının varlığını saptayan maddi olgular konusundaki kabulün hukuk hakimini bağlayacağı gözetildiğinde, İlk Derece Mahkemesince ceza mahkemesince kabul edilen maddi olgulara göre (...Olay günü katılan ..., kardeşi ..., annesi ... ve ...'in Yunanistan'a tatile gitmek amacıyla sanık ...'nün kullandığı ... plakalı araçla İstanbul'dan yola çıktıkları, diğer sanık ...'nın ise kullanmış olduğu ... plakalı tankerle kaza yerine 1 km geride bulunan akaryakıt istasyonuna yakıt bıraktıktan sonra hareket ettiği, saat 10:18 sularında sanık ...'nın sevk ve idaresi altında bulunan ... plaka sayılı tanker cinsi kamyon ile Tekirdağ istikametinden Malkara istikametine seyir halinde olduğu, ... 110-03 karayolunun ...
 
@@ -35,6 +37,8 @@ yakın mesafeden gelmekte olan diğer sanık idaresindeki araca rağmen tehlike 
 Davacılar ve davalılar vekillerinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2026/219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197509900)
 
 Davacı vekili, 28.08.2020 tarihinde, davacının sevk ve idaresindeki ... plakalı aracı ile ... Alışveriş Merkezi yakınlarında seyir hâlindeyken davalılardan ... Sigorta Şirketine zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, davalı ... adına kayıtlı ve davalı ... sevk ve idaresindeki ... plakalı araç ve davalı ...
 
@@ -78,6 +82,8 @@ Davacı vekili ve davalılar ... ve ... vekilinin ilk derece mahkemesi kararına
 
 ## Ankara BAM 26. HD 2026/210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197246600)
+
 Davacı vekili dava dilekçesinde özetle: 06.07.2020 tarihinde davalı ...'nun sevk ve idaresindeki ... plakalı aracın diğer davalı ......
 
 …
@@ -96,6 +102,8 @@ Davalı ... Tekstil İnş. Paz. Tic. ve San. Ltd. Şti. vekilinin ve davalı ...
 
 ## Sakarya BAM 7. HD 2026/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197594600)
+
 Davalı ... vekili cevap dilekçesinde özetle; kazalı 54 ... 900 plakalı aracın pert edilmemesini, davacı tarafın kazalıya ödediği tazminat bedellerinin kabul etmediklerini, aracın gerçek tamir masrafının hasar dosyasında yüksek gösterilerek aracın perte ayrılmasının sağlandığını, aracın gerçek tamir bedelinin belirlenmesinin istendiğini, davacı sigortanın kusur durumu tespitini yapmadan %100 kusur ile davalıyı kusurlu gösterdiğini, bu durumu kabul etmediklerini, davalının yeşil sigortası bulunduğunu, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -113,6 +121,8 @@ Davacı eldeki davada, kasko poliçesi kapsamında zarar gören sigortalısına 
 Kaza tespit tutanağı ile 30/10/2023 tarihli ve 18/04/2024 tarihli bilirkişi raporuna göre; kazanın, davalıya ait RT T ... plaka sayılı aracın TEM otoyolunda Ankara-İstanbul istikametinde sol şeritten ilerlerken önünde yavaşlayan trafiği fark etmeyip davacı sigorta şirketine sigortalı 54 ... 900 plaka sayılı araca arkadan çarpması şeklinde meydana geldiği, otoyolda yavaşlamak ve duraklamak yasak ise de davalı ...'ın önünde seyir halinde olan 54 ... 900 plaka sayılı araç ile olan takip mesafesini aracın sahip olduğu hızda kazaya mahal vermeyecek şekilde durdurabilecek menzilde olması gerekirken yakın takip sonucu kazanın meydana gelmesi nedeniyle davalı sürücünün 2918 sayılı KTK'nın 84-d maddesini ihlal ederek arkadan çarpma kusurunu işlediği, bu nedenle kazanın oluşumunda %100 kusurlu olduğu anlaşılmakla davalının bu yöndeki istinaf istemin de reddi gerekmiştir.
 
 ## Ankara BAM 35. HD 2026/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195773000)
 
 Davacı vekili dava dilekçesinde, 13.12.2017 tarihinde davacının karşıdan karşıya geçmekte olduğu sırada davalı sürücü ...'un, sevk ve idaresindeki araçla yaya olan davacıya çarpmasıyla meydana gelen kazada davacının yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla davacının daimi olarak bakıcıya muhtaç kalması nedeni ile 100,00TL, daimi işgücü kaybı nedeni ile 100.00TL olmak üzere toplam 200,00TL maddi tazminatın temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiş, 26.05.2023 tarihli talep artırım dilekçesi ile dava değerini sürekli iş görmezlik tazminatına ilişkin olarak 125.856,99TL ve bakıcı giderine ilişkin olarak 3.119,52TL olarak artırmıştır.
 
@@ -156,6 +166,8 @@ Antalya 4. Asliye Ticaret Mahkemesi'nin ... Esas - ... Karar sayılı, 27/12/202
 
 ## İstanbul BAM 9. HD 2026/172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193146900)
+
 Caddesini takiben ... istikametine doğru seyir halinde iken sağ tarafından, otobüs durakları önünden, yolu karşıya geçmek isteyen davacı yayaya çarpması ile meydana gelen trafik kazasında davacının yaralandığı ve bu yaralanması nedeni maddi ile manevi tazminat talep ettiği anlaşılmıştır.Kaza tespit tutanağında davacının 2918 sayılı KTK'nın 68/1-b/2 maddesi uyarınca kusurlu olduğu tespit edilmiş, ... plakalı araç sürücüsüne kusur verilmemiştir.
 İlk Derece Mahkemesince Atk Trafik İhtisas Dairesi'den alınan 03/08/2021 tarihli kusur raporuna göre, "23/07/2019 günü saat 17:50 sıralarında Sürücü ... sevk ve idaresindeki ... plaka sayılı... tescilli otomobili ile ... yönünden ... istikametine ... takiben seyir halinde iken, olay mahalline geldiği esnada, gidiş istikametine göre yolun sağından kaplamaya giren yaya ...'a aracının sağ ayna kısmı ile sadmesi sonucu" kazanın meydana geldiği kabul edilerek yaya olan davacı ...'in geçişe başlamadan önce yolu yeterli ve gerekli şekilde kontrol etmesi, sol tarafından yanaşan ilk geçiş hakkına sahip araçların varlığı halinde bu araçlar geçişlerini gerçekleştirdikten sonra kontrollü bir şekilde karşıya geçiş yapması gerekirken, bu hususlara riayet etmeyerek, yanaşan ilk geçiş hakkına sahip araca rağmen bu araç için kör nokta olarak bulunan sağ tarafından aracın önünden kontrolsüzce yola girip karşıya geçiş yapması sonucu meydana gelen olayda %100 asli kusurlu olduğu davalı araç sürücüsünün kusursuz olduğu kanaati bildirilmiştir.Davacı vekilinin rapora itiraz ederek harici olarak aldığı 11/03/2022 tarihli kusur mütalaa raporunu sunmuştur.Bu rapora göre davacı ...'in %25 oranında, ...
 plakalı araç sürücüsünün %75 oranında kusurlu olduğu tespit edilmiştir. İlk Derece Mahkemesince raporlar arasındaki çelişkinin giderilmesi amacıyla İ.T.Ü. Makina Fakültesi Öğretim Üyelerinden oluşturulan bilirkişi heyetinden alınan kusur raporuna göre;
@@ -169,6 +181,8 @@ Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkeme
 
 ## İstanbul BAM 9. HD 2026/152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191533900)
+
 Asliye Ceza Mahkemesince Adli Tıp Trafik İhtisas Dairesinden alınan 27/06/2008 tarihli kusur raporuna göre davacı ...'un 1/8, dava dışı müteveffa ...'ın ise 7/8 oranında kusurlu olduğunun tespit edildiği görülmüştür.Kaza tespit tutanağına göre kazaya karışan ... Plakalı aracın ... marka araç olduğu sigorta poliçesinin ... Sigorta tarafından ... poliçe numarası ile yapıldığı, poliçe bitiş tarihinin 11/08/2004 olduğu, kaza tespit tutanağında zikredilen poliçe numarası ile davalı ... şirketince kesilen poliçe numarasının örtüştüğü ancak plakalarının farklı olduğu (...- ...) aracın birkaç kez satış yolu ile el değiştirdiği dosyada mevcut zeyilnamelerden anlaşılmıştır. Kazaya karışan müteveffa ... adına davalı ... şirketince (eski ünvan ... A.Ş) düzenlenen 01/03/2004 tarihli zeyilname bulunduğu fakat araç plakasının ... olduğu, noterler birliği yazı cevabına göre... plakasının 4 farklı araçta tescil edildiği, poliçede yazılı şasi numarası ile noterler birliği cevabındaki şasi numarasının örtüştüğü gözlemlenmiştir.
 Bu tespitlere göre davalı vekilinin su yöne değinen istinaf itirazları yerinde görülmemiştir.KTK'nın 109/2.maddesine göre "Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin, zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak iki yıl ve herhalde, kaza gününden başlayarak on yıl içinde zamanaşımına uğrar. Dava, cezayı gerektiren bir fiilden doğar ve ceza kanunu bu fiil için daha uzun bir zaman aşımı süresi öngörmüş bulunursa, bu süre, maddi tazminat talepleri için de geçerlidir." Dava konusu kaza tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 85/1 ve 66/1-d maddelerine göre, ceza dava zamanaşımı 15 yıldır. Kaza tarihi olan 09/07/2004 tarihi ile dava tarihi olan 09/02/2015 tarihi dikkate alındığında 15 yıllık ceza dava zamanaşımı dolmamıştır. Davalı vekilinin kusura ilişkin istinaf talebi bakımından değerlendirme yapıldığında; kaza tespit tutanağına göre ... plakalı araç sürücüsü dava dışı ...'ın %100 kusurlu olduğu, Mahkemece alınan kusur bilirkişi raporuna göre dava dışı müteveffa sürücü ...'ın %85, davacının ise % 15 oranında kusurlu olduğu, aynı olay nedeniyle ceza yargılamasının yapıldığı Dörtyol 2.
 
@@ -180,6 +194,8 @@ Buna göre maluliyete ilişkin alınacak raporların, 11/10/2008 tarihinden önc
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2026/106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194920700)
 
 Davacı vekili, 20.08.2021 tarihinde, davalı şirket adına kayıtlı, dava dışı ... sevk ve idaresindeki ... ... önünden park konumundan hareketlenip Atakule istikametine dönüş yaparken davacı yaya ...'e çarpması sonucu meydana gelen trafik kazası neticesinde, davacının ağır şekilde yaralandığını, yaralanmanın oldukça ağır olması sebebiyle ivedi şekilde Gazi Üniversitesi Hastanesinden Özel ...
 

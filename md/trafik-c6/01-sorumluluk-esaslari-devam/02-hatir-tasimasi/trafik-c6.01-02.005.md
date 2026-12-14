@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2012/13230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130587500)
+
 Dava ve birleşen davalar, trafik kazasında ölen sigortalıların hak sahiplerine bağlanan gelirler nedeniyle uğranılan Kurum zararının rücuan tahsili istemine ilişkindir.
 
 …
@@ -35,6 +37,8 @@ Sürücü ... ile aynı araçta iken davaya konu trafik kazasında ölen sigorta
 SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2012/3767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634361000)
 
 Dava, trafik kazası sonucu ölen sigortalının haksahiplerine bağlanan aylıklar ile yapılan ödemeden oluşan Kurum zararının rücuan tahsili istemine ilişkindir.
 
@@ -50,6 +54,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2011/13331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004065800)
+
 Dava, trafik kazası nedeniyle desteğin ölümünden dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
 
 …
@@ -61,6 +67,8 @@ Dava, trafik kazası nedeniyle desteğin ölümünden dolayı uğranılan maddi 
 SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle davacılar yararına, 3/a ve b sayılı bentte gösterilen nedenlerle davalılardan ... İnşaat ve ... yararına BOZULMASINA; öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve temyiz eden taraflardan peşin alınan harcların istekleri halinde geri verilmesine 12/12/2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2010/4296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016231300)
 
 Davacılar vekili, davalıların maliki, sürücüsü ve zorunlu trafik sigortacısı oldukları kamyonetin neden olduğu trafik kazası neticesinde kamyonette yolcu olarak bulunan davacıların eşi ve babası olan ...' in vefat ettiğini ileri sürerek davacı ... için (63.353,39) YTL maddi ve (3.000,00) YTL manevi tazminat, küçük ... için (31.314,62) YTL maddi ve (1.000) YTL manevi, küçük ...için (18.528,80) YTL maddi ve (2.000,00) YTL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -77,6 +85,8 @@ SONUÇ:Yukarıda (1)nolu bentte açıklanan nedenlerle davalı gerçek kişiler 
 
 ## Yargıtay 17. HD 2010/1124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515490000)
+
 Davacı vekili, davalının maliki ve sürücüsü, müvekkilinin de zorunlu trafik sigortacısı olduğu araca, istiap haddinden fazla yolcu bindirilmesi nedeniyle meydana gelen tek taraflı trafik kazası sonucunda, yaralanan dava dışı hak sahiplerine maluliyet, tedavi ve ambulans ücreti olmak üzere, ıslah ile arttırılmış toplam 71.173.00 TL ödeme yapıldığını, Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca, anılan meblağın ödeme tarihinden itibaren işleyecek reeskont faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, araçta bulunan yolcuların hatır için taşındığını, tüm uyarılara rağmen araca binmekte ısrar eden yolcuların kusurlu olduğunu, tazminat miktarının fahiş bulunduğunu bildirerek, davanın reddini savunmuştur.
@@ -90,6 +100,8 @@ KTK'nun 87. maddesinde, zarar görenin hatır için taşınması durumunda işle
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin sair temyiz itirazlarının reddine; (2) ve (3) nolu bentlerde açıklanan nedenlerle, hükmün taraflar yaranına, (4) nolu bentte açıklanan nedenlerle, hükmün davacı yararına, (5) nolu bentte açıklanan nedenlerle, hükmün davalı yararına BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden taraflara geri verilmesine 15.2.2010 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2009/8155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877050700)
 
 Davacı vekili, davalıların işleteni ve sürücüsü olduğu araçta yolcu olan müvekkilinin, meydana gelen kaza sonucunda daimi maluliyete uğrayacak şekilde yaralandığını, aracın trafik sigortası bulunmaması nedeni ile Güvence Hesabı’nın da zarardan sorumlu olduğunu ileri sürerek, 42.000,00 YTL maddi tazminatın davalılardan, 10.000,00 YTL manevi tazminatın davalı Güvence Hesabı dışındaki davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -152,6 +164,8 @@ verilmesine, davacı ... yönünden destekten yoksun kalma tazminatı talebinin 
 Karayolları Trafik Kanunu m. 87/1’de hükme bağlanmıştır. Hatır için taşımada salt yolcunun yararının bulunduğu açıktır. Buradaki amaç, olayın özelliklerine göre hakkaniyete uygun bir sonuca ulaşmaktır. Bu bakımdan araçta kaza sırasında araçta sürücü ile birlikte 4 kişi bulundukları dördününde alkollü olduğu ve yine aynı araçta vefat eden ...'ın işe olan ...'ın alınan ifadesi birlikte değerlendirildiğinde destek ... araçta hatır amacıyla taşındığı kanaatine varılmıştır. Bu bakımdan hatır taşıması nedeniyle davalı bakımından tazminattan %20 oranında hatır taşıması indirimi yapılması gerekirken, hatır taşıması indirimi yapılmaması doğru görülmemiştir.
 
 ## Adana BAM 3. HD 2026/1651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209083200)
 
 Davalı vekili cevap dilekçesinde özetle; Olayın meydana geliş şeklinde sigortalının alınan ifadeleri doğrultusunda kazanın meydana gelmesinde sigortalı araç sürücüsünün kusurunun bulunmadığını, destekten yoksun kalma tazminatının belirlenmesinde birlikte (müterafik, ortak) kusur nedeniyle yapılacak indirim bakımından, hem doğrudan zarar gören ölen desteğin hem de yansıma yoluyla zarar gören destekten yoksun kalan davacının kusurunun dikkate alınması gerektiğini, hesaplanan tazminat miktarı üzerinden müterafik kusur ve hatır taşıması indirimine gidilmesi gerektiğini bütün bu nedenlerle davanın reddini talep etmiştir.
 

@@ -38,6 +38,8 @@ Davalı ...'nün, kazaya sebebiyet veren davalı ...'un babası olduğu, araç �
 
 ## İstanbul BAM 9. HD 2021/311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640312900)
+
 Dava, maddi hasarlı trafik kazası nedeniyle kasko sigorta şirketi tarafından ödenen hasar bedelinin rucüen tahsili istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -50,6 +52,8 @@ Yukarıda belirtilen KTK'nın 85 ve 91. maddelerindeki düzenlemeler gereğince 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Bursa BAM 13. HD 2021/251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700439400)
 
 Davacı vekili dilekçesinde, müvekkiline ait ... plakalı aracının Bursa, Nilüfer, İhsaniye Mh., Barbaros Cd. 2. Vatan Sk.
 
@@ -75,6 +79,8 @@ Bursa 1. Asliye Ticaret Mahkemesinin 27/12/2018 tarih ve 2017/384 - 2018/1740 sa
 
 ## İstanbul BAM 40. HD 2021/196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633219700)
+
 Dava maddi hasarlı trafik kazasından kaynaklanan değer kaybı istemine ilişkindir.
 
 …
@@ -90,6 +96,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-... ... vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2020/3889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614090300)
+
 Asliye Hukuk Mahkemesinin 2012/406 Esas sayılı dosyasında alınan kusur raporunda davalıya ait araç sürücüsünün % 25, müteveffanın ise % 75 oranında kusurlu olduklarının tespit edildiği, kusur ilişkin bu belirlemenin Sultanbeyli 2. Asliye Ceza Mahkemesince yapılan ceza yargılamasına ilişkin dosya kapsamında ATK'dan alınan raporla da örtüştüğü, bu durumda yeniden bir rapor alınmasının gerekmediği; her ne kadar davalı tarafça Anadolu 20. Asliye Hukuk Mahkemesinin 2012/406 Esas sayılı dosyasında verilen kararın kesinleşmesinin beklenmesi istenilmiş ise de, söz konusu bu dosyada ... tarafından yapılan ödemenin dikkate alınarak belirlenen tazminat miktarından düşüldüğü değerlendirildiğinde, kesinleşmenin beklenmesinin gerekmediği dolayısıyla 5684 sayılı yasanın 14 maddesi gereğince davacı tarafından 27.03.2014 tarihinde yapılan toplam 30.668,88 TL ödemenin ve ödeme tarihinden itibaren işletilen yasal faizin, ... Yönetmeliğinin 16 maddesi gereğince rücuen tahsili amacıyla başlatılan takibin yerinde olduğu gerekçesiyle;"Açılan davanın KABULÜ ile, Davalının İAA ....İcra Müd. ...
 Esas sayılı dosyasında yapmış olduğu itirazın iptali ile, takibin rücu alacağı ve işlemiş faiz olmak üzere toplam 31.470,47 TL alacak yönünden kaldığı yerden aynen devamına, Gerçek alacak miktarı tespit bakımından yargılama yapılması gerektiğinden likit olmayan alacak sebebiyle şartlar oluşmadığından icra inkar tazminat talebinin reddine, " karar verilmiştir. Karara karşı davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; İstanbul Anadolu 20. Asliye Hukuk Mahkemesinin 2012/406 Esas sayılı dosyasının kesinleşmesinin beklenmeden karar verilmiş olmasının doğru olmadığı, zira vekil edeninin işleten sıfatı bulunmadığı, ayrıca yeniden kusur belirlemesi yapılmadan sonuca varılmış olmasının da hatalı olduğu hususlarına yöneliktir.Dava, geçerli trafik sigortası bulunmayan aracın karıştığı kaza sonucu yaralanan 3. şahsa ödeme yapan davacının, yaptığı ödemenin rücuen tahsili talebiyle başlattığı icra takibine karşı yapılan itirazın iptali isteğine ilişkin bulunmaktadır.
 
@@ -100,6 +108,8 @@ HÜKÜM: Gerekçe uyarınca;1-Usul ve yasaya uygun olan ve yukarıdaki başlıkt
 
 ## İstanbul BAM 9. HD 2020/3851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606695000)
+
 Yukarıda belirtilen KTK'nın 85 ve 91. maddelerindeki düzenlemeler gereğince trafik kazası sonucu oluşan maddi zararlardan işleten, sürücü ve trafik sigortacısı zarar görene karşı müteselsilen sorumludur. Zarar gören davacı, BK'nın 162 ve 163 maddesi gereğince müteselsil sorumluların hepsine karşı dava açabileceği gibi bunlardan sadece birine karşıda tazminat davası açabilir. Davalılar zarara sebebiyet veren aracın işleteni ve sürücüsü olduğuna göre aleyhine dava açılmasında usul ve yasaya aykırılık bulunmadığından bu yöndeki istinaf itirazı da yerinde değildir.Bu nedenlerle; davalılar ... San. ve Tic. A.Ş. ve ... vekilinin istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca esastan reddine karar verilmiştir.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ... San. ve Tic. A.Ş. ve ... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapılan istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE
@@ -107,6 +117,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalılar ... San. ve Ti
 …
 
 ## İstanbul BAM 9. HD 2020/363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577253700)
 
 Destekten yoksunluk zararı doktrinde ve Yargıtayın uygulamasında bir yansıma zarar olarak kabul edilmediğinden, Yargıtay'ın emsal birçok kararında araç sürücüsünün %100 kusurlu olması halinde mirasçılarının da kendi trafik sigortasından tazminat talep edemeyeceği yönünde karar verildiğini, davacıların desteğinin de davalının trafik sigortacısı bulunduğu aracın işleteni ve sürücüsü olan kişinin tek taraflı olarak kendisinin yaptığı kazada öldüğü, tam kusurlu bulunduğu, davalı trafik sigortacısının bir sorumluluğunun olmadığı dikkate alınmadan yazılı şekilde hüküm kurulması doğru olmadığını, ilke olarak sürücünün (desteğin) ölümünden işletenin sorumlu olduğu, dolayısıyla davacıların işletenden talepte bulunma haklarının bulunduğu kabul edildiğini, yansıma yoluyla zarar görmüş olan destek tazminatı isteyenlerin, kendisine destek sağlayan kişinin sahip olduğu haktan fazlasına sahip olmaları mümkün olmadığını, desteğin kusurlu davranışlarının da aynı şekilde destek görenlere yansıyacağının kabul edilmesi gerektiğini belirterek istinaf kanun yoluna başvurmuştur.
 Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatına istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere itiraz verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından, davacıların murisi ...sürücüsü olduğu ... plakalı araç ile karşı yönden gelen ... plakalı sürücüsü ... yönetimindeki traktöre çarpması sonucu 25/04/2010 tarihinde meydana gelen çift taraflı trafik kazasında motosiklet sürücüsü ... vefat etmiştir. Kaza ile ilgili kaza tespit tutanağında ve savcılık aşamasında aldırılan ATK kusur raporuna göre muris ... asli ve tam kusurlu olduğu tespit edilmiş, mahkemece aktüer bilirkişi raporunda hesaplanan tazminat miktarları hüküm altına alınmıştır.
@@ -117,6 +129,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıd
 
 ## İstanbul BAM 8. HD 2020/27 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562514500)
+
 Sigorta şirketi dışında kalan davalıların yararlanacağı feragatin ve ödemenin kapsamı dışında kalan 1.000,00-TL bakımından davanın kanıtlanamamış olması nedeniyle reddine karar verilmelidir. Bu durumda mahkemece; ... dışında kalan davalılar ... ve ... aleyhine açılan davanın 50.715,00-TL'lik bölümünün konusuz kalması nedeniyle bu miktar bakımından esas hakkında karar verilmesine yer olmadığına, 1.000,00-TL'lik davanın da reddine karar verilmesi gerekirken, yanılgılı değerlendirme sonucunda sigorta dışında kalan davalılara yönelik davanın " feragat nedeniyle reddedilmiş sayılmasına" karar verilmesi ve hatalı hükme dayanılarak olması gereken asıl yasal neden gösterilmeksizin adı geçen davalılar yararına vekalet ücreti takdir edilmiş bulunması isabetsizdir.2- Davacılar ... ve ... manevi tazminat talepli davalarını teselsül hükümleri uyarınca ... Sigorta şirketi dışındaki davalılara yönelterek hükmedilecek tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemişlerdir.
 2918 sayılı Karayolları Trafik Kanununun 88/1 ve 6098 sayılı Borçlar Kanununun teselsül hükümleri uyarınca trafik kazası sonuçunda meydana gelen bir zararın giderilmesi bakımından araç işleteni ve araç sürücüsü birlikte sorumlu olup, hüküm altına alınan tazminatlar bakımından da birlikte sorumlulukları yoluna gidilmelidir. Bu durumda Mahkemece; her bir davacı yararına ayrı ayrı için belirlediği manevi tazminatların davalılardan müştereken ve müteselsilen tahsiline karar verilmesi gerekirken, yarısının bir davalıdan, yarısının diğer davalıdan tahsiline karar verilmesi doğru değildir.3-Davalılar vekilinin istinaf itirazları değerlendirildiğinde; Haksız bir fiil sonucunda; zarara uğranıldığı iddiasıyla talepte bulunulması halinde, kazanın meydana gelmesinde taraf kusurlarının ne olduğunun belirlenmesi esaslı unsurlardan biridir. Görülmekte olan dava kapsamında temin edilen ve İTÜ Makine Fakültesi öğretim üyesi bulunan Prof.
 
@@ -126,6 +140,8 @@ Sigorta şirketi dışında kalan davalıların yararlanacağı feragatin ve öd
 
 ## İstanbul BAM 40. HD 2020/21 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566374600)
+
 Bulgaristan plakalı aracın İstanbul ilinden Bulgaristan ülkesine giderken (Türkiye sınırları içerisinde) Dereköy Gümrük Kapısı mevkiinde yolun karlı ve buzlu olması sebebiyle otobüsün viraja girdiğinde kayması sonucu sürücünün direksiyon hakimiyetini kaybetmesi nedeniyle ölümlü ve yaralamalı trafik kazasının meydana geldiği, davalı araç sürücüsünün kazanın meydana gelmesinde tam kusurlu olduğu, davacıların 21/01/2012 tarihinde gerçekleşen bu kazada ağır şekilde yaralandıkları, davacıların bu otobüste davalı otobüs şirketi tarafından kesilen ( ... için ... ve ... için ise ... seri numaralı yolcu biletleri) yolcu biletiyle seyahat ettikleri anlaşılmaktadır. 2981 sayılı yasanın 85. Maddesinde motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen bilet ile işletilmesi halinde motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi doğan zarardan sorumlu olduğu açıklanmıştır. Davacıların davalı otobüs firması tarafından kesilen bilet ile taşındıklarına göre doğan zarardan sorumludur. Buna yönelik istinaf itirazı yerinde değildir.
 
 …
@@ -134,9 +150,13 @@ KARAR:Yukarıda açıklanan gerekçe ile;1-6100 sayılı Hukuk Muhakemeleri Kanu
 
 ## İstanbul BAM 37. HD 2018/2212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/455366300)
+
 Somut uyuşmazlıkta; davacı ... zorunlu mali sorumluluk sigortası bulunmayan davalıların işleteni ve sürücüsü olduğu aracın neden olduğu kazada yaralanan dava dışı kişiye ödediği tazminatı, haksız fiilden sorumlu olan davalılardan rücuan talep etmektedir. Her ne kadar davacı ... ise de davalı tacir olmayıp, uyuşmazlık haksız fiilden kaynaklandığından, davanın asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 3. HD 2018/1544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456020800)
 
 Davacı vekili dava dilekçesi ile; müvekkili şirketin motorlu araç yedek parça satışı ve tamiri yapan bir şirket olup, bu kapsamda davalı şirkete ait araçların bakımı, tamiri ve parça değişimi işlemlerini yaptığını ve bu işlemler nedeniyle düzenlenen iş emirleri kapsamında faturalar düzenlendiğini, müvekkilinin davalıdan olan alacağının fatura ve ticari defterler, hesap ekstresi, iş emirleri ile sabit olduğunu, davalı tarafın buna rağmen borcunu ödememesi nedeniyle hakkında 17.735,81-TL alacağının tahsili için Bursa ... İcra Müdürlüğünün ...esas sayılı icra dosyası ile icra takibi başlattıklarını, davalı borçlunun haksız yere icra takibine itiraz etmesi nedeniyle icra takibinin durduğunu beyanla , haksız itirazın iptali ile icra takibinin devamına ve alacağın % 20'sinden aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2023/643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887406400)
+
 Davalı ...
 
 …
@@ -48,6 +50,8 @@ Davacı vekilinin İzmir 5. Asliye Ticaret Mahkemesi'nin 2015/1402 Esas - 2019/1
 
 ## Ankara BAM 35. HD 2023/566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893603100)
+
 Davacılar vekili dava dilekçesinde; 21/01/2019 tarihinde davalı ...'ın sevk ve idaresinde bulunan, davalı ... Sigorta A.Ş. tarafından ZMMS ile sigortalı, davalı ... Sigorta A.Ş. tarafından Kasko Sigortası ile sigortalı aracın, seyir halinde iken, müvekkilinin eşinin kullandığı ve müvekkilinin de yolcu olduğu, davalı...
 
 …
@@ -69,6 +73,8 @@ Kural uyarınca sigortalının sorumluluk riski kapsamında değerlendirilemeyec
 Sigorta şirketinin sorumluluğunun zorunlu mali sorumluluk sigortası ile teminat altına aldığı riskler ile sınırlandırılması suretiyle ilgililerin, işletenin dahi sorumlu olmadığı tazminat taleplerini sigorta şirketine yöneltmelerinin önüne geçilmesinin ve sigorta şirketinin mülkiyet hakkının korunmasının amaçlandığı anlaşılmaktadır. Bu bağlamda esasen sigortalıdan talepte bulunması mümkün olmayan ilgililerin, sigorta şirketinden de talepte bulunamamasının Anayasa’nın 17. ve 35. maddelerinde düzenlenen hakları ihlal ettiği söylenemez. Kuralın ilgililerin menfaatleri ile sigorta şirketinin menfaatleri arasında makul bir denge kurulmasını engelleyen bir yönünün bulunmadığı görülmektedir.)
 
 ## İstanbul BAM 9. HD 2023/453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880567400)
 
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -94,6 +100,8 @@ Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası, (Trafik Sigort
 
 ## Ankara BAM 26. HD 2023/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886625900)
+
 Davacı vekili, davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... sevk ve idaresindeki ... plakalı aracın...'ın idaresinde bulunan ... plaka araç ile çarpıştığını, meydana gelen kaza sonucu davacının resmi nikahlı olmayan eşi...'ın vefat ettiğini, imam nikahlı olarak 15 yıldır birlikte yaşadığı eşinin kaybı nedeniyle maddi ve ruhsal yönden mağduriyet yaşadığını, belirterek fazlaya ilişkin hakları saklı kalmak üzere 1.000,00-TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işletilecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -118,6 +126,8 @@ Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 ma
 
 ## İstanbul BAM 8. HD 2023/217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868341000)
+
 İşletenin belirlenmesinde doktrin ve Yargıtay'ın kabul ettiği görüş maddi ölçüdür.Bu yasal düzenleme karşısında, kazaya karışan araçların meydana getirdikleri zararlardan araç sahiplerinin hukuken sorumlu olacağı ilkesi benimsenmiş ise de, bu araçların sahipleri tarafından herhangi bir sebeple yararlanılmasının bir başka kimseye devir edilmesi halinde (çok kısa bir süre olmaması kaydıyla), artık üzerindeki fiili hakimiyetin kalmaması ve bu sebeple ekonomik yönden de bir yararlanma olanağının kalktığı durumlarda, o aracı kaza sırasında fiili hakimiyeti altında bulunduran ve ondan iktisaden yararlanan kimsenin işleten sıfatıyla meydana gelen zarardan sorumlu tutulması gerekip, bunun sonucu olarak da araç malikinin sorumlu tutulmaması gerekecektir. Gerek doktrinde, gerekse Yargıtay'ın uygulamalarında, işleten sıfatının belirlenmesinde araç üzerinde fiili hakimiyet ve ekonomik yararlanma unsurlarının birlikte bulunması ve fiili hakimiyetin uzun süreli olması gerekmektedir.
 Ancak bu konuda getirilecek delillerin üçüncü kişileri bağlayabilecek nitelikte ve güçte olması, özellikle zarara uğrayanların haklarını halele uğratacak bir sonuç yaratmaması şarttır.Somut olayda davalı araç maliki kazaya sebebiyet veren aracın uzun süreli kiralama sözleşmesiyle davaya ihbar olunan şahıslara kiralandığını, kazanın da kiralama süresi içerisinde meydana geldiğini, bu nedenle işleten sıfatı kalmadığını ileri sürerek 08/03/2017 günlü adi biçimde düzenlenmiş kiralama sözleşmesi ile kiralama bedeline ilişkin olduğu beyan edilen bir takım bonoları sunmuştur. Söz konusu kira sözleşmesinde aracın 24 ay süreyle kiralandığı, kira bedelinin 7.500,00-TL olduğu belirtildikten sonra "Araç 30.000,00-TL peşin, 1.600,00-TL 24 ay vadeli olarak kira bedeli hariç kiracılara teslim edilmiştir." denilmekte ise de; dosyada mevcut İstanbul Büyükşehir Belediyesi Ulaşım Daire Başkanlığı'nca davalı ... adına ve 20/03/2017-20/03/2018 tarihleri arasını kapsar biçimde düzenlenen taksi çalıştırma ruhsatnamesine göre; araç sürücüsü olarak aracın kiralandığı ileri sürülen ... gösterilmiş olup, kazanın da 22/03/2017 tarihinde yani işletme ruhsat süresi içerisinde meydana geldiği sabittir.
 
@@ -129,6 +139,8 @@ Yargılama sırasında, davalı araç maliki tarafından da kazanın oluşumunda
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca; 1- Yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi tarafından, davacı ..., davacı ... ve davacı ... lehine hüküm altına alınan, destekten yoksun kalma tazminatına ilişkin karar bölümüne yönelik olarak davacılar vekili, davalı sigorta şirketi vekili ve davalı ... vekili tarafından yapılan istinaf başvurularının (1) nolu bentte açıklanan nedenle HMK'nun 341/2, 346/1 ve 352. madde hükümleri uyarınca ayrı ayrı USULDEN REDDİNE, istinaf yasa yoluna başvuran tarafların öteki istinaf itirazlarının ise (2) (3) ve (4) nolu bentlerde gösterilen sebeplerle HMK.m.353/1-b/1 hükmü gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2023/164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861526600)
 
 Anayasa Mahkemesi'nin 26.12.2013 tarih ve 2013/68 E. ve 2013/165 K. sayılı ilamına göre 2918 sayılı kanunda tanımlanan karayolu şeridi üzerindeki araç trafiğinden kaynaklanan sorumlulukların, özel hukuk alanına girdiği, KTK'nın 110. maddesinin karayollarında, can ve mal güvenliği yönünden trafik düzenininin sağlanarak trafik güvenliğini ilgilendiren tüm konularda alınacak önlemleri kapsadığı ve trafikle ilgili kuralları, şartları, hak ve yükümlülükleri, bunların uygulanmasını ve denetlenmesini, ilgili kuruluşları ve bunların görev, yetki ve sorumlulukları ile çalışma usullerini kapsadığını, dolayısıyla oluşan trafik kazası nedeniyle açılacak sorumluluk davalarında adli yargının görevli olacağını, müvekkili şirket sigortalısı ... San. ve Tic.
 A.Ş.'nin tacir olduğunu, davalılardan ... şirketinin de tacir olması göz önüne alındığında, müvekkili şirketin sigortalısına TTK madde 1472'ye göre halef olarak açacağı tacirler arasındaki davanın Asliye Ticaret Mahkemesi'nde görüleceği ve bu nedenle söz konusu davada Asliye Ticaret Mahkemeleri görevli olacağını, dava konusunun haksız fiile ilişkin olduğunu, haksız fiilden doğan davalarda adli yargının görevli olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, kasko sigorta sözleşmesinden kaynaklanan rücuan tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Yargı yolu kavramı, bir hukuk sisteminde, herhangi bir davanın, o hukuk sistemine dahil yargı kollarından hangisinde bakılacağını ifade eder. Uyuşmazlığın hangi yargı kolunda bakılacağı hususu, davanın genel koşullarından olup mahkemece resen dikkate alınması gereklidir. Anayasa'nın 125/1.maddesi ile idarenin her türlü eylem ve işlemlerine karşı yargı yolu açık olduğu;
@@ -149,6 +161,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf
 
 ## Adana BAM 3. HD 2023/72 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847914900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın dava şartı yokluğu nedeniyle usulden reddine karar verildiği görüldü.
 
 …
@@ -161,6 +175,8 @@ Somut uyuşmazlıkta, 09/12/2009 tarihinde dava dışı sürücü ... idaresinde
 
 ## İstanbul BAM 9. HD 2023/44 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863298300)
+
 Sigorta maddi tazminatlar yönünden ibra edilmiş ise de bu kişilerin kusurlarına tekabül eden tazminat miktarının hesaplanan tazminat miktarının ne kadarına karşılık geleceği belirsiz olduğundan verilecek kararda hangi miktar üzerinden kimin sorumlu olacağının kararı dayanaktan yoksun olacağını belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. KTK'nın 20/d maddesine göre araçların satışı noter sözleşmeleri ile mümkündür. Harici satış geçersizdir. Somut olayda ise, davalı ... kazaya karışan ... plakalı aracı üzerinde takyitat bulunduğu nedenle geri devir etmek istediğini ancak takyidat nedeni ile devir yapamadığını, aracın zilyetliğinin kendisinde olmadığını tazminat sorumluluğunun bulunmadığını savunmuş ise de;
 2918 sayılı KTK'nın 20/d maddesinde, trafikte kayıtlı motorlu araçların her çeşit satış ve devirlerinin araç sahibi adına düzenlenmiş tescil belgesi esas alınarak noterce yapılacağı, noter tarafından yapılmayan satış ve devirlerin geçersiz olduğu düzenlenmiş olup, dosyadaki bilgi ve belgelere göre davacının aracı kaza tarihinden önce yasal prosedüre uymaksızın harici olarak sattığı yönündeki savunması hukuki sorumluluğu kaldırmayacağından ilk derece mahkemesince davalı ...'ın 2918 sayılı KTK'nın 85. maddesi gereğince araç maliki ve işleten sıfatıyla sorumlu olduğu kabul edilerek karar verilmesinde isabetsizlik bulunmamaktadır (Benzer yönde Yargıtay 17. Hukuk Dairesinin 2017/5332 Esas ve 2019/11116 Karar sayılı ilamı). Somut uyuşmazlıkta davacı yolcu olup araç sürücünün arkadaşı olduğu ve alkollü olduğunu bilerek araca bindiğinden belirlenen tazminattan müterafik kusur ve hatır indirimi yapılmış olmasında;
 
@@ -169,6 +185,8 @@ Sigorta maddi tazminatlar yönünden ibra edilmiş ise de bu kişilerin kusurlar
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-a-Davalı .. vekilinin istinaf başvurusunun HMK'nın 353/1-b.1.maddesi uyarınca REDDİNE, b-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2023/35 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848029200)
 
 Davalı ... sigorta vekili cevap dilekçesinde özetle; kazaya karışan ... plakalı aracın müvekkili nezdinde ... sayılı 29.01.2018-2019 tarihleri arasında zorunlu mali mesuliyet sigortası ile teminat altına alındığı, davacıların müracaatı üzerine hasar dosyası açıldığı ve 05.10.2018 tarihinde davacılara toplam 251.826,00 TL tazminat ödendiği ve müvekkilinin başkaca sorumlu olduğu miktarın bulunmadığı, tarafların kusur oranlarının ATK tarafından belirlenmesi, müteveffanın kazancının resmi belgelerle ispatlanması aksi halde asgari ücret üzerinden hesaplanması, tazminatın aktüer siciline kayıtlı bir bilirkişi marifeti ile poliçe genel şartlarında belirtilen usul ve esaslara göre hesaplanması, sigortalının kusuru ile meydana gelen zarar arasında illiyet bağının ispatlanması gerektiği, davacı talebinin fahiş olduğu, cenaze ve def’in masraflarının somut belge ile ispatı gerektiği, dava tarihinden itibaren yasal faiz işletilebileceği savunularak davanın reddine karar verilmesi talep edilmiştir.
 
@@ -185,6 +203,8 @@ Dava, ölümlü trafik kazası nedeni ile maddi ve manevi tazminat istemine ili�
 Son olarak mahkemece tarafların kusur oranlarının belirlenebilmesi amacı ile iş bu dosyada mahkemece İTÜ'de görevli bilirkişilerden rapor aldırılmak üzere talimat yazılmış, 18.02.2020 günlü kusur raporuna göre, davalı sürücü ...'ın %100 oranında asli ve tam kusurlu olduğu, desteğin içinde bulunduğu araç sürücüsünün ise kusursuz olduğu kabul edilmiştir. Alınan iş bu raporun tüm dosya kapsamı, kaza tespit tutanağı, ... 2. Ağır Ceza Mahkemesinin kabulü ve olayın oluş ve özellikleri ile uyumlu olduğu, davalı ...'ın kazanın meydana gelmesinde asli ve tam kusurlu kabul edilmesinde herhangi bir yanlışlık bulunmadığı, dosya içerisinde bulunan kaza tarihindeki trafik tescil kaydına göre ... ... Taş. Turz. San ve Tic. Ltd. Şti'nin davalının sürücülüğünü yaptığı ... plaka sayılı aracın işleteni olduğu, sebeple işleten konumunda olan davalı şirketin KTK 85/1 maddesi gereğince davacıların uğramış oldukları zarardan sürücünün kusuru gibi sorumlu olduğu anlaşıldığından davalıların kusura ilişkin tüm istinaf sebeplerinin reddine karar vermek gerekmiştir.
 
 ## Ankara BAM 26. HD 2022/2296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843229900)
 
 Davacı vekili dava dilekçesinde; 04.01.2018 tarihinde meydana gelen trafik kazasında davacının annesi ...'ın hayatını kaybettiğini, murisin yaya olup kazanın meydana gelmesinde davalı araç sürücüsü ...in kusurlu olduğunu, davacının 41 Yaşında olup herhangi bir yerde çalışmadığını, üç çocuğu ile birlikte vefat etmeden evvel annesiyle birlikte yaşadıklarını, davacı ile çocukların tüm ihtiyaçlarının müteveffa tarafından karşılandığını, davacının zararından davalıların sorumlu olduğunu belirterek ve fazlaya ilişkin haklarını saklı tutarak 1.000,00 TL destekten yoksun kalma tazminatının ... yönünden olay tarihinden, davalı sigorta şirketi yönünden 18.06.2018 temerrüt tarihinden itibaren faizi ile birlikte tahsilini, 60.000,00 TL manevi tazminatın olay tarihinden itibaren faiziyle birlikte davalılar ...'den tahsilini talep etmiştir.
 

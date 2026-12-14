@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2009/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870373800)
+
 Davacı vekili dava dilekçesiyle, davalı aracının müvekkiline ait araca çarpması sonucu aracın onarımı ekonomik olmayacak şekilde hasarlandığını, bu nedenle hasarlı hali ile 26.000.YTL karşılığında 3. kişiye satıldığını, davalı aracının... poliçesinden 24.000.YTL tahsil edidiğini, aracın piyasa rayici 88.200.YTL'den sovtaj bedeli ve dava dışı sigorta şirketince ödenen meblağın mahsubu ile bakiye 38.200.YTL'nin, olay tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde, kusuru, hasarı kabul etmediğini, davacı aracının sürücüsünün olayda kusurlu olduğunu, aracın değerinin yüksek, sovtaj bedelinin düşük gösterildiğini belirterek, davanın... şirketi ... ... Sigorta A.Ş'ne ihbarını ve davanın reddini savunmuştur.
@@ -39,6 +41,8 @@ O halde, mahkemece yapılacak iş; davalı aracının trafik sigortası şirketi
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA ve 625.00.TL duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine …
 
 ## Yargıtay 17. HD 2009/222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867197600)
 
 Davacı vekili dava dilekçesiyle, davalı ... adına kayıtlı, ... Ltd. Şti.
 
@@ -61,6 +65,8 @@ SONUÇ: Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dos
 
 ## Yargıtay 17. HD 2008/3786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871722600) ⚠ Bedesten künyesindeki karar tarihi (07.07.2008) metindeki hüküm tarihiyle (03.07.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekili, davalı ... tarafından sigortalanan araçta bulunduğu sırada meydana gelen kaza nedeni ile yaralandığını ileri sürerek, ıslah ile 57,500,00 YTL maluliyete bağlı maddi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı ... vekili, sigorta sözleşmesini yapan acente ile sözleşmenin feshedildiğini, poliçenin sahte olduğunu ve taşımanın hatır taşıması olduğunu savunarak, davanın reddini istemiştir.
@@ -77,6 +83,8 @@ SONUÇ : Yukarıda 1 ve 2 numaralı bentte açıklanan nedenlerle davalı vekili
 
 ## Yargıtay 17. HD 2008/2358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870305300)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 3.225.00 YTL hasar bedelinin sigortalıya ödendiğini belirterek bu meblağın ödeme tarihinden işleyecek yasal reeskont faizi ile davalılardan tahsilini talep etmiş yargılama aşamasında davalı aracın trafik sigortası iflas ettiğinden Garanti fonu hesabından 24.10.2003 tarihinde 750 YTL, İMMS sigortasından 17.06.2004 tarihinde 2.475.00 YTL ödeme yapıldığını belirtmiştir.
 
 Davalı ... vekili kusuru, hasarı kabul etmediğini belirterek davanın İMMS Şirketine ihbar edilmesini ve reddini istemiştir.
@@ -86,6 +94,8 @@ Davalı ... vekili kusuru, hasarı kabul etmediğini belirterek davanın İMMS �
 O halde mahkemece, kabul edilen 2.982.360.099 TL gerçek zararın 29.03.2001 tarihnden 24.10.2003 tarihine kadar reeskont faizinin hesaplanması sonra 2.982.360.099 TL alacaktan trafik sigortasınca ödenen 750 YTL'nın mahsubu ile kalan 2.232.360.099 TL alacağa 24.10.2003 tarihinden 17.06.2004 tarihine kadar reeskont faizi hesaplanması daha sonra da 2.232.360.099.TL alacaktan, ihtiyari mali sorumluluk sigortası tarafından 17.6.2004 tarihinde yapılan 2.475.YTL ödemenin indirilmesi gerekir. Gerektiğinde uzman bilirkişiden rapor alınarak sonucuna göre faiz alacağına hükmedilmesi, gerekirken yazılı olduğu biçimde karar verilmesi doğru olmadığı gibi, faize faiz işletilemeyeceği ilkesinin gözetilmemesi de isabetli görülmemiştir.
 
 ## Yargıtay 17. HD 2008/2341 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871270800)
 
 Davacı vekili, müvekkiline ait araca, davalıların maliki, sürücüsü, zorunlu mali mesuliyet ve ihtiyari mali mesuliyet sigortacısı oldukları aracın tam kusurlu çarparak hasara neden olduğunu ileri sürerek, toplam 10.311.27YTL'nin olay tarihinden işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiştir.
 
@@ -98,6 +108,8 @@ Davalı .... diğer davalı ...'e ait aracın ihtiyari mali mesuliyet sigortacı
 SONUÇ: Yukarıda açıklanan nedenlerle davalı .... vekilinin temyiz itirazlarının kabulüyle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2008/2076 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870649900)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 2.764.000.000.TL hasar bedelinin sigortalıya ödendiğini Toprak Sigortanın trafik sigorta poliçesi kapsamında ödediği 469.346.000TL'nin mahsubu ile kalan 2.294.654.000.TL'sı tazminatın ödeme tarihinden işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -112,6 +124,8 @@ Motorlu Kara Taşıt Araçları İhtiyari Mali sorumluluk Sigortası Zorunlu Mal
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 22.4.2008 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2008/1515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869753700)
 
 Davacı vekili, müvekkiline kasko sigortalı ... plaka sayılı aracın, davalılardan ... İnşaat Turizm Sanayi A.Ş.nin maliki, T. ...Sigorta A.Ş.nin trafik sigortalısı, ...’in sevk ve idaresindeki ... plaka sayılı aracın çarpması sonucu hasarlandığını belirtip, kusur oranına göre sigortalıya ödenen 4.548,00 YTL tazminatın 20.12.2004 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -128,6 +142,8 @@ Zorunlu mali sorumluluk sigortası ...şartları uyarınca trafik sigortacısı 
 Sonuç : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... Turizm Sanayi A.Ş.vekilinin tüm temyiz itirazları ile davalı T....Sigorta A.Ş. vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle, hükmün 2. bendindeki “verilmesine”, 3.bendindeki “kaydına” ve 4. bendindeki “ verilmesine” kelimelerinden sonra “ davalı T....Sigorta A.Ş.nin sigorta bedelinin tazminata oranı dahilinde sorumlu tutulmasına” tümcesinin ilave edilerek hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 11. HD 2005/10270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16531300)
 
 Davacı vekili, müvekkiline ait aracın davalı şirkete zorunlu trafik sigorta poliçesiyle sigortalı olduğunu, davacının 16.05.2000 tarihinde Ş.... isimli yayaya çarparak yaralanmasına neden olduğunu, Ş.... 'ın tedavi giderlerine karşılık müvekkili tarafından adı geçene 22.05.2000 tarihinde 6.000.000.000.-TL ödendiğini, müvekkili ile davalı sigorta şirketi aleyhine Ş.... tarafından maddi ve manevi tazminat istemi ile açılan davada, müvekkili tarafından yapılan ödeme dikkate alınarak, maddi tazminat isteminin reddedildiğini, davalı sigorta şirketinin sorumlu olduğu miktarın müvekkilince ödendiğini ileri sürerek, 5.512.821.766.-TL.nın 14.06.2002 tarihinden itibaren yasal faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -334,6 +350,8 @@ Davalılardan ... ... A.Ş. aleyhine açılan dava, kazaya karışan diğer arac
 Davalı... vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2026/1473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206128900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, davanın kabulü ile, davacı ... için 233.245,96 TL, davacı ... için 126.754,04 TL olmak üzere toplam 360.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihi olan 14/08/2019 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verildiği görüldü.
 

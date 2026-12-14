@@ -84,6 +84,8 @@ Davacı vekili, davalı ... Sigorta AŞ vekili ve davalı ... ... vekilinin isti
 
 ## Adana BAM 3. HD 2026/1567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207245800)
+
 Davalı ... Sigorta A.Ş vekili dilekçesinde; yetki itirazlarının kabul edilerek dosyanın yetkili mahkemeye gönderilmesini, mahkeme aksi kanaatteyse usule yönelik cevapları dikkate alınarak davanın esastan ve usulden reddine, yargılama giderleri ve vekalet ücretinin davacı üzerinde bırakılmasını talep etmiştir.
 
 …
@@ -136,6 +138,8 @@ tarihindeki (2018) paranın alım gücü yukarıda açıklanan ilkeler birlikte 
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 3. HD 2026/1464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207588500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Mahkemece, Davanın kabulü ile 86.921,27 TL daimi iş göremezlik tazminatının davalı ... şirketinden temerrüt tarihi 02/11/2021 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsili ile davacıya verilmesine karar verilmiştir.
 

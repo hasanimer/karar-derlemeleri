@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2024/859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040777200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket nezdinde, işletenin davalı taraf olduğu ... plakalı aracın ... numaralı Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigorta Poliçesi ile 04.07.2013 ile 04.07.2014 tarihleri arasında teminat altına alındığını, müvekkili şirket nezdinde sigortalı, ... plakalı araç ile 14.06.2014 tarihinde sürücüsü ... sevk idaresinde iken cadde üzerinde yaya olarak yürüyen dava dışı malul kalan ...'ın eşi ...'a araç içeresinden seslenerek sözlü cinsel tacizde bulunduğunu, sözlü cinsel tacize ...'ın sözlü olarak karşı koymaya çalıştığı esnada tesadüfen yol üzerinde bulunan kahvehanenin önünde oturan ... eşinin sesini duyarak, hızla giden araca durmalarını işaret ettiğini, önce yavaşlayan aracın sonrasında hızlanarak kasti bir şekilde ...'a çarptığını, ...'ın aracın kendisine çarpmasının etkisi ile aracın kaput kısmına tutunduğunu, araç sürücüsü ...'ın kaputa tutunan ...'a rağmen durmadığını, aracını hızla sürmeye devam ettiğini, 100 metre kaput üzerinde şahsı sürdükten sonra sola doğru manevra yaparak ...'ı kaput üzerinden düşürerek kasten yaradıktan sonra olay yerinden durmadan kaçtığını, yaşanan olayın Kocaeli Cumhuriyet
 Basavcılığı'nın 2014/11244 Soruşturma, 2014/8968 Esas ve 2014/4797 numaralı iddianamesi ile kayıt altına alındığını; ... plakalı aracın sürücüsü ...'ın, ağır kusurlu ve kasti olarak dava dışı ...'ı yaralanmasına sebebiyet verdikten sonra olay yerini terk ederek kaçtığını, savcılık tarafından yürütülen iddianame sonucu Kocaeli 1.
 
@@ -39,6 +41,8 @@ Eldeki davada; davacı şirket nezdinde, ... plakalı aracın ... numaralı Kara
 İhtisas Kurulu'nun 16/08/2021 tarihli raporuna göre ...'ın %41 oranında tüm vücut engelli kaldığı, bakıcı ihtiyacının olay tarihinden itibaren iki ay olduğu, alınan aktüerya bilirkişi raporuna göre; bedensel zarar ödeme tarihi itibariyle dava dışı ...'ın ödenen 300.000,00.-TL'den daha fazla zararının bulunduğu, ödemenin poliçe limitine göre yapıldığı, bakıcı gideri ödeme tarihi itibariyle dava dışı ...'ın 2.770,00.-TL bakıcı gideri ve ferilerini talep edebileceğinin belirlendiği anlaşılmıştır.
 
 ## Erzurum BAM 3. HD 2024/808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018862800)
 
 Davacı tarafından dava dilekçesinde özetle; müvekkilinin aleyhine Erzurum ... İcra Dairesinde 2019/...
 
@@ -61,6 +65,8 @@ Davalı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile, mahkemece verile
 
 ## İzmir BAM 11. HD 2024/789 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017102500)
+
 Davalı ... vekili, müvekkilinin tacir olmadığını, bu nedenle görev itirazında bulunduklarını, davalı sürücünün müvekkilinin bilgisi ve izni olmadan aracı kullanması nedeniyle müvekkilinin kazadan ve hasardan sorumlu olmadığını, davacı tarafından talep edilen bedelin fahiş olduğunu savunarak davanın reddini talep etmiştir.
 
 …
@@ -78,6 +84,8 @@ Dava, trafik kazası sonucu davacıya ait araçta meydana gelen değer kaybını
 Davalı işletenin anahtarları masa üzerinde kolayca ulaşılabilecek şekilde bıraktığı anlaşılmakla Karayolları Trafik Kanunu hükümlerine göre tazminat sorumluğunun devam ettiği anlaşıldığından, davalı ... vekili ve davalı ... Sigorta A.Ş. vekilinin bu yöndeki istinaf sebeplerinin reddi gerekmiştir.
 
 ## İstanbul BAM 40. HD 2024/528 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043522200)
 
 Davalı vekilleri cevap dilekçelerinde davanın reddini savunmuşlardır.
 
@@ -100,6 +108,8 @@ Davacı vekilinin, davalılar ... ile ... vekilinin ve davalı Güvence Hesabı 
 
 ## Kayseri BAM 3. HD 2024/338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998172900)
+
 Davalı ...
 
 …
@@ -116,6 +126,8 @@ Sigorta A.Ş.’ye Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk (Trafik
 
 ## İstanbul BAM 40. HD 2024/90 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998779400)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir. İlk derece mahkemesinin 6/4/2023 gün ve 2014/861 (E) - 2021/2023 (K) sayılı kararıyla istinaf dilekçesinin reddine karar verilen davacılar vekilinin, kendisine 11/4/2023 günü tebliğ edilen bu karara karşı istinaf kanun yoluna başvurmadığının anlaşılması karşısında, davacılar vekilinin istinaf başvurusu inceleme dışı bırakılmıştır. Davacı vekili dava dilekçesinde davalı ... adına kayıtlı davalı ... AŞ'ye ZMSS poliçesiyle sigortalı davalı sürücü ...ın yönetimindeki ... plakalı otomobilin 11/6/2013 günü seyir halinde iken çarptığı müvekkili davacı ...'nın bacağının kopmasına, dişlerinin kırılmasına ve vücudunun çeşitli bölgelerinde kemik kırıkları oluşturarak ağır biçimde yaralanmasına neden olduğunu belirterek, belirsiz alacak davası niteliğinde tedavi gideri tazminatı olarak 1.000 TL, kazanç kaybı tazminatı olarak 1.000 TL, çalışma gücü kaybı tazminatı olarak 1.000 TL maddi tazminatın davalılar ..., ... ve ...
 AŞ'den müştereken ve müteselsilen tahsiline; davacı ... için 80.000 TL, davacı ... için 20.000 TL, davacı ... için 20.000 TL, davacı ... için 15.000 TL, davacı ... için 15.000 TL manevi tazminatın davalılar ..., ...'dan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş; Silivri İlçe Emniyet Müdürlüğünün 4/11/2013 tarihli yazısıyla, kazaya karışan ... plakalı otomobilin kazanın meydana geldiği 11/6/2013 tarihi itibarıyla trafik sicilinde davalı ... adına kayıtlı olduğu bildirilmiş; trafik sicilinde maliki olması nedeniyle ... plakalı otomobilin kazanın meydana geldiği 11/6/2013 tarihi itibarıyla işleteni olduğu anlaşılan davalı ...'a dava dilekçesi ile duruşma gününün tebliğ edildiği anlaşılmıştır.
 
@@ -127,6 +139,8 @@ AŞ'den müştereken ve müteselsilen tahsiline; davacı ... için 80.000 TL, da
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:I-Davalı ... vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesinin kararının, HMK'nin 353/1-b/2'nci maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 9. HD 2023/2350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984838000)
 
 Dava, yaralamalı ve maddi hasarlı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -145,6 +159,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı ve davalı ...
 
 ## İstanbul BAM 9. HD 2023/2303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984477200)
+
 Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -161,6 +177,8 @@ Bu durumda Ceza Mahkemesince hükme esas alınan üç kişilik bilirkişi raporu
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2023/2199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981402700)
 
 Asliye Hukuk Mahkemesinin 2015/278 Esas sayılı dosyasında araç sürücüsü ...'nun %25 kusurlu olduğuna hükmedildiğini, mahkemece araç sürücüsünün kusursuz olduğundan bahisle davanın reddine karar verilmiş olmasının usul ve yasaya aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur.Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
 Dosya kapsamından, 24/01/2015 günü saat 13.25 sıralarında, sürücü ...'ın yönetimindeki ... plaka sayılı çekici ve arkasına takılı ... plakalı römork ile çift yönlü yolu takiben Antalya istikametinden Burdur istikametine seyrederken viraja geldiğinde, sola savrulan römorkunun sol yan arka kesimi ile karşı istikametten gelen sürücü ...'ın kullandığı davalı sigorta şirketine ZMMS poliçesi ile sigortalı ... plakalı minibüsün sol ön kesimi ile çarpışmaları sonucu, birden fazla ölüm ve yaralanmayla sonuçlanan kaza meydana geldiği, kazada ... plaka sayılı minibüste yolcu olarak bulunan davacıların desteği ...'ın vefat ettiği, davacıların destekten yoksun kalma tazminatı talebi ile eldeki davayı açtıkları anlaşılmıştır. Ceza mahkemesinin maddi nedensellik bağını (illiyet ilişkisi) tespit eden kesinleşmiş hükmü hukuk hakimini bağlamaktadır. ( Yargıtay HGK'nın 16/09/1981 gün 1979/1-131 E., 1981/587 K. sayılı ilamı; M. Çenberci, Hukuk Davalarında Kesin Hüküm, 1965, s.22 vd.;

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2020/4962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608136500)
+
 Davacılar vekili, 16.01.2009 tarihinde, müvekkillerinin eş/babası ...'in, sevk ve idaresindeki traktör ile davalıların sürücüsü, işleteni ve zorunlu mali mesuliyet sigortacısı olduğu aracın çift taraflı kazasında vefat ettiğini belirterek fazlaya dair hakları saklı kalmak kaydıyla her bir davacı için 250,00'şer TL destekten yoksun kalma tazminatının tüm davalılardan ve her bir davacı için 10.000,00'er TL manevi tazminatın sigorta şirketi dışındaki davalılardan, olay tarihinden işleyecek faizi ile birlikte müştereken ve müteselsilen tahsilini talep etmiş; 28.05.2014 tarihli ıslah dilekçesi ile destek taleplerini yargılama sırasında vefat eden eş ... için 50.763,92 TL'ye, çocuklardan ... için 3.260,17 TL'ye, ... için 5.132,64 TL'ye, Küçükemrah için 9.896,43 TL'ye ve ... için 14.666,02 TL'ye artırmıştır.
 
 …
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ...vekilin
 
 ## Yargıtay 17. HD 2020/4469 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596815800)
+
 Davacı vekili dava dilekçesinde, davalılar ... ve ... kusuru ile meydana gelen kazada davacıların desteği ... vefat ettiğini belirterek, ... için 18.000,00 TL maddi 20.000,00 TL manevi, ... için 15.000,00 TL maddi 15.000,00 TL manevi, ... için 15.000 TL maddi, 15.000,00 TL manevi tazminatın davalılardan tahsilini talep etmiş yargılama esnasında maddi tazminat taleplerini ... için 142.877,72 TL, ... için 25.900,50 TL, ... için 33.689,26 TL olarak ıslah etmiştir.
 
 Davalılar davanın reddini savunmuşlardır.
@@ -51,6 +55,8 @@ SONUÇ;Yukarıda 1 ve 2 nolu bentlerde açıklanan nedenlerle davalı ...(...) S
 
 ## Yargıtay 10. HD 2020/4010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591605200)
+
 Dava, rücuan tazminat istemine ilişkindir.
 
 Mahkemece, bozma ilamına uyularak davanın kısmen kabulüne karar verilmiştir.
@@ -64,6 +70,8 @@ Mahkemece, bozma ilamına uyularak davanın kısmen kabulüne karar verilmiştir
 yazılmasına ve yine aynı bendin 3. paragrafında yer alan vekalet ücretine ilişkin kısmın silinerek yerine ‘AAÜT uyarınca hesap ve takdir edilen 4.244,33 TL vekalet ücretinin (2.725,00TL’sinden davalılardan ... Sigorta A.Ş.’nin diğer davalılar ... Güneş Enerji Sistemleri Su Tank. İnş. Taah. Mob. Gıda Turzm. Tic. Ltd. Şti. ve ... ile birlikte müştereken ve müteselsilen sorumlu olması kaydıyla) davalılar ... Sigorta A.Ş., ... Güneş Enerji Sistemleri Su Tank. İnş. Taah. Mob. Gıda Turzm. Tic. Ltd. Şti. ve ...’dan müştereken müteselsilen alınarak davacı kuruma verilmesine,’ ibarelerinin yazılmasına, yine aynı bendin 5. paragrafının silinerek yerine ‘Davacı Kurum tarafından yapılan toplam 1.298,00 TL yargılama masrafının( 649,00TL ‘sinden davalılardan ... Sigorta A.Ş.’nin diğer davalılar ... Güneş Enerji Sistemleri Su Tank. İnş. Taah. Mob. Gıda Turzm. Tic. Ltd. Şti. ve ... ile birlikte müştereken ve müteselsilen sorumlu olması kaydıyla) davalılar ... Güneş Enerji Sistemleri Su Tank. İnş. Taah. Mob. Gıda Turzm. Tic. Ltd. Şti. , ... Sigorta A.Ş. ve ...'dan müştereken ve müteselsilen alınarak davacı kuruma verilmesine’ ibarelerinin yazılmasına ve hükmün bu şekliyle DÜZELTEREK ONANMASINA …
 
 ## Yargıtay 17. HD 2020/3504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590875100)
 
 Davacılar vekili asıl davada, 14.10.2007 tarihinde, müvekkilinin yolcu olarak bulunduğu araçla davalıların sürücüleri, işleteni ve zorunlu mali mesuliyet sigortacıları oldukları araçların karıştığı çok taraflı kaza sonucu, müvekkilinin yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydıyla 500,00 TL sürekli iş göremezlik tazminatı ve 500,00 TL bakıcı gideri olmak üzere toplamda 1.000,00 TL maddi tazminatın tüm davalılardan, 20.000,00 TL manevi tazminatın sigorta şirketleri dışındaki davalılardan, olay tarihinden işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 13.08.2012 tarihli ıslah dilekçesi ile maddi talebini …
 
@@ -83,6 +91,8 @@ Kabule göre; Zorunlu Mali Sorumluluk Sigortası Genel Şartları B.2.b maddesi 
 
 ## Yargıtay 17. HD 2020/3371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590560900)
+
 Davacılar vekili; müvekkillerinin küçük oğluna davalıların işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu aracın çarpması neticesinde küçüğün yaralandığını ve ayağında kırıklar oluştuğunu, yapılan tedavilerin giderlerinin müvekkili tarafından karşılandığını ve yapılması gereken tedavi giderleri bulunduğunu açıklayıp asıl davada ıslah ile artırılan 911,25 TL, birleştirilen davalarda 16.793,84 TL iş göremezlik tazminatı, 9.649,09 TL tedavi gideri, 697,23 TL bakiye tedavi gideri ile 1.793,85 TL yeni ameliyat giderinin, yine asıl davada davacılar için toplam 20.000,00 TL manevi tazminatın tahsiline karar verilmesini talep etmiş, yargılama sırasında tedavi giderleri yönünden Sosyal Güvenlik Kurumunun davaya dahil edilmesini talep etmiştir.
 
 …
@@ -97,6 +107,8 @@ tümden hükümden çıkarılmasına ve hükmün bu hali ile DÜZELTİLEREK ONAN
 
 ## Yargıtay 17. HD 2020/3201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590559400)
+
 Davalılar vekilleri; asıl ve birleşen davalarda davanın reddini savunmuştur.
 
 …
@@ -109,6 +121,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... şirke
 
 ## Yargıtay 10. HD 2020/2908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587600900)
+
 Mahkemece, bozma üzerine yapılan yargılama sonunda ilamında belirtilen gerekçelerle, açılan davanın kabulüne karar verilmiştir.
 
 …
@@ -120,6 +134,8 @@ Diğer taraftan, Sigorta Şirketlerinin 2918 sayılı Kanun kapsamından poliçe
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/2694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606466700)
 
 Davalı vekili, müteveffanın çalıştığı Özkanlar Hidrolik Makine İmalat İnşaat Sanayi Tic. Ltd.
 
@@ -136,6 +152,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 17. HD 2020/170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572779500)
+
 Davacılar vekili; 16.02.2010 tarihinde meydana gelen trafik kazasında davacıların oğlu 29 yaşındaki ...'in vefat ettiğini, murisin özel bir şirkette çalıştığını, davacıların ölenin desteğinden yoksun kaldıklarını beyan ederek, toplanacak delillere göre; 6100 sayılı HMK'nın 107. maddesi uyarınca maddi tazminat tutarı belirlenerek, kaza tarihinden itibaren işleyecek en yüksek ticari avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... vekili, cevap dilekçesinde yetki itirazı ve zamana aşımı defi ileri sürerek, davanın reddini savunmuştur.
@@ -147,6 +165,8 @@ Yapılan yargılama sonucunda yerel Mahkemece verilen; davanın kabulü ile dava
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/9973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583351200)
 
 Davalılar vekilleri; davanın reddini savunmuştur.
 
@@ -160,6 +180,8 @@ temyiz itirazlarının REDDİNE, (2-a), (2-b) ve (2-c)nolu bentlerde açıklanan
 
 ## Yargıtay 17. HD 2019/8160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543776600)
+
 Davalılar ... vekili ile ...Sigorta A.Ş. vekili davanın reddini savunmuştur.
 
 …
@@ -169,6 +191,8 @@ Davalı ... Genel Sigorta A.Ş. davalı taraf aracının zorunlu mali sorumluluk
 SONUÇ:Yukarıda(1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin, davacı ... yönünden hükmolunan manevi tazminata yönelik temyiz dilekçesinin hükmün kesin olması nedeniyle REDDİNE, (3) numaralı bentte açıklanan nedenlerle davalı ... vekilinin tüm temyiz itirazlarının REDDİNE, (4) nolu bentte açıklanan nedenlerle davalı ... Genel Sigorta AŞ'nin temyiz itirazlarının kabulü ile hüküm fıkrasının (D) bendinin (a), (b) ve (c) alt bentlerinin sonuna gelmek üzere, “(davalı ... AŞ'nin ZMSS limitinin, hükmedilen toplam maddi tazminata oranı dahilinde sorumlu tutulmasına)” ibaresinin eklenmesine, hükmün bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 17. HD 2019/7208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524635300)
 
 Davalılar ..., ... ve ... vekili; müvekkillerine kaza tespit tutanağı ile atfedilen kurusu kabul etmediklerini, olayın çift taraflı bir trafik kazası olup, tarafların kusur oranlarının Adli Tıp Kurumundan rapor alınmak suretiyle tespitini talep ettiklerini, açılan davanın reddine karar verilmesini beyan etmiştir.
 
@@ -181,6 +205,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ..., ...
 …
 
 ## Yargıtay 10. HD 2019/7055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558346500)
 
 Dava, tedavi giderlerinin rücuan tazmini istemine ilişkindir.
 
@@ -197,6 +223,8 @@ Somut olayda, zararlandırıcı sigorta olayı maddenin yürürlüğe girdiği t
 S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/6700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550358400)
 
 Davacılar vekili; müvekkillerinden ...'in sevk ve idaresinde bulunan araç ile seyir halinde iken karşı yönden gelen davalı ...'nün sevk ve idaresindeki araç ile çarpışması sonucu müvekkili ve araçta bulunan diğer davacıların yaralandığını, aracın hurda olduğunu, davalı ...'nün kaza sırasında 302 promil alkollü olduğunu, kazada ...’in hayati tehlike geçirecek şekilde yaralandığını, müvekkilinin ameliyat ve ilaç masrafının bir bölümünün Bağkur tarafından karşılandığını, kazada davacı ...'in de ağır biçimde yaralandığını, bacağına 25 dikiş atıldığını, bu nedenlerle davacı ... için 3.000,00 TL tedavi ve yol gideri, 5.000,00 TL gelirden mahrumiyet sebebiyle tazminata, 5.000,00 TL maluliyet sebebiyle tazminat ile 50.000,00 TL manevi tazminat, ..., ... için ayrı ayrı 15.000,00 TL ... ve ... için de ayrı ayrı 10.000,00 TL manevi tazminata karar verilmesini talep etmiştir.
 

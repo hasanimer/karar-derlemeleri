@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2019/3986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/556991600)
+
 Dava, trafik kazasından kaynaklanan sürekli iş göremezlik tazminatı ve tedavi masrafı, hastane ulaşım masrafı ve mahrum kalınan kar istemlerine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından, 19/06/2012 tarihinde dava dışı sürücü ... kullandığı ... plakalı sigortasız motosiklette davacının yolcu olarak bulunduğu, dava dışı araç sürücüsü ...'nın sevk ve idaresindeki araç ile çarpışması sonucu davacının yaralandığı anlaşılmıştır. Mahkemece alınan kusur bilirkişi raporuna göre, davacının yolcu olarak bulunduğu motosiklet sürücüsünün asli ve %75 oranında kusurlu olduğu, karşı taraf araç sürücüsünün %25 oranında tali kusurlu olduğu tespit edilmiştir.
 Hükme esas alınan aktüerya bilirkişi raporunda davacı hakkında Adnan Menderes Üniversitesi Uygulama Araştırma Hastanesinden alınan sağlık kurulu raporunda belirlenen %5,2 oranında çalışma gücü kayıp oranına göre PMF 1931 Yaşam Tablosu uygulanarak 22.945,68 TL tazminat hesaplanmış, davacının yolcu olarak bulunduğu motosiklet sürücüsünün %75 kusur oranına göre sorumluluğunun 17.209,26 TL olduğu tespit edilmiştir. Sigortasız motosiklet sürücüsünün %75 kusur oranına tekabül eden tazminat hesabına göre ve taleple bağlı kalınarak 15.209,26 TL üzerinden karar verilmiş olmasına göre davalı vekilinin %25 kusur oranına göre hesaplanan tazminata hükmedilmesi gerektiği yönündeki istinaf itirazı yerinde görülmemiştir. 6111 sayılı Yasa'nın 59. maddesi ile değiştirilen 2918 sayılı KTK'nun 98.maddesine göre Sosyal Güvenlik Kurumu'nun sorumluluğu dışında kalan tedavi giderleri yönünden sigorta şirketinin sorumluluğu devam etmektedir. Bu kapsamda kaza tarihi itibariyle belgeli tedavi giderleri Sosyal Güvenlik Kurumu tarafından karşılanacaktır.
 Sosyal Güvenlik Kurumu'nun karşıladığı giderler dışında kalan, belgesiz tedavi giderleri kapsamında kalan ulaşım giderlerinden sigorta şirketleri ve Güvence Hesabı sorumlu olacaktır.
@@ -31,6 +33,8 @@ Müterafik kusur indiriminde her somut olayın özelliğine göre olayın meydan
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararına karşı yaptığı istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/1082 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527019600)
 
 Davacı vekili dava dilekçesi ile, müvekkili şirketin davalı şirketten ... aldığını, bu cihaza ilişkin şirketin düzenlediği 16.02.2015 tarihli fatura tutarını davalı şirkete ödediğini, makinenin alımından vazgeçilmesi ve 24.04.2015 tarih ve 119929 seri no.lu iade faturası ile söz konusu cihazın davalı şirkete iade edildiğini, değinilen cihazın dava şirkete iadesi nedeniyle geri iade edileceği beyan edilen ödenen tutarların iade edilmediğini, iade edilen cihaz karşılığı davalı şirkete yapılan ödemeden dolayı alacağın tahsilini temin için Antalya ...İcra Dairesinin ... Esasında 29.09.2016 tarihinde başlatılan ilamsız icra takibine karşı borçlu-davalı şirketin yetki itirazı üzerine takip dosyasının davalının yetkili olduğunu ileri sürdüğü Bakırköy İcra Dairesine gönderilmesi talebinde bulunulduğunu, takibin Bakırköy ...İcra Dairesinin ...
 
@@ -67,6 +71,8 @@ Sigorta A.Ş. tarafından tanzim edilmiş Karar taşıtları Çarpmasından kayn
 
 ## İstanbul BAM 8. HD 2019/440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497792100)
+
 Tazmini istenen zararlandırıcı olayın meydana geldiği tarih 23/08/2015 olduğuna göre; sigorta teminatı kapsamında kalmayı belirleyecek olan yeni yasal düzenleme olup; davacıya ait araç sürücüsü .... olay sırasında yasal limiti aşacak şekilde alkollü olması nedeniyle meydana gelen hasarın sigorta teminatı kapsamı dışında bulunduğu gerekçesiyle İtiraz Hakem Heyeti kararı kaldırılarak davanın reddi yönünde yeniden hüküm oluşturulmuştur.Verilen bu karara karşı davacı vekili tarafından temyiz yoluna başvurulmuş, temyiz isteminde, kazanın münhasıran alkolün etkisiyle meydana geldiği davalı sigorta şirketi tarafından ispat edilemediğinden Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararın a karşı yapılan istinaf isteminin, istinaf mahkemesince esastan reddi gerekirken, kararın kaldırılmasının hatalı olduğu ileri sürülmüştür. Dairemizce verilen karar, Yargıtay 17. H.D.'nin 10/12/2018 gün 2018/4623 E-2018/11940 K. sayılı ilamıyla bozulmuştur.
 Bozma ilamında;Dava, Zorunlu Kasko Sigorta poliçesinden kaynaklanan tazminat istemine ilişkindir.Uyuşmazlık, trafik kazasının salt alkolün etkisiyle meydana gelip gelmediği, dolayısıyla hasarın kasko sigorta poliçesi teminatı kapsamında kalıp kalmadığı noktalarında toplanmaktadır.6847 Sayılı Kanunun 19. maddesi ile değişik 2918 sayılı KTK.'nun 48/6.maddesinde; ”Yapılan tespit sonucunda 1.00 promil ve üstü alkollü olduğu tespit edilen sürücüler hakkında ayrıca Türk Ceza Kanununun 179 uncu maddesinin üçüncü fıkrası hükümleri uygulanır.” düzenlemesi ve TCK.nın 179/3 maddesinde ise “Alkol veya uyşturucu madde etkisiyle ya da başka bir nedenle emniyetli bir şekilde araç sevk ve idare edemeyecek halde olmasına rağmen araç kullanan kişi yukarıdaki madde hükmüne göre cezalandırılır.” düzenlemesi ve Kara Taşıtları Kasko Sigortası Genel Şartlarının A.5.5 maddesinde yer alan;
 
@@ -78,6 +84,8 @@ Taşıtın uyuşturucu maddeler veya Karayolları Trafik Kanunu uyarınca yasakl
 HÜKÜM: Gerekçe uyarınca;1-Davalı.... A.Ş. vekilince Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 06/02/2017 tarih ve 2016/İ.3679-2017/İHK-414 sayılı kararına karşı yaptığı istinaf talebinin HMK.m.353/1-b/1 hükmü uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2018/1380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454879600)
 
 Davalı ... şirketi vekili cevabında özetle; kazaya karışan ... plaka sayılı aracın vekil edeni şirket nezdinde Zorunlu Mali Mesuliyet Sigorta Poliçesiyle sigortalı bulunduğunu, Trafik Sigortası Genel Şartlarının 3/h hükmüne göre"motorlu araç ile ilgili mesleki faaliyette bulunan teşebbüslere,gözetim,onarım,bakım,alım-satım,araçta değişiklik yapılması amacıyla veya benzeri bir amaçla aracın sebep olacağı zararlara ilişkin her türlü talepler" teminat dışı sayıldığından sorumlulukları yoluna gidilemiyeceğini, gidilecek olur ise de, vekil edeni şirketin sorumluluğunun poliçe limiti ve araç sürücüsünün kusuru ile sınırlı olduğunu, bu nedenle kusurun ve zarar miktarının belirlenmesi gerektiğini, ayrıca davacının gerekli koruyucu önlemleri almaması nedeniyle olayın oluşumunda müterafik kusurlu bulunduğunu, SGK'ca rücuya tabi ödeme yapılıp yapılmadığının da araştırılması gerektiğini ileri sürerek, davanın reddine karar verilmesini savunmuştur.
 

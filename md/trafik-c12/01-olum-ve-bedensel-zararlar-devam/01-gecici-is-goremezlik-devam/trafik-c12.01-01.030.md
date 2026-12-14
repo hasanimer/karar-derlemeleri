@@ -44,6 +44,8 @@ Davalı ... vekili ve davalı ... ... A.Ş. vekilinin istinaf başvurularının 
 
 ## İzmir BAM 20. HD 2023/846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911279600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili 26/06/2014 günü meydana gelen trafik kazasında yaralandığını, davalı ...’un kullandığı ... plakalı araçla seyir halindeyken karşıya geçmeye çalışan müvekkil ...’e çarptığını, bu çarpma neticesinde müvekkilinin hastaneye kaldırıldığını, kazanın meydana gelmesinde davalı ...’un %100 kusurlu olduğunu, müvekkilinin kaza nedeniyle hem kafatasından hem de kulağından darbe aldığını, işitme kaybı yaşadığını kaza ile ilgili olarak İzmir 31. Asliye Ceza Mahkemesinde açılan dava sonucunda davalı ...'un cezalandırılmasına karar verildiğini bildirerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 40.000TL manevi, 5.000-TL maddi tazminatın kaza tarihinden itibaren işleyecek faizi ile birlikte tahsiline karar verilmesini dava ve talep etmiştir.
 
 …
@@ -59,6 +61,8 @@ Mahkemece; "...Maddi tazminat talebine ilişkin olarak; davacının davasının 
 Somut olay yönünden yapılan değerlendirmede; meydana gelen trafik kazası sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amacıyla tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli, tarafların kusur oranları, davacıların yaralanmasının niteliği, olay tarihindeki paranın alım gücü ile hak ve nesafet kuralları çerçevesinde davacılar yararına manevi tazminat hükmedileceğinden, davacının sürekli iş göremezlik oranları ile geçici iş göremezlik süresi gözetildiğinde hükmedilen 10.000 TL manevi tazminata hükmedilmesi usul ve yasaya aykırı olmuştur. Bu itibarla davalı ... vekilinin manevi tazminata yönelen istinaf itirazlarının esastan reddi, davacı vekilinin istinaf itirazlarının kabulü ile kararın HMK nın 352/1-b/2 maddesi uyarınca kaldırılması ve davacı yararına 30.000 TL manevi tazminat takdiri gerekmiştir.
 
 ## Ankara BAM 35. HD 2023/836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904334700)
 
 Davacı vekili dava dilekçesinde; 26.12.2016 tarihinde müvekkilinin maliki ve sürücüsü bulunduğu aracıyla kırmızı ışıkta beklerken davalı ...’ün hızını yavaşlatmayarak davacının aracına arkadan çarptığını, olayda davacının kusurunun bulunmadığını kaza nedeniyle beyin kanaması geçirip kısmi felçli kaldığını, destek ile yürüyebildiğini, davalı ...’in aracının diğer davalı sigorta şirketine ZMMS ile sigortalı olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla çalışma gücünün kaybı ve tedavi gördüğü dönemde bakıcı tutulması nedeniyle bakıcı gideri olarak 100,00 TL maddi tazminatın her iki davalıdan müştereken ve müteselsilen avans faiziyle tahsiline, 60.000,00-TL manevi tazminatın ise olay tarihinden itibaren yasal faiziyle davalı ...’den tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile 96.273,15 TL sürekli işgöremezlik, 15.442,13 TL geçici işgöremezlik, 161.442,22 TL bakıcı ücretinin tahsiline karar verilmesini talep etmiştir.
 
@@ -84,6 +88,8 @@ elverişli rapor alınarak sonucuna göre karar verilmesi gerekirken eksik incel
 
 ## İstanbul BAM 8. HD 2023/776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894078900)
+
 Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı, tedavi gideri ile bakıcı gideri istemine ilişkindir.
 
 13/07/2018 günü dava dışı sürücü ... sevk yönetimindeki ... plaka sayılı araç ile seyir halinde iken yine dava dışı sürücü ...'in sevk ve yönetimindeki tescilsiz (... marka) motosikletle çarpışması sonucu, motosiklette yolcu olarak bulunan davacı ...'ın ATK 2.İhtisas Kurulunun 14/03/2022 tarihli raporunda tespit edildiği üzere; tüm vücut engellilik oranın %16, iyileşme süresinin kaza tarihinden itibaren 9 aya kadar uzayabilecek ve iyileşme süresi içerisinde1 al boyunca başka birisinin yardımına ihtiyaç duyabilecek şekilde yaralandığı, kazada yaralanan ... ile anne ve babasının kusurlu olduğu ve aracın ZMMS poliçesi bulunmadığından güvence hesabı aleyhine geçici ve sürekli iş göremezlik tazminatı, tedavi gideri ile bakıcı gideri istemi ile eldeki davayı açtıkları anlaşılmıştır.Davacı taraf, trafik sigortası bulunmayan motosikletin sebep olduğu yaralanmadan kaynaklanan zarar nedeniyle davalı ...na husumet yöneltmiştir.
@@ -101,6 +107,8 @@ Adli tıp ihtisas kurulunun raporunda tespit edildiği üzere maluliyet tayinine
 
 ## İstanbul BAM 9. HD 2023/758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893952100)
+
 Dava yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -117,6 +125,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı ... Sigorta şirk
 
 ## İstanbul BAM 8. HD 2023/733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888163100)
+
 08/10/2016 tarihinde, davacı idaresindeki ... plakalı motosiklete plakası tespit edilemeyen aracın çarpması neticesinde meydana gelen trafik kazasına ilişkin Kuşadası Cumhuriyet Başsavcılığı’nın 2016/10339 soruşturma nolu dosyasında soruşturma başlatıldığı, müştekinin ... olduğu soruşturma neticesinde faili meçhul sanık hakkında daimi arama kararı verildiği, davacının maluliyeti dikkate alınarak bilirkişi kurulu tarafından tanzim edilen 15/04/2019 tarihli ve 03/04/2020 tarihli raporda plakası tespit edilemeyen araç sürücüsünün olayda % 100 (yüzde yüz) oranında kusurlu olduğu ve davacı ...’ın olayda kusursuz olduğu, davacının nihai ve gerçek geçici iş göremezlik maddi zararının 7.369,82 TL olduğunu, davacının nihai ve gerçek sürekli iş göremezlik maddi zararının 25.656,61 TL olduğunu, temerrüt başlangıcının 14/04/2017 tarihi ve işleyecek faizin yasal olduğu tespit edilmiş olup, 5684 Sayılı Kanun 14/2-b maddesine göre kusurlu olan plakası tespit edilemeyen sürücünün neden olduğu zararlar için davalı ...na başvurulabileceğinden ve hesaplanan tazminat tutarının kaza tarihi itibariyle Hazine Müsteşarlığınca belirlenmiş ZMMS poliçe limitleri tedavi giderleri yönünden 310.000,00TL
 sakatlık teminat limiti altında kaldığından davanın kabulü ile davacının geçici iş göremezlik zararı 7.369,82TL ve sürekli iş göremezlik zararı 25.656,61TL olmak üzere toplam 33.026,43TL maddi tazminatın temerrüt tarihi olan 14/04/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar vermek gerekmiştir." grekçesi ile;
 
@@ -125,6 +135,8 @@ sakatlık teminat limiti altında kaldığından davanın kabulü ile davacını
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davalı ... vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü uyarınca esastan reddine …
 
 ## Ankara BAM 35. HD 2023/700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900480500)
 
 Davacılar vekili dava dilekçesinde;
 13/07/2018 günü tarihinde davacının içinde yolcu olarak bulunduğu ve sürücüsü davacının halası ... olan aracın seyri sırasında sürücü davalı ... yönetiminde, davalı ... adına kayıtlı, davalı sigorta şirketi tarafından ZMMS poliçesiyle sigortalı araçla çarpışması sonucu meydana gelen kazada davacının yaralandığını, belirterek davacının belgesiz tedavi masrafları, iş göremezlik ve bakım tazminatı ve kaza nedeniyle mahrum kaldığı fazla çalışma kazancı için şimdilik 100,00 TL ((50 TL si belgesiz tedavi gideri, 20 TL si sürekli işgöremezlik, 20 TL si geçici işgöremezlik ve 10 TL'si bakıcı giderine ilişkin olmak kaydıyla) maddi tazminatın davalılardan (davalı sigorta şirketi temerrüt tarihinden poliçe limiti ile sorumlu olmak kaydıyla) müteselsilen tahsiline, 10.000,00 TL manevi tazminatın davalı gerçek kişilerden olay tarihinden itibaren işleyecek yasal faizi ile birlikte müteselsilen tahsiline karar verilmesini talep etmiş, 29.12.2020 tarihli ıslah dilekçesi ile geçici bakım giderine ilişkin talebini 1.603,12 TL, geçici işgöremezlik tazminatı talebini 13.475,28 TL, belgesiz tedavi giderleri ve ulaşım giderine ilişkin talebini 554,00 TL olarak artırmıştır.
@@ -166,6 +178,8 @@ Dosya içerisindeki bilgi ve belgelere, usule ve yasaya uygun gerektirici nedenl
 usulsüzlük bulunmamasına, mahkemenin değerlendirmesi ve vardığı neticede istinaf nedenleri yönüyle usul ve yasaya aykırı bir yön bulunmamasına göre, davalının aşağıdaki bendin kapsamı dışındaki sair istinaf itirazlarının reddine karar vermek gerekmiştir.
 
 ## İzmir BAM 11. HD 2023/673 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888106800)
 
 Davalı ... dilekçeler aşamasında davaya cevap vermemiştir.
 

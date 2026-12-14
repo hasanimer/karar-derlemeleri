@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2013/12917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448134200)
+
 Davacı, trafik kazası sonucu yararlanan sigortalıya yapılan harcanma ve ödemeler nedeniyle meydana gelen Kurum zararının tahsili için yapılan icra takibine vaki itirazın iptaline ve icra inkar tazminatına karar verilmesini istemiştir.
 
 Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
@@ -41,6 +43,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 21. HD 2013/9571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511574300)
+
 Yapılan incelemede, davaya konu zararlandırıcı olayın Trafik kazasından kaynaklandığı, anılan kazada yaşamını yitiren küçük ... haksahibi anne ve babası olan davacılar tarafından manevi tazminat isteminde bulunulan davanın Vize Asliye Hukuk Mahkemesinde açıldığı, kazada yaşamını yitiren ... ile davalılardan herhangi biri arasında hizmet akdi ilişkisinin bulunmadığı, Vize Asliye Hukuk Mahkemesindeki yargılamanın hiçbir aşamasında İş Mahkemesi sıfatıyla yargılama yapılmadığı, sadece 14.12.2007 tarihli oturumda Mahkemece herhangi bir ara karar alınmadan duruşma zaptı başlığına "İş Mahkemesi Sıfatıyla" ifadesinin yazıldığı, tarafların olayın iş kazası olduğuna dair bir iddiasının bulunmadığı gibi dosya kapsamından zararlandırıcı trafik kazasının iş kazası niteliğinde olmadığı, Mahkemece Asliye Hukuk Mahkemesi sıfatıyla yapılan yargılama sonunda yine bu Mahkemelere has olan ve tebliğden itibaren başlayan 15 günlük yasa yolu süresinin gösterildiği,28.06.2011 tarihinde taraf vekillerinin yüzüne karşı verilen karara dair davacılar vekilinin temyizinin 05.09.2011 tarihinde gerçekleştiği,Dairemizin 27.11.2012 tarihli kararı ile davacılar temyizinin süre aşımı nedeniyle reddine karar
 verildiği, bu haliyle davaya konu ihtilafın yukarıda da değinildiği üzere hizmet akdinden kaynaklanmayıp, 26.08.2011 tarihli hükmün İş Mahkemeleri tarafından verilmiş bir hüküm sayılmasının da mümükün olmamasına göre niteliği bakımından davaya konu hükmün incelenmesinin Yargıtay 4.Hukuk Dairesinin işbölümü alanı içine girdiği anlaşılmaktadır.
 
@@ -50,11 +54,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle; Dairemizin 27.11.2012 gün ve 2012/175
 
 ## Yargıtay 4. HD 2012/16749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009808800)
+
 Trafik kazasından kaynaklanan manevi tazminat istemleri BK’ nun 47. maddesine göre hükme bağlanır. Davacılardan ...,...'in kaza anında araç içinde bulunup devrilen araçta yaralandıkları anlaşılmaktadır. Bu durum manevi tazminat takdiri için yeterlidir. Açıklanan nedenle davacılar yararına uygun bir miktarda manevi tazminat takdir edilmesi gerekirken taleplerinin tümden reddi doğru bulunmamış, kararın bozulması gerekmiştir.
 
 SONUÇ: Temyiz olunan kararın yukarıda (2/a-b) nolu bentte açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/15365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77729900)
 
 Davaya konu trafik kazasının oluş biçimi, davalının kusur durumu, kaza tarihi ile yukarıda gösterilen ilkeler gözetildiğinde davacı yararına hüküm altına alınan manevi tazminat tutarı fazladır. Davacı yararına daha alt düzeyde manevi tazminata karar verilmesi gerekirken yazılı şekilde karar verilmiş olması doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
 
@@ -63,6 +71,8 @@ Davaya konu trafik kazasının oluş biçimi, davalının kusur durumu, kaza tar
 Sonuç: Temyiz olunan kararın yukarıda (2/a, b, c, d) numaralı bentte açıklanan nedenle davalılar yararına (BOZULMASINA)
 
 ## Yargıtay 17. HD 2012/14876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797903400)
 
 Davalı ...Ş. vekili, davacılara davadan önce ödeme yapıldığını belirterek davanın reddini savunmuştur.
 
@@ -80,6 +90,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar vekilin
 
 ## Yargıtay 4. HD 2012/7181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999826200)
+
 Davacılar, şerit ihlali yapan davalı sürücünün kusuru sonucu meydana gelen trafik kazasında bedenen ve ruhen zarar gördüklerini iddia etmişlerdir. Davalı taraf ise, kazanın meydana gelmesinde davacı tarafın kusurlu olduğunu savunmuştur.
 
 …
@@ -91,6 +103,8 @@ Trafik kazasında yaralanan abisi ve babası ile aynı arabada bulunan davacıla
 SONUÇ: Temyiz edilen kararın yukarıda (2) nolu bentte gösterilen nedenlerle davacılar yararına; (3) nolu bentte gösterilen nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/2782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491819300)
 
 Dava, trafik kazası nedeniyle feragatnamenin iptali ile maddi ve manevi tazminat istemine ilişkindir.
 
@@ -106,6 +120,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) numaralı bentte gösterilen nedenl
 
 ## Yargıtay 4. HD 2011/13905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005076300)
+
 Haksız eylem nedenine dayalı manevi tazminat istemini birinci dereceden kan hısmı ile sınırlayan yasa maddesi bulunmadığı gibi bu şekilde yorum yapmayı gerekli kılan yargısal içtihat da bulunmamaktadır. Trafik kazası sonucu kardeşlerini kaybeden davacıların, ölüm nedeniyle üzüntü yaşadıkları tartışmasızdır. Şu halde anılan davacılar yararına kardeşlerinin ölümü nedeniyle uygun bir manevi tazminata karar verilmesi gerekirken yazılı gerekçeyle bu yöndeki istemlerin tümden reddine karar verilmiş olması doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
 
 …
@@ -113,6 +129,8 @@ Haksız eylem nedenine dayalı manevi tazminat istemini birinci dereceden kan h�
 SONUÇ: Temyiz olunan kararın yukarıda (2) no’lu bentte gösterilen nedenle davacılar ..., ..., ..., ..., ..., ... yararına, (3) nolu bentte açıklanan nedenle davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/9564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793914600)
 
 Davacı vekili davalıların murisinin işleteni, diğer davalıların sürücüsü ve trafik sigortacısı olduğu aracın neden olduğu kazada müvekkilinin yaralandığını ileri sürerek ıslah dilekçesi ile maddi tazminat talebini artırarak 6.715,14 TL maddi ve 10.000,00 TL manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -128,6 +146,8 @@ SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalılar ..., ...,
 
 ## Yargıtay 4. HD 2011/7710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003913800) ⚠ Bedesten künyesindeki karar tarihi (14.06.2011) metindeki hüküm tarihiyle (30.06.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Dava, trafik kazası nedeniyle desteğin ölümünden dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
 
 …
@@ -137,6 +157,8 @@ Davaya konu trafik kazasında ölen .....'in, küçük yaşlardan itibaren davac
 SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA; öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 30/06/2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 3. HD 2010/19892 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971410100)
 
 Mahkemece, verilen kesin süreye rağmen trafik kazası ve davalının sağlık durumuna ilişkin yeterli delil ve belgenin ibraz edilemediği, dolayısıyla davanın ispat edilemediği gerekçesiyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -148,6 +170,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 4. HD 2010/2936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009118300)
+
 Davacı dava dilekçesinde, davalının tam kusurlu olduğu iddiası ile istemde bulunmuştur. Yargılama sırasında davacının 2/8 oranında bölüşük kusuru olduğu saptanmış ve yerel mahkemece de bu olgu benimsenmiş olduğu halde manevi tazminat isteminin tamamı kabul edilmiştir.
 
 Meydana gelen trafik kazasında davacının da bölüşük kusuru bulunduğu anlaşıldığına ve Hukuk Usulü Muhakemeleri Yasası'nın 74. maddesi gereğince, istek aşılarak, istekten fazlasına karar verilemeyeceğine göre, davacı yararına takdir edilen 14.000,00 YTL manevi tazminat tutarından matematiksel oranda olmamak üzere takdir edilecek bir tutarda indirim yapılmamış olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince, davacı yararına 12.000,00 YTL manevi tazminat takdir olunmak suretiyle, kararın düzeltilerek onanması uygun görülmüştür.
@@ -157,6 +181,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenl
 10.002.-…” biçimindeki sayı dizisinin silinerek yerine “…9.762,00…” sayı dizisinin yazılmasına; bendin sonuna “…reddedilen manevi tazminat tutarı üzerinden hesap ve takdir edilen 500,00 YTL vekalet ücretinin davacıdan alınıp davalıya ödenmesine,” biçimindeki sözcük dizisinin eklenmesine; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 17/03/2010 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2010/2525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792710700)
 
 Davacılar vekili, davalıların sürücü, malik ve zorunlu mali sorumluluk sigortacısı oldukları aracın neden olduğu kazada müvekkillerinin desteğinin öldüğünü, bu nedenle zarar gördüklerini ileri sürerek, 100.000,00 TL manevi ve ıslahla birlikte toplam 89.204,57 TL maddi tazminatın davalılardan temerrüt faiziyle tahsilini talep ve dava etmiştir.
 
@@ -180,6 +206,8 @@ SONUÇ: Yukarıdaki bentlerde açıklanan nedenlerle, davalı ... vekilinin temy
 
 ## Yargıtay 13. HD 2008/10684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837173400)
+
 Davacı, davalılardan ... Motorlu Araçlar AŞ'den 31.5.2004 gününde sıfır kilometre Chevrolet marka bir araç satın aldığını, 4.8.2005 tarihinde araç seyir halinde iken sağ arka tekerleğin yerinden kırılarak çıkması sonucu maddi hasarlı trafik kazası meydana geldiğini,kazanın oluşumunun tamamen araçtaki üretim hatasından kaynaklandığını ileri sürerek ayıplı araç için ödediği 19.755 YTL satış bedeli nin ,kaza nedeniyle uğradığı manevi zarar için de 200.000 YTL manevi tazminatın davalılardan tahsilini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -194,6 +222,8 @@ Toplanan delillerden ve özellikle dosya içerisindeki 17.09.2007 tarihli ... Te
 SONUÇ:Yukarıda 1 nolu bentte açılanan nedenlerle davacının tüm,davalıların sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle, temyiz edilen kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/11167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839710000)
 
 Davacı, 26.2.205 tarihli fatura ile 4.3.2005 tarihinde satın aldığı 0 km Peugeot 206 aracı yıkarken tesadüfen kapı alt boyalarının tam olmadığını, astarlı bölümlerinin göründüğünü, durumu davalıya bildirdiğini, boya garantisi kapsamında ise giderebileceklerini bildirdiklerini ancak 2. kez boyamanın satışta değer kaybı yaratacağını gözeterek TSHH ne başvurduğunu, boyadaki ayıbın üretim hatasından kaynaklanması nedeniyle faturanın % 10 u oranında değer kaybı yaratacağından 2.500,00 YTL bedel farkının tahsiline karar verildiğini ileri sürerek 2.500,00 YTL maddi ve , şirketin kendisini çok uğraştırıp yorması nedeniyle 1.500,00 YTL manevi tazminatın davalıdan tahsiline karar verilmesini istemiştir.
 

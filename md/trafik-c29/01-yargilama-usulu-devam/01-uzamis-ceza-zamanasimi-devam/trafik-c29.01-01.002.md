@@ -110,6 +110,8 @@ Dava konusu trafik kazası .. tarihinde meydana gelmiş olup, eldeki dava ise ..
 
 ## İstanbul BAM 8. HD 2026/511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203929500)
+
 Davacı vekili 25/11/2020 tarihli birleşen davaya ilişkin dilekçesinde özetle, müvekkilinin; yolcu olarak bulunduğu ... plakalı aracın 24/03/2018 tarihinde karıştığı trafik kazasında yaralandığını, kazaya karışan aracın genişletilmiş kasko sigorta poliçesi kapsamın da, ferdi kaza sigorta teminatının sakatlık halinde limitinin 5.000,00 Euro olduğunu, davalı ... Anonim Şirketi'ne yapılan başvurunun sonuçsuz kaldığını beyan ederek; 100,00 TL maddi tazminatın (HMK 107) 25/03/2019 tarihinden itibaren avans faiziyle birlikte tahsil ine karar verilmesini talep ve dava etmiş, davacı vekili 24/08/2021 tarihli ıslah dilekçesi ile; fazlaya ilişkin haklarını saklı tutarak, asıl dava yönünden 100,00-TL tazminat talebini 13.900,00-TL artırarak, 14.000,00-TL, birleşen dava yönünden 100,00-TL tazminat talebini 3.325,87-TL artırarak, 3.425,87-TL'nin tahsilini talep etmiştir. Asıl davada davalı ...
 
 …
@@ -124,6 +126,8 @@ Hal böyle olunca da, alacağın muaccel olduğu tarih ile dava tarihi arasında
 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b/1.maddesi hükmü gereğince esastan reddine …
 
 ## İstanbul BAM 9. HD 2026/397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195796900)
 
 Mahkemece ilk verilen; "Aynı davanın daha önce kesin hükme bağlanmış olması ve bu nedenle dava şartı noksanlığı bulunması nedeni ile HMK'nın 114/1-i ve 115/2. maddeleri uyarınca davanın usulden reddine " dair hükmün istinaf edilmesi üzerine Dairemizce gerekçeli kararın gerekçe kısımında davanın zamanaşımı nedeniyle reddine karar verildiği açıklanarak kararın hüküm fıkrasıyla gerekçesi arasında çelişki bulunduğu gerekçesiyle kararın kaldırılmasına karar verilmiştir.Mahkemece 18/03/2021 tarih ve 2019/501 Esas - 2021/193 Karar sayılı; "-Davacının iş gücü kayıplarına ilişkin tazminat talebinin HMK 114/1-İ ve 115/2 maddesi uyarınca usulden reddine,-bakıcı giderlerine ilişkin talebinin zamanaşımı nedeniyle reddine, " dair verilen hükmün istinaf edilmesi üzerine Dairemizce; "...Somut uyuşmazlıkta davacı, davalı aleyhine aynı kaza nedeni ile İzmir 2.
 
@@ -156,6 +160,8 @@ Davacı vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayıl�
 
 ## İstanbul BAM 17. HD 2026/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194801800)
+
 Davalı... A.Ş.
 
 …
@@ -170,6 +176,8 @@ Somut olayda, davacı sigorta şirketi tarafından, sigortalısının trafik kaz
 
 ## İstanbul BAM 9. HD 2026/168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190546300)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -182,6 +190,8 @@ Bu hükümde, ceza zamanaşımının uygulanması bakımından, sürücü ve di�
 Davalı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189791400)
 
 Ancak, tazminat ceza kanunlarının daha uzun bir zamanaşımını öngördüğü cezayı gerektiren bir fiilden doğmuşsa, bu zamanaşımı uygulanır." denilerek mülga 818 sayılı BK'nın 60. maddesinde olduğu gibi üç türlü zamanaşımı süresi öngörülmüştür.6098 Sayılı TBK'nın 72/1. (BK'nın 60/1.) maddesi, özellikle zamanaşımının başlangıç anını belirleyen bir düzenlemedir. Bu düzenlemeye göre tazminat istemi, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten itibaren iki yılın geçmesiyle zamanaşımına uğrar. Burada, uygulamada "kısa süreli zamanaşımı" olarak adlandırılan süre söz konusu olup, sürenin başlangıcı sübjektif bir koşula bağlanmıştır. Çünkü, sürenin başlaması zarar görenin zararı ve tazminat sorumlusu kişiyi öğrenmesi gibi sübjektif bir koşulun gerçekleşmesi ile mümkündür.Mutlak nitelikteki "uzun süreli zamanaşımı"nın başlangıç tarihi ise zarar verici eylemin gerçekleştiği tarihtir. Buna göre, tazminat istemi her halde eylemin gerçekleştiği tarihten itibaren on yılın geçmesi ile zamanaşımına uğrar. Burada on yıllık sürenin başlangıç anı, zarar verici eylemin gerçekleştiği tarih gibi objektif bir koşula bağlanmıştır.
 Olağan zamanaşımı süresi iki yıllık olan kısa zamanaşımı süresidir. Yani zarar ve zararın sorumlusu olan kişi öğrenildiği takdirde davanın kısa zamanaşımı süresi içerisinde açılması gerekir. Ve bu iki yıllık zamanaşımı süresi on yıllık süre ile sınırlıdır. Bu nedenle zarar veren eylemin işlenmesinden itibaren on yıl geçtikten sonra zarar ve zararı veren kişi öğrenilmi olsa bile tazminat istemi, zamanaşımı def'î ile karşılaştığında reddedilir(Yargıtay Hukuk Genel Kurulu 20/12/2017 tarih ve 2017/3-2786 E., 2017/2016 K. Sayılı kararı).TBK'nın 72/1. (BK'nın 60/2.) maddesinde düzenlenen üçüncü süre ise "ceza zamanaşımı süresi"dir. Zarara neden olan eylem, aynı zamanda ceza kanunları uyarınca suç teşkil eden bir eylem oluşturuyor ve bu eylem için ceza kanunlarının öngördüğü zamanaşımı süresi daha uzun bir süre ise bu takdirde uygulanacak olan zamanaşımı süresi, o suçun bağlı olduğu ceza zamanaşımı süresidir.

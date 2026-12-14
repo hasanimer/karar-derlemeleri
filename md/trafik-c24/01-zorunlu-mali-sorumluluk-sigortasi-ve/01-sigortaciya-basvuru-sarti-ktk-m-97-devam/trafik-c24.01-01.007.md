@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/1213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668742300)
+
 Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ Hakim, bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de kara
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... vekilinin istinaf başvurusunun REDDİNE, Davacılar vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2021/1078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685047600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı nezdinde sigortalı araç sürücüsünün % 100 oranında kusurlu olduğu, davacıya ait araç sürücüsünün kusuru bulunmadığı, kaza nedeniyle KDV dahil 35.382,00 TL hasar ve 5.000,00 TL değer kaybı oluştuğu, davalı tarafça toplam 31.000,00 TL olarak davanın ıslah edildiği, davalının 30.000,00 TL hasar, 1.000,00 TL değer kaybı talebinin kabulü gerektiği gerekçesiyle davanın kabulü ile 31.000,00 TL'nin(16.000,00 TL'sine dava tarihinden, 15.000,00 TL'sine ıslah tarihinden itibaren işleyecek reeskont faizi ile birlikte) davalıdan tahsiline karar verilmiştir.
 
@@ -96,6 +100,8 @@ Davalı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 ma
 
 ## İstanbul BAM 8. HD 2021/1000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665179600)
+
 Yapılan yargılama, toplanan deliller, bilirkişi raporu ile dosya kapsamındaki tüm belge ve bilgiler birlikte değerlendirildiğinde; davacı tarafça davaya konu zararın 29/04/2017 tarihinde meydana geldiği iddia edilmiş ise de bu tarihte meydana gelen kazaya ait kaza tespit tutanağı olmadığı, maddi hasarlı trafik kazası tespit tutanağı olmadığından bilirkişi tarafından hasarın meydana gelen çarpma ile uyumlu olup olmadığı değerlendirilmesi yapılamamış olup dava konusu aracın daha önce de maddi hasarlı kaza yaptığı göz önünde bulundurulduğunda davacı tarafça 29/04/2017 tarihinde maddi hasarlı kaza yapıldığı ispat olunamadığından" gerekçesiyle "1-Davanın REDDİNE," karar verilmiştir. İlk derece mahkemesi tarafından verilen karara karşı davacı vekili tarafından süresi içinde istinaf başvurusunda bulunulmuştur. Davacı vekilinin istinaf nedenleri :Davanın kabulüne karar verilmesi gerektiğine ilişkindir. İstinaf edenin sıfatı ile istinaf neden ve kapsamıyla sınırlı olarak yapılan incelemede: Dava, kasko sigortası ile sigortalı olan araçta, trafik kazası nedeniyle oluşan hasar ve değer kaybı bedeli isteğine ilişkindir.
 Dosya kapsamından davalıya sigortalı olan aracın 13/12/2016 ve 29/04/2017 tarihlerinde trafik kazası geçirdiği anlaşılmaktadır. Davacı ise 29/04/2017 tarihli trafik kazasını bu davaya konu yapmıştır. 29/04/2017 tarihli trafik kazasında hasarlanan ve davalı sigorta şirketine kasko sigortası ile sigortalı olan ... plakalı araç srcüsü/ işleteni tarafından davalı sigorta şirketine yapılmış bir ihbar veya başvuru bulunmamaktadır. İşleten sigortalı bu kaza ile ilgili haklarını 17/05/2017 tarihli adi yazılı temlik sözleşmesi ile davacı şirkete temlik etmiştir. Temlik alan davacı şirket 30/05/2017 tarihli dilekçesiyle davalı sigorta şirketine başvurarak hasar bedelinin ödenmesi isteğinde bulunmuş; davalı sigorta şirketince başvurunun sonuçsuz bırakılması üzerine iş bu dava açılmıştır. Bu durumda kazanın oluştuğu 29/04/2017 tarihinden itibaren davalı sigorta şirketine başvuru yapıldığı 30/05/2017 tarihine kadar bir ay süre geçmiştir.
 
@@ -125,6 +131,8 @@ Davacılar vekilinin istinaf başvurusunun KABULÜ İLE; HMK.nın 353/1.a.6 madd
 
 ## İstanbul BAM 9. HD 2021/800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655507400)
+
 Destekten yoksunluk tazminatı davalarıyla ilgili Yargıtay’ın yerleşik içtihatları uyarınca ve doktrindeki yaygın görüşe göre destekten yoksun kalma tazminatına konu davacının zararı desteğinin ölümü nedeniyle destekten yoksun kalan sıfatıyla doğrudan kendisi üzerinde doğan zarar olup, ölen desteğin kusurunun bu hakka etkili olması da düşünülemeyeceğini, davacının ölenin salt mirasçısı sıfatıyla değil destekten yoksun kalan üçüncü kişi sıfatıyla dava açtığından sürücü konumunda olan davacı eşe kusur yansıtılamayacağından müvekkilin desteğini kaybetmesinden ötürü açmış oldukları davada kusur durumunun tartışılması dahi hukuka aykırı olduğunu, kaza tarihi itibariyle müvekkilinin destekten yoksun kalma tazminatı talep etme hakkı bulunduğunu, bu davanın kaza neticesinde müvekkilinin eşi ... vefatı üzerine destekten yoksun kalma tazminatı talebi üzerine açıldığını, müvekkilin 02/06/2014 tarihinde maruz kaldığı kaza sonucunda, vefat ettiğini, 2918 Sayılı Karayolları Trafik Kanunu'nun 97. maddesinde;
 Zarar görenin, zorunlu mali sorumluluk sigortasında öngörülen sınırlar içinde dava yoluna gitmeden önce ilgili sigorta kuruluşuna yazılı başvuruda bulunması gerektiğinin belirtildiğini, bu başvurunun yapılmasının bir dava şartı olduğu ya da başvuru yapılmadan açılan davaların dava şartı yokluğu sebebiyle reddedileceğine dair bir açıklama getirilmediğinden 2918 sayılı kanunun 97. maddesinin dava şartı niteliğinde olmadığını ve yürürlüğe girdiği tarih itibariyle geriye yürümemesi gerektiğini ve bu maddenin dava şartı ihtiva ettiğini kabul etmemekle birlikte söz konusu dava şartının tamamlanabilir nitelikte olduğunu düşündüğünden tarafına süre verilmesi gerektiğini belirterek istinaf yasa yoluna başvurmuştur. Dava, ölümlü trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından, 02.06.2014 günü saat 00.05 sıralarında davalı ...
 
@@ -133,6 +141,8 @@ Zarar görenin, zorunlu mali sorumluluk sigortasında öngörülen sınırlar i�
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2021/791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682609600)
 
 Davalı ... Sigorta A.Ş vekili cevap dilekçesinde özetle; davacı tarafın davadan önce müvekkiline başvurma şartını yerine getirmediğini, davayı kabul anlamına gelmemek kaydı ile davacının maluliyetinin tespiti için ATK 3.İhtisas Kuruluna sevkinin ve kusur incelemesinin de ATK Trafik İhtisas Dairesince yapılması gerektiğini, davacının avans faizi talep etmesinin yerinde olmadığını bildirerek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -152,11 +162,15 @@ Davalı sigorta şirketi vekilinin istinaf kanun yolu başvurusunun KABULÜ ile 
 
 ## İstanbul BAM 40. HD 2021/772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665832300)
+
 2918 sayılı KTK'nın 99. ve ZMSS Genel Şartlarının B.2. maddeleri uyarınca da sigorta şirketine başvurudan itibaren sekiz iş günü geçtikten sonra sigorta şirketi temerrüde düşer. Bu durumda, dava tarihinden önce sigorta şirketine 13/07/2016 tarihinde başvurulduğundan, ıslahen talep edilen miktar bakımından da bu tarihten sonraki sekiz iş günü sonu olan 26/07/2016 tarihinden itibaren faize hükmedilmesi gerekirken yazılı şekilde karar verilmesi doğru olmamıştır. Bununla birlikte sigortalı aracın 9-15 koltuklu ... Transit marka ticari minibüs olmasına, ıslah dilekçesinde de avans faizi talep edilmiş olunmasına göre avans faizine hükmedilmesi gerekirken yasal faize hükmedilmesi de isabetli değildir. O halde davalı vekilinin istinaf başvurusunun, zamanaşımına ilişkin karar gerekçesi bakımından kabulüne, sair istinaf itirazının reddine, davacı vekilinin istinaf başvurusunun kabulüne karar verilerek HMK'nın 353/1-b/2. maddesi uyarınca düzeltilerek yeniden esas hakkında aşağıdaki şekilde karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan gerekçe ile;A)1-Davacı vekilinin istinaf başvurusunun kabulüne,2-Davalı vekilinin istinaf başvurusunun kabulüne, 3-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-b/2. maddesi hükmü uyarınca İlk Derece Mahkemesi kararının kaldırılmasına …
 
 ## İstanbul BAM 8. HD 2021/595 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649134200)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -182,6 +196,8 @@ Dava trafik kazasında yaralanmadan kaynaklanan bakıcı gideri ile faturasız t
 Her ne kadar ilk derece mahkemesi davacının karayolları trafik kanunun 97.maddesi çerçevesinde davadan önce davalı sigorta şirketine 27/12/2018 tarihli başvurusunun TBK'nun 154/2 maddesinde alacaklı yönünden zaman aşımı süresini kesen sebeplerin tahdidi olarak belirlenmiş olup bu sebepler içersinde sigortaya başvuru hali öngörülmemiştir. Dolayısıyla bu tarihin zamanaşımı hesaplamasında nazara alınması yerinde değildir.Yine Davacının Arabulucuk için başvuru tarihi olup başvuru tarihinde yukarıda bahse konu sürenin dolduğu da görülmektedir. Dolayısıyla, 21/02/2019 dava tarihinde zamanaşımı süresinin dolduğu anlaşılmaktadır. Davalı sigorta şirketinin süresinde yapılan zamanaşımı definde bulunuşu nazara alınarak istinafının yerinde olduğu anlaşılmıştır.
 
 ## İstanbul BAM 9. HD 2021/521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647430000)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

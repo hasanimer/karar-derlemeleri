@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/13531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116959500)
+
 Davacı vekili dava dilekçesinde; 13.02.2014 tarihinde davacı idaresindeki araç ile davalıların zorunlu trafik sigortacısı ve İMS teminatlı kasko sigortacısı olduğu aracın karıştığı trafik kazasında davacının ağır şekilde yaralandığını ve ciddi ameliyatlar geçirmek zorunda kaldığını, eski sağlığına kavuşma imkanının bulunmadığını, sürekli iş göremezliğine ilişkin açılan davanın poliçe limitleri dahilinde ödeme yapılmakla davanın sulh nedeniyle konusuz kaldığını, yaşam boyu bakıcı gideri tazminatının 5.000,00 TL'sinin davalılardan Axa Sigorta A.Ş'den 01.10.2014 tarihinden itibaren işleyecek yasal faiziyle 5.000,00 TL'sinin davalılardan Ak Sigorta A.Ş'den dava tarihinden itibaren işleyecek yasal faiziyle poliçe limitlerine orantılı olarak müştereken ve müteselsilen tahsilini talep etmiş; 20.11.2019 tarihli dilekçesi ile taleplerini toplamda 343.000,00 TL'ye yükseltmiştir.
 
 …
@@ -45,6 +47,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adliye
 
 ## Yargıtay 4. HD 2023/13220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117334400)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -67,6 +71,8 @@ olduğu şekilde hüküm kurulmasının doğru olmadığı" şeklindeki gerekçe
 Dahili davalı SGK Başkanlığı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2023/12789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119147900)
 
 Mahkemece bozmaya uyularak verilen görevsizlik kararı sonrasında mahkemece yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -92,6 +98,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 4. HD 2023/5588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990530800)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -116,6 +124,8 @@ Davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile
 
 ## Yargıtay 4. HD 2023/4021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108671300)
+
 Davacı vekili dava dilekçesinde; 05.06.2015 tarihinde müvekkilinin yolcu olarak bulunduğu otobüsün tek taraflı trafik kazası yapması neticesi yaralandığını ve %100 oranında malul kaldığını, sigorta şirketine sürekli bakıcı giderlerinin ödenmesi için başvurulduğunu ancak zararın karşılamadığını iddia ederek oluşan zararlarının tazmini için fazlaya ilişkin haklarını saklı kalmak kaydıyla 65.000,00 TL sürekli bakıcı giderinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -133,6 +143,8 @@ Somut olayda, dosya içindeki maluliyet raporlarından davacının %100 oranınd
 Değerlendirme bölümünde açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/3373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995268300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davacı ... hakkında yeniden hüküm kurulmasına yer olmadığına, davacı ...'un manevi tazminat davasının davalılar Eshot Genel Müdürlüğü ve ... yönünden kısmen kabulüne, maddi tazminat davasının davalılar Eshot Genel Müdürlüğü, ... ve Sosyal Güvenlik Kurumu yönünden kısmen kabulüne, davacı ...'un maddi tazminat davasının davalılar ... ve Eshot Genel Müdürlüğü yönünden kısmen kabulüne karar verilmiştir.
 
@@ -154,6 +166,8 @@ Kabule göre de, davacı vekili dava dilekçesinde tedavi giderinin davalıları
 Davalı Sosyal Güvenlik Kurumu vekili ve davalı ESHOT Genel Müdürlüğü vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 10. HD 2023/1241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929858000)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -177,6 +191,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 4. HD 2023/1033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985545600)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -197,6 +213,8 @@ Davalı SGK vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İlk D
 
 ## Yargıtay 4. HD 2023/582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911406300)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -212,6 +230,8 @@ Bu durumda mahkemece, "Sosyal Güvenlik Kurumu"nun davaya dahil edilmesi, tarafl
 Davacılar vekili ile davalılar ... ve Sosyal Güvenlik Kurumu vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2023/477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003607200)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -234,6 +254,8 @@ Davalılar ... ve Ateştur Otobüs İşletmeleri San.
 Değerlendirme bölümünün (2) numaralı bendinde açıklanan sebeplerle davalı ... vekilinin temyiz itirazlarının kabulü ile temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059998600)
 
 Yukarıda açıklanan yasal düzenlemelere göre, 2918 sayılı Yasanın 98. maddesinde belirtilen tedavi giderleri yönünden sorumluluk "...'na" geçtiğinden, yasa kapsamında kalan tedavi giderleri yönünden bilirkişiden ek rapor alınarak 2918 sayılı Yasanın değişik 98. maddesi kapsamında kalanların belirlenmesi, 2918 sayılı Yasanın değişik 98.maddesi kapsamında kalan tedavi giderleri yönünden yasal hasım olan ...'nun davaya dahil edilmesi, yasa kapsamında kalan tedavi giderlerinden sonucuna göre ...'nun, yasa kapsamı dışında kalan giderlerden ise davalıların sorumlu tutulması gerekirken eksik inceleme sonucu yazılı şekilde hüküm tesisi doğru görülmemiştir.
 

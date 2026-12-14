@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/1533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173471300)
+
 Dava, maddi hasarlı trafik kazası nedeniyle tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -36,6 +38,8 @@ Dosya içerisindeki bilgi ve belgelere, kararın gerekçesinde dayanılan delill
 Davalı ... .... ve ... Geliştirme Merkezi Tur. Gıda İnş. ve Tic. Ltd. Şti. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/1480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184469900)
 
 Davacı vekili, 01.10.2020 tarihinde davalıların sürücüsü, işleteni ve zorunlu mali sorumluluk sigortacısı olduğu ... plakalı aracın davacıya ait ... plakalı araca çarparak maddi hasarlı trafik kazasına neden olduğunu ve davacının aracının hasar gördüğünü, kazanın meydana gelmesinde davalı sürücünün %100 oranında kusurlu olduğunu, aracın tamiri için davacının 31.654,00 TL harcama yaptığını, Ankara 14.
 
@@ -58,6 +62,8 @@ Davalı ... Sigorta Anonim Şirketi vekilinin istinaf başvurusunun Hukuk Muhake
 
 ## Ankara BAM 35. HD 2025/1467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181789500)
+
 Davacı vekili dava dilekçesinde; müvekkiline ait ... plakalı araç ile davalıların sorumluluğundaki ... plakalı (... poliçe numaralı) araç arasında 31.08.2021 tarihinde maddi hasarlı trafik kazası meydana geldiğini, olayda karşı tarafın asli kusurlu olduğunu, müvekkilinin kazadan kaynaklı hasarı yurt dışındaki serviste yaptırdığını belirterek, fazlaya ilişkin dava ve talep hakları saklı kalmak kaydıyla, şimdilik 100-TL hasar bedelinin kaza tarihinden itibaren işletilecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, ıslah dilekçesi ile talebini 22.599,16TL’ye yükseltmiştir.
 
 Davalı ... A.Ş. vekili cevap dilekçesinde; dava konusu kazaya karışan aracın uzun dönem kiralama sözleşmesi ile diğer davalı ...A.Ş.'ye kiralandığını bildirerek, husumetten davanın reddine karar verilmesini talep etmiştir.
@@ -67,6 +73,8 @@ Davalı ... A.Ş. vekili cevap dilekçesinde; dava konusu kazaya karışan arac�
 Yukarıdaki açıklamalar kapsamında somut olayda, iş bu kısmi davada dava tarihinde zamanaşımının ancak dava konusu edilen miktar (100TL) yönünden kesildiği bakiye miktar yönünden zamanaşımının işlemeye devam ettiği, davanın maddi hasarlı trafik kazası olup ceza zamanaşımı süresinin uygulanmasını gerektirir bir durumun da sözkonusu olmadığı, 31/08/2021 kaza tarihi ile 06/12/2023 ıslah tarihi arasında (20/02/2023-06/04/2023 arası 46 gün arabuluculuk sürecinde zamanaşımının durması da nazara alındığında) ıslah edilen 22.499,16TL yönünden 2 yıllık zamanaşımı süresinin son gününün 16/10/2023 tarihi olduğu, 06/12/2023 ıslah tarihi itibarıyla zamanaşımı süresinin dolduğu anlaşıldığından mahkemece ıslah edilen bölüm yönünden davanın zamanaşımı nedeniyle reddine karar verilmesi gerekirken bu miktar yönünden de davanın kabulüne karar verilmesi doğru görülmemiş, davalı ... A.Ş. vekilinin istinafının bu yönden kabulü gerekmiştir.
 
 ## Ankara BAM 26. HD 2025/1452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183456200)
 
 Davacı vekili dava dilekçesinde; 07.08.2013 tarihinde davalı ...
 
@@ -92,6 +100,8 @@ Davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1. maddes
 
 ## İzmir BAM 11. HD 2025/1389 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173887400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacının maliki ve sürücüsü bulunduğu ... plaka sayılı araç ile ...'ın sevk ve idaresindeki ... plaka sayılı aracın çarpışması neticesinde trafik kazası meydana geldiği,... plaka sayılı aracın davalı sigorta şirketi tarafından ZMMS poliçesi ile sigortalı olduğu, davalıya ait ... plaka sayılı araç sürücüsünün 06/11/2020 tarihli kazanın oluşumuna etken olduğu, davacı tarafa ait ... plaka sayılı araç sürücüsünün kazanın oluşumunda etken olmadığı, dava konusu ... plaka sayılı araçta kaza nedeni ile yedek parça ve işçilik olmak üzere toplam 12.221,60-TL hasar, 5.000,00-TL değer kaybı meydana geldiği dikkate alınarak davanın kısmen kabulü ile, 12.221,60-TL hasar bedeli ile 5.000,00-TL değer kaybı maddi tazminatının, davalı sigorta şirketinden, poliçe teminat limitleri ile sınırlı olmak üzere 29/12/2020 tarihinden itibaren, diğer davalılardan kaza tarihi olan 06/11/2020 tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsiline, fazlaya ilişkin maddi tazminat talebinin ve manevi tazminat talebinin dosya kapsamında somut deliller ile ispatlanamadığı gerekçesiyle reddine
 karar verilmiştir.
@@ -109,6 +119,8 @@ belirlenmesine, maddi tazminatın poliçe limiti dahilinde hüküm altına alın
 
 ## İstanbul BAM 8. HD 2025/1328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167396000)
+
 Yasal değişiklikle, zarar gören hak sahipleri ZMSS sigortacısına karşı artık doğrudan dava açamayacak olup yasa ile özel bir dava şartı getirilmiştir.KTK'nın 97. madde değişikliği ile sigorta şirketine başvurunun dava şartı haline getirilmesinin amacı zorunlu mali sorumluluk sigortası kapsamında dava yoluna gitmeden önce rizikonun gerçekleştiği konusunda bilgisi olmayan ilgili sigorta kuruluşuna yazılı başvuruda bulunulmasının sağlanması suretiyle taraflar arasındaki uyuşmazlığın yargıya taşınmadan çözülmesi böylece hem talepte bulunanın tazminat alacağına bir an önce kavuşmasının temini hem de yargının iş yükünün azaltılmasıdır. Görülmekte olan davada; dava tarihi itibariyle 2918 sayılı KTK'nın 97. maddesinde yapılan değişiklik yürürlükte olup, davacı tarafça dava tarihinden önce davalı sigorta şirketine başvuru yapılıp yapılmadığı, dava dilekçesinin içeriğinden anlaşılamadığı gibi bu hususta dosyada her hangi bir bilgi ve belgeye de rastlanmamıştır.Dava şartları, davanın esası hakkındaki yargılamanın devamı için gerekli olan şartlar olup, davanın açılabilmesi için değil, mahkemenin davanın esasına girebilmesi için aranan kamu düzeni ile ilgili zorunlu koşullardır.
 HMK'nın 115/2.maddesi uyarınca mahkeme dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı, dava şartı yokluğu sebebiyle usulden reddeder.Dava açılmadan önce sigorta şirketine başvurulması yönündeki dava koşulu, davanın devamında giderilmesi mümkün dava koşullarından olup, mahkemece resen gözetilmelidir.6325 sayılı Arabuluculuk Kanunu'nun “Dava şartı olarak arabuluculuk” başlığı altında düzenlenen 18/A maddesinin (18) numaralı bendinde “Özel kanunlarda tahkim veya başka bir alternatif uyuşmazlık çözüm yoluna başvurma zorunluluğunun olduğu veya tahkim sözleşmesinin bulunduğu hallerde, dava şartı olarak arabuluculuğa ilişkin hükümler uygulanmaz.” hükmü yer almıştır.
 
@@ -120,6 +132,8 @@ HD'nin 27.02.204 tarihli 2022/2982 E. - 2024/2110 K. sayılı ilamı) Dairemizce
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/4 madde hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2025/1306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167387100)
 
 HUAK 18/A-15. maddesi uyarınca arabuluculuk bürosuna başvuru tarihinden son tutanağının düzenlendiği tarihe kadar olan sürede zaman aşımı sürelerinin durduğu, arabuluculuk bürosuna başvuru tarihi olan 14/03/2024 tarihinden son tutanağın düzenlendiği 25/03/2024 tarihinde kadar olan 11 günlük durma süresinin de zaman aşımı süresine eklenmesi gerektiği, 05/09/2024 tarihi itibariyle zaman aşımının gerçekleştiği, eldeki davanın ise zaman aşımı süresi dolduktan sonra 14/01/2025 tarihinde açıldığı, somut olayda KTK 109/2.
 
@@ -153,6 +167,8 @@ haliyle davacı tarafından davalı sigorta şirketine yapılan başvuruda bir e
 Davalı ... Sigorta A.Ş. vekili ve davalı ... vekilinin tüm istinaf nedenleri yerinde görülmediğinden 6100 Sayılı HMK'nun 353/1. fıkra (b-1) bendi gereğince istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/1234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177662000)
 
 Davacı vekili dava dilekçesinde;
 31.12.2017 günü saat 18.20 sıralarında davalı ...’ın sürücüsü, davalı ...'ın maliki olduğu ve davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı aracın davacı yaya olarak karşıdan karşıya geçerken çarptığını, davacının yaralandığını, hastane raporu ile ilk etapta %8 oranında kalıcı maluliyeti oluştuğunun tespit edildiğini, davalıların zararlarından sorumlu olduğunu, yapılacak yargılama neticesinde fazlaya ilişkin hakları saklı kalmak üzere; bedelli askerlik ücret farkı, maaş zammı ve pozisyon farkının maddi karşılığı, iş göremezlik raporu uyarınca boşta kalınan her gün için kazanç kaybı, 11 ay boyunca kaza sebebiyle işe gidemediğinden gelir kaybı, kalıcı engel durumu sebebiyle daha düşük bir pozisyonda işe başlaması ile kaza sebebiyle kalıcı engelli raporu da gözetilerek; her türlü hastane, yol, ilaç, bakım, tedavi masrafları, maddi zararı ve çalışamadığı günler için kazanç kaybı ile işyeri statüsünde kaza sebebiyle değişkenlik gösteren maddi zararı için şimdilik 1.000,00 TL maddi tazminatın davalılardan ... ve ... yönünden kaza tarihinden, sigorta şirketi yönünden ise temerrüt tarihinden itibaren işletilecek ticari faizi ile birlikte, müteselsilen ve

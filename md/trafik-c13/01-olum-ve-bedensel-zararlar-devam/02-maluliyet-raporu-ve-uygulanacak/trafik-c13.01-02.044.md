@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2023/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937025100)
+
 İİK'nın 257/1. maddesi gereğince rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir. Buradaki ispat, esas davadaki gibi tam bir ispat değildir. İİK'nın 258/2. maddesi uyarınca alacaklı alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek delilleri göstermeye mecburdur. Davaya konu olay nedeniyle davalıların sorumlulukları 2918 sayılı KTK ve 6098 sayılı TBK hükümleri ile ZMMS poliçesi kapsamında dava dışı sürücünün kusuru oranındadır. Davacı tarafın ileri sürdüğü zarardan davalıların sorumlu tutulabilmesi için kazaya karışan sigortalı araç sürücüsünün kazanın oluşumunda kusurlu bir davranışının bulunması, davacıların bir zararının oluşması ve zarar ile kusur arasında illiyet bağının varlığı gereklidir. ... Devlet Hastanesi tarafından düzenlenen 16.08.2022 tarihli sağlık kurulu raporunda davacı ...'in %99 oranında maluliyetinin bulunduğu tespit edilmiştir. Kaza tespit tutanağında dava konusu kazanın meydana gelmesinde dava dışı sürücü ...'ın kusurlu olduğu, davacı ...'in kusurunun bulunmadığı tespit edilmiştir.
 Kaza tespit tutanağı ve dosyadaki diğer delillere göre İİK'nın 257. maddesi uyarınca ihtiyati haciz kararı verilmesi için yaklaşık ispat koşulunun yerine getirildiği anlaşılmakla, ilk derece mahkemesince ihtiyati haciz isteminin reddine karar verilmesi doğru olmamıştır. Davacılar vekilinin istinaf itirazı yerindedir.
 
@@ -29,6 +31,8 @@ Kaza tespit tutanağı ve dosyadaki diğer delillere göre İİK'nın 257. madde
 İhtiyati haciz isteyen davacılar vekilinin istinaf başvurusunun KABULÜ ile İzmir 2. Asliye Ticaret Hukuk Mahkemesi'nin 26.01.2023 tarih 2023/29 E. sayılı ara kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/1283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948670800)
 
 ATK 3'üncü Adli Tıp İhtisas Kurulunun 26/7/2017 gün ve 15611 ...'ın 23/8/2014 günü geçirdiği trafik kazasına bağlı yaralanmasının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri kapsamında maluliyetine neden olacak biçimde araz bırakmadığından sürekli maluliyet tayinine yer olmadığı, iyileşme süresinin 23/8/2014 gününden itibaren üç aya kadar uzayabileceği; Adli Tıp 2'nci Üst Kurulunun 12/4/2018 tarihli raporunda ise, davacı ...'ın Eskişehir Devlet Hastanesinde, Şişli Hamidiye Etfal Eğitim ve Araştırma Hastanesinde, ... Eğitim ve Araştırma Hastanesinde gördüğü tedavi kapsamında düzenlenen belgeler ve raporlar ile ATK 3'üncü Adli Tıp İhtisas Kurlunda yapılan muayenesi ve incelenen grafisi ile ATK 3'üncü Adli Tıp İhtisas Kurulunun 26/7/2017 gün ve 15611 sayılı raporu da değerlendirilerek 23/8/2014 günü geçirdiği trafik kazasına bağlı yaralanmasının Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri kapsamında maluliyetine neden olacak düzeyde olmadığından, sürekli maluliyet tayinine yer olmadığı, iyileşme süresinin kaza tarihinden itibaren üç aya kadar uzayabileceği belirtilmiş;
 Adli Tıp 2'nci Üst Kurulunun 17/10/2018 tarihli yazısında ise, bu haliyle Adli Tıp Kurumu Kanunu'nun 15'nci maddesi kapsamında değerlendirilecek bir husus bulunmadığından dosyanın üst kurul gündemine alınamayacağı belirtilmiştir.
@@ -39,6 +43,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:I-Davalı ... Şirketi vek
 
 ## İstanbul BAM 40. HD 2023/1211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945837500)
+
 İlk Derece Mahkemesince Adli Tıp Kurumu Trafik İhtisas Dairesi'nden alınan 20/09/2019 tarihli raporda; aday sürücü ...'ın sevk ve idaresindeki sürücü kursuna ait araçla yanında eğitmen olarak bulunan ...'ın gözetiminde sürücülük mesleğini öğrenmek amacıyla kazaya karışan aracı kullandığı, kaza sırasında eğitimini eğitmeninin nezaretinde yaptığı olayda kusursuz olduğu, eğitmen ...'ın sürücü adayı ...'ın yanında sağ koltukta seyir halinde iken yola gereken dikkatini vermesi, eğitmen olarak bulunduğu araçta olay mahallinde gözetiminde bulunan sürücü adayı ...'ın acemi olduğunu dikkate alarak sol tarafından gelen araçların hız ve mesafelerini kontrol etmesi, yaklaşan araçlara ilk geçiş hakkını vermesi, müsaitlik durumuna göre kontrollü bir şekilde kavşağa doğru hareket etmesi ve dönüş manevrası aldırması gerekirken bu hususlara riayet etmediği, gözetimindeki aday sürücü idaresindeki aracın yaklaşan araçların varlığına rağmen kontrolsüzce kavşağa girmesi ve dönüş manevrası yaparak düz gelen motosikletin istikametini kapatması sonucu meydana gelen kazanın oluşumunda % 70 oranında kusurlu olduğu, davacı sürücü ...'in sevk ve idaresindeki motosikletle seyir halinde iken yola gereken
 dikkatini vermesi, olay mahalli kavşağa yaklaşırken hızını azaltması, kavşak mahallinde her an tedbir alacak vaziyette müteyakkız seyretmesi, ilerisinde kavşağa doğru yönelen sürücü adayı aracına karşı zamanında etkin tedbir alması gerekirken bu hususlara riayet etmediği olayda % 30 oranında kusurlu olduğu tespit edilmiştir.Zorunlu Mali Sorumluluk Sigortası; motorlu bir aracın karayolunda işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına neden olması halinde o aracı işletenin, zarara uğrayan 3. kişilere karşı olan sorumluluğunu belli limitler dâhilinde karşılamayı amaçlayan ve yasaca yapılması zorunlu kılınan bir sorumluluk sigortası türüdür.2918 sayılı KTK'nın 85/1 maddesi uyarınca, bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar.
 
@@ -48,6 +54,8 @@ Bu nedenle, TRH 2010 Yaşam Tablosu kullanılarak davacının bakiye ömür sür
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının HMK'nin 353/1-a/6. maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2023/1193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963244200)
 
 Dava, trafik kazasından kaynaklanan maddi zararın tazminatına ilişkindir.
 
@@ -68,6 +76,8 @@ Bu nedenle 02/08/2017-2018 vade tarihli Karayolları Motorlu Araçlar Mali Sorum
 KARAR: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/1182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932587500)
 
 Ümraniye Eğitim ve Araştırma Hastanesi ile İstanbul Eğitim ve Araştırma Hastanesinde düzenlenen raporlar ile İstanbul Eğitim ve Araştırma Hastanesi sağlık kurulu raporu, Sosyal Güvenlik Kurumunun (SGK) 11/4/2017 gün ve 1397 sayılı sağlık kurulu kararı ile davacının fizik ve psikiyatrik muayenesinden elde edilen bulgular ve dosyaya ekli grafiler değerlendirilerek düzenlenen ATK 3'üncü İhtisas Kurulunun 11/12/2017 gün ve 26967 sayılı raporunda; davacı ...'ın 20/5/2015 günü geçirdiği trafik kazasına bağlı oluşan sürekli sakatlığının, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerinden yararlanılarak E cetveline göre meslekte kazanma gücünden %14 oranında kaybetmiş sayılacağı, davacının psikiyatrik muayenesinde saptanan akut psikotik reaksiyon, aktif hezeyan ve sanrı (halüsinasyon) tanıları ile davacının 20/4/2015 günü geçirdiği trafik kazası arasında nedensellik bağı kurulamadığı, iyileşme süresinin kaza tarihinden itibaren 6 aya kadar uzayabileceğinin bildirilmesi, ATK 3 üncü İhtisas Kurulunun 26/9/2018 gün ve 17177 sayılı raporunda da kurulun 11/12/2017 gün ve 26967 sayılı mütalaasına eklenecek bir husus bulunmadığının belirtilmesi
 karşısında, ATK 3'üncü İhtisas Kurulunun anılan raporunun hükme esas alınmasında isabetsizlik bulunmadığı sonucuna ulaşılmıştır.

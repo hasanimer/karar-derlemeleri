@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2022/975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776483600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, kazanın meydana gelmesinde davalı şirket tarafından sigortalı araç sürücüsünün %100 oranında kusurlu olduğu, davacı ... 'ün kusursuz olduğu, davacılardan ...'in kaza nedeniyle %15,4 oranında kalıcı olarak iş gücü kaybına uğradığı, iyileşme süresinin 6 hafta olduğu, davacı ...'ün ise tıbbi iyileşme süresinin 3 hafta olduğu, iş gücü kaybını gerektiren herhangi arazının bulunmadığı, davacılar tarafından sigorta şirketine başvuru tarihinden itibaren 8 iş günü geçmesi sonrası davalı şirketin 28.12.2017 tarihinde temerrüde düştüğü, davalı sigorta şirketinin TTK, KTK ve sigorta genel koşullarına göre davacıların oluşan geçici ve kalıcı iş göremezlik zararlarından sorumlu olduğu gerekçesiyle davanın kabulü ile davacı ... yönünden 960,50 TL geçici iş göremezlik zararı, 126.573,69 TL kalıcı iş göremezlik zararı olmak üzere toplam 127.534,00 TL maddi tazminatın, davacı ... için 1.053,00 TL geçici iş göremezlik zararına ilişkin maddi tazminatın 28.12.2017 tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara ödenmesine karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ Yargıtay'ın yerleşmiş içtihatlarında belirtildiği üzere geçici iş gör
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2022/957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776801300)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -53,6 +57,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekilinin yuk
 
 ## İstanbul BAM 40. HD 2022/956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780721000)
+
 Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı ve manevi tazminat istemine ilişkindir.
 
 …
@@ -69,11 +75,15 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A-Davalı ... vekilinin, 
 
 ## İstanbul BAM 8. HD 2022/954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782860200)
+
 6100 sayılı HMK'nın 355. maddesindeki düzenleme gereğince, İstinaf edenin sıfatına, istinafın kapsam ve nedenleriyle sınırlı olmak kaydıyla yapılan inceleme ve değerlendirme sonucunda; Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir. Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle; somut olaya konu kaza 01.06.2015 tarihinden önce eski ZMMS Genel Şartları zamanında meydana gelmiş olmakla davacıların zarar gören 3. kişi sıfatı ile iş bu davayı açmış olmalarına; davalı tarafça tebliğe rağmen bilirkişi raporuna ve ıslaha itiraz edilmemiş olup bu durumun davacı taraf lehine usuli kazanılmış hak teşkil etmiş olmasına; aktüer raporunda hesaplama konusunda bir hatanın tespit edilmemiş olmasına; dava konusu kaza her ne kadar tarlada meydana gelmiş ise de dosya kapsamındaki kaza tespit tutanağı ve krokisine göre tarlanın stabilize köy yolu ile bağlantısı bulunduğundan, kazanın meydana geldiği yerin Yargıtay'ın yerleşik içtihatları gereğince karayolu sayılan yerlerden olduğunun anlaşılmasına göre, davalı vekilinin istinaf itirazlarının esastan reddi gerektiği sonuç ve kanaatine varılmıştır.
 
 HÜKÜM: Gerekçe uyarınca; 1-Usûl ve yasaya uygun olan ve başlıkta yazılı bulunan İstanbul 14. Asliye Ticaret Mahkemesi'nin 26/04/2019 tarih ve 2016/733 Esas, 2019/421 Karar sayılı kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1.maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2022/875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759941700)
 
 Somut olayda tartışılması gereken hukuki sorun, davacı lehine hükmolunan destekten yoksun kalma tazminatının hesaplanmasında PMF-1931 ve TRH-2010 yaşam tablolarından hangisinin esas alınacağına ilişkindir. Hükme esas alınan aktüerya uzmanı bilirkişi raporunda, davacıların desteğinin olası yaşam süresinin PMF-1931 yaşam tablosuna göre belirlenerek destekten yoksun kalma tazminatının hesaplandığı anlaşılmıştır. Yargıtay 17'nci Hukuk Dairesinin 23/3/2021 gün ve 2021/2772 (E) - 2021/3174 (K), 2020/6173 (E) - 2021/3121 (K) sayılı kararlarında açıklandığı gibi; destekten yoksun kalma tazminatı davasında gerçek zararın miktarı, davacıların olay tarihindeki bakiye ömrü esas alınarak aktif ve pasif dönemde elde edecekleri kazanç toplamından oluşmaktadır. Desteğin veya hak sahiplerinin bakiye ömürlerinin daha önceki yıllarda Fransa'dan alınan 1931 tarihli “PMF” cetvelleri ile saptanmakta ise de; Başbakanlık Hazine Müsteşarlığı, Hacettepe Üniversitesi Fen Fakültesi Aktüerya Bilimleri Bölümü, ... Danışmanlık, Marmara Üniversitesi ve Başkent Üniversitesi’nin çalışmalarıyla “TRH-2010” adı verilen “Ulusal Mortalite Tablosu” hazırlanmıştır.
 Özü itibarıyla varsayımlara dayanan gerçek zararın hesaplanmasında, en doğru sonuca ulaşılması için gerçeğe en yakın verilerin kullanılması esastır. Bu itibarla TRH-2010 yaşam tablosunun ülkemize özgü ve güncel verileri içerdiği de göz önüne alındığında tazminat hesaplarında bakiye ömrün belirlenmesinde TRH-2010 tablosunun esas alınmasının güncellenen ülke gerçeklerine daha uygun olacağı anlaşılmakla birlikte, ölen destek ...'ın bakiye ömrünün, PMF-1931 yaşam tablosuna göre 31,10 yıl, TRH-2010 yaşam tablosuna göre ise 41,17 yıl; destek alacaklısı davacı ...'ın bakiye ömrünün, PMF-1931 yaşam tablosuna göre 18,28 yıl, TRH-2010 yaşam tablosuna göre ise 25,18 yıl; destek alacaklısı ...'ın bakiye ömrünün, PMF-1931 yaşam tablosuna göre 18,98 yıl, TRH-2010 yaşam tablosuna göre ise 22,37 yıldır.
@@ -111,6 +121,8 @@ Yukarıda açıklanan nedenlerle davalı .... vekilinin istinaf talebinin KABUL�
 
 ## Ankara BAM 26. HD 2022/829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750116500)
+
 Davacı vekili dava dilekçesinde; 25/10/2015 tarihinde kavşak noktasında, davalı ... sevk ve idaresindeki, davalı sigorta şirketi tarafından ZMMS ile sigortalı aracın, aynı istikamette bisikleti ile seyreden müvekkiline arkadan çarpması neticesinde müvekkilinin ağır şekilde yaralandığını ve maluliyetinin meydana geldiğini, kazanın meydana gelmesinde davalı araç sürücüsünün kusurlu olduğunu ve davalıların zararlarından sorumlu olduğunu, ...
 
 …
@@ -131,6 +143,8 @@ Davalı ... Sigorta A.Ş. vekilinin yerel mahkeme kararına yönelik istinaf ba�
 
 ## İstanbul BAM 8. HD 2022/701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761341600)
+
 Limited Şirketinin Topkapı Şubesinde şoför olarak işe başladığı iddia edilmiş ise de, dosyaya celp olunan SGK kayıtları ve beyan dilekçeleri incelendiğinde davacının, davalılar, ... Ltd. Şti. Ve ... Ltd. Şti. Topkapı şubesine ilişkin herhangi bir çalışma kaydının bulunmadığı, dava dışı ihbar olunan ... yanında çalışma kaydının bulunduğu, ... ile ... Ltd. Şti. Arasında da, Acentelik sözleşmesi bulunduğu, bunun dışında davalılar ... Ltd. Şti. Ve ... Ltd. Şti. Topkapı şubesinin, kazaya karışan araçlar, sürücü ve davacı ile bir ilişkisinin bulunmadığı, bu haliyle yapılan değerlendirmede de, davalılar ... Ltd. Şti. Ve ... Ltd. Şti. Topkapı şubesine husumet yöneltilmesini gerektirir herhangi bir yasal dayanak bulunmadığı anlaşıldığından, iş bu davalılar yönünden açılan maddi manevi tazminat davasının pasif husumet yokluğundan reddine karar verilmiştir.
 Davalı sigorta şirketine sigortalı ... plakalı aracın sürücüsü ve aynı zamanda diğer davalı olan ...'ün meydana gelen kazada % 100 oranında kusurlu olduğu, meydana gelen kaza sonucu, mahkememizce alınan ATK raporu ile davacı ...'ın, 18.10.2012 tarihinde geçirdiği trafik kazasına bağlı arızası sebebiyle 11.10.2008 tarih ve 27021 sayılı Resmi Gazetede yayımlanan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre %50 oranında malül kaldığının ve iyileşme süresinin 24 ay olduğunun belirlendiği, aktüer raporu ile de davacının zararının hesaplandığı, hükme esas alınan, ATK maluliyet ile Kusur ve Aktüerya ve hekim raporlarının ayrıntılı, gerekçeli ve hüküm kurmaya da elverişli olduğu ve hükme esas alınmalarına karar verildiği; davacının yaşı, tarafların kusur, sosyal ve ekonomik durumları, davacının kaza sonrası uğradığı maluliyet oranı, maluliyetine bağlı olarak uğradığı manevi çöküntü ve paranın satın alma gücü ile tüm dosya kapsamı ve TBK'nın 56. maddesindeki özel haller de dikkate alınarak, hak ve nesafet kuralları çerçevesinde, davacının manevi tazminat talebinin kısmen kabulüne karar verildiği'' gerekçesiyle, 1-Davalılardan ... Ltd.
 Şti. ve ... Ltd.
@@ -141,12 +155,16 @@ HÜKÜM: Gerekçe uyarınca; 1-Usûl ve yasaya uygun olan ve başlıkta yazılı
 
 ## İstanbul BAM 8. HD 2022/694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760114500)
+
 İstinaf nedenleri; hükme esas alınan aktüer bilirkişi raporunda; bilinmeyen döneme ilişkin olarak 2.879,57-TL asgari ücret üzerinden ve %10 artışla hesaplama yapılmış ve buna göre rapor tanzim edilmiş ise de, istinaf dilekçesinin yazım tarihinde 2022 yılına ait asgari ücretin açıklandığı, yeni açıklanan asgari ücretteki artış oranının %50 olduğu, bu durumda gelecek döneme ilişkin hesaplamanın yeniden yapılması gerektiği, aksine düşüncenin vekil edeni aleyhine sonuç doğuracağı, ilk derece mahkemesince verilen kararın yeniden hesap raporu alınmak üzere kaldırılması gerektiği hususuna yöneliktir. İstinaf edenlerin sıfatına, istinafların kapsam ve nedenleriyle kamu düzenine ilişkin olup resen gözetilmesi gereken hususlara hasren yapılan inceleme ve değerlendirme sonucunda; Dava; trafik kazası sonucunda meydana gelen bedensel zarara dayanılarak açılmış maddi tazminat isteğine ilişkindir.
 Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmadığına, ayrıca 28/01/2021 günlü aktüer bilirkişi raporundaki davacının sürekli iş göremezlik zararının ne olduğu ve davacının ne miktar talepte bulunacağına ilişkin belirleme ve değerlendirmelerin rapor tarihindeki mevcut asgari ücretlerin baz alınması ile yapılmış olması ve bu raporun, davacı tarafın herhangi bir itirazına uğramaması karşısında, hükme esas alınarak davacı tarafın talepleri doğrultusunda kabulle sonuçlanan bir davada, karardan sonra yürürlüğe giren asgari ücretteki artışa dayanılarak kalıcı iş göremezlik zararının buna göre yeniden hesaplanmasına gerektiğine ilişkin istinaf talebinin davalı taraf yararına yargılama sırasında oluşan usulü kazanılmış hakları ortadan kaldıracak nitelikte olması ve somut olayın özelliklerine göre TMK'nun 2.maddesinde düzenlenen iyiniyet kurallarına da aykırı bulunması nedeniyle davacı vekilinin istinaf başvurusunun esastan reddi gerektiği sonucuna varılarak aşağıdaki biçimde hüküm tesis edilmiştir.
 
 HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK.m.353/1-b/1 hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2022/677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/768282600)
 
 Maddesine göre, Türk Milleti adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yapılan açık duruşmalar ve yargılama sonunda(Ay. m.141); toplanan/sunulan deliller, nüfus kaydı, trafik kazası tespit tutanağı, SGK müzekkeresi, araç tescil bilgileri, sigorta poliçesi ve hasar dosyası, kusur tespiti, Ceza/Soruşturma dosyası, sosyal ve ekonomik durum araştırması, ATK raporu, hesap/Aktüer raporu, ıslah dilekçesi, iddia ve savunmalar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; 15.12.2016 tarihinde sürücü ...'nın sevk ve idaresindeki ... plakalı aracı ile uçuruma yuvarlanması nedeniyle tek taraflı ve ölümlü trafik kazası meydana geldiği, kazada araçta yolcu olarak bulunan ...'ün öldüğü, kazanın meydana gelmesinde dava dışı sürücü ...'nın %100 oranında kusuru olduğu, müteveffaya atfedilecek herhangi bir kusurun bulunmadığı, davacıların müteveffa/desteğin çocukları olduğu, mahkememizce İstanbul ATK 1.
 

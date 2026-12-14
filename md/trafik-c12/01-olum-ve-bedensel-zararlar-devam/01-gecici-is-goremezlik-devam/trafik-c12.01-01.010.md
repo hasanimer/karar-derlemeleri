@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2025/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128815400)
+
 İstanbul Adli Tıp Kurumu tarafından düzenlenen 17.08.2020 tarihli rapora göre; davacı ...'ın 20/12/2016 tarihinde maruz kaldığı trafik kazasına bağlı yaralanması nedeniyle "Özürlülük Ölçütü ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik" çerçevesinde vücut fonksiyon kaybı oranının %0 olduğu, iş göremezlik süresinin (1) aya kadar uzayabileceği tespit edildiği; bilirkişi ... tarafından düzenlenen 26.10.2020 tarihli raporda; ...'ın vefatı nedeniyle eşi ...'ın TRH-2010 yaşam tablosu ve yıllık%1,8 teknik faiz oranına göre 118.691,73-TL, PMF yaşam tablosu ve progressif rant tekniğine göre ise 115.518,37- TL destekten yoksun kalma zararınını oluştuğu, davacı ...'ın sürekli iş göremezlik zararı oluşmadığının tespit edildiği; destek ...'ın kaza tarihinde emekli olduğu, davacı ...'ın muhtemel yaşam süresinde eşinin desteğinden mahrum kaldığı, hesaplanan zarardan davalıların müteselsilen sorumlu olduğu; kaza tespit tutanağında, destek için emniyet kemeri belirlemesi yapılmadığı ve emniyet kemeri takmadığına dair dosyada delil bulunmadığı, emniyet kemerinin varlığı ile vefat olayı arasında illiyet bağı bulunmadığı gözetildiğinde, tazminattan müterafik kusur indirimi
 yapılmasının söz konusu olmadığı; davacı vekilince verilen 19.02.2020 tarihli beyan dilekçesinde, davacı ... için talep edilen maddi tazminatın geçici iş göremezlik zararına ilişkin olduğunun belirtildiği; davacı ... kaza tarihinde 20 yaşında olup, hükme esas alınan ATK raporuna göre davacının sürekli maluliyet oranı tayinine mahal olmadığı, iyileşme süresinin 1 aya kadar uzayabileceği, bu süre zarfında mesleğini icra edemeyeceği ve %100 malul sayılması gerektiği tespit edildiği, davacı, kaza tarihinde öğrenci olup gelir getiren bir işte çalıştığının iddia ve ispat edilemediği, dolayısıyla tedavi süreci boyunca mahrum kaldığı herhangi bir kazancı olmadığı, geçici işgöremezlik zararı bulunmadığı anlaşıldığından bu yönden davanın reddine karar vermek gerekiği; somut olayda; maddi tazminat davası yönünden alınan bilirkişi raporlarının olaya ve denetime uygun olduğu, manevi tazminat davasının konusuz kaldığı, davalı sigorta şirketine 17/07/2017 tarihinde başvurulduğu, yasal faiz talebinin yerinde olduğu; davacı vekili tarafından verilen 14.09.2021 tarihli beyan dilekçesi ile "Sulh Protokolü" sunulduğu, 14.09.2021 tarihli oturumda taraf vekillerince manevi tazminat davası yönünden sulh
 olunduğunun beyan edildiği, vekaletnamede buna ilişkin özel yetkinin bulunduğu; uyuşmazlıkların çözümünde en hakkaniyete uygun yol olan sulh ile tarafların manevi tazminat tutarını belirlediği anlaşıldığından manevi tazminat yönünden konusuz kalan davada karar verilmesine yer olmadığına karar vermek gerektiği'' gerekçesiyle,1-a)Davacı ... tarafından davalılar aleyhine açılan maddi tazminat davasının reddine,b)Davacı ... tarafından davalı... ve ... aleyhine açılan manevi tazminat davasında karar verilmesine yer olmadığına, 2-Davacı ... tarafından davalı... ve ... aleyhine açılan manevi tazminat davasında karar verilmesine yer olmadığına, 3-Davacı ... tarafından davalı... ve ... aleyhine açılan manevi tazminat davasında karar verilmesine yer olmadığına, 4-a)Davacı ... tarafından davalılar aleyhine açılan davanın kabulüne, 115.518,37 TL \[destek ...'ın vefatı nedeniyle] destekten yoksun kalma tazminatının davalılar... ve ... yönünden 20.12.2016 kaza tarihinden, davalı sigorta şirketi yönünden ise 27.07.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline, davacıya ödenmesine (davalı sigorta şirketi 290.000,00 TL limit ile sınırlı sorumludur), aşan istemin reddine,
@@ -32,6 +34,8 @@ b)Davacı ... tarafından davalı... ve ... aleyhine açılan manevi tazminat da
 GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/ İstanbul Anadolu 6. Asliye Ticaret Mahkemesinin 14/09/2021 tarih ve 2017/1007 Esas 2021/873 K. sayılı kararının HMK'nın 353/1-a/4 madde hükmü uyarınca re'sen KALDIRILMASINA …
 
 ## Adana BAM 3. HD 2025/469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119608800)
 
 Davalılar ..., ... ve ... vekili cevap dilekçesinde özetle; davacının dava dilekçesindeki aleyhe olan hususları kabul etmediklerini, davacının taleplerinin zamanaşımına uğradığını, hak düşürücü süre içerisinde davanın açılmadığını, bu nedenle reddine karar verilmesini talep ettiklerini, ayrıca davacının kusur durumu ve bedensel zararla ilgili iddialarına ilişkin herhangi bir somut delil bulunmadığını beyan ederek davanın reddine karar verilmesini talep etmiştir.
 
@@ -51,6 +55,8 @@ Somut olayda 20/07/2016 tarihinde meydana gelen trafik kazasında davacı ...'ı
 
 ## İstanbul BAM 9. HD 2025/467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131553600)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -67,6 +73,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Asıl davada davacı ... 
 
 ## İstanbul BAM 8. HD 2025/463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129541500)
+
 Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gerektirici nedenlere ve özellikle; somut olaya konu kazada 1 kişi yaralanmış olup TCK'na göre zaman aşımı 8 yıl olmakla kaza tarihi olan 18/08/2013 tarihi ile dava tarihi olan 03/08/2017 tarihi arasında dava zaman aşımı süresinin dolmamış olmasına; eldeki davanın belirsiz alacak davası olduğu, belirsiz alacak davalarında alacağın tamamı için zaman aşımı süresinin dava tarihinde kesildiği göz önüne alındığında dava edilen ve ıslah edilen alacak yönünden zaman aşımı süresinin dolmadığının anlaşılmasına; davacı tarafça eldeki dava açılmadan önce davalıya başvurulmuş ve hatta kısmi ödeme yapılmış olduğundan dava ön şartının iş bu davada gerçekleşmiş bulunmasına, yapılan ödemenin makbuz niteliğinde olduğunun belirgin bulunmasına; dosya kapsamında alınan Ege Üniversitesi Tıp Fakültesi Hastanesi tarafından düzenlenen 17/11/2020 tarihli raporun kaza tarihinde geçerli Çalışma Gücü Ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmelik hükümlerine göre hazırlanmış bulunmasına; davacı tarafça tek taraflı başvuru sonucu alınan, dava öncesi başvuru aşamasında davalıya sunulduğu anlaşılan ve Bozyaka Eğitim ve
 Araştırma Hastanesi'nce düzenlenen 14/12/2016 tarihli sağlık kurulu raporunun davacının sadece geçirdiği beyin cerrahi yönünden özür oranının tespit edilmesine ilişkin olması, davacının başından geçirdiği kanama, buna bağlı başında oluşan skar dokuları ve kazaya bağlı gelişen psikiyatrik durumu değerlendirilmediğinden yerel mahkemece hükme esas alınmamasında bir isabetsizlik bulunmamasına, esasen bu nedenlerle bu iki rapor arasında bir çelişkinin varlığından söz edilemeyecek olmasına; yerleşik Yargıtay içtihatları gereğince bedensel zararın bir türü olan geçici iş göremezlik tazminatından davalı ...'nın tedavi (sağlık) giderine ilişkin kaza tarihindeki ZMMS poliçe limit ile sınırlı olarak sorumlu olmasına; trafik kazasına bağlı tazminat hesaplamalarında ZMM Genel Şartları ile getirilen 1.8 teknik faiz uygulanmasına ilişkin düzenleme Anayasa Mahkemesi kararı ile iptal edilmiş olup dosya kapsamında alınan aktüerya raporunda 1.8 teknik faize göre hesaplama yapılmamasının isabetli olmasına; davacı kaza tarihinde sigortalı çalışan olmadığından ve somut olaya konu kaza iş kazası niteliğinde olmadığından davacıya SGK tarafından geçici iş göremezlik tazminatı ve rücuya tabi kalıcı iş
 göremezlik tazminatı ödemesi yapılmasının söz konusu olmamasına; davacı tarafça davalıya davadan önce başvurulmuş ve davacıya kısmi ödeme yapılmış olduğundan davalının iş bu dava tarihinden önce temerrüde düşmüş bulunmasına göre; davalı vekilinin bu hususlara ilişen istinaf itirazlarının 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar vermek gerekmiştir.
@@ -76,6 +84,8 @@ göremezlik tazminatı ödemesi yapılmasının söz konusu olmamasına; davacı
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul 8. Asliye Ticaret Mahkemesi'nin 08/09/2021 tarih ve 2017/690 Esas-2021/580Karar sayılı kararına yönelik olarak davalı vekilinin istinaf başvurusunun yukarıda (1) nolu bentte açıklanan Esastan Reddine, (2) nolu bentte açıklanan nedenlerle KABULÜNE, a/İstinaf yasa yoluna başvuran davalı tarafından yatırılan istinaf karar ve ilam harcının talep halinde davalıya iadesine,b/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, c/İstinaf yasa yoluna başvuran davalı tarafından istinaf aşamasında yapılan yargılama giderlerinin takdiren kendi üzerinde bırakılmasına, 2/İstanbul 8. Asliye Ticaret Mahkemesi'nin 08/09/2021 tarih ve 2017/690 Esas- 2021/580 Karar sayılı kararının HMK'nın 353/1-b/2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126457200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davalı sürücü ...'in sevk ve idaresindeki davalı ... Sigorta A.Ş ne ZMMS ile ...
 
@@ -94,6 +104,8 @@ haklar gözetilerek infazda tereddüte neden olmayacak şekilde sigorta şirketi
 İzmir 5.Asliye Ticaret Mahkemesinin 26.05.2022 tarih 2019/633 E. - 2022/547 K. sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2025/437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147175200)
 
 Davalı ... vekili cevap dilekçesinde özetle; davanın ... A.Ş. ne ihbarına, maddi zarar taleplerinin davacı tarafça verilen kesin süre içerisinde açıklanmaması halinde davanın usulden reddine, KTK.6704/5 sayılı Kanun ile değişik 97.maddesi uyarınca dava şartı yokluğundan davanın reddine, K.T.K.nun 98.maddesi uyarınca husumet yokluğu nedeniyle davanın reddine, mahkemenin aksi kanaatte olması halinde davanın reddine, yargılama giderleri ile vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
 
@@ -116,6 +128,8 @@ TBK'nun 54 ve 56. maddeleri uyarınca haksız fiil nedeniyle maddi ve manevi taz
 
 ## İstanbul BAM 9. HD 2025/437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129158000)
+
 Dava yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -131,6 +145,8 @@ Buna göre maluliyete ilişkin alınacak raporların, 11/10/2008 tarihinden önc
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I- Davacılar vekili istinaf başvurunun REDDİNE, Davalı istinaf başvurusunun KISMEN KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2025/406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130489600)
 
 Davacı vekili dava dilekçesinde; 07/05/2016 tarihinde davalı sigorta şirketine ZMSS poliçesi ile sigortalı aracın, davacının kullandığı araca çarpması sonucu gerçekleşen trafik kazasında davacının yaralanarak malul kaldığını, zararın karşılanması için sigorta şirketine başvuru yapıldığını, bir kısım ödeme alındığını ancak zararlarının tamamen karşılanmadığını belirterek ve fazlaya ilişkin haklarını saklı tutarak şimdilik; geçici işgücü kaybı için 30,00 TL, kalıcı işgücü kaybı için 30,00 TL, tedavi gideri 20,00 TL ve bakım-bakıcı gideri için 20,00 TL olmak üzere toplam 100,00 TL’nin kaza tarihinden, aksi halde davalı yanın kısmi ödeme tarihinden itibaren avans faizi ile birlikte tahsiline karar verilmesini talep etmiş, talep artırım dilekçesi ile geçici işgöremezlik tazminatı talebini 33.147,80-TL, daimi işgöremezlik tazminatı talebini 62.633,30-TL geçici bakıcı gideri tazminatı talebini 3.705,75-TL, SGK tarafından karşılanmayan tedavi gideri talebini ise 9.216,82-TL olarak artırmış, BAM kaldırma kararı sonrası davacı vekili tarafından sunulan 02.05.2024 tarihli ıslah dilekçesi ile dava değeri daimi işgöremezlik tazminatı için 284.467,85-TL olarak artırılmıştır.
 

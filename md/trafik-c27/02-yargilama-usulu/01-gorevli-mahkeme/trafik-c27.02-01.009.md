@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2025/785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146372000)
+
 6102 Sayılı TTK'nın 1472. maddesi uyarınca sigorta şirketi tarafından sigortalısına ödenen tazminatın haksız fiile sebebiyet verdiğini, davalılardan rücuen tahsili isteminden kaynaklandığını, davacının halefiyet ilkesi gereği, yerine geçtiği kişiye, haksız fiilden dolayı ödediği (rücuen) tazminat isteminin ticari bir dava olmadığından, davanın genel hükümlere göre asliye hukuk mahkemesinde görülüp sonuçlandırılması gerektiğini, 2918 sayılı KTK'nın uygulama alanının, karayollarında ve kanunda belirtilen karayolu dışında kamuya açık alanlarda sebep olunan zararlarla sınırlı olduğunu, yasa gereği, havada, denizde, demiryolunda meydana gelen zararlar ile özel mülkiyete tabi bir arazinin içinde bulunan ve kamunun yararlanmasına açık olmayan yollarda, tarlada, bahçede motorlu araç işletilmesinin sebep olduğu zararlarda KTK'nın 85. maddesinin 1. fıkrasının uygulanmasının olası olmadığını,bu nedenle, davacı tarafın, karayolu dışında meydana gelmiş olan yani poliçe teminatı kapsamında olmayan kazaya yönelik istemlerinin, poliçe özel ve genel şartların aykırı olduğunu, yerel mahkemece, müvekkili sigorta şirketinin herhangi bir sorumluluğundan bahsedilemeyeceğinin göz ardı edildiğini, alacak
 tutarının fahiş olduğunu, faiz başlangıç ve oranının da usul ve yasaya aykırı olduğunu belirterek istinaf yasa yoluna başvurmuştur.HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığının incelenmesinde;Dava, kasko sigorta poliçesi ile sigortalı ... plakalı aracın, 16.10.2019 tarihinde meydana gelen trafik kazasında hasara uğraması nedeniyle dava dışı sigortalısının zararını ödeyen sigorta şirketinin 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesi uyarınca ödediği tazminatın davalının kusurlu olduğu iddiası ile rücuen tahsili için başlatılan takibe itiraz üzerine itirazın iptali istemine dayanmaktadır.Dava tarihi itibarı ile yürürlükte bulunan 6102 sayılı TTK' nın 4/1. maddesine göre, her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ile tarafların tacir olup olmadıklarına bakılmaksızın; bu Kanunda öngörülen hususlardan doğan hukuk davaları ticari dava sayılır.
 
@@ -37,6 +39,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davalı vekilinin yukarıda
 
 ## Samsun BAM 2. HD 2025/663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174808900)
+
 Çarşamba 1.Asliye Hukuk Mahkemesi .... E, ... K sayılı ilamında özetle "Davacının değer kaybı istediği .... plaka sayılı aracın trafik tescil kaydına göre ticari araç olduğu ve yolcu nakli için kullanıldığı, aracın ticari vasıfta olması nedeniyle 6102 sayılı TTK'nın 4 ve 5. maddeleri gereğince davanın ticari dava niteliğinde olduğu ve davaya bakma görevinin Asliye Ticaret Mahkemesine ait olduğu, HSK Genel Kurulunun 07/07/2021 tarihli ve 608 sayılı kararı ile Samsun Asliye Ticaret Mahkemelerinin yargı çevresinin Samsun ilinin mülki sınırları olarak belirlendiği ve kararın 01/09/2021 tarihinden itibaren uygulanmasına karar verildiği, eldeki davanın da TTK'nın 4. Maddesinde belirlenen ticari davalardan olduğu, Mahkemelerin kanunla düzenlenen görev kuralları kamu düzenine ilişkin ve 6100 sayılı HMK'nun 114/1-c ve 115 maddeleri gereğince dava şartlarından olup davanın her aşamasında istek olmaksızın resen gözetileceği anlaşıldığından mahkemenin görevsizliğine" şeklinde karar vermiştir.
 
 ## Konya BAM 3. HD 2025/529 K.
@@ -48,6 +52,8 @@ Dava; ölümlü trafik kazası nedeniyle destekten yoksun kalma ve manevi tazmin
 Mahkemece dava konusu trafik kazasında tarafların kusur durumuna ilişkin olarak Ankara....Asliye Ticaret Mahkemesi kanalı ile Karayolları Fen Heyetinden bilirkişi raporu alınmış, 03/02/2024 tarihli raporda sonuç olarak; ....... plakalı araç ( Otomobil ) sürücüsü .......; 2918 Sayılı Karayolları trafik Kanunun 74 maddesini ihlal ettiğinden bu kazanın oluşumunda %70 oranında kusurlu olduğu, Yaya .......; 2918 Sayılı Karayolları trafik Kanunun 68/b-1 maddesini ihlal ettiğinden bu kazanın oluşumunda %30 oranında kusurlu olduğu rapor edilmiş olup, raporun usul ve yasaya uygun olması nedeni ile itirazın reddi gerekmiştir.
 
 ## Ankara BAM 35. HD 2025/483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132895700)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait ... plakalı aracın 17/12/2020 tarihinde park halinde iken davalılar sorumluluğundaki ... plakalı aracın davacı aracına çarparak hasara yol açtığını, aracın değer kaybına uğradığını, ... plakalı araç sürücüsünün çarpmanın ardından olay yerinden ayrıldığını, ... aracın 201198392 numaralı ZMMS poliçesi ile kaza tarihinde davalı Sigorta Şirketi'ne sigortalı olduğunu, söz konusu kazada müvekkilinin kusursuz olduğunu, dava konusu kaza sonrası oluşan zararların karşılanmasına ilişkin davalı tarafa karşı arabuluculuk başvurusu yapıldığını, ancak netice alınamadığını belirterek, davalıların sorumluluğundaki aracın kusuru ve haksız fiili nedeniyle meydana gelen trafik kazası sonucunda müvekkilinin aracında oluşan değer kaybına binaen şimdilik 1.000,00 TL'nin kaza tarihinden itibaren işleyecek avans faiziyle davalılardan müştereken ve müteselsilen tahsiline, davalılar sorumluluğundaki aracın haksız fiili ve kusuru nedeniyle meydana gelen trafik kazası sonucunda müvekkilin uğradığı araç mahrumiyeti araç bedeli zararına binaen şimdilik 100,00-TL'nin kaza tarihinden itibaren işleyecek avans faiziyle davalı ...'den tahsiline karar verilmesini
 istemiştir.
@@ -72,6 +78,8 @@ Davalı ... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1-b.1
 
 ## Diyarbakır BAM 10. HD 2025/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116361800)
+
 Davacı vekili dava dilekçesinde özetle; 26.04.2024 tarihinde davalı .... Sigorta A.Ş. Tarafından ZMMS sigorta poliçesi düzenlenen ve davalı ....
 
 …
@@ -87,6 +95,8 @@ Davanın müstakilen diğer davalılar olan, .... plakalı minibüsün sürücü
 
 ## Ankara BAM 26. HD 2025/441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135287200)
+
 Davalı ... cevap dilekçesinde özetle, sürücüsü olduğu ... plakalı araç ile ...'ın kullanmış olduğu ... aracın çarpışması nedeniyle ...'a ait aracın hız sınırlarının üzerinde olması nedeniyle marketin içine girerek davacının yaralanmasına sebebiyet verdiğini, bu nedenle kusurunun bulunmadığını, sürücüsü olduğu ... plakalı aracın ZMMS poliçesinin olması nedeniyle davacının uğramış olduğu zararın sigorta şirketine yöneltilmesi gerektiğini belirterek, davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -98,6 +108,8 @@ Davacı vekili istinaf başvuru dilekçesinde özetle; davalıların hükmedilen
 Somut olayda, asıl davada, kazaya karışan araçların zorunlu mali sorumluluk sigortacısı şirketlere karşı husumet yöneltilmiş olması nedeniyle davanın asliye ticaret mahkemesinde görüldüğü; birleştirilen davada ise araç işletenleri ve sürücülerine karşı husumet yöneltildiği ve davanın genel mahkeme niteliğindeki asliye hukuk mahkemesinde açılmış olduğu dikkate alındığında, aynı sıfatta olmayan iki ayrı mahkeme dosyasının birleştirilmesi usul ve yasaya aykırı olup iki dosyanın birleştirilerek yargılamanın sürdürülmesi doğru görülmemiştir.
 
 ## Ankara BAM 26. HD 2025/424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135021200)
 
 Davacı vekili, 19.04.2021 tarihinde davalı ... idaresinde olan ve davalı sigorta şirketine ihtiyari mali mesuliyet sigortası ile sigortalı ... plakalı araç ile davacıya ait ... plakalı araca çarparak hasar görmesine neden olduğunu, davalı sürücünün % 100 oranında kusurlu olduğunu, hasar nedeniyle aracın değer kaybına uğradığını ve kazanç kaybı oluştuğunu, davalıya ait aracın zorunlu mali sorumluluk sigortacısı aleyhine yapılan başvuru sonucunda Sigorta Tahkim Komisyonu’nun K-2021/161881 sayılı dosyasında değer kaybının 35.000,00 TL olduğunun tespit edildiğini, ancak sigorta şirketi tarafından teminat limiti tükendiği gerekçesiyle tamamının ödenmediğini, bakiye değer kaybından davalıların sorumlu olduğunu, ayrıca aracın 20 gün boyuncu kiraya verilemediğini ve 15.000,00 TL kazanç kaybı oluştuğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 1.000,00 TL değer kaybı bedelinin kaza tarihinden itibaren işleyecek avans faizi ile davalılardan tahsiline, 1.000,00 TL araç mahrumiyet bedelinin kaza tarihinden itibaren avans faizi ile davalı ...’dan tahsiline karar verilmesini istemiş, yargılama sırasında araç değer kaybı talebini 3.301,38 TL, araç mahrumiyeti bedeli talebini
 10.000,00 TL olarak ıslah etmiştir.
@@ -121,6 +133,8 @@ Davacı vekili ile davalı ...'ın istinaf başvurusunun 6100 sayılı HMK'nın 
 
 ## İstanbul BAM 13. HD 2025/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131787400)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 27/06/2018 tarih ve 2017/215 Esas - 2018/780 Karar sayılı kararında; "Uyuşmazlığın; davacı şirket çalışanı tarafından dava dışı 3. kişilere verilen zarar nedeni ile ödenen tazminatın taraflar arasında tanzim edilen 3. Şahıs Mali Mesuliyet Sigorta Poliçesi kapsamında rücuen tazmini istemine ilişkin başlatılan itirazın iptali istemine ilişkin olup hasarın teminat kapsamında kalıp kalmadığının belirlenmesi noktasında toplanmaktadır.
 
 …
@@ -137,11 +151,15 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 37. HD 2025/293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109768100)
+
 K A R A R Dava, ölümlü trafik kazası nedeniyle tazminat talebine ilişkindir. İstanbul 10. Asliye Hukuk Mahkemesince," ...araç sürücüsü, işleteni ve sigorta şirketinin sorumluluğunun aynı maddî olaydan kaynaklanmış olması, zararın tek olması, davalıların biri yönünden verilecek kararın diğerini de etkileyecek olması, farklı kararların çıkma ihtimali, yargılama usullerinin aynı olması ve bütün talepler yönünden ihtisas Mahkemesi olan Ticaret Mahkemesinde uyuşmazlığın görülmesi usul ekonomisi ilkesine daha uygun olduğundan ve emredici hüküm gereği birleştirme kararı verilemediğinden İstanbul 19. Asliye Ticaret Mahkemesinin 2023/651 esas sayılı dosyasına birleştirilmek üzere İstanbul Asliye Ticaret Mahkemesine görevsizlik kararı verilmesi gerektiği..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 11. Asliye ticaret Mahkemesi, "...dosya tarafları arasında doğrudan bir ticari ilişki bulunmadığı, davanın mutlak veya nisbi ticari dava niteliğinde de olmadığı, davanın haksız fiilden kaynaklandığı bu nedenlerle uyuşmazlığın görüm ve çözüm yerinin “Asliye Hukuk Mahkemesi” olduğu, dolayısıyla mahkememizin görevsiz olduğu anlaşılmakla;
 HMK'nun 114. maddesi gereğince görev dava şartı olduğundan mahkememizin görevsizliğine İstanbul 10. Asliye Hukuk Mahkemesi'nin görevli olduğuna ..."gerekçesiyle görevsizlik kararı verilmiştir. 6102 Sayılı Türk Ticaret Kanununun 4/1.maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmıştır. Buna göre, bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir. Somut olayda; davacılar tarafından ölümlü trafik kazası nedeniyle her ne kadar araç işletenine karşı dava açılmış ve uyuşmazlık haksız fiilden kaynaklanmakta ise de davacıların aynı olaya ilişkin olarak sigorta şirketi ile araç sürücüsüne karşı İstanbul 19.
 Asliye ticaret Mahkemesinin 2023/651 esasında kayıtlı davanın açıldığı ve eldeki davanın Ticaret Mahkemesindeki dosya ile birleştirilmesinin talep edildiği, davalar arasında fiili ve hukuki irtibat bulunduğu, davacıların araç işleteninin sonradan öğrenmeleri sebebiyle eldeki davanın açıldığı, zararın aynı olaydan kaynaklandığı davaların birlikte görülmesi gerektiği anlaşılmış olmasına göre davanın İstanbul 19. Asliye Ticaret Mahkemesinin 2023/651 sayılı dava dosyası ile birleştirilmek üzere İstanbul 11.Asliye Ticaret mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## İstanbul BAM 13. HD 2025/226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122870000)
 
 Asliye Ticaret Mahkemesi'nin yukarıdaki esas numarasına kaydedildiği, mahkemece dava konusu edilen üç adet aracın trafik sicil kayıtlarının, trafik cezası bilgilerinin celbedildiği, davalı tarafından iddia ve savunmasının genişletilmesi yasağı başladıktan sonra görevli mahkemeye sunulan 27/07/2021 tarihli dilekçe ile davacının yatırdığı 216.000,00-TL'nin dava konusu üç adet aracın değil, davacıya verilen vekaletnamede sayılan dokuz araçtan ilk üçünün peşinat bedeli olduğunun, nitekim altı adet aracın devrinin yapıldığının beyan edildiği, mahkemece davacı tanıklarının dinlenildiği, davalı şirket yetkilisinin isticvap edildiği, taraf defterleri üzerinde bilirkişi incelemesi yaptırıldığı, her iki tarafın defterlerinde uyuşmazlığa ilişkin muhasebesel kayıt bulunmadığının tespit edildiği, akabinde mevcut delillere göre tahkikatın bitirildiği ve davacının takip ve dava dayanağı 216.000,00-TL bedelli ve üç adet araç bedeli açıklamalı dekonttaki tutarın dava konusu ..., ... ve ... plakalı araçlar için ödendiğinin ispat olunamadığı gerekçesi ile davanın reddine karar verilmiştir.
 Dava konusu takip dosyası kapsamından, davacının davacı aleyhine 23/11/2018 tarihinde sebepsiz zenginleşme açıklaması ile 216.000,00-TL'nin tahsili amacıyla ilamsız başlattığı, davalının yasal sürede vaki itirazı üzerine takibin durduğu ve duran takibin devamı için eldeki itirazın iptali davasının açıldığı anlaşılmıştır.2918 Sayılı Yasanın 20/d maddesi "Tescil edilmiş araçların her çeşit satış ve devirleri, satış ve devri yapılacak araçtan dolayı motorlu taşıtlar vergisi, gecikme faizi, gecikme zammı, vergi cezası ve trafik idari para cezası borcu bulunmadığının tespit edilmesi ve taşıt üzerinde satış ve/veya devri kısıtlayıcı herhangi bir tedbir veya kayıt bulunmaması halinde, araç sahibi adına düzenlenmiş tescil belgesi veya trafik tescil kayıtları esas alınarak noterler tarafından yapılır. Noterler tarafından yapılmayan her çeşit satış ve devirler geçersizdir." düzenlemesini havidir.
@@ -154,6 +172,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun KAB
 
 ## İstanbul BAM 40. HD 2025/195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128996900)
+
 Anayasa Mahkemesinin 17/7/2020 gün ve 2019/40 (E) - 2020/40 (K) sayılı iptal kararının uygulama alanı bulunmadığını; davayı kabul anlamına gelmemesi koşuluyla, yeniden tazminat hesaplanması durumunda, asgari ücretin esas alınarak TRH 2010 Yaşam Tablosu ile 1,8 teknik faizin kullanılmasını talep ettiklerini belirterek, ilk derece mahkemesi kararının kaldırılmasını talep etmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355'inci maddesi uyarınca ileri sürülen istinaf nedenleri ve kamu düzenine ilişkin konularla sınırlı biçimde yapılan incelemede: Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 Davacılar vekilinin dava dilekçesinde, işçi sağlığı ve iş güvenliğine ilişkin herhangi bir neden ileri sürmeden, yalnızca davaya konu trafik kazasına ait olgulara yer vererek, destekten yoksun kalma tazminatı ile cenaze, defin gideri tazminatı talebinde bulunduğunun anlaşılması karşısında, eldeki davanın Sigorta Hukukundan kaynaklanan maddi tazminat davası olarak kabul edilip asliye ticaret mahkemesinde görülerek sonuçlandırılmasında isabetsizlik görülmemiş; ...'ın 4/8/2021 günü meydana gelen davaya konu trafik kazasında öldüğünün, istinaf edilmeksizin kesinleşen İstanbul Anadolu 8'inci Asliye Ceza Mahkemesinin 24/5/2022 gün ve 2021/115 (E) / 2022/733 (K) sayılı kararı içeriğiyle kanıtlanması karşısında, davalı ... Sigorta AŞ vekilinin dilekçesinde ileri sürdüğü bu konuya yönelen istinaf nedeni de yerinde görülmemiştir.
 HMK'nin 27'nci maddesinde düzenlenen hukuki dinlenilme hakkı; davanın taraflarının hak arama özgürlüklerini ve savunma haklarını en iyi biçimde kullanabilmeleri, dava ile ilgili bütün belge ve bilgileri bilmelerini kapsayan yargılama ile ilgili olarak bilgi sahibi olunması hakkı ile tarafların uyuşmazlık konusu ile ilgili her türlü iddia, savunma ve ispat hakkından ve mahkemenin taraflarının iddia ve savunmalarını dikkate alma ve gerekçeli karara bağlama zorunluluğu ögelerinden oluşur.
@@ -163,6 +183,8 @@ HMK'nin 27'nci maddesinde düzenlenen hukuki dinlenilme hakkı; davanın tarafla
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulüne, yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının HMK'nin 353/1-a/6'ncı maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 40. HD 2025/193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129776700)
 
 2015/1071 (E)] sayılı asıl davasında, davacı ... lehine hükmolunan maddi tazminat hükmünün incelenmesinde: Eldeki İstanbul Anadolu 2'nci Asliye Ticaret Mahkemesinin 2021/641 (E) \[eski esas no. 2015/1071 (E)] sayılı asıl davanın, 17/1/2006 günü meydana gelen ve 5237 sayılı TCK'nin 85inci maddesinin 1'inci fıkrasına uyan taksirle bir kişinin ölümüne neden olma suçunu oluşturan olay için öngörülen cezanın üst sınırına göre, olay tarihinde yürürlükte bulunan aynı Kanunun 66/1-d maddesinde öngörülen ve 2918 sayılı Karayolları Trafik Kanunu'nun 109'uncu maddesinin 2'nci fıkrası aracılığıyla uygulanması gereken 15 yıllık zamanaşımı içinde 23/11/2015 günü açıldığının anlaşılması karşısında davalı vekilinin dilekçesinde ileri sürdüğü zamanaşımına ilişkin istinaf nedenleri yerinde görülmemiş; İstanbul Anadolu 2'nci Asliye Ticaret Mahkemesinin 2021/641 (E) \[eski esas no.
 

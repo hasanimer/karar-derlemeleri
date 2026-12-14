@@ -38,6 +38,8 @@ Her ne kadar yerel mahkemece davanın kısmen kabulüne kısmen reddine karar ve
 
 ## İstanbul BAM 14. HD 2025/1075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160553000)
+
 27.06.2018 tarihli bilirkişi raporunda; yapılan araştırmada 2018 yılı dahil bütün ...'larda ... sisteminin olmadığı, sadece 2019 yılı yeni üretiminde programa alındığının öğrenildiği, bu nedenle ...'larda 2019 modeli hariç hiçbir zeman ... sistemi olmadığı, distribütörün ve satıcının, araçın dava konusu bu özelliğinin araçta olmadığını bilmesi gerektiği, böyle olmasına rağmen aracın ülkemizdeki 2016 yılına ait Türkçe teknik broşüründe ve yine 2016 yılına ait internet sitesinde ... sisteminin var olduğunun vurgulanması ile tüketicinin yanıltıldığı ve aracı ayıplı hale getirdiği kanaatine varıldığı, bu ayıbın açık bir ayıp olduğu, çünkü tüketicinin hemen kontrolü ile ortaya çıkacak bir ayıp türü olduğu, söz konusu ayıbın malın değerini düşürücü ve tüketicinin kullanım olağanını azaltan, tüketicinin makul olarak beklediği faydaları ortadan kaldıran bir eksiklik olduğu kanaatine varıldığı, dava konusu sistemin araca sonradan yerleştirilmesinin teknolojik olarak mümkün olmadığı belirtilmiştir. Davalı ... Tİc.
 AŞ vekili bilirkişi raporuna karşı itiraz dilekçesinde; bilirkişinin konunun uzmanı olmadığını, raporun sonuç kısmının çelişkili olduğunu, dava konusu araçta ayıbın açık ayıp bulunduğunun tespitine rağmen ihbarların usulüne uygun şekilde gerçekleştirilmediğini, aracın taahhüt edilen nitelikte olmadığı kabul edilse dahi araçtaki ... sistemi yerine ... sisteminin bulunmasının araca değer kaybına yol açıp açmadığı, değer kaybının meydana gelmesi halinde bu bedelin tespitine yer verilmesi gerekir iken yer verilmediğini, dava konusu 2016 yılına ait model için yayımlanan 2016 yılı için Türkçe hazırlanmış kullanıcı el kitabında araçta ... olduğunu gösterir giriş sayfasının aşağısında ise 2016 yılında yayımlanan kullanıcı el kitabının araçta ... sistemi olan giriş sayfasının olduğunu bu iki karşılaştırmada 2016 model ... araçta ... sistemi olduğu, 2016 ... tipinde ise ... sistemi olduğu, araç üreticisinin yayınlamış olduğu Türkçe Kullanım Kılavuzundan açıkça görüldüğünü, tüketicinin yanıltılmadığını, davacının iddia ettiği ayıbın iki iş günü içerisinde ihbarda bulunmadığını belirterek, davanın reddine aksi halde yeni bir heyetten rapor alınmasını talep etmiştir.
 
@@ -46,6 +48,8 @@ AŞ vekili bilirkişi raporuna karşı itiraz dilekçesinde; bilirkişinin konun
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 22. HD 2025/1035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170365300)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın ayıp ve ihbar yükümlülüğüne uygun davranmadığını, yasada öngörülen seçimlik hak taleplerini bildirmeyip, değer kaybı ve manevi tazminat talebinde bulunmasının yasaya aykırı olduğunu, davacının taleplerini miktar olarak açıkça ortaya koymadığını, müvekkilinin ayıplı ifasının bulunmadığını, servisin de herhangi bir kusurunun bulunmadığını, ses sistemindeki problem nedeniyle yetkili servis tarafından müşteri randevusunun oluşturulduğunu, ancak davacının randevuya gelmediğini, bu nedenle şikayet kapsamında bakım ve kontrol yapılamadığını, daha sonra ses sistemindeki sorunun yeni yazılım yüklenerek giderildiğini, araç kaplama işleminden sonra aracın sorunsuz kullanıldığını, değer kaybının oluşmadığını, yoklukta yapılan tespit işleminin dayanak olarak alınamayacağını, raporun soyut olduğunu, manevi tazminat şartlarının oluşmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -70,6 +74,8 @@ Mahkemece, yargılamanın HMK'da düzenlenen usul kurallarına uygun olarak yap�
 
 ## İstanbul BAM 13. HD 2025/853 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152202700)
+
 Ek raporunda özetle; "...raporda tablo 2 ve 3 de yapılan hesaplamalar çerçevesinde Davacının Davalıdan ... anlaşmasına uyulmaması nedeni ile elinde kaltan araçların satışından dolayı dava tarihindeki satış zararı 127.652,50 TL, anlaşmaya uyulmaması ve araçların geri alınmadığı tarih olan 14.12.2018 tarihinden dava tarihine kadar bu krediler için fazladan ödediği faiz gideri 307.342,40 TL Toplam zararı 434.894,40 TL olarak bulunduğu (tablo 4), davacı dava tarihinden sonra satışını gerçekleştirdiği 3 araçtan 43.467,40 TL kar elde ettiği, bu kar ve dava tarihinden bu araçların satışına kadar ödediği faiz gideri (51.851,25 TL) ile karşılaştırıldığında ve elde kalan son aracın satışı göz önüne alındığında ilave bir zarar olmayacağı düşünüldüğü (Son dönemde yapılan araç satışları karlı satıştır.), araçların noter satışına kadar geçen süre içinde ekonomik kullanımlarının davacıda bulunması ve kiralamaya konu edilebilmesinin mümkün olması nedeni ile kabulü Sayın Mahkemenin takdiri olmakla birlikte sigorta, vergi, bakım gibi masraflar bir talep yapılamayacağı, ancak, sözleşme geri alım şartlarına göre, ... A.ş. İle ...
 Şti. tarafından düzenlenip imzalanan Değer Kayıpları Puanlama Tablosuna göre ( ki Tabloda; Araçların Kaporta ve Boya Hasarları Nedeniyle Uğramaları Muhtemel Değer Kaybı Oranlarının Hasarlanan ve Boyanan parçalar dikkate alınarak Değer Kaybı Puanlaması yapılmıştır), olması gereken satış fiyatları belirlenemediği, genelde kiralama sektöründe hasarsızlık oranı 0 olan otolara sıkça rastlanmadığı, bu nedenle seyyanen her bir araçtan %1,5 değer düşüşü öngörülerek hesaplama yapıldığı, yine de araçların varsa hasar durumları tespit edilmeli ve talep edilen zarardan düşümleri yapılması gerektiği, 08.06.2018 tarihli sözleşme ile geri alınması gereken araçların uzun uğraşlar ve mücadeleler sonucunda davalı şirket tarafından geri alındığını, herhangi bir tazminatın ortada olmadığı anlaşıldığı, ... A.ş.
 
@@ -78,6 +84,8 @@ Ek raporunda özetle; "...raporda tablo 2 ve 3 de yapılan hesaplamalar çerçev
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 21. Asliye Ticaret Mahkemesi'nin 28/03/2022 Tarih, 2019/19 Esas ve 2022/235 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2025/797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151747900)
 
 Bilirkişi raporunun kusura ilişkin ve hasar tazminatına ilişkin değerlendirmesi olayın oluşuna ve dosya kapsamına uygundur. Ancak değer kaybı tazminatı yönünden; davalı ... tarafından aracın 2017 yılında karıştığı kaza yönünden çekme belgeli ağır hasar kaydının olduğu yönünde ekspertiz raporunda tespit yapıldığı, Mahkemece Sigorta Bilgi ve Gözetim Merkezine tramer kayıtlarının istenilmesi yönünde müzekkere yazılmasına rağmen buna müzekkereye cevap verilmediği, Mahkemece aracın daha önceki ağır hasar kaydı olup olmadığının tespitine ilişkin önceki hasar kayıt dosyaları dosya içerisine alınmadan bilirkişi tarafından bu husus değerlendirilmeden karar verildiği anlaşılmıştır.
 O halde mahkemece, öncelikli olarak davacıya ait aracın daha önce karıştığı kazalarda oluşan eski hasar dosyalarının, araç muayene kayıtlarının celbi sağlanarak araç değer kaybı konusunda bilirkişiden tüm dosya kapsamına göre; davacının aracının varsa daha önceki tarihlerde karıştığı kazalar nedeniyle eski hasarının bulunduğu gözetilerek, bu hasarların derecesi, aracın modeli, markası, kaza tarihindeki yaşı, kilometresi, hasarının nitelik ve niceliği, hasar bölgeleri vs. gibi hususlara göre, kaza tarihi itibariyle serbest piyasadaki 2. el piyasa rayiç değeri ile aracın hasarı onarıldıktan sonraki haline göre serbest piyasadaki 2. el piyasa değeri arasında fark olup olmayacağı belirlenerek, bu hususlarda ayrıntılı, gerekçeli, denetime elverişli ek rapor alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı olduğu şekilde karar verilmesi doğru olmamıştır.
@@ -156,6 +164,8 @@ Davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi gereğ
 
 ## İstanbul BAM 8. HD 2025/265 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128754800)
+
 Davalı ... AŞ ve davalı ... ..., davaya cevap dilekçesi sunmamışlardır.Mahkemece yapılan yargılama sonucunda; ''....
 
 …
@@ -171,6 +181,8 @@ GEREĞİ DÜŞÜNÜLDÜ/Gerekçe uyarınca,1/Karar başlığında bilgileri yaz�
 
 ## İstanbul BAM 8. HD 2024/2103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097939100)
+
 Dava; trafik kazasından kaynaklanan araç değer kaybı istemine ilişkindir.
 
 …
@@ -180,6 +192,8 @@ Dava; trafik kazasından kaynaklanan araç değer kaybı istemine ilişkindir.
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Karar başlığında bilgileri yazılı bulunan ilk derece mahkemesi kararına yönelik olarakdavacı vekili ve davalı ... vekilinin istinaf başvurularının HMK'nın 353/1-b/1 madde hükmü uyarınca ayrı ayrı esastan reddine …
 
 ## İzmir BAM 20. HD 2024/1988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110714900)
 
 Davalı ...Ş. vekili cevap dilekçesinde özetle; tüm delillerin kendilerine tebliğ edilmediğini, müvekkili şirketin gerçek zarar ile sorumlu olduğunu ve davacının başvurusu üzerine araç değer kaybına yönelik ödeme yapıldığını, bakiye zararın çıkması halinde ise poliçe limiti ile sorumlu olduklarının dikkate alınması gerektiğini, kazadaki kusur oranlarının tespiti için ATK’dan rapor alınması gerektiğini, her halükarda müvekkilinin ancak ZMMS genel şartlarına göre belirlenecek zarar miktarından sorumlu olduğunu, davacının Kasko Sigortacısı olan ... A.Ş.ye müzekkere yazılarak teminat limitinin dikkate alınması gerektiğini beyanla davanın reddine karar verilmesini talep etmiştir.
 

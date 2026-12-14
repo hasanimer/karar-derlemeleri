@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2023/650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905255400)
+
 Adli Tıp Kurumu (ATK) Trafik İhtisas Dairesi tarafından düzenlenen raporda; yönetimindeki otomobil ile olay yeri kavşağa gelmeden önce kendi yönüne "sarı fasılalı" yanmakta olan ışığı dikkate alması, hızını azaltmakla birlikte kavşak kollarını gerektiği biçimde kontrol ettikten sonra kavşağa girerek seyrini sürdürmesi gerekirken, mevcut hızıyla kavşağa giren, sol taraftan kırmızı fasılalı ışıkta kavşağa girerek seyir şeridini kapatan sürücü ...'in yönetimindeki kamyoneti zamanında fark edemeyip önlemsizce çarpan davacı sürücü ...'in %25, yönetimindeki kamyonet ile seyir yönünde kırmızı fasılalı yanan ışığı dikkate alarak durması, kavşak kollarını gerektiği biçimde kontrol ettikten sonra kavşağa girerek seyrini sürdürmesi gereken sürücü ...'in ise %75 oranında kusurlu olduğu bildirilmiş; böylece davacının yönetimindeki otomobil ile davalı sürücü ...'in yönetimindeki kamyonetin kaza sırasındaki konumları ve sürücülerinin davranışları irdelenerek, olayın meydana gelmesine neden olan kusur oranlarının; yasal dayanaklarıyla birlikte, eylemler ile sonuç arasında bulunan nedensellik bağını ortaya koyacak biçimde; dosya kapsamından anlaşılan oluşa, bilimsel ölçütlere, usul ve kanuna uygun
 olarak saptandığının anlaşılması karşısında, dosya kapsamına uygun somut olgu ve ölçütlere dayanan, yeterli gerekçeyi de taşıyan ATK Tarfik İhtisas Dairesi raporunun hükme esas alınmasında; davalı sürücü ...'in kusurundan, 2918 sayılı Karayolları Trafik Kanununun (KTK) 85 inci maddesinin son fıkrası uyarınca kendi kusuru gibi sorumlu olan davalı işleten ... İnşaat Pazarlama ve Dış Ticaret Limited Şirketi'nin, aynı maddenin 1 inci fıkrası gereğince trafik kazasından kaynaklanan maddi ve manevi zarardan ötürü müştereken ve müteselsilen sorumlu tutulmasında; davacı ... tarafından davalılar ... ile davalı işleten ...Gıda İnşaat Pazarlama ve Dış Ticaret Limited Şirketi ve davalı sürücü ...'e karşı açılan maddi ve manevi tazminat davası ile birleşen İstanbul 2 nci Asliye Ticaret Mahkemesinin 2018/365 (E) sayılı davasının davacısı ... tarafından, davalı işleten ...
 
@@ -33,6 +35,8 @@ Gıda İnşaat Pazarlama ve Dış Ticaret Limited Şirketi ve davalı sürücü 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin hükmüne yönelik istinaf başvurusunun, HMK'nin 353/1-b/1 inci maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 40. HD 2023/637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891744600)
 
 Dava, trafik kazasından kaynaklanan bedensel zarar tazminatı ve manevi tazminat istemine ilişkindir.
 
@@ -53,6 +57,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... vekili ile dav
 
 ## Kayseri BAM 3. HD 2023/589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876982300)
+
 Davacı vekili dava dilekçesinde;
 19/02/2017 tarihinde müvekkilinin yaya olarak yolun karşısına geçmek istediğini, yaya geçidine geldiğinde yaya ışığının yeşil yandığını gördükten sonra yolun karşısına geçmeye çalıştığını, ota refüje kadar geldiğinde yayalara yeşil ışık yanmaya devam ettiğini ve müvekkilinin de yolu geçmeye devam ettiğini, ancak üçüncü şeridi geçerken duran araçların yan tarafında seyir halinde gelen davalının sürücüsü olduğu aracın aniden gelerek müvekkilinin sağ tarafından çarptığını, meydana gelen trafik kazasında müvekkilinin vücudunun çeşitli bölgelerinden ciddi şekilde yaralandığını, dizinde menisküs yırtığı oluştuğunu, bu sebeple ameliyat olduğunu, vücudunun çeşitli yerlerinde sabit izlerin kaldığını, kaza tespit tutanağında yer alan kusur durumlarını kabul etmediklerini, kazanın yarattığı psikolojik travma sebebiyle müvekkilinin aşırı derecede üzüntü duyduğunu ve ruh sağlığının bozulduğunu, müvekkilinin uğradığı zararların tazmini sebebiyle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00-TL işten güçten kalma tazminatı ile 100,00-TL tedavi giderlerinin haksız fiilin gerçekleştiği tarih olan 19/02/2017 tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve
 müteselsilen tahsiline, müvekkilinin yaşadığı manevi zararın bir nebze olsun karşılanabilmesi için 20.000,00-TL manevi tazminatın ise haksız fiilin gerçekleştiği tarih olan 19/02/2017 tarihinden itibaren yasal faizi ile birlikte davalı ...’tan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -71,6 +77,8 @@ meydana gelen olayda % 20 (yüzde yirmi) oranında kusurlu olduğu bildirilmişt
 
 ## İstanbul BAM 9. HD 2023/577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886301300)
+
 Kaza sonucu Marmara Üniversitesi Pendik Eğitim ve Araştırma Hastanesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen raporda, müvekkilinin meslekte kazanma gücü kaybı oranının %20 olarak tespit edilmiş olduğunu, dosyanın kusur tespiti amacıyla bilirkişiye verilmesinin ardından ön rapor düzenlendiğini, raporda keşif yapılmasının zorunlu olduğu olduğunun belirtilmiş olduğunu, daha sonra aynı bilirkişi tarafından verilen 12.02.2020 tarihli kusur mütalaasında olay yeri hakkında yeterli bilgi ve belgenin bulunmadığı belirtilmiş, bu sebeple aracın müvekkiline çarptığı kısmın seçenekli olarak ifade edildiği bir rapor hazırlandığını, sonuç kısmında, aracın ön kısmı ile müvekkiline çarpılmış ise sürücünün tali kusurlu olduğu, aracın sağ arka kısmıyla müvekkiline çarpılmış ise sürücünün kusurunun bulunmadığının belirtilmiş olduğunu, bilirkişinin olay yerini internet üzerinden araştırarak rapor düzenlediğini, sonrasında dosyasının yeni bir bilirkişiye verilmesine ve olay yerinde inceleme yapılmasına karar verildiğini, bilirkişinin olay yerine giderek inceleme yaptığını, müvekkilini olay yerinde hazır etmeden ve beyanlarını almadan 05.07.2021 tarihli bilirkişi raporunu tanzim ettiğini
 ve raporda müvekkilini %100 oranında kusurlu bulduğunu, bilirkişi raporuna karşı itiraz dilekçesi sunduklarını ancak mahkemece itirazları reddedilerek bu bilirkişi raporuna dayanılarak hüküm kurulmuş olduğunu, olay yerinde keşif yapılmadan, salt bilirkişinin yaptığı incelemeye dayanarak düzenlediği rapora itibar edilerek hüküm kurulmasının hukuka aykırı olduğunu, çelişkilerin giderilmesi ve sürücünün objektif özen kurallarına aykırı davranıp davranmadığının tespiti için İTÜ Trafik Kürsüsünden rapor aldırılması gerektiğini belirterek istinaf yasa yoluna başvurmuştur. Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Dosya kapsamından;
 
@@ -82,6 +90,8 @@ Mahkeme huzurunda keşif yapılıp kaza mahalli tespiti yapılmamıştır. Taraf
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2023/569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892592700)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -105,6 +115,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: I-Davalı ... Sigorta AŞ
 
 ## İstanbul BAM 8. HD 2023/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886260500)
+
 Sigorta A.Ş açısından davanın reddine karar verilmiş olmasının hatalı olduğu, değer kaybı tutarının fahiş hesaplandığı, sigortalı araç sürücüsüne atfedilen kusur oranının olması gerekenden yüksek olduğu, müvekkili şirketin bakiye teminat limiti 10.250,00-TL iken, yargılama gideri, mahkeme vekalet ücreti ve bakiye harç yönünden tüm tazminat üzerinden hesaplanan tutarlar hakkında hüküm kurulmasının hatalı olduğu hususlarına ilişkindir. Davalı ... vekilinin istinaf başvuru sebepleri; ... Sigorta tarafından daha önce 16.550-TL ödeme yapıldığı, 26.800-TL poliçe teminat limitinden bakiye 10.250-TL teminat limiti mevcut olduğu, şayet toplam zarar 15.409TL ise ve bunun %75'i 11.556,75-TL ... plakalı araca ait olacaksa ... Sigorta tarafından 10.250-TL ödendiğinde 1.306,75-TL'den ihtiyari mali mesuliyet sigorta poliçesi olan ... Sigorta AŞ'nin sorumlu olması gerektiği, ...
 Sigorta A.Ş açısından davanın reddinin hatalı olduğu, tramer kayıtlarında da görüleceği üzere dava konusu aracın daha önce 13.12.2013 ve 02.01.2014 tarihli 2 adet kazası mevcut olup bu hususun değer kaybını etkileyeceği, araçta meydana geldiği belirtilen 15.409,00 TL'lik değer kaybı tutarının fahiş hesaplandığı, raporlar arasındaki çelişki giderilmeden hüküm kurulmasının hatalı olduğu, müvekkilinin söz konusu kazada kusurunun bulunmadığı, müvekkili araç sürücüsüne atfedilen kusur oranının olması gerekenden yüksek olduğu hususlarına ilişkindir. Davalı ... Sigorta A.Ş vekilinin istinaf başvuru sebepleri; davalı ... ile aynı sebepleri ileri sürerek kararın kaldırılmasına karar verilmesini talep etmiştir. Dava, trafik kazası nedeniyle araçta oluşan değer kaybının tazmini istemine ilişkindir. Davacı vekili tarafından, dava dilekçesinde 18.000,00-TL tazminatın (araçta oluşan değer kaybının) davalılardan tahsiline karar verilmesi talep edilmiş, ilk derece mahkemesince yapılan yargılama neticesinde davacının talebinin kısmen kabulü ile 15.409,00-TL'nin davalıdan tahsiline karar verilmiştir. Dolayısıyla davacının reddedilen tazminat talebi 2.591,00-TL dir.
 
@@ -117,6 +129,8 @@ Sigorta A.Ş'nin ZMM sigortacısı olduğu ... plakalı araç sürücüsünün %
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Yukarıda başlıkta yazılı bulunan ilk derece mahkemesi kararına karşı davacı vekili, davalı ... Sigorta vekili, davalı ... vekili ve ... Sigorta vekilinin tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KISMEN KABULÜNE ve KISMEN REDDİNE, a/İstinaf yasa yoluna başvuran davacı vekili, davalı ... Sigorta vekili, davalı ... vekili ve ... Sigorta vekili tarafından peşin olarak yatırılan nispi istinaf karar ve ilam harcının talep halinde kendilerine İADESİNE, b/İstinaf eden taraflar tarafından, istinaf aşamasında yapılan diğer giderlerin ise takdiren üzerilerinde BIRAKILMASINA, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine YER OLMADIĞINA, 2/İstinaf istemine konu olan İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 03/11/2020 gün ve 2014/1682 Esas - 2020/537 Karar sayılı kararının HMK'nın 353/1-b/2 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2023/566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893603100)
 
 Davacılar vekili dava dilekçesinde; 21/01/2019 tarihinde davalı ...'ın sevk ve idaresinde bulunan, davalı ... Sigorta A.Ş. tarafından ZMMS ile sigortalı, davalı ... Sigorta A.Ş. tarafından Kasko Sigortası ile sigortalı aracın, seyir halinde iken, müvekkilinin eşinin kullandığı ve müvekkilinin de yolcu olduğu, davalı...
 
