@@ -210,7 +210,6 @@ KVKK maskesi `ek/maske.tsv` dosyasındadır. Dosya maskelenen değerlerin kendis
 
 `cevir.sh` betiği `~/.claude/skills/pdf-md/scripts/pdf2md.py` yolunda arar; başka yerdeyse `PDF2MD` değişkeniyle verin; çıktıyı `ara/<ad>/` altına yazar (depoda tutulmaz). Dosyaya özel seçenekler `ek/<ad>.args` içindedir. `derlemeler.tsv` derlemelerin kayıt defteridir (kod, ad, başlık, alan, sürüm, sıra); `yapi.py` (yalnız Python standart kitaplığı) `md/`, `dizin/`, `veri/` ile `AGENTS.md`, `llms.txt`, `TALIMAT.txt` ve bu dosyayı baştan üretir. `kaynaklar.tsv` her derlemenin paylaşım bağlantısını ve gönderi kimliğini tutar.
 
-
 ## Gizli anahtar taraması (gitleaks)
 
 Anahtar, token ya da parola yanlışlıkla commit'lenmesin diye depoda [gitleaks](https://github.com/gitleaks/gitleaks) için bir `pre-commit` kancası vardır. Her geliştirici bir kez etkinleştirir:

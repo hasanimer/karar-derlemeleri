@@ -13,7 +13,7 @@ sürüm 2026.11.30
 [TAMAM] 3/4/5. konular.tsv yolları var; dizin/kararlar satırları dosyadaki '## künye' satırını gösteriyor; TSV = JSONL = karar_sayisi; kimlikler tekil; JSONL şeması
     kayıt 233108  (karar 233108, konu notu 0)  tekil kimlik 233108  boş başlık (yol boş) 5
 [TAMAM] 7. kılavuz ve dizin boyutları (AGENTS.md <= 6.500, dizin/derlemeler.md <= 40.000, 00-icindekiler*.md <= 48.000, llms.txt <= 2.000, TALIMAT.txt <= 1.400 karakter, ornek.jsonl < 400.000)
-    AGENTS.md 6479 bayt  dizin/derlemeler.md 37194 bayt  llms.txt 1309 bayt  veri/ornek.jsonl 382378 bayt  TALIMAT.txt 1258 karakter  README.md 33033 bayt  en büyük 00-icindekiler 24972 bayt
+    AGENTS.md 6479 bayt  dizin/derlemeler.md 37194 bayt  llms.txt 1309 bayt  veri/ornek.jsonl 382378 bayt  TALIMAT.txt 1258 karakter  README.md 33731 bayt  en büyük 00-icindekiler 24972 bayt
 [TAMAM] 8. iki üretim bayt bayt aynı (ayrı süreç, farklı PYTHONHASHSEED; sha256)
     karşılaştırılan dosya 13415, farklı 0
 [TAMAM] 9. KVKK maskesi: ek/maske.tsv'nin her satırı o es değerli bir kayıtta bulundu; maskelenen dizgi o kayıtların md/ bloğunda ve JSONL metninde yok
