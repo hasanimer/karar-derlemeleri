@@ -1,0 +1,49 @@
+Dosya        : Kefalet_Emsal_Kararlar_Cilt_8.pdf
+Sayfa        : 125 (incelenen: 3–125) | Üretici: LibreOffice 24.2 | Başlık: Kefalete İlişkin Emsal Kararlar – Cilt VIII
+Metin        : sayfa başına ortanca 3076 karakter; yalnız görselden oluşan sayfa: 0/123
+Yer imi      : 3 (ilki s. 3: §8. KİRA SÖZLEŞMESİNDE KEFALET)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×123
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §8. KİRA SÖZLEŞMESİNDE KEFALET
+      13b → 2 [yer imi] |      2 | s.3: I. KİRA SÖZLEŞMESİNDE KEFİLİN SORUMLULUĞU
+    11.5b → 3 |    172 | s.3: Danıştay 9. D. 2021/3004 E., 2023/4896 K.:
+Paragraf     : satır sonu boşluk %82, sağ kenara dayanan %83 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kefalet_Emsal_Kararlar_Cilt_8/Kefalet_Emsal_Kararlar_Cilt_8.md (0.4 MB)
+Sayfa aralığı: 3–125
+Başlıklar    : h1: 1, h2: 2, h3: 172 | paragraf: 854 | liste maddesi: 0 | aralıktaki yer imi: 3
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 123, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×123
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–125
+Karakter (boşluksuz) : PDF 336436 | MD 336436
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 123 satır / 1372 karakter
+  üst/altbilgi: 'Sayfa # / #'×123
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kefalet-c8
+KONU: 3  KUNYE: 172  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 31
+dosya: 12  bayt: 432141  en büyük dosya: 40582
+tür: bam=31  danistay=4  yargitay=137
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 2 değişiklik, 2 kayıt

@@ -220,7 +220,7 @@ Davalı ... vekilinin temyiz itirazları bu bakımdan yerinde olduğundan kabul�
 
 [UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894230000)
 
-Mahkemece, 23 nolu zeytincilik parselinin 1942 yılında 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman tahdit haritası içinde kalmakta ise de, 1969 yılında 3573 Sayılı Zeytincilik Yasası uyarınca Tevhide Süt'e verilip tapu kaydı oluşturulduğunu ve satış yoluyla davacıya geçtiğini, daha sonra yeniden orman sınırları içine alınmasının yasaya aykırı olduğu gerekçesi ile davanın kabulüne karar verilmiştir.
+Mahkemece, 23 nolu zeytincilik parselinin 1942 yılında 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman tahdit haritası içinde kalmakta ise de, 1969 yılında 3573 Sayılı Zeytincilik Yasası uyarınca ...'e verilip tapu kaydı oluşturulduğunu ve satış yoluyla davacıya geçtiğini, daha sonra yeniden orman sınırları içine alınmasının yasaya aykırı olduğu gerekçesi ile davanın kabulüne karar verilmiştir.
 
 …
 

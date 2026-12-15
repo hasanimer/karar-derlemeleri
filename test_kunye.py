@@ -5,6 +5,8 @@
 Başlıkların hepsi derlemelerden alınmıştır; ara/ varsa her birinin kaynakta gerçekten geçtiği de denetlenir.
 """
 import glob
+import gzip
+import json
 import os
 import sys
 
@@ -134,6 +136,12 @@ def kaynak_basliklari():
                     m = yapi.BASLIK.match(s.rstrip("\n"))
                     if m:
                         b.add(m.group(2))
+    if os.environ.get("KARAR_ARTIMLI") == "1":
+        for d in yapi.defter_oku():
+            if d["kaynak"] == "veri":
+                yol = os.path.join(KOK, "veri", "kararlar", d["kod"] + ".jsonl.gz")
+                with gzip.open(yol, "rt", encoding="utf-8") as f:
+                    b.update(json.loads(s)["kunye"] for s in f)
     return b
 
 
@@ -198,6 +206,17 @@ def main():
     assert siniflandir(4, "DİĞER KARARLAR", False, False, {"DİĞER KARARLAR": "GOVDE"}) == ("GOVDE", 0)
     n += 11
 
+    # Karar organları mahkemelerden ayrı dizinlenir.
+    for baslik, organ, anahtar in (
+            ("TBB Disiplin Kurulu 2026/642 E., 2026/825 K.", "TBB Disiplin Kurulu",
+             "kurul|tbb-disiplin-kurulu|k2026/825"),
+            ("Samsun Bilirkişilik Bölge Kurulu 2021/11 K.", "Samsun Bilirkişilik Bölge Kurulu",
+             "kurul|samsun-bilirkisilik-bolge-kurulu|k2021/11")):
+        assert S(3, baslik) == ("KUNYE", 2)
+        r = kunye_coz(baslik)
+        assert r["tur"] == "kurul" and r["mahkeme"] == organ and r["anahtarlar"] == [anahtar]
+        n += 2
+
     # yardımcılar
     assert F("İİK’nın  ŞİKÂYET Usulü") == "iik'nin sikayet usulu"
     assert slug("TAKİBE İTİRAZ (İİK m. 62 vd.)") == "takibe-itiraz-iik-m-62-vd"
@@ -223,7 +242,6 @@ def main():
 
     # başlıklar gerçekten derlemelerde geçiyor mu
     if os.path.isdir(os.path.join(KOK, "ara")):
-        var = kaynak_basliklari()
         eksik = [k for k, _ in ORNEKLER + YABANCI if k not in var]
         assert not eksik, f"kaynakta bulunmayan sınama başlıkları: {eksik}"
         n += len(ORNEKLER) + len(YABANCI)

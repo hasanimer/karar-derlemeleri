@@ -1,0 +1,49 @@
+Dosya        : Kefalet_Emsal_Kararlar_Cilt_3.pdf
+Sayfa        : 321 (incelenen: 3–321) | Üretici: LibreOffice 24.2 | Başlık: Kefalete İlişkin Emsal Kararlar – Cilt III
+Metin        : sayfa başına ortanca 3215 karakter; yalnız görselden oluşan sayfa: 0/319
+Yer imi      : 6 (ilki s. 3: §3. SORUMLULUĞUN BELİRLİLİĞİ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×319
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §3. SORUMLULUĞUN BELİRLİLİĞİ
+      13b → 2 [yer imi] |      5 | s.3: I. AZAMİ MİKTARIN BELİRTİLMESİ
+    11.5b → 3 |    367 | s.3: Danıştay 7. D. 2016/4253 E., 2020/3899 K.:
+Paragraf     : satır sonu boşluk %84, sağ kenara dayanan %85 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kefalet_Emsal_Kararlar_Cilt_3/Kefalet_Emsal_Kararlar_Cilt_3.md (1.1 MB)
+Sayfa aralığı: 3–321
+Başlıklar    : h1: 1, h2: 5, h3: 367 | paragraf: 2020 | liste maddesi: 0 | aralıktaki yer imi: 6
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 319, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×319
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–321
+Karakter (boşluksuz) : PDF 908637 | MD 908637
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 319 satır / 3724 karakter
+  üst/altbilgi: 'Sayfa # / #'×319
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kefalet-c3
+KONU: 6  KUNYE: 367  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 69
+dosya: 32  bayt: 1161742  en büyük dosya: 42054
+tür: aym=1  bam=210  danistay=6  yargitay=150
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 2 değişiklik, 2 kayıt

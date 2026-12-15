@@ -106,3 +106,57 @@ arabuluculuk-c7	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_7	Dava Şartı Arabu
 arabuluculuk-c8	Dava_Sarti_Arabuluculuk_Emsal_Kararlar_Cilt_8	Dava Şartı Arabuluculuğa İlişkin Emsal Kararlar — Cilt 8	Dava Şartı Arabuluculuk Cilt 8	Arabuluculuk ve tahkim	Cilt 8	guncel		arabuluculuk	105	0
 ihtiyari-arabuluculuk	Ihtiyari_Arabuluculuk_Emsal_Kararlar	İhtiyari Arabuluculuğa İlişkin Emsal Kararlar	İhtiyari Arabuluculuk	Arabuluculuk ve tahkim		guncel			106	0
 tahkim	Tahkim_Emsal_Kararlar_V3	Tahkime İlişkin Emsal Kararlar	Tahkim V3	Arabuluculuk ve tahkim	V3	guncel			107	1
+kefalet-c1	Kefalet_Emsal_Kararlar_Cilt_1	Kefalete İlişkin Emsal Kararlar — Cilt I	Kefalet Cilt I	Borçlar ve sözleşmeler	Cilt I	guncel		kefalet	108	0
+kefalet-c2	Kefalet_Emsal_Kararlar_Cilt_2	Kefalete İlişkin Emsal Kararlar — Cilt II	Kefalet Cilt II	Borçlar ve sözleşmeler	Cilt II	guncel		kefalet	109	0
+kefalet-c3	Kefalet_Emsal_Kararlar_Cilt_3	Kefalete İlişkin Emsal Kararlar — Cilt III	Kefalet Cilt III	Borçlar ve sözleşmeler	Cilt III	guncel		kefalet	110	0
+kefalet-c4	Kefalet_Emsal_Kararlar_Cilt_4	Kefalete İlişkin Emsal Kararlar — Cilt IV	Kefalet Cilt IV	Borçlar ve sözleşmeler	Cilt IV	guncel		kefalet	111	0
+kefalet-c5	Kefalet_Emsal_Kararlar_Cilt_5	Kefalete İlişkin Emsal Kararlar — Cilt V	Kefalet Cilt V	Borçlar ve sözleşmeler	Cilt V	guncel		kefalet	112	0
+kefalet-c6	Kefalet_Emsal_Kararlar_Cilt_6	Kefalete İlişkin Emsal Kararlar — Cilt VI	Kefalet Cilt VI	Borçlar ve sözleşmeler	Cilt VI	guncel		kefalet	113	0
+kefalet-c7	Kefalet_Emsal_Kararlar_Cilt_7	Kefalete İlişkin Emsal Kararlar — Cilt VII	Kefalet Cilt VII	Borçlar ve sözleşmeler	Cilt VII	guncel		kefalet	114	0
+kefalet-c8	Kefalet_Emsal_Kararlar_Cilt_8	Kefalete İlişkin Emsal Kararlar — Cilt VIII	Kefalet Cilt VIII	Borçlar ve sözleşmeler	Cilt VIII	guncel		kefalet	115	0
+kefalet-c9	Kefalet_Emsal_Kararlar_Cilt_9	Kefalete İlişkin Emsal Kararlar — Cilt IX	Kefalet Cilt IX	Borçlar ve sözleşmeler	Cilt IX	guncel		kefalet	116	0
+kefalet-c10	Kefalet_Emsal_Kararlar_Cilt_10	Kefalete İlişkin Emsal Kararlar — Cilt X	Kefalet Cilt X	Borçlar ve sözleşmeler	Cilt X	guncel		kefalet	117	0
+kefalet-c11	Kefalet_Emsal_Kararlar_Cilt_11	Kefalete İlişkin Emsal Kararlar — Cilt XI	Kefalet Cilt XI	Borçlar ve sözleşmeler	Cilt XI	guncel		kefalet	118	0
+kefalet-c12	Kefalet_Emsal_Kararlar_Cilt_12	Kefalete İlişkin Emsal Kararlar — Cilt XII	Kefalet Cilt XII	Borçlar ve sözleşmeler	Cilt XII	guncel		kefalet	119	0
+kefalet-c13	Kefalet_Emsal_Kararlar_Cilt_13	Kefalete İlişkin Emsal Kararlar — Cilt XIII	Kefalet Cilt XIII	Borçlar ve sözleşmeler	Cilt XIII	guncel		kefalet	120	0
+kefalet-c14	Kefalet_Emsal_Kararlar_Cilt_14	Kefalete İlişkin Emsal Kararlar — Cilt XIV	Kefalet Cilt XIV	Borçlar ve sözleşmeler	Cilt XIV	guncel		kefalet	121	0
+kefalet-c15	Kefalet_Emsal_Kararlar_Cilt_15	Kefalete İlişkin Emsal Kararlar — Cilt XV	Kefalet Cilt XV	Borçlar ve sözleşmeler	Cilt XV	guncel		kefalet	122	0
+kefalet-c16	Kefalet_Emsal_Kararlar_Cilt_16	Kefalete İlişkin Emsal Kararlar — Cilt XVI	Kefalet Cilt XVI	Borçlar ve sözleşmeler	Cilt XVI	guncel		kefalet	123	0
+kefalet-c17	Kefalet_Emsal_Kararlar_Cilt_17	Kefalete İlişkin Emsal Kararlar — Cilt XVII	Kefalet Cilt XVII	Borçlar ve sözleşmeler	Cilt XVII	guncel		kefalet	124	0
+avukatlik-c1	Avukatlik_Hukuku_Emsal_Kararlar_Cilt_1	Avukatlık Hukukuna İlişkin Emsal Kararlar — Cilt I: Avukatlık mesleği	Avukatlık Cilt I: Avukatlık mesleği	Avukatlık hukuku	Cilt I	guncel		avukatlik	125	0
+avukatlik-c2	Avukatlik_Hukuku_Emsal_Kararlar_Cilt_2	Avukatlık Hukukuna İlişkin Emsal Kararlar — Cilt II: Avukatlık sözleşmesi ve avukat-müvekkil ilişkisi	Avukatlık Cilt II: Sözleşme ve müvekkil ilişkisi	Avukatlık hukuku	Cilt II	guncel		avukatlik	126	0
+avukatlik-c3	Avukatlik_Hukuku_Emsal_Kararlar_Cilt_3	Avukatlık Hukukuna İlişkin Emsal Kararlar — Cilt III: Avukatın vekâlet ücreti alacağı	Avukatlık Cilt III: Vekâlet ücreti alacağı	Avukatlık hukuku	Cilt III	guncel		avukatlik	127	0
+avukatlik-c4	Avukatlik_Hukuku_Emsal_Kararlar_Cilt_4	Avukatlık Hukukuna İlişkin Emsal Kararlar — Cilt IV: Avukatın hapis hakkı	Avukatlık Cilt IV: Hapis hakkı	Avukatlık hukuku	Cilt IV	guncel		avukatlik	128	0
+avukatlik-c5	Avukatlik_Hukuku_Emsal_Kararlar_Cilt_5	Avukatlık Hukukuna İlişkin Emsal Kararlar — Cilt V: Avukatın cezaî sorumluluğu	Avukatlık Cilt V: Cezaî sorumluluk	Avukatlık hukuku	Cilt V	guncel		avukatlik	129	0
+avukatlik-c6	Avukatlik_Hukuku_Emsal_Kararlar_Cilt_6	Avukatlık Hukukuna İlişkin Emsal Kararlar — Cilt VI: Meslek kurallarına uymamanın yaptırımları	Avukatlık Cilt VI: Meslek kuralları ve yaptırım	Avukatlık hukuku	Cilt VI	guncel		avukatlik	130	0
+avukatlik-c7	Avukatlik_Hukuku_Emsal_Kararlar_Cilt_7	Avukatlık Hukukuna İlişkin Emsal Kararlar — Cilt VII: Yargılama usulü	Avukatlık Cilt VII: Yargılama usulü	Avukatlık hukuku	Cilt VII	guncel		avukatlik	131	0
+avukatlik-c8	Avukatlik_Hukuku_Emsal_Kararlar_Cilt_8	Avukatlık Hukukuna İlişkin Emsal Kararlar — Cilt VIII: Anayasa Mahkemesi Kararları	Avukatlık Cilt VIII: Anayasa Mahkemesi Kararları	Avukatlık hukuku	Cilt VIII	guncel		avukatlik	132	0
+bilirkisilik-c1	Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_1	Bilirkişilik Hukukuna İlişkin Emsal Kararlar — Cilt I	Bilirkişilik Cilt I	Usul hukuku	Cilt I	guncel		bilirkisilik	133	0
+bilirkisilik-c2	Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_2	Bilirkişilik Hukukuna İlişkin Emsal Kararlar — Cilt II	Bilirkişilik Cilt II	Usul hukuku	Cilt II	guncel		bilirkisilik	134	0
+bilirkisilik-c3	Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_3	Bilirkişilik Hukukuna İlişkin Emsal Kararlar — Cilt III	Bilirkişilik Cilt III	Usul hukuku	Cilt III	guncel		bilirkisilik	135	0
+bilirkisilik-c4	Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_4	Bilirkişilik Hukukuna İlişkin Emsal Kararlar — Cilt IV	Bilirkişilik Cilt IV	Usul hukuku	Cilt IV	guncel		bilirkisilik	136	0
+bilirkisilik-c5	Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_5	Bilirkişilik Hukukuna İlişkin Emsal Kararlar — Cilt V	Bilirkişilik Cilt V	Usul hukuku	Cilt V	guncel		bilirkisilik	137	0
+bilirkisilik-c6	Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_6	Bilirkişilik Hukukuna İlişkin Emsal Kararlar — Cilt VI	Bilirkişilik Cilt VI	Usul hukuku	Cilt VI	guncel		bilirkisilik	138	0
+bilirkisilik-c7	Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_7	Bilirkişilik Hukukuna İlişkin Emsal Kararlar — Cilt VII	Bilirkişilik Cilt VII	Usul hukuku	Cilt VII	guncel		bilirkisilik	139	0
+bilirkisilik-c8	Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_8	Bilirkişilik Hukukuna İlişkin Emsal Kararlar — Cilt VIII	Bilirkişilik Cilt VIII	Usul hukuku	Cilt VIII	guncel		bilirkisilik	140	0
+bilirkisilik-c9	Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_9	Bilirkişilik Hukukuna İlişkin Emsal Kararlar — Cilt IX	Bilirkişilik Cilt IX	Usul hukuku	Cilt IX	guncel		bilirkisilik	141	0
+bilirkisilik-c10	Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_10	Bilirkişilik Hukukuna İlişkin Emsal Kararlar — Cilt X	Bilirkişilik Cilt X	Usul hukuku	Cilt X	guncel		bilirkisilik	142	0
+kooperatif-c1	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_1	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt I	Kooperatif Cilt I	Ticaret hukuku	Cilt I	guncel		kooperatif	143	0
+kooperatif-c2	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_2	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt II	Kooperatif Cilt II	Ticaret hukuku	Cilt II	guncel		kooperatif	144	0
+kooperatif-c3	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_3	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt III	Kooperatif Cilt III	Ticaret hukuku	Cilt III	guncel		kooperatif	145	0
+kooperatif-c4	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_4	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt IV	Kooperatif Cilt IV	Ticaret hukuku	Cilt IV	guncel		kooperatif	146	0
+kooperatif-c5	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_5	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt V	Kooperatif Cilt V	Ticaret hukuku	Cilt V	guncel		kooperatif	147	0
+kooperatif-c6	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_6	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt VI	Kooperatif Cilt VI	Ticaret hukuku	Cilt VI	guncel		kooperatif	148	0
+kooperatif-c7	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_7	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt VII	Kooperatif Cilt VII	Ticaret hukuku	Cilt VII	guncel		kooperatif	149	0
+kooperatif-c8	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_8	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt VIII	Kooperatif Cilt VIII	Ticaret hukuku	Cilt VIII	guncel		kooperatif	150	0
+kooperatif-c9	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_9	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt IX	Kooperatif Cilt IX	Ticaret hukuku	Cilt IX	guncel		kooperatif	151	0
+kooperatif-c10	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_10	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt X	Kooperatif Cilt X	Ticaret hukuku	Cilt X	guncel		kooperatif	152	0
+kooperatif-c11	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_11	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt XI	Kooperatif Cilt XI	Ticaret hukuku	Cilt XI	guncel		kooperatif	153	0
+kooperatif-c12	Kooperatif_Hukuku_Emsal_Kararlar_Cilt_12	Kooperatif Hukukuna İlişkin Emsal Kararlar — Cilt XII	Kooperatif Cilt XII	Ticaret hukuku	Cilt XII	guncel		kooperatif	154	0
+orman-kadastro-c1	Orman_Kadastrosu_v2_Cilt_I_Hukuki_Nitelik	Orman Kadastrosuna İlişkin Emsal Kararlar — Cilt I	Orman Kadastro Cilt I: Hukuki Nitelik	Taşınmaz ve eşya hukuku	Cilt I	guncel		orman-kadastrosu	155	0
+orman-kadastro-c2	Orman_Kadastrosu_v2_Cilt_II_Ilan_Kesinlesme_Itiraz_Dava	Orman Kadastrosuna İlişkin Emsal Kararlar — Cilt II	Orman Kadastro Cilt II: İlan, Kesinleşme, İtiraz, Dava	Taşınmaz ve eşya hukuku	Cilt II	guncel		orman-kadastrosu	156	0
+orman-kadastro-c3	Orman_Kadastrosu_v2_Cilt_III_Ozel_Alanlar_ve_Uygulama_Kadastrosu	Orman Kadastrosuna İlişkin Emsal Kararlar — Cilt III	Orman Kadastro Cilt III: Özel Alanlar ve Uygulama Kadastrosu	Taşınmaz ve eşya hukuku	Cilt III	guncel		orman-kadastrosu	157	0
+orman-kadastro-c4	Orman_Kadastrosu_v2_Cilt_IV_Mulkiyet_Sorunlari_ve_Ispat	Orman Kadastrosuna İlişkin Emsal Kararlar — Cilt IV	Orman Kadastro Cilt IV: Mülkiyet Sorunları ve İspat	Taşınmaz ve eşya hukuku	Cilt IV	guncel		orman-kadastrosu	158	0
+orman-kadastro-c5	Orman_Kadastrosu_v2_Cilt_V_6292_ve_Tazminat	Orman Kadastrosuna İlişkin Emsal Kararlar — Cilt V	Orman Kadastro Cilt V: 6292 ve Tazminat	Taşınmaz ve eşya hukuku	Cilt V	guncel		orman-kadastrosu	159	0
+denklestirici-adalet	Denklestirici_Adalet_Ilkesi_Emsal_Kararlar	Denkleştirici Adalet İlkesine İlişkin Emsal Kararlar	Denkleştirici Adalet	Borçlar ve sözleşmeler		guncel			160	0
+anlasma-belgesi-iptali	Arabuluculuk_Anlasma_Belgesi_Iptali_Emsal_Kararlar	Arabuluculuk Süreci Sonunda Düzenlenen Anlaşma Belgesinin İptaline İlişkin Emsal Karar	Anlaşma Belgesinin İptali	Arabuluculuk ve tahkim		guncel			161	0

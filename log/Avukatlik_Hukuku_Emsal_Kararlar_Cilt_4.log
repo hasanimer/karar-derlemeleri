@@ -1,0 +1,49 @@
+Dosya        : Avukatlik_Hukuku_Emsal_Kararlar_Cilt_4.pdf
+Sayfa        : 176 (incelenen: 3–176) | Üretici: LibreOffice 24.2 | Başlık: Avukatlık Hukukuna İlişkin Emsal Kararlar – Cilt IV
+Metin        : sayfa başına ortanca 3188 karakter; yalnız görselden oluşan sayfa: 0/174
+Yer imi      : 2 (ilki s. 3: §4. AVUKATIN HAPİS HAKKI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×174
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §4. AVUKATIN HAPİS HAKKI
+      13b → 2 [yer imi] |      1 | s.3: I. AVUKATIN HAPİS HAKKI
+    11.5b → 3 |    202 | s.3: Danıştay 8. D. 2021/3204 E., 2021/3136 K.:
+Paragraf     : satır sonu boşluk %84, sağ kenara dayanan %84 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Avukatlik_Hukuku_Emsal_Kararlar_Cilt_4/Avukatlik_Hukuku_Emsal_Kararlar_Cilt_4.md (0.6 MB)
+Sayfa aralığı: 3–176
+Başlıklar    : h1: 1, h2: 1, h3: 202 | paragraf: 1128 | liste maddesi: 0 | aralıktaki yer imi: 2
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 174, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×174
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–176
+Karakter (boşluksuz) : PDF 493632 | MD 493632
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 174 satır / 1984 karakter
+  üst/altbilgi: 'Sayfa # / #'×174
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: avukatlik-c4
+KONU: 2  KUNYE: 202  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 70
+dosya: 16  bayt: 631241  en büyük dosya: 42438
+tür: bam=63  danistay=2  yargitay=137
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 2 değişiklik, 1 kayıt

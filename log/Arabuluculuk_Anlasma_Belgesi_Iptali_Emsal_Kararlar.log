@@ -1,0 +1,49 @@
+Dosya        : Arabuluculuk_Anlasma_Belgesi_Iptali_Emsal_Kararlar.pdf
+Sayfa        : 556 (incelenen: 4–556) | Üretici: LibreOffice 24.2 | Başlık: Arabuluculuk Süreci Sonunda Düzenlenen Anlaşma Belgesinin İptaline İlişkin Emsal Karar Derlemesi
+Metin        : sayfa başına ortanca 3071 karakter; yalnız görselden oluşan sayfa: 0/553
+Yer imi      : 43 (ilki s. 4: §1. ANLAŞMA BELGESİNİN HUKUKİ NİTELİĞİ VE SONUÇLAR)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×553
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |     12 | s.4: §1. ANLAŞMA BELGESİNİN HUKUKİ NİTELİĞİ VE
+      13b → 2 [yer imi] |     36 | s.4: I. ANLAŞMA BELGESİNİN HUKUKİ NİTELİĞİ
+    11.5b → 3 |    598 | s.4: Yargıtay 10. HD 2024/10790 K.:
+Paragraf     : satır sonu boşluk %82, sağ kenara dayanan %83 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 4 )
+Yazıldı      : ara/Arabuluculuk_Anlasma_Belgesi_Iptali_Emsal_Kararlar/Arabuluculuk_Anlasma_Belgesi_Iptali_Emsal_Kararlar.md (1.9 MB)
+Sayfa aralığı: 4–556
+Başlıklar    : h1: 10, h2: 33, h3: 598 | paragraf: 3796 | liste maddesi: 0 | aralıktaki yer imi: 43
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 553, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×553
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 4–556
+Karakter (boşluksuz) : PDF 1483946 | MD 1483946
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 553 satır / 6534 karakter
+  üst/altbilgi: 'Sayfa # / #'×553
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: anlasma-belgesi-iptali
+KONU: 43  KUNYE: 598  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 101
+dosya: 62  bayt: 1914101  en büyük dosya: 46306
+tür: aym=14  bam=233  danistay=7  yargitay=344
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 11 değişiklik, 5 kayıt

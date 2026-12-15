@@ -1,0 +1,50 @@
+Dosya        : Kefalet_Emsal_Kararlar_Cilt_11.pdf
+Sayfa        : 285 (incelenen: 3–285) | Üretici: LibreOffice 24.2 | Başlık: Kefalete İlişkin Emsal Kararlar – Cilt XI
+Metin        : sayfa başına ortanca 3243 karakter; yalnız görselden oluşan sayfa: 0/283
+Yer imi      : 6 (ilki s. 3: §11. KEFALETİN ASIL BORCA BAĞLILIĞI)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×283
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §11. KEFALETİN ASIL BORCA BAĞLILIĞI
+      13b → 2 [yer imi] |      5 | s.3: I. KEFALETİN FER'Î NİTELİĞİ
+    11.5b → 3 |    313 | s.3: Yargıtay İBK 11.06.1969 tarihli, 1969/4 E., 1969/6 K.:
+Paragraf     : satır sonu boşluk %85, sağ kenara dayanan %85 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Kefalet_Emsal_Kararlar_Cilt_11/Kefalet_Emsal_Kararlar_Cilt_11.md (1.0 MB)
+Sayfa aralığı: 3–285
+Başlıklar    : h1: 1, h2: 5, h3: 313 | paragraf: 1742 | liste maddesi: 0 | aralıktaki yer imi: 6
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 283, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×283
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–285
+Karakter (boşluksuz) : PDF 807431 | MD 807430
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 283 satır / 3292 karakter
+  üst/altbilgi: 'Sayfa # / #'×283
+PDF'te olup MD'de olmayan : 1 yer, 1 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+  EKSİK [1] …karşılıkBK’nın486.maddesindedü▶-
+Sonuç: KABUL EDİLEBİLİR (her farkı oku ve açıkla) — fark oranı %0.0001
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: kefalet-c11
+KONU: 6  KUNYE: 313  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 51
+dosya: 28  bayt: 1034290  en büyük dosya: 42367
+tür: bam=186  danistay=7  yargitay=120
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 1 değişiklik, 1 kayıt

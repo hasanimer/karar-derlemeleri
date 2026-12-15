@@ -1,0 +1,49 @@
+Dosya        : Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_7.pdf
+Sayfa        : 208 (incelenen: 3–208) | Üretici: LibreOffice 24.2 | Başlık: Bilirkişilik Hukukuna İlişkin Emsal Kararlar – Cilt VII
+Metin        : sayfa başına ortanca 3233 karakter; yalnız görselden oluşan sayfa: 0/206
+Yer imi      : 2 (ilki s. 3: §7. BİLİRKİŞİ ÜCRETİ)
+İçindekiler  : bulunamadı
+Üst/altbilgi (atılacak): 'Sayfa # / #'×206
+Gövde stili  : 11.5
+Başlık adayları (stil → düzey | satır sayısı | ilk örnek):
+      16b → 1 [yer imi] |      1 | s.3: §7. BİLİRKİŞİ ÜCRETİ
+      13b → 2 [yer imi] |      1 | s.3: I. BİLİRKİŞİ ÜCRETİ
+    11.5b → 3 |    229 | s.3: AYM 11.12.2024 tarihli, 2020/27274 Başvuru No.:
+Paragraf     : satır sonu boşluk %84, sağ kenara dayanan %84 → kip: space
+Örneklem (15 sayfa): 0 görsel, 0 tablo
+Uyarılar     : yok
+Sonuç        : UYGUN
+=== convert (start-page 3 )
+Yazıldı      : ara/Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_7/Bilirkisilik_Hukuku_Emsal_Kararlar_Cilt_7.md (0.7 MB)
+Sayfa aralığı: 3–208
+Başlıklar    : h1: 1, h2: 1, h3: 229 | paragraf: 1350 | liste maddesi: 0 | aralıktaki yer imi: 2
+Başlık eşlemi: {'16b': 1, '13b': 2, '11.5b': 3} | paragraf kipi: space
+Atılan satır : üst/altbilgi 206, --drop 0, içindekiler 0, döndürülmüş 0
+  üst/altbilgi: 'Sayfa # / #'×206
+=== verify
+Karşılaştırma motoru: pdftotext -raw | sayfa 3–208
+Karakter (boşluksuz) : PDF 589611 | MD 589611
+Bilerek atılan, karşılaştırma dışı: üst/altbilgi 206 satır / 2368 karakter
+  üst/altbilgi: 'Sayfa # / #'×206
+PDF'te olup MD'de olmayan : 0 yer, 0 karakter
+MD'de olup PDF'te olmayan : 0 yer, 0 karakter
+Tek karakter farkı        : 0
+Sonuç: TAM EŞLEŞME — fark oranı %0.0000
+Not: bu denetim metnin eksiksizliğini ölçer; paragraf sınırlarını, başlık düzeylerini, sözcük arası boşlukları ve bilerek atılan satırların doğru seçilip seçilmediğini ölçmez.
+=== exit 0
+=== yapi satirlar
+# ek/<ad>.satirlar.tsv ile sınıflandırmadan önce değiştirilen kaynak satırları
+# satır	kaynakta	yerine
+(yok)
+=== yapi basliklar
+# kural 0 (ek/<ad>.basliklar.tsv), 6 (rakamsız BÜYÜK HARF -> KONU) ve 7 (hiçbir kalıba uymayan) kararları
+# satır	düzey	sınıf	kural	metin
+(yok)
+=== yapi
+kod: bilirkisilik-c7
+KONU: 2  KUNYE: 229  ALT: 0  GOVDE: 0
+metinsiz künye: 0  konu notu: 0  tekrar (tekrar_sira > 0): 38
+dosya: 20  bayt: 750954  en büyük dosya: 45926
+tür: aym=2  bam=98  danistay=13  kurul=5  yargitay=111
+bayrak: (yok)
+KVKK maskesi (ek/maske.tsv): 4 değişiklik, 3 kayıt
